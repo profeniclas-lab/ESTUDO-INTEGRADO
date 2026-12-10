@@ -1,0 +1,67 @@
+name: Validar e incorporar Fase 2E
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/apply-fase-2e.mjs'
+      - 'tools/audit-pedagogical-2e.mjs'
+      - 'tools/test-fase-2e.mjs'
+      - 'js/core/pedagogical-contract.js'
+      - '.github/workflows/validar-fase-2e.yml'
+permissions:
+  contents: write
+concurrency:
+  group: fase-2e
+  cancel-in-progress: false
+jobs:
+  validar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preparar referência Fase 2D
+        run: |
+          mkdir baseline-2d
+          git archive e6e4c772afbcec3f9dd90303da8c60cdd8348dfc | tar -x -C baseline-2d
+      - name: Adaptar interfaces
+        run: node tools/apply-fase-2e.mjs
+      - name: Testar e auditar
+        shell: bash
+        run: |
+          set -o pipefail
+          node tools/test-fase-2e.mjs | tee docs/TESTES-FASE-2E.txt
+          git diff --exit-code -- js/data disciplinas/const/js/data disciplinas/pt/js/data disciplinas/inf/js/data disciplinas/mat/js/data
+      - name: Preparar prévia Chrome
+        run: |
+          mkdir preview-fase-2d
+          git archive HEAD | tar -x -C preview-fase-2d
+          cp -a js disciplinas preview-fase-2d/
+          npm install --no-save --no-package-lock playwright@1.56.1
+          google-chrome --version
+      - name: Regressão de navegação
+        run: node tools/browser-fase-2d.mjs
+      - name: Incorporar versão validada
+        shell: bash
+        run: |
+          set -euo pipefail
+          git add js/features js/core/simulado-correction.js disciplinas docs/auditoria-pedagogica-2e docs/TESTES-FASE-2E.txt
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Fase 2E: aplicar contrato pedagógico e auditoria das questões'
+          git push origin HEAD:main
+      - name: Gerar ZIP
+        run: |
+          mkdir entrega-fase-2e
+          git archive --format=zip --output=entrega-fase-2e/ESTUDO-INTEGRADO-FASE-2E.zip HEAD
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ESTUDO-INTEGRADO-FASE-2E
+          path: entrega-fase-2e/
+          if-no-files-found: error
