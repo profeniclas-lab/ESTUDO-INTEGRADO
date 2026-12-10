@@ -3,7 +3,12 @@
  */
 import {EDITORIAL_01} from './adm-lote-editorial-01.js';
 import {EDITORIAL_02} from './adm-lote-editorial-02.js';
-const batches=[EDITORIAL_01,EDITORIAL_02];
+import {EDITORIAL_03} from './adm-lote-editorial-03.js';
+import {EDITORIAL_04} from './adm-lote-editorial-04.js';
+import {EDITORIAL_05} from './adm-lote-editorial-05.js';
+import {EDITORIAL_06} from './adm-lote-editorial-06.js';
+import {EDITORIAL_07} from './adm-lote-editorial-07.js';
+const batches=[EDITORIAL_01,EDITORIAL_02,EDITORIAL_03,EDITORIAL_04,EDITORIAL_05,EDITORIAL_06,EDITORIAL_07];
 const entries=batches.flatMap((batch,i)=>Object.entries(batch).map(([id,patch])=>[id,{...patch,lote:i+1}]));
 if(new Set(entries.map(([id])=>id)).size!==entries.length)throw Error('ID duplicado em revisão editorial');
 export const EDITORIAL_ADM=new Map(entries);

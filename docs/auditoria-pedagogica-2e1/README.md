@@ -4,7 +4,7 @@ Triagem estrutural e lexical; alertas são candidatos à revisão humana, não l
 
 | Disciplina | Ativas | Alertas (todas) | Reais | Reais com alertas | Reais sem comentários |
 |---|---:|---:|---:|---:|---:|
-| adm | 1260 | 482 | 503 | 305 | 305 |
+| adm | 1260 | 396 | 503 | 219 | 219 |
 | const | 854 | 626 | 234 | 45 | 0 |
 | pt | 714 | 355 | 154 | 40 | 0 |
 | inf | 679 | 157 | 159 | 44 | 0 |
