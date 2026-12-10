@@ -31,18 +31,18 @@ jobs:
         with:
           node-version: '22'
       - name: Preparar base sem alterar conteúdo
-        run: node tools/build-fase-2b.mjs
+        run: node tools/build-fase-2b.mjs .source-adm build-fase-2b
       - name: Testar integridade e isolamento
         shell: bash
         run: |
           set -o pipefail
-          node tools/test-fase-2b.mjs | tee .build-fase-2b/docs/TESTES-FASE-2B.json
-          cat .build-fase-2b/docs/TESTES-FASE-2B.json >> "$GITHUB_STEP_SUMMARY"
+          node tools/test-fase-2b.mjs build-fase-2b | tee build-fase-2b/docs/TESTES-FASE-2B.json
+          cat build-fase-2b/docs/TESTES-FASE-2B.json >> "$GITHUB_STEP_SUMMARY"
       - name: Pacote pronto para upload
         uses: actions/upload-artifact@v4
         with:
           name: ESTUDO-INTEGRADO-FASE-2B
-          path: .build-fase-2b/
+          path: build-fase-2b/
           if-no-files-found: error
       - name: Incorporar arquivos aprovados no repositório
         shell: bash
@@ -54,7 +54,7 @@ jobs:
               exit 1
             fi
           done
-          cp -a .build-fase-2b/. .
+          cp -a build-fase-2b/. .
           git add -- index.html style.css css js assets docs/manifesto-fase-2b.json docs/RELATORIO-FASE-2B.md docs/TESTES-FASE-2B.json
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
