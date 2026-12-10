@@ -33,3 +33,19 @@ Referências adicionais consultadas:
 - [Lei 11.091/2005 compilada](https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11091compilado.htm), art. 18.
 
 Limitações: revisão editorial baseada nas questões, fundamentos originais e referências selecionadas, sem confirmação individual de cada prova ou gabarito externo nem leitura integral de todas as obras bibliográficas citadas pelas bancas. Testes verificam integridade, completude e apresentação no banco e correção de simulados, não certificam semanticamente a correção jurídica de cada comentário. Permanecem pendentes os alertas de outras disciplinas e os demais lotes. 
+
+## Entrega incremental 08–11 — lotes de origem 06 e 07
+
+Nesta entrega: 76 questões e 358 comentários individuais. Origem 06: 36 questões/180 comentários novos, com as 45 questões já comentadas integralmente preservadas. Origem 07: 40 questões/178 comentários novos. Total acumulado: 223 questões e 1.076 comentários; 143 das 366 questões prioritárias ainda pendentes (46 da origem 08 e 97 da origem 09). A comparação profunda com a Fase 2E e o commit ae09287e26cdb2206990bb3fb39d21e8ac8eeb88 verifica que gabaritos, enunciados, opções, identificadores, fundamentos gerais, comentários anteriores e outros campos permanecem idênticos. Somente optionComments ausentes foram adicionados, por camada editorial. Testes cumulativos de renderização das 223 questões no Banco e na correção de Simulados.
+
+Os comentários distinguem institutos próximos (suspeição/impedimento, reversão/readaptação/reintegração, eficiência/eficácia, comunicação, motivação, gestão de estoques) e comandos de exceção ou combinações de assertivas. Não há mudança de gabarito nem confirmação independente de todas as provas originais. Questões de doutrina seguem o referencial indicado na questão, sem alegar consulta integral das obras. Referências legais consultadas para esta entrega:
+
+- [Lei estadual RJ 6.007/2011 — ALERJ](https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=3&url=L2NvbnRsZWkubnNmL2JmZjBiODIxOTI5MjljMjMwMzI1NmJjMzAwNTJjYjFjLzMzM2EzMTRiNDI5MzczYWU4MzI1NzhkOTAwNWNmYTAxP09wZW5Eb2N1bWVudA%3D%3D): defesa, documentos e conciliação no PROCON.
+- [Decreto RJ 2.479/1979 — ALERJ](https://www3.alerj.rj.gov.br/lotus_notes/default.asp?id=73&url=L2RlY2VzdC5uc2YvYTkxMmExZGViNTQwN2QzNjgzMjU2OWQwMDA2Zjk5ZDkvMmNhYThhN2MyMjY1YzMzYjAzMjU2OThhMDA2OGU4ZmI%2FT3BlbkRvY3VtZW50): proibições funcionais.
+- [Lei 8.112/1990 compilada](https://www.planalto.gov.br/ccivil_03/leis/l8112compilado.htm): exercício, provimento, sanções e concessões.
+- [Lei 11.091/2005 compilada](https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11091compilado.htm): dimensionamento e carreira.
+- [Lei 9.784/1999](https://www.planalto.gov.br/ccivil_03/leis/l9784.htm): impedimento, suspeição, instrução.
+- [Decreto 7.724/2012](https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7724.htm): requisitos do pedido de acesso no Executivo federal.
+- [Lei 14.133/2021](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm): prazo de contratação integrada, extinção e linhas de defesa.
+
+A auditoria lexical sinaliza candidatos à revisão, não certifica mérito jurídico ou pedagógico. A comparação e renderização automatizadas não substituem conferência independente dos gabaritos.

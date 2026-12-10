@@ -8,6 +8,8 @@ import {EDITORIAL_ADM,applyEditorialADM} from '../js/data/editorial/adm-editoria
 import {REAL_LOTE_03} from '../js/data/administracao/questoes-reais-lote03.js';
 import {REAL_LOTE_04} from '../js/data/administracao/questoes-reais-lote04.js';
 import {REAL_LOTE_05} from '../js/data/administracao/questoes-reais-lote05.js';
+import {REAL_LOTE_06} from '../js/data/administracao/questoes-reais-lote06.js';
+import {REAL_LOTE_07} from '../js/data/administracao/questoes-reais-lote07.js';
 import {createInitialState} from '../js/core/state.js';
 import {updateBankFilter,startBankSession,answerBankQuestion,assessBankQuestion,renderQuestionBank} from '../js/features/banco-questoes.js';
 import {renderSimuladoCorrection} from '../js/core/simulado-correction.js';
@@ -16,11 +18,11 @@ const baseline=path.resolve('baseline-2e');
 const at=(dir,p)=>import(pathToFileURL(path.resolve(dir,p)).href);
 const prior=(await at(baseline,'js/data/questions.js')).QUESTIONS;
 assert.deepEqual(ORIGINAL_QUESTIONS,prior);
-assert.equal(QUESTIONS.length,1260);assert.equal(EDITORIAL_ADM.size,147);
-const originById=new Map([[3,REAL_LOTE_03],[4,REAL_LOTE_04],[5,REAL_LOTE_05]].flatMap(([lot,items])=>items.map(q=>[q.id,lot])));
+assert.equal(QUESTIONS.length,1260);assert.equal(EDITORIAL_ADM.size,223);
+const originById=new Map([[3,REAL_LOTE_03],[4,REAL_LOTE_04],[5,REAL_LOTE_05],[6,REAL_LOTE_06.filter(q=>q.optionComments===undefined)],[7,REAL_LOTE_07]].flatMap(([lot,items])=>items.map(q=>[q.id,lot])));
 assert.deepEqual([...EDITORIAL_ADM.keys()].sort(),[...originById.keys()].sort());
 const last=(await at(path.resolve('baseline-2e1'),'js/data/questions.js')).QUESTIONS;
-for(let i=0;i<last.length;i++){const q=last[i];if(originById.get(q.id)!==4&&originById.get(q.id)!==5)assert.deepEqual(QUESTIONS[i],q,'Regressão da entrega anterior: '+q.id);}
+for(let i=0;i<last.length;i++){const q=last[i];if(originById.get(q.id)!==6&&originById.get(q.id)!==7)assert.deepEqual(QUESTIONS[i],q,'Regressão da entrega anterior: '+q.id);}
 
 const changed=[],newComments=[];
 for(let i=0;i<QUESTIONS.length;i++){
@@ -35,9 +37,13 @@ for(let i=0;i<QUESTIONS.length;i++){
  changed.push({id:q.id,modulo:q.moduleId,loteEditorial:patch.lote,loteOrigem:originById.get(q.id),gabaritoOriginal:q.gabaritoOriginal,answer:q.answer,alternativas:q.options.length,alteracao:'optionComments adicionados; demais campos idênticos'});
  optionComments.forEach((comment,index)=>newComments.push({id:q.id,modulo:q.moduleId,loteEditorial:patch.lote,loteOrigem:originById.get(q.id),alternativa:String.fromCharCode(65+index),correta:index===q.answer?'sim':'não',textoAlternativa:q.options[index],comentarioAnterior:'',comentarioNovo:comment}));
 }
-assert.equal(changed.length,147);assert.equal(newComments.length,718);
+assert.equal(changed.length,223);assert.equal(newComments.length,1076);
 assert.equal(changed.filter(x=>x.loteOrigem===4).length,39);assert.equal(changed.filter(x=>x.loteOrigem===5).length,47);
 assert.equal(newComments.filter(x=>x.loteOrigem===4).length,187);assert.equal(newComments.filter(x=>x.loteOrigem===5).length,235);
+assert.equal(changed.filter(x=>x.loteOrigem===6).length,36);assert.equal(changed.filter(x=>x.loteOrigem===7).length,40);
+assert.equal(newComments.filter(x=>x.loteOrigem===6).length,180);assert.equal(newComments.filter(x=>x.loteOrigem===7).length,178);
+assert.equal(REAL_LOTE_06.filter(q=>q.optionComments!==undefined).length,45);
+for(const original of REAL_LOTE_06.filter(q=>q.optionComments!==undefined))assert.deepEqual(QUESTIONS.find(q=>q.id===original.id),prior.find(q=>q.id===original.id));
 const bad=ORIGINAL_QUESTIONS.map(q=>EDITORIAL_ADM.has(q.id)?{...q,answer:(q.answer+1)%q.options.length}:q);
 assert.throws(()=>applyEditorialADM(bad),/incompatível/);
 assert.throws(()=>applyEditorialADM(ORIGINAL_QUESTIONS.filter(q=>!EDITORIAL_ADM.has(q.id))),/órfã/);
@@ -57,12 +63,12 @@ for(const [dir,n] of [['disciplinas/const',854],['disciplinas/pt',714],['discipl
  assert.deepEqual(a.ALL_QUESTION_VERSIONS,b.ALL_QUESTION_VERSIONS);assert.deepEqual(a.STUDY_ONLY_REAL_QUESTIONS,b.STUDY_ONLY_REAL_QUESTIONS);
 }
 const out='docs/auditoria-pedagogica-2e1';const audit=await runAudit(process.cwd(),path.resolve(out));
-assert.equal(audit.ativas.total,4560);assert.equal(audit.reais.total,1163);assert.equal(audit.disciplinas.find(x=>x.id==='adm').reais.semComentarios,219);
+assert.equal(audit.ativas.total,4560);assert.equal(audit.reais.total,1163);assert.equal(audit.disciplinas.find(x=>x.id==='adm').reais.semComentarios,143);
 const csv=v=>'"'+String(v??'').replaceAll('"','""')+'"';
 const writeCsv=async(name,rows)=>{const cols=Object.keys(rows[0]);await fs.writeFile(path.join(out,name),'\ufeff'+[cols.join(';'),...rows.map(r=>cols.map(c=>csv(r[c])).join(';'))].join('\r\n'));};
 await writeCsv('alteracoes-por-questao.csv',changed);await writeCsv('alteracoes-por-alternativa.csv',newComments);
 const lotes=[];
 for(let i=1;i<=9;i++){let nn=String(i).padStart(2,'0'),m=await at(process.cwd(),'js/data/administracao/questoes-reais-lote'+nn+'.js');let records=m['REAL_LOTE_'+nn];let active=records.map(r=>QUESTIONS.find(q=>q.id===r.id));lotes.push({lote:i,total:records.length,revisadasNestaFase:active.filter(q=>EDITORIAL_ADM.has(q.id)).length,pendentes:active.filter(q=>!q.optionComments?.length).length});}
-const summary={fase:'2E.1',escopo:'lotes de origem 03, 04 e 05; lotes editoriais 01–07',questoesNestaEntrega:86,comentariosNestaEntrega:422,questoesRevisadas:changed.length,comentariosAdicionados:newComments.length,gabaritosAlterados:0,enunciadosAlterados:0,alternativasAlteradas:0,demaisCamposAlterados:0,questoesAdmSemComentariosAntes:366,questoesAdmSemComentariosDepois:219,lotes,testeBanco:147,testeSimulado:147,sha256Original:createHash('sha256').update(JSON.stringify(prior)).digest('hex')};
+const summary={fase:'2E.1',escopo:'lotes de origem 03–07; lotes editoriais 01–11',questoesNestaEntrega:76,comentariosNestaEntrega:358,questoesRevisadas:changed.length,comentariosAdicionados:newComments.length,gabaritosAlterados:0,enunciadosAlterados:0,alternativasAlteradas:0,demaisCamposAlterados:0,questoesAdmSemComentariosAntes:366,questoesAdmSemComentariosDepois:143,lotes,testeBanco:223,testeSimulado:223,questoesOrigem06JaComentadasPreservadas:45,sha256Original:createHash('sha256').update(JSON.stringify(prior)).digest('hex')};
 await fs.writeFile(path.join(out,'entrega.json'),JSON.stringify(summary,null,2)+'\n');
 console.log('ENTREGA '+JSON.stringify(summary,null,2));
