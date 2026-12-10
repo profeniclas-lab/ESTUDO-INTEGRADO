@@ -1,5 +1,5 @@
-/** Registro curricular da Fase 2C. Planejado não significa publicado. */
-const entry=(id,label,areas,modules,ready=false)=>Object.freeze({id,label,areas:Object.freeze(areas),modules,ready});
+/** Registro curricular da Fase 2D. Planejado não significa publicado. */
+const entry=(id,label,areas,modules,ready=true)=>Object.freeze({id,label,areas:Object.freeze(areas),modules,ready});
 export const DISCIPLINES=Object.freeze([
  entry('adm','Administração e Direito Administrativo',['ADM','AP','DA'],27,true),
  entry('pt','Português e Redação Oficial',['POR','RED'],27),

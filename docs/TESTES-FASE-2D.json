@@ -1,0 +1,65 @@
+{
+  "fase": "2D",
+  "disciplinas": [
+    {
+      "id": "const",
+      "modulos": 23,
+      "questoes": 854,
+      "reais": 234,
+      "aulas": 155,
+      "diagnosticos": 155,
+      "arquivos": 314,
+      "identicos": 308,
+      "arquivadas": null,
+      "soEstudo": null,
+      "isolamento": "OK"
+    },
+    {
+      "id": "pt",
+      "modulos": 27,
+      "questoes": 714,
+      "reais": 154,
+      "aulas": 140,
+      "diagnosticos": 140,
+      "arquivos": 232,
+      "identicos": 223,
+      "arquivadas": null,
+      "soEstudo": null,
+      "isolamento": "OK"
+    },
+    {
+      "id": "inf",
+      "modulos": 26,
+      "questoes": 679,
+      "reais": 159,
+      "aulas": 130,
+      "diagnosticos": 130,
+      "arquivos": 289,
+      "identicos": 282,
+      "arquivadas": null,
+      "soEstudo": null,
+      "isolamento": "OK"
+    },
+    {
+      "id": "mat",
+      "modulos": 38,
+      "questoes": 1053,
+      "reais": 113,
+      "aulas": 190,
+      "diagnosticos": 190,
+      "arquivos": 289,
+      "identicos": 282,
+      "arquivadas": 53,
+      "soEstudo": 4,
+      "isolamento": "OK"
+    }
+  ],
+  "totais": {
+    "modulos": 141,
+    "questoes": 4560,
+    "reais": 1163,
+    "autorais": 3397,
+    "aulas": 761,
+    "diagnosticos": 761
+  }
+}

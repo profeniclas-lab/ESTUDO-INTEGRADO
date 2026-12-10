@@ -1,3 +1,4 @@
+import {navigateDiscipline,applyIncomingRoute} from "./core/discipline-router.js";
 import { loadState, saveState } from "./core/storage.js";
 import { readContext, saveContext, contextAllowsStudy } from "./core/study-context.js";
 import { getContext, ALL_CONTEXT } from "./config/disciplines.js";
@@ -34,7 +35,8 @@ if (storageSafety.ok) refreshUnifiedReviewQueue(state);
 else showStorageSafetyWarning(storageSafety);
 const mainElement = document.getElementById("main");
 const contextRoot = document.getElementById("study-context-control");
-let studyContext = readContext();
+let studyContext = new URL(location.href).searchParams.get("context")==="all" ? "all" : "adm";
+saveContext(studyContext);applyIncomingRoute(state);
 mountContextControl(contextRoot,studyContext);
 const catalogErrors = validateCatalog();
 if (catalogErrors.length) console.error("[ESTUDO-INTEGRADO] Catálogo inválido:", catalogErrors);
@@ -72,6 +74,7 @@ function renderCurrentPage() {
     mainElement.textContent = "Erro de validação no catálogo. Consulte o console do navegador.";
     return;
   }
+  if(studyContext===ALL_CONTEXT){renderDisciplineOverview(mainElement,state.navigation.currentRoute,getRouteTitle(state.navigation.currentRoute));return;}
   switch (state.navigation.currentRoute) {
     case "dashboard": renderDashboard(mainElement, stateForProgressPanels(state)); renderJourneyDashboardSummary(mainElement, state); break;
     case "jornada": renderJourneyPage(mainElement, state); break;
@@ -118,7 +121,9 @@ function commitAndRender(journeyActivity = null) {
 function resetCardView() { editSubtopicId = null; cardFlipped = false; }
 function changeStudyContext(id){
   if(id===studyContext)return;
+  if(id!=="adm"&&id!==ALL_CONTEXT){navigateDiscipline(id,state.navigation.currentRoute);return;}
   studyContext=saveContext(id);
+  const url=new URL(location.href);url.searchParams.set("context",studyContext);history.replaceState(null,"",url);
   // Não encerrar sessões, remover respostas ou gravar progresso ao trocar o contexto.
   activeView="module";lessonSubtopicId=null;lessonAnswerShown=false;resetCardView();reviewQuestionId=null;
   state.navigation.selectedModuleId=null;state.navigation.selectedSubtopicId=null;
@@ -131,28 +136,29 @@ function navigateTo(route) {
   state.navigation.currentRoute = normalizeRoute(route);
   activeView = 'module'; lessonSubtopicId=null;lessonAnswerShown=false; resetCardView();reviewQuestionId=null;
   if (state.navigation.currentRoute === 'modulos') state.navigation.selectedModuleId = null;
+  if(studyContext===ALL_CONTEXT){renderCurrentPage();return;}
   commitAndRender();
 }
 
 document.addEventListener('change', event => {
-  if(!contextAllowsStudy(studyContext,state.navigation.currentRoute)||state.navigation.currentRoute!=='jornada')return;
+  if(studyContext===ALL_CONTEXT||!contextAllowsStudy(studyContext,state.navigation.currentRoute)||state.navigation.currentRoute!=='jornada')return;
   const goal = event.target.closest('[data-journey-goal]');
   if (goal && setJourneyGoal(state, goal.value)) commitAndRender();
 });
 document.addEventListener('change', event => {
-  if(!contextAllowsStudy(studyContext,state.navigation.currentRoute)||state.navigation.currentRoute!=='banco-questoes')return;
+  if(studyContext===ALL_CONTEXT||!contextAllowsStudy(studyContext,state.navigation.currentRoute)||state.navigation.currentRoute!=='banco-questoes')return;
   const select=event.target.closest('[data-bank-filter]');
   if(select&&updateBankFilter(state,select.dataset.bankFilter,select.value))commitAndRender();
 });
 document.addEventListener('change', event => {
-  if(!contextAllowsStudy(studyContext,state.navigation.currentRoute)||state.navigation.currentRoute!=='flashcards')return;
+  if(studyContext===ALL_CONTEXT||!contextAllowsStudy(studyContext,state.navigation.currentRoute)||state.navigation.currentRoute!=='flashcards')return;
   const control=event.target.closest('[data-flash-filter]');
   if(control&&changeFlashFilter(state,control.dataset.flashFilter,control.value))commitAndRender();
 });
 document.addEventListener('click', event => {
   const contextButton=event.target.closest('[data-study-context]');
   if(contextButton){changeStudyContext(contextButton.dataset.studyContext);return;}
-  if(!contextAllowsStudy(studyContext,state.navigation.currentRoute))return;
+  if(studyContext===ALL_CONTEXT||!contextAllowsStudy(studyContext,state.navigation.currentRoute))return;
   if(state.navigation.currentRoute==='estatisticas'){
     const btn=event.target.closest('[data-stats-module]');
     if(btn){state.navigation.selectedModuleId=btn.dataset.statsModule;state.navigation.currentRoute='modulos';activeView='module';commitAndRender();return;}
