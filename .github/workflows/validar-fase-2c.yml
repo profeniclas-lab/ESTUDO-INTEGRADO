@@ -16,7 +16,7 @@ permissions:
   contents: read
 jobs:
   validar:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
@@ -28,14 +28,16 @@ jobs:
       - name: Preparar navegador de testes no servidor
         run: |
           npm install --no-save --no-package-lock playwright@1.56.1
-          npx playwright install chromium --with-deps
+          google-chrome --version
       - name: Teste de navegador desktop e mobile
         run: node tests/fase-2c-browser.mjs
       - name: Gerar pacote completo
+        if: always()
         run: |
           mkdir entrega-fase-2c
           git archive --format=zip --output=entrega-fase-2c/ESTUDO-INTEGRADO-FASE-2C.zip HEAD
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: ESTUDO-INTEGRADO-FASE-2C
           path: entrega-fase-2c/
