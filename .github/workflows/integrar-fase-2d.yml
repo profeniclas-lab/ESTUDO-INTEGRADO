@@ -1,0 +1,64 @@
+name: Integrar Fase 2D
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/build-fase-2d.mjs'
+      - 'tools/test-fase-2d.mjs'
+      - 'tools/browser-fase-2d.mjs'
+      - 'js/core/discipline-router.js'
+      - '.github/workflows/integrar-fase-2d.yml'
+permissions:
+  contents: write
+concurrency:
+  group: fase-2d
+  cancel-in-progress: false
+jobs:
+  integrar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Construir cópias dos commits congelados
+        run: node tools/build-fase-2d.mjs
+      - name: Verificar dados e isolamento
+        shell: bash
+        run: |
+          set -o pipefail
+          node tools/test-fase-2d.mjs | tee build-fase-2d/docs/TESTES-FASE-2D.json
+          cat build-fase-2d/docs/TESTES-FASE-2D.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Preparar prévia para testes
+        run: |
+          mkdir preview-fase-2d
+          git archive HEAD | tar -x -C preview-fase-2d
+          cp -a build-fase-2d/. preview-fase-2d/
+          npm install --no-save --no-package-lock playwright@1.56.1
+          google-chrome --version
+      - name: Testar navegação em Chrome
+        run: node tools/browser-fase-2d.mjs
+      - name: Incorporar versão validada
+        shell: bash
+        run: |
+          set -euo pipefail
+          test ! -e disciplinas
+          cp -a build-fase-2d/. .
+          git add disciplinas index.html js/app.js js/config/disciplines.js js/features/study-context-ui.js js/features/about.js docs/manifesto-fase-2d.json docs/RELATORIO-FASE-2D.md docs/TESTES-FASE-2D.json README.md
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Fase 2D: integrar quatro disciplinas com conteúdo íntegro'
+          git push origin HEAD:main
+      - name: Gerar ZIP da versão validada
+        run: |
+          mkdir entrega-fase-2d
+          git archive --format=zip --output=entrega-fase-2d/ESTUDO-INTEGRADO-FASE-2D.zip HEAD
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ESTUDO-INTEGRADO-FASE-2D
+          path: entrega-fase-2d/
+          if-no-files-found: error
