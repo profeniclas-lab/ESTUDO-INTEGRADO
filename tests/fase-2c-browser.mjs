@@ -20,7 +20,7 @@ try{
  await page.goto(url);await page.locator('#study-discipline').waitFor();
  assert.equal(await page.locator('#study-discipline').inputValue(),'adm');
  assert.equal(await page.locator('.nav-item').count(),11);
- await page.locator('[data-nav="modulos"]').click();
+ await page.locator('.sidebar [data-nav="modulos"]').click();
  await page.locator('[data-module-id="ADM-01"]').click();
  await page.locator('[data-action="diagnostic-open"]').waitFor();
  const before=await page.evaluate(()=>{localStorage.setItem('admDir.v1.state','sentinela');return localStorage.getItem('estudoIntegrado.v1.state')});
