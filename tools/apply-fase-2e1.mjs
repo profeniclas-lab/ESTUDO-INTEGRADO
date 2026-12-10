@@ -7,3 +7,13 @@ if(!s.includes('export const ORIGINAL_QUESTIONS')){
  s="import { applyEditorialADM } from './editorial/adm-editorial.js';\n"+s.replace('export const QUESTIONS = [','export const ORIGINAL_QUESTIONS = [').replace('export const questionsForModule','export const QUESTIONS = applyEditorialADM(ORIGINAL_QUESTIONS);\nexport const questionsForModule');
  await fs.writeFile(path,s);
 }
+
+const registry='js/data/editorial/adm-editorial.js';
+let layer=await fs.readFile(registry,'utf8');
+if(!layer.includes('import {EDITORIAL_07}')){
+ const oldBatches='const batches=[EDITORIAL_01,EDITORIAL_02];';
+ assert.ok(layer.includes(oldBatches));
+ const imports=[3,4,5,6,7].map(i=>{const n=String(i).padStart(2,'0');return "import {EDITORIAL_"+n+"} from './adm-lote-editorial-"+n+".js';";}).join('\n');
+ layer=layer.replace(oldBatches,imports+'\nconst batches=[EDITORIAL_01,EDITORIAL_02,EDITORIAL_03,EDITORIAL_04,EDITORIAL_05,EDITORIAL_06,EDITORIAL_07];');
+ await fs.writeFile(registry,layer);
+}
