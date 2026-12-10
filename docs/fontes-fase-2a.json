@@ -1,0 +1,11 @@
+{
+  "fase": "2A",
+  "dataReferencia": "2026-12-10",
+  "repositorios": [
+    {"id":"adm-dir","repo":"profeniclas-lab/Adm-Dir","branch":"main","commit":"7cf6773e85819620111e521f2ee21d9f3152e62b","tree":"ffbb7bbf2bad634b98d006848201424fe2ad936e","modulosIdentificados":27,"lotesIdentificados":9,"arquivos":236,"arquivosTests":25},
+    {"id":"pt-estudo","repo":"profeniclas-lab/pt-estudo","branch":"nova-arquitetura","commit":"8c7eb7a6a681707ee3d2bbb0c9af73f03e222ac3","tree":"4d1f2ca84abd5f2825ad00390be8f5bf109b6735","modulosIdentificados":27,"lotesIdentificados":15,"arquivos":327,"arquivosTests":21},
+    {"id":"mat-raclog-estudo","repo":"profeniclas-lab/MAT-RACLOG-ESTUDO","branch":"nova-arquitetura","commit":"4f90fb24f8029933689bfc2b50081a96ecf22fea","tree":"d44a79761529e8b9a7f3119449e3411ac7ee7a76","modulosIdentificados":38,"lotesIdentificados":15,"arquivos":494,"arquivosTests":63},
+    {"id":"info-estudo","repo":"profeniclas-lab/info-estudo","branch":"nova-arquitetura","commit":"012ec1d9d4c9a4f2aaf4c42c1b25432d3c67803e","tree":"fa71d2d8bffe36409198e275b6a95c19f93005a9","modulosIdentificados":26,"lotesIdentificados":9,"arquivos":497,"arquivosTests":29},
+    {"id":"dir-constitucional","repo":"profeniclas-lab/dir-constitucional","branch":"nova-arquitetura","commit":"ec1f0785e8f448a52e64cbd6fc0dd8c77bb369f4","tree":"3957371a71962022cbb3ee0900a2d32ff84639fe","modulosIdentificados":23,"lotesIdentificados":11,"arquivos":473,"arquivosTests":48}
+  ]
+}

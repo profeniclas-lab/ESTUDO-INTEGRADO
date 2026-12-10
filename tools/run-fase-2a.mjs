@@ -1,0 +1,21 @@
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import os from 'node:os';
+import {execFileSync} from 'node:child_process';
+import {audit} from './audit-content.mjs';
+const config=JSON.parse(await fs.readFile(new URL('../docs/fontes-fase-2a.json',import.meta.url),'utf8'));
+const out=path.resolve('resultado-fase-2a');await fs.mkdir(out,{recursive:true});
+const temp=await fs.mkdtemp(path.join(os.tmpdir(),'estudo-audit-'));const reports=[],failures=[];
+const run=(args,cwd)=>execFileSync('git',args,{cwd,stdio:'inherit',timeout:180000});
+try{for(const s of config.repositorios){const root=path.join(temp,s.id), dest=path.join(out,s.id);await fs.mkdir(root,{recursive:true});await fs.mkdir(dest,{recursive:true});try{run(['init','-q'],root);run(['fetch','--depth=1',`https://github.com/${s.repo}.git`,s.commit],root);run(['checkout','--detach','FETCH_HEAD'],root);reports.push(await audit(root,s,dest));}catch(e){failures.push({repo:s.repo,erro:String(e.stack??e)});await fs.writeFile(path.join(dest,'erro.txt'),String(e.stack??e));}}}finally{await fs.rm(temp,{recursive:true,force:true});}
+const csv=v=>'"'+String(v??'N/D').replaceAll('"','""')+'"';
+const columns=['repo','area','modulo','titulo','subtopicos','aulas','diagnosticos','ativas.total','ativas.reais','ativas.autorais','ativas.semClassificacao','banco.total','banco.reais','banco.autorais','banco.semClassificacao','arquivadas.total','arquivadas.reais','arquivadas.autorais','soEstudo.total','soEstudo.reais'];
+const get=(o,k)=>k.split('.').reduce((v,p)=>v?.[p],o);
+await fs.writeFile(path.join(out,'questoes-por-modulo.csv'),'\ufeff'+[columns.join(';'),...reports.flatMap(r=>r.rows.map(row=>columns.map(k=>csv(get(row,k))).join(';')))].join('\r\n'));
+const ids=new Map();for(const r of reports){const h=JSON.parse(await fs.readFile(path.join(out,r.source.id,'hashes-registros.json'),'utf8'));for(const k of ['ativas','arquivadas','soEstudo'])for(const q of h[k]??[]){if(!q.id)continue;const set=ids.get(q.id)??new Set();set.add(r.source.id);ids.set(q.id,set);}}
+const collisions=[...ids].filter(([,s])=>s.size>1).map(([id,s])=>({id,repos:[...s]}));
+const sum=(f)=>reports.reduce((a,r)=>a+f(r),0);
+const report={referencias:config.repositorios,auditoriasConcluidas:reports.length,esperadas:config.repositorios.length,totaisParciais:{modulos:sum(r=>r.modulosPublicados),aulas:sum(r=>r.aulas),cartoesDiagnostico:sum(r=>r.cartoesDiagnostico),questoesAtivas:sum(r=>r.ativas.total),questoesBanco:sum(r=>r.banco.total),reaisBanco:sum(r=>r.banco.reais),autoraisBanco:sum(r=>r.banco.autorais)},colisoesEntreRepositorios:collisions,relatorios:reports,erros:failures};
+await fs.writeFile(path.join(out,'inventario-consolidado.json'),JSON.stringify(report,null,2));
+const md=['# Inventário Fase 2A',`Auditorias concluídas: ${reports.length}/${config.repositorios.length}. Totais abaixo são parciais se houver erro.`,'','| Repositório | Módulos | Aulas | Cartões diagnóstico | Ativas | Reais ativas | Autorais ativas | Banco | Reais banco | Autorais banco | Arquivadas* | Só estudo* | Testes (saída) |','|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|',...reports.map(r=>`| ${r.source.id} | ${r.modulosPublicados} | ${r.aulas} | ${r.cartoesDiagnostico} | ${r.ativas.total} | ${r.ativas.reais} | ${r.ativas.autorais} | ${r.banco.total} | ${r.banco.reais} | ${r.banco.autorais} | ${r.arquivadas?.total??'N/D'} | ${r.soEstudo?.total??'N/D'} | ${r.testes.codigoSaida??'N/D'} |`),'','* N/D: coleção não exportada; não significa zero. Ativas = agregador; Banco = função bank() original sem filtros do usuário. A classificação segue os campos tipo/origem.','',`Colisões de ID entre repositórios: ${collisions.length}.`,'','## Pendências e verificações','Os arquivos inventario.json contêm alertas por ID; os logs de testes registram falhas preexistentes. Este relatório não certifica qualidade pedagógica nem funcionamento visual.',...failures.map(x=>`- ${x.repo}: consultar erro.txt.`)];
+await fs.writeFile(path.join(out,'RESUMO.md'),md.join('\n'));console.log(md.join('\n'));if(process.env.GITHUB_STEP_SUMMARY)await fs.appendFile(process.env.GITHUB_STEP_SUMMARY,md.join('\n')+'\n');if(failures.length||reports.some(r=>r.testes.codigoSaida!==0||r.warnings.catalogo.length||r.warnings.idsDuplicadosAtivas.length||r.warnings.ativasSemModulo.length))process.exitCode=1;
