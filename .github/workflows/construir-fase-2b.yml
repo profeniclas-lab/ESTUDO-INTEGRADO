@@ -1,0 +1,62 @@
+name: Construir Fase 2B
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/construir-fase-2b.yml'
+      - 'tools/build-fase-2b.mjs'
+      - 'tools/test-fase-2b.mjs'
+permissions:
+  contents: write
+concurrency:
+  group: fase-2b
+  cancel-in-progress: false
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Checkout fixo da origem ADM-DIR
+        uses: actions/checkout@v4
+        with:
+          repository: profeniclas-lab/Adm-Dir
+          ref: 7cf6773e85819620111e521f2ee21d9f3152e62b
+          path: .source-adm
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preparar base sem alterar conteúdo
+        run: node tools/build-fase-2b.mjs
+      - name: Testar integridade e isolamento
+        shell: bash
+        run: |
+          set -o pipefail
+          node tools/test-fase-2b.mjs | tee .build-fase-2b/docs/TESTES-FASE-2B.json
+          cat .build-fase-2b/docs/TESTES-FASE-2B.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Pacote pronto para upload
+        uses: actions/upload-artifact@v4
+        with:
+          name: ESTUDO-INTEGRADO-FASE-2B
+          path: .build-fase-2b/
+          if-no-files-found: error
+      - name: Incorporar arquivos aprovados no repositório
+        shell: bash
+        run: |
+          set -euo pipefail
+          for p in index.html style.css css js assets docs/manifesto-fase-2b.json docs/RELATORIO-FASE-2B.md docs/TESTES-FASE-2B.json; do
+            if [ -e "$p" ]; then
+              echo "Arquivo ou pasta já existe: $p. Nenhuma substituição automática será feita."
+              exit 1
+            fi
+          done
+          cp -a .build-fase-2b/. .
+          git add -- index.html style.css css js assets docs/manifesto-fase-2b.json docs/RELATORIO-FASE-2B.md docs/TESTES-FASE-2B.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Fase 2B: base ADM-DIR com identidade isolada e conteúdo íntegro'
+          git push origin HEAD:main
