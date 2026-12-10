@@ -1,0 +1,1316 @@
+{
+  "fase": "2B",
+  "source": {
+    "id": "adm-dir",
+    "repo": "profeniclas-lab/Adm-Dir",
+    "branch": "main",
+    "commit": "7cf6773e85819620111e521f2ee21d9f3152e62b",
+    "tree": "ffbb7bbf2bad634b98d006848201424fe2ad936e",
+    "modulosIdentificados": 27,
+    "lotesIdentificados": 9,
+    "arquivos": 236,
+    "arquivosTests": 25
+  },
+  "arquivos": 181,
+  "alterados": [
+    "index.html",
+    "js/app.js",
+    "js/config/google-drive-oauth.js",
+    "js/config/identity.js",
+    "js/core/backup-integrity-tests.js",
+    "js/core/google-drive-backup.js",
+    "js/core/integration-report.js",
+    "js/core/persistence-diagnostics.js",
+    "js/core/progress-backup-validator.js",
+    "js/core/progress-backup.js",
+    "js/core/progress-identity.js",
+    "js/core/progress-recovery-guard.js",
+    "js/core/progress-restore.js",
+    "js/core/question-context.js",
+    "js/core/question-media.js",
+    "js/core/recovery-manager.js",
+    "js/core/reset-progress.js",
+    "js/core/state.js",
+    "js/core/storage-roundtrip-tests.js",
+    "js/core/storage-safety.js",
+    "js/core/storage.js",
+    "js/core/theme-toggle.js",
+    "js/features/about.js",
+    "js/features/banco-questoes.js",
+    "js/features/dashboard.js",
+    "js/features/maintenance.js",
+    "js/features/modules.js",
+    "js/features/phase22-audit.js",
+    "js/features/settings.js",
+    "js/start.js"
+  ],
+  "files": [
+    {
+      "path": "assets/questoes-reais/demo/fluxo-exemplo.png",
+      "bytes": 5772,
+      "sourceSha256": "38c50dabff54c3e667ab05d07a89aa53454975b57be82e57e3dc19acdb5a4b92",
+      "sha256": "38c50dabff54c3e667ab05d07a89aa53454975b57be82e57e3dc19acdb5a4b92",
+      "identico": true
+    },
+    {
+      "path": "css/banco-questoes.css",
+      "bytes": 11983,
+      "sourceSha256": "10ac7542f1687c1cd0991280832961be07f5afe9bf6c64b21bce14c22bf04f67",
+      "sha256": "10ac7542f1687c1cd0991280832961be07f5afe9bf6c64b21bce14c22bf04f67",
+      "identico": true
+    },
+    {
+      "path": "css/diagnostic.css",
+      "bytes": 1167,
+      "sourceSha256": "8de1601cd5645aa00c93bfc8472b6f50dcbaa7008d54f984857118534cdf18cb",
+      "sha256": "8de1601cd5645aa00c93bfc8472b6f50dcbaa7008d54f984857118534cdf18cb",
+      "identico": true
+    },
+    {
+      "path": "css/estatisticas.css",
+      "bytes": 8456,
+      "sourceSha256": "c4e42efecd2fcc0ad104a738e77edfa9b7aad8aa49e3eba6c1facbea988f726e",
+      "sha256": "c4e42efecd2fcc0ad104a738e77edfa9b7aad8aa49e3eba6c1facbea988f726e",
+      "identico": true
+    },
+    {
+      "path": "css/exercises.css",
+      "bytes": 1287,
+      "sourceSha256": "ba01a87567ca2408753afb592696428950855fbf92cb8d3b013110ae37bb52c0",
+      "sha256": "ba01a87567ca2408753afb592696428950855fbf92cb8d3b013110ae37bb52c0",
+      "identico": true
+    },
+    {
+      "path": "css/jornada.css",
+      "bytes": 9591,
+      "sourceSha256": "5c2996f7b4cab139d6b31bfaa89262e8c7039e40c04389dbbcbe1865f7cf440f",
+      "sha256": "5c2996f7b4cab139d6b31bfaa89262e8c7039e40c04389dbbcbe1865f7cf440f",
+      "identico": true
+    },
+    {
+      "path": "css/lessons.css",
+      "bytes": 923,
+      "sourceSha256": "2c9b88c037b593dc9415d1d35006d94654388d75f5f8c67b39119d6008bcf257",
+      "sha256": "2c9b88c037b593dc9415d1d35006d94654388d75f5f8c67b39119d6008bcf257",
+      "identico": true
+    },
+    {
+      "path": "css/meus-erros.css",
+      "bytes": 10703,
+      "sourceSha256": "e70c4097ee99556c87da1407ab99b45f85dfbfc4f23c7f092cdcd9de40018a64",
+      "sha256": "e70c4097ee99556c87da1407ab99b45f85dfbfc4f23c7f092cdcd9de40018a64",
+      "identico": true
+    },
+    {
+      "path": "css/module-detail.css",
+      "bytes": 1532,
+      "sourceSha256": "a6ab480e8436d977c89fbce7d7de19b94499ede9a6d4192d1f4f5a22b68f7e44",
+      "sha256": "a6ab480e8436d977c89fbce7d7de19b94499ede9a6d4192d1f4f5a22b68f7e44",
+      "identico": true
+    },
+    {
+      "path": "css/navigation.css",
+      "bytes": 806,
+      "sourceSha256": "b2bf5a69798ae285497dfe3a3b72e58aac3b592dc93e34cd79545faecfc574b5",
+      "sha256": "b2bf5a69798ae285497dfe3a3b72e58aac3b592dc93e34cd79545faecfc574b5",
+      "identico": true
+    },
+    {
+      "path": "css/question-media.css",
+      "bytes": 2698,
+      "sourceSha256": "3c44c3f1c40e5d8b44d513e2b3d4123a5f005ff1459298936a4424f0112fcdf5",
+      "sha256": "3c44c3f1c40e5d8b44d513e2b3d4123a5f005ff1459298936a4424f0112fcdf5",
+      "identico": true
+    },
+    {
+      "path": "css/theme-energy.css",
+      "bytes": 6946,
+      "sourceSha256": "5947df95c4a5017771773c070da99a5ed943407f81e1d5251f53c844faeed0b0",
+      "sha256": "5947df95c4a5017771773c070da99a5ed943407f81e1d5251f53c844faeed0b0",
+      "identico": true
+    },
+    {
+      "path": "index.html",
+      "bytes": 3953,
+      "sourceSha256": "60d50535b386ca560bbbbfd568b41c6e986d21602e7660e15f726c371a9132ef",
+      "sha256": "7519079c53678ca06b83aa06429bc637b4fef628b5542c01b503a518b4215a23",
+      "identico": false
+    },
+    {
+      "path": "js/app.js",
+      "bytes": 19430,
+      "sourceSha256": "3b13f51996b43c6e179687ecf08dae256d47cc6b43d1f8249291b22f09455de2",
+      "sha256": "cb4c90d34f3a677bcbe8bed5c532177028c5031da721a9a707c663231fba0502",
+      "identico": false
+    },
+    {
+      "path": "js/config/google-drive-oauth.js",
+      "bytes": 426,
+      "sourceSha256": "52e6d85e5726eeda8fcf57af921720ba906d9d6967b277fb21ce52b8965db39b",
+      "sha256": "d656aeba5e4277bb46f5bcd35e9b450cffe8eacc3a20601ab14e3a42a2e65aa5",
+      "identico": false
+    },
+    {
+      "path": "js/config/identity.js",
+      "bytes": 898,
+      "sourceSha256": "5d33bffdf76479006f7cd5db6a107cc3b5423765a4bbd447250bc96a9257a14b",
+      "sha256": "c7c2a76dad09f84a91c95ffe0bc84189a46996c1acb6cbc819c297b8a0df11fb",
+      "identico": false
+    },
+    {
+      "path": "js/core/achievement-copy.js",
+      "bytes": 822,
+      "sourceSha256": "6d7a7989d6bdb8eaa3c86719ca20aae207fa7c1adf926d7415fc9d037f49773c",
+      "sha256": "6d7a7989d6bdb8eaa3c86719ca20aae207fa7c1adf926d7415fc9d037f49773c",
+      "identico": true
+    },
+    {
+      "path": "js/core/adaptive-review.js",
+      "bytes": 2403,
+      "sourceSha256": "b1719e460b9b1ac9baec4dd94af8d119a7086ef6e2a0e23701f89e7304dd6018",
+      "sha256": "b1719e460b9b1ac9baec4dd94af8d119a7086ef6e2a0e23701f89e7304dd6018",
+      "identico": true
+    },
+    {
+      "path": "js/core/backup-controls.js",
+      "bytes": 6040,
+      "sourceSha256": "0241c884cbb0c99131fb956a4f5c51bdb75094e7593db1e2b5efc26db330572c",
+      "sha256": "0241c884cbb0c99131fb956a4f5c51bdb75094e7593db1e2b5efc26db330572c",
+      "identico": true
+    },
+    {
+      "path": "js/core/backup-integrity-tests.js",
+      "bytes": 5206,
+      "sourceSha256": "2c65063c2679bc433ceb07269c26ad5cfa93d085f4cac87dbb0c3b1c3e9069f3",
+      "sha256": "2df7df74929c1b9475f1571ca1ac77298af9d4768d644c6b4bc2f6d988069711",
+      "identico": false
+    },
+    {
+      "path": "js/core/dashboard-consistency.js",
+      "bytes": 3220,
+      "sourceSha256": "0a75b52f8f87652007c3a122462e533b3ab27c5642c81492a0c5c7dd609e7290",
+      "sha256": "0a75b52f8f87652007c3a122462e533b3ab27c5642c81492a0c5c7dd609e7290",
+      "identico": true
+    },
+    {
+      "path": "js/core/error-history.js",
+      "bytes": 3280,
+      "sourceSha256": "055b641a9016e37c917534e326e271072f1e18b7b33c002b4056407c898bdf05",
+      "sha256": "055b641a9016e37c917534e326e271072f1e18b7b33c002b4056407c898bdf05",
+      "identico": true
+    },
+    {
+      "path": "js/core/error-intelligence.js",
+      "bytes": 1988,
+      "sourceSha256": "65685da18ebc75b3e6bb636651996c84456d212dfd9fcde5cf01bceeb841288f",
+      "sha256": "65685da18ebc75b3e6bb636651996c84456d212dfd9fcde5cf01bceeb841288f",
+      "identico": true
+    },
+    {
+      "path": "js/core/error-overview.js",
+      "bytes": 2591,
+      "sourceSha256": "91e46746dd40042f012199a368d920ebe8eee579bb52ee426104f979f9e8037f",
+      "sha256": "91e46746dd40042f012199a368d920ebe8eee579bb52ee426104f979f9e8037f",
+      "identico": true
+    },
+    {
+      "path": "js/core/error-recovery.js",
+      "bytes": 2528,
+      "sourceSha256": "ec9e7f118dd3ad6c87e71b7dfa065b9b20c54f0edc5adaf4ed3f659da0b86519",
+      "sha256": "ec9e7f118dd3ad6c87e71b7dfa065b9b20c54f0edc5adaf4ed3f659da0b86519",
+      "identico": true
+    },
+    {
+      "path": "js/core/error-reinforcement.js",
+      "bytes": 3389,
+      "sourceSha256": "3cc1d0125592142bdb4934a3652b00d1ca9109fa3023d31caf3510ca807e0a71",
+      "sha256": "3cc1d0125592142bdb4934a3652b00d1ca9109fa3023d31caf3510ca807e0a71",
+      "identico": true
+    },
+    {
+      "path": "js/core/google-drive-backup.js",
+      "bytes": 19124,
+      "sourceSha256": "3a252476938951253688e9db339516184c833ad9590df1c601aa59c3e2d006e9",
+      "sha256": "18933789b7fba6dc9e142cd9b81b5ad70301e4fbb43f119d24b8f0574d230b07",
+      "identico": false
+    },
+    {
+      "path": "js/core/integration-report.js",
+      "bytes": 3795,
+      "sourceSha256": "7aae28a3303b88f36271eaac7b02af8efb18aeeb3a9d0a9b8d707bdfd1f68196",
+      "sha256": "94c93d9f2a2502190686e372d717dfb2bf3956491ad967c03bf1fcb87374db43",
+      "identico": false
+    },
+    {
+      "path": "js/core/learning-detail.js",
+      "bytes": 4435,
+      "sourceSha256": "aca7ee9b2fbbb1352b953b6e3b3f77936022ef13e105c18165daa78fb2feeebb",
+      "sha256": "aca7ee9b2fbbb1352b953b6e3b3f77936022ef13e105c18165daa78fb2feeebb",
+      "identico": true
+    },
+    {
+      "path": "js/core/learning-timeline.js",
+      "bytes": 3551,
+      "sourceSha256": "6e3bf9eb2adf214dd42ebbfb3b51d2aa147eac76198a53f6aa22329d3c261769",
+      "sha256": "6e3bf9eb2adf214dd42ebbfb3b51d2aa147eac76198a53f6aa22329d3c261769",
+      "identico": true
+    },
+    {
+      "path": "js/core/navigation.js",
+      "bytes": 3023,
+      "sourceSha256": "f0736088edcf1008c09d1fddc0e8257aecd8b9508915fb7583be30801c0a5943",
+      "sha256": "f0736088edcf1008c09d1fddc0e8257aecd8b9508915fb7583be30801c0a5943",
+      "identico": true
+    },
+    {
+      "path": "js/core/pedagogical-flow-tests.js",
+      "bytes": 6787,
+      "sourceSha256": "731276b15d47f1169bd1a17a81a320b18b9af8839739d9112f4d6c6fffe22616",
+      "sha256": "731276b15d47f1169bd1a17a81a320b18b9af8839739d9112f4d6c6fffe22616",
+      "identico": true
+    },
+    {
+      "path": "js/core/persistence-diagnostics.js",
+      "bytes": 5924,
+      "sourceSha256": "15164b576185dcc80c025c74fbc88dbeadb9760273bb305d103a6dc05b76331f",
+      "sha256": "7d6bde180157b90b5e8d5aaeb99f394e77638b8f08710d75faee48b2e839d58a",
+      "identico": false
+    },
+    {
+      "path": "js/core/progress-backup-validator.js",
+      "bytes": 6796,
+      "sourceSha256": "697e1b63c7d797d9225bc986a4d38ff76c1bd84f66cdcc629a7c001616a8f1c2",
+      "sha256": "ff7cab832c75be7f23ef243be714445e597d0eb8105932ad1571b61c862b1796",
+      "identico": false
+    },
+    {
+      "path": "js/core/progress-backup.js",
+      "bytes": 1674,
+      "sourceSha256": "5ccf6b9afc937d41de43f8756a67eb87f036c13a9b63ed777feaad809dbf2dcf",
+      "sha256": "0128d25661723e466da178f432aef8e683aa91cf0a4d5f942c6f3028192bb92a",
+      "identico": false
+    },
+    {
+      "path": "js/core/progress-conflict-guard.js",
+      "bytes": 1974,
+      "sourceSha256": "c4b7bcaa72a432abec3fd429883e7b37d4569509de2efef276c0e69186387b3e",
+      "sha256": "c4b7bcaa72a432abec3fd429883e7b37d4569509de2efef276c0e69186387b3e",
+      "identico": true
+    },
+    {
+      "path": "js/core/progress-identity.js",
+      "bytes": 4826,
+      "sourceSha256": "4eb4f7701ca99b0d5fac86a283d9e50698f887e7e227466586e8e00f6bea1803",
+      "sha256": "e1c67d814bbc003a7ca156f0717b5a5ae3fe61906cd601f393546e2619805cb9",
+      "identico": false
+    },
+    {
+      "path": "js/core/progress-recovery-guard.js",
+      "bytes": 3396,
+      "sourceSha256": "c87834476e5b244ec0323811cc0cf3e8c3ea8d0714ba365c37b9a4ba4078b590",
+      "sha256": "3a57bd0c666545c14e5aa7c46a6fe43d0eac81ff24824c8bd9a9db32b086dfea",
+      "identico": false
+    },
+    {
+      "path": "js/core/progress-restore.js",
+      "bytes": 4810,
+      "sourceSha256": "774004cdb683f5699266e6c1e4936351e15ccf8a63096df00328677e20e71347",
+      "sha256": "044472a00ca7015324c46eff4f70cc0a55a76caa721f487711e3a95e7bb8ca32",
+      "identico": false
+    },
+    {
+      "path": "js/core/progress.js",
+      "bytes": 2540,
+      "sourceSha256": "e35c8213acb7edcc91e80f0e14b756aa0be38e8fc70051f50cb9becc516825bd",
+      "sha256": "e35c8213acb7edcc91e80f0e14b756aa0be38e8fc70051f50cb9becc516825bd",
+      "identico": true
+    },
+    {
+      "path": "js/core/question-attempts.js",
+      "bytes": 2296,
+      "sourceSha256": "745949a1fa39e860266bf38c042a2a6194f9b2e40f8da4a9028924fc19d881db",
+      "sha256": "745949a1fa39e860266bf38c042a2a6194f9b2e40f8da4a9028924fc19d881db",
+      "identico": true
+    },
+    {
+      "path": "js/core/question-context.js",
+      "bytes": 4213,
+      "sourceSha256": "9d0235bfa97d62fb52a2646dd11ca4719d2a0432be5254e9be8d2146fb34a44c",
+      "sha256": "652e8c815c4fed43e0f367d698adeaf4ccaa3ab523cb9517cc805cbcc2fc93a8",
+      "identico": false
+    },
+    {
+      "path": "js/core/question-media.js",
+      "bytes": 1439,
+      "sourceSha256": "077c810745c8d3af3db2c5d6e1ceda2b989671f7d14a1f5e6119cb7c0f0a6d64",
+      "sha256": "489fa6d1d1d1d80b89e70aa5a9c0ec0700f8124d3807ee2afbc68eeacebaefaf",
+      "identico": false
+    },
+    {
+      "path": "js/core/question-performance.js",
+      "bytes": 2359,
+      "sourceSha256": "13d4dcb2ee3ea6b8af22af0e60185a7d287180e0ae9606a7fcd66b3e3b2099e7",
+      "sha256": "13d4dcb2ee3ea6b8af22af0e60185a7d287180e0ae9606a7fcd66b3e3b2099e7",
+      "identico": true
+    },
+    {
+      "path": "js/core/question-status.js",
+      "bytes": 1312,
+      "sourceSha256": "e139d268cf313d86fc0c6bb89b2e5a7b21ef33953f1640edee2b090e955b9706",
+      "sha256": "e139d268cf313d86fc0c6bb89b2e5a7b21ef33953f1640edee2b090e955b9706",
+      "identico": true
+    },
+    {
+      "path": "js/core/recovery-manager.js",
+      "bytes": 3879,
+      "sourceSha256": "1a25a7b24c45407bf2c0fc1d558c49e308a4ade74e9fb45411263fc685ee1eb8",
+      "sha256": "15a3f0075111ba9669b6d11e5b838abf1ddbf1961612b0536851aba0b3bccd84",
+      "identico": false
+    },
+    {
+      "path": "js/core/reset-progress.js",
+      "bytes": 9371,
+      "sourceSha256": "6623c9345c70eae52a70028da2da9f1427878dfc160ca18796caf7f3d9580f56",
+      "sha256": "6ea46137b5b3e31195c67af67cedde0914d9af1e415b6beb510a385eed2c2499",
+      "identico": false
+    },
+    {
+      "path": "js/core/restore-conflict-tests.js",
+      "bytes": 3054,
+      "sourceSha256": "bb7914f033ff351ade18767207c6268208242b978326460ed0681f02a88b1427",
+      "sha256": "bb7914f033ff351ade18767207c6268208242b978326460ed0681f02a88b1427",
+      "identico": true
+    },
+    {
+      "path": "js/core/review-events.js",
+      "bytes": 5396,
+      "sourceSha256": "6774c227ff3756f9b45389387c84af9547fbc11e48185abb13411b6060b02599",
+      "sha256": "6774c227ff3756f9b45389387c84af9547fbc11e48185abb13411b6060b02599",
+      "identico": true
+    },
+    {
+      "path": "js/core/save-failure-ui.js",
+      "bytes": 2567,
+      "sourceSha256": "a10df7e496715248a4dd09f58d8d928333fc01006ee3bc792cea539c3830e6df",
+      "sha256": "a10df7e496715248a4dd09f58d8d928333fc01006ee3bc792cea539c3830e6df",
+      "identico": true
+    },
+    {
+      "path": "js/core/simulado-balance.js",
+      "bytes": 1976,
+      "sourceSha256": "d6843b5d42fa0b54f2235e5b9d06088947c8b81871c74acc74ae6f5b4440a232",
+      "sha256": "d6843b5d42fa0b54f2235e5b9d06088947c8b81871c74acc74ae6f5b4440a232",
+      "identico": true
+    },
+    {
+      "path": "js/core/simulado-config.js",
+      "bytes": 915,
+      "sourceSha256": "e300b77f698cef36d5539bf024e244f55a49e6984a4ed4a6078ecf1065e1a2e4",
+      "sha256": "e300b77f698cef36d5539bf024e244f55a49e6984a4ed4a6078ecf1065e1a2e4",
+      "identico": true
+    },
+    {
+      "path": "js/core/simulado-correction.js",
+      "bytes": 3325,
+      "sourceSha256": "aac6105c1cdf493a84f4b5283ab0ac9a672fc76c95590aaa56d714deb50ddc9f",
+      "sha256": "aac6105c1cdf493a84f4b5283ab0ac9a672fc76c95590aaa56d714deb50ddc9f",
+      "identico": true
+    },
+    {
+      "path": "js/core/simulado-evolution.js",
+      "bytes": 2768,
+      "sourceSha256": "d7570294aa5fefa08654d48f94df8f04961e65eeffc5058e41e1d414e8393650",
+      "sha256": "d7570294aa5fefa08654d48f94df8f04961e65eeffc5058e41e1d414e8393650",
+      "identico": true
+    },
+    {
+      "path": "js/core/simulado-navigation.js",
+      "bytes": 1942,
+      "sourceSha256": "bfe06fc5c9d0898dbecd85be9a2bc88059e4903a7910c14631dda78832f08b4e",
+      "sha256": "bfe06fc5c9d0898dbecd85be9a2bc88059e4903a7910c14631dda78832f08b4e",
+      "identico": true
+    },
+    {
+      "path": "js/core/simulado-performance.js",
+      "bytes": 3527,
+      "sourceSha256": "a336b752d7d5c06bcba333ff7ef0d39c4b498e6e3ccb86370a9fa9f6f7241a71",
+      "sha256": "a336b752d7d5c06bcba333ff7ef0d39c4b498e6e3ccb86370a9fa9f6f7241a71",
+      "identico": true
+    },
+    {
+      "path": "js/core/spaced-review.js",
+      "bytes": 2970,
+      "sourceSha256": "07ec046aa9ca26271743a7dfca5a369cc440e06b9bf11287daaeca8e2e7ebc20",
+      "sha256": "07ec046aa9ca26271743a7dfca5a369cc440e06b9bf11287daaeca8e2e7ebc20",
+      "identico": true
+    },
+    {
+      "path": "js/core/state.js",
+      "bytes": 2218,
+      "sourceSha256": "48fb614e405883ecf28756571c5b5cfdeef577f4b83ca1fdabfdc5d6e7b45475",
+      "sha256": "499bf9d229b68313ad7031d393d7436a5b93643e28ce00480d54cd97e79034b6",
+      "identico": false
+    },
+    {
+      "path": "js/core/storage-roundtrip-tests.js",
+      "bytes": 5441,
+      "sourceSha256": "6c0eb010c430c00ec5ac11d99cec80f885fa7cdd8b6ab426cdadaa3abe438c0b",
+      "sha256": "4a831f9189f1ff552ea38b8582e258d3ca0f12a341baf952f4b26813d255cc9c",
+      "identico": false
+    },
+    {
+      "path": "js/core/storage-safety.js",
+      "bytes": 3971,
+      "sourceSha256": "3242c2bd8d60f3e7fb507a03869d43ba9cbf5929018efb6fc4f11f7a6bf85eb5",
+      "sha256": "a23a56131aa163aadd77f3af8734ca89ddb7e02bae9819882122e1c3f5bd1a1c",
+      "identico": false
+    },
+    {
+      "path": "js/core/storage.js",
+      "bytes": 2177,
+      "sourceSha256": "2e953fc6bdcb7ad5f60c9c7fd91d89cca87f4d8be546511d8f500749dc8fd2ae",
+      "sha256": "548fdff39d88f7292e3912b7192416ac19eed89454e5fc23baa6dba4c915b336",
+      "identico": false
+    },
+    {
+      "path": "js/core/study-journey.js",
+      "bytes": 8598,
+      "sourceSha256": "bb35e305e4c912beb9f73b8493937ad83bcdfef2a82a9d652dd1bec2cdd661d5",
+      "sha256": "bb35e305e4c912beb9f73b8493937ad83bcdfef2a82a9d652dd1bec2cdd661d5",
+      "identico": true
+    },
+    {
+      "path": "js/core/theme-toggle.js",
+      "bytes": 1916,
+      "sourceSha256": "24e4dc5741c5cd0ea60ee75430c66def1ce3790b9923424187b005e1a3ba9946",
+      "sha256": "ff5b41044e08e7b606ebc27edc73cee15e657cb7e653f7eaaf08499f1184023f",
+      "identico": false
+    },
+    {
+      "path": "js/data/administracao/adm-01-diagnostics.js",
+      "bytes": 2615,
+      "sourceSha256": "58a6117c73e181067eddabbdf26681d8ee4ae39be34411412edb987d7ed4d36d",
+      "sha256": "58a6117c73e181067eddabbdf26681d8ee4ae39be34411412edb987d7ed4d36d",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-01-lessons.js",
+      "bytes": 10064,
+      "sourceSha256": "232b2bd61f148a15173f717c152764bc1d256937f8a0d7020af293845c13578a",
+      "sha256": "232b2bd61f148a15173f717c152764bc1d256937f8a0d7020af293845c13578a",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-01-questions.js",
+      "bytes": 78719,
+      "sourceSha256": "4a0e3444371e58fc37f2008401c00d5d8654c4a84e7608a0d52d03fe19cc0a35",
+      "sha256": "4a0e3444371e58fc37f2008401c00d5d8654c4a84e7608a0d52d03fe19cc0a35",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-02-diagnostics.js",
+      "bytes": 2718,
+      "sourceSha256": "3f6327f5ee3075e08656636bc30c540f3f79ced4572e7097077f97b0c44dbe76",
+      "sha256": "3f6327f5ee3075e08656636bc30c540f3f79ced4572e7097077f97b0c44dbe76",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-02-lessons.js",
+      "bytes": 8924,
+      "sourceSha256": "6e50d7363af4f8dc9d7009eab246907cb9e956eab97f1a92dd8ba4d399429db3",
+      "sha256": "6e50d7363af4f8dc9d7009eab246907cb9e956eab97f1a92dd8ba4d399429db3",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-02-questions.js",
+      "bytes": 70288,
+      "sourceSha256": "ddcc5129f67cf825113c47a9bcaae31522628dd01fcc2509a0f1195ccd7acfa7",
+      "sha256": "ddcc5129f67cf825113c47a9bcaae31522628dd01fcc2509a0f1195ccd7acfa7",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-03-diagnostics.js",
+      "bytes": 3029,
+      "sourceSha256": "ffb1466e60b170115b81709b102b2ef41c10fbe1e436dc9b40e826c5ef440d25",
+      "sha256": "ffb1466e60b170115b81709b102b2ef41c10fbe1e436dc9b40e826c5ef440d25",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-03-lessons.js",
+      "bytes": 9045,
+      "sourceSha256": "2a26282423a408f180880dc40ec06cfb0705646b2eea20f00fea0539c500d20f",
+      "sha256": "2a26282423a408f180880dc40ec06cfb0705646b2eea20f00fea0539c500d20f",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-03-questions.js",
+      "bytes": 67679,
+      "sourceSha256": "29c7e25eeb7289b1dbe80d7b447bb8b7bc24fb38d853d5cf3a1da4ecf1a5f8a7",
+      "sha256": "29c7e25eeb7289b1dbe80d7b447bb8b7bc24fb38d853d5cf3a1da4ecf1a5f8a7",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-04-diagnostics.js",
+      "bytes": 2454,
+      "sourceSha256": "8d0e145a5e7ebe87fa6b35bf01f4f7c0cbf6834ccac197f9d83471a15244fd2e",
+      "sha256": "8d0e145a5e7ebe87fa6b35bf01f4f7c0cbf6834ccac197f9d83471a15244fd2e",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-04-lessons.js",
+      "bytes": 13914,
+      "sourceSha256": "ca23ad79ebf76d76a18100b47028738afc3cd4eda777ed4c19497b5f190524ed",
+      "sha256": "ca23ad79ebf76d76a18100b47028738afc3cd4eda777ed4c19497b5f190524ed",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-04-questions.js",
+      "bytes": 102170,
+      "sourceSha256": "8418c13e4507c84d12de76440cdbaa6451b9e61570e769bec9c8f26f649292e0",
+      "sha256": "8418c13e4507c84d12de76440cdbaa6451b9e61570e769bec9c8f26f649292e0",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-05-diagnostics.js",
+      "bytes": 2322,
+      "sourceSha256": "edf64b465585f7b4a0e7feaeaf200ac40fe12aaa0345729ffe7e8c03695e6d5c",
+      "sha256": "edf64b465585f7b4a0e7feaeaf200ac40fe12aaa0345729ffe7e8c03695e6d5c",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-05-lessons.js",
+      "bytes": 13883,
+      "sourceSha256": "3a8c59e6c5d017e8d9690818082a349fd806ea2c33593d63f83095303e858927",
+      "sha256": "3a8c59e6c5d017e8d9690818082a349fd806ea2c33593d63f83095303e858927",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-05-questions.js",
+      "bytes": 118660,
+      "sourceSha256": "b175bc7005dc10c5e1f7e8012175c0b8c49991e6ddb1f891ed3e2d61f3cd8555",
+      "sha256": "b175bc7005dc10c5e1f7e8012175c0b8c49991e6ddb1f891ed3e2d61f3cd8555",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-06-diagnostics.js",
+      "bytes": 1972,
+      "sourceSha256": "1912a555c11717b514220265601d7f558ff63d3ef1bfbaecd5cc045cb2649163",
+      "sha256": "1912a555c11717b514220265601d7f558ff63d3ef1bfbaecd5cc045cb2649163",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-06-lessons.js",
+      "bytes": 11320,
+      "sourceSha256": "89237fa3c9fa6eb1a68a7619408d2fdef18ad68e44088d7f0c311a27ab519801",
+      "sha256": "89237fa3c9fa6eb1a68a7619408d2fdef18ad68e44088d7f0c311a27ab519801",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-06-questions.js",
+      "bytes": 77941,
+      "sourceSha256": "af88cadd70188e7cc484237eee8a52bb95eb5c233a5a2b97fca1533174968bf6",
+      "sha256": "af88cadd70188e7cc484237eee8a52bb95eb5c233a5a2b97fca1533174968bf6",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-07-diagnostics.js",
+      "bytes": 3677,
+      "sourceSha256": "10b597669358f0b860df310576ee4bf9b81defafd47b9a2b8c44c33328ab386a",
+      "sha256": "10b597669358f0b860df310576ee4bf9b81defafd47b9a2b8c44c33328ab386a",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-07-lessons.js",
+      "bytes": 15576,
+      "sourceSha256": "78ac1393fe003ac2959fe7e7a7a9531a10e617474c3c29beb3a7cc0acfcacee2",
+      "sha256": "78ac1393fe003ac2959fe7e7a7a9531a10e617474c3c29beb3a7cc0acfcacee2",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-07-questions.js",
+      "bytes": 94091,
+      "sourceSha256": "7ec765542b690d44f6b10e9ccd965a6fa84d8b44cae6aa8f562ca852e09561fa",
+      "sha256": "7ec765542b690d44f6b10e9ccd965a6fa84d8b44cae6aa8f562ca852e09561fa",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-08-diagnostics.js",
+      "bytes": 2685,
+      "sourceSha256": "44750e72655a5a63581f43d8c7fb82779bd30fdc9b5bbe731f61b282b2a8e1b7",
+      "sha256": "44750e72655a5a63581f43d8c7fb82779bd30fdc9b5bbe731f61b282b2a8e1b7",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-08-lessons.js",
+      "bytes": 11841,
+      "sourceSha256": "2cc9c952a1e8395bf35ee25f453b1cd210affdbb3b61f57df3d3a8e59cdf7fc1",
+      "sha256": "2cc9c952a1e8395bf35ee25f453b1cd210affdbb3b61f57df3d3a8e59cdf7fc1",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-08-questions.js",
+      "bytes": 80130,
+      "sourceSha256": "b42b41899a1b8df02288446f1432d409355c113ccba13883ddfebfb7aed78ab0",
+      "sha256": "b42b41899a1b8df02288446f1432d409355c113ccba13883ddfebfb7aed78ab0",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-09-diagnostics.js",
+      "bytes": 2810,
+      "sourceSha256": "17c7d967cbed761cc2eeca642bd1995e33bbf0dc40ea1d8c2bcaa675ee96d7aa",
+      "sha256": "17c7d967cbed761cc2eeca642bd1995e33bbf0dc40ea1d8c2bcaa675ee96d7aa",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-09-lessons.js",
+      "bytes": 11915,
+      "sourceSha256": "6f909eac57957e049a1ef4eb83bbd3eebababc9889392b9c19040d6807006f6e",
+      "sha256": "6f909eac57957e049a1ef4eb83bbd3eebababc9889392b9c19040d6807006f6e",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-09-questions.js",
+      "bytes": 61012,
+      "sourceSha256": "b399a64ece72ad8517586eab4d51ae561fb0cbd66ed1e667de0c390c5f6911a8",
+      "sha256": "b399a64ece72ad8517586eab4d51ae561fb0cbd66ed1e667de0c390c5f6911a8",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-10-diagnostics.js",
+      "bytes": 1928,
+      "sourceSha256": "13d5d28abb6df923c25bd53b5b39d85026d7fc3b0b7c74f229d3de0acb56cb62",
+      "sha256": "13d5d28abb6df923c25bd53b5b39d85026d7fc3b0b7c74f229d3de0acb56cb62",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-10-lessons.js",
+      "bytes": 12023,
+      "sourceSha256": "838e43ec72a22ce7dbc476c0000b041b7c5cfd1b586056ac0a5ce9c02524f055",
+      "sha256": "838e43ec72a22ce7dbc476c0000b041b7c5cfd1b586056ac0a5ce9c02524f055",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-10-questions.js",
+      "bytes": 78623,
+      "sourceSha256": "fe9b1930e4ac72b68ce09348ec31df54bf278d1b91a544eb2f465fae4b1e97d4",
+      "sha256": "fe9b1930e4ac72b68ce09348ec31df54bf278d1b91a544eb2f465fae4b1e97d4",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-11-diagnostics.js",
+      "bytes": 1602,
+      "sourceSha256": "790015f32be34146e9ef907aa70feacf42f4301bc262a83b09f41f53286b05ac",
+      "sha256": "790015f32be34146e9ef907aa70feacf42f4301bc262a83b09f41f53286b05ac",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-11-lessons.js",
+      "bytes": 9449,
+      "sourceSha256": "65381a6336441f811964fdfd08aa8cd601030c09bd2aad377dfb0a1efcbd5deb",
+      "sha256": "65381a6336441f811964fdfd08aa8cd601030c09bd2aad377dfb0a1efcbd5deb",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-11-questions.js",
+      "bytes": 64463,
+      "sourceSha256": "33493f42e6488002671c5982e402d8547c09225edaf4c9361e11681d98968d48",
+      "sha256": "33493f42e6488002671c5982e402d8547c09225edaf4c9361e11681d98968d48",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-12-diagnostics.js",
+      "bytes": 1586,
+      "sourceSha256": "a9002832673d602e5fb27b789865b08d0dc401e849689b12810310aacbd372bf",
+      "sha256": "a9002832673d602e5fb27b789865b08d0dc401e849689b12810310aacbd372bf",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-12-lessons.js",
+      "bytes": 9607,
+      "sourceSha256": "f62dc4421a99e66ff90fcab0dc4c5371e5c493c3a4b428726712da180e8dfda8",
+      "sha256": "f62dc4421a99e66ff90fcab0dc4c5371e5c493c3a4b428726712da180e8dfda8",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/adm-12-questions.js",
+      "bytes": 57712,
+      "sourceSha256": "a98e025cd873486fd5258b09325f12f03ddf06557693427c2fe3a37c26a67f06",
+      "sha256": "a98e025cd873486fd5258b09325f12f03ddf06557693427c2fe3a37c26a67f06",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/ap-13-diagnostics.js",
+      "bytes": 2160,
+      "sourceSha256": "0c4d256ec6c2d5a6335dce950ec61945d056581dbfb770a180727840af8dc3e6",
+      "sha256": "0c4d256ec6c2d5a6335dce950ec61945d056581dbfb770a180727840af8dc3e6",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/ap-13-lessons.js",
+      "bytes": 9337,
+      "sourceSha256": "ffb1a6a1659f335524572722fea2450cbffd1c0711db9164f42441ad9f2ba7ea",
+      "sha256": "ffb1a6a1659f335524572722fea2450cbffd1c0711db9164f42441ad9f2ba7ea",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/ap-13-questions.js",
+      "bytes": 42243,
+      "sourceSha256": "c155fbaaf670897d41bffdf77317782e7399dc8e260531d518451a5ad29d59dd",
+      "sha256": "c155fbaaf670897d41bffdf77317782e7399dc8e260531d518451a5ad29d59dd",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/ap-14-diagnostics.js",
+      "bytes": 2458,
+      "sourceSha256": "b6f4f9325481290a70d83ffae29d8184114f2c7bc40ff76f6d53ebc88027f354",
+      "sha256": "b6f4f9325481290a70d83ffae29d8184114f2c7bc40ff76f6d53ebc88027f354",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/ap-14-lessons.js",
+      "bytes": 11078,
+      "sourceSha256": "6785f71caae0f117e1dd55219ccb93c6e1f3c47df239875a15d8e799e8f0b74f",
+      "sha256": "6785f71caae0f117e1dd55219ccb93c6e1f3c47df239875a15d8e799e8f0b74f",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/ap-14-questions.js",
+      "bytes": 45627,
+      "sourceSha256": "437ed11b13915e3d3886d0003af261319075c32d0cdc29d43aa2af0328b27198",
+      "sha256": "437ed11b13915e3d3886d0003af261319075c32d0cdc29d43aa2af0328b27198",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-15-diagnostics.js",
+      "bytes": 2993,
+      "sourceSha256": "d7e9452b39730abe6f64bfe8e2a9562b138d9a3f70a3a4740955f3d7f27c2c8f",
+      "sha256": "d7e9452b39730abe6f64bfe8e2a9562b138d9a3f70a3a4740955f3d7f27c2c8f",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-15-lessons.js",
+      "bytes": 13488,
+      "sourceSha256": "a3fa0c78a845d9211094602722f9b519af9f90cecf814a51943c57831ed80240",
+      "sha256": "a3fa0c78a845d9211094602722f9b519af9f90cecf814a51943c57831ed80240",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-15-questions.js",
+      "bytes": 74234,
+      "sourceSha256": "e87f135cb7ec2c41cfbc4601a43eff4f3c07994126a8540465662cea6d96d117",
+      "sha256": "e87f135cb7ec2c41cfbc4601a43eff4f3c07994126a8540465662cea6d96d117",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-16-diagnostics.js",
+      "bytes": 3134,
+      "sourceSha256": "d590e84d8aa6a79078617deedbe235d6a2ea8869164e1789ce89590350e0e464",
+      "sha256": "d590e84d8aa6a79078617deedbe235d6a2ea8869164e1789ce89590350e0e464",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-16-lessons.js",
+      "bytes": 14903,
+      "sourceSha256": "e17e0fcd63d8215ee41a449a160133b9baa97baabf5b1f269d0265cae11198f1",
+      "sha256": "e17e0fcd63d8215ee41a449a160133b9baa97baabf5b1f269d0265cae11198f1",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-16-questions.js",
+      "bytes": 84501,
+      "sourceSha256": "f971826e2070724d4412b1f16a26d589ac0f339c25a764a797bb870a1b42f894",
+      "sha256": "f971826e2070724d4412b1f16a26d589ac0f339c25a764a797bb870a1b42f894",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-17-diagnostics.js",
+      "bytes": 3208,
+      "sourceSha256": "0685b105bf2534c218e630cf4734ca66f7223bc9fa2ed37f4cb6bf3bc6c0b064",
+      "sha256": "0685b105bf2534c218e630cf4734ca66f7223bc9fa2ed37f4cb6bf3bc6c0b064",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-17-lessons.js",
+      "bytes": 15358,
+      "sourceSha256": "b489d08344451e0385bcf6d5874bbae2d757c9fe4c7141af84b10794199f0a3e",
+      "sha256": "b489d08344451e0385bcf6d5874bbae2d757c9fe4c7141af84b10794199f0a3e",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-17-questions.js",
+      "bytes": 119692,
+      "sourceSha256": "020cb4537cf24b1ed1565c5b7b3a978de5dc3ded05b79906c1c31560c5c85a8c",
+      "sha256": "020cb4537cf24b1ed1565c5b7b3a978de5dc3ded05b79906c1c31560c5c85a8c",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-18-diagnostics.js",
+      "bytes": 2508,
+      "sourceSha256": "be559e7cd3e31eddbd701d2643fdb159d715c5ba07eb4e8e38c09b51bb40a724",
+      "sha256": "be559e7cd3e31eddbd701d2643fdb159d715c5ba07eb4e8e38c09b51bb40a724",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-18-lessons.js",
+      "bytes": 12122,
+      "sourceSha256": "5cd63d7f12926ea065010b213bab687ae780585e04319baad8d069a16b4e36c9",
+      "sha256": "5cd63d7f12926ea065010b213bab687ae780585e04319baad8d069a16b4e36c9",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-18-questions.js",
+      "bytes": 65743,
+      "sourceSha256": "2e241a957118ee5c325de8234368d4e77ad23fb40f5812689d472610ce50c94d",
+      "sha256": "2e241a957118ee5c325de8234368d4e77ad23fb40f5812689d472610ce50c94d",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-19-diagnostics.js",
+      "bytes": 3808,
+      "sourceSha256": "ba9bd66493608e8b5fbfefd03880d73abe5c704d688c4f00b8d26c86cfe7a105",
+      "sha256": "ba9bd66493608e8b5fbfefd03880d73abe5c704d688c4f00b8d26c86cfe7a105",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-19-lessons.js",
+      "bytes": 15645,
+      "sourceSha256": "333ac23e08175e620ed761dfe43c326fbdd079d007373c6ad26d382a6d74ae27",
+      "sha256": "333ac23e08175e620ed761dfe43c326fbdd079d007373c6ad26d382a6d74ae27",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-19-questions.js",
+      "bytes": 81596,
+      "sourceSha256": "ae343d0d57e6a0ade4b9810fbd53aca52b5f8beb4e9f8113a98bb6f680a0a732",
+      "sha256": "ae343d0d57e6a0ade4b9810fbd53aca52b5f8beb4e9f8113a98bb6f680a0a732",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-20-diagnostics.js",
+      "bytes": 2940,
+      "sourceSha256": "9f18bd4895a0f450aeb627f6880047daa83c39b12eca07e326faf8b8243e1cd4",
+      "sha256": "9f18bd4895a0f450aeb627f6880047daa83c39b12eca07e326faf8b8243e1cd4",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-20-lessons.js",
+      "bytes": 12893,
+      "sourceSha256": "99cdd81259925418a5256eba09b754f42b43698e1ad49f4ae7c56300e9b418be",
+      "sha256": "99cdd81259925418a5256eba09b754f42b43698e1ad49f4ae7c56300e9b418be",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-20-questions.js",
+      "bytes": 74012,
+      "sourceSha256": "d2a54b17334746c939dc2f094fc64c77cf7f42059d7d4e4977825de565c473f8",
+      "sha256": "d2a54b17334746c939dc2f094fc64c77cf7f42059d7d4e4977825de565c473f8",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-21-diagnostics.js",
+      "bytes": 3289,
+      "sourceSha256": "0b9c223a7331d39c1a94a10fc2e33d19a91cdfea84e5fa9a11fe8ebbb0aa18d9",
+      "sha256": "0b9c223a7331d39c1a94a10fc2e33d19a91cdfea84e5fa9a11fe8ebbb0aa18d9",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-21-lessons.js",
+      "bytes": 14940,
+      "sourceSha256": "0da67a94b4ef715e09fca8e44e5302561b3786870b83124a32818aafaa7551e3",
+      "sha256": "0da67a94b4ef715e09fca8e44e5302561b3786870b83124a32818aafaa7551e3",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-21-questions.js",
+      "bytes": 121347,
+      "sourceSha256": "c936857f55b124bcf25161de338ddb67d42e4a0eb57622b3c5cdff6848c09305",
+      "sha256": "c936857f55b124bcf25161de338ddb67d42e4a0eb57622b3c5cdff6848c09305",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-22-diagnostics.js",
+      "bytes": 2675,
+      "sourceSha256": "bd332ff29040dd2449ad2c6b61042ed446eff3d7c079060310f1e49114a9c541",
+      "sha256": "bd332ff29040dd2449ad2c6b61042ed446eff3d7c079060310f1e49114a9c541",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-22-lessons.js",
+      "bytes": 11186,
+      "sourceSha256": "eaefc43c9623d862a47d7112960d80ce188a464763018394550e1ac5276c0195",
+      "sha256": "eaefc43c9623d862a47d7112960d80ce188a464763018394550e1ac5276c0195",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-22-questions.js",
+      "bytes": 50721,
+      "sourceSha256": "4ee768226e23367981bb308f8dbe93a867611fe5698cbcb9446d3848f4755d2a",
+      "sha256": "4ee768226e23367981bb308f8dbe93a867611fe5698cbcb9446d3848f4755d2a",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-23-diagnostics.js",
+      "bytes": 2622,
+      "sourceSha256": "4a432aea54b6c011c6dfdfaf3807f8e30a3fb5cfd7f3ee168b2b63146045dbb6",
+      "sha256": "4a432aea54b6c011c6dfdfaf3807f8e30a3fb5cfd7f3ee168b2b63146045dbb6",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-23-lessons.js",
+      "bytes": 11154,
+      "sourceSha256": "183242c5808e2584ee738c59f5e28f1e64865b0a3cc0a3d98bf1426d50af50ba",
+      "sha256": "183242c5808e2584ee738c59f5e28f1e64865b0a3cc0a3d98bf1426d50af50ba",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-23-questions.js",
+      "bytes": 52610,
+      "sourceSha256": "186ad26b43a143931fd24a659f6982e4c26557547f575a61154f9624eaf36f4c",
+      "sha256": "186ad26b43a143931fd24a659f6982e4c26557547f575a61154f9624eaf36f4c",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-24-diagnostics.js",
+      "bytes": 2629,
+      "sourceSha256": "b89e90ce8c94aede4d5833e29a84da5e2f2e284ea7cb44f16d6b7fc1235843aa",
+      "sha256": "b89e90ce8c94aede4d5833e29a84da5e2f2e284ea7cb44f16d6b7fc1235843aa",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-24-lessons.js",
+      "bytes": 11076,
+      "sourceSha256": "6c7c00922f31f0fc1d4e2064cbceb222d4e2ce4a93e960d96a8a5921d3c35646",
+      "sha256": "6c7c00922f31f0fc1d4e2064cbceb222d4e2ce4a93e960d96a8a5921d3c35646",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-24-questions.js",
+      "bytes": 66471,
+      "sourceSha256": "b10d05544ef3c781cd3a6ea851d0db5cfe569396af4c9bdfb29b3d14c0c35306",
+      "sha256": "b10d05544ef3c781cd3a6ea851d0db5cfe569396af4c9bdfb29b3d14c0c35306",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-25-diagnostics.js",
+      "bytes": 2793,
+      "sourceSha256": "43ac99de0b7e55ae785144d906b92a7fc8825cd51d68715e397ec2f5ec5e6807",
+      "sha256": "43ac99de0b7e55ae785144d906b92a7fc8825cd51d68715e397ec2f5ec5e6807",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-25-lessons.js",
+      "bytes": 12853,
+      "sourceSha256": "9cc23d367dc900f6f0e3ab600b307f94e2d7ac9229647987899c56294a5abe70",
+      "sha256": "9cc23d367dc900f6f0e3ab600b307f94e2d7ac9229647987899c56294a5abe70",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-25-questions.js",
+      "bytes": 73177,
+      "sourceSha256": "6481488876074ad443b17d7e7b464077720fcd8ed3257b7274f9a5b810fa4260",
+      "sha256": "6481488876074ad443b17d7e7b464077720fcd8ed3257b7274f9a5b810fa4260",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-26-diagnostics.js",
+      "bytes": 1898,
+      "sourceSha256": "177e582376c2afea6bd79574efdc7f4c325461b7a1b249a47c96a3823c22a412",
+      "sha256": "177e582376c2afea6bd79574efdc7f4c325461b7a1b249a47c96a3823c22a412",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-26-lessons.js",
+      "bytes": 8435,
+      "sourceSha256": "3ee052fe28a19e5f1c4d9cab6342cde23697368fb205b958f696d0f0bb0cdfce",
+      "sha256": "3ee052fe28a19e5f1c4d9cab6342cde23697368fb205b958f696d0f0bb0cdfce",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-26-questions.js",
+      "bytes": 36075,
+      "sourceSha256": "1cbc3cba1182ac005fda3d79b8e09d82fe1d61ab192c6a127a1f0d242f4d71b9",
+      "sha256": "1cbc3cba1182ac005fda3d79b8e09d82fe1d61ab192c6a127a1f0d242f4d71b9",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-27-diagnostics.js",
+      "bytes": 2431,
+      "sourceSha256": "a4916751e3b9d122b7da1e9299577094c3f8800c49cc113a02c481b8b496225f",
+      "sha256": "a4916751e3b9d122b7da1e9299577094c3f8800c49cc113a02c481b8b496225f",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-27-lessons.js",
+      "bytes": 10771,
+      "sourceSha256": "39a1f4f887a9a2b51d6ce5f7e085251f06e1c7e87d0ea9214352741627c6c648",
+      "sha256": "39a1f4f887a9a2b51d6ce5f7e085251f06e1c7e87d0ea9214352741627c6c648",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/da-27-questions.js",
+      "bytes": 45575,
+      "sourceSha256": "1f14d85a030605de44f66a3ad4596493cfc03c24be5896bb7a360c111e5edd55",
+      "sha256": "1f14d85a030605de44f66a3ad4596493cfc03c24be5896bb7a360c111e5edd55",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/questoes-reais-lote01.js",
+      "bytes": 221453,
+      "sourceSha256": "cb3c649e757115ad900f6696e84adaab7fd6d130fad6216073e2fa7386e4707d",
+      "sha256": "cb3c649e757115ad900f6696e84adaab7fd6d130fad6216073e2fa7386e4707d",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/questoes-reais-lote02.js",
+      "bytes": 153228,
+      "sourceSha256": "20ec09a6df8d94287de7611886758061153cfc825b111381d27403369b5e18bd",
+      "sha256": "20ec09a6df8d94287de7611886758061153cfc825b111381d27403369b5e18bd",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/questoes-reais-lote03.js",
+      "bytes": 169379,
+      "sourceSha256": "5976d8f483d4844b3c05bf27e60eae9cfe876df0b73f74b6f85a0e2cc3075daf",
+      "sha256": "5976d8f483d4844b3c05bf27e60eae9cfe876df0b73f74b6f85a0e2cc3075daf",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/questoes-reais-lote04.js",
+      "bytes": 101317,
+      "sourceSha256": "edd7290de0b9f46ec83cacea0a666537ead5e8827c2850d029096696fc0a31cd",
+      "sha256": "edd7290de0b9f46ec83cacea0a666537ead5e8827c2850d029096696fc0a31cd",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/questoes-reais-lote05.js",
+      "bytes": 124186,
+      "sourceSha256": "a00ded09471eee44d314860eb2bb11a7d7687c3b322d716e1ea8e904d974165a",
+      "sha256": "a00ded09471eee44d314860eb2bb11a7d7687c3b322d716e1ea8e904d974165a",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/questoes-reais-lote06.js",
+      "bytes": 194650,
+      "sourceSha256": "2fdc4888d7d4ced766551d23aad603b3edfeec6ad793a201aa3c0383f98e8b7f",
+      "sha256": "2fdc4888d7d4ced766551d23aad603b3edfeec6ad793a201aa3c0383f98e8b7f",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/questoes-reais-lote07.js",
+      "bytes": 98016,
+      "sourceSha256": "7ccbf3acf27ef69c05bf39fafc823fb13e28b4545d387be42279c8f49decdd71",
+      "sha256": "7ccbf3acf27ef69c05bf39fafc823fb13e28b4545d387be42279c8f49decdd71",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/questoes-reais-lote08.js",
+      "bytes": 145486,
+      "sourceSha256": "9361895e74f1006df29f7b8b2047865af92c3659614284deaf008bf2d4dc19b8",
+      "sha256": "9361895e74f1006df29f7b8b2047865af92c3659614284deaf008bf2d4dc19b8",
+      "identico": true
+    },
+    {
+      "path": "js/data/administracao/questoes-reais-lote09.js",
+      "bytes": 270392,
+      "sourceSha256": "cfec8dea6482bbc13329c778f459c88d93ecee64c613aa6330895e4f9e175a7c",
+      "sha256": "cfec8dea6482bbc13329c778f459c88d93ecee64c613aa6330895e4f9e175a7c",
+      "identico": true
+    },
+    {
+      "path": "js/data/demo/demo-01-diagnostics.js",
+      "bytes": 970,
+      "sourceSha256": "7f53fe3669f83868b98d876382cbb1f9e94b0e30d7ebe340533a161c473c5e83",
+      "sha256": "7f53fe3669f83868b98d876382cbb1f9e94b0e30d7ebe340533a161c473c5e83",
+      "identico": true
+    },
+    {
+      "path": "js/data/demo/demo-01-lessons.js",
+      "bytes": 3179,
+      "sourceSha256": "29c03898db9f8e7a0da024c9d53b3bfbac4c1fcfed97878c7b55befcc3a2dfd0",
+      "sha256": "29c03898db9f8e7a0da024c9d53b3bfbac4c1fcfed97878c7b55befcc3a2dfd0",
+      "identico": true
+    },
+    {
+      "path": "js/data/demo/demo-01-questions.js",
+      "bytes": 22667,
+      "sourceSha256": "7adcd6619f69582c05bc98fcacf9199c390caa0a3b03e93eef0172a9eade16c7",
+      "sha256": "7adcd6619f69582c05bc98fcacf9199c390caa0a3b03e93eef0172a9eade16c7",
+      "identico": true
+    },
+    {
+      "path": "js/data/diagnostics.js",
+      "bytes": 3158,
+      "sourceSha256": "fb814408ae43a7066734f079b9517f5c0caa19201342e2bbe9a180def6554df7",
+      "sha256": "fb814408ae43a7066734f079b9517f5c0caa19201342e2bbe9a180def6554df7",
+      "identico": true
+    },
+    {
+      "path": "js/data/lessons.js",
+      "bytes": 2396,
+      "sourceSha256": "c4237237f0e32ccf80905b2a1dbd613c79c5b9835bca03cf2b28db095ef0fd35",
+      "sha256": "c4237237f0e32ccf80905b2a1dbd613c79c5b9835bca03cf2b28db095ef0fd35",
+      "identico": true
+    },
+    {
+      "path": "js/data/modules.js",
+      "bytes": 31552,
+      "sourceSha256": "e945d2186cd072188228ee5a4d75abd2233794709ab12ca13bb527987dbd1e1f",
+      "sha256": "e945d2186cd072188228ee5a4d75abd2233794709ab12ca13bb527987dbd1e1f",
+      "identico": true
+    },
+    {
+      "path": "js/data/questions.js",
+      "bytes": 3531,
+      "sourceSha256": "d5d9457f273509c7cfc3487c032b1fb8a9d35007e0cb98316745d2176018c9d2",
+      "sha256": "d5d9457f273509c7cfc3487c032b1fb8a9d35007e0cb98316745d2176018c9d2",
+      "identico": true
+    },
+    {
+      "path": "js/data/textos-base.js",
+      "bytes": 175,
+      "sourceSha256": "1db39d9259f797c3071803891dae3dffa18fc5fb447a064a3bc3eca7d7278e45",
+      "sha256": "1db39d9259f797c3071803891dae3dffa18fc5fb447a064a3bc3eca7d7278e45",
+      "identico": true
+    },
+    {
+      "path": "js/features/about.js",
+      "bytes": 2437,
+      "sourceSha256": "1cb74385e964e95105433bbfaf8de9bf88f5c7f24be994caa530fc470df6d4c4",
+      "sha256": "d23e775bdb8e8eec754f96cd3f3adf2ffb823893cc7a297836ab3a4cda6792f4",
+      "identico": false
+    },
+    {
+      "path": "js/features/banco-questoes.js",
+      "bytes": 23342,
+      "sourceSha256": "28f347dadfce9b7c7f0da56f73dea699707d76c18dd06fb1d39bdd66b9387463",
+      "sha256": "de86321562569ffba45868b0df4bfb6aa1aa3277c85403243c6939a432528fed",
+      "identico": false
+    },
+    {
+      "path": "js/features/dashboard.js",
+      "bytes": 10663,
+      "sourceSha256": "460620a5b53e4dc3850587e9a041123ae90d722eef4fe8ab9740ec5effec1f9e",
+      "sha256": "2dd6633dfc4c3d37b9a96d2e1fff5c3013e07ae5222d12fe1c7eb0c91f27ae76",
+      "identico": false
+    },
+    {
+      "path": "js/features/diagnostic.js",
+      "bytes": 5563,
+      "sourceSha256": "690588ef601933b7525a01a7f6936efb4e1655c7d0de086d0ac2a99ba1fb373a",
+      "sha256": "690588ef601933b7525a01a7f6936efb4e1655c7d0de086d0ac2a99ba1fb373a",
+      "identico": true
+    },
+    {
+      "path": "js/features/estatisticas.js",
+      "bytes": 16142,
+      "sourceSha256": "6acc09cd5e0ffc7742eaeda683b513aed1219a3aabe8c53466715107963e6368",
+      "sha256": "6acc09cd5e0ffc7742eaeda683b513aed1219a3aabe8c53466715107963e6368",
+      "identico": true
+    },
+    {
+      "path": "js/features/exercises.js",
+      "bytes": 10503,
+      "sourceSha256": "27f0f461b5c12b728deff34086dee20e8b11fddb8d8c5cea55fae9a7791e33d5",
+      "sha256": "27f0f461b5c12b728deff34086dee20e8b11fddb8d8c5cea55fae9a7791e33d5",
+      "identico": true
+    },
+    {
+      "path": "js/features/flashcards.js",
+      "bytes": 7563,
+      "sourceSha256": "59c29431994ded89a9459e6ea97fe3601cf42cf05e57168b8a5e9c2aef5bc41d",
+      "sha256": "59c29431994ded89a9459e6ea97fe3601cf42cf05e57168b8a5e9c2aef5bc41d",
+      "identico": true
+    },
+    {
+      "path": "js/features/jornada.js",
+      "bytes": 11497,
+      "sourceSha256": "50dd21d1a57c731243328f6033bd309dd8dddc3f44499f7224928eee5d95959b",
+      "sha256": "50dd21d1a57c731243328f6033bd309dd8dddc3f44499f7224928eee5d95959b",
+      "identico": true
+    },
+    {
+      "path": "js/features/lessons.js",
+      "bytes": 4267,
+      "sourceSha256": "1303bea0718fcc120a921074d76dacbd1c3488869f7f3cd9eebe0f227a5fdfe5",
+      "sha256": "1303bea0718fcc120a921074d76dacbd1c3488869f7f3cd9eebe0f227a5fdfe5",
+      "identico": true
+    },
+    {
+      "path": "js/features/maintenance.js",
+      "bytes": 5771,
+      "sourceSha256": "b9b23d0687dfb1591738e07dc6c185c913308be4658bc7348cd462e2b62a9548",
+      "sha256": "2f7d15a3c6b9484ac1f73a27f867f3440b8c206a97d2d0493694c485ed31c813",
+      "identico": false
+    },
+    {
+      "path": "js/features/module-achievement.js",
+      "bytes": 3701,
+      "sourceSha256": "352c49f24ccbdaca81a785775315567a1ff86bf43cfc215458e724ca9fcae955",
+      "sha256": "352c49f24ccbdaca81a785775315567a1ff86bf43cfc215458e724ca9fcae955",
+      "identico": true
+    },
+    {
+      "path": "js/features/module-card-presentation.js",
+      "bytes": 1529,
+      "sourceSha256": "716628b2353674d3569cb50622830b645915d1397cbdb19c30dba4c68e40053f",
+      "sha256": "716628b2353674d3569cb50622830b645915d1397cbdb19c30dba4c68e40053f",
+      "identico": true
+    },
+    {
+      "path": "js/features/module-detail.js",
+      "bytes": 10013,
+      "sourceSha256": "8cf2240b9148643cbe4aa442d8ba9072f736153abf65dff06249735923750484",
+      "sha256": "8cf2240b9148643cbe4aa442d8ba9072f736153abf65dff06249735923750484",
+      "identico": true
+    },
+    {
+      "path": "js/features/modules.js",
+      "bytes": 3678,
+      "sourceSha256": "e7a05016480370c4a60278565fd8bbed4499a544cf4800db0904175264440e71",
+      "sha256": "14238ed5faa801371b50363286b78e7e115d7ecd4526754fa327ccec6c2a3128",
+      "identico": false
+    },
+    {
+      "path": "js/features/phase22-audit.js",
+      "bytes": 13505,
+      "sourceSha256": "08e99fe0344bc9bbbe9a3d53395aa3486915c178a0d1421798ad29bc37f1d220",
+      "sha256": "2256ce5b698a4d960d8a0a7da45b1593e6566fac917d620e3329f890fbc9caa9",
+      "identico": false
+    },
+    {
+      "path": "js/features/review-errors.js",
+      "bytes": 20820,
+      "sourceSha256": "eb24fe76ae6e54913f5d0ec7aa464eaee11e36cd0ce5799e2ff4b6c2a2486c51",
+      "sha256": "eb24fe76ae6e54913f5d0ec7aa464eaee11e36cd0ce5799e2ff4b6c2a2486c51",
+      "identico": true
+    },
+    {
+      "path": "js/features/settings.js",
+      "bytes": 7535,
+      "sourceSha256": "38079589cf016e1871b03c75de5a8c7516a15be7a4a09662c8ba44d55e3bdb1e",
+      "sha256": "3d43e1abaa17f72f676e683f9df0e6bd3445039bdbcbbcac2ae5a4aee35eb5e4",
+      "identico": false
+    },
+    {
+      "path": "js/features/simulados.js",
+      "bytes": 8496,
+      "sourceSha256": "eb36aa93a17fbda1f5103ee3213e4f8f9cb7a0bf15c44a3967e1766e5b44e063",
+      "sha256": "eb36aa93a17fbda1f5103ee3213e4f8f9cb7a0bf15c44a3967e1766e5b44e063",
+      "identico": true
+    },
+    {
+      "path": "js/start.js",
+      "bytes": 78,
+      "sourceSha256": "6cb82481cd0943590cfe4dfd4ad4dd5465a2a9d750e5af971e525d4a3a641839",
+      "sha256": "0f86d48f6631d36bbe6ad713f9e60992be4571c2445fbfb831befc61cd972474",
+      "identico": false
+    },
+    {
+      "path": "style.css",
+      "bytes": 51437,
+      "sourceSha256": "6def7f39f09567ee0953a97c6474904e3ad372e4d730b21d59a93319689e10a7",
+      "sha256": "6def7f39f09567ee0953a97c6474904e3ad372e4d730b21d59a93319689e10a7",
+      "identico": true
+    }
+  ]
+}
