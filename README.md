@@ -1,7 +1,9 @@
 # ESTUDO-INTEGRADO
 
-Plataforma modular de estudos para concursos. Estado atual: Fase 2B, base ADM-DIR, com 27 módulos e 1.260 questões (503 reais e 757 autorais). As outras disciplinas serão integradas progressivamente.
+Plataforma modular de estudos para concursos. Estado atual: Fase 2C, navegação contextual com base ADM-DIR, com 27 módulos e 1.260 questões (503 reais e 757 autorais). As outras disciplinas aparecem como em preparação e serão integradas na Fase 2D.
 
+- [Relatório da Fase 2C](docs/RELATORIO-FASE-2C.md)
+- [Validação e ZIP da Fase 2C](https://github.com/profeniclas-lab/ESTUDO-INTEGRADO/actions/workflows/validar-fase-2c.yml)
 - [Relatório da Fase 2B](docs/RELATORIO-FASE-2B.md)
 - [Manifesto de integridade](docs/manifesto-fase-2b.json)
 - [Resultados dos testes da base](docs/TESTES-FASE-2B.json)

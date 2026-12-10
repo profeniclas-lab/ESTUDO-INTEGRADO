@@ -1,4 +1,7 @@
 import { loadState, saveState } from "./core/storage.js";
+import { readContext, saveContext, contextAllowsStudy } from "./core/study-context.js";
+import { getContext, ALL_CONTEXT } from "./config/disciplines.js";
+import { mountContextControl, updateContextControl, renderPendingContext, renderDisciplineOverview, prependContextNotice } from "./features/study-context-ui.js";
 import { isSaveBlocked, reportSaveFailure } from "./core/save-failure-ui.js";
 import { inspectStoredProgress, showStorageSafetyWarning } from "./core/storage-safety.js";
 import { initBackupControls } from "./core/backup-controls.js";
@@ -30,6 +33,9 @@ const state = loadState();
 if (storageSafety.ok) refreshUnifiedReviewQueue(state);
 else showStorageSafetyWarning(storageSafety);
 const mainElement = document.getElementById("main");
+const contextRoot = document.getElementById("study-context-control");
+let studyContext = readContext();
+mountContextControl(contextRoot,studyContext);
 const catalogErrors = validateCatalog();
 if (catalogErrors.length) console.error("[ESTUDO-INTEGRADO] Catálogo inválido:", catalogErrors);
 let activeView = 'module';
@@ -56,6 +62,12 @@ function renderCurrentPage() {
   state.navigation.currentRoute = normalizeRoute(state.navigation.currentRoute);
   document.title = `ESTUDO-INTEGRADO — ${getRouteTitle(state.navigation.currentRoute)}`;
   setActiveNavigation(state.navigation.currentRoute);
+  updateContextControl(contextRoot,studyContext);
+  const subtitle=document.getElementById("brandSubtitle");
+  if(subtitle)subtitle.textContent=getContext(studyContext).label;
+  if(!contextAllowsStudy(studyContext,state.navigation.currentRoute)){
+    renderPendingContext(mainElement,studyContext,getRouteTitle(state.navigation.currentRoute));return;
+  }
   if (catalogErrors.length) {
     mainElement.textContent = "Erro de validação no catálogo. Consulte o console do navegador.";
     return;
@@ -80,12 +92,14 @@ function renderCurrentPage() {
         else if (activeView === 'lesson') renderLesson(mainElement, state.navigation.selectedModuleId, lessonSubtopicId, state, {showAnswer:lessonAnswerShown});
         else if (activeView === 'diagnostic') renderDiagnostic(mainElement, state.navigation.selectedModuleId, state, { editSubtopicId, flipped: cardFlipped });
         else renderModuleDetail(mainElement, state.navigation.selectedModuleId, state);
-      } else renderModules(mainElement,state);
+      } else if(studyContext===ALL_CONTEXT) {renderDisciplineOverview(mainElement);return;}
+      else renderModules(mainElement,state);
       break;
     default:
       mainElement.innerHTML = `<section><h1 class="page-title">${getRouteTitle(state.navigation.currentRoute)}</h1><p class="page-subtitle">Esta área será implementada nas próximas etapas.</p><div class="notice">A funcionalidade ainda não foi ativada na nova arquitetura.</div></section>`;
   }
   refreshAchievementCopy(mainElement, state.navigation.currentRoute);
+  prependContextNotice(mainElement,studyContext,state.navigation.currentRoute);
 }
 function commitAndRender(journeyActivity = null) {
   if (isSaveBlocked()) return;
@@ -102,6 +116,17 @@ function commitAndRender(journeyActivity = null) {
   renderCurrentPage();
 }
 function resetCardView() { editSubtopicId = null; cardFlipped = false; }
+function changeStudyContext(id){
+  if(id===studyContext)return;
+  studyContext=saveContext(id);
+  // Não encerrar sessões, remover respostas ou gravar progresso ao trocar o contexto.
+  activeView="module";lessonSubtopicId=null;lessonAnswerShown=false;resetCardView();reviewQuestionId=null;
+  state.navigation.selectedModuleId=null;state.navigation.selectedSubtopicId=null;
+  renderCurrentPage();
+}
+document.addEventListener("change",event=>{
+  if(event.target.id==="study-discipline")changeStudyContext(event.target.value);
+});
 function navigateTo(route) {
   state.navigation.currentRoute = normalizeRoute(route);
   activeView = 'module'; lessonSubtopicId=null;lessonAnswerShown=false; resetCardView();reviewQuestionId=null;
@@ -110,21 +135,24 @@ function navigateTo(route) {
 }
 
 document.addEventListener('change', event => {
-  if(state.navigation.currentRoute!=='jornada')return;
+  if(!contextAllowsStudy(studyContext,state.navigation.currentRoute)||state.navigation.currentRoute!=='jornada')return;
   const goal = event.target.closest('[data-journey-goal]');
   if (goal && setJourneyGoal(state, goal.value)) commitAndRender();
 });
 document.addEventListener('change', event => {
-  if(state.navigation.currentRoute!=='banco-questoes')return;
+  if(!contextAllowsStudy(studyContext,state.navigation.currentRoute)||state.navigation.currentRoute!=='banco-questoes')return;
   const select=event.target.closest('[data-bank-filter]');
   if(select&&updateBankFilter(state,select.dataset.bankFilter,select.value))commitAndRender();
 });
 document.addEventListener('change', event => {
-  if(state.navigation.currentRoute!=='flashcards')return;
+  if(!contextAllowsStudy(studyContext,state.navigation.currentRoute)||state.navigation.currentRoute!=='flashcards')return;
   const control=event.target.closest('[data-flash-filter]');
   if(control&&changeFlashFilter(state,control.dataset.flashFilter,control.value))commitAndRender();
 });
 document.addEventListener('click', event => {
+  const contextButton=event.target.closest('[data-study-context]');
+  if(contextButton){changeStudyContext(contextButton.dataset.studyContext);return;}
+  if(!contextAllowsStudy(studyContext,state.navigation.currentRoute))return;
   if(state.navigation.currentRoute==='estatisticas'){
     const btn=event.target.closest('[data-stats-module]');
     if(btn){state.navigation.selectedModuleId=btn.dataset.statsModule;state.navigation.currentRoute='modulos';activeView='module';commitAndRender();return;}

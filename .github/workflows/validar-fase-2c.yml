@@ -1,0 +1,42 @@
+name: Validar Fase 2C
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'js/app.js'
+      - 'js/config/disciplines.js'
+      - 'js/core/study-context.js'
+      - 'js/features/study-context-ui.js'
+      - 'css/study-context.css'
+      - 'tests/fase-2c*.mjs'
+      - '.github/workflows/validar-fase-2c.yml'
+permissions:
+  contents: read
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Testes de integridade e contexto
+        run: node tests/fase-2c.test.mjs
+      - name: Preparar navegador de testes no servidor
+        run: |
+          npm install --no-save --no-package-lock playwright@1.56.1
+          npx playwright install chromium --with-deps
+      - name: Teste de navegador desktop e mobile
+        run: node tests/fase-2c-browser.mjs
+      - name: Gerar pacote completo
+        run: |
+          mkdir entrega-fase-2c
+          git archive --format=zip --output=entrega-fase-2c/ESTUDO-INTEGRADO-FASE-2C.zip HEAD
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ESTUDO-INTEGRADO-FASE-2C
+          path: entrega-fase-2c/
+          if-no-files-found: error

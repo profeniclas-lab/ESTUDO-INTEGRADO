@@ -1,0 +1,12 @@
+/* Fase 2C: somente controles novos. Estilos originais intactos. */
+.study-context-control{display:grid;gap:6px;margin:0 0 12px;padding:10px;border:1px solid var(--border);border-radius:10px;background:var(--surface-alt);color:var(--text)}
+.study-context-control label{font-size:.82rem;font-weight:700}
+.study-context-control select{box-sizing:border-box;width:100%;min-width:0;padding:8px 6px;border:1px solid var(--border);border-radius:6px;background:var(--surface);color:var(--text);font:inherit;font-size:.8rem}
+.study-context-control select:focus-visible,.study-discipline-card button:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.study-context-control p{margin:0;font-size:.72rem;color:var(--text-muted);line-height:1.35}
+.study-context-notice{margin-bottom:12px}
+.study-discipline-grid{display:grid;gap:10px}
+.study-discipline-card{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:default}
+.study-discipline-card .mod-info{min-width:0}
+.study-discipline-card button{flex-shrink:0}
+@media(max-width:480px){.study-discipline-card{align-items:stretch;flex-direction:column}.study-discipline-card button{align-self:flex-start}}
