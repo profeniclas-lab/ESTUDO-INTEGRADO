@@ -1,0 +1,21 @@
+/** Revisão editorial aditiva: os arquivos reais originais continuam intactos.
+ * As guardas evitam aplicar uma explicação a enunciado, alternativa ou gabarito alterado.
+ */
+import {EDITORIAL_01} from './adm-lote-editorial-01.js';
+import {EDITORIAL_02} from './adm-lote-editorial-02.js';
+const batches=[EDITORIAL_01,EDITORIAL_02];
+const entries=batches.flatMap((batch,i)=>Object.entries(batch).map(([id,patch])=>[id,{...patch,lote:i+1}]));
+if(new Set(entries.map(([id])=>id)).size!==entries.length)throw Error('ID duplicado em revisão editorial');
+export const EDITORIAL_ADM=new Map(entries);
+export function applyEditorialADM(records){
+ const seen=new Set();
+ const output=records.map(q=>{
+  const p=EDITORIAL_ADM.get(q.id);if(!p)return q;
+  if(seen.has(q.id)||q.tipo!=='REAL'||q.origem!=='REAL'||q.optionComments!==undefined||q.stem!==p.expected.stem||q.answer!==p.expected.answer||q.gabaritoOriginal!==p.expected.gabaritoOriginal||JSON.stringify(q.options)!==JSON.stringify(p.expected.options))throw Error('Revisão editorial incompatível: '+q.id);
+  if(!Array.isArray(p.optionComments)||p.optionComments.length!==q.options.length||p.optionComments.some(c=>typeof c!=='string'||!c.trim())||new Set(p.optionComments).size!==q.options.length)throw Error('Comentários editoriais inválidos: '+q.id);
+  seen.add(q.id);
+  return {...q,optionComments:[...p.optionComments]};
+ });
+ if(seen.size!==EDITORIAL_ADM.size)throw Error('Revisão editorial órfã');
+ return output;
+}
