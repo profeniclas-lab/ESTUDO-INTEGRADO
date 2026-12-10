@@ -1,0 +1,261 @@
+{
+  "metodo": "Triagem estrutural e lexical; alertas são candidatos à revisão humana, não laudo de qualidade ou correção técnica.",
+  "ativas": {
+    "total": 4560,
+    "comAlertas": 2110,
+    "alta": 305,
+    "semComentarios": 305,
+    "flags": {
+      "comentario_ausente": 305,
+      "comentario_curto": 1605,
+      "comentario_repetido_na_questao": 125,
+      "formula_generica": 37,
+      "fundamento_curto": 200,
+      "todos_comentarios_ausentes": 305
+    }
+  },
+  "reais": {
+    "total": 1163,
+    "comAlertas": 541,
+    "alta": 305,
+    "semComentarios": 305,
+    "flags": {
+      "comentario_ausente": 305,
+      "comentario_curto": 195,
+      "comentario_repetido_na_questao": 8,
+      "formula_generica": 37,
+      "fundamento_curto": 11,
+      "todos_comentarios_ausentes": 305
+    }
+  },
+  "autorais": {
+    "total": 3397,
+    "comAlertas": 1569,
+    "alta": 0,
+    "semComentarios": 0,
+    "flags": {
+      "comentario_curto": 1410,
+      "comentario_repetido_na_questao": 117,
+      "fundamento_curto": 189
+    }
+  },
+  "arquivadas": {
+    "total": 53,
+    "comAlertas": 8,
+    "alta": 0,
+    "semComentarios": 0,
+    "flags": {
+      "comentario_curto": 8,
+      "fundamento_curto": 1
+    }
+  },
+  "soEstudo": {
+    "total": 4,
+    "comAlertas": 3,
+    "alta": 0,
+    "semComentarios": 0,
+    "flags": {
+      "comentario_curto": 3,
+      "comentario_repetido_na_questao": 1
+    }
+  },
+  "disciplinas": [
+    {
+      "id": "adm",
+      "ativas": {
+        "total": 1260,
+        "comAlertas": 482,
+        "alta": 305,
+        "semComentarios": 305,
+        "flags": {
+          "comentario_ausente": 305,
+          "comentario_curto": 49,
+          "comentario_repetido_na_questao": 114,
+          "fundamento_curto": 15,
+          "todos_comentarios_ausentes": 305
+        }
+      },
+      "reais": {
+        "total": 503,
+        "comAlertas": 305,
+        "alta": 305,
+        "semComentarios": 305,
+        "flags": {
+          "comentario_ausente": 305,
+          "todos_comentarios_ausentes": 305
+        }
+      }
+    },
+    {
+      "id": "const",
+      "ativas": {
+        "total": 854,
+        "comAlertas": 626,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 623,
+          "comentario_repetido_na_questao": 7,
+          "fundamento_curto": 96
+        }
+      },
+      "reais": {
+        "total": 234,
+        "comAlertas": 45,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 42,
+          "comentario_repetido_na_questao": 4,
+          "fundamento_curto": 1
+        }
+      }
+    },
+    {
+      "id": "pt",
+      "ativas": {
+        "total": 714,
+        "comAlertas": 355,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 335,
+          "fundamento_curto": 66
+        }
+      },
+      "reais": {
+        "total": 154,
+        "comAlertas": 40,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 38,
+          "fundamento_curto": 9
+        }
+      }
+    },
+    {
+      "id": "inf",
+      "ativas": {
+        "total": 679,
+        "comAlertas": 157,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 121,
+          "comentario_repetido_na_questao": 2,
+          "formula_generica": 36,
+          "fundamento_curto": 1
+        }
+      },
+      "reais": {
+        "total": 159,
+        "comAlertas": 44,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 8,
+          "comentario_repetido_na_questao": 2,
+          "formula_generica": 36,
+          "fundamento_curto": 1
+        }
+      }
+    },
+    {
+      "id": "mat",
+      "ativas": {
+        "total": 1053,
+        "comAlertas": 490,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 477,
+          "comentario_repetido_na_questao": 2,
+          "formula_generica": 1,
+          "fundamento_curto": 22
+        }
+      },
+      "reais": {
+        "total": 113,
+        "comAlertas": 107,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 107,
+          "comentario_repetido_na_questao": 2,
+          "formula_generica": 1
+        }
+      }
+    }
+  ]
+}
+ENTREGA {
+  "fase": "2E.1",
+  "escopo": "primeiro lote de origem completo; lotes editoriais 01 e 02",
+  "questoesRevisadas": 61,
+  "comentariosAdicionados": 296,
+  "gabaritosAlterados": 0,
+  "enunciadosAlterados": 0,
+  "alternativasAlteradas": 0,
+  "demaisCamposAlterados": 0,
+  "questoesAdmSemComentariosAntes": 366,
+  "questoesAdmSemComentariosDepois": 305,
+  "lotes": [
+    {
+      "lote": 1,
+      "total": 53,
+      "revisadasNestaFase": 0,
+      "pendentes": 0
+    },
+    {
+      "lote": 2,
+      "total": 39,
+      "revisadasNestaFase": 0,
+      "pendentes": 0
+    },
+    {
+      "lote": 3,
+      "total": 61,
+      "revisadasNestaFase": 61,
+      "pendentes": 0
+    },
+    {
+      "lote": 4,
+      "total": 39,
+      "revisadasNestaFase": 0,
+      "pendentes": 39
+    },
+    {
+      "lote": 5,
+      "total": 47,
+      "revisadasNestaFase": 0,
+      "pendentes": 47
+    },
+    {
+      "lote": 6,
+      "total": 81,
+      "revisadasNestaFase": 0,
+      "pendentes": 36
+    },
+    {
+      "lote": 7,
+      "total": 40,
+      "revisadasNestaFase": 0,
+      "pendentes": 40
+    },
+    {
+      "lote": 8,
+      "total": 46,
+      "revisadasNestaFase": 0,
+      "pendentes": 46
+    },
+    {
+      "lote": 9,
+      "total": 97,
+      "revisadasNestaFase": 0,
+      "pendentes": 97
+    }
+  ],
+  "testeBanco": 61,
+  "sha256Original": "bf98d9561a0c5892b9ba5d94248e15c06fab56a0c0296249a6634ca27f38e191"
+}
