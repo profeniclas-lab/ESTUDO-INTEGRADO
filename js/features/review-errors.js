@@ -1,3 +1,4 @@
+import {commentOrNotice} from "../core/pedagogical-contract.js";
 /**
  * ADM-ESTUDO — Fase 22-A / Lote 4: Meus Erros.
  * Reformula somente a apresentação da página e preserva os contratos
@@ -174,7 +175,7 @@ export function renderReviewQuestion(main,state,mode,id){
  const correct=answered&&attempt.answer===q.answer;
  const assessed=!!attempt?.assessment;
  const options=order.map((idx,i)=>`<button type="button" class="btn ${answered&&idx===q.answer?'is-correct':''}" style="display:block;margin:8px 0;text-align:left;width:100%" ${answered?'disabled':''} data-review-choice="${idx}">${q.type==='ce'?'':letter(i)+') '}${escapeHtml(q.options[idx])}</button>`).join('');
- const explanation=answered?`<section class="exercise-feedback"><h3>${correct?'Resposta correta':'Resposta incorreta'} — ${escapeHtml(q.options[q.answer])}</h3>${renderTechnicalNote(q,escapeHtml)}<p><strong>Fundamento:</strong> ${escapeHtml(q.explanation)}</p><ol>${order.map(i=>`<li><strong>${escapeHtml(q.options[i])}:</strong> ${escapeHtml(q.optionComments?.[i]||'Consulte o fundamento.')}</li>`).join('')}</ol><p><strong>Conceito:</strong> ${escapeHtml(q.concept)}</p><p><strong>Pegadinha:</strong> ${escapeHtml(q.trap)}</p><p><strong>Exemplo adicional:</strong> ${escapeHtml(q.newExample)}</p></section>`:'';
+ const explanation=answered?`<section class="exercise-feedback"><h3>${correct?'Resposta correta':'Resposta incorreta'} — ${escapeHtml(q.options[q.answer])}</h3>${renderTechnicalNote(q,escapeHtml)}<p><strong>Fundamento:</strong> ${escapeHtml(q.explanation)}</p><ol>${order.map(i=>`<li><strong>${escapeHtml(q.options[i])}:</strong> ${escapeHtml(commentOrNotice(q,i))}</li>`).join('')}</ol><p><strong>Conceito:</strong> ${escapeHtml(q.concept)}</p><p><strong>Pegadinha:</strong> ${escapeHtml(q.trap)}</p><p><strong>Exemplo adicional:</strong> ${escapeHtml(q.newExample)}</p></section>`:'';
  const reasons=correct?['seguro','duvida','chute']:['desconhecimento','pegadinha','interpretacao','desatencao'];
  main.innerHTML=`<section class="module-detail${mode==='erros'?' errors-question':''}"><button class="btn" data-review-back="1">← Voltar</button><h1 class="page-title">Revisão da questão</h1><p>${escapeHtml(q.subtopicId||'')}</p>${renderQuestionContext(q,escapeHtml)}<h2 class="question-stem-preline">${escapeHtml(q.stem)}</h2>${renderQuestionMedia(q,escapeHtml)}${options}${explanation}
  ${answered&&!assessed?`<h3>Como foi sua resposta?</h3>${reasons.map(r=>`<button type="button" class="btn" style="margin:4px" data-review-assess="${r}">${labels[r]}</button>`).join('')}`:''}

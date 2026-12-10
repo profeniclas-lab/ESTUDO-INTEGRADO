@@ -1,3 +1,4 @@
+import {commentOrNotice} from "./pedagogical-contract.js";
 /** Fase 16 Lote 4: correção pedagógica, sem alterar progresso. */
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 import { renderSimuladoPerformance } from './simulado-performance.js';
@@ -18,7 +19,7 @@ export function renderSimuladoCorrection(session,lookup){
   const order=Array.isArray(rawOrder)&&rawOrder.length===q.options.length&&new Set(rawOrder).size===q.options.length&&rawOrder.every(n=>Number.isInteger(n)&&n>=0&&n<q.options.length)?rawOrder:q.options.map((_,i)=>i);
   const options=order.map((idx,pos)=>{
    const tags=[idx===q.answer?'Resposta correta':null,idx===selected?'Sua resposta':null].filter(Boolean);
-   const comment=q.optionComments?.[idx];
+   const comment=commentOrNotice(q,idx);
    return `<li style="margin:9px 0">${q.type==='ce'?'':letters[pos]+') '}${esc(q.options[idx])}${tags.length?` <strong>(${tags.join(' · ')})</strong>`:''}${comment?`<p style="margin:4px 0">${esc(comment)}</p>`:''}</li>`;
   }).join('');
   const mistake=!ok?`<p><strong>O que revisar:</strong> compare sua escolha com a alternativa correta e leia o fundamento e os comentários abaixo.</p>`:'';

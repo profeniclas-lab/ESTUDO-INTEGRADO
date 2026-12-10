@@ -1,3 +1,4 @@
+import {isScorableQuestion,isRealQuestion,commentOrNotice,originalAnswerLabel} from "../core/pedagogical-contract.js";
 import { MODULES, AREAS } from '../data/modules.js';
 import { questionsForModule } from '../data/questions.js';
 import { recordSimuladoMistakes, renderSimuladoHistoryComparison } from '../core/simulado-evolution.js';
@@ -11,7 +12,7 @@ import { renderQuestionContext, isQuestionContextAvailable } from '../core/quest
 const esc = x => String(x ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const abc = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
 const shuffle = list => {const a=[...list];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
-const valid = q => q && typeof q.id==='string' && Array.isArray(q.options) && q.options.length>=2 && Number.isInteger(q.answer) && q.answer>=0 && q.answer<q.options.length && isQuestionContextAvailable(q);
+const valid = q => isScorableQuestion(q, isQuestionContextAvailable);
 function bank(){const out=[];const ids=new Set();for(const m of MODULES){for(const q of questionsForModule(m.id)||[]){if(!valid(q)||ids.has(q.id))continue;ids.add(q.id);out.push({...q,moduleId:m.id,area:m.area});}}return out;}
 const byId=()=>new Map(bank().map(q=>[q.id,q]));
 function ensure(state){state.progress??={};state.progress.simulados??={history:[],active:null};return state.progress.simulados;}

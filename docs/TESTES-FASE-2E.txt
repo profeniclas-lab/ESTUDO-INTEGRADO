@@ -1,0 +1,192 @@
+{
+  "metodo": "Triagem estrutural e lexical; alertas são candidatos à revisão humana, não laudo de qualidade ou correção técnica.",
+  "ativas": {
+    "total": 4560,
+    "comAlertas": 2171,
+    "alta": 366,
+    "semComentarios": 366,
+    "flags": {
+      "comentario_ausente": 366,
+      "comentario_curto": 1605,
+      "comentario_repetido_na_questao": 125,
+      "formula_generica": 37,
+      "fundamento_curto": 200,
+      "todos_comentarios_ausentes": 366
+    }
+  },
+  "reais": {
+    "total": 1163,
+    "comAlertas": 602,
+    "alta": 366,
+    "semComentarios": 366,
+    "flags": {
+      "comentario_ausente": 366,
+      "comentario_curto": 195,
+      "comentario_repetido_na_questao": 8,
+      "formula_generica": 37,
+      "fundamento_curto": 11,
+      "todos_comentarios_ausentes": 366
+    }
+  },
+  "autorais": {
+    "total": 3397,
+    "comAlertas": 1569,
+    "alta": 0,
+    "semComentarios": 0,
+    "flags": {
+      "comentario_curto": 1410,
+      "comentario_repetido_na_questao": 117,
+      "fundamento_curto": 189
+    }
+  },
+  "arquivadas": {
+    "total": 53,
+    "comAlertas": 8,
+    "alta": 0,
+    "semComentarios": 0,
+    "flags": {
+      "comentario_curto": 8,
+      "fundamento_curto": 1
+    }
+  },
+  "soEstudo": {
+    "total": 4,
+    "comAlertas": 3,
+    "alta": 0,
+    "semComentarios": 0,
+    "flags": {
+      "comentario_curto": 3,
+      "comentario_repetido_na_questao": 1
+    }
+  },
+  "disciplinas": [
+    {
+      "id": "adm",
+      "ativas": {
+        "total": 1260,
+        "comAlertas": 543,
+        "alta": 366,
+        "semComentarios": 366,
+        "flags": {
+          "comentario_ausente": 366,
+          "comentario_curto": 49,
+          "comentario_repetido_na_questao": 114,
+          "fundamento_curto": 15,
+          "todos_comentarios_ausentes": 366
+        }
+      },
+      "reais": {
+        "total": 503,
+        "comAlertas": 366,
+        "alta": 366,
+        "semComentarios": 366,
+        "flags": {
+          "comentario_ausente": 366,
+          "todos_comentarios_ausentes": 366
+        }
+      }
+    },
+    {
+      "id": "const",
+      "ativas": {
+        "total": 854,
+        "comAlertas": 626,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 623,
+          "comentario_repetido_na_questao": 7,
+          "fundamento_curto": 96
+        }
+      },
+      "reais": {
+        "total": 234,
+        "comAlertas": 45,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 42,
+          "comentario_repetido_na_questao": 4,
+          "fundamento_curto": 1
+        }
+      }
+    },
+    {
+      "id": "pt",
+      "ativas": {
+        "total": 714,
+        "comAlertas": 355,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 335,
+          "fundamento_curto": 66
+        }
+      },
+      "reais": {
+        "total": 154,
+        "comAlertas": 40,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 38,
+          "fundamento_curto": 9
+        }
+      }
+    },
+    {
+      "id": "inf",
+      "ativas": {
+        "total": 679,
+        "comAlertas": 157,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 121,
+          "comentario_repetido_na_questao": 2,
+          "formula_generica": 36,
+          "fundamento_curto": 1
+        }
+      },
+      "reais": {
+        "total": 159,
+        "comAlertas": 44,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 8,
+          "comentario_repetido_na_questao": 2,
+          "formula_generica": 36,
+          "fundamento_curto": 1
+        }
+      }
+    },
+    {
+      "id": "mat",
+      "ativas": {
+        "total": 1053,
+        "comAlertas": 490,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 477,
+          "comentario_repetido_na_questao": 2,
+          "formula_generica": 1,
+          "fundamento_curto": 22
+        }
+      },
+      "reais": {
+        "total": 113,
+        "comAlertas": 107,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 107,
+          "comentario_repetido_na_questao": 2,
+          "formula_generica": 1
+        }
+      }
+    }
+  ]
+}
+TESTES FASE 2E: [{"id":"adm","questoes":1260,"bancoReal":503,"simulado":10,"exercicio":"pool OK","dados":"idênticos"},{"id":"const","questoes":854,"bancoReal":234,"simulado":10,"exercicio":"pool OK","dados":"idênticos"},{"id":"pt","questoes":714,"bancoReal":154,"simulado":10,"exercicio":"pool OK","dados":"idênticos"},{"id":"inf","questoes":679,"bancoReal":159,"simulado":10,"exercicio":"pool OK","dados":"idênticos"},{"id":"mat","questoes":1053,"bancoReal":113,"simulado":10,"exercicio":"pool OK","dados":"idênticos"}]

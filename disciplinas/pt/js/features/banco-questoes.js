@@ -1,3 +1,4 @@
+import {isScorableQuestion,isRealQuestion,commentOrNotice,originalAnswerLabel} from "../../../../js/core/pedagogical-contract.js";
 /**
  * PT-ESTUDO — Banco de Questões.
  * Filtros, alternativas, gabaritos e histórico preservados; nomes de formatos corrigidos.
@@ -19,9 +20,7 @@ const shuffle = values => {
   }
   return copy;
 };
-const valid = q => q && typeof q.id === 'string' && Array.isArray(q.options)
-  && q.options.length >= 2 && Number.isInteger(q.answer)
-  && q.answer >= 0 && q.answer < q.options.length && isQuestionContextAvailable(q);
+const valid = q => isScorableQuestion(q, isQuestionContextAvailable);
 const defaultFilter = () => ({
   area: 'todas', moduleId: 'todos', subtopicId:'todos', difficulty: 'todas', origem: 'ambas', situation: 'todas', limit: 'todas'
 });
@@ -30,7 +29,7 @@ const difficulties = [
   ['todas', 'Todas'], ['facil', 'Fácil'], ['media', 'Média'], ['dificil', 'Difícil']
 ];
 const originOptions = [['ambas','Ambas'],['real','Reais'],['autoral','Autorais']];
-const isReal = q => q?.origem==='REAL' || q?.tipo==='REAL';
+const isReal = isRealQuestion;
 const matchesOrigin = (q,origem) => origem==='ambas' || (origem==='real'?isReal(q):!isReal(q));
 const situations = [
   ['todas', 'Todas'], ['nao-respondidas', 'Não respondidas'],
@@ -311,7 +310,7 @@ function renderAnswer(main, session) {
   const progress = Math.round((completed / total) * 100);
   const final = current === total;
   const commentItems = order.map((index, position) => {
-    const comment = q.optionComments?.[index];
+    const comment = commentOrNotice(q,index);
     return `<li><span class="qb-comment-letter">${q.type === 'ce' ? `Item ${position + 1}` : `${String.fromCharCode(65 + position)})`}</span>
       <span><strong>${esc(q.options[index])}</strong>${comment ? ` — ${esc(comment)}` : ''}</span></li>`;
   }).join('');
@@ -320,9 +319,10 @@ function renderAnswer(main, session) {
       <div><span class="qb-eyebrow">CORREÇÃO IMEDIATA</span>
         <h3>${correct ? 'Você acertou!' : 'Vamos revisar esta questão'}</h3></div></div>
     <p><strong>Resposta correta:</strong> ${esc(q.options[q.answer])}</p>
+    ${originalAnswerLabel(q) ? `<p><strong>Gabarito documental:</strong> alternativa original ${esc(originalAnswerLabel(q))} (ordem da prova).</p>` : ''}
     ${q.observacaoTecnicaGabarito ? `<div class="qb-explanation"><h4>Observação técnica sobre o gabarito</h4><p>${esc(q.observacaoTecnicaGabarito)}</p></div>` : ''}
     ${q.explanation ? `<div class="qb-explanation"><h4>Fundamento</h4><p>${esc(q.explanation)}</p></div>` : ''}
-    ${order.some(i => q.optionComments?.[i]) ? `<details class="qb-details"><summary>Comentários das alternativas</summary>
+    ${order.length > 0 ? `<details class="qb-details"><summary>Comentários das alternativas</summary>
       <ol>${commentItems}</ol></details>` : ''}
     ${q.concept ? `<div class="qb-explain-extra"><h4>Conceito principal</h4><p>${esc(q.concept)}</p></div>` : ''}
     ${q.trap ? `<div class="qb-explain-extra"><h4>Atenção à pegadinha</h4><p>${esc(q.trap)}</p></div>` : ''}
