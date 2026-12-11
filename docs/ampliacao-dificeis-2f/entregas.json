@@ -32686,6 +32686,1020 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-053",
+      "disciplina": "const",
+      "modulos": [
+        "CONST-21",
+        "CONST-22"
+      ],
+      "arquivos": [
+        "disciplinas/const/js/data/expansao-2f/dif-053.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-CONST-21-01",
+          "id": "Q-CONST-21-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O estado de defesa tem âmbito localizado e controle parlamentar posterior; o estado de sítio tem pressupostos distintos e autorização parlamentar anterior. A duração inicial da defesa não pode superar trinta dias e a rejeição encerra seus efeitos imediatamente.",
+              "distratores": "Incorreta. O sítio exige autorização parlamentar prévia e calamidade localizada, por si, não corresponde à hipótese do art. 137. Correta. A calamidade localizada pode justificar defesa; a deliberação parlamentar é posterior à decretação e sua rejeição extingue a medida. Incorreta. A autorização prévia caracteriza o sítio. A defesa é submetida ao Congresso depois do decreto, que pode rejeitá-lo. Incorreta. Os conselhos são consultivos; autorização do Congresso não pode ser substituída por parecer favorável. Incorreta. A defesa admite uma única prorrogação por igual período, persistindo as razões, e não sobrevive à rejeição parlamentar.",
+              "explicacoes": "O estado de defesa tem âmbito localizado e controle parlamentar posterior; o estado de sítio tem pressupostos distintos e autorização parlamentar anterior. A duração inicial da defesa não pode superar trinta dias e a rejeição encerra seus efeitos imediatamente. Um decreto de defesa por trinta dias, persistindo a causa, pode ser prorrogado uma única vez por igual período. O parecer favorável dos conselhos impede rejeição parlamentar? Não; os conselhos são consultivos.",
+              "metodologia": "Diferenciar conceitos próximos; referência de técnica de cobrança Q-REAL-CONST-21-L02-UNIFAP2026-029, calibração Q-REAL-CONST-21-L02-UNIFAP2026-029; Contrastar Estado de defesa com conceito próximo (Estado de sítio); exigir distinção por propriedade e aplicação.. Comparação de pressupostos e limites, com situação e alternativas autorais.",
+              "dificuldade": "Diferenciar conceitos próximos; Trocar autorização prévia por controle posterior e confundir gravidade localizada com comoção nacional.; distinguir requisitos, competência e consequências.",
+              "originalidade": "Redação própria, sem reprodução literal das referências metodológicas lidas (Q-REAL-CONST-21-L02-UNIFAP2026-029); triagem cumulativa no CI.",
+              "curriculo": "CONST-21-001; classica; Contrastar Estado de defesa com conceito próximo (Estado de sítio); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "O estado de defesa tem âmbito localizado e controle parlamentar posterior; o estado de sítio tem pressupostos distintos e autorização parlamentar anterior. A duração inicial da defesa não pode superar trinta dias e a rejeição encerra seus efeitos imediatamente.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Caso e alternativas próprios; contraste editorial com Q-REAL-CONST-21-L02-UNIFAP2026-029; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-21-001; CF, arts. 136, §§ 2º, 4º e 7º, e 137 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-21-L02-UNIFAP2026-029",
+            "fonteNormativa": "CF, arts. 136, §§ 2º, 4º e 7º, e 137 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; os conselhos são consultivos.",
+            "revisor": "Revisão editorial interna por ChatGPT; rubrica estimada, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-21-02",
+          "id": "Q-CONST-21-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A duração do sítio depende do fundamento constitucional: no inciso I, trinta dias por etapa; no inciso II, durante a guerra ou agressão. Não há autorização em branco, e o Congresso continua funcionando.",
+              "distratores": "Incorreta. O limite de uma prorrogação é próprio do estado de defesa; sítio por agressão pode perdurar durante o fato que o fundamenta. Incorreta. Na hipótese do inciso I cada prorrogação não pode exceder trinta dias, mesmo que haja autorização parlamentar. Incorreta. O art. 137 exige autorização também nessa hipótese; a duração diferenciada não elimina o controle. Correta. Os regimes temporais do art. 138, § 1º, diferem segundo o fundamento; o pedido de prorrogação deve ser motivado e autorizado. Incorreta. O § 3º exige funcionamento parlamentar até o fim das medidas coercitivas, inclusive nas prorrogações.",
+              "explicacoes": "A duração do sítio depende do fundamento constitucional: no inciso I, trinta dias por etapa; no inciso II, durante a guerra ou agressão. Não há autorização em branco, e o Congresso continua funcionando. Uma segunda prorrogação de trinta dias por comoção nacional pode ser constitucional, desde que devidamente motivada e autorizada. A defesa prévia é requisito indispensável do sítio por comoção nacional? Não; a comoção grave nacional constitui hipótese autônoma.",
+              "metodologia": "Aplicar em contexto inédito; referência de técnica de cobrança Q-REAL-CONST-21-L02-UNIFAP2026-029, calibração Q-REAL-CONST-21-L02-UNIFAP2026-029; Selecionar aplicação válida de Estado de sítio em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha.. Comparação de pressupostos e limites, com situação e alternativas autorais.",
+              "dificuldade": "Aplicar em contexto inédito; Aplicar o limite total da defesa ao sítio ou confundir duração com dispensa de autorização.; distinguir requisitos, competência e consequências.",
+              "originalidade": "Redação própria, sem reprodução literal das referências metodológicas lidas (Q-REAL-CONST-21-L02-UNIFAP2026-029); triagem cumulativa no CI.",
+              "curriculo": "CONST-21-002; classica; Selecionar aplicação válida de Estado de sítio em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "A duração do sítio depende do fundamento constitucional: no inciso I, trinta dias por etapa; no inciso II, durante a guerra ou agressão. Não há autorização em branco, e o Congresso continua funcionando.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Caso e alternativas próprios; contraste editorial com Q-REAL-CONST-21-L02-UNIFAP2026-029; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-21-002; CF, arts. 137, I e II, e 138, §§ 1º a 3º — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-21-L02-UNIFAP2026-029",
+            "fonteNormativa": "CF, arts. 137, I e II, e 138, §§ 1º a 3º — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; a comoção grave nacional constitui hipótese autônoma.",
+            "revisor": "Revisão editorial interna por ChatGPT; rubrica estimada, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-21-03",
+          "id": "Q-CONST-21-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A autoridade presidencial sobre as Forças Armadas não é poder de intervenção no funcionamento independente dos Poderes. Na ADI 6457 o STF delimitou a garantia da lei e da ordem à atuação subsidiária diante de grave violação concreta, esgotados os meios ordinários, com controle institucional.",
+              "distratores": "Correta. A interpretação firmada na ADI 6457 afasta poder moderador e admite garantia da lei e da ordem fora do regime de crises somente de modo excepcional, subsidiário e sujeito a controle. Incorreta. O pedido de outro Poder não cria competência de arbitragem militar. A missão constitucional de garantia da ordem tampouco depende necessariamente de prévia decretação de regime de crise.",
+              "explicacoes": "A autoridade presidencial sobre as Forças Armadas não é poder de intervenção no funcionamento independente dos Poderes. Na ADI 6457 o STF delimitou a garantia da lei e da ordem à atuação subsidiária diante de grave violação concreta, esgotados os meios ordinários, com controle institucional. Conflito de interpretação entre Congresso e Executivo deve ser resolvido pelos mecanismos constitucionais competentes, não por comando militar. A existência de pedido de outro Poder autoriza intervenção militar contra um terceiro Poder? Não; a ADI 6457 exclui essa interpretação.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência de técnica de cobrança Q-REAL-CONST-21-L02-UNIFAP2026-029, calibração Q-REAL-CONST-21-L02-UNIFAP2026-029; Examinar limites, requisitos ou caso-limite pertinente a Forças Armadas; verificar qual condição altera a conclusão.. Comparação de pressupostos e limites, com situação e alternativas autorais.",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Transformar garantia dos Poderes constitucionais em autorização de arbitragem entre eles.; distinguir requisitos, competência e consequências.",
+              "originalidade": "Redação própria, sem reprodução literal das referências metodológicas lidas (Q-REAL-CONST-21-L02-UNIFAP2026-029); triagem cumulativa no CI.",
+              "curriculo": "CONST-21-004; ce; Examinar limites, requisitos ou caso-limite pertinente a Forças Armadas; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A autoridade presidencial sobre as Forças Armadas não é poder de intervenção no funcionamento independente dos Poderes. Na ADI 6457 o STF delimitou a garantia da lei e da ordem à atuação subsidiária diante de grave violação concreta, esgotados os meios ordinários, com controle institucional.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Caso e alternativas próprios; contraste editorial com Q-REAL-CONST-21-L02-UNIFAP2026-029; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-21-004; CF, art. 142; LC 97/1999, art. 15; STF, ADI 6457 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp97.htm ; https://www.stf.jus.br/arquivo/informativo/documento/informativo1131.htm; referência metodológica Q-REAL-CONST-21-L02-UNIFAP2026-029",
+            "fonteNormativa": "CF, art. 142; LC 97/1999, art. 15; STF, ADI 6457 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp97.htm ; https://www.stf.jus.br/arquivo/informativo/documento/informativo1131.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; a ADI 6457 exclui essa interpretação.",
+            "revisor": "Revisão editorial interna por ChatGPT; rubrica estimada, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-21-04",
+          "id": "Q-CONST-21-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A redação federal de dezembro de 2026 revogou a previsão autônoma da polícia ferroviária federal e ampliou a atribuição da PRF. A polícia civil conserva sua função investigativa com ressalvas, enquanto a polícia penal responde pela custódia, disciplina e segurança prisional como órgão civil.",
+              "distratores": "Incorreta. I reflete a ampliação da competência da PRF; II também reproduz as ressalvas constitucionais da polícia civil. Incorreta. II é verdadeira, mas III contraria a natureza civil da polícia penal e I também é verdadeira. Correta. A EC 142 ampliou o âmbito da PRF e explicitou a natureza civil das polícias penais; o § 4º mantém a competência da Polícia Civil. Incorreta. I está correta; III atribui natureza militar a órgão civil, e II não pode ser excluída. Incorreta. A proposição III é falsa: a polícia penal é estruturada em carreira civil, vinculada ao administrador do sistema penal.",
+              "explicacoes": "A redação federal de dezembro de 2026 revogou a previsão autônoma da polícia ferroviária federal e ampliou a atribuição da PRF. A polícia civil conserva sua função investigativa com ressalvas, enquanto a polícia penal responde pela custódia, disciplina e segurança prisional como órgão civil. O policiamento ostensivo em ferrovia federal integra agora o âmbito constitucional da PRF, observada a lei. A natureza civil da polícia penal estadual foi expressamente indicada pela EC 142? Sim; art. 144, § 5º-A.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência de técnica de cobrança Q-REAL-CONST-21-L02-UNIFAP2026-029, calibração Q-REAL-CONST-21-L02-UNIFAP2026-029; Julgar proposições sobre Órgãos de segurança pública e competências, com combinação de regra, condição e consequência; cada proposição deve ser independente.. Comparação de pressupostos e limites, com situação e alternativas autorais.",
+              "dificuldade": "Julgar proposições parcialmente corretas; Aplicar o catálogo anterior à EC 142 ou inferir natureza militar da atividade de custódia.; distinguir requisitos, competência e consequências.",
+              "originalidade": "Redação própria, sem reprodução literal das referências metodológicas lidas (Q-REAL-CONST-21-L02-UNIFAP2026-029); triagem cumulativa no CI.",
+              "curriculo": "CONST-21-005; afirmacoes; Julgar proposições sobre Órgãos de segurança pública e competências, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "A redação federal de dezembro de 2026 revogou a previsão autônoma da polícia ferroviária federal e ampliou a atribuição da PRF. A polícia civil conserva sua função investigativa com ressalvas, enquanto a polícia penal responde pela custódia, disciplina e segurança prisional como órgão civil.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Caso e alternativas próprios; contraste editorial com Q-REAL-CONST-21-L02-UNIFAP2026-029; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-21-005; CF, arts. 144, II e III, §§ 2º, 4º e 5º-A; EC 142/2026 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm; referência metodológica Q-REAL-CONST-21-L02-UNIFAP2026-029",
+            "fonteNormativa": "CF, arts. 144, II e III, §§ 2º, 4º e 5º-A; EC 142/2026 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Sim; art. 144, § 5º-A.",
+            "revisor": "Revisão editorial interna por ChatGPT; rubrica estimada, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-21-05",
+          "id": "Q-CONST-21-006-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A EC 142 diferencia guardas e polícias municipais e condiciona a criação destas a requisitos de elegibilidade e acreditação. O Tema 656 delimita a atuação de segurança urbana das guardas, excluindo polícia judiciária, e o Tema 472 trata do poder de polícia de trânsito. Os institutos devem ser lidos em conjunto com a nova redação.",
+              "distratores": "Incorreta. A natureza civil não excepciona a vedação de sobreposição nem autoriza atribuições de polícia judiciária às guardas. Incorreta. A criação é faculdade e exige critérios constitucionais de elegibilidade; não há conversão automática imposta pelo texto. Incorreta. A corregedoria interna não exclui controle externo; o § 8º-B expressamente alcança guardas e polícias municipais. Incorreta. O Tema 656 admite ações de segurança urbana, preservadas competências alheias; o Tema 472 reconhece a constitucionalidade do poder de polícia de trânsito da guarda. Correta. A EC 142 condiciona a nova corporação à capacidade financeira, formação, pactuação e demais requisitos; a tese do Tema 656 exclui polícia judiciária da guarda.",
+              "explicacoes": "A EC 142 diferencia guardas e polícias municipais e condiciona a criação destas a requisitos de elegibilidade e acreditação. O Tema 656 delimita a atuação de segurança urbana das guardas, excluindo polícia judiciária, e o Tema 472 trata do poder de polícia de trânsito. Os institutos devem ser lidos em conjunto com a nova redação. A fiscalização de trânsito pela guarda, quando atribuída nos termos legais, não a converte em polícia judiciária. A existência de guarda dispensa demonstração de cumprimento integral da legislação correspondente para criar polícia municipal? Não; o § 8º-A, II, b, exige essa demonstração.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência de técnica de cobrança Q-REAL-CONST-21-L02-UNIFAP2026-029, calibração Q-REAL-CONST-21-L02-UNIFAP2026-029; Interpretar detalhe relevante de Guardas municipais e segurança viária; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença.. Comparação de pressupostos e limites, com situação e alternativas autorais.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Confundir reconhecimento de policiamento comunitário com autorização irrestrita de investigação e duplicação institucional.; distinguir requisitos, competência e consequências.",
+              "originalidade": "Redação própria, sem reprodução literal das referências metodológicas lidas (Q-REAL-CONST-21-L02-UNIFAP2026-029); triagem cumulativa no CI.",
+              "curriculo": "CONST-21-006; classica; Interpretar detalhe relevante de Guardas municipais e segurança viária; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "A EC 142 diferencia guardas e polícias municipais e condiciona a criação destas a requisitos de elegibilidade e acreditação. O Tema 656 delimita a atuação de segurança urbana das guardas, excluindo polícia judiciária, e o Tema 472 trata do poder de polícia de trânsito. Os institutos devem ser lidos em conjunto com a nova redação.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Caso e alternativas próprios; contraste editorial com Q-REAL-CONST-21-L02-UNIFAP2026-029; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-21-006; CF, art. 144, §§ 8º, 8º-A, 8º-B e 10; EC 142/2026; STF, Temas 656 e 472 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm ; https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=656 ; https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=472; referência metodológica Q-REAL-CONST-21-L02-UNIFAP2026-029",
+            "fonteNormativa": "CF, art. 144, §§ 8º, 8º-A, 8º-B e 10; EC 142/2026; STF, Temas 656 e 472 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm ; https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=656 ; https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=472",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; o § 8º-A, II, b, exige essa demonstração.",
+            "revisor": "Revisão editorial interna por ChatGPT; rubrica estimada, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-21-06",
+          "id": "Q-CONST-21-003-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A atuação ordinária de segurança pública e defesa civil não suspende garantias automaticamente. Mesmo sob medida excepcional, controle parlamentar e judicial permanecem ativos e os agentes respondem por ilícitos após a cessação.",
+              "distratores": "Correta. A defesa civil é atribuição do Corpo de Bombeiros; a comissão congressual exerce fiscalização política; a comunicação ao juiz permite controle de legalidade da prisão. Incorreta. A última relação está correta, mas a comissão não executa defesa civil e o Corpo de Bombeiros não compõe o mecanismo parlamentar de fiscalização. Incorreta. A defesa civil está bem associada, porém comissão de congressistas é controle parlamentar e a comunicação da prisão é judicial. Incorreta. A comissão está corretamente identificada, mas defesa civil não é controle judicial e a comunicação imediata da prisão se dirige ao juiz, não aos bombeiros. Incorreta. A sequência troca a execução de defesa civil, o acompanhamento parlamentar e a revisão judicial de prisão, três funções com titulares distintos.",
+              "explicacoes": "A atuação ordinária de segurança pública e defesa civil não suspende garantias automaticamente. Mesmo sob medida excepcional, controle parlamentar e judicial permanecem ativos e os agentes respondem por ilícitos após a cessação. A comissão parlamentar continua acompanhando medidas do sítio sem substituir o executor. A cessação do estado de defesa extingue a responsabilidade por ilícitos cometidos durante sua vigência? Não; o art. 141 preserva a responsabilização.",
+              "metodologia": "Integrar conceitos em etapas; referência de técnica de cobrança Q-REAL-CONST-21-L02-UNIFAP2026-029, calibração Q-REAL-CONST-21-L02-UNIFAP2026-029; Integrar Controles e limites das medidas excepcionais a Órgãos de segurança pública e competências em duas etapas verificáveis, com resultado intermediário e conclusão.. Comparação de pressupostos e limites, com situação e alternativas autorais.",
+              "dificuldade": "Integrar conceitos em etapas; Confundir execução administrativa de proteção civil com fiscalização política ou jurisdicional.; distinguir requisitos, competência e consequências.",
+              "originalidade": "Redação própria, sem reprodução literal das referências metodológicas lidas (Q-REAL-CONST-21-L02-UNIFAP2026-029); triagem cumulativa no CI.",
+              "curriculo": "CONST-21-003; associacao; Integrar Controles e limites das medidas excepcionais a Órgãos de segurança pública e competências em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A atuação ordinária de segurança pública e defesa civil não suspende garantias automaticamente. Mesmo sob medida excepcional, controle parlamentar e judicial permanecem ativos e os agentes respondem por ilícitos após a cessação.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Caso e alternativas próprios; contraste editorial com Q-REAL-CONST-21-L02-UNIFAP2026-029; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-21-003; CF, arts. 136, § 3º, 140, 141 e 144, § 5º; EC 142/2026 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm; referência metodológica Q-REAL-CONST-21-L02-UNIFAP2026-029",
+            "fonteNormativa": "CF, arts. 136, § 3º, 140, 141 e 144, § 5º; EC 142/2026 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; o art. 141 preserva a responsabilização.",
+            "revisor": "Revisão editorial interna por ChatGPT; rubrica estimada, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-21-07",
+          "id": "Q-CONST-21-001-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O regime de defesa não autoriza todas as medidas possíveis no sítio. As restrições à imprensa previstas no art. 139 pertencem ao sítio do inciso I, nos limites legais; a incomunicabilidade é vedada na defesa. A ineficácia abre hipótese de pedido de sítio, não uma autorização automática.",
+              "distratores": "Incorreta. O decreto não pode ampliar a lista de medidas da defesa, autorizar incomunicabilidade ou substituir autorização de sítio. Incorreta. A defesa não contempla suspensão geral de imprensa e o art. 136, § 3º, IV, veda a incomunicabilidade sem essa exceção. Correta. As medidas da defesa são taxativamente delimitadas; a ineficácia comprovada é hipótese do art. 137, I, mas não converte automaticamente o regime. Incorreta. Não existe essa etapa obrigatória; intervenção federal possui hipóteses próprias e não substitui o procedimento do art. 137. Incorreta. A autorização de sítio é prévia e não convalida atos ilícitos de regime anterior.",
+              "explicacoes": "O regime de defesa não autoriza todas as medidas possíveis no sítio. As restrições à imprensa previstas no art. 139 pertencem ao sítio do inciso I, nos limites legais; a incomunicabilidade é vedada na defesa. A ineficácia abre hipótese de pedido de sítio, não uma autorização automática. A prisão na defesa não pode superar dez dias, salvo autorização judicial; a incomunicabilidade continua vedada. A passagem de defesa para sítio por ineficácia dispensa a autorização parlamentar prévia? Não.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência de técnica de cobrança Q-REAL-CONST-21-L02-UNIFAP2026-029, calibração Q-REAL-CONST-21-L02-UNIFAP2026-029; Resolver situação nova sobre Estado de defesa articulada a Estado de sítio em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis.. Comparação de pressupostos e limites, com situação e alternativas autorais.",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Tratar os regimes como graus intercambiáveis de um mesmo decreto.; distinguir requisitos, competência e consequências.",
+              "originalidade": "Redação própria, sem reprodução literal das referências metodológicas lidas (Q-REAL-CONST-21-L02-UNIFAP2026-029); triagem cumulativa no CI.",
+              "curriculo": "CONST-21-001; classica; Resolver situação nova sobre Estado de defesa articulada a Estado de sítio em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "O regime de defesa não autoriza todas as medidas possíveis no sítio. As restrições à imprensa previstas no art. 139 pertencem ao sítio do inciso I, nos limites legais; a incomunicabilidade é vedada na defesa. A ineficácia abre hipótese de pedido de sítio, não uma autorização automática.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Caso e alternativas próprios; contraste editorial com Q-REAL-CONST-21-L02-UNIFAP2026-029; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-21-001; CF, arts. 136, §§ 1º, 3º, 4º e 6º, 137, I, e 139 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-21-L02-UNIFAP2026-029",
+            "fonteNormativa": "CF, arts. 136, §§ 1º, 3º, 4º e 6º, 137, I, e 139 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "revisor": "Revisão editorial interna por ChatGPT; rubrica estimada, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-22-01",
+          "id": "Q-CONST-22-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A Constituição concilia valorização do trabalho, livre iniciativa e justiça social. Normas válidas de regulação podem condicionar a atividade privada; o planejamento geral, por sua vez, tem força determinante no setor público e orientação indicativa no setor privado.",
+              "distratores": "Incorreta. A livre iniciativa convive com defesa do consumidor, função social e proteção ambiental; não é garantia de ausência de regulação. Correta. A Constituição permite atuação normativa e reguladora, mas distingue o efeito do planejamento econômico conforme o setor. Incorreta. A aprovação por lei não elimina a distinção textual do art. 174; obrigações regulatórias específicas não equivalem à vinculação integral do planejamento privado. Incorreta. O art. 170, VI, prevê defesa ambiental como princípio econômico, inclusive tratamento diferenciado segundo impactos. Incorreta. Incentivo constitui função do Estado como agente normativo e regulador, não exige exploração direta pelo poder público.",
+              "explicacoes": "A Constituição concilia valorização do trabalho, livre iniciativa e justiça social. Normas válidas de regulação podem condicionar a atividade privada; o planejamento geral, por sua vez, tem força determinante no setor público e orientação indicativa no setor privado. Metas indicativas de expansão industrial podem orientar decisões privadas sem substituir normas obrigatórias de proteção ambiental. A livre concorrência é incompatível com defesa do consumidor? Não; ambos são princípios do art. 170.",
+              "metodologia": "Diferenciar conceitos próximos; referência de técnica de cobrança Q-REAL-CONST-22-L02-UNIFAP2026-027, calibração Q-REAL-CONST-22-L02-UNIFAP2026-027; Contrastar Princípios da ordem econômica com conceito próximo (Atuação estatal na economia e serviços públicos); exigir distinção por propriedade e aplicação.. Comparação de pressupostos e limites, com situação e alternativas autorais.",
+              "dificuldade": "Diferenciar conceitos próximos; Confundir norma regulatória vinculante e planejamento econômico indicativo.; distinguir requisitos, competência e consequências.",
+              "originalidade": "Redação própria, sem reprodução literal das referências metodológicas lidas (Q-REAL-CONST-22-L02-UNIFAP2026-027); triagem cumulativa no CI.",
+              "curriculo": "CONST-22-001; classica; Contrastar Princípios da ordem econômica com conceito próximo (Atuação estatal na economia e serviços públicos); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "A Constituição concilia valorização do trabalho, livre iniciativa e justiça social. Normas válidas de regulação podem condicionar a atividade privada; o planejamento geral, por sua vez, tem força determinante no setor público e orientação indicativa no setor privado.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Caso e alternativas próprios; contraste editorial com Q-REAL-CONST-22-L02-UNIFAP2026-027; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-22-001; CF, arts. 170, caput, III, IV, V e VI, e 174 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-22-L02-UNIFAP2026-027",
+            "fonteNormativa": "CF, arts. 170, caput, III, IV, V e VI, e 174 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; ambos são princípios do art. 170.",
+            "revisor": "Revisão editorial interna por ChatGPT; rubrica estimada, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-22-02",
+          "id": "Q-CONST-22-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Exploração estatal de atividade econômica e titularidade de serviço público não são institutos equivalentes. A primeira é excepcional no regime do art. 173; a segunda admite execução direta ou delegação nos termos do art. 175. O privilégio fiscal não extensivo ao setor privado é vedado às empresas referidas no art. 173.",
+              "distratores": "Incorreta. O art. 173 condiciona exploração direta, e o art. 175 exige licitação para delegação por concessão ou permissão. Incorreta. O § 2º proíbe privilégios fiscais não extensivos ao setor privado; a natureza estatal não justifica o benefício exclusivo. Incorreta. O requisito licitatório se refere à delegação do serviço, e o art. 173 não permite exploração direta irrestrita. Correta. A análise separa exploração econômica em mercado e prestação de serviço público; aplica a condição material, a isonomia fiscal e o procedimento de delegação. Incorreta. O art. 175 admite prestação delegada mediante licitação; o tribunal de contas não substitui os requisitos constitucionais e legais de exploração econômica.",
+              "explicacoes": "Exploração estatal de atividade econômica e titularidade de serviço público não são institutos equivalentes. A primeira é excepcional no regime do art. 173; a segunda admite execução direta ou delegação nos termos do art. 175. O privilégio fiscal não extensivo ao setor privado é vedado às empresas referidas no art. 173. Uma concessão de serviço de titularidade estadual exige licitação e disciplina contratual conforme a lei. A permissão de serviço público está dispensada de licitação por ser distinta da concessão? Não; ambas se submetem ao art. 175.",
+              "metodologia": "Aplicar em contexto inédito; referência de técnica de cobrança Q-REAL-CONST-22-L02-UNIFAP2026-027, calibração Q-REAL-CONST-22-L02-UNIFAP2026-027; Selecionar aplicação válida de Atuação estatal na economia e serviços públicos em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha.. Comparação de pressupostos e limites, com situação e alternativas autorais.",
+              "dificuldade": "Aplicar em contexto inédito; Confundir regime de atividade econômica concorrencial e prestação de serviço público delegado.; distinguir requisitos, competência e consequências.",
+              "originalidade": "Redação própria, sem reprodução literal das referências metodológicas lidas (Q-REAL-CONST-22-L02-UNIFAP2026-027); triagem cumulativa no CI.",
+              "curriculo": "CONST-22-002; classica; Selecionar aplicação válida de Atuação estatal na economia e serviços públicos em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Exploração estatal de atividade econômica e titularidade de serviço público não são institutos equivalentes. A primeira é excepcional no regime do art. 173; a segunda admite execução direta ou delegação nos termos do art. 175. O privilégio fiscal não extensivo ao setor privado é vedado às empresas referidas no art. 173.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Caso e alternativas próprios; contraste editorial com Q-REAL-CONST-22-L02-UNIFAP2026-027; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-22-002; CF, arts. 173, caput, §§ 1º e 2º, e 175 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-22-L02-UNIFAP2026-027",
+            "fonteNormativa": "CF, arts. 173, caput, §§ 1º e 2º, e 175 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; ambas se submetem ao art. 175.",
+            "revisor": "Revisão editorial interna por ChatGPT; rubrica estimada, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-22-03",
+          "id": "Q-CONST-22-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O regime constitucional dos agentes comunitários e de combate às endemias passou a conter garantia expressa contra contratação precária, com exceção delimitada. É preciso distinguir seleção para ingresso regular e contratação temporária em emergência legalmente caracterizada.",
+              "distratores": "Correta. O § 4º admite processo seletivo público, e o novo § 4º-A veda contratação temporária ou terceirizada, exceto emergência em saúde pública na forma da lei; o § 4º-B prevê regime dos servidores efetivos. Incorreta. A mera carência ordinária de pessoal não corresponde à exceção específica de emergência. A EC 140 acrescentou expressamente esse limite e não aboliu o procedimento seletivo do § 4º.",
+              "explicacoes": "O regime constitucional dos agentes comunitários e de combate às endemias passou a conter garantia expressa contra contratação precária, com exceção delimitada. É preciso distinguir seleção para ingresso regular e contratação temporária em emergência legalmente caracterizada. O município pode planejar seleção regular para recompor equipes permanentes de atenção básica. A vedação constitucional de terceirização alcança também agentes de combate às endemias? Sim, nos termos do § 4º-A.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência de técnica de cobrança Q-REAL-CONST-22-L02-UNIFAP2026-033, calibração Q-REAL-CONST-22-L02-UNIFAP2026-027; Examinar limites, requisitos ou caso-limite pertinente a Saúde e SUS; verificar qual condição altera a conclusão.. Comparação de pressupostos e limites, com situação e alternativas autorais.",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Tratar insuficiência crônica de pessoal como emergência excepcional ou aplicar apenas a redação anterior à EC 140.; distinguir requisitos, competência e consequências.",
+              "originalidade": "Redação própria, sem reprodução literal das referências metodológicas lidas (Q-REAL-CONST-22-L02-UNIFAP2026-033); triagem cumulativa no CI.",
+              "curriculo": "CONST-22-004; ce; Examinar limites, requisitos ou caso-limite pertinente a Saúde e SUS; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "O regime constitucional dos agentes comunitários e de combate às endemias passou a conter garantia expressa contra contratação precária, com exceção delimitada. É preciso distinguir seleção para ingresso regular e contratação temporária em emergência legalmente caracterizada.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Caso e alternativas próprios; contraste editorial com Q-REAL-CONST-22-L02-UNIFAP2026-033; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-22-004; CF, art. 198, §§ 4º, 4º-A e 4º-B; EC 140/2026 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc140.htm; referência metodológica Q-REAL-CONST-22-L02-UNIFAP2026-033",
+            "fonteNormativa": "CF, art. 198, §§ 4º, 4º-A e 4º-B; EC 140/2026 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc140.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Sim, nos termos do § 4º-A.",
+            "revisor": "Revisão editorial interna por ChatGPT; rubrica estimada, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-22-04",
+          "id": "Q-CONST-22-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A seguridade reúne saúde, previdência e assistência. A previdência protege riscos sociais mediante regime contributivo, enquanto a assistência se destina a necessidades sociais nos termos da lei. O BPC possui fundamento assistencial e não se converte em aposentadoria por corresponder a um salário mínimo.",
+              "distratores": "Incorreta. A estrutura contributiva do RGPS está correta, mas III também distingue corretamente o benefício assistencial. Incorreta. III é verdadeira; II contraria o art. 203, que prevê assistência independentemente de contribuição, e I é verdadeira. Correta. A previdência do RGPS tem natureza contributiva e o benefício do art. 203, V, é assistencial, condicionado aos requisitos legais, não a contribuições. Incorreta. I procede; II confunde previdência com assistência e exclui III indevidamente. Incorreta. II é falsa: a assistência social destina-se a quem necessitar dela independentemente de contribuição à seguridade.",
+              "explicacoes": "A seguridade reúne saúde, previdência e assistência. A previdência protege riscos sociais mediante regime contributivo, enquanto a assistência se destina a necessidades sociais nos termos da lei. O BPC possui fundamento assistencial e não se converte em aposentadoria por corresponder a um salário mínimo. Pessoa idosa que satisfaz critérios legais de benefício assistencial não precisa demonstrar histórico contributivo ao RGPS para recebê-lo. O BPC é benefício previdenciário de aposentadoria? Não; é benefício assistencial.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência de técnica de cobrança Q-REAL-CONST-22-L02-UNIFAP2026-027, calibração Q-REAL-CONST-22-L02-UNIFAP2026-027; Julgar proposições sobre Previdência e assistência social, com combinação de regra, condição e consequência; cada proposição deve ser independente.. Comparação de pressupostos e limites, com situação e alternativas autorais.",
+              "dificuldade": "Julgar proposições parcialmente corretas; Usar a fonte de financiamento coletivo para presumir contribuição prévia do beneficiário.; distinguir requisitos, competência e consequências.",
+              "originalidade": "Redação própria, sem reprodução literal das referências metodológicas lidas (Q-REAL-CONST-22-L02-UNIFAP2026-027); triagem cumulativa no CI.",
+              "curriculo": "CONST-22-005; afirmacoes; Julgar proposições sobre Previdência e assistência social, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "A seguridade reúne saúde, previdência e assistência. A previdência protege riscos sociais mediante regime contributivo, enquanto a assistência se destina a necessidades sociais nos termos da lei. O BPC possui fundamento assistencial e não se converte em aposentadoria por corresponder a um salário mínimo.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Caso e alternativas próprios; contraste editorial com Q-REAL-CONST-22-L02-UNIFAP2026-027; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-22-005; CF, arts. 194, 201, caput, e 203, caput e V — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-22-L02-UNIFAP2026-027",
+            "fonteNormativa": "CF, arts. 194, 201, caput, e 203, caput e V — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; é benefício assistencial.",
+            "revisor": "Revisão editorial interna por ChatGPT; rubrica estimada, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-22-05",
+          "id": "Q-CONST-22-007-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O art. 225 combina prevenção, proteção de áreas, recuperação de dano mineral e responsabilidade ambiental. O estudo prévio deve ter publicidade; a reserva legal para alterar ou suprimir área protegida não é suprida por mero ato executivo. As esferas sancionatórias não eliminam a obrigação de reparar.",
+              "distratores": "Incorreta. Alteração ou supressão de espaço especialmente protegido depende de lei; licenciamento não afasta o dever constitucional de reparar dano. Incorreta. O estudo prévio é exigido para atividade potencialmente causadora de significativa degradação; benefícios econômicos não afastam o requisito nem a obrigação reparatória. Incorreta. Estudo não substitui a reserva legal para redução de espaço protegido; o § 3º alcança pessoas físicas e jurídicas. Incorreta. A Constituição admite sanções penais e administrativas independentemente da obrigação de reparar danos; não estabelece essa exclusão automática. Correta. Os requisitos de proteção territorial, avaliação de impacto e reparação coexistem; sanções não substituem recuperação ambiental.",
+              "explicacoes": "O art. 225 combina prevenção, proteção de áreas, recuperação de dano mineral e responsabilidade ambiental. O estudo prévio deve ter publicidade; a reserva legal para alterar ou suprimir área protegida não é suprida por mero ato executivo. As esferas sancionatórias não eliminam a obrigação de reparar. A imposição de multa ambiental não dispensa restauração do dano causado pela mineração. A obrigação constitucional de recuperação mineral depende necessariamente de condenação penal? Não; decorre do art. 225, § 2º.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência de técnica de cobrança Q-REAL-CONST-22-L02-UNIFAP2026-027, calibração Q-REAL-CONST-22-L02-UNIFAP2026-027; Interpretar detalhe relevante de Meio ambiente; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença.. Comparação de pressupostos e limites, com situação e alternativas autorais.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Confundir licenciamento preventivo, alteração territorial e reparação posterior.; distinguir requisitos, competência e consequências.",
+              "originalidade": "Redação própria, sem reprodução literal das referências metodológicas lidas (Q-REAL-CONST-22-L02-UNIFAP2026-027); triagem cumulativa no CI.",
+              "curriculo": "CONST-22-007; classica; Interpretar detalhe relevante de Meio ambiente; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "O art. 225 combina prevenção, proteção de áreas, recuperação de dano mineral e responsabilidade ambiental. O estudo prévio deve ter publicidade; a reserva legal para alterar ou suprimir área protegida não é suprida por mero ato executivo. As esferas sancionatórias não eliminam a obrigação de reparar.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Caso e alternativas próprios; contraste editorial com Q-REAL-CONST-22-L02-UNIFAP2026-027; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-22-007; CF, art. 225, § 1º, III e IV, e §§ 2º e 3º — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-22-L02-UNIFAP2026-027",
+            "fonteNormativa": "CF, art. 225, § 1º, III e IV, e §§ 2º e 3º — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; decorre do art. 225, § 2º.",
+            "revisor": "Revisão editorial interna por ChatGPT; rubrica estimada, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-22-06",
+          "id": "Q-CONST-22-003-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A seguridade é financiada pela sociedade, de forma direta e indireta. A criação, majoração ou extensão de benefício ou serviço exige fonte de custeio total; contribuições do art. 195 observam a noventena nos termos do § 6º, e a assistência não pressupõe contribuição pessoal.",
+              "distratores": "Correta. A cobrança da contribuição majorada observa noventa dias, a criação de benefício exige fonte integral e a assistência não depende de contribuição pessoal. Incorreta. A última relação procede; o prazo da contribuição é questão de anterioridade e a criação de benefício trata de fonte de custeio. Incorreta. A anterioridade está correta, mas ausência de fonte de custeio é problema do § 5º, enquanto a ausência de contribuição individual é compatível com assistência. Incorreta. A criação do benefício está bem classificada; a cobrança tributária não se resolve pelo caráter assistencial e a prestação assistencial não depende de noventena. Incorreta. A sequência confunde exigibilidade tributária, equilíbrio financeiro da seguridade e condição de acesso à assistência.",
+              "explicacoes": "A seguridade é financiada pela sociedade, de forma direta e indireta. A criação, majoração ou extensão de benefício ou serviço exige fonte de custeio total; contribuições do art. 195 observam a noventena nos termos do § 6º, e a assistência não pressupõe contribuição pessoal. Uma contribuição social nova do art. 195, fora de regra especial, não pode ser exigida antes de decorridos noventa dias da publicação. A falta de contribuição individual impede automaticamente toda prestação assistencial? Não.",
+              "metodologia": "Integrar conceitos em etapas; referência de técnica de cobrança Q-REAL-CONST-22-L04-CRT2026-032, calibração Q-REAL-CONST-22-L02-UNIFAP2026-027; Integrar Seguridade social e contribuições sociais a Previdência e assistência social em duas etapas verificáveis, com resultado intermediário e conclusão.. Comparação de pressupostos e limites, com situação e alternativas autorais.",
+              "dificuldade": "Integrar conceitos em etapas; Confundir financiamento coletivo, requisito de criação de benefício e acesso individual.; distinguir requisitos, competência e consequências.",
+              "originalidade": "Redação própria, sem reprodução literal das referências metodológicas lidas (Q-REAL-CONST-22-L04-CRT2026-032); triagem cumulativa no CI.",
+              "curriculo": "CONST-22-003; associacao; Integrar Seguridade social e contribuições sociais a Previdência e assistência social em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A seguridade é financiada pela sociedade, de forma direta e indireta. A criação, majoração ou extensão de benefício ou serviço exige fonte de custeio total; contribuições do art. 195 observam a noventena nos termos do § 6º, e a assistência não pressupõe contribuição pessoal.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Caso e alternativas próprios; contraste editorial com Q-REAL-CONST-22-L04-CRT2026-032; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-22-003; CF, arts. 194, 195, §§ 5º e 6º, 201 e 203 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-22-L04-CRT2026-032",
+            "fonteNormativa": "CF, arts. 194, 195, §§ 5º e 6º, 201 e 203 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "revisor": "Revisão editorial interna por ChatGPT; rubrica estimada, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-22-07",
+          "id": "Q-CONST-22-008-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A obrigatoriedade escolar dos quatro aos dezessete anos não elimina o direito das crianças menores à creche. O STF reconheceu no Tema 548 o dever estatal de assegurar atendimento em creche e pré-escola e a possibilidade de exigência individual. A prioridade absoluta reforça o dever de proteção.",
+              "distratores": "Incorreta. A educação infantil de zero a cinco anos é direito constitucional; a faixa de escolaridade obrigatória não delimita todo dever estatal de oferta. Incorreta. O Município atua prioritariamente no ensino fundamental e na educação infantil; o dever público não é exclusivamente federal. Correta. O art. 208, IV, protege a primeira infância; o Tema 548 reconhece a aplicabilidade direta e a exigibilidade do direito à educação infantil, e o art. 227 prevê prioridade. Incorreta. O art. 227 atribui o dever à família, sociedade e Estado, abrangendo educação e outros direitos. Incorreta. A efetividade do direito não depende de autorização congressual individual; a oferta educacional segue competências federativas e a garantia constitucional.",
+              "explicacoes": "A obrigatoriedade escolar dos quatro aos dezessete anos não elimina o direito das crianças menores à creche. O STF reconheceu no Tema 548 o dever estatal de assegurar atendimento em creche e pré-escola e a possibilidade de exigência individual. A prioridade absoluta reforça o dever de proteção. Uma criança de dois anos tem direito constitucional à oferta de creche, embora não esteja na faixa de matrícula obrigatória. A educação infantil é mera diretriz programática inexigível? Não; o Tema 548 reconhece sua exigibilidade.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência de técnica de cobrança Q-REAL-CONST-22-L01-UFT2026-014, calibração Q-REAL-CONST-22-L02-UNIFAP2026-027; Resolver situação nova sobre Família, infância, juventude, idosos e povos indígenas articulada a Educação, cultura e desporto em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis.. Comparação de pressupostos e limites, com situação e alternativas autorais.",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Confundir idade de matrícula obrigatória e extensão do direito à educação infantil.; distinguir requisitos, competência e consequências.",
+              "originalidade": "Redação própria, sem reprodução literal das referências metodológicas lidas (Q-REAL-CONST-22-L01-UFT2026-014); triagem cumulativa no CI.",
+              "curriculo": "CONST-22-008; classica; Resolver situação nova sobre Família, infância, juventude, idosos e povos indígenas articulada a Educação, cultura e desporto em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "A obrigatoriedade escolar dos quatro aos dezessete anos não elimina o direito das crianças menores à creche. O STF reconheceu no Tema 548 o dever estatal de assegurar atendimento em creche e pré-escola e a possibilidade de exigência individual. A prioridade absoluta reforça o dever de proteção.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Caso e alternativas próprios; contraste editorial com Q-REAL-CONST-22-L01-UFT2026-014; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-22-008; CF, arts. 208, I e IV, 211, § 2º, e 227, caput; STF, Tema 548 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=548; referência metodológica Q-REAL-CONST-22-L01-UFT2026-014",
+            "fonteNormativa": "CF, arts. 208, I e IV, 211, § 2º, e 227, caput; STF, Tema 548 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=548",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; o Tema 548 reconhece sua exigibilidade.",
+            "revisor": "Revisão editorial interna por ChatGPT; rubrica estimada, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-054",
+      "disciplina": "const",
+      "modulos": [
+        "CONST-23"
+      ],
+      "arquivos": [
+        "disciplinas/const/js/data/expansao-2f/dif-054.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-CONST-23-01",
+          "id": "Q-CONST-23-004-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A autonomia estadual é exercida dentro da repartição constitucional e da separação de Poderes. A CE/RN reserva à Assembleia a sustação de atos normativos exorbitantes do Executivo e distingue essa atribuição das matérias legislativas que seguem sanção ou veto.",
+              "distratores": "Incorreta. A sustação do ato exorbitante é competência privativa da Assembleia, exercida sem sanção; a lei comum segue deliberação e sanção ou veto. Correta. Os arts. 35, V, e 37 da CE/RN distinguem competência privativa e matérias sujeitas à sanção, preservados os demais requisitos de iniciativa. Incorreta. O TCE auxilia controle externo, mas não exerce essa competência legislativa nem a sanção executiva. Incorreta. A competência expressa refere-se aos atos normativos do Executivo estadual exorbitantes; autonomia estadual não depende de autorização genérica da União. Incorreta. Separação de Poderes convive com controles recíprocos constitucionais; a função legislativa comum não se exerce por decreto do Executivo.",
+              "explicacoes": "A autonomia estadual é exercida dentro da repartição constitucional e da separação de Poderes. A CE/RN reserva à Assembleia a sustação de atos normativos exorbitantes do Executivo e distingue essa atribuição das matérias legislativas que seguem sanção ou veto. A Assembleia pode exercer a competência de sustação sem pedir sanção ao autor do ato exorbitante. O art. 37 da CE/RN exige sanção para as atribuições privativas do art. 35? Não; ressalva expressamente essas atribuições.",
+              "metodologia": "Diferenciar conceitos próximos; referência de técnica de cobrança Q-REAL-CONST-23-L08-GRAN-Q2593478, calibração Q-REAL-CONST-23-L08-GRAN-Q2593478; Contrastar Assembleia Legislativa com conceito próximo (Princípios e organização estadual); exigir distinção por propriedade e aplicação.. Comparação de pressupostos e limites, com situação e alternativas autorais.",
+              "dificuldade": "Diferenciar conceitos próximos; Tratar toda deliberação legislativa como lei dependente de sanção.; distinguir requisitos, competência e consequências.",
+              "originalidade": "Redação própria, sem reprodução literal das referências metodológicas lidas (Q-REAL-CONST-23-L08-GRAN-Q2593478); triagem cumulativa no CI.",
+              "curriculo": "CONST-23-004; classica; Contrastar Assembleia Legislativa com conceito próximo (Princípios e organização estadual); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "A autonomia estadual é exercida dentro da repartição constitucional e da separação de Poderes. A CE/RN reserva à Assembleia a sustação de atos normativos exorbitantes do Executivo e distingue essa atribuição das matérias legislativas que seguem sanção ou veto.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Caso e alternativas próprios; contraste editorial com Q-REAL-CONST-23-L08-GRAN-Q2593478; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-23-004; CF, arts. 2º, 25 e 27; CE/RN, arts. 2º, 34, 35, V, e 37 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.al.rn.leg.br/documentos/Constituicao_Estadual-2023%20-%202024.pdf; referência metodológica Q-REAL-CONST-23-L08-GRAN-Q2593478",
+            "fonteNormativa": "CF, arts. 2º, 25 e 27; CE/RN, arts. 2º, 34, 35, V, e 37 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.al.rn.leg.br/documentos/Constituicao_Estadual-2023%20-%202024.pdf",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; ressalva expressamente essas atribuições.",
+            "revisor": "Revisão editorial interna por ChatGPT; rubrica estimada, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-23-02",
+          "id": "Q-CONST-23-005-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A iniciativa reservada do Governador abrange criação de cargos e aumento remuneratório da administração direta e autárquica. Sua competência regulamentar não permite inovar em matéria submetida a reserva legal. Iniciativa, aprovação e regulamentação são etapas distintas.",
+              "distratores": "Incorreta. A reserva de iniciativa não é superada pelo quórum; remuneração depende de lei específica, nos termos constitucionais. Incorreta. Direção superior não afasta reserva de lei para fixação ou alteração remuneratória; decreto regulamentar executa lei. Incorreta. A hipótese é de autarquia do Executivo estadual, não do Judiciário; a CE/RN reserva a iniciativa ao Governador. Correta. A CE/RN separa iniciativa privativa, deliberação legislativa e competência regulamentar; a remuneração exige lei específica, CF, art. 37, X. Incorreta. A personalidade jurídica autárquica não elimina a regra expressa de iniciativa reservada do art. 46.",
+              "explicacoes": "A iniciativa reservada do Governador abrange criação de cargos e aumento remuneratório da administração direta e autárquica. Sua competência regulamentar não permite inovar em matéria submetida a reserva legal. Iniciativa, aprovação e regulamentação são etapas distintas. Decreto pode detalhar procedimentos de execução de lei sem criar aumento de remuneração não previsto nela. O aumento remuneratório de autarquia estadual pode ser iniciado livremente por deputado? Não; é matéria de iniciativa privativa do Governador.",
+              "metodologia": "Aplicar em contexto inédito; referência de técnica de cobrança Q-REAL-CONST-23-L08-GRAN-Q2593480, calibração Q-REAL-CONST-23-L08-GRAN-Q2593478; Selecionar aplicação válida de Governador e Poder Executivo estadual em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha.. Comparação de pressupostos e limites, com situação e alternativas autorais.",
+              "dificuldade": "Aplicar em contexto inédito; Confundir poder de direção administrativa com autorização de alteração remuneratória unilateral.; distinguir requisitos, competência e consequências.",
+              "originalidade": "Redação própria, sem reprodução literal das referências metodológicas lidas (Q-REAL-CONST-23-L08-GRAN-Q2593480); triagem cumulativa no CI.",
+              "curriculo": "CONST-23-005; classica; Selecionar aplicação válida de Governador e Poder Executivo estadual em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "A iniciativa reservada do Governador abrange criação de cargos e aumento remuneratório da administração direta e autárquica. Sua competência regulamentar não permite inovar em matéria submetida a reserva legal. Iniciativa, aprovação e regulamentação são etapas distintas.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Caso e alternativas próprios; contraste editorial com Q-REAL-CONST-23-L08-GRAN-Q2593480; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-23-005; CF, arts. 2º, 37, X, e 61, § 1º, II, a; CE/RN, arts. 46, § 1º, II, a, e 64, III a VI — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.al.rn.leg.br/documentos/Constituicao_Estadual-2023%20-%202024.pdf; referência metodológica Q-REAL-CONST-23-L08-GRAN-Q2593480",
+            "fonteNormativa": "CF, arts. 2º, 37, X, e 61, § 1º, II, a; CE/RN, arts. 46, § 1º, II, a, e 64, III a VI — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.al.rn.leg.br/documentos/Constituicao_Estadual-2023%20-%202024.pdf",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; é matéria de iniciativa privativa do Governador.",
+            "revisor": "Revisão editorial interna por ChatGPT; rubrica estimada, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-23-03",
+          "id": "Q-CONST-23-001-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A auto-organização estadual permite constituição própria e competências não vedadas pela CF. Não permite secessão ou negação da autonomia municipal, pois a Federação brasileira é indissolúvel e integra entes autônomos, não soberanos isoladamente.",
+              "distratores": "Correta. A Constituição estadual reconhece autonomia do Estado e dos Municípios dentro da Federação indissolúvel; competência remanescente não é soberania nem poder de tutela geral sobre entes autônomos. Incorreta. A autonomia tem limites federativos. A soberania pertence à República Federativa do Brasil e a organização municipal é constitucionalmente autônoma, ressalvados mecanismos específicos como intervenção nas hipóteses constitucionais.",
+              "explicacoes": "A auto-organização estadual permite constituição própria e competências não vedadas pela CF. Não permite secessão ou negação da autonomia municipal, pois a Federação brasileira é indissolúvel e integra entes autônomos, não soberanos isoladamente. O RN pode instituir normas em competência residual, observadas as vedações da CF. A autonomia estadual torna facultativa a observância dos princípios federais? Não.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência de técnica de cobrança Q-REAL-CONST-23-L08-GRAN-Q2593483, calibração Q-REAL-CONST-23-L08-GRAN-Q2593480; Examinar limites, requisitos ou caso-limite pertinente a Princípios e organização estadual; verificar qual condição altera a conclusão.. Comparação de pressupostos e limites, com situação e alternativas autorais.",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Confundir autonomia constitucional com soberania ou hierarquia entre entes federados.; distinguir requisitos, competência e consequências.",
+              "originalidade": "Redação própria, sem reprodução literal das referências metodológicas lidas (Q-REAL-CONST-23-L08-GRAN-Q2593483); triagem cumulativa no CI.",
+              "curriculo": "CONST-23-001; ce; Examinar limites, requisitos ou caso-limite pertinente a Princípios e organização estadual; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A auto-organização estadual permite constituição própria e competências não vedadas pela CF. Não permite secessão ou negação da autonomia municipal, pois a Federação brasileira é indissolúvel e integra entes autônomos, não soberanos isoladamente.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Caso e alternativas próprios; contraste editorial com Q-REAL-CONST-23-L08-GRAN-Q2593483; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-23-001; CF, arts. 1º, 18 e 25, caput e § 1º; CE/RN, arts. 1º, 2º e 18 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.al.rn.leg.br/documentos/Constituicao_Estadual-2023%20-%202024.pdf; referência metodológica Q-REAL-CONST-23-L08-GRAN-Q2593483",
+            "fonteNormativa": "CF, arts. 1º, 18 e 25, caput e § 1º; CE/RN, arts. 1º, 2º e 18 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.al.rn.leg.br/documentos/Constituicao_Estadual-2023%20-%202024.pdf",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "revisor": "Revisão editorial interna por ChatGPT; rubrica estimada, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-23-04",
+          "id": "Q-CONST-23-007-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Controle externo a cargo da Assembleia e competências próprias do TCE coexistem. A CE/RN atribui parecer prévio sobre contas anuais do Governador e julgamento de contas de administradores. A EC 139/2026 explicitou o caráter permanente dos tribunais e vedou sua extinção.",
+              "distratores": "Incorreta. I está correta, mas II também expressa competência própria de julgamento de contas dos responsáveis por recursos públicos. Incorreta. II procede; III viola a vedação federal de extinção do tribunal e I deve ser incluída. Correta. O art. 53 distingue parecer prévio sobre contas anuais do Governador e julgamento das contas de administradores; a EC 139 reafirma permanência do tribunal e veda sua extinção. Incorreta. I é verdadeira, porém III contradiz a redação do art. 75; II não pode ser excluída. Incorreta. III torna a combinação falsa: auxílio ao Legislativo não significa disponibilidade institucional do tribunal pelo Parlamento.",
+              "explicacoes": "Controle externo a cargo da Assembleia e competências próprias do TCE coexistem. A CE/RN atribui parecer prévio sobre contas anuais do Governador e julgamento de contas de administradores. A EC 139/2026 explicitou o caráter permanente dos tribunais e vedou sua extinção. O parecer prévio das contas anuais não se identifica com julgamento das contas do gestor de autarquia. Uma emenda estadual pode extinguir o TCE em razão de economia orçamentária? Não; a vedação está expressa no art. 75 da CF.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência de técnica de cobrança Q-REAL-CONST-23-L08-GRAN-Q683336, calibração Q-REAL-CONST-23-L08-GRAN-Q2593478; Julgar proposições sobre Fiscalização estadual e Tribunal de Contas, com combinação de regra, condição e consequência; cada proposição deve ser independente.. Comparação de pressupostos e limites, com situação e alternativas autorais.",
+              "dificuldade": "Julgar proposições parcialmente corretas; Confundir função de auxílio com subordinação ou confundir parecer e julgamento.; distinguir requisitos, competência e consequências.",
+              "originalidade": "Redação própria, sem reprodução literal das referências metodológicas lidas (Q-REAL-CONST-23-L08-GRAN-Q683336); triagem cumulativa no CI.",
+              "curriculo": "CONST-23-007; afirmacoes; Julgar proposições sobre Fiscalização estadual e Tribunal de Contas, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "Controle externo a cargo da Assembleia e competências próprias do TCE coexistem. A CE/RN atribui parecer prévio sobre contas anuais do Governador e julgamento de contas de administradores. A EC 139/2026 explicitou o caráter permanente dos tribunais e vedou sua extinção.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Caso e alternativas próprios; contraste editorial com Q-REAL-CONST-23-L08-GRAN-Q683336; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-23-007; CF, arts. 71, I e II, e 75 (EC 139/2026); CE/RN, art. 53, I e II — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.al.rn.leg.br/documentos/Constituicao_Estadual-2023%20-%202024.pdf ; https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc139.htm; referência metodológica Q-REAL-CONST-23-L08-GRAN-Q683336",
+            "fonteNormativa": "CF, arts. 71, I e II, e 75 (EC 139/2026); CE/RN, art. 53, I e II — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.al.rn.leg.br/documentos/Constituicao_Estadual-2023%20-%202024.pdf ; https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc139.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; a vedação está expressa no art. 75 da CF.",
+            "revisor": "Revisão editorial interna por ChatGPT; rubrica estimada, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-23-05",
+          "id": "Q-CONST-23-006-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A EC estadual 26/2026 alterou o parágrafo único do art. 70, remetendo a composição do Tribunal a lei complementar de sua iniciativa. É essencial distinguir vigência da mudança constitucional e eventual edição posterior de lei que altere concretamente o número de integrantes.",
+              "distratores": "Incorreta. O novo parágrafo único exige lei complementar de iniciativa do Tribunal; decreto executivo não é o instrumento previsto. Incorreta. A EC 26 entrou em vigor na publicação e substituiu a regra constitucional anterior por reserva de lei complementar de iniciativa do Tribunal. Incorreta. A nova redação especifica lei complementar e iniciativa do TJRN; a flexibilidade não elimina requisitos formais. Incorreta. A iniciativa é do próprio Tribunal; o Ministério Público não substitui o Poder Judiciário nesse procedimento. Correta. A EC 26, vigente desde 10/12/2026, prevê expressamente essa via, compatível com a autonomia organizatória do Judiciário.",
+              "explicacoes": "A EC estadual 26/2026 alterou o parágrafo único do art. 70, remetendo a composição do Tribunal a lei complementar de sua iniciativa. É essencial distinguir vigência da mudança constitucional e eventual edição posterior de lei que altere concretamente o número de integrantes. Uma proposta de ampliação de vagas no TJRN deve tramitar pelo instrumento e iniciativa definidos na nova redação. A EC 26 criou automaticamente determinado número novo de desembargadores? Não; a composição será definida em lei complementar de iniciativa do Tribunal.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência de técnica de cobrança Q-REAL-CONST-23-L08-GRAN-Q683335, calibração Q-REAL-CONST-23-L08-GRAN-Q683335; Interpretar detalhe relevante de Judiciário e funções essenciais à Justiça estaduais; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença.. Comparação de pressupostos e limites, com situação e alternativas autorais.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Aplicar a redação de 2024 como vigente ou confundir flexibilidade legislativa com livre iniciativa executiva.; distinguir requisitos, competência e consequências.",
+              "originalidade": "Redação própria, sem reprodução literal das referências metodológicas lidas (Q-REAL-CONST-23-L08-GRAN-Q683335); triagem cumulativa no CI.",
+              "curriculo": "CONST-23-006; classica; Interpretar detalhe relevante de Judiciário e funções essenciais à Justiça estaduais; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "A EC estadual 26/2026 alterou o parágrafo único do art. 70, remetendo a composição do Tribunal a lei complementar de sua iniciativa. É essencial distinguir vigência da mudança constitucional e eventual edição posterior de lei que altere concretamente o número de integrantes.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Caso e alternativas próprios; contraste editorial com Q-REAL-CONST-23-L08-GRAN-Q683335; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-23-006; CF, art. 96, II; CE/RN, art. 70, parágrafo único, com EC estadual 26/2026, publicada em 10/12/2026 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.al.rn.leg.br/documentos/Constituicao_Estadual-2023%20-%202024.pdf ; https://dle.al.rn.leg.br/visualizacao/CDC6B63A-0411-448C-B6F4-FA41CD7BAC9C-N; referência metodológica Q-REAL-CONST-23-L08-GRAN-Q683335",
+            "fonteNormativa": "CF, art. 96, II; CE/RN, art. 70, parágrafo único, com EC estadual 26/2026, publicada em 10/12/2026 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.al.rn.leg.br/documentos/Constituicao_Estadual-2023%20-%202024.pdf ; https://dle.al.rn.leg.br/visualizacao/CDC6B63A-0411-448C-B6F4-FA41CD7BAC9C-N",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; a composição será definida em lei complementar de iniciativa do Tribunal.",
+            "revisor": "Revisão editorial interna por ChatGPT; rubrica estimada, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-23-06",
+          "id": "Q-CONST-23-002-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A autonomia do RN abrange competências expressas, residuais e organização regional dentro da CF. O art. 18 da CE/RN trata de gás e microrregiões; o art. 26 submete o ingresso regular em cargo efetivo ao concurso. Uma competência material não elimina requisitos constitucionais de pessoal.",
+              "distratores": "Correta. Microrregião exige lei complementar estadual; cargo efetivo exige concurso; gás canalizado é competência estadual expressa. Incorreta. O provimento está correto, mas microrregião não é exploração de gás e gás canalizado não é criação de agrupamento territorial. Incorreta. A microrregião está correta; a admissão de servidor se sujeita a concurso e a concessão de gás é atividade de competência estadual. Incorreta. Gás está corretamente associado, mas a integração territorial não é concurso e o provimento efetivo não é instituição de microrregião. Incorreta. As três relações trocam competência de serviço, instrumento de organização regional e requisito de ingresso no serviço público.",
+              "explicacoes": "A autonomia do RN abrange competências expressas, residuais e organização regional dentro da CF. O art. 18 da CE/RN trata de gás e microrregiões; o art. 26 submete o ingresso regular em cargo efetivo ao concurso. Uma competência material não elimina requisitos constitucionais de pessoal. O Estado pode instituir microrregião de Municípios limítrofes por lei complementar, sem suprimir a autonomia local. A competência estadual sobre gás canalizado elimina a necessidade de concurso para prover cargo efetivo do órgão regulador? Não.",
+              "metodologia": "Integrar conceitos em etapas; referência de técnica de cobrança Q-REAL-CONST-23-L08-GRAN-Q387425, calibração Q-REAL-CONST-23-L08-GRAN-Q387425; Integrar Competências e autonomia do RN a Administração pública e servidores estaduais em duas etapas verificáveis, com resultado intermediário e conclusão.. Comparação de pressupostos e limites, com situação e alternativas autorais.",
+              "dificuldade": "Integrar conceitos em etapas; Confundir competência para prestar serviço, integração regional e provimento de cargo.; distinguir requisitos, competência e consequências.",
+              "originalidade": "Redação própria, sem reprodução literal das referências metodológicas lidas (Q-REAL-CONST-23-L08-GRAN-Q387425); triagem cumulativa no CI.",
+              "curriculo": "CONST-23-002; associacao; Integrar Competências e autonomia do RN a Administração pública e servidores estaduais em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A autonomia do RN abrange competências expressas, residuais e organização regional dentro da CF. O art. 18 da CE/RN trata de gás e microrregiões; o art. 26 submete o ingresso regular em cargo efetivo ao concurso. Uma competência material não elimina requisitos constitucionais de pessoal.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Caso e alternativas próprios; contraste editorial com Q-REAL-CONST-23-L08-GRAN-Q387425; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-23-002; CF, arts. 25, §§ 1º a 3º, 37, II, e 30, V; CE/RN, arts. 18, I e III, e 26, II — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.al.rn.leg.br/documentos/Constituicao_Estadual-2023%20-%202024.pdf; referência metodológica Q-REAL-CONST-23-L08-GRAN-Q387425",
+            "fonteNormativa": "CF, arts. 25, §§ 1º a 3º, 37, II, e 30, V; CE/RN, arts. 18, I e III, e 26, II — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.al.rn.leg.br/documentos/Constituicao_Estadual-2023%20-%202024.pdf",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "revisor": "Revisão editorial interna por ChatGPT; rubrica estimada, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-23-07",
+          "id": "Q-CONST-23-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A EC federal 138/2025 ampliou a hipótese de professor com outro cargo de qualquer natureza; a EC estadual 25, publicada em 10/12/2026, atualizou a alínea b do art. 26, XVI. A verificação dos demais requisitos permanece necessária. A PGE, não o MP, representa o ente e assessora juridicamente o Executivo.",
+              "distratores": "Incorreta. A EC 138 federal e a EC 25 estadual substituíram a exigência de cargo técnico ou científico; o MP não representa judicialmente entidades públicas. Incorreta. A compatibilidade permanece requisito; Defensoria atua na assistência jurídica, não na representação ordinária da pessoa jurídica estadual. Correta. O art. 26, XVI, b, atualizado admite outro cargo de qualquer natureza; a PGE exerce funções de representação e assessoramento do Estado, nos limites constitucionais. Incorreta. A nova alínea b aplica-se ao cargo de professor em geral; a alínea d trata especificamente de militar estadual. O Judiciário não substitui a PGE na consultoria do Executivo. Incorreta. O texto contempla professor com outro cargo de qualquer natureza; aprovação em concurso e compatibilidade não são substituídas por autorização da PGE.",
+              "explicacoes": "A EC federal 138/2025 ampliou a hipótese de professor com outro cargo de qualquer natureza; a EC estadual 25, publicada em 10/12/2026, atualizou a alínea b do art. 26, XVI. A verificação dos demais requisitos permanece necessária. A PGE, não o MP, representa o ente e assessora juridicamente o Executivo. Professora estadual e cargo administrativo distinto podem ser acumuláveis quando atendidos os pressupostos constitucionais e legais. A alteração da alínea b eliminou a exigência de compatibilidade de horários? Não.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência de técnica de cobrança Q-REAL-CONST-23-L08-GRAN-Q2593478, calibração Q-REAL-CONST-23-L08-GRAN-Q2593478; Resolver situação nova sobre Administração pública e servidores estaduais articulada a Judiciário e funções essenciais à Justiça estaduais em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis.. Comparação de pressupostos e limites, com situação e alternativas autorais.",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Usar a exigência revogada de cargo técnico e confundir advocacia pública com Ministério Público.; distinguir requisitos, competência e consequências.",
+              "originalidade": "Redação própria, sem reprodução literal das referências metodológicas lidas (Q-REAL-CONST-23-L08-GRAN-Q2593478); triagem cumulativa no CI.",
+              "curriculo": "CONST-23-003; classica; Resolver situação nova sobre Administração pública e servidores estaduais articulada a Judiciário e funções essenciais à Justiça estaduais em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "A EC federal 138/2025 ampliou a hipótese de professor com outro cargo de qualquer natureza; a EC estadual 25, publicada em 10/12/2026, atualizou a alínea b do art. 26, XVI. A verificação dos demais requisitos permanece necessária. A PGE, não o MP, representa o ente e assessora juridicamente o Executivo.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Caso e alternativas próprios; contraste editorial com Q-REAL-CONST-23-L08-GRAN-Q2593478; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-23-003; CF, arts. 37, XVI, b (EC 138/2025), 129, IX, e 132; CE/RN, arts. 26, XVI, b (EC 25/2026), e 86-87 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.al.rn.leg.br/documentos/Constituicao_Estadual-2023%20-%202024.pdf ; https://dle.al.rn.leg.br/visualizacao/CDC6B63A-0411-448C-B6F4-FA41CD7BAC9C-N ; https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc138.htm; referência metodológica Q-REAL-CONST-23-L08-GRAN-Q2593478",
+            "fonteNormativa": "CF, arts. 37, XVI, b (EC 138/2025), 129, IX, e 132; CE/RN, arts. 26, XVI, b (EC 25/2026), e 86-87 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.al.rn.leg.br/documentos/Constituicao_Estadual-2023%20-%202024.pdf ; https://dle.al.rn.leg.br/visualizacao/CDC6B63A-0411-448C-B6F4-FA41CD7BAC9C-N ; https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc138.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "revisor": "Revisão editorial interna por ChatGPT; rubrica estimada, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        }
+      ]
     }
   ]
 }
