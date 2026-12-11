@@ -2904,6 +2904,650 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-006",
+      "disciplina": "adm",
+      "modulos": [
+        "ADM-10",
+        "ADM-11"
+      ],
+      "arquivos": [
+        "js/data/expansao-2f/dif-006.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-ADM-10-01",
+          "id": "Q-ADM-10-004-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 10,
+              "curriculo": 10
+            },
+            "pontuacao": 97.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A: 78, posição 76; B: 36, posição 40. Apenas A cruza o gatilho. C distingue classe e código.",
+              "distratores": "Somar estoques de uma classe como se seus itens fossem substituíveis ou comparar o saldo apenas à reserva. Cada alternativa tem explicação específica.",
+              "explicacoes": "Fundamento, cinco comentários individualizados, conceito, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-10-CRA-PR-2026-048; Q-REAL-ADM-10-UFAC-2026-060. CRA-PR-048 calcula um ponto de pedido; UFAC-060 associa controles a efeitos. O novo caso usa dois itens não substituíveis, posição de estoque e decisão comparativa, não repete o cálculo unitário.",
+              "dificuldade": "Diferenciar conceitos próximos: A: 78, posição 76; B: 36, posição 40. Apenas A cruza o gatilho. C distingue classe e código.",
+              "originalidade": "CRA-PR-048 calcula um ponto de pedido; UFAC-060 associa controles a efeitos. O novo caso usa dois itens não substituíveis, posição de estoque e decisão comparativa, não repete o cálculo unitário. Revisão qualitativa dos 99 enunciados dos módulos e comparação com casos DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-10-004: Estoque de segurança, ponto de pedido e giro; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "A: 78, posição 76; B: 36, posição 40. Apenas A cruza o gatilho. C distingue classe e código.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "CRA-PR-048 calcula um ponto de pedido; UFAC-060 associa controles a efeitos. O novo caso usa dois itens não substituíveis, posição de estoque e decisão comparativa, não repete o cálculo unitário.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "sim, pois a política aciona reposição na igualdade ou abaixo do ponto de pedido.",
+            "fonteConceitual": "js/data/administracao/adm-10-lessons.js, ADM-10-004; referências metodológicas Q-REAL-ADM-10-CRA-PR-2026-048; Q-REAL-ADM-10-UFAC-2026-060. Regras internas explicitadas nos enunciados quando necessárias; sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-10-02",
+          "id": "Q-ADM-10-001-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 97,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "X/Y equivalentes confirmados; Z resistência inferior. A consolida com histórico e mantém Z separado.",
+              "distratores": "Confundir semelhança dimensional com equivalência funcional e simplificação com exclusão de histórico. Cada alternativa tem explicação específica.",
+              "explicacoes": "Fundamento, cinco comentários individualizados, conceito, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-10-CRA-PR-2026-046; Q-REAL-ADM-10-IFPI-2026-049. CRA-PR-046 distingue etapas cadastrais; IFPI-049 relaciona características a decisões de estoque. Novo item trata saneamento de duplicidades com rastreabilidade, não apenas definição de classificação.",
+              "dificuldade": "Aplicar em contexto inédito: X/Y equivalentes confirmados; Z resistência inferior. A consolida com histórico e mantém Z separado.",
+              "originalidade": "CRA-PR-046 distingue etapas cadastrais; IFPI-049 relaciona características a decisões de estoque. Novo item trata saneamento de duplicidades com rastreabilidade, não apenas definição de classificação. Revisão qualitativa dos 99 enunciados dos módulos e comparação com casos DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-10-001: Classificação, especificação e codificação de materiais; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "X/Y equivalentes confirmados; Z resistência inferior. A consolida com histórico e mantém Z separado.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "CRA-PR-046 distingue etapas cadastrais; IFPI-049 relaciona características a decisões de estoque. Novo item trata saneamento de duplicidades com rastreabilidade, não apenas definição de classificação.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; a diferença funcional exige identificação distinta.",
+            "fonteConceitual": "js/data/administracao/adm-10-lessons.js, ADM-10-001; referências metodológicas Q-REAL-ADM-10-CRA-PR-2026-046; Q-REAL-ADM-10-IFPI-2026-049. Regras internas explicitadas nos enunciados quando necessárias; sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-10-03",
+          "id": "Q-ADM-10-006-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 10,
+              "curriculo": 10
+            },
+            "pontuacao": 97.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Remessa temporária com retorno; norma não autoriza baixa. D conserva tombamento e registra guarda de ambos os equipamentos.",
+              "distratores": "Confundir remessa externa temporária com saída definitiva, ou atribuir novo tombamento ao retorno do mesmo bem. Cada alternativa tem explicação específica.",
+              "explicacoes": "Fundamento, cinco comentários individualizados, conceito, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-10-UNIRIO-2026-055; Q-REAL-ADM-10-UFAC-2026-036. UNIRIO-055 e UFAC-036 abordam divergências e baixas; o novo caso é remessa documentada para reparo e empréstimo temporário sob norma interna privada, evitando replicar desaparecimento de bens ou presumir regra jurídica pública.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Remessa temporária com retorno; norma não autoriza baixa. D conserva tombamento e registra guarda de ambos os equipamentos.",
+              "originalidade": "UNIRIO-055 e UFAC-036 abordam divergências e baixas; o novo caso é remessa documentada para reparo e empréstimo temporário sob norma interna privada, evitando replicar desaparecimento de bens ou presumir regra jurídica pública. Revisão qualitativa dos 99 enunciados dos módulos e comparação com casos DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-10-006: Bens patrimoniais: registro, tombamento e baixa; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Remessa temporária com retorno; norma não autoriza baixa. D conserva tombamento e registra guarda de ambos os equipamentos.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "UNIRIO-055 e UFAC-036 abordam divergências e baixas; o novo caso é remessa documentada para reparo e empréstimo temporário sob norma interna privada, evitando replicar desaparecimento de bens ou presumir regra jurídica pública.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; a recomendação não equivale à autorização registrada e à comprovação de saída definitiva exigidas para a alienação.",
+            "fonteConceitual": "js/data/administracao/adm-10-lessons.js, ADM-10-006; referências metodológicas Q-REAL-ADM-10-UNIRIO-2026-055; Q-REAL-ADM-10-UFAC-2026-036. Regras internas explicitadas nos enunciados quando necessárias; sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-10-04",
+          "id": "Q-ADM-10-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 10,
+              "curriculo": 10
+            },
+            "pontuacao": 97.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I,V: 120−5=115; II,F: causa não comprovada; III,V; IV,V. B.",
+              "distratores": "Comparar saldo inicial com contagem posterior sem considerar movimentos ou atribuir causa específica a uma diferença não investigada. Cada alternativa tem explicação específica.",
+              "explicacoes": "Fundamento, cinco comentários individualizados, conceito, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-10-UFAC-2026-033. UFAC-033 trata conciliação patrimonial e física; o novo item usa inventário com movimentos durante a contagem e reconciliação temporal, não enumeração de bens não localizados.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I,V: 120−5=115; II,F: causa não comprovada; III,V; IV,V. B.",
+              "originalidade": "UFAC-033 trata conciliação patrimonial e física; o novo item usa inventário com movimentos durante a contagem e reconciliação temporal, não enumeração de bens não localizados. Revisão qualitativa dos 99 enunciados dos módulos e comparação com casos DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-10-005: Inventário e almoxarifado; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "I,V: 120−5=115; II,F: causa não comprovada; III,V; IV,V. B.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "UFAC-033 trata conciliação patrimonial e física; o novo item usa inventário com movimentos durante a contagem e reconciliação temporal, não enumeração de bens não localizados.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "115 esperadas menos 113 físicas, duas unidades a apurar.",
+            "fonteConceitual": "js/data/administracao/adm-10-lessons.js, ADM-10-005; referências metodológicas Q-REAL-ADM-10-UFAC-2026-033. Regras internas explicitadas nos enunciados quando necessárias; sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-10-05",
+          "id": "Q-ADM-10-003-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 10,
+              "curriculo": 10
+            },
+            "pontuacao": 97.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Vencimento=4; valor anual 6000 versus 2000=1; paralisação=2; antiguidade de entrada=3. E.",
+              "distratores": "Classificar todo item caro como crítico ou presumir que o lote mais antigo sempre vence primeiro. Cada alternativa tem explicação específica.",
+              "explicacoes": "Fundamento, cinco comentários individualizados, conceito, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-10-UFAC-2026-041. UFAC-041 recomenda controle diferenciado por características. Novo item exige comparar quatro critérios com cálculo monetário e ordem de lotes, não confundir ABC com validade.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Vencimento=4; valor anual 6000 versus 2000=1; paralisação=2; antiguidade de entrada=3. E.",
+              "originalidade": "UFAC-041 recomenda controle diferenciado por características. Novo item exige comparar quatro critérios com cálculo monetário e ordem de lotes, não confundir ABC com validade. Revisão qualitativa dos 99 enunciados dos módulos e comparação com casos DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-10-003: Gestão e controle de estoques; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Vencimento=4; valor anual 6000 versus 2000=1; paralisação=2; antiguidade de entrada=3. E.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "UFAC-041 recomenda controle diferenciado por características. Novo item exige comparar quatro critérios com cálculo monetário e ordem de lotes, não confundir ABC com validade.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "o de ontem, por vencer antes, se ambos estiverem aptos ao uso.",
+            "fonteConceitual": "js/data/administracao/adm-10-lessons.js, ADM-10-003; referências metodológicas Q-REAL-ADM-10-UFAC-2026-041. Regras internas explicitadas nos enunciados quando necessárias; sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-10-06",
+          "id": "Q-ADM-10-002-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 10,
+              "curriculo": 10
+            },
+            "pontuacao": 97.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "20×12=240; 240−36=204 aprovadas; 36 segregadas. B aplica unidade, especificação e regra de aceitação.",
+              "distratores": "Confundir caixa com unidade, entrega física com aceitação, ou alterar especificação para ocultar não conformidade. Cada alternativa tem explicação específica.",
+              "explicacoes": "Fundamento, cinco comentários individualizados, conceito, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-10-UNIRIO-2026-065; Q-REAL-ADM-10-CRA-PR-2026-047. UNIRIO-065 trata acurácia e armazenagem; CRA-PR-047 aborda organização de compras. Novo caso usa conversão de embalagem, aceitação parcial expressamente prevista e controle de não conformes.",
+              "dificuldade": "Integrar conceitos em etapas: 20×12=240; 240−36=204 aprovadas; 36 segregadas. B aplica unidade, especificação e regra de aceitação.",
+              "originalidade": "UNIRIO-065 trata acurácia e armazenagem; CRA-PR-047 aborda organização de compras. Novo caso usa conversão de embalagem, aceitação parcial expressamente prevista e controle de não conformes. Revisão qualitativa dos 99 enunciados dos módulos e comparação com casos DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-10-002: Compras, recebimento e armazenagem; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "20×12=240; 240−36=204 aprovadas; 36 segregadas. B aplica unidade, especificação e regra de aceitação.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "UNIRIO-065 trata acurácia e armazenagem; CRA-PR-047 aborda organização de compras. Novo caso usa conversão de embalagem, aceitação parcial expressamente prevista e controle de não conformes.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "204−12=192 unidades, distinguindo aprovadas de livres para novas requisições.",
+            "fonteConceitual": "js/data/administracao/adm-10-lessons.js, ADM-10-002; referências metodológicas Q-REAL-ADM-10-UNIRIO-2026-065; Q-REAL-ADM-10-CRA-PR-2026-047. Regras internas explicitadas nos enunciados quando necessárias; sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-10-07",
+          "id": "Q-ADM-10-004-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 97,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "M=12, N=6; atrasos e quatro rupturas em M justificam revisão de parâmetros. D não confunde giro com disponibilidade.",
+              "distratores": "Tratar giro máximo como objetivo absoluto e copiar parâmetros de um código para outro sem considerar suas condições. Cada alternativa tem explicação específica.",
+              "explicacoes": "Fundamento, cinco comentários individualizados, conceito, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-10-IFC-2026-054; Q-REAL-ADM-10-IFPI-2026-049. IFC-054 distingue giro, PP e segurança; IFPI-049 discute particularidades do ressuprimento. Novo caso contrasta giro e ruptura e evita copiar a conta de ponto de pedido do item 01.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: M=12, N=6; atrasos e quatro rupturas em M justificam revisão de parâmetros. D não confunde giro com disponibilidade.",
+              "originalidade": "IFC-054 distingue giro, PP e segurança; IFPI-049 discute particularidades do ressuprimento. Novo caso contrasta giro e ruptura e evita copiar a conta de ponto de pedido do item 01. Revisão qualitativa dos 99 enunciados dos módulos e comparação com casos DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-10-004: Estoque de segurança, ponto de pedido e giro; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "M=12, N=6; atrasos e quatro rupturas em M justificam revisão de parâmetros. D não confunde giro com disponibilidade.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "IFC-054 distingue giro, PP e segurança; IFPI-049 discute particularidades do ressuprimento. Novo caso contrasta giro e ruptura e evita copiar a conta de ponto de pedido do item 01.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "dez vezes ao ano; a queda não demonstra piora sem examinar disponibilidade e custos.",
+            "fonteConceitual": "js/data/administracao/adm-10-lessons.js, ADM-10-004; referências metodológicas Q-REAL-ADM-10-IFC-2026-054; Q-REAL-ADM-10-IFPI-2026-049. Regras internas explicitadas nos enunciados quando necessárias; sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-11-01",
+          "id": "Q-ADM-11-002-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 10,
+              "curriculo": 10
+            },
+            "pontuacao": 97.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A vende manutenção; B pesquisa e usa manutenção como suporte. C distingue finalidade e restrição.",
+              "distratores": "Confundir importância operacional ou posição de gargalo com a classificação finalística. Cada alternativa tem explicação específica.",
+              "explicacoes": "Fundamento, cinco comentários individualizados, conceito, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-11-UFT-2026-050; Q-REAL-ADM-11-UFAC-2026-058. UFT-050 identifica área-meio; UFAC-058 aborda integração. Novo caso compara a mesma atividade em duas missões e distingue criticidade da finalidade.",
+              "dificuldade": "Diferenciar conceitos próximos: A vende manutenção; B pesquisa e usa manutenção como suporte. C distingue finalidade e restrição.",
+              "originalidade": "UFT-050 identifica área-meio; UFAC-058 aborda integração. Novo caso compara a mesma atividade em duas missões e distingue criticidade da finalidade. Revisão qualitativa dos 99 enunciados dos módulos e comparação com casos DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-11-002: Processos finalísticos e de apoio; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "A vende manutenção; B pesquisa e usa manutenção como suporte. C distingue finalidade e restrição.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "UFT-050 identifica área-meio; UFAC-058 aborda integração. Novo caso compara a mesma atividade em duas missões e distingue criticidade da finalidade.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; a relação com sua missão continua sendo de apoio, mesmo mudando o executor.",
+            "fonteConceitual": "js/data/administracao/adm-11-lessons.js, ADM-11-002; referências metodológicas Q-REAL-ADM-11-UFT-2026-050; Q-REAL-ADM-11-UFAC-2026-058. Regras internas explicitadas nos enunciados quando necessárias; sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-11-02",
+          "id": "Q-ADM-11-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 10,
+              "curriculo": 10
+            },
+            "pontuacao": 97.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Resultado real 68%; média local 92,33% não o substitui. A integra ID, marcos, interfaces e coordenação sem abolir hierarquia.",
+              "distratores": "Calcular média de indicadores de etapas como se fosse nível de serviço integral ou confundir dono do processo com substituto obrigatório de chefias. Cada alternativa tem explicação específica.",
+              "explicacoes": "Fundamento, cinco comentários individualizados, conceito, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-11-SEFA-PR-2026-024; Q-REAL-ADM-11-UFAC-2026-058. SEFA-PR-024 aborda BPM e hierarquia; UFAC-058 discute padronização. Novo caso explicita relógios locais que excluem espera e coordenação por identificador, não apenas gargalo de capacidade do DIF-002.",
+              "dificuldade": "Aplicar em contexto inédito: Resultado real 68%; média local 92,33% não o substitui. A integra ID, marcos, interfaces e coordenação sem abolir hierarquia.",
+              "originalidade": "SEFA-PR-024 aborda BPM e hierarquia; UFAC-058 discute padronização. Novo caso explicita relógios locais que excluem espera e coordenação por identificador, não apenas gargalo de capacidade do DIF-002. Revisão qualitativa dos 99 enunciados dos módulos e comparação com casos DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-11-003: Gestão por processos; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Resultado real 68%; média local 92,33% não o substitui. A integra ID, marcos, interfaces e coordenação sem abolir hierarquia.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "SEFA-PR-024 aborda BPM e hierarquia; UFAC-058 discute padronização. Novo caso explicita relógios locais que excluem espera e coordenação por identificador, não apenas gargalo de capacidade do DIF-002.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; esperas de transferência não incluídas podem provocar atraso.",
+            "fonteConceitual": "js/data/administracao/adm-11-lessons.js, ADM-11-003; referências metodológicas Q-REAL-ADM-11-SEFA-PR-2026-024; Q-REAL-ADM-11-UFAC-2026-058. Regras internas explicitadas nos enunciados quando necessárias; sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-11-03",
+          "id": "Q-ADM-11-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 10,
+              "curriculo": 10
+            },
+            "pontuacao": 97.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Atual inclui reserva direta observada; futuro volta à verificação e encerra sem reserva na desistência. D.",
+              "distratores": "Ocultar desvios no mapa atual ou representar solicitação de correção como aprovação automática. Cada alternativa tem explicação específica.",
+              "explicacoes": "Fundamento, cinco comentários individualizados, conceito, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-11-UNIFESP-2026-041; Q-REAL-ADM-11-UFAC-2026-058. UNIFESP-041 reconhece ferramenta de mapeamento; UFAC-058 aborda fluxos. Novo caso exige diferença entre AS-IS e TO-BE e duas saídas condicionais, sem copiar identificação de símbolos.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Atual inclui reserva direta observada; futuro volta à verificação e encerra sem reserva na desistência. D.",
+              "originalidade": "UNIFESP-041 reconhece ferramenta de mapeamento; UFAC-058 aborda fluxos. Novo caso exige diferença entre AS-IS e TO-BE e duas saídas condicionais, sem copiar identificação de símbolos. Revisão qualitativa dos 99 enunciados dos módulos e comparação com casos DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-11-004: Mapeamento e fluxogramas; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Atual inclui reserva direta observada; futuro volta à verificação e encerra sem reserva na desistência. D.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "UNIFESP-041 reconhece ferramenta de mapeamento; UFAC-058 aborda fluxos. Novo caso exige diferença entre AS-IS e TO-BE e duas saídas condicionais, sem copiar identificação de símbolos.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; a nova decisão deve respeitar o resultado da verificação.",
+            "fonteConceitual": "js/data/administracao/adm-11-lessons.js, ADM-11-004; referências metodológicas Q-REAL-ADM-11-UNIFESP-2026-041; Q-REAL-ADM-11-UFAC-2026-058. Regras internas explicitadas nos enunciados quando necessárias; sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-11-04",
+          "id": "Q-ADM-11-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 10,
+              "curriculo": 10
+            },
+            "pontuacao": 97.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A=2×300/10=60; B=300/6=50; B ampliada=100; global depois=60. I,V; II,V; III,F; IV,V. C.",
+              "distratores": "Confundir tempo individual com capacidade total em postos paralelos ou tomar capacidade ampliada de uma etapa como vazão global. Cada alternativa tem explicação específica.",
+              "explicacoes": "Fundamento, cinco comentários individualizados, conceito, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-11-UFAC-2026-058. UFAC-058 explora integração e padrões. O DIF-002 já tratou capacidades sucessivas dadas; aqui a capacidade é derivada de tempos, postos paralelos e mudança de restrição, exigindo raciocínio adicional.",
+              "dificuldade": "Julgar proposições parcialmente corretas: A=2×300/10=60; B=300/6=50; B ampliada=100; global depois=60. I,V; II,V; III,F; IV,V. C.",
+              "originalidade": "UFAC-058 explora integração e padrões. O DIF-002 já tratou capacidades sucessivas dadas; aqui a capacidade é derivada de tempos, postos paralelos e mudança de restrição, exigindo raciocínio adicional. Revisão qualitativa dos 99 enunciados dos módulos e comparação com casos DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-11-005: Gargalos e melhoria de processos; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "A=2×300/10=60; B=300/6=50; B ampliada=100; global depois=60. I,V; II,V; III,F; IV,V. C.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "UFAC-058 explora integração e padrões. O DIF-002 já tratou capacidades sucessivas dadas; aqui a capacidade é derivada de tempos, postos paralelos e mudança de restrição, exigindo raciocínio adicional.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "min(90,100)=90 amostras por dia em regime estável.",
+            "fonteConceitual": "js/data/administracao/adm-11-lessons.js, ADM-11-005; referências metodológicas Q-REAL-ADM-11-UFAC-2026-058. Regras internas explicitadas nos enunciados quando necessárias; sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-11-05",
+          "id": "Q-ADM-11-001-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9.5,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 94.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Fluxo completo=1; grupo de ações=2; operação elementar=3; instrução=4. E.",
+              "distratores": "Confundir a instrução escrita com a tarefa realizada ou tomar uma atividade interna como todo o processo. Cada alternativa tem explicação específica.",
+              "explicacoes": "Fundamento, cinco comentários individualizados, conceito, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-11-UFAM-2026-045. UFAM-045 trata rotinas e documentação; novo item fixa granularidade explícita e distingue execução de instrução com quatro registros do mesmo fluxo, sem copiar definições.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Fluxo completo=1; grupo de ações=2; operação elementar=3; instrução=4. E.",
+              "originalidade": "UFAM-045 trata rotinas e documentação; novo item fixa granularidade explícita e distingue execução de instrução com quatro registros do mesmo fluxo, sem copiar definições. Revisão qualitativa dos 99 enunciados dos módulos e comparação com casos DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-11-001: Processos, atividades, tarefas e procedimentos; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Fluxo completo=1; grupo de ações=2; operação elementar=3; instrução=4. E.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "UFAM-045 trata rotinas e documentação; novo item fixa granularidade explícita e distingue execução de instrução com quatro registros do mesmo fluxo, sem copiar definições.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; continua descrevendo como executar ações, mesmo com abrangência maior.",
+            "fonteConceitual": "js/data/administracao/adm-11-lessons.js, ADM-11-001; referências metodológicas Q-REAL-ADM-11-UFAM-2026-045. Regras internas explicitadas nos enunciados quando necessárias; sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-11-06",
+          "id": "Q-ADM-11-002-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 97,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Inicial min(40,40,30)=30; equipamento ampliado=30; kits 42→40. E associa finalidade e restrição de insumo.",
+              "distratores": "Somar recursos complementares ou pressupor que investimentos finalísticos sejam sempre prioritários. Cada alternativa tem explicação específica.",
+              "explicacoes": "Fundamento, cinco comentários individualizados, conceito, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-11-IFPI-2026-047; Q-REAL-ADM-11-UFAM-2026-045. IFPI-047 identifica processos de suporte; UFAM-045 trata organização de rotinas. Novo caso usa insumo consumido por resultado e demanda como limite, distinto de etapas sucessivas do DIF-002 e do item 04.",
+              "dificuldade": "Integrar conceitos em etapas: Inicial min(40,40,30)=30; equipamento ampliado=30; kits 42→40. E associa finalidade e restrição de insumo.",
+              "originalidade": "IFPI-047 identifica processos de suporte; UFAM-045 trata organização de rotinas. Novo caso usa insumo consumido por resultado e demanda como limite, distinto de etapas sucessivas do DIF-002 e do item 04. Revisão qualitativa dos 99 enunciados dos módulos e comparação com casos DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-11-002: Processos finalísticos e de apoio; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Inicial min(40,40,30)=30; equipamento ampliado=30; kits 42→40. E associa finalidade e restrição de insumo.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "IFPI-047 identifica processos de suporte; UFAM-045 trata organização de rotinas. Novo caso usa insumo consumido por resultado e demanda como limite, distinto de etapas sucessivas do DIF-002 e do item 04.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "40, limitada pela capacidade técnica.",
+            "fonteConceitual": "js/data/administracao/adm-11-lessons.js, ADM-11-002; referências metodológicas Q-REAL-ADM-11-IFPI-2026-047; Q-REAL-ADM-11-UFAM-2026-045. Regras internas explicitadas nos enunciados quando necessárias; sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-11-07",
+          "id": "Q-ADM-11-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 10,
+              "curriculo": 10
+            },
+            "pontuacao": 97.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Redigitação não obrigatória; verificação independente exigida. E remove apenas redundância, atualiza procedimentos e mede resultado.",
+              "distratores": "Eliminar controles juntamente com tarefas redundantes ou manter uma duplicação só porque consta de um manual. Cada alternativa tem explicação específica.",
+              "explicacoes": "Fundamento, cinco comentários individualizados, conceito, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-11-UFT-2026-033; Q-REAL-ADM-11-UFAC-2026-058. UFT-033 trata redução de trabalho sem valor; UFAC-058 trata formalização. Novo caso distingue tarefa redundante de controle independente obrigatório, evitando confundir redução de etapas com melhoria automática.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Redigitação não obrigatória; verificação independente exigida. E remove apenas redundância, atualiza procedimentos e mede resultado.",
+              "originalidade": "UFT-033 trata redução de trabalho sem valor; UFAC-058 trata formalização. Novo caso distingue tarefa redundante de controle independente obrigatório, evitando confundir redução de etapas com melhoria automática. Revisão qualitativa dos 99 enunciados dos módulos e comparação com casos DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-11-003: Gestão por processos; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Redigitação não obrigatória; verificação independente exigida. E remove apenas redundância, atualiza procedimentos e mede resultado.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "UFT-033 trata redução de trabalho sem valor; UFAC-058 trata formalização. Novo caso distingue tarefa redundante de controle independente obrigatório, evitando confundir redução de etapas com melhoria automática.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; primeiro validar a alternativa ou manter controle compensatório adequado até corrigir a falha.",
+            "fonteConceitual": "js/data/administracao/adm-11-lessons.js, ADM-11-003; referências metodológicas Q-REAL-ADM-11-UFT-2026-033; Q-REAL-ADM-11-UFAC-2026-058. Regras internas explicitadas nos enunciados quando necessárias; sem aplicação normativa específica."
+          }
+        }
+      ]
     }
   ]
 }
