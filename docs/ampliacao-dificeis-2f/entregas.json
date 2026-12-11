@@ -31342,6 +31342,1350 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-051",
+      "disciplina": "const",
+      "modulos": [
+        "CONST-17",
+        "CONST-18"
+      ],
+      "arquivos": [
+        "disciplinas/const/js/data/expansao-2f/dif-051.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-CONST-17-01",
+          "id": "Q-CONST-17-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O art. 79 separa auxílio por missão especial, exercício provisório em impedimento e investidura definitiva diante de vaga; a eleição conjunta não torna os dois cotitulares do cargo presidencial.",
+              "distratores": "Incorreta. A missão especial não altera a titularidade; o impedimento não abre vaga, e a renúncia com Vice disponível não exige eleição. Correta. A missão especial é auxílio; o impedimento leva ao exercício temporário da Presidência; a renúncia abre vaga e o Vice assume a titularidade. Incorreta. Sucessão pressupõe vaga definitiva, enquanto a substituição decorre de impedimento temporário; a sequência inverte os institutos. Incorreta. A convocação para missão não transfere a chefia do Executivo e a eleição congressual exige dupla vacância nos dois últimos anos. Incorreta. A chamada do Presidente da Câmara só ocorre quando Presidente e Vice estão impedidos ou os cargos estão vagos, não havendo impedimento do Vice no caso.",
+              "explicacoes": "O art. 79 separa auxílio por missão especial, exercício provisório em impedimento e investidura definitiva diante de vaga; a eleição conjunta não torna os dois cotitulares do cargo presidencial. Se o Vice representar o Presidente em uma missão diplomática específica, isso por si só não o torna Presidente em exercício. Se o Presidente falecer e o Vice estiver apto, há dupla vacância? Não; o Vice sucede o Presidente.",
+              "metodologia": "Diferenciar conceitos próximos; referência de técnica de cobrança Q-REAL-CONST-04-L01-UFT2026-028, calibração Q-REAL-CONST-04-L01-UFT2026-028; caso, conteúdo e alternativas novos; Contrastar Presidente e Vice-Presidente com conceito próximo (Eleição, mandato, sucessão e substituição); exigir distinção por propriedade e aplicação.",
+              "dificuldade": "Diferenciar conceitos próximos; Confundir exercício provisório e titularidade definitiva.; comparar pressupostos e consequências, com atenção às exceções.",
+              "originalidade": "Caso redigido para esta entrega, distinto dos enunciados metodológicos consultados (Q-REAL-CONST-04-L01-UFT2026-028); sujeito à triagem cumulativa.",
+              "curriculo": "CONST-17-001; classica; Contrastar Presidente e Vice-Presidente com conceito próximo (Eleição, mandato, sucessão e substituição); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "O art. 79 separa auxílio por missão especial, exercício provisório em impedimento e investidura definitiva diante de vaga; a eleição conjunta não torna os dois cotitulares do cargo presidencial.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Construção autoral com situação e opções próprias; comparação editorial com Q-REAL-CONST-04-L01-UFT2026-028; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-17-001; CF, arts. 77, § 1º, e 79 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-04-L01-UFT2026-028",
+            "fonteNormativa": "CF, arts. 77, § 1º, e 79 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; o Vice sucede o Presidente.",
+            "revisor": "Revisão editorial interna por ChatGPT; estimativa de dificuldade e rubrica, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-17-02",
+          "id": "Q-CONST-17-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O marco temporal é a abertura da última vaga, não da primeira. A ordem de exercício interino não se confunde com a eleição para preencher definitivamente os cargos; no terceiro ano, a eleição é congressual e para mandato residual.",
+              "distratores": "Incorreta. A dupla vacância apenas se configura em agosto e ocorre nos dois últimos anos; o STF vem depois do Senado na ordem de substituição. Incorreta. O Senado pode assumir interinamente, mas não sucede definitivamente; a eleição nessa hipótese é indireta. Incorreta. A Constituição atribui a eleição ao Congresso Nacional, e o prazo dos dois últimos anos é de trinta dias. Correta. O art. 80 coloca o Presidente do Senado depois do da Câmara; o art. 81, §§ 1º e 2º, determina eleição congressual e mandato residual. Incorreta. O Presidente do Senado precede o do STF, e os eleitos não iniciam novo período de quatro anos.",
+              "explicacoes": "O marco temporal é a abertura da última vaga, não da primeira. A ordem de exercício interino não se confunde com a eleição para preencher definitivamente os cargos; no terceiro ano, a eleição é congressual e para mandato residual. Dupla vacância no primeiro ano exige eleição noventa dias depois da última vaga. O prazo de trinta dias conta da renúncia anterior do Vice? Não; conta da última vaga.",
+              "metodologia": "Aplicar em contexto inédito; referência de técnica de cobrança Q-REAL-CONST-04-L07-Q3545062, calibração Q-REAL-CONST-04-L01-UFT2026-028; caso, conteúdo e alternativas novos; Selecionar aplicação válida de Eleição, mandato, sucessão e substituição em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha.",
+              "dificuldade": "Aplicar em contexto inédito; Contar prazo da primeira vaga ou tratar substituto interino como sucessor definitivo.; comparar pressupostos e consequências, com atenção às exceções.",
+              "originalidade": "Caso redigido para esta entrega, distinto dos enunciados metodológicos consultados (Q-REAL-CONST-04-L07-Q3545062); sujeito à triagem cumulativa.",
+              "curriculo": "CONST-17-002; classica; Selecionar aplicação válida de Eleição, mandato, sucessão e substituição em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "O marco temporal é a abertura da última vaga, não da primeira. A ordem de exercício interino não se confunde com a eleição para preencher definitivamente os cargos; no terceiro ano, a eleição é congressual e para mandato residual.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Construção autoral com situação e opções próprias; comparação editorial com Q-REAL-CONST-04-L07-Q3545062; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-17-002; CF, arts. 80 e 81 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-04-L07-Q3545062",
+            "fonteNormativa": "CF, arts. 80 e 81 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; conta da última vaga.",
+            "revisor": "Revisão editorial interna por ChatGPT; estimativa de dificuldade e rubrica, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-17-03",
+          "id": "Q-CONST-17-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Decreto autônomo e delegação são filtros cumulativos. O inciso VI admite extinção de cargos vagos; o parágrafo único enumera VI, XII e primeira parte do XXV, sem incluir XXIX, introduzido pela EC 142/2026.",
+              "distratores": "Correta. A extinção de cargos vagos integra o inciso VI, b, que é delegável; o inciso XXIX foi acrescentado pela EC 142 e não integra a enumeração do parágrafo único. Incorreta. A conclusão seria diferente se o ato extinguisse cargo ocupado ou se a competência delegada estivesse fora dos incisos autorizados; no enunciado, a primeira está prevista e a segunda foi corretamente excluída.",
+              "explicacoes": "Decreto autônomo e delegação são filtros cumulativos. O inciso VI admite extinção de cargos vagos; o parágrafo único enumera VI, XII e primeira parte do XXV, sem incluir XXIX, introduzido pela EC 142/2026. Um Ministro pode receber delegação para prover cargos federais, nos limites do inciso XXV, primeira parte. A fixação da Política Nacional de Inteligência passou a integrar o rol de competências delegáveis do parágrafo único? Não; o inciso XXIX não foi incluído no rol.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência de técnica de cobrança Q-REAL-CONST-16-L11-GRAN-Q4776405, calibração Q-REAL-CONST-16-L11-GRAN-Q4776405; caso, conteúdo e alternativas novos; Examinar limites, requisitos ou caso-limite pertinente a Competências presidenciais; verificar qual condição altera a conclusão.",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Generalizar a delegabilidade de todas as competências privativas do Presidente.; comparar pressupostos e consequências, com atenção às exceções.",
+              "originalidade": "Caso redigido para esta entrega, distinto dos enunciados metodológicos consultados (Q-REAL-CONST-16-L11-GRAN-Q4776405); sujeito à triagem cumulativa.",
+              "curriculo": "CONST-17-003; ce; Examinar limites, requisitos ou caso-limite pertinente a Competências presidenciais; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Decreto autônomo e delegação são filtros cumulativos. O inciso VI admite extinção de cargos vagos; o parágrafo único enumera VI, XII e primeira parte do XXV, sem incluir XXIX, introduzido pela EC 142/2026.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Construção autoral com situação e opções próprias; comparação editorial com Q-REAL-CONST-16-L11-GRAN-Q4776405; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-17-003; CF, art. 84, VI, XXV e XXIX e parágrafo único; EC 142/2026 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm; referência metodológica Q-REAL-CONST-16-L11-GRAN-Q4776405",
+            "fonteNormativa": "CF, art. 84, VI, XXV e XXIX e parágrafo único; EC 142/2026 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; o inciso XXIX não foi incluído no rol.",
+            "revisor": "Revisão editorial interna por ChatGPT; estimativa de dificuldade e rubrica, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-17-04",
+          "id": "Q-CONST-17-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A Câmara funciona como instância de autorização por dois terços. Em crime comum, a suspensão decorre do recebimento da denúncia ou queixa no STF; em responsabilidade, da instauração no Senado. O retorno após 180 dias não encerra o processo.",
+              "distratores": "Incorreta. I é verdadeira, mas III também é: o prazo constitucional limita a suspensão, não a duração do processo. Incorreta. II é falsa, pois há marcos distintos de suspensão; III é verdadeira, mas I também deve ser incluída. Correta. I identifica a autorização parlamentar; III aplica o § 2º. II confunde a autorização com recebimento da acusação no STF ou instauração no Senado. Incorreta. I está correta, porém II antecipa indevidamente a suspensão e deixa de reconhecer a regra de III. Incorreta. A presença de duas proposições corretas não salva II: a Câmara autoriza, mas não instaura por si o processo no Senado nem recebe a denúncia no STF.",
+              "explicacoes": "A Câmara funciona como instância de autorização por dois terços. Em crime comum, a suspensão decorre do recebimento da denúncia ou queixa no STF; em responsabilidade, da instauração no Senado. O retorno após 180 dias não encerra o processo. Se a Câmara autorizar a acusação por crime comum, mas o STF ainda não receber a denúncia, o marco do afastamento não se consumou. O decurso de 180 dias impõe arquivamento automático? Não; cessa a suspensão, sem prejuízo da continuidade.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência de técnica de cobrança Q-REAL-CONST-12-L01-UFT2026-022, calibração Q-REAL-CONST-12-L01-UFT2026-022; caso, conteúdo e alternativas novos; Julgar proposições sobre Responsabilização do Presidente, com combinação de regra, condição e consequência; cada proposição deve ser independente.",
+              "dificuldade": "Julgar proposições parcialmente corretas; Confundir autorização, instauração e suspensão.; comparar pressupostos e consequências, com atenção às exceções.",
+              "originalidade": "Caso redigido para esta entrega, distinto dos enunciados metodológicos consultados (Q-REAL-CONST-12-L01-UFT2026-022); sujeito à triagem cumulativa.",
+              "curriculo": "CONST-17-004; afirmacoes; Julgar proposições sobre Responsabilização do Presidente, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "A Câmara funciona como instância de autorização por dois terços. Em crime comum, a suspensão decorre do recebimento da denúncia ou queixa no STF; em responsabilidade, da instauração no Senado. O retorno após 180 dias não encerra o processo.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Construção autoral com situação e opções próprias; comparação editorial com Q-REAL-CONST-12-L01-UFT2026-022; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-17-004; CF, arts. 51, I, 52, I, e 86, §§ 1º e 2º — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-12-L01-UFT2026-022",
+            "fonteNormativa": "CF, arts. 51, I, 52, I, e 86, §§ 1º e 2º — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; cessa a suspensão, sem prejuízo da continuidade.",
+            "revisor": "Revisão editorial interna por ChatGPT; estimativa de dificuldade e rubrica, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-17-05",
+          "id": "Q-CONST-17-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A fiscalização parlamentar incide sobre Ministros mesmo que sejam livremente nomeados e exonerados pelo Presidente. O comparecimento pessoal sobre assunto determinado e a prestação escrita de informações pela via da Mesa têm pressupostos próprios.",
+              "distratores": "Incorreta. O art. 50 atribui expressamente a convocação à Câmara, ao Senado e a qualquer de suas comissões. Incorreta. A resposta escrita a pedido da Mesa não substitui a convocação pessoal; a ausência injustificada configura crime de responsabilidade. Incorreta. A Mesa de cada Casa tem competência constitucional própria para encaminhar pedidos de informações. Incorreta. O § 2º prevê trinta dias e também considera crime de responsabilidade a recusa ou prestação de informações falsas. Correta. A nomeação presidencial não afasta o controle parlamentar: caput disciplina comparecimento e § 2º disciplina informações escritas, com prazo de trinta dias.",
+              "explicacoes": "A fiscalização parlamentar incide sobre Ministros mesmo que sejam livremente nomeados e exonerados pelo Presidente. O comparecimento pessoal sobre assunto determinado e a prestação escrita de informações pela via da Mesa têm pressupostos próprios. A Mesa da Câmara pode solicitar por escrito informações sem convocar o Ministro para sessão. Uma comissão pode convocar pessoalmente um Ministro sobre assunto previamente determinado? Sim, por força do art. 50.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência de técnica de cobrança Q-REAL-CONST-05-L07-Q3992641, calibração Q-REAL-CONST-05-L07-Q3992641; caso, conteúdo e alternativas novos; Interpretar detalhe relevante de Ministros de Estado; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Tratar a subordinação presidencial como imunidade ao controle legislativo.; comparar pressupostos e consequências, com atenção às exceções.",
+              "originalidade": "Caso redigido para esta entrega, distinto dos enunciados metodológicos consultados (Q-REAL-CONST-05-L07-Q3992641); sujeito à triagem cumulativa.",
+              "curriculo": "CONST-17-005; classica; Interpretar detalhe relevante de Ministros de Estado; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "A fiscalização parlamentar incide sobre Ministros mesmo que sejam livremente nomeados e exonerados pelo Presidente. O comparecimento pessoal sobre assunto determinado e a prestação escrita de informações pela via da Mesa têm pressupostos próprios.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Construção autoral com situação e opções próprias; comparação editorial com Q-REAL-CONST-05-L07-Q3992641; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-17-005; CF, arts. 50, caput e § 2º, 84, I, e 87 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-05-L07-Q3992641",
+            "fonteNormativa": "CF, arts. 50, caput e § 2º, 84, I, e 87 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Sim, por força do art. 50.",
+            "revisor": "Revisão editorial interna por ChatGPT; estimativa de dificuldade e rubrica, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-17-06",
+          "id": "Q-CONST-17-006-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Embora o Vice integre os dois conselhos e o Presidente os convoque e presida, a participação pessoal não confunde as competências consultivas de cada colegiado. O Vice tem atribuição própria de auxílio.",
+              "distratores": "Correta. A missão especial é atribuição do Vice; estabilidade institucional cabe ao Conselho da República; áreas estratégicas são matéria de consulta ao Conselho de Defesa Nacional. Incorreta. A primeira e a segunda relações estão invertidas: o Vice integra os conselhos, mas a missão especial é sua atribuição e a estabilidade é tema do Conselho da República. Incorreta. A missão está corretamente ligada ao Vice, mas o art. 90 atribui estabilidade das instituições ao Conselho da República e o art. 91 trata das áreas estratégicas. Incorreta. O segundo vínculo está correto; o Conselho de Defesa Nacional não substitui o Vice em missões e a opinião sobre áreas territoriais não é atribuição individual do Vice. Incorreta. Os três vínculos estão trocados: o Vice auxilia, o Conselho da República trata da estabilidade institucional e o de Defesa Nacional opina sobre segurança territorial.",
+              "explicacoes": "Embora o Vice integre os dois conselhos e o Presidente os convoque e presida, a participação pessoal não confunde as competências consultivas de cada colegiado. O Vice tem atribuição própria de auxílio. O Conselho de Defesa Nacional pode opinar sobre hipóteses de declaração de guerra e celebração da paz. O Vice integra ambos os conselhos constitucionais? Sim; arts. 89, I, e 91, I.",
+              "metodologia": "Integrar conceitos em etapas; referência de técnica de cobrança Q-REAL-CONST-03-L10-GRAN-Q4665013, calibração Q-REAL-CONST-03-L10-GRAN-Q4665013; caso, conteúdo e alternativas novos; Integrar Conselhos da República e de Defesa Nacional a Presidente e Vice-Presidente em duas etapas verificáveis, com resultado intermediário e conclusão.",
+              "dificuldade": "Integrar conceitos em etapas; Atribuir ao integrante individual uma competência consultiva do colegiado.; comparar pressupostos e consequências, com atenção às exceções.",
+              "originalidade": "Caso redigido para esta entrega, distinto dos enunciados metodológicos consultados (Q-REAL-CONST-03-L10-GRAN-Q4665013); sujeito à triagem cumulativa.",
+              "curriculo": "CONST-17-006; associacao; Integrar Conselhos da República e de Defesa Nacional a Presidente e Vice-Presidente em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Embora o Vice integre os dois conselhos e o Presidente os convoque e presida, a participação pessoal não confunde as competências consultivas de cada colegiado. O Vice tem atribuição própria de auxílio.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Construção autoral com situação e opções próprias; comparação editorial com Q-REAL-CONST-03-L10-GRAN-Q4665013; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-17-006; CF, arts. 79, 84, XVIII, 89, 90 e 91 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-03-L10-GRAN-Q4665013",
+            "fonteNormativa": "CF, arts. 79, 84, XVIII, 89, 90 e 91 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Sim; arts. 89, I, e 91, I.",
+            "revisor": "Revisão editorial interna por ChatGPT; estimativa de dificuldade e rubrica, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-17-07",
+          "id": "Q-CONST-17-001-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A exigência de licença protege a continuidade institucional e é independente da cadeia de substituição. O impedimento de ambos aciona a ordem do art. 80 sem converter necessariamente o caso em dupla vacância.",
+              "distratores": "Incorreta. A ordem está correta, porém o período superior a quinze dias exige licença independentemente da aptidão do Vice. Incorreta. A primeira parte procede; o art. 80 começa pelo Presidente da Câmara, não pelo do Senado. Correta. O art. 83 estabelece o requisito temporal sob pena de perda do cargo; o art. 80 fixa a ordem de chamamento Câmara, Senado e STF. Incorreta. A vedação é individual para Presidente e Vice; o STF é o último na cadeia indicada. Incorreta. O órgão competente para conceder licença é o Congresso; impedimento simultâneo implica exercício interino, não abertura automática de vagas.",
+              "explicacoes": "A exigência de licença protege a continuidade institucional e é independente da cadeia de substituição. O impedimento de ambos aciona a ordem do art. 80 sem converter necessariamente o caso em dupla vacância. Uma ausência de quinze dias exatos não ultrapassa o limite do art. 83. A licença do Congresso é necessária para viagem de dezesseis dias do Vice? Sim; o limite se aplica também ao Vice.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência de técnica de cobrança Q-REAL-CONST-12-L05-UFRJ2026-009, calibração Q-REAL-CONST-04-L01-UFT2026-028; caso, conteúdo e alternativas novos; Resolver situação nova sobre Presidente e Vice-Presidente articulada a Eleição, mandato, sucessão e substituição em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis.",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Confundir possibilidade de substituição com dispensa de licença.; comparar pressupostos e consequências, com atenção às exceções.",
+              "originalidade": "Caso redigido para esta entrega, distinto dos enunciados metodológicos consultados (Q-REAL-CONST-12-L05-UFRJ2026-009); sujeito à triagem cumulativa.",
+              "curriculo": "CONST-17-001; classica; Resolver situação nova sobre Presidente e Vice-Presidente articulada a Eleição, mandato, sucessão e substituição em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "A exigência de licença protege a continuidade institucional e é independente da cadeia de substituição. O impedimento de ambos aciona a ordem do art. 80 sem converter necessariamente o caso em dupla vacância.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Construção autoral com situação e opções próprias; comparação editorial com Q-REAL-CONST-12-L05-UFRJ2026-009; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-17-001; CF, arts. 79, 80 e 83 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-12-L05-UFRJ2026-009",
+            "fonteNormativa": "CF, arts. 79, 80 e 83 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Sim; o limite se aplica também ao Vice.",
+            "revisor": "Revisão editorial interna por ChatGPT; estimativa de dificuldade e rubrica, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-18-01",
+          "id": "Q-CONST-18-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A estrutura judicial contém ramos especializados e justiça comum. O critério material trabalhista não se confunde com a competência federal em razão da presença de autarquia; CNJ é órgão constitucional de controle não recursal.",
+              "distratores": "Incorreta. A competência trabalhista tem fundamento na natureza da relação de trabalho; o vínculo estatutário federal segue a Justiça Federal comum. Correta. O art. 114 abrange o contrato de emprego e o art. 109, I, contempla a autarquia federal, ressalvadas as competências especializadas; o CNJ não julga essas pretensões. Incorreta. A relação jurídico-administrativa estatutária não é relação de emprego submetida à Justiça do Trabalho. Incorreta. A natureza empregatícia atrai a Justiça do Trabalho; o CNJ não é juízo de ações remuneratórias. Incorreta. O STJ não é instância inicial geral de conflitos de emprego; a Justiça Eleitoral trata da matéria eleitoral, não de vantagem estatutária.",
+              "explicacoes": "A estrutura judicial contém ramos especializados e justiça comum. O critério material trabalhista não se confunde com a competência federal em razão da presença de autarquia; CNJ é órgão constitucional de controle não recursal. Uma demanda contra autarquia federal sobre contrato administrativo, em regra, tramita na Justiça Federal. O CNJ pode julgar recurso contra a sentença trabalhista por discordância do mérito? Não; não é instância jurisdicional recursal.",
+              "metodologia": "Diferenciar conceitos próximos; referência de técnica de cobrança Q-REAL-CONST-04-L01-UFT2026-028, calibração Q-REAL-CONST-04-L01-UFT2026-028; caso, conteúdo e alternativas novos; Contrastar Estrutura do Poder Judiciário com conceito próximo (Justiças Federal, do Trabalho, Eleitoral e Militar); exigir distinção por propriedade e aplicação.",
+              "dificuldade": "Diferenciar conceitos próximos; Confundir localização institucional e competência jurisdicional.; comparar pressupostos e consequências, com atenção às exceções.",
+              "originalidade": "Caso redigido para esta entrega, distinto dos enunciados metodológicos consultados (Q-REAL-CONST-04-L01-UFT2026-028); sujeito à triagem cumulativa.",
+              "curriculo": "CONST-18-001; classica; Contrastar Estrutura do Poder Judiciário com conceito próximo (Justiças Federal, do Trabalho, Eleitoral e Militar); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "A estrutura judicial contém ramos especializados e justiça comum. O critério material trabalhista não se confunde com a competência federal em razão da presença de autarquia; CNJ é órgão constitucional de controle não recursal.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Construção autoral com situação e opções próprias; comparação editorial com Q-REAL-CONST-04-L01-UFT2026-028; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-18-001; CF, arts. 92, I-A, 103-B, § 4º, 109, I, e 114, I; STF, ADI 3395 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=3395; referência metodológica Q-REAL-CONST-04-L01-UFT2026-028",
+            "fonteNormativa": "CF, arts. 92, I-A, 103-B, § 4º, 109, I, e 114, I; STF, ADI 3395 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=3395",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; não é instância jurisdicional recursal.",
+            "revisor": "Revisão editorial interna por ChatGPT; estimativa de dificuldade e rubrica, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-18-02",
+          "id": "Q-CONST-18-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Garantias da magistratura asseguram independência sem eliminar limites funcionais. A vitaliciedade inicial, a inamovibilidade e a quarentena para advocacia têm requisitos temporais e materiais diferentes.",
+              "distratores": "Incorreta. A vitaliciedade no primeiro grau exige dois anos; a quarentena é de três e a inamovibilidade admite remoção por interesse público. Incorreta. Antes da vitaliciedade, cabe deliberação do tribunal; a quarentena é territorialmente vinculada ao juízo ou tribunal de afastamento. Incorreta. O prazo é de três anos e a Constituição já disciplina a remoção mediante decisão por maioria absoluta e ampla defesa. Correta. A análise reúne os três regimes: dois anos para vitaliciedade em primeiro grau, três anos para advocacia no órgão de origem e exceção constitucional à inamovibilidade. Incorreta. A perda antes da vitaliciedade depende de deliberação do tribunal, e a restrição profissional tem duração de três anos no órgão de origem.",
+              "explicacoes": "Garantias da magistratura asseguram independência sem eliminar limites funcionais. A vitaliciedade inicial, a inamovibilidade e a quarentena para advocacia têm requisitos temporais e materiais diferentes. Magistrado aposentado há quatro anos não está sujeito à quarentena constitucional do art. 95, V. A inamovibilidade impede absolutamente remoção por interesse público? Não; aplica-se o procedimento do art. 93, VIII.",
+              "metodologia": "Aplicar em contexto inédito; referência de técnica de cobrança Q-REAL-CONST-12-L05-UFRJ2026-009, calibração Q-REAL-CONST-12-L05-UFRJ2026-009; caso, conteúdo e alternativas novos; Selecionar aplicação válida de Garantias e vedações da magistratura em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha.",
+              "dificuldade": "Aplicar em contexto inédito; Confundir prazo de vitaliciedade com quarentena profissional.; comparar pressupostos e consequências, com atenção às exceções.",
+              "originalidade": "Caso redigido para esta entrega, distinto dos enunciados metodológicos consultados (Q-REAL-CONST-12-L05-UFRJ2026-009); sujeito à triagem cumulativa.",
+              "curriculo": "CONST-18-002; classica; Selecionar aplicação válida de Garantias e vedações da magistratura em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Garantias da magistratura asseguram independência sem eliminar limites funcionais. A vitaliciedade inicial, a inamovibilidade e a quarentena para advocacia têm requisitos temporais e materiais diferentes.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Construção autoral com situação e opções próprias; comparação editorial com Q-REAL-CONST-12-L05-UFRJ2026-009; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-18-002; CF, arts. 93, VIII, e 95, I, II e parágrafo único, V — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-12-L05-UFRJ2026-009",
+            "fonteNormativa": "CF, arts. 93, VIII, e 95, I, II e parágrafo único, V — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; aplica-se o procedimento do art. 93, VIII.",
+            "revisor": "Revisão editorial interna por ChatGPT; estimativa de dificuldade e rubrica, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-18-03",
+          "id": "Q-CONST-18-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A identificação do recurso depende da origem do julgamento, da natureza da ação e do resultado. Recurso ordinário constitucional e recurso extraordinário são competências recursais distintas do STF.",
+              "distratores": "Correta. O art. 102, II, a, prevê recurso ordinário de mandado de segurança denegado por Tribunal Superior em única instância, enquanto o § 3º regula o recurso extraordinário. Incorreta. Não se trata de recurso extraordinário por mera circunstância de o julgamento ocorrer no STF; a competência ordinária tem pressuposto próprio e não atrai a exigência de repercussão geral.",
+              "explicacoes": "A identificação do recurso depende da origem do julgamento, da natureza da ação e do resultado. Recurso ordinário constitucional e recurso extraordinário são competências recursais distintas do STF. Habeas data denegado em única instância por Tribunal Superior também se enquadra no art. 102, II, a. Se o STJ conceder o mandado de segurança, cabe o mesmo recurso ordinário pelo art. 102, II, a? Não; a previsão exige decisão denegatória.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência de técnica de cobrança Q-REAL-CONST-02-L09-GRAN-Q4873461, calibração Q-REAL-CONST-02-L09-GRAN-Q4873461; caso, conteúdo e alternativas novos; Examinar limites, requisitos ou caso-limite pertinente a Supremo Tribunal Federal; verificar qual condição altera a conclusão.",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Aplicar filtro de repercussão geral a todo recurso dirigido ao STF.; comparar pressupostos e consequências, com atenção às exceções.",
+              "originalidade": "Caso redigido para esta entrega, distinto dos enunciados metodológicos consultados (Q-REAL-CONST-02-L09-GRAN-Q4873461); sujeito à triagem cumulativa.",
+              "curriculo": "CONST-18-003; ce; Examinar limites, requisitos ou caso-limite pertinente a Supremo Tribunal Federal; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A identificação do recurso depende da origem do julgamento, da natureza da ação e do resultado. Recurso ordinário constitucional e recurso extraordinário são competências recursais distintas do STF.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Construção autoral com situação e opções próprias; comparação editorial com Q-REAL-CONST-02-L09-GRAN-Q4873461; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-18-003; CF, art. 102, II, a, e III, § 3º — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-02-L09-GRAN-Q4873461",
+            "fonteNormativa": "CF, art. 102, II, a, e III, § 3º — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; a previsão exige decisão denegatória.",
+            "revisor": "Revisão editorial interna por ChatGPT; estimativa de dificuldade e rubrica, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-18-04",
+          "id": "Q-CONST-18-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O art. 105 contempla competências originárias e recursais. A EC 45 distinguiu a lei local contestada em face de lei federal (RE) do ato de governo local confrontado com lei federal (REsp).",
+              "distratores": "Incorreta. I está correta, mas III também: o art. 105, II, b, prevê recurso ordinário nessa hipótese. Incorreta. II está errada, porque lei local em face de lei federal conduz ao recurso extraordinário; I e III descrevem competências do STJ. Correta. Homologação é competência originária e o mandado denegado em única instância pelo TJ admite recurso ordinário; II confunde lei local com ato de governo local. Incorreta. I é verdadeira; II desloca ao STJ matéria do art. 102, III, d, e a alternativa omite III, que está correta. Incorreta. III é verdadeira, mas II confunde os objetos dos recursos e I deveria ser incluída.",
+              "explicacoes": "O art. 105 contempla competências originárias e recursais. A EC 45 distinguiu a lei local contestada em face de lei federal (RE) do ato de governo local confrontado com lei federal (REsp). A validade de ato de governo local contestado em face de lei federal pode ensejar REsp, presentes os requisitos. Homologar sentença estrangeira é atribuição originária do STF? Não; compete ao STJ.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência de técnica de cobrança Q-REAL-CONST-04-L07-Q4387289, calibração Q-REAL-CONST-04-L07-Q4387289; caso, conteúdo e alternativas novos; Julgar proposições sobre Superior Tribunal de Justiça, com combinação de regra, condição e consequência; cada proposição deve ser independente.",
+              "dificuldade": "Julgar proposições parcialmente corretas; Confundir lei local com ato de governo local e recurso ordinário com especial.; comparar pressupostos e consequências, com atenção às exceções.",
+              "originalidade": "Caso redigido para esta entrega, distinto dos enunciados metodológicos consultados (Q-REAL-CONST-04-L07-Q4387289); sujeito à triagem cumulativa.",
+              "curriculo": "CONST-18-004; afirmacoes; Julgar proposições sobre Superior Tribunal de Justiça, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "O art. 105 contempla competências originárias e recursais. A EC 45 distinguiu a lei local contestada em face de lei federal (RE) do ato de governo local confrontado com lei federal (REsp).",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Construção autoral com situação e opções próprias; comparação editorial com Q-REAL-CONST-04-L07-Q4387289; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-18-004; CF, arts. 102, III, d, e 105, I, i, II, b, e III, b — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-04-L07-Q4387289",
+            "fonteNormativa": "CF, arts. 102, III, d, e 105, I, i, II, b, e III, b — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; compete ao STJ.",
+            "revisor": "Revisão editorial interna por ChatGPT; estimativa de dificuldade e rubrica, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-18-05",
+          "id": "Q-CONST-18-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "É preciso distinguir o tipo de entidade da matéria litigiosa. A competência federal comum ressalva a Justiça do Trabalho, e sociedade de economia mista não equivale a empresa pública federal para o art. 109, I.",
+              "distratores": "Incorreta. A competência trabalhista prevalece na primeira; a sociedade de economia mista não está no rol do art. 109, I, por si só. Incorreta. A indenização do empregado contra empregador decorre da relação de trabalho, e a natureza da sociedade de economia mista não desloca automaticamente a causa à Justiça Federal. Incorreta. A segunda está corretamente classificada, mas a primeira é de competência trabalhista, inclusive pelo art. 114, VI. Incorreta. A primeira procede; a segunda não contém ente federal apto a atrair o art. 109, I. Correta. A indenização decorrente do vínculo de emprego é trabalhista; sem outro elemento federalizante, litígio de consumidor com sociedade de economia mista segue a justiça estadual.",
+              "explicacoes": "É preciso distinguir o tipo de entidade da matéria litigiosa. A competência federal comum ressalva a Justiça do Trabalho, e sociedade de economia mista não equivale a empresa pública federal para o art. 109, I. Ação contratual comum contra empresa pública federal, sem exceção material, em regra compete à Justiça Federal. A ação indenizatória do empregado contra empregador por acidente de trabalho é diferente da demanda previdenciária acidentária? Sim; a primeira é trabalhista e a segunda não se confunde com ela.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência de técnica de cobrança Q-REAL-CONST-12-L01-UFT2026-022, calibração Q-REAL-CONST-12-L01-UFT2026-022; caso, conteúdo e alternativas novos; Interpretar detalhe relevante de Justiças Federal, do Trabalho, Eleitoral e Militar; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Usar o vínculo acionário federal como critério único de competência.; comparar pressupostos e consequências, com atenção às exceções.",
+              "originalidade": "Caso redigido para esta entrega, distinto dos enunciados metodológicos consultados (Q-REAL-CONST-12-L01-UFT2026-022); sujeito à triagem cumulativa.",
+              "curriculo": "CONST-18-005; classica; Interpretar detalhe relevante de Justiças Federal, do Trabalho, Eleitoral e Militar; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "É preciso distinguir o tipo de entidade da matéria litigiosa. A competência federal comum ressalva a Justiça do Trabalho, e sociedade de economia mista não equivale a empresa pública federal para o art. 109, I.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Construção autoral com situação e opções próprias; comparação editorial com Q-REAL-CONST-12-L01-UFT2026-022; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-18-005; CF, arts. 109, I, e 114, I e VI; STF, SV 22 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26&sumula=1259; referência metodológica Q-REAL-CONST-12-L01-UFT2026-022",
+            "fonteNormativa": "CF, arts. 109, I, e 114, I e VI; STF, SV 22 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26&sumula=1259",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Sim; a primeira é trabalhista e a segunda não se confunde com ela.",
+            "revisor": "Revisão editorial interna por ChatGPT; estimativa de dificuldade e rubrica, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-18-06",
+          "id": "Q-CONST-18-006-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A União organiza e mantém a Justiça do DF, mas ela exerce justiça comum local. A competência federal do art. 109 e a competência material do art. 114 não se confundem com a organização administrativa da Justiça distrital.",
+              "distratores": "Incorreta. A reclamação de emprego é trabalhista, mas a organização da Justiça do DF pela União não federaliza cobrança locatícia entre particulares; a autarquia atrai a Justiça Federal. Correta. O litígio privado no DF cabe à justiça comum local, o contrato de emprego à Justiça do Trabalho e a ação contra autarquia à Justiça Federal. Incorreta. A locação está correta; as duas demais trocam competência material trabalhista pela competência federal em razão da pessoa. Incorreta. A ação de locação não decorre de emprego e horas extras trabalhistas não são da justiça comum local; a autarquia está corretamente ligada à Justiça Federal. Incorreta. As três relações estão equivocadas: a União organizar a Justiça do DF não a torna Justiça Federal comum, horas extras são trabalhistas e autarquia federal atrai o art. 109, I.",
+              "explicacoes": "A União organiza e mantém a Justiça do DF, mas ela exerce justiça comum local. A competência federal do art. 109 e a competência material do art. 114 não se confundem com a organização administrativa da Justiça distrital. Uma ação de família entre residentes do DF é julgada pela Justiça comum do DF, não pela Justiça Federal por esse único motivo. O fato de a União manter a Justiça do DF federaliza litígios privados? Não.",
+              "metodologia": "Integrar conceitos em etapas; referência de técnica de cobrança Q-REAL-CONST-12-L01-UFT2026-023, calibração Q-REAL-CONST-12-L01-UFT2026-023; caso, conteúdo e alternativas novos; Integrar Justiça estadual e do DF a Justiças Federal, do Trabalho, Eleitoral e Militar em duas etapas verificáveis, com resultado intermediário e conclusão.",
+              "dificuldade": "Integrar conceitos em etapas; Confundir ente mantenedor e ramo jurisdicional.; comparar pressupostos e consequências, com atenção às exceções.",
+              "originalidade": "Caso redigido para esta entrega, distinto dos enunciados metodológicos consultados (Q-REAL-CONST-12-L01-UFT2026-023); sujeito à triagem cumulativa.",
+              "curriculo": "CONST-18-006; associacao; Integrar Justiça estadual e do DF a Justiças Federal, do Trabalho, Eleitoral e Militar em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A União organiza e mantém a Justiça do DF, mas ela exerce justiça comum local. A competência federal do art. 109 e a competência material do art. 114 não se confundem com a organização administrativa da Justiça distrital.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Construção autoral com situação e opções próprias; comparação editorial com Q-REAL-CONST-12-L01-UFT2026-023; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-18-006; CF, arts. 21, XIII, 109, I, 114, I, e 125 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-12-L01-UFT2026-023",
+            "fonteNormativa": "CF, arts. 21, XIII, 109, I, 114, I, e 125 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "revisor": "Revisão editorial interna por ChatGPT; estimativa de dificuldade e rubrica, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-18-07",
+          "id": "Q-CONST-18-007-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A EC 142 acrescentou mecanismo específico de controle parlamentar de atos normativos exorbitantes dos Conselhos. O CNJ permanece órgão de controle administrativo e financeiro, enquanto a impugnação de acórdão deve observar as competências jurisdicionais.",
+              "distratores": "Incorreta. A Constituição atribui a sustação nessa matéria ao Congresso; CNJ não exerce jurisdição recursal. Incorreta. A sustação do art. 49, V-A, diz respeito a atos normativos exorbitantes dos Conselhos em matérias delimitadas, e recurso especial não é controle administrativo genérico. Correta. O art. 49, V-A, prevê a competência legislativa de sustação; art. 103-B delimita o CNJ e art. 105, III, disciplina o recurso especial. Incorreta. Nenhuma concordância parlamentar converte controle administrativo em competência recursal jurisdicional. Incorreta. A emenda mantém o poder regulamentar no âmbito das competências, mas estabelece limites e sustação em matérias especificadas.",
+              "explicacoes": "A EC 142 acrescentou mecanismo específico de controle parlamentar de atos normativos exorbitantes dos Conselhos. O CNJ permanece órgão de controle administrativo e financeiro, enquanto a impugnação de acórdão deve observar as competências jurisdicionais. Uma resolução administrativa regular dentro das competências do CNJ não se torna automaticamente exorbitante. O art. 49, V-A, confere ao Congresso competência para reformar sentenças penais? Não; trata de sustação de atos normativos exorbitantes dos Conselhos nas matérias enumeradas.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência de técnica de cobrança Q-REAL-CONST-05-L07-Q3464807, calibração Q-REAL-CONST-05-L07-Q3464807; caso, conteúdo e alternativas novos; Resolver situação nova sobre Conselho Nacional de Justiça articulada a Superior Tribunal de Justiça em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis.",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Confundir controle de atos normativos do CNJ com revisão de decisões judiciais.; comparar pressupostos e consequências, com atenção às exceções.",
+              "originalidade": "Caso redigido para esta entrega, distinto dos enunciados metodológicos consultados (Q-REAL-CONST-05-L07-Q3464807); sujeito à triagem cumulativa.",
+              "curriculo": "CONST-18-007; classica; Resolver situação nova sobre Conselho Nacional de Justiça articulada a Superior Tribunal de Justiça em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "A EC 142 acrescentou mecanismo específico de controle parlamentar de atos normativos exorbitantes dos Conselhos. O CNJ permanece órgão de controle administrativo e financeiro, enquanto a impugnação de acórdão deve observar as competências jurisdicionais.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Construção autoral com situação e opções próprias; comparação editorial com Q-REAL-CONST-05-L07-Q3464807; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-18-007; CF, arts. 49, V-A, 103-B, § 4º, I e II, e 105, III; EC 142/2026 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm; referência metodológica Q-REAL-CONST-05-L07-Q3464807",
+            "fonteNormativa": "CF, arts. 49, V-A, 103-B, § 4º, I e II, e 105, III; EC 142/2026 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; trata de sustação de atos normativos exorbitantes dos Conselhos nas matérias enumeradas.",
+            "revisor": "Revisão editorial interna por ChatGPT; estimativa de dificuldade e rubrica, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-052",
+      "disciplina": "const",
+      "modulos": [
+        "CONST-19",
+        "CONST-20"
+      ],
+      "arquivos": [
+        "disciplinas/const/js/data/expansao-2f/dif-052.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-CONST-19-01",
+          "id": "Q-CONST-19-003-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A autonomia funcional protege a atuação finalística, sem eliminar controles sobre administração, finanças ou deveres funcionais. A legalidade de contrato administrativo pertence ao campo de controle do CNMP; a simples discordância de estratégia processual não lhe transfere a titularidade da ação.",
+              "distratores": "Incorreta. A independência funcional não imuniza atos administrativos nem o cumprimento de deveres funcionais. Correta. O Conselho controla atos administrativos e deveres funcionais, preservando a autonomia e a independência funcional do MP. Incorreta. A Constituição preserva a competência dos tribunais de contas, sem excluir o controle administrativo do CNMP, que não é órgão de acusação substituto. Incorreta. O art. 130-A, § 2º, abrange expressamente União e Estados. Incorreta. Unidade e independência funcional são princípios simultâneos; atos regulamentares não criam competência geral de substituição processual.",
+              "explicacoes": "A autonomia funcional protege a atuação finalística, sem eliminar controles sobre administração, finanças ou deveres funcionais. A legalidade de contrato administrativo pertence ao campo de controle do CNMP; a simples discordância de estratégia processual não lhe transfere a titularidade da ação. O CNMP pode revisar ato administrativo ilegal de órgão do MP estadual, sem prejuízo do tribunal de contas. A autonomia impede toda fiscalização da execução orçamentária do MP? Não.",
+              "metodologia": "Diferenciar conceitos próximos; referência de técnica de cobrança Q-REAL-CONST-19-L11-GRAN-Q2894196, calibração Q-REAL-CONST-19-L11-GRAN-Q2894196; caso, conteúdo e alternativas novos; Contrastar Conselho Nacional do Ministério Público com conceito próximo (Ministério Público: princípios e funções); exigir distinção por propriedade e aplicação.",
+              "dificuldade": "Diferenciar conceitos próximos; Transformar independência funcional em imunidade administrativa ou poder correicional em atuação finalística.; comparar pressupostos e consequências, com atenção às exceções.",
+              "originalidade": "Caso redigido para esta entrega, distinto dos enunciados metodológicos consultados (Q-REAL-CONST-19-L11-GRAN-Q2894196); sujeito à triagem cumulativa.",
+              "curriculo": "CONST-19-003; classica; Contrastar Conselho Nacional do Ministério Público com conceito próximo (Ministério Público: princípios e funções); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "A autonomia funcional protege a atuação finalística, sem eliminar controles sobre administração, finanças ou deveres funcionais. A legalidade de contrato administrativo pertence ao campo de controle do CNMP; a simples discordância de estratégia processual não lhe transfere a titularidade da ação.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Construção autoral com situação e opções próprias; comparação editorial com Q-REAL-CONST-19-L11-GRAN-Q2894196; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-19-003; CF, arts. 127, §§ 1º e 2º, e 130-A, § 2º, II e III — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-19-L11-GRAN-Q2894196",
+            "fonteNormativa": "CF, arts. 127, §§ 1º e 2º, e 130-A, § 2º, II e III — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "revisor": "Revisão editorial interna por ChatGPT; estimativa de dificuldade e rubrica, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-19-02",
+          "id": "Q-CONST-19-004-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A advocacia pública atua em favor da pessoa jurídica estatal, não como órgão de acusação ou de assistência aos necessitados. A AGU representa a União e presta consultoria ao Executivo federal; procuradorias estaduais representam e assessoram seus entes.",
+              "distratores": "Incorreta. A representação de pessoas jurídicas públicas é da advocacia pública; MP não pode exercer representação e consultoria de entidades públicas. Incorreta. AGU representa a União, e a consultoria jurídica estadual cabe à procuradoria estadual. Incorreta. O art. 132 atribui ambas as tarefas aos procuradores estaduais e do DF; o art. 129, IX, veda a consultoria de entidades públicas ao MP. Correta. Os arts. 131 e 132 distinguem os entes representados e preservam a separação entre advocacia pública e Ministério Público. Incorreta. A CF institui advocacias públicas com competências e carreiras próprias; a hipótese não autoriza substituição geral por contratação privada.",
+              "explicacoes": "A advocacia pública atua em favor da pessoa jurídica estatal, não como órgão de acusação ou de assistência aos necessitados. A AGU representa a União e presta consultoria ao Executivo federal; procuradorias estaduais representam e assessoram seus entes. Procurador estadual presta consultoria sobre licitação à secretaria estadual dentro de suas atribuições. O Ministério Público pode atuar como consultor jurídico do governo estadual? Não; o art. 129, IX, veda consultoria e representação de entidades públicas.",
+              "metodologia": "Aplicar em contexto inédito; referência de técnica de cobrança Q-REAL-CONST-19-L02-FAFIPA2026-047, calibração Q-REAL-CONST-19-L11-GRAN-Q2894196; caso, conteúdo e alternativas novos; Selecionar aplicação válida de Advocacia Pública em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha.",
+              "dificuldade": "Aplicar em contexto inédito; Confundir representação do ente federativo com defesa da ordem jurídica.; comparar pressupostos e consequências, com atenção às exceções.",
+              "originalidade": "Caso redigido para esta entrega, distinto dos enunciados metodológicos consultados (Q-REAL-CONST-19-L02-FAFIPA2026-047); sujeito à triagem cumulativa.",
+              "curriculo": "CONST-19-004; classica; Selecionar aplicação válida de Advocacia Pública em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "A advocacia pública atua em favor da pessoa jurídica estatal, não como órgão de acusação ou de assistência aos necessitados. A AGU representa a União e presta consultoria ao Executivo federal; procuradorias estaduais representam e assessoram seus entes.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Construção autoral com situação e opções próprias; comparação editorial com Q-REAL-CONST-19-L02-FAFIPA2026-047; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-19-004; CF, arts. 129, IX, 131 e 132 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-19-L02-FAFIPA2026-047",
+            "fonteNormativa": "CF, arts. 129, IX, 131 e 132 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; o art. 129, IX, veda consultoria e representação de entidades públicas.",
+            "revisor": "Revisão editorial interna por ChatGPT; estimativa de dificuldade e rubrica, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-19-03",
+          "id": "Q-CONST-19-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A inviolabilidade protege a defesa técnica e a liberdade de manifestação profissional, mas é garantia funcional delimitada pelo ordenamento. Não elimina automaticamente a responsabilidade disciplinar por excessos. A ADI 7231 restabeleceu em 2025 a vigência do art. 7º, § 2º, do Estatuto, apesar da revogação ainda indicada no texto compilado.",
+              "distratores": "Incorreta. A indispensabilidade à Justiça e a inviolabilidade profissional não conferem imunidade irrestrita; o próprio art. 133 remete aos limites legais. Correta. A garantia protege a atuação profissional nos limites da lei. O art. 7º, § 2º, do Estatuto preserva sanções disciplinares por excessos. O STF, na ADI 7231, restabeleceu a vigência desse dispositivo em 2025, sem transformar a proteção em imunidade absoluta.",
+              "explicacoes": "A inviolabilidade protege a defesa técnica e a liberdade de manifestação profissional, mas é garantia funcional delimitada pelo ordenamento. Não elimina automaticamente a responsabilidade disciplinar por excessos. A ADI 7231 restabeleceu em 2025 a vigência do art. 7º, § 2º, do Estatuto, apesar da revogação ainda indicada no texto compilado. A crítica jurídica fundamentada de decisão no exercício da defesa não é, por si, abuso. A inviolabilidade do art. 133 está expressamente sujeita a limites legais? Sim.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência de técnica de cobrança Q-REAL-CONST-19-L11-GRAN-Q2894196, calibração Q-REAL-CONST-19-L11-GRAN-Q2894196; caso, conteúdo e alternativas novos; Examinar limites, requisitos ou caso-limite pertinente a Advocacia; verificar qual condição altera a conclusão.",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Ler a inviolabilidade como imunidade pessoal ilimitada.; comparar pressupostos e consequências, com atenção às exceções.",
+              "originalidade": "Caso redigido para esta entrega, distinto dos enunciados metodológicos consultados (Q-REAL-CONST-19-L11-GRAN-Q2894196); sujeito à triagem cumulativa.",
+              "curriculo": "CONST-19-005; ce; Examinar limites, requisitos ou caso-limite pertinente a Advocacia; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A inviolabilidade protege a defesa técnica e a liberdade de manifestação profissional, mas é garantia funcional delimitada pelo ordenamento. Não elimina automaticamente a responsabilidade disciplinar por excessos. A ADI 7231 restabeleceu em 2025 a vigência do art. 7º, § 2º, do Estatuto, apesar da revogação ainda indicada no texto compilado.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Construção autoral com situação e opções próprias; comparação editorial com Q-REAL-CONST-19-L11-GRAN-Q2894196; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-19-005; CF, art. 133; Lei 8.906/1994, arts. 2º, § 3º, e 7º, § 2º (vigência restabelecida pelo STF na ADI 7231, preservados os limites constitucionais); STF, Informativo 1182 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l8906.htm ; https://www.stf.jus.br/arquivo/informativo/documento/informativo1182.htm; referência metodológica Q-REAL-CONST-19-L11-GRAN-Q2894196",
+            "fonteNormativa": "CF, art. 133; Lei 8.906/1994, arts. 2º, § 3º, e 7º, § 2º (vigência restabelecida pelo STF na ADI 7231, preservados os limites constitucionais); STF, Informativo 1182 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l8906.htm ; https://www.stf.jus.br/arquivo/informativo/documento/informativo1182.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Sim.",
+            "revisor": "Revisão editorial interna por ChatGPT; estimativa de dificuldade e rubrica, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-19-04",
+          "id": "Q-CONST-19-006-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A Defensoria Pública é instituição permanente de acesso à justiça, com atuação judicial e extrajudicial individual e coletiva. A autonomia institucional não autoriza seus integrantes a exercer advocacia fora das atribuições constitucionais.",
+              "distratores": "Incorreta. I está correta, mas III também: a autonomia e iniciativa orçamentária estão expressas no § 2º. Incorreta. II é falsa: a vedação de advocacia fora das atribuições não se limita à atividade remunerada; I e III são corretas. Correta. A defesa coletiva e a atuação extrajudicial decorrem do caput; a autonomia do § 2º é compatível com a vedação de advocacia externa do § 1º. Incorreta. I é verdadeira, II introduz exceção inexistente na Constituição e III omite garantia institucional válida. Incorreta. II torna a combinação errada, pois o texto constitucional não excepciona advocacia particular gratuita fora das atribuições.",
+              "explicacoes": "A Defensoria Pública é instituição permanente de acesso à justiça, com atuação judicial e extrajudicial individual e coletiva. A autonomia institucional não autoriza seus integrantes a exercer advocacia fora das atribuições constitucionais. Mutirão extrajudicial de orientação jurídica a necessitados é compatível com a missão da Defensoria. A defesa dos necessitados é constitucionalmente limitada a ações judiciais individuais? Não; abrange defesa coletiva e extrajudicial.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência de técnica de cobrança Q-REAL-CONST-19-L11-GRAN-Q2894196, calibração Q-REAL-CONST-19-L11-GRAN-Q2894196; caso, conteúdo e alternativas novos; Julgar proposições sobre Defensoria Pública, com combinação de regra, condição e consequência; cada proposição deve ser independente.",
+              "dificuldade": "Julgar proposições parcialmente corretas; Confundir autonomia institucional com liberdade de advocacia privada.; comparar pressupostos e consequências, com atenção às exceções.",
+              "originalidade": "Caso redigido para esta entrega, distinto dos enunciados metodológicos consultados (Q-REAL-CONST-19-L11-GRAN-Q2894196); sujeito à triagem cumulativa.",
+              "curriculo": "CONST-19-006; afirmacoes; Julgar proposições sobre Defensoria Pública, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "A Defensoria Pública é instituição permanente de acesso à justiça, com atuação judicial e extrajudicial individual e coletiva. A autonomia institucional não autoriza seus integrantes a exercer advocacia fora das atribuições constitucionais.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Construção autoral com situação e opções próprias; comparação editorial com Q-REAL-CONST-19-L11-GRAN-Q2894196; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-19-006; CF, arts. 5º, LXXIV, e 134, caput e §§ 1º e 2º — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-19-L11-GRAN-Q2894196",
+            "fonteNormativa": "CF, arts. 5º, LXXIV, e 134, caput e §§ 1º e 2º — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; abrange defesa coletiva e extrajudicial.",
+            "revisor": "Revisão editorial interna por ChatGPT; estimativa de dificuldade e rubrica, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-19-05",
+          "id": "Q-CONST-19-001-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O interesse público primário não se identifica automaticamente com interesses patrimoniais ou processuais do Estado. O MP tutela interesses sociais e indisponíveis e pode atuar contra entidades públicas, sem ser seu advogado.",
+              "distratores": "Incorreta. A missão do MP pode exigir atuação contrária ao ente público; representação judicial deste é vedada ao MP. Incorreta. O art. 129, III, atribui ao MP inquérito civil e ação civil pública para proteção de interesses difusos e coletivos. Incorreta. A vedação do art. 129, IX, é institucional e não depende de divisão interna de membros. Incorreta. A titularidade da ação civil pública do MP decorre da Constituição; o procurador municipal representa o ente e não substitui automaticamente o MP. Correta. A defesa da ordem jurídica e de interesses coletivos é função institucional; a representação de entidades públicas é expressamente vedada.",
+              "explicacoes": "O interesse público primário não se identifica automaticamente com interesses patrimoniais ou processuais do Estado. O MP tutela interesses sociais e indisponíveis e pode atuar contra entidades públicas, sem ser seu advogado. O MP pode instaurar inquérito civil sobre dano ao patrimônio público. O art. 129, IX, permite ao MP representar Município quando não houver procurador? Não; a vedação constitucional permanece.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência de técnica de cobrança Q-REAL-CONST-19-L02-FAFIPA2026-047, calibração Q-REAL-CONST-19-L11-GRAN-Q2894196; caso, conteúdo e alternativas novos; Interpretar detalhe relevante de Ministério Público: princípios e funções; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Confundir defesa da coletividade e representação da pessoa jurídica estatal.; comparar pressupostos e consequências, com atenção às exceções.",
+              "originalidade": "Caso redigido para esta entrega, distinto dos enunciados metodológicos consultados (Q-REAL-CONST-19-L02-FAFIPA2026-047); sujeito à triagem cumulativa.",
+              "curriculo": "CONST-19-001; classica; Interpretar detalhe relevante de Ministério Público: princípios e funções; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "O interesse público primário não se identifica automaticamente com interesses patrimoniais ou processuais do Estado. O MP tutela interesses sociais e indisponíveis e pode atuar contra entidades públicas, sem ser seu advogado.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Construção autoral com situação e opções próprias; comparação editorial com Q-REAL-CONST-19-L02-FAFIPA2026-047; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-19-001; CF, art. 129, I, III e IX — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-19-L02-FAFIPA2026-047",
+            "fonteNormativa": "CF, art. 129, I, III e IX — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; a vedação constitucional permanece.",
+            "revisor": "Revisão editorial interna por ChatGPT; estimativa de dificuldade e rubrica, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-19-06",
+          "id": "Q-CONST-19-002-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A organização do Ministério Público distingue a chefia do MPU e as chefias estaduais. A forma de investidura não converte membros em subordinados políticos do Executivo, pois a independência funcional subsiste nos limites legais.",
+              "distratores": "Correta. A chefia do MPU é do PGR; a chefia estadual segue lista tríplice; a independência funcional protege a atuação finalística conforme a ordem jurídica. Incorreta. O terceiro vínculo procede, mas a aprovação pelo Senado é do PGR e a lista tríplice constitucional indicada corresponde à chefia estadual. Incorreta. A chefia federal está correta; lista tríplice é mecanismo de escolha do PGJ, não princípio institucional, e independência funcional não se confunde com chefia. Incorreta. A lista tríplice está bem associada; a independência funcional não é cargo de chefia e o PGR não se identifica com o princípio. Incorreta. Os vínculos trocam chefia federal, procedimento de escolha estadual e princípio que protege a atuação funcional de membros.",
+              "explicacoes": "A organização do Ministério Público distingue a chefia do MPU e as chefias estaduais. A forma de investidura não converte membros em subordinados políticos do Executivo, pois a independência funcional subsiste nos limites legais. O PGR é escolhido entre integrantes da carreira, com requisitos do art. 128, § 1º. A lista tríplice estadual é requisito textual para nomeação do PGR? Não; a Constituição estabelece procedimento distinto para o PGR.",
+              "metodologia": "Integrar conceitos em etapas; referência de técnica de cobrança Q-REAL-CONST-19-L11-GRAN-Q2894196, calibração Q-REAL-CONST-19-L11-GRAN-Q2894196; caso, conteúdo e alternativas novos; Integrar Organização, garantias e vedações do MP a Ministério Público: princípios e funções em duas etapas verificáveis, com resultado intermediário e conclusão.",
+              "dificuldade": "Integrar conceitos em etapas; Confundir organização institucional e independência da atuação finalística.; comparar pressupostos e consequências, com atenção às exceções.",
+              "originalidade": "Caso redigido para esta entrega, distinto dos enunciados metodológicos consultados (Q-REAL-CONST-19-L11-GRAN-Q2894196); sujeito à triagem cumulativa.",
+              "curriculo": "CONST-19-002; associacao; Integrar Organização, garantias e vedações do MP a Ministério Público: princípios e funções em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A organização do Ministério Público distingue a chefia do MPU e as chefias estaduais. A forma de investidura não converte membros em subordinados políticos do Executivo, pois a independência funcional subsiste nos limites legais.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Construção autoral com situação e opções próprias; comparação editorial com Q-REAL-CONST-19-L11-GRAN-Q2894196; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-19-002; CF, arts. 127, § 1º, 128, I e II, §§ 1º e 3º, e 129, I — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-19-L11-GRAN-Q2894196",
+            "fonteNormativa": "CF, arts. 127, § 1º, 128, I e II, §§ 1º e 3º, e 129, I — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; a Constituição estabelece procedimento distinto para o PGR.",
+            "revisor": "Revisão editorial interna por ChatGPT; estimativa de dificuldade e rubrica, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-19-07",
+          "id": "Q-CONST-19-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A competência revisional disciplinar do CNMP e o controle parlamentar de sua exorbitância normativa são mecanismos diferentes. A EC 142 preserva o poder regulamentar dentro da competência do Conselho e explicita o limite perante o Congresso.",
+              "distratores": "Incorreta. A independência funcional convive com revisão disciplinar e com a sustação de atos normativos exorbitantes prevista pela EC 142. Incorreta. O prazo constitucional é inferior a um ano; o Congresso possui competência específica de sustação pelo art. 49, V-A. Correta. O art. 130-A, § 2º, IV, autoriza revisão de processos julgados há menos de um ano; o art. 49, V-A, abrange direito penitenciário. Incorreta. A revisão cabe ao Conselho nos limites constitucionais; seu poder regulamentar não equivale à competência legislativa do Congresso. Incorreta. O dispositivo alcança MP da União e dos Estados e o art. 49, V-A, menciona expressamente direito penitenciário.",
+              "explicacoes": "A competência revisional disciplinar do CNMP e o controle parlamentar de sua exorbitância normativa são mecanismos diferentes. A EC 142 preserva o poder regulamentar dentro da competência do Conselho e explicita o limite perante o Congresso. Processo disciplinar julgado há quatorze meses não se enquadra na revisão prevista no inciso IV. A revisão disciplinar constitucionalmente prevista pode ser iniciada de ofício? Sim, desde que observado o limite temporal e as garantias aplicáveis.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência de técnica de cobrança Q-REAL-CONST-19-L02-FAFIPA2026-047, calibração Q-REAL-CONST-19-L11-GRAN-Q2894196; caso, conteúdo e alternativas novos; Resolver situação nova sobre Conselho Nacional do Ministério Público articulada a Ministério Público: princípios e funções em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis.",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Confundir controle disciplinar e controle parlamentar de atos normativos.; comparar pressupostos e consequências, com atenção às exceções.",
+              "originalidade": "Caso redigido para esta entrega, distinto dos enunciados metodológicos consultados (Q-REAL-CONST-19-L02-FAFIPA2026-047); sujeito à triagem cumulativa.",
+              "curriculo": "CONST-19-003; classica; Resolver situação nova sobre Conselho Nacional do Ministério Público articulada a Ministério Público: princípios e funções em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "A competência revisional disciplinar do CNMP e o controle parlamentar de sua exorbitância normativa são mecanismos diferentes. A EC 142 preserva o poder regulamentar dentro da competência do Conselho e explicita o limite perante o Congresso.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Construção autoral com situação e opções próprias; comparação editorial com Q-REAL-CONST-19-L02-FAFIPA2026-047; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-19-003; CF, arts. 49, V-A, 127, § 1º, e 130-A, § 2º, I, III e IV; EC 142/2026 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm; referência metodológica Q-REAL-CONST-19-L02-FAFIPA2026-047",
+            "fonteNormativa": "CF, arts. 49, V-A, 127, § 1º, e 130-A, § 2º, I, III e IV; EC 142/2026 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Sim, desde que observado o limite temporal e as garantias aplicáveis.",
+            "revisor": "Revisão editorial interna por ChatGPT; estimativa de dificuldade e rubrica, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-20-01",
+          "id": "Q-CONST-20-007-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O objeto e o parâmetro definem o controle abstrato estadual. Já o controle incidental no tribunal depende da observância do art. 97 quando se afasta a norma por incompatibilidade constitucional, inexistindo pronunciamento anterior apto a dispensar a remessa.",
+              "distratores": "Incorreta. Lei municipal não é objeto de ADI federal; o afastamento por inconstitucionalidade em órgão fracionário atrai a reserva de plenário. Correta. O art. 125, § 2º, contempla leis municipais frente à Constituição estadual, e o art. 97 exige deliberação pelo plenário ou órgão especial para declaração de inconstitucionalidade no tribunal. Incorreta. A Constituição prevê expressamente representação abstrata estadual contra lei municipal. Incorreta. STJ não é o tribunal constitucional estadual; a reserva do art. 97 diz respeito ao próprio tribunal, não à autorização prévia do Senado. Incorreta. A CF proíbe atribuição da legitimidade a um único órgão e a reserva de plenário incide na hipótese descrita.",
+              "explicacoes": "O objeto e o parâmetro definem o controle abstrato estadual. Já o controle incidental no tribunal depende da observância do art. 97 quando se afasta a norma por incompatibilidade constitucional, inexistindo pronunciamento anterior apto a dispensar a remessa. Lei estadual frente à Constituição estadual pode ser objeto de representação estadual. A Constituição permite atribuir a legitimidade da representação estadual exclusivamente a um órgão? Não; art. 125, § 2º.",
+              "metodologia": "Diferenciar conceitos próximos; referência de técnica de cobrança Q-REAL-CONST-20-L11-GRAN-Q2144800, calibração Q-REAL-CONST-20-L11-GRAN-Q2144800; caso, conteúdo e alternativas novos; Contrastar Controle estadual de constitucionalidade com conceito próximo (Controle difuso e reserva de plenário); exigir distinção por propriedade e aplicação.",
+              "dificuldade": "Diferenciar conceitos próximos; Confundir controle estadual abstrato com controle difuso e ADI federal.; comparar pressupostos e consequências, com atenção às exceções.",
+              "originalidade": "Caso redigido para esta entrega, distinto dos enunciados metodológicos consultados (Q-REAL-CONST-20-L11-GRAN-Q2144800); sujeito à triagem cumulativa.",
+              "curriculo": "CONST-20-007; classica; Contrastar Controle estadual de constitucionalidade com conceito próximo (Controle difuso e reserva de plenário); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "O objeto e o parâmetro definem o controle abstrato estadual. Já o controle incidental no tribunal depende da observância do art. 97 quando se afasta a norma por incompatibilidade constitucional, inexistindo pronunciamento anterior apto a dispensar a remessa.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Construção autoral com situação e opções próprias; comparação editorial com Q-REAL-CONST-20-L11-GRAN-Q2144800; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-20-007; CF, arts. 97, 102, I, a, e 125, § 2º; STF, art. 125 comentado — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=125&abrirBase=CF; referência metodológica Q-REAL-CONST-20-L11-GRAN-Q2144800",
+            "fonteNormativa": "CF, arts. 97, 102, I, a, e 125, § 2º; STF, art. 125 comentado — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=125&abrirBase=CF",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; art. 125, § 2º.",
+            "revisor": "Revisão editorial interna por ChatGPT; estimativa de dificuldade e rubrica, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-20-02",
+          "id": "Q-CONST-20-001-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Vícios formais dizem respeito à produção do ato, inclusive competência do ente legislador; vícios materiais decorrem de conteúdo incompatível com a Constituição. É possível que uma mesma lei contenha ambos.",
+              "distratores": "Incorreta. A competência para legislar sobre direito civil é questão formal orgânica, distinta do conteúdo discriminatório. Incorreta. A primeira questão envolve repartição constitucional de competências, e a segunda envolve incompatibilidade material com liberdade profissional e igualdade. Incorreta. A competência local não autoriza legislar regras gerais de sucessão civil, e restrição discriminatória sem pertinência técnica pode contrariar direitos constitucionais. Correta. O art. 22, I, reserva direito civil à União, enquanto a restrição profissional viola parâmetros materiais de liberdade e igualdade, sem qualificação legítima. Incorreta. Quórum não sana invasão de competência nem incompatibilidade material com direitos fundamentais.",
+              "explicacoes": "Vícios formais dizem respeito à produção do ato, inclusive competência do ente legislador; vícios materiais decorrem de conteúdo incompatível com a Constituição. É possível que uma mesma lei contenha ambos. Lei estadual que disciplina genericamente direito penal sem autorização constitucional adequada apresenta problema de competência. Uma lei de ente competente pode ser materialmente inconstitucional? Sim; competência não garante validade do conteúdo.",
+              "metodologia": "Aplicar em contexto inédito; referência de técnica de cobrança Q-REAL-CONST-20-L02-UNIFAP2026-026, calibração Q-REAL-CONST-20-L02-UNIFAP2026-026; caso, conteúdo e alternativas novos; Selecionar aplicação válida de Constitucionalidade e inconstitucionalidade em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha.",
+              "dificuldade": "Aplicar em contexto inédito; Classificar todo defeito de norma que afeta direitos como vício material.; comparar pressupostos e consequências, com atenção às exceções.",
+              "originalidade": "Caso redigido para esta entrega, distinto dos enunciados metodológicos consultados (Q-REAL-CONST-20-L02-UNIFAP2026-026); sujeito à triagem cumulativa.",
+              "curriculo": "CONST-20-001; classica; Selecionar aplicação válida de Constitucionalidade e inconstitucionalidade em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Vícios formais dizem respeito à produção do ato, inclusive competência do ente legislador; vícios materiais decorrem de conteúdo incompatível com a Constituição. É possível que uma mesma lei contenha ambos.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Construção autoral com situação e opções próprias; comparação editorial com Q-REAL-CONST-20-L02-UNIFAP2026-026; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-20-001; CF, arts. 22, I, e 5º, caput e XIII — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-20-L02-UNIFAP2026-026",
+            "fonteNormativa": "CF, arts. 22, I, e 5º, caput e XIII — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Sim; competência não garante validade do conteúdo.",
+            "revisor": "Revisão editorial interna por ChatGPT; estimativa de dificuldade e rubrica, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-20-03",
+          "id": "Q-CONST-20-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "ADO e ADPF possuem pressupostos distintos. O caráter objetivo da ADPF não dispensa a análise da eficácia dos outros instrumentos para sanar a lesividade. O art. 103, § 2º, disciplina as consequências do reconhecimento da omissão.",
+              "distratores": "Incorreta. A primeira parte está correta, mas a segunda contradiz expressamente a subsidiariedade do art. 4º, § 1º, da Lei 9.882. Correta. A ADO pode alcançar omissão administrativa constitucionalmente relevante; a ADPF, contudo, não é admitida quando houver outro meio eficaz para sanar a lesão, razão pela qual a proposição composta é falsa.",
+              "explicacoes": "ADO e ADPF possuem pressupostos distintos. O caráter objetivo da ADPF não dispensa a análise da eficácia dos outros instrumentos para sanar a lesividade. O art. 103, § 2º, disciplina as consequências do reconhecimento da omissão. Se existir ação objetiva apta a eliminar a mesma lesividade com eficácia adequada, o requisito de subsidiariedade da ADPF deve ser examinado. A existência de outro meio eficaz é juridicamente irrelevante para a ADPF? Não; é causa legal de inadmissibilidade.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência de técnica de cobrança Q-REAL-CONST-20-L11-GRAN-Q2353752, calibração Q-REAL-CONST-20-L11-GRAN-Q2353752; caso, conteúdo e alternativas novos; Examinar limites, requisitos ou caso-limite pertinente a ADO e ADPF; verificar qual condição altera a conclusão.",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Aceitar uma proposição composta pela correção apenas da primeira oração.; comparar pressupostos e consequências, com atenção às exceções.",
+              "originalidade": "Caso redigido para esta entrega, distinto dos enunciados metodológicos consultados (Q-REAL-CONST-20-L11-GRAN-Q2353752); sujeito à triagem cumulativa.",
+              "curriculo": "CONST-20-005; ce; Examinar limites, requisitos ou caso-limite pertinente a ADO e ADPF; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "ADO e ADPF possuem pressupostos distintos. O caráter objetivo da ADPF não dispensa a análise da eficácia dos outros instrumentos para sanar a lesividade. O art. 103, § 2º, disciplina as consequências do reconhecimento da omissão.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Construção autoral com situação e opções próprias; comparação editorial com Q-REAL-CONST-20-L11-GRAN-Q2353752; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-20-005; CF, arts. 102, § 1º, e 103, § 2º; Leis 9.868/1999, art. 12-H, e 9.882/1999, art. 4º, § 1º — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9868.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9882.htm; referência metodológica Q-REAL-CONST-20-L11-GRAN-Q2353752",
+            "fonteNormativa": "CF, arts. 102, § 1º, e 103, § 2º; Leis 9.868/1999, art. 12-H, e 9.882/1999, art. 4º, § 1º — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9868.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9882.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; é causa legal de inadmissibilidade.",
+            "revisor": "Revisão editorial interna por ChatGPT; estimativa de dificuldade e rubrica, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-20-04",
+          "id": "Q-CONST-20-002-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O critério temporal considera o momento em relação à formação da norma, não ao trânsito em julgado de uma causa. O veto jurídico é preventivo; controle judicial de lei vigente e sustação parlamentar de ato exorbitante são posteriores.",
+              "distratores": "Incorreta. I procede, mas II também é verdadeira: a sustação parlamentar do ato exorbitante incide sobre ato já editado. Incorreta. II está correta; III usa o momento do julgamento em vez da formação da norma e I deveria ser incluída. Correta. O veto jurídico precede a formação definitiva da lei; a sustação do art. 49, V, ocorre depois do ato; a análise de lei vigente é repressiva. Incorreta. I está correta, porém III é falsa; a decisão incidental não se torna preventiva por anteceder o julgamento final. Incorreta. III confunde a fase do processo judicial com a existência da norma, o que invalida a combinação.",
+              "explicacoes": "O critério temporal considera o momento em relação à formação da norma, não ao trânsito em julgado de uma causa. O veto jurídico é preventivo; controle judicial de lei vigente e sustação parlamentar de ato exorbitante são posteriores. Veto jurídico de projeto antes da promulgação é exemplo de controle preventivo. Uma ação contra lei vigente é preventiva só porque ainda não houve sentença? Não.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência de técnica de cobrança Q-REAL-CONST-20-L11-GRAN-Q1051831, calibração Q-REAL-CONST-20-L11-GRAN-Q1051831; caso, conteúdo e alternativas novos; Julgar proposições sobre Controle preventivo e repressivo, com combinação de regra, condição e consequência; cada proposição deve ser independente.",
+              "dificuldade": "Julgar proposições parcialmente corretas; Confundir tempo de formação da norma e tempo do processo judicial.; comparar pressupostos e consequências, com atenção às exceções.",
+              "originalidade": "Caso redigido para esta entrega, distinto dos enunciados metodológicos consultados (Q-REAL-CONST-20-L11-GRAN-Q1051831); sujeito à triagem cumulativa.",
+              "curriculo": "CONST-20-002; afirmacoes; Julgar proposições sobre Controle preventivo e repressivo, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "O critério temporal considera o momento em relação à formação da norma, não ao trânsito em julgado de uma causa. O veto jurídico é preventivo; controle judicial de lei vigente e sustação parlamentar de ato exorbitante são posteriores.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Construção autoral com situação e opções próprias; comparação editorial com Q-REAL-CONST-20-L11-GRAN-Q1051831; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-20-002; CF, arts. 49, V, 66, § 1º, e 97 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-20-L11-GRAN-Q1051831",
+            "fonteNormativa": "CF, arts. 49, V, 66, § 1º, e 97 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "revisor": "Revisão editorial interna por ChatGPT; estimativa de dificuldade e rubrica, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-20-05",
+          "id": "Q-CONST-20-003-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A reserva de plenário é requisito de deliberação dos tribunais. O afastamento de norma com base na incompatibilidade constitucional equivale, para esse fim, à declaração indireta de inconstitucionalidade. A exceção do CPC pressupõe pronunciamento anterior competente.",
+              "distratores": "Incorreta. A SV 10 alcança afastamento da incidência por incompatibilidade constitucional mesmo sem declaração expressa. Incorreta. A maioria constitucional é do plenário ou órgão especial, não unanimidade do órgão fracionário. Incorreta. O incidente de inconstitucionalidade deve observar a reserva do próprio tribunal; o Senado não autoriza previamente o julgamento. Incorreta. A regra também alcança controle difuso realizado por órgão fracionário de tribunal. Correta. A SV 10 privilegia o efeito da decisão e o CPC dispensa remessa apenas nas hipóteses de pronunciamentos anteriores indicadas, inexistentes no caso.",
+              "explicacoes": "A reserva de plenário é requisito de deliberação dos tribunais. O afastamento de norma com base na incompatibilidade constitucional equivale, para esse fim, à declaração indireta de inconstitucionalidade. A exceção do CPC pressupõe pronunciamento anterior competente. Se o plenário do STF já houver pronunciado a inconstitucionalidade da mesma questão, o art. 949, parágrafo único, pode dispensar a remessa. Unanimidade de uma câmara equivale à maioria absoluta do plenário? Não.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência de técnica de cobrança Q-REAL-CONST-20-L11-GRAN-Q2144800, calibração Q-REAL-CONST-20-L11-GRAN-Q2144800; caso, conteúdo e alternativas novos; Interpretar detalhe relevante de Controle difuso e reserva de plenário; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Substituir o critério do fundamento constitucional pelo rótulo da decisão.; comparar pressupostos e consequências, com atenção às exceções.",
+              "originalidade": "Caso redigido para esta entrega, distinto dos enunciados metodológicos consultados (Q-REAL-CONST-20-L11-GRAN-Q2144800); sujeito à triagem cumulativa.",
+              "curriculo": "CONST-20-003; classica; Interpretar detalhe relevante de Controle difuso e reserva de plenário; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "A reserva de plenário é requisito de deliberação dos tribunais. O afastamento de norma com base na incompatibilidade constitucional equivale, para esse fim, à declaração indireta de inconstitucionalidade. A exceção do CPC pressupõe pronunciamento anterior competente.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Construção autoral com situação e opções próprias; comparação editorial com Q-REAL-CONST-20-L11-GRAN-Q2144800; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-20-003; CF, art. 97; CPC, art. 949, parágrafo único; STF, Súmula Vinculante 10 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm ; https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26&sumula=1216; referência metodológica Q-REAL-CONST-20-L11-GRAN-Q2144800",
+            "fonteNormativa": "CF, art. 97; CPC, art. 949, parágrafo único; STF, Súmula Vinculante 10 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm ; https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26&sumula=1216",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "revisor": "Revisão editorial interna por ChatGPT; estimativa de dificuldade e rubrica, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-20-06",
+          "id": "Q-CONST-20-004-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Primeiro identifique o momento de formação da norma; depois o objeto e a finalidade da ação. Veto jurídico é preventivo, ADI e ADC são instrumentos objetivos posteriores, com abrangências diferentes.",
+              "distratores": "Correta. A ADI federal pode ter lei estadual como objeto; o veto jurídico atua na fase de projeto; a ADC é reservada a lei ou ato normativo federal e requer controvérsia judicial relevante. Incorreta. O veto foi corretamente identificado, mas a ADC não alcança lei estadual e a demanda de declaração de constitucionalidade federal com controvérsia corresponde à ADC. Incorreta. A ADI está correta; projeto ainda não é objeto de ADC e uma lei vigente não pode ser vetada pelo Presidente. Incorreta. A ADC está correta, mas a lei estadual vigente não é projeto sujeito a veto e a ADI não serve como veto preventivo presidencial. Incorreta. Os objetos não correspondem: lei estadual cabe em ADI federal, projeto ao veto jurídico, e lei federal controvertida à ADC.",
+              "explicacoes": "Primeiro identifique o momento de formação da norma; depois o objeto e a finalidade da ação. Veto jurídico é preventivo, ADI e ADC são instrumentos objetivos posteriores, com abrangências diferentes. Lei federal vigente cuja inconstitucionalidade se pretende declarar pode ser objeto de ADI. É possível ajuizar ADC no STF tendo por objeto lei estadual? Não.",
+              "metodologia": "Integrar conceitos em etapas; referência de técnica de cobrança Q-REAL-CONST-20-L11-GRAN-Q1953328, calibração Q-REAL-CONST-20-L11-GRAN-Q1953328; caso, conteúdo e alternativas novos; Integrar Controle concentrado: ADI e ADC a Controle preventivo e repressivo em duas etapas verificáveis, com resultado intermediário e conclusão.",
+              "dificuldade": "Integrar conceitos em etapas; Confundir simetria de efeitos da ADI e ADC com identidade de objetos.; comparar pressupostos e consequências, com atenção às exceções.",
+              "originalidade": "Caso redigido para esta entrega, distinto dos enunciados metodológicos consultados (Q-REAL-CONST-20-L11-GRAN-Q1953328); sujeito à triagem cumulativa.",
+              "curriculo": "CONST-20-004; associacao; Integrar Controle concentrado: ADI e ADC a Controle preventivo e repressivo em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Primeiro identifique o momento de formação da norma; depois o objeto e a finalidade da ação. Veto jurídico é preventivo, ADI e ADC são instrumentos objetivos posteriores, com abrangências diferentes.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Construção autoral com situação e opções próprias; comparação editorial com Q-REAL-CONST-20-L11-GRAN-Q1953328; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-20-004; CF, arts. 66, § 1º, e 102, I, a; Lei 9.868/1999, arts. 3º e 14, III — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9868.htm; referência metodológica Q-REAL-CONST-20-L11-GRAN-Q1953328",
+            "fonteNormativa": "CF, arts. 66, § 1º, e 102, I, a; Lei 9.868/1999, arts. 3º e 14, III — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9868.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "revisor": "Revisão editorial interna por ChatGPT; estimativa de dificuldade e rubrica, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-20-07",
+          "id": "Q-CONST-20-006-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A legitimidade do autor, o quórum da declaração e o quórum de modulação são verificações independentes. Seis votos satisfazem a maioria absoluta de onze; oito são necessários para a modulação do art. 27. Sete aprovam a declaração, mas não a modulação proposta.",
+              "distratores": "Incorreta. O PGR está no art. 103, VI, e sete votos superam a maioria absoluta de onze membros para a declaração. Incorreta. A declaração foi aprovada, mas a modulação exige dois terços dos membros, oito votos em um tribunal de onze. Correta. O PGR é legitimado, o quórum declaratório foi satisfeito e o art. 27 impõe quórum qualificado distinto para modular efeitos. Incorreta. A alternativa inverte os quóruns: maioria absoluta para declarar e dois terços para modular. Incorreta. Segurança jurídica ou excepcional interesse social são fundamentos possíveis, mas não substituem o quórum legal de dois terços.",
+              "explicacoes": "A legitimidade do autor, o quórum da declaração e o quórum de modulação são verificações independentes. Seis votos satisfazem a maioria absoluta de onze; oito são necessários para a modulação do art. 27. Sete aprovam a declaração, mas não a modulação proposta. Com oito votos favoráveis à modulação e fundamento adequado, o requisito numérico do art. 27 seria atendido. Sete votos de onze atingem dois terços? Não; são necessários oito votos.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência de técnica de cobrança Q-REAL-CONST-20-L11-GRAN-Q2539719, calibração Q-REAL-CONST-20-L11-GRAN-Q2539719; caso, conteúdo e alternativas novos; Resolver situação nova sobre Legitimidade e efeitos gerais das decisões articulada a Constitucionalidade e inconstitucionalidade em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis.",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Usar o quórum de declaração como se bastasse para modular efeitos.; comparar pressupostos e consequências, com atenção às exceções.",
+              "originalidade": "Caso redigido para esta entrega, distinto dos enunciados metodológicos consultados (Q-REAL-CONST-20-L11-GRAN-Q2539719); sujeito à triagem cumulativa.",
+              "curriculo": "CONST-20-006; classica; Resolver situação nova sobre Legitimidade e efeitos gerais das decisões articulada a Constitucionalidade e inconstitucionalidade em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "A legitimidade do autor, o quórum da declaração e o quórum de modulação são verificações independentes. Seis votos satisfazem a maioria absoluta de onze; oito são necessários para a modulação do art. 27. Sete aprovam a declaração, mas não a modulação proposta.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Construção autoral com situação e opções próprias; comparação editorial com Q-REAL-CONST-20-L11-GRAN-Q2539719; triagem global pendente de CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula CONST-20-006; CF, arts. 102, § 2º, e 103, VI; Lei 9.868/1999, arts. 23 e 27 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9868.htm; referência metodológica Q-REAL-CONST-20-L11-GRAN-Q2539719",
+            "fonteNormativa": "CF, arts. 102, § 2º, e 103, VI; Lei 9.868/1999, arts. 23 e 27 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9868.htm",
+            "dataNormativa": "2026-12-11",
+            "solucaoDesafio": "Não; são necessários oito votos.",
+            "revisor": "Revisão editorial interna por ChatGPT; estimativa de dificuldade e rubrica, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        }
+      ]
     }
   ]
 }
