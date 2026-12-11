@@ -13402,6 +13402,1294 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-023",
+      "disciplina": "pt",
+      "modulos": [
+        "POR-15",
+        "POR-16"
+      ],
+      "arquivos": [
+        "disciplinas/pt/js/data/expansao-2f/dif-023.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-POR-15-01",
+          "id": "Q-POR-15-003-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A comissão pratica a autorização, e pinturas são alvo da recuperação nominalizada; o sujeito paciente completo transforma-se em objeto direto.",
+              "distratores": "Confundir agente da oração com participante de uma ação nominalizada. Incorreta. Pinturas não praticam autorização; são o alvo da recuperação, e o agente da passiva está expresso em pela comissão. Incorreta. Pela comissão identifica o agente da autorização, enquanto na aprovação completa o adjetivo confiante, não o verbo de ligação. Incorreta. Identifica o agente corretamente, mas altera o verbo nuclear: autorizar uma recuperação não significa necessariamente executar a recuperação. Incorreta. O grupo nominal é sujeito paciente da passiva; na ativa correspondente, passa a objeto direto do verbo autorizou.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFES-2026-010. Estratégia: Diferenciar conceitos próximos. Aplicação contextual e comparação de critérios sem reprodução da prova; questões reais com divergências interpretativas não são tomadas como autoridade gramatical.",
+              "dificuldade": "Diferenciar conceitos próximos: Confundir agente da oração com participante de uma ação nominalizada. A comissão pratica a autorização, e pinturas são alvo da recuperação nominalizada; o sujeito paciente completo transforma-se em objeto direto.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-15-003; classica; Contrastar Agente da passiva e transformações com conceito próximo (Objeto direto, indireto e complementos verbais); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "A comissão pratica a autorização, e pinturas são alvo da recuperação nominalizada; o sujeito paciente completo transforma-se em objeto direto.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFES-2026-010. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; nessa leitura agentiva, é adjunto adnominal.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-15-lessons.js; Q-REAL-IFES-2026-010"
+          }
+        },
+        {
+          "planoId": "2F-POR-15-02",
+          "id": "Q-POR-15-004-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O primeiro caracteriza o núcleo nominal do sujeito; o segundo situa temporalmente a ação expressa pelo verbo inspecionou.",
+              "distratores": "Classificar pela ideia de tempo sem localizar o núcleo modificado. Incorreta. O valor temporal não determina sozinho a função: matinal modifica diretamente um nome dentro de um sintagma nominal. Incorreta. Matinal integra o sujeito como modificador interno, e pela manhã situa a inspeção, não completa o sentido de laboratório. Incorreta. Inspecionar seleciona objeto direto nesse contexto; a circunstância temporal não é complemento regido, e matinal caracteriza inspeção. Incorreta. A necessidade extralinguística de horário não transforma expressão temporal em complemento sintático; ambos os elementos são modificadores em estruturas diferentes.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFES-2026-007; Q-REAL-IFES-2026-010. Estratégia: Aplicar em contexto inédito. Aplicação contextual e comparação de critérios sem reprodução da prova; questões reais com divergências interpretativas não são tomadas como autoridade gramatical.",
+              "dificuldade": "Aplicar em contexto inédito: Classificar pela ideia de tempo sem localizar o núcleo modificado. O primeiro caracteriza o núcleo nominal do sujeito; o segundo situa temporalmente a ação expressa pelo verbo inspecionou.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-15-004; classica; Selecionar aplicação válida de Adjunto adnominal e adjunto adverbial em texto original de comunicação institucional ou gênero adequado; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "O primeiro caracteriza o núcleo nominal do sujeito; o segundo situa temporalmente a ação expressa pelo verbo inspecionou.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFES-2026-007; Q-REAL-IFES-2026-010. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; caracteriza o substantivo plantão.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-15-lessons.js; Q-REAL-IFES-2026-007; Q-REAL-IFES-2026-010"
+          }
+        },
+        {
+          "planoId": "2F-POR-15-03",
+          "id": "Q-POR-15-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O aposto explica o referente do sujeito; o vocativo interpela o destinatário e fica fora da estrutura argumental do verbo.",
+              "distratores": "Usar pontuação como critério exclusivo. Incorreta. Na declaração I, Lúcia pratica a ação de revisar; a vírgula inicia o aposto intercalado, não um chamamento. Incorreta. A expressão de I explica a identificação do sujeito, enquanto o nome de II constitui chamamento, sem antecedente a enumerar. Incorreta. No imperativo II, o nome funciona como chamamento; o sujeito é recuperável pelo tratamento, e não corresponde sintaticamente ao vocativo. Incorreta. Inventário constitui o objeto direto de revisar em ambos os períodos; os termos indicados não são complementos selecionados pelo verbo.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-PROCON-RJ-2026-004; Q-REAL-CEFET-MG-2026-009. Estratégia: Analisar condições, limites ou casos-limite. Aplicação contextual e comparação de critérios sem reprodução da prova; questões reais com divergências interpretativas não são tomadas como autoridade gramatical.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Usar pontuação como critério exclusivo. O aposto explica o referente do sujeito; o vocativo interpela o destinatário e fica fora da estrutura argumental do verbo.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-15-005; classica; Examinar limites, requisitos ou caso-limite pertinente a Aposto, vocativo e valores sintáticos; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "O aposto explica o referente do sujeito; o vocativo interpela o destinatário e fica fora da estrutura argumental do verbo.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-PROCON-RJ-2026-004; Q-REAL-CEFET-MG-2026-009. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; é aposto explicativo do sujeito.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-15-lessons.js; Q-REAL-PROCON-RJ-2026-004; Q-REAL-CEFET-MG-2026-009"
+          }
+        },
+        {
+          "planoId": "2F-POR-15-04",
+          "id": "Q-POR-15-001-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): Entregar algo a alguém seleciona o objeto entregue e seu destinatário, complementos distintos da mesma predicação verbal. II (V): Informar algo a alguém admite essa estrutura; o pronome lhes substitui o complemento indireto pessoal. III (F): Necessitar rege complemento introduzido por de; esse termo depende do verbo, não de um núcleo nominal. IV (V): A expressão localiza temporalmente a necessidade, mas não representa aquilo de que a comissão necessitou.",
+              "distratores": "Classificar qualquer termo preposicionado como objeto indireto. Incorreta. I deve ser considerada verdadeira: Entregar algo a alguém seleciona o objeto entregue e seu destinatário, complementos distintos da mesma predicação verbal. Incorreta. II deve ser considerada verdadeira: Informar algo a alguém admite essa estrutura; o pronome lhes substitui o complemento indireto pessoal. Incorreta. III deve ser considerada falsa: Necessitar rege complemento introduzido por de; esse termo depende do verbo, não de um núcleo nominal. Incorreta. IV deve ser considerada verdadeira: A expressão localiza temporalmente a necessidade, mas não representa aquilo de que a comissão necessitou.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CEFET-MG-2026-009. Estratégia: Julgar proposições parcialmente corretas. Aplicação contextual e comparação de critérios sem reprodução da prova; questões reais com divergências interpretativas não são tomadas como autoridade gramatical.",
+              "dificuldade": "Julgar proposições parcialmente corretas: Classificar qualquer termo preposicionado como objeto indireto. I (V): Entregar algo a alguém seleciona o objeto entregue e seu destinatário, complementos distintos da mesma predicação verbal. II (V): Informar algo a alguém admite essa estrutura; o pronome lhes substitui o complemento indireto pessoal. III (F): Necessitar rege complemento introduzido por de; esse termo depende do verbo, não de um núcleo nominal. IV (V): A expressão localiza temporalmente a necessidade, mas não representa aquilo de que a comissão necessitou.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-15-001; afirmacoes; Julgar proposições sobre Objeto direto, indireto e complementos verbais, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (V): Entregar algo a alguém seleciona o objeto entregue e seu destinatário, complementos distintos da mesma predicação verbal. II (V): Informar algo a alguém admite essa estrutura; o pronome lhes substitui o complemento indireto pessoal. III (F): Necessitar rege complemento introduzido por de; esse termo depende do verbo, não de um núcleo nominal. IV (V): A expressão localiza temporalmente a necessidade, mas não representa aquilo de que a comissão necessitou.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CEFET-MG-2026-009. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "De espaço, objeto indireto regido por necessitar.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-15-lessons.js; Q-REAL-CEFET-MG-2026-009"
+          }
+        },
+        {
+          "planoId": "2F-POR-15-05",
+          "id": "Q-POR-15-002-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): O ato de fiscalizar incide sobre os contratos, cuja expressão completa o sentido do substantivo abstrato fiscalização. II (F): Os fornecedores praticam a resistência nesse contexto; a relação agentiva caracteriza adjunto adnominal na análise tradicional. III (V): A expressão identifica aquilo a que os fornecedores resistiram e completa o nome de ação ou estado. IV (V): Favorável seleciona complemento com preposição a para explicitar aquilo a que a chefia se mostra favorável.",
+              "distratores": "Pressupor que todo termo ligado a substantivo abstrato seja complemento nominal. Incorreta. I deve ser considerada verdadeira: O ato de fiscalizar incide sobre os contratos, cuja expressão completa o sentido do substantivo abstrato fiscalização. Incorreta. II deve ser considerada falsa: Os fornecedores praticam a resistência nesse contexto; a relação agentiva caracteriza adjunto adnominal na análise tradicional. Incorreta. III deve ser considerada verdadeira: A expressão identifica aquilo a que os fornecedores resistiram e completa o nome de ação ou estado. Incorreta. IV deve ser considerada verdadeira: Favorável seleciona complemento com preposição a para explicitar aquilo a que a chefia se mostra favorável.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFES-2026-010. Estratégia: Interpretar efeitos ou detalhes discretos. Aplicação contextual e comparação de critérios sem reprodução da prova; questões reais com divergências interpretativas não são tomadas como autoridade gramatical.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Pressupor que todo termo ligado a substantivo abstrato seja complemento nominal. I (V): O ato de fiscalizar incide sobre os contratos, cuja expressão completa o sentido do substantivo abstrato fiscalização. II (F): Os fornecedores praticam a resistência nesse contexto; a relação agentiva caracteriza adjunto adnominal na análise tradicional. III (V): A expressão identifica aquilo a que os fornecedores resistiram e completa o nome de ação ou estado. IV (V): Favorável seleciona complemento com preposição a para explicitar aquilo a que a chefia se mostra favorável.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-15-002; vfseq; Interpretar detalhe relevante de Complemento nominal e distinção de adjunto; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "I (V): O ato de fiscalizar incide sobre os contratos, cuja expressão completa o sentido do substantivo abstrato fiscalização. II (F): Os fornecedores praticam a resistência nesse contexto; a relação agentiva caracteriza adjunto adnominal na análise tradicional. III (V): A expressão identifica aquilo a que os fornecedores resistiram e completa o nome de ação ou estado. IV (V): Favorável seleciona complemento com preposição a para explicitar aquilo a que a chefia se mostra favorável.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFES-2026-010. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Dos direitos.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-15-lessons.js; Q-REAL-IFES-2026-010"
+          }
+        },
+        {
+          "planoId": "2F-POR-15-06",
+          "id": "Q-POR-15-003-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Conselho torna-se sujeito agente; recomendações passa a objeto direto, e à direção e na segunda-feira preservam destinatário e tempo.",
+              "distratores": "Trocar destinatário por paciente ou agente da oração vizinha. Incorreta. A versão inverte os participantes: a direção é destinatária, enquanto o conselho foi o agente expresso do encaminhamento. Incorreta. A assessoria está associada ao parecer da segunda oração, não ao agente expresso da ação que deve ser transformada. Incorreta. O mais-que-perfeito e a nova circunstância alteram o tempo verbal e a data explicitada na primeira oração. Incorreta. A redação troca objeto direto e destinatário, modificando a relação entre os participantes e o sentido da ação.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CEFET-MG-2026-009. Estratégia: Integrar conceitos em etapas. Aplicação contextual e comparação de critérios sem reprodução da prova; questões reais com divergências interpretativas não são tomadas como autoridade gramatical.",
+              "dificuldade": "Integrar conceitos em etapas: Trocar destinatário por paciente ou agente da oração vizinha. Conselho torna-se sujeito agente; recomendações passa a objeto direto, e à direção e na segunda-feira preservam destinatário e tempo.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-15-003; classica; Integrar Agente da passiva e transformações a Objeto direto, indireto e complementos verbais em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Conselho torna-se sujeito agente; recomendações passa a objeto direto, e à direção e na segunda-feira preservam destinatário e tempo.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CEFET-MG-2026-009. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; é necessário contexto adicional.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-15-lessons.js; Q-REAL-CEFET-MG-2026-009"
+          }
+        },
+        {
+          "planoId": "2F-POR-15-07",
+          "id": "Q-POR-15-004-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O vínculo nominal de pertencimento fica explícito, enquanto as locuções de tempo e lugar se relacionam claramente à ação verbal.",
+              "distratores": "Reordenar palavras sem controlar o termo ao qual cada modificador se liga. Incorreta. O pertencimento passa a caracterizar a sala e os documentos parecem vinculados a ela, alterando os vínculos fornecidos. Incorreta. O tempo modifica documentos, e arquivo de reuniões cria identificação não informada, em vez de situar a ação. Incorreta. A sala caracteriza a equipe, a data caracteriza documentos e o arquivo passa a indicar local da revisão. Incorreta. Arquivo torna-se agente, o vínculo temporal muda e pela equipe não está integrado a uma construção passiva adequada.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFES-2026-007; Q-REAL-IFES-2026-010. Estratégia: Resolver situação-problema e justificar escolha. Aplicação contextual e comparação de critérios sem reprodução da prova; questões reais com divergências interpretativas não são tomadas como autoridade gramatical.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Reordenar palavras sem controlar o termo ao qual cada modificador se liga. O vínculo nominal de pertencimento fica explícito, enquanto as locuções de tempo e lugar se relacionam claramente à ação verbal.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-15-004; classica; Resolver situação nova sobre Adjunto adnominal e adjunto adverbial articulada a Complemento nominal e distinção de adjunto em texto original de comunicação institucional ou gênero adequado; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "O vínculo nominal de pertencimento fica explícito, enquanto as locuções de tempo e lugar se relacionam claramente à ação verbal.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFES-2026-007; Q-REAL-IFES-2026-010. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a data deixaria de situar inequivocamente a revisão.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-15-lessons.js; Q-REAL-IFES-2026-007; Q-REAL-IFES-2026-010"
+          }
+        },
+        {
+          "planoId": "2F-POR-16-01",
+          "id": "Q-POR-16-002-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Inspeção e conferência são os núcleos coordenados; a posposição permite concordância atrativa em construções desse tipo, sem eliminar o sujeito composto.",
+              "distratores": "Aplicar automaticamente concordância atrativa ao sujeito anteposto. Incorreta. A natureza abstrata dos nomes não elimina os dois núcleos de procedimentos distintos, nem impõe singular nas duas posições. Incorreta. Lacres e caixas integram modificadores dos núcleos, e terminar é pessoal nesse emprego; o singular decorre da concordância próxima. Incorreta. A tradição admite também concordância plural com sujeito composto posposto; concordar com o mais próximo não é obrigação universal. Incorreta. Simultaneidade não transforma dois núcleos distintos em sujeito simples; o sujeito composto anteposto segue a regra geral do plural.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFSC-COPERVE-2026-015. Estratégia: Diferenciar conceitos próximos. Aplicação contextual e comparação de critérios sem reprodução da prova; questões reais com divergências interpretativas não são tomadas como autoridade gramatical.",
+              "dificuldade": "Diferenciar conceitos próximos: Aplicar automaticamente concordância atrativa ao sujeito anteposto. Inspeção e conferência são os núcleos coordenados; a posposição permite concordância atrativa em construções desse tipo, sem eliminar o sujeito composto.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-16-002; classica; Contrastar Sujeito composto, posposto e casos especiais com conceito próximo (Concordância em reescritas e casos de prova); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Inspeção e conferência são os núcleos coordenados; a posposição permite concordância atrativa em construções desse tipo, sem eliminar o sujeito composto.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFSC-COPERVE-2026-015. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; os núcleos distintos antepostos exigem plural.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-16-lessons.js; Q-REAL-UFSC-COPERVE-2026-015"
+          }
+        },
+        {
+          "planoId": "2F-POR-16-02",
+          "id": "Q-POR-16-005-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Existir tem sujeito plural; o sujeito paciente composto exige deverão e particípio masculino plural por coordenar núcleos de gêneros diferentes.",
+              "distratores": "Transferir a impessoalidade de haver a existir ou flexionar particípio por um único núcleo. Incorreta. Existir é pessoal nesse sentido, e divergências constitui sujeito plural; o auxiliar deve flexionar para podem existir. Incorreta. O sujeito paciente composto exige auxiliar e particípio no plural; a circunstância antes da entrega também precisa ser conservada. Incorreta. Haver existencial permanece impessoal, a substituição pedida não ocorre e corrigidas não concorda com o conjunto de gêneros diferentes. Incorreta. A passiva inverte agente e paciente, perde a modalidade de obrigação e transforma os documentos em agentes.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFES-2026-008. Estratégia: Aplicar em contexto inédito. Aplicação contextual e comparação de critérios sem reprodução da prova; questões reais com divergências interpretativas não são tomadas como autoridade gramatical.",
+              "dificuldade": "Aplicar em contexto inédito: Transferir a impessoalidade de haver a existir ou flexionar particípio por um único núcleo. Existir tem sujeito plural; o sujeito paciente composto exige deverão e particípio masculino plural por coordenar núcleos de gêneros diferentes.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-16-005; classica; Selecionar aplicação válida de Concordância em reescritas e casos de prova em texto original de comunicação institucional ou gênero adequado; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Existir tem sujeito plural; o sujeito paciente composto exige deverão e particípio masculino plural por coordenar núcleos de gêneros diferentes.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFES-2026-008. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Corrigidas, feminino plural.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-16-lessons.js; Q-REAL-IFES-2026-008"
+          }
+        },
+        {
+          "planoId": "2F-POR-16-03",
+          "id": "Q-POR-16-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Os intensificadores modificam adjetivos e não concordam; o quantificador nominal bastante admite plural e o numeral meio admite feminino.",
+              "distratores": "Flexionar advérbio por atração a um adjetivo plural. Incorreta. Advérbios intensificadores são invariáveis; o gênero e o número dos adjetivos modificados não se transferem a essas palavras. Incorreta. Bastante pode flexionar como quantificador nominal, e meio numeral varia em gênero quando indica metade da unidade. Incorreta. Meio indica grau de umidade; meias folhas indica frações de folhas, exercendo função nominal, não adverbial. Incorreta. Bastante intensificador não varia; bastanta não pertence ao paradigma padrão empregado nessa construção.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRMV-RN-2026-020; Q-REAL-IFES-2026-008. Estratégia: Analisar condições, limites ou casos-limite. Aplicação contextual e comparação de critérios sem reprodução da prova; questões reais com divergências interpretativas não são tomadas como autoridade gramatical.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Flexionar advérbio por atração a um adjetivo plural. Os intensificadores modificam adjetivos e não concordam; o quantificador nominal bastante admite plural e o numeral meio admite feminino.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-16-004; classica; Examinar limites, requisitos ou caso-limite pertinente a Concordância nominal e expressões invariáveis; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Os intensificadores modificam adjetivos e não concordam; o quantificador nominal bastante admite plural e o numeral meio admite feminino.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRMV-RN-2026-020; Q-REAL-IFES-2026-008. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; meio funciona como intensificador invariável.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-16-lessons.js; Q-REAL-CRMV-RN-2026-020; Q-REAL-IFES-2026-008"
+          }
+        },
+        {
+          "planoId": "2F-POR-16-04",
+          "id": "Q-POR-16-001-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): O núcleo do sujeito é lista, no singular; dos candidatos é modificador nominal e não controla a flexão verbal. II (V): O núcleo plural relatórios determina a concordância; da comissão depende internamente desse substantivo, não do verbo. III (F): Conferência e publicação constituem sujeito composto anteposto; a regra geral da concordância com esses núcleos exige plural. IV (V): O sujeito tem núcleo singular masculino conjunto, que controla o auxiliar e o particípio da passiva analítica.",
+              "distratores": "Concordar mecanicamente com o nome mais próximo. Incorreta. I deve ser considerada verdadeira: O núcleo do sujeito é lista, no singular; dos candidatos é modificador nominal e não controla a flexão verbal. Incorreta. II deve ser considerada verdadeira: O núcleo plural relatórios determina a concordância; da comissão depende internamente desse substantivo, não do verbo. Incorreta. III deve ser considerada falsa: Conferência e publicação constituem sujeito composto anteposto; a regra geral da concordância com esses núcleos exige plural. Incorreta. IV deve ser considerada verdadeira: O sujeito tem núcleo singular masculino conjunto, que controla o auxiliar e o particípio da passiva analítica.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CEFET-MG-2026-010; Q-REAL-IFES-2026-008. Estratégia: Julgar proposições parcialmente corretas. Aplicação contextual e comparação de critérios sem reprodução da prova; questões reais com divergências interpretativas não são tomadas como autoridade gramatical.",
+              "dificuldade": "Julgar proposições parcialmente corretas: Concordar mecanicamente com o nome mais próximo. I (V): O núcleo do sujeito é lista, no singular; dos candidatos é modificador nominal e não controla a flexão verbal. II (V): O núcleo plural relatórios determina a concordância; da comissão depende internamente desse substantivo, não do verbo. III (F): Conferência e publicação constituem sujeito composto anteposto; a regra geral da concordância com esses núcleos exige plural. IV (V): O sujeito tem núcleo singular masculino conjunto, que controla o auxiliar e o particípio da passiva analítica.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-16-001; afirmacoes; Julgar proposições sobre Regra geral de concordância verbal, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (V): O núcleo do sujeito é lista, no singular; dos candidatos é modificador nominal e não controla a flexão verbal. II (V): O núcleo plural relatórios determina a concordância; da comissão depende internamente desse substantivo, não do verbo. III (F): Conferência e publicação constituem sujeito composto anteposto; a regra geral da concordância com esses núcleos exige plural. IV (V): O sujeito tem núcleo singular masculino conjunto, que controla o auxiliar e o particípio da passiva analítica.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CEFET-MG-2026-010; Q-REAL-IFES-2026-008. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Coleção, singular.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-16-lessons.js; Q-REAL-CEFET-MG-2026-010; Q-REAL-IFES-2026-008"
+          }
+        },
+        {
+          "planoId": "2F-POR-16-05",
+          "id": "Q-POR-16-003-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): Fazer temporal é impessoal, e três semanas não constitui sujeito capaz de exigir a concordância verbal plural. II (F): A impessoalidade do haver existencial alcança o auxiliar da locução; deve permanece na terceira pessoa do singular. III (V): Existir é pessoal nessa acepção, e o auxiliar da locução concorda com o sujeito posposto plural. IV (V): Existir possui sujeito plural nessa construção; haver existencial não possui sujeito e permanece no singular.",
+              "distratores": "Pluralizar haver ou fazer por atração e deixar existir no singular. Incorreta. I deve ser considerada verdadeira: Fazer temporal é impessoal, e três semanas não constitui sujeito capaz de exigir a concordância verbal plural. Incorreta. II deve ser considerada falsa: A impessoalidade do haver existencial alcança o auxiliar da locução; deve permanece na terceira pessoa do singular. Incorreta. III deve ser considerada verdadeira: Existir é pessoal nessa acepção, e o auxiliar da locução concorda com o sujeito posposto plural. Incorreta. IV deve ser considerada verdadeira: Existir possui sujeito plural nessa construção; haver existencial não possui sujeito e permanece no singular.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFSC-COPERVE-2026-015. Estratégia: Interpretar efeitos ou detalhes discretos. Aplicação contextual e comparação de critérios sem reprodução da prova; questões reais com divergências interpretativas não são tomadas como autoridade gramatical.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Pluralizar haver ou fazer por atração e deixar existir no singular. I (V): Fazer temporal é impessoal, e três semanas não constitui sujeito capaz de exigir a concordância verbal plural. II (F): A impessoalidade do haver existencial alcança o auxiliar da locução; deve permanece na terceira pessoa do singular. III (V): Existir é pessoal nessa acepção, e o auxiliar da locução concorda com o sujeito posposto plural. IV (V): Existir possui sujeito plural nessa construção; haver existencial não possui sujeito e permanece no singular.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-16-003; vfseq; Interpretar detalhe relevante de Verbos impessoais haver e fazer; existir; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "I (V): Fazer temporal é impessoal, e três semanas não constitui sujeito capaz de exigir a concordância verbal plural. II (F): A impessoalidade do haver existencial alcança o auxiliar da locução; deve permanece na terceira pessoa do singular. III (V): Existir é pessoal nessa acepção, e o auxiliar da locução concorda com o sujeito posposto plural. IV (V): Existir possui sujeito plural nessa construção; haver existencial não possui sujeito e permanece no singular.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFSC-COPERVE-2026-015. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Pode haver problemas, pois haver é impessoal.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-16-lessons.js; Q-REAL-UFSC-COPERVE-2026-015"
+          }
+        },
+        {
+          "planoId": "2F-POR-16-06",
+          "id": "Q-POR-16-002-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A coordenação permanece composta; a anteposição exige plural na regra geral, e a mudança de número do primeiro núcleo não elimina o segundo.",
+              "distratores": "Confundir sujeito posposto com objeto de verbo intransitivo. Incorreta. A proximidade não elimina o núcleo caixas; os dois substantivos coordenados constituem sujeito composto que controla a flexão. Incorreta. Chegar é intransitivo nesse emprego, e caixas integra o sujeito; scanners plural também não admite a concordância singular proposta. Incorreta. Papel integra expressão modificadora de caixas, não constitui núcleo coordenado; o sujeito composto anteposto exige plural pela regra geral. Incorreta. A versão não antepõe o sujeito; além disso, o núcleo mais próximo é plural e a concordância plural é admitida.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFSC-COPERVE-2026-015. Estratégia: Integrar conceitos em etapas. Aplicação contextual e comparação de critérios sem reprodução da prova; questões reais com divergências interpretativas não são tomadas como autoridade gramatical.",
+              "dificuldade": "Integrar conceitos em etapas: Confundir sujeito posposto com objeto de verbo intransitivo. A coordenação permanece composta; a anteposição exige plural na regra geral, e a mudança de número do primeiro núcleo não elimina o segundo.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-16-002; classica; Integrar Sujeito composto, posposto e casos especiais a Concordância em reescritas e casos de prova em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A coordenação permanece composta; a anteposição exige plural na regra geral, e a mudança de número do primeiro núcleo não elimina o segundo.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFSC-COPERVE-2026-015. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; até o núcleo mais próximo é plural.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-16-lessons.js; Q-REAL-UFSC-COPERVE-2026-015"
+          }
+        },
+        {
+          "planoId": "2F-POR-16-07",
+          "id": "Q-POR-16-005-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Haver e fazer são impessoais; relação controla a passiva singular; o sujeito composto exige masculino plural; existir concorda com pendências.",
+              "distratores": "Corrigir apenas por atração ao plural vizinho. Incorreta. O auxiliar de haver existencial permanece singular, ainda que seu complemento fichas incompletas esteja no plural. Incorreta. O núcleo relação é singular feminino, não inscritos; a concordância da passiva deve ser foi publicada. Incorreta. O conjunto de gêneros diferentes exige convocados, e o sujeito plural pendências exige existem na última oração. Incorreta. Existir exigiria devem; a terceira frase perde a voz passiva e fazer temporal permanece indevidamente flexionado no plural.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFES-2026-008. Estratégia: Resolver situação-problema e justificar escolha. Aplicação contextual e comparação de critérios sem reprodução da prova; questões reais com divergências interpretativas não são tomadas como autoridade gramatical.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Corrigir apenas por atração ao plural vizinho. Haver e fazer são impessoais; relação controla a passiva singular; o sujeito composto exige masculino plural; existir concorda com pendências.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-16-005; classica; Resolver situação nova sobre Concordância em reescritas e casos de prova articulada a Regra geral de concordância verbal em texto original de comunicação institucional ou gênero adequado; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Haver e fazer são impessoais; relação controla a passiva singular; o sujeito composto exige masculino plural; existir concorda com pendências.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFES-2026-008. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Foram publicadas, feminino plural.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-16-lessons.js; Q-REAL-IFES-2026-008"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-024",
+      "disciplina": "pt",
+      "modulos": [
+        "POR-17",
+        "POR-18"
+      ],
+      "arquivos": [
+        "disciplinas/pt/js/data/expansao-2f/dif-024.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-POR-17-01",
+          "id": "Q-POR-17-002-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Na tradição indicada, assistir, obedecer e aspirar nas acepções dadas regem a; preferir seleciona X a Y, sem intensificador comparativo.",
+              "distratores": "Aplicar uma regência única a todas as acepções. Incorreta. Assistir e obedecer exigem a nessa convenção; diante dos nomes femininos determinados, a preposição funde-se com o artigo correspondente. Incorreta. Preferir já expressa escolha comparativa e, na construção tradicional exigida, seleciona a em vez de mais e do que. Incorreta. Aspirar no sentido de desejar rege a no recorte explicitado; a função determinada exige a fusão com artigo feminino. Incorreta. As preposições propostas não correspondem às regências dadas; a inversão dos termos de preferir também altera a escolha original.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-PROCON-RJ-2026-007; Q-REAL-CEFET-MG-2026-004. Estratégia: Diferenciar conceitos próximos. Aplicação contextual e comparação de critérios sem reprodução da prova; questões reais com divergências interpretativas não são tomadas como autoridade gramatical.",
+              "dificuldade": "Diferenciar conceitos próximos: Aplicar uma regência única a todas as acepções. Na tradição indicada, assistir, obedecer e aspirar nas acepções dadas regem a; preferir seleciona X a Y, sem intensificador comparativo.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-17-002; classica; Contrastar Regência de verbos frequentes em concursos com conceito próximo (Mudança de sentido segundo a regência); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Na tradição indicada, assistir, obedecer e aspirar nas acepções dadas regem a; preferir seleciona X a Y, sem intensificador comparativo.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-PROCON-RJ-2026-007; Q-REAL-CEFET-MG-2026-004. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; aspirar no sentido de inalar é transitivo direto.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-17-lessons.js; Q-REAL-PROCON-RJ-2026-007; Q-REAL-CEFET-MG-2026-004"
+          }
+        },
+        {
+          "planoId": "2F-POR-17-02",
+          "id": "Q-POR-17-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Aspirar o ar indica inalar; aspirar à coordenação indica desejar; assistir o paciente, nesse contexto, corresponde a auxiliar.",
+              "distratores": "Converter desejo de ocupar função em posse efetiva. Incorreta. A versão troca as acepções de aspirar e escolhe para assistir a leitura de espectador, incompatível com a assistência descrita. Incorreta. Aspirar à coordenação expressa desejo de ocupar uma função, não a efetiva conquista acrescentada pela palavra assumiu. Incorreta. A terceira parte altera objeto e acepção: o original informa assistência ao paciente, não observação do procedimento por espectador. Incorreta. A versão nega a inalação, substitui desejo de exercer a função por exoneração e não preserva a assistência.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-PROCON-RJ-2026-007; Q-REAL-UFSC-COPERVE-2026-009. Estratégia: Aplicar em contexto inédito. Aplicação contextual e comparação de critérios sem reprodução da prova; questões reais com divergências interpretativas não são tomadas como autoridade gramatical.",
+              "dificuldade": "Aplicar em contexto inédito: Converter desejo de ocupar função em posse efetiva. Aspirar o ar indica inalar; aspirar à coordenação indica desejar; assistir o paciente, nesse contexto, corresponde a auxiliar.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-17-003; classica; Selecionar aplicação válida de Mudança de sentido segundo a regência em texto original de comunicação institucional ou gênero adequado; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Aspirar o ar indica inalar; aspirar à coordenação indica desejar; assistir o paciente, nesse contexto, corresponde a auxiliar.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-PROCON-RJ-2026-007; Q-REAL-UFSC-COPERVE-2026-009. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Assistir à palestra.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-17-lessons.js; Q-REAL-PROCON-RJ-2026-007; Q-REAL-UFSC-COPERVE-2026-009"
+          }
+        },
+        {
+          "planoId": "2F-POR-17-03",
+          "id": "Q-POR-17-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Favorável seleciona a, enquanto apoiadora admite complemento introduzido por de; ambas as expressões mantêm a orientação de apoio.",
+              "distratores": "Presumir que sinônimos sempre mantêm a mesma regência. Incorreta. A construção compatível com seleciona essa preposição; a classe adjetiva não torna livre a troca por qualquer outra ligação. Incorreta. Necessidade de identifica aquilo de que se necessita; a natureza abstrata do nome não implica regência universal com em. Incorreta. A troca muda a estrutura de adjetivo para substantivo; confiança rege em nesse sentido e não equivale automaticamente a apoio. Incorreta. Contrária inverte a posição da comissão; a manutenção da preposição não garante a preservação do conteúdo semântico.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-PROCON-RJ-2026-007; Q-REAL-IFC-2026-003. Estratégia: Analisar condições, limites ou casos-limite. Aplicação contextual e comparação de critérios sem reprodução da prova; questões reais com divergências interpretativas não são tomadas como autoridade gramatical.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Presumir que sinônimos sempre mantêm a mesma regência. Favorável seleciona a, enquanto apoiadora admite complemento introduzido por de; ambas as expressões mantêm a orientação de apoio.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-17-004; classica; Examinar limites, requisitos ou caso-limite pertinente a Regência nominal e complementos preposicionados; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Favorável seleciona a, enquanto apoiadora admite complemento introduzido por de; ambas as expressões mantêm a orientação de apoio.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-PROCON-RJ-2026-007; Q-REAL-IFC-2026-003. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; os núcleos alteram a avaliação.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-17-lessons.js; Q-REAL-PROCON-RJ-2026-007; Q-REAL-IFC-2026-003"
+          }
+        },
+        {
+          "planoId": "2F-POR-17-04",
+          "id": "Q-POR-17-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): A reconstrução obedecemos à regra evidencia a preposição exigida pelo verbo, que deve preceder o relativo na oração subordinada. II (F): Discordar de um parecer seleciona complemento introduzido por de; omitir essa preposição contraria a regência padrão apresentada. III (V): Apoiamos a proposta é construção transitiva direta; o a antes de proposta é artigo e não preposição regida. IV (V): O pronome relativo ocupa a posição do complemento de concordar, e com permanece necessário para conservar a regência.",
+              "distratores": "Omitir preposição exigida ou acrescentá-la a transitivo direto. Incorreta. I deve ser considerada verdadeira: A reconstrução obedecemos à regra evidencia a preposição exigida pelo verbo, que deve preceder o relativo na oração subordinada. Incorreta. II deve ser considerada falsa: Discordar de um parecer seleciona complemento introduzido por de; omitir essa preposição contraria a regência padrão apresentada. Incorreta. III deve ser considerada verdadeira: Apoiamos a proposta é construção transitiva direta; o a antes de proposta é artigo e não preposição regida. Incorreta. IV deve ser considerada verdadeira: O pronome relativo ocupa a posição do complemento de concordar, e com permanece necessário para conservar a regência.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-PROCON-RJ-2026-007; Q-REAL-CEFET-MG-2026-009. Estratégia: Julgar proposições parcialmente corretas. Aplicação contextual e comparação de critérios sem reprodução da prova; questões reais com divergências interpretativas não são tomadas como autoridade gramatical.",
+              "dificuldade": "Julgar proposições parcialmente corretas: Omitir preposição exigida ou acrescentá-la a transitivo direto. I (V): A reconstrução obedecemos à regra evidencia a preposição exigida pelo verbo, que deve preceder o relativo na oração subordinada. II (F): Discordar de um parecer seleciona complemento introduzido por de; omitir essa preposição contraria a regência padrão apresentada. III (V): Apoiamos a proposta é construção transitiva direta; o a antes de proposta é artigo e não preposição regida. IV (V): O pronome relativo ocupa a posição do complemento de concordar, e com permanece necessário para conservar a regência.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-17-005; afirmacoes; Julgar proposições sobre Regência na norma-padrão e reescrita, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (V): A reconstrução obedecemos à regra evidencia a preposição exigida pelo verbo, que deve preceder o relativo na oração subordinada. II (F): Discordar de um parecer seleciona complemento introduzido por de; omitir essa preposição contraria a regência padrão apresentada. III (V): Apoiamos a proposta é construção transitiva direta; o a antes de proposta é artigo e não preposição regida. IV (V): O pronome relativo ocupa a posição do complemento de concordar, e com permanece necessário para conservar a regência.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-PROCON-RJ-2026-007; Q-REAL-CEFET-MG-2026-009. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "A proposta com que concordamos.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-17-lessons.js; Q-REAL-PROCON-RJ-2026-007; Q-REAL-CEFET-MG-2026-009"
+          }
+        },
+        {
+          "planoId": "2F-POR-17-05",
+          "id": "Q-POR-17-001-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): O evento envolve aquilo que foi enviado e quem recebeu; cada complemento desempenha função distinta na predicação verbal. II (V): A preposição de introduz o termo necessário para indicar aquilo de que depende o setor, e não simples circunstância. III (F): Analisar seleciona os registros como objeto direto; sem demora indica circunstância da ação e não complemento exigido pelo verbo. IV (V): O segmento identifica aquilo com que a chefia concordou, preservando a ligação preposicional selecionada pelo verbo nessa acepção.",
+              "distratores": "Classificar qualquer termo preposicionado como objeto indireto. Incorreta. I deve ser considerada verdadeira: O evento envolve aquilo que foi enviado e quem recebeu; cada complemento desempenha função distinta na predicação verbal. Incorreta. II deve ser considerada verdadeira: A preposição de introduz o termo necessário para indicar aquilo de que depende o setor, e não simples circunstância. Incorreta. III deve ser considerada falsa: Analisar seleciona os registros como objeto direto; sem demora indica circunstância da ação e não complemento exigido pelo verbo. Incorreta. IV deve ser considerada verdadeira: O segmento identifica aquilo com que a chefia concordou, preservando a ligação preposicional selecionada pelo verbo nessa acepção.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-PROCON-RJ-2026-007; Q-REAL-CEFET-MG-2026-009. Estratégia: Interpretar efeitos ou detalhes discretos. Aplicação contextual e comparação de critérios sem reprodução da prova; questões reais com divergências interpretativas não são tomadas como autoridade gramatical.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Classificar qualquer termo preposicionado como objeto indireto. I (V): O evento envolve aquilo que foi enviado e quem recebeu; cada complemento desempenha função distinta na predicação verbal. II (V): A preposição de introduz o termo necessário para indicar aquilo de que depende o setor, e não simples circunstância. III (F): Analisar seleciona os registros como objeto direto; sem demora indica circunstância da ação e não complemento exigido pelo verbo. IV (V): O segmento identifica aquilo com que a chefia concordou, preservando a ligação preposicional selecionada pelo verbo nessa acepção.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-17-001; vfseq; Interpretar detalhe relevante de Transitividade e seleção de preposições; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "I (V): O evento envolve aquilo que foi enviado e quem recebeu; cada complemento desempenha função distinta na predicação verbal. II (V): A preposição de introduz o termo necessário para indicar aquilo de que depende o setor, e não simples circunstância. III (F): Analisar seleciona os registros como objeto direto; sem demora indica circunstância da ação e não complemento exigido pelo verbo. IV (V): O segmento identifica aquilo com que a chefia concordou, preservando a ligação preposicional selecionada pelo verbo nessa acepção.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-PROCON-RJ-2026-007; Q-REAL-CEFET-MG-2026-009. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; é objeto direto.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-17-lessons.js; Q-REAL-PROCON-RJ-2026-007; Q-REAL-CEFET-MG-2026-009"
+          }
+        },
+        {
+          "planoId": "2F-POR-17-06",
+          "id": "Q-POR-17-002-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A preposição funde-se com artigos em às e aos; a alteração é objeto direto de informar e recebe somente artigo.",
+              "distratores": "Aplicar crase a qualquer nome feminino ou misturar construções de informar. Incorreta. Obedecer e aspirar regem a no recorte exigido; informar algo a alguém distingue conteúdo direto de destinatário indireto. Incorreta. A distribuição exigida é conteúdo direto e destinatário indireto; a alternativa troca essas funções e contraria a construção estipulada. Incorreta. O artigo feminino isolado não produz crase; alteração é objeto direto nessa construção de informar e não exige preposição. Incorreta. O recorte explicitado adota obedecer a; a preposição e o artigo plural das orientações formam às.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-PROCON-RJ-2026-007; Q-REAL-IFC-2026-003. Estratégia: Integrar conceitos em etapas. Aplicação contextual e comparação de critérios sem reprodução da prova; questões reais com divergências interpretativas não são tomadas como autoridade gramatical.",
+              "dificuldade": "Integrar conceitos em etapas: Aplicar crase a qualquer nome feminino ou misturar construções de informar. A preposição funde-se com artigos em às e aos; a alteração é objeto direto de informar e recebe somente artigo.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-17-002; classica; Integrar Regência de verbos frequentes em concursos a Mudança de sentido segundo a regência em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A preposição funde-se com artigos em às e aos; a alteração é objeto direto de informar e recebe somente artigo.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-PROCON-RJ-2026-007; Q-REAL-IFC-2026-003. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; é outra construção, com destinatário direto e conteúdo introduzido por de.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-17-lessons.js; Q-REAL-PROCON-RJ-2026-007; Q-REAL-IFC-2026-003"
+          }
+        },
+        {
+          "planoId": "2F-POR-17-07",
+          "id": "Q-POR-17-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A primeira expressão mantém o ato concluído de apor visto; a segunda indica finalidade, sem afirmar que a redução já ocorreu.",
+              "distratores": "Confundir objetivo com realização ou trocar agentes. Incorreta. A troca inverte as acepções fixadas no texto: o visto foi aposto, e reduzir desperdícios é um objetivo. Incorreta. A primeira parte é fiel, mas a segunda converte objetivo pretendido em resultado alcançado, informação ausente no original. Incorreta. Visar admite outras acepções, mas o texto fixa aposição de visto e finalidade, não observação à distância ou assinatura de redução. Incorreta. As duas expressões são compatíveis isoladamente com as acepções, mas a versão troca os agentes e os eventos correspondentes.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-PROCON-RJ-2026-007; Q-REAL-UFSC-COPERVE-2026-009. Estratégia: Resolver situação-problema e justificar escolha. Aplicação contextual e comparação de critérios sem reprodução da prova; questões reais com divergências interpretativas não são tomadas como autoridade gramatical.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Confundir objetivo com realização ou trocar agentes. A primeira expressão mantém o ato concluído de apor visto; a segunda indica finalidade, sem afirmar que a redução já ocorreu.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-17-003; classica; Resolver situação nova sobre Mudança de sentido segundo a regência articulada a Regência de verbos frequentes em concursos em texto original de comunicação institucional ou gênero adequado; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "A primeira expressão mantém o ato concluído de apor visto; a segunda indica finalidade, sem afirmar que a redução já ocorreu.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-PROCON-RJ-2026-007; Q-REAL-UFSC-COPERVE-2026-009. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; buscar preserva a noção de objetivo.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-17-lessons.js; Q-REAL-PROCON-RJ-2026-007; Q-REAL-UFSC-COPERVE-2026-009"
+          }
+        },
+        {
+          "planoId": "2F-POR-18-01",
+          "id": "Q-POR-18-002-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "À noite e à medida que são locuções consagradas; atenção às reclamações combina preposição e artigo; revisar não admite artigo feminino.",
+              "distratores": "Acentuar todo a exigido por regência. Incorreta. À noite recebe acento na locução consagrada, mas revisar é infinitivo e não fornece artigo feminino para a fusão. Incorreta. O nome atenção seleciona complemento introduzido por a; à medida que é locução conjuntiva grafada com acento grave. Incorreta. Começar a revisar contém apenas preposição diante de infinitivo, portanto não existe segundo a que permita a fusão. Incorreta. O acento ocorre também na locução adverbial à noite e na fusão de preposição e artigo em atenção às reclamações.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFC-2026-003. Estratégia: Diferenciar conceitos próximos. Aplicação contextual e comparação de critérios sem reprodução da prova; questões reais com divergências interpretativas não são tomadas como autoridade gramatical.",
+              "dificuldade": "Diferenciar conceitos próximos: Acentuar todo a exigido por regência. À noite e à medida que são locuções consagradas; atenção às reclamações combina preposição e artigo; revisar não admite artigo feminino.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-18-002; classica; Contrastar Crase obrigatória em locuções e termos femininos com conceito próximo (Crase em topônimos, horas e reescritas); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "À noite e à medida que são locuções consagradas; atenção às reclamações combina preposição e artigo; revisar não admite artigo feminino.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFC-2026-003. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; revisão funciona como objeto direto e a é artigo.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-18-lessons.js; Q-REAL-IFC-2026-003"
+          }
+        },
+        {
+          "planoId": "2F-POR-18-02",
+          "id": "Q-POR-18-005-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Ir a mais artigo de Bahia produz à; Brasília fica sem artigo; às 14h indica hora determinada e o intervalo mantém paralelismo.",
+              "distratores": "Generalizar artigo a todos os topônimos ou misturar padrões de intervalo. Incorreta. A condição dada estabelece o inverso para os topônimos; de... a... não inclui artigo no segundo limite do intervalo. Incorreta. A indicação será às 14h exige preposição; de 15h a 17h é a estrutura paralela sem artigos requerida. Incorreta. Brasília foi explicitamente empregada sem artigo; o gênero aparente do nome não basta para justificar uma fusão. Incorreta. Bahia admite artigo na situação dada e às 14h também contém artigo; nesses casos a fusão é necessária.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRT-2026-001; Q-REAL-IFC-2026-003. Estratégia: Aplicar em contexto inédito. Aplicação contextual e comparação de critérios sem reprodução da prova; questões reais com divergências interpretativas não são tomadas como autoridade gramatical.",
+              "dificuldade": "Aplicar em contexto inédito: Generalizar artigo a todos os topônimos ou misturar padrões de intervalo. Ir a mais artigo de Bahia produz à; Brasília fica sem artigo; às 14h indica hora determinada e o intervalo mantém paralelismo.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-18-005; classica; Selecionar aplicação válida de Crase em topônimos, horas e reescritas em texto original de comunicação institucional ou gênero adequado; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Ir a mais artigo de Bahia produz à; Brasília fica sem artigo; às 14h indica hora determinada e o intervalo mantém paralelismo.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRT-2026-001; Q-REAL-IFC-2026-003. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Às 17h, mantendo o paralelismo.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-18-lessons.js; Q-REAL-CRT-2026-001; Q-REAL-IFC-2026-003"
+          }
+        },
+        {
+          "planoId": "2F-POR-18-03",
+          "id": "Q-POR-18-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Enviar algo a alguém seleciona preposição a; colega com artigo definido fornece a segunda parcela necessária à fusão.",
+              "distratores": "Confundir artigo indefinido e pronome feminino com artigo definido a. Incorreta. O infinitivo organizar não admite artigo feminino nesse contexto; a preposição a isolada não produz crase. Incorreta. Ela é pronome pessoal que não admite artigo feminino nesse emprego; permanece somente a preposição exigida. Incorreta. Uma é artigo indefinido, não o artigo a com o qual a preposição pode fundir-se; a uma não recebe acento. Incorreta. A ficha constitui objeto direto de enviou; nessa posição, a é somente artigo definido, sem preposição selecionada pelo verbo.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRMV-RN-2026-017; Q-REAL-IFC-2026-003. Estratégia: Analisar condições, limites ou casos-limite. Aplicação contextual e comparação de critérios sem reprodução da prova; questões reais com divergências interpretativas não são tomadas como autoridade gramatical.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Confundir artigo indefinido e pronome feminino com artigo definido a. Enviar algo a alguém seleciona preposição a; colega com artigo definido fornece a segunda parcela necessária à fusão.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-18-003; classica; Examinar limites, requisitos ou caso-limite pertinente a Casos proibidos e situações sem artigo; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Enviar algo a alguém seleciona preposição a; colega com artigo definido fornece a segunda parcela necessária à fusão.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRMV-RN-2026-017; Q-REAL-IFC-2026-003. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "A do destinatário, evidenciada por ao.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-18-lessons.js; Q-REAL-CRMV-RN-2026-017; Q-REAL-IFC-2026-003"
+          }
+        },
+        {
+          "planoId": "2F-POR-18-04",
+          "id": "Q-POR-18-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): A preposição exigida pela função destinatária permanece; a inserção facultativa do artigo feminino produz a fusão indicada pelo grave. II (V): Dirigir-se seleciona preposição a; a presença facultativa do artigo no contexto indicado determina se existe fusão. III (F): Referência a seleciona preposição e aquela começa com a passível de fusão, que deve ser marcada nesse emprego. IV (V): Responder a ela apresenta apenas a preposição diante do pronome pessoal, sem outra parcela que permita a fusão.",
+              "distratores": "Generalizar a facultatividade a todos os pronomes. Incorreta. I deve ser considerada verdadeira: A preposição exigida pela função destinatária permanece; a inserção facultativa do artigo feminino produz a fusão indicada pelo grave. Incorreta. II deve ser considerada verdadeira: Dirigir-se seleciona preposição a; a presença facultativa do artigo no contexto indicado determina se existe fusão. Incorreta. III deve ser considerada falsa: Referência a seleciona preposição e aquela começa com a passível de fusão, que deve ser marcada nesse emprego. Incorreta. IV deve ser considerada verdadeira: Responder a ela apresenta apenas a preposição diante do pronome pessoal, sem outra parcela que permita a fusão.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UNIFAE-2026-008. Estratégia: Julgar proposições parcialmente corretas. Aplicação contextual e comparação de critérios sem reprodução da prova; questões reais com divergências interpretativas não são tomadas como autoridade gramatical.",
+              "dificuldade": "Julgar proposições parcialmente corretas: Generalizar a facultatividade a todos os pronomes. I (V): A preposição exigida pela função destinatária permanece; a inserção facultativa do artigo feminino produz a fusão indicada pelo grave. II (V): Dirigir-se seleciona preposição a; a presença facultativa do artigo no contexto indicado determina se existe fusão. III (F): Referência a seleciona preposição e aquela começa com a passível de fusão, que deve ser marcada nesse emprego. IV (V): Responder a ela apresenta apenas a preposição diante do pronome pessoal, sem outra parcela que permita a fusão.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-18-004; afirmacoes; Julgar proposições sobre Casos facultativos e pronomes, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (V): A preposição exigida pela função destinatária permanece; a inserção facultativa do artigo feminino produz a fusão indicada pelo grave. II (V): Dirigir-se seleciona preposição a; a presença facultativa do artigo no contexto indicado determina se existe fusão. III (F): Referência a seleciona preposição e aquela começa com a passível de fusão, que deve ser marcada nesse emprego. IV (V): Responder a ela apresenta apenas a preposição diante do pronome pessoal, sem outra parcela que permita a fusão.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UNIFAE-2026-008. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; responder a mais aquelas exige fusão.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-18-lessons.js; Q-REAL-UNIFAE-2026-008"
+          }
+        },
+        {
+          "planoId": "2F-POR-18-05",
+          "id": "Q-POR-18-001-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): Encaminhar algo a alguém seleciona destinatário; ao mostra a fusão correspondente com o artigo definido masculino o. II (F): O projeto demonstra artigo simples e não ao; proposta é objeto direto de encaminhou e não exige preposição. III (V): Referir-se a exige a preposição, que se funde com o início do demonstrativo sem exigir artigo feminino autônomo. IV (V): Solicitar o ajuste demonstra artigo simples; não existe preposição a antes do objeto direto nessa construção.",
+              "distratores": "Trocar gênero sem distinguir artigo simples de contração. Incorreta. I deve ser considerada verdadeira: Encaminhar algo a alguém seleciona destinatário; ao mostra a fusão correspondente com o artigo definido masculino o. Incorreta. II deve ser considerada falsa: O projeto demonstra artigo simples e não ao; proposta é objeto direto de encaminhou e não exige preposição. Incorreta. III deve ser considerada verdadeira: Referir-se a exige a preposição, que se funde com o início do demonstrativo sem exigir artigo feminino autônomo. Incorreta. IV deve ser considerada verdadeira: Solicitar o ajuste demonstra artigo simples; não existe preposição a antes do objeto direto nessa construção.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRT-2026-001. Estratégia: Interpretar efeitos ou detalhes discretos. Aplicação contextual e comparação de critérios sem reprodução da prova; questões reais com divergências interpretativas não são tomadas como autoridade gramatical.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Trocar gênero sem distinguir artigo simples de contração. I (V): Encaminhar algo a alguém seleciona destinatário; ao mostra a fusão correspondente com o artigo definido masculino o. II (F): O projeto demonstra artigo simples e não ao; proposta é objeto direto de encaminhou e não exige preposição. III (V): Referir-se a exige a preposição, que se funde com o início do demonstrativo sem exigir artigo feminino autônomo. IV (V): Solicitar o ajuste demonstra artigo simples; não existe preposição a antes do objeto direto nessa construção.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-18-001; vfseq; Interpretar detalhe relevante de Fusão de preposição e artigo; teste do masculino; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "I (V): Encaminhar algo a alguém seleciona destinatário; ao mostra a fusão correspondente com o artigo definido masculino o. II (F): O projeto demonstra artigo simples e não ao; proposta é objeto direto de encaminhou e não exige preposição. III (V): Referir-se a exige a preposição, que se funde com o início do demonstrativo sem exigir artigo feminino autônomo. IV (V): Solicitar o ajuste demonstra artigo simples; não existe preposição a antes do objeto direto nessa construção.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRT-2026-001. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; o artigo simples indica que não há preposição.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-18-lessons.js; Q-REAL-CRT-2026-001"
+          }
+        },
+        {
+          "planoId": "2F-POR-18-06",
+          "id": "Q-POR-18-002-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Prioridade às fichas reúne preposição e artigo; à tarde e à procura de são locuções consagradas; conferir é infinitivo.",
+              "distratores": "Acentuar a diante de infinitivo por força da regência. Incorreta. Dar prioridade a algo exige preposição nesse emprego; as fichas determinadas fornecem o artigo plural que se funde com a. Incorreta. À tarde é locução temporal consagrada; a conferir apresenta apenas preposição porque o infinitivo não recebe artigo feminino. Incorreta. A locução prepositiva à procura de é grafada com acento grave; sua preposição final não modifica essa característica. Incorreta. Passar a conferir contém preposição seguida de infinitivo, sem artigo feminino que permita a fusão exigida para crase.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFC-2026-003. Estratégia: Integrar conceitos em etapas. Aplicação contextual e comparação de critérios sem reprodução da prova; questões reais com divergências interpretativas não são tomadas como autoridade gramatical.",
+              "dificuldade": "Integrar conceitos em etapas: Acentuar a diante de infinitivo por força da regência. Prioridade às fichas reúne preposição e artigo; à tarde e à procura de são locuções consagradas; conferir é infinitivo.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-18-002; classica; Integrar Crase obrigatória em locuções e termos femininos a Crase em topônimos, horas e reescritas em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Prioridade às fichas reúne preposição e artigo; à tarde e à procura de são locuções consagradas; conferir é infinitivo.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFC-2026-003. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Aos pedidos urgentes, preposição a mais artigo os.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-18-lessons.js; Q-REAL-IFC-2026-003"
+          }
+        },
+        {
+          "planoId": "2F-POR-18-07",
+          "id": "Q-POR-18-005-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Recife sem artigo recebe somente preposição, Bahia com artigo exige crase, e das... às... mantém os limites e a estrutura solicitada.",
+              "distratores": "Transferir crase de cidade determinada a topônimo sem artigo ou misturar intervalos. Incorreta. A primeira indicação inclui artigo ausente no uso explicitado para Recife; a fusão não é autorizada nessa condição. Incorreta. Bahia é usada com artigo no enunciado, e ir a exige preposição; ambos os elementos formam a crase. Incorreta. O intervalo iniciado por das inclui artigo plural; o segundo limite deve manter o padrão paralelo às 11h. Incorreta. O intervalo não começa pelo das exigido e mistura ausência de artigo no primeiro extremo com artigo no segundo.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFC-2026-003. Estratégia: Resolver situação-problema e justificar escolha. Aplicação contextual e comparação de critérios sem reprodução da prova; questões reais com divergências interpretativas não são tomadas como autoridade gramatical.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Transferir crase de cidade determinada a topônimo sem artigo ou misturar intervalos. Recife sem artigo recebe somente preposição, Bahia com artigo exige crase, e das... às... mantém os limites e a estrutura solicitada.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-18-005; classica; Resolver situação nova sobre Crase em topônimos, horas e reescritas articulada a Crase obrigatória em locuções e termos femininos em texto original de comunicação institucional ou gênero adequado; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Recife sem artigo recebe somente preposição, Bahia com artigo exige crase, e das... às... mantém os limites e a estrutura solicitada.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFC-2026-003. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "A 11h, sem artigo e sem acento.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-18-lessons.js; Q-REAL-IFC-2026-003"
+          }
+        }
+      ]
     }
   ]
 }
