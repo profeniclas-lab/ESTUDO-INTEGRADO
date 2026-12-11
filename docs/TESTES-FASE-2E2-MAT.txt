@@ -1,0 +1,230 @@
+{
+  "metodo": "Triagem estrutural e lexical; alertas são candidatos à revisão humana, não laudo de qualidade ou correção técnica.",
+  "ativas": {
+    "total": 4560,
+    "comAlertas": 1698,
+    "alta": 0,
+    "semComentarios": 0,
+    "flags": {
+      "comentario_curto": 1498,
+      "comentario_repetido_na_questao": 123,
+      "formula_generica": 36,
+      "fundamento_curto": 200
+    }
+  },
+  "reais": {
+    "total": 1163,
+    "comAlertas": 129,
+    "alta": 0,
+    "semComentarios": 0,
+    "flags": {
+      "comentario_curto": 88,
+      "comentario_repetido_na_questao": 6,
+      "formula_generica": 36,
+      "fundamento_curto": 11
+    }
+  },
+  "autorais": {
+    "total": 3397,
+    "comAlertas": 1569,
+    "alta": 0,
+    "semComentarios": 0,
+    "flags": {
+      "comentario_curto": 1410,
+      "comentario_repetido_na_questao": 117,
+      "fundamento_curto": 189
+    }
+  },
+  "arquivadas": {
+    "total": 53,
+    "comAlertas": 8,
+    "alta": 0,
+    "semComentarios": 0,
+    "flags": {
+      "comentario_curto": 8,
+      "fundamento_curto": 1
+    }
+  },
+  "soEstudo": {
+    "total": 4,
+    "comAlertas": 3,
+    "alta": 0,
+    "semComentarios": 0,
+    "flags": {
+      "comentario_curto": 3,
+      "comentario_repetido_na_questao": 1
+    }
+  },
+  "disciplinas": [
+    {
+      "id": "adm",
+      "ativas": {
+        "total": 1260,
+        "comAlertas": 177,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 49,
+          "comentario_repetido_na_questao": 114,
+          "fundamento_curto": 15
+        }
+      },
+      "reais": {
+        "total": 503,
+        "comAlertas": 0,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {}
+      }
+    },
+    {
+      "id": "const",
+      "ativas": {
+        "total": 854,
+        "comAlertas": 626,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 623,
+          "comentario_repetido_na_questao": 7,
+          "fundamento_curto": 96
+        }
+      },
+      "reais": {
+        "total": 234,
+        "comAlertas": 45,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 42,
+          "comentario_repetido_na_questao": 4,
+          "fundamento_curto": 1
+        }
+      }
+    },
+    {
+      "id": "pt",
+      "ativas": {
+        "total": 714,
+        "comAlertas": 355,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 335,
+          "fundamento_curto": 66
+        }
+      },
+      "reais": {
+        "total": 154,
+        "comAlertas": 40,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 38,
+          "fundamento_curto": 9
+        }
+      }
+    },
+    {
+      "id": "inf",
+      "ativas": {
+        "total": 679,
+        "comAlertas": 157,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 121,
+          "comentario_repetido_na_questao": 2,
+          "formula_generica": 36,
+          "fundamento_curto": 1
+        }
+      },
+      "reais": {
+        "total": 159,
+        "comAlertas": 44,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 8,
+          "comentario_repetido_na_questao": 2,
+          "formula_generica": 36,
+          "fundamento_curto": 1
+        }
+      }
+    },
+    {
+      "id": "mat",
+      "ativas": {
+        "total": 1053,
+        "comAlertas": 383,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 370,
+          "fundamento_curto": 22
+        }
+      },
+      "reais": {
+        "total": 113,
+        "comAlertas": 0,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {}
+      }
+    }
+  ]
+}
+ENTREGA {
+  "fase": "2E.2",
+  "disciplina": "MAT/RAC",
+  "questoesRevisadas": 107,
+  "comentariosRevisados": 473,
+  "matematica": 70,
+  "raciocinioLogico": 37,
+  "questoesReaisSemAlteracao": 6,
+  "questoesAtivas": 1053,
+  "questoesReais": 113,
+  "versoesArquivadasPreservadas": 53,
+  "questoesSoEstudoPreservadas": 4,
+  "gabaritosAlterados": 0,
+  "idsAlterados": 0,
+  "demaisCamposAlterados": 0,
+  "alertasReaisMATAntes": 107,
+  "alertasReaisMATDepois": 0,
+  "alertasReaisProjetoDepois": 129,
+  "testeBanco": 214,
+  "testeSimulado": 214,
+  "sha256RealOriginal": "24c47fc5fee633520ecd174852804860cab2fc2c58a07f23f917c7a5e6a0ba2d",
+  "lotes": [
+    {
+      "lote": 1,
+      "questoes": 23,
+      "comentarios": 110
+    },
+    {
+      "lote": 2,
+      "questoes": 15,
+      "comentarios": 60
+    },
+    {
+      "lote": 3,
+      "questoes": 20,
+      "comentarios": 81
+    },
+    {
+      "lote": 4,
+      "questoes": 20,
+      "comentarios": 96
+    },
+    {
+      "lote": 5,
+      "questoes": 17,
+      "comentarios": 71
+    },
+    {
+      "lote": 6,
+      "questoes": 12,
+      "comentarios": 55
+    }
+  ]
+}

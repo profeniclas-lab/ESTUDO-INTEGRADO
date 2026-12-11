@@ -1,0 +1,54 @@
+{
+  "fase": "2E.2",
+  "disciplina": "MAT/RAC",
+  "questoesRevisadas": 107,
+  "comentariosRevisados": 473,
+  "matematica": 70,
+  "raciocinioLogico": 37,
+  "questoesReaisSemAlteracao": 6,
+  "questoesAtivas": 1053,
+  "questoesReais": 113,
+  "versoesArquivadasPreservadas": 53,
+  "questoesSoEstudoPreservadas": 4,
+  "gabaritosAlterados": 0,
+  "idsAlterados": 0,
+  "demaisCamposAlterados": 0,
+  "alertasReaisMATAntes": 107,
+  "alertasReaisMATDepois": 0,
+  "alertasReaisProjetoDepois": 129,
+  "testeBanco": 214,
+  "testeSimulado": 214,
+  "sha256RealOriginal": "24c47fc5fee633520ecd174852804860cab2fc2c58a07f23f917c7a5e6a0ba2d",
+  "lotes": [
+    {
+      "lote": 1,
+      "questoes": 23,
+      "comentarios": 110
+    },
+    {
+      "lote": 2,
+      "questoes": 15,
+      "comentarios": 60
+    },
+    {
+      "lote": 3,
+      "questoes": 20,
+      "comentarios": 81
+    },
+    {
+      "lote": 4,
+      "questoes": 20,
+      "comentarios": 96
+    },
+    {
+      "lote": 5,
+      "questoes": 17,
+      "comentarios": 71
+    },
+    {
+      "lote": 6,
+      "questoes": 12,
+      "comentarios": 55
+    }
+  ]
+}

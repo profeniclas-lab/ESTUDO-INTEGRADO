@@ -12,6 +12,7 @@ import {QUESTION_COMMENTS_E06} from './question-editorial-e06.js';
 import {MAT_REAL_QUESTIONS,MAT_REAL_STUDY_ONLY} from './matematica/questoes-reais.js';
 import {RAC_REAL_QUESTIONS,RAC_REAL_STUDY_ONLY} from './raciocinio/questoes-reais.js';
 import {REAL_REVISION_LAYERS} from './question-versions-real.js';
+import {applyEditorialReal} from './editorial/real-editorial-2e2.js';
 import {assertRealQuestion} from '../core/real-question-contract.js';
 export const QUESTIONS=Object.freeze([...MAT_QUESTIONS,...RAC_QUESTIONS]);
 const archived=[];
@@ -73,9 +74,13 @@ for(const layer of REAL_REVISION_LAYERS){
  realActive=applyRevisions(realActive,layer);
  for(const q of realActive)assertRealQuestion(q);
 }
-export const ACTIVE_REAL_QUESTIONS=Object.freeze(realActive);
+// Fotografia anterior à revisão qualitativa; conserva os comentários originais.
+export const ORIGINAL_ACTIVE_REAL_QUESTIONS=Object.freeze(realActive);
+export const ACTIVE_REAL_QUESTIONS=applyEditorialReal(ORIGINAL_ACTIVE_REAL_QUESTIONS);
+for(const q of ACTIVE_REAL_QUESTIONS)assertRealQuestion(q);
 export const STUDY_ONLY_REAL_QUESTIONS=Object.freeze(neutral);
 export const ACTIVE_QUESTIONS=Object.freeze([...ACTIVE_AUTHORIAL_QUESTIONS,...ACTIVE_REAL_QUESTIONS]);
+export const ORIGINAL_ALL_QUESTION_VERSIONS=Object.freeze([...ACTIVE_AUTHORIAL_QUESTIONS,...ORIGINAL_ACTIVE_REAL_QUESTIONS,...archived]);
 export const ALL_QUESTION_VERSIONS=Object.freeze([...ACTIVE_QUESTIONS,...archived]);
 export const authorialQuestionsForModule=id=>ACTIVE_AUTHORIAL_QUESTIONS.filter(q=>q.moduleId===id);
 const byId=new Map(ALL_QUESTION_VERSIONS.map(q=>[q.id,q]));
