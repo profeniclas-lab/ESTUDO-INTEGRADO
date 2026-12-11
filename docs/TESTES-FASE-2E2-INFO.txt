@@ -1,0 +1,222 @@
+{
+  "metodo": "Triagem estrutural e lexical; alertas são candidatos à revisão humana, não laudo de qualidade ou correção técnica.",
+  "ativas": {
+    "total": 4560,
+    "comAlertas": 1655,
+    "alta": 0,
+    "semComentarios": 0,
+    "flags": {
+      "comentario_curto": 1490,
+      "comentario_repetido_na_questao": 121,
+      "fundamento_curto": 200
+    }
+  },
+  "reais": {
+    "total": 1163,
+    "comAlertas": 86,
+    "alta": 0,
+    "semComentarios": 0,
+    "flags": {
+      "comentario_curto": 80,
+      "comentario_repetido_na_questao": 4,
+      "fundamento_curto": 11
+    }
+  },
+  "autorais": {
+    "total": 3397,
+    "comAlertas": 1569,
+    "alta": 0,
+    "semComentarios": 0,
+    "flags": {
+      "comentario_curto": 1410,
+      "comentario_repetido_na_questao": 117,
+      "fundamento_curto": 189
+    }
+  },
+  "arquivadas": {
+    "total": 53,
+    "comAlertas": 8,
+    "alta": 0,
+    "semComentarios": 0,
+    "flags": {
+      "comentario_curto": 8,
+      "fundamento_curto": 1
+    }
+  },
+  "soEstudo": {
+    "total": 4,
+    "comAlertas": 3,
+    "alta": 0,
+    "semComentarios": 0,
+    "flags": {
+      "comentario_curto": 3,
+      "comentario_repetido_na_questao": 1
+    }
+  },
+  "disciplinas": [
+    {
+      "id": "adm",
+      "ativas": {
+        "total": 1260,
+        "comAlertas": 177,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 49,
+          "comentario_repetido_na_questao": 114,
+          "fundamento_curto": 15
+        }
+      },
+      "reais": {
+        "total": 503,
+        "comAlertas": 0,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {}
+      }
+    },
+    {
+      "id": "const",
+      "ativas": {
+        "total": 854,
+        "comAlertas": 626,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 623,
+          "comentario_repetido_na_questao": 7,
+          "fundamento_curto": 96
+        }
+      },
+      "reais": {
+        "total": 234,
+        "comAlertas": 45,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 42,
+          "comentario_repetido_na_questao": 4,
+          "fundamento_curto": 1
+        }
+      }
+    },
+    {
+      "id": "pt",
+      "ativas": {
+        "total": 714,
+        "comAlertas": 355,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 335,
+          "fundamento_curto": 66
+        }
+      },
+      "reais": {
+        "total": 154,
+        "comAlertas": 40,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 38,
+          "fundamento_curto": 9
+        }
+      }
+    },
+    {
+      "id": "inf",
+      "ativas": {
+        "total": 679,
+        "comAlertas": 114,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 113,
+          "fundamento_curto": 1
+        }
+      },
+      "reais": {
+        "total": 159,
+        "comAlertas": 1,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "fundamento_curto": 1
+        }
+      }
+    },
+    {
+      "id": "mat",
+      "ativas": {
+        "total": 1053,
+        "comAlertas": 383,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 370,
+          "fundamento_curto": 22
+        }
+      },
+      "reais": {
+        "total": 113,
+        "comAlertas": 0,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {}
+      }
+    }
+  ]
+}
+ENTREGA {
+  "fase": "2E.2",
+  "disciplina": "INFO",
+  "questoesRevisadas": 44,
+  "comentariosRevisados": 192,
+  "questoesReaisSemAlteracao": 115,
+  "questoesAutoraisPreservadas": 520,
+  "questoesAtivas": 679,
+  "questoesReais": 159,
+  "gabaritosAlterados": 0,
+  "idsAlterados": 0,
+  "demaisCamposAlterados": 0,
+  "alertasReaisINFOAntes": 44,
+  "alertasReaisINFODepois": 1,
+  "questoesComComentariosGenericosAntes": 36,
+  "questoesComComentariosGenericosDepois": 0,
+  "alertasDeComentariosINFODepois": 0,
+  "alertasReaisProjetoDepois": 86,
+  "testeBanco": 88,
+  "testeSimulado": 88,
+  "sha256Original": "95a5c34d2222a0c101a20748db150a1b203fc38ce393138f7f068da34c1bc03f",
+  "lotes": [
+    {
+      "lote": 1,
+      "questoes": 12,
+      "comentarios": 55
+    },
+    {
+      "lote": 2,
+      "questoes": 12,
+      "comentarios": 53
+    },
+    {
+      "lote": 3,
+      "questoes": 12,
+      "comentarios": 50
+    },
+    {
+      "lote": 4,
+      "questoes": 8,
+      "comentarios": 34
+    }
+  ],
+  "residual": [
+    {
+      "id": "Q-REAL-INF-QC-4423862-L09",
+      "campo": "explanation",
+      "flag": "fundamento_curto",
+      "texto": "Sequência: Prompt=5, Viés=3, Alucinação=2, Algoritmo=1, Dataset=4.",
+      "motivo": "Fundamento original mantido por requisito de preservação; definições ampliadas nos comentários."
+    }
+  ]
+}
