@@ -29998,6 +29998,1350 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-049",
+      "disciplina": "const",
+      "modulos": [
+        "CONST-13",
+        "CONST-14"
+      ],
+      "arquivos": [
+        "disciplinas/const/js/data/expansao-2f/dif-049.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-CONST-13-01",
+          "id": "Q-CONST-13-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A ADI 2135 reconheceu a validade da alteração do art. 39 pela EC 19/1998, sem mudança de regime dos servidores atuais. Vínculo funcional e filiação previdenciária são categorias relacionadas, mas distintas: emprego público integra o RGPS, enquanto o cargo efetivo pode integrar RPPS existente.",
+              "distratores": "Incorreta. A modulação da ADI 2135 protege os vínculos atuais, não impondo conversão automática nem extinguindo a figura constitucional do cargo efetivo. Incorreta. Regime previdenciário próprio alcança titulares de cargos efetivos nas condições constitucionais; emprego público está sujeito ao RGPS. Incorreta. O art. 37, II, exige concurso para cargo ou emprego público, ressalvadas as exceções constitucionais, que não decorrem simplesmente do regime trabalhista. Incorreta. O reconhecimento da validade da alteração constitucional não revoga automaticamente estatutos locais; a disciplina do vínculo demanda norma do ente competente.",
+              "explicacoes": "A ADI 2135 reconheceu a validade da alteração do art. 39 pela EC 19/1998, sem mudança de regime dos servidores atuais. Vínculo funcional e filiação previdenciária são categorias relacionadas, mas distintas: emprego público integra o RGPS, enquanto o cargo efetivo pode integrar RPPS existente. Um novo empregado concursado pode ser celetista sob lei válida e integrar o RGPS. A decisão dispensa concurso para emprego público? Não.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-CONST-13-L10-GRAN-Q4321460; calibração Q-REAL-CONST-13-L10-GRAN-Q4321460",
+              "dificuldade": "Contrastar Regime constitucional dos servidores com conceito próximo (Previdência dos servidores e regras constitucionais); exigir distinção por propriedade e aplicação. Confundir flexibilização prospectiva com conversão dos vínculos existentes.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-13-L10-GRAN-Q4321460; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-13-001; classica; Contrastar Regime constitucional dos servidores com conceito próximo (Previdência dos servidores e regras constitucionais); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "A ADI 2135 reconheceu a validade da alteração do art. 39 pela EC 19/1998, sem mudança de regime dos servidores atuais. Vínculo funcional e filiação previdenciária são categorias relacionadas, mas distintas: emprego público integra o RGPS, enquanto o cargo efetivo pode integrar RPPS existente.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-13-L10-GRAN-Q4321460; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-13-001; CF, arts. 37, II, 39, caput, e 40, caput e § 13; STF, ADI 2135. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://noticias.stf.jus.br/postsnoticias/stf-valida-emenda-que-flexibilizou-regime-de-contratacao-de-servidores-publicos/; referência metodológica Q-REAL-CONST-13-L10-GRAN-Q4321460",
+            "fonteNormativa": "CF, arts. 37, II, 39, caput, e 40, caput e § 13; STF, ADI 2135. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://noticias.stf.jus.br/postsnoticias/stf-valida-emenda-que-flexibilizou-regime-de-contratacao-de-servidores-publicos/",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-13-02",
+          "id": "Q-CONST-13-005-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O art. 38 disciplina situações diferentes. Mandato federal, estadual ou distrital exige afastamento; prefeito é afastado com opção remuneratória; vereador com horários compatíveis mantém vantagens funcionais e remuneração eletiva. Sem compatibilidade, aplica-se a regra do prefeito.",
+              "distratores": "Incorreta. Compatibilidade é critério específico para vereador; mandatos estaduais e de prefeito exigem afastamento do vínculo funcional. Incorreta. A opção remuneratória do inciso II é expressamente atribuída ao prefeito; o inciso I determina afastamento no mandato estadual sem prever essa mesma opção. Incorreta. O inciso III autoriza, com compatibilidade, percepção das vantagens do vínculo e remuneração eletiva; a regra do prefeito aplica-se se incompatíveis os horários. Incorreta. A opção remuneratória não dispensa afastamento do cargo, emprego ou função quando o servidor é investido no mandato de prefeito.",
+              "explicacoes": "O art. 38 disciplina situações diferentes. Mandato federal, estadual ou distrital exige afastamento; prefeito é afastado com opção remuneratória; vereador com horários compatíveis mantém vantagens funcionais e remuneração eletiva. Sem compatibilidade, aplica-se a regra do prefeito. Vereador com incompatibilidade de horários será afastado com opção remuneratória. Prefeito pode manter exercício do cargo efetivo por opção remuneratória? Não.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-CONST-13-L10-GRAN-Q4448434; calibração Q-REAL-CONST-13-L10-GRAN-Q4321460",
+              "dificuldade": "Selecionar aplicação válida de Servidor em mandato eletivo em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha. Generalizar a compatibilidade de horários para todos os mandatos.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-13-L10-GRAN-Q4448434; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-13-005; classica; Selecionar aplicação válida de Servidor em mandato eletivo em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "O art. 38 disciplina situações diferentes. Mandato federal, estadual ou distrital exige afastamento; prefeito é afastado com opção remuneratória; vereador com horários compatíveis mantém vantagens funcionais e remuneração eletiva. Sem compatibilidade, aplica-se a regra do prefeito.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-13-L10-GRAN-Q4448434; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-13-005; CF, art. 38, I a III. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-13-L10-GRAN-Q4448434",
+            "fonteNormativa": "CF, art. 38, I a III. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-13-03",
+          "id": "Q-CONST-13-007-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A invalidação judicial de demissão de servidor estável acarreta reintegração. A Constituição soluciona o conflito com ocupante estável da vaga por recondução sem indenização, aproveitamento em outro cargo ou disponibilidade com remuneração proporcional ao tempo de serviço.",
+              "distratores": "Incorreta. A disponibilidade do servidor reintegrando não substitui a reintegração determinada pelo art. 41, § 2º. A proteção do ocupante da vaga opera por soluções próprias, sem impedir o retorno.",
+              "explicacoes": "A invalidação judicial de demissão de servidor estável acarreta reintegração. A Constituição soluciona o conflito com ocupante estável da vaga por recondução sem indenização, aproveitamento em outro cargo ou disponibilidade com remuneração proporcional ao tempo de serviço. A extinção de cargo de servidor estável pode ensejar disponibilidade até aproveitamento. O ocupante estável da vaga impede a reintegração? Não.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-CONST-13-L10-GRAN-Q4638041; calibração Q-REAL-CONST-13-L10-GRAN-Q4321460",
+              "dificuldade": "Examinar limites, requisitos ou caso-limite pertinente a Disponibilidade, reintegração e aproveitamento; verificar qual condição altera a conclusão. Inverter as consequências da reintegração para os dois servidores.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-13-L10-GRAN-Q4638041; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-13-007; ce; Examinar limites, requisitos ou caso-limite pertinente a Disponibilidade, reintegração e aproveitamento; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A invalidação judicial de demissão de servidor estável acarreta reintegração. A Constituição soluciona o conflito com ocupante estável da vaga por recondução sem indenização, aproveitamento em outro cargo ou disponibilidade com remuneração proporcional ao tempo de serviço.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-13-L10-GRAN-Q4638041; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-13-007; CF, art. 41, §§ 2º e 3º; Lei 8.112/1990, arts. 28 a 30 (regime federal). — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l8112compilado.htm; referência metodológica Q-REAL-CONST-13-L10-GRAN-Q4638041",
+            "fonteNormativa": "CF, art. 41, §§ 2º e 3º; Lei 8.112/1990, arts. 28 a 30 (regime federal). — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l8112compilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-13-04",
+          "id": "Q-CONST-13-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A estabilidade exige concurso, nomeação para cargo efetivo, três anos de efetivo exercício e avaliação especial por comissão. No âmbito federal abrangido pelo Decreto 12.374/2025, o estágio probatório dura 36 meses e a homologação da avaliação é indispensável à aquisição da estabilidade.",
+              "distratores": "Incorreta. O tempo de exercício é necessário, mas a avaliação especial por comissão também constitui requisito constitucional expresso. Incorreta. A avaliação especial é obrigatória, porém não dispensa o prazo de três anos de efetivo exercício exigido no caput. Incorreta. A avaliação periódica do inciso III do § 1º tem finalidade distinta e não substitui automaticamente a avaliação especial do § 4º. Incorreta. III é falsa porque a Constituição disciplina separadamente a aquisição da estabilidade e a eventual perda do cargo por avaliação periódica, observada lei complementar e ampla defesa.",
+              "explicacoes": "A estabilidade exige concurso, nomeação para cargo efetivo, três anos de efetivo exercício e avaliação especial por comissão. No âmbito federal abrangido pelo Decreto 12.374/2025, o estágio probatório dura 36 meses e a homologação da avaliação é indispensável à aquisição da estabilidade. O mero transcurso de 36 meses não elimina a exigência constitucional de avaliação especial. A avaliação especial exige comissão própria? Sim.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-CONST-13-L10-GRAN-Q4555872; calibração Q-REAL-CONST-13-L10-GRAN-Q4679627",
+              "dificuldade": "Julgar proposições sobre Estágio probatório e avaliação especial, com combinação de regra, condição e consequência; cada proposição deve ser independente. Confundir avaliação especial de ingresso e avaliação periódica de servidor estável.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-13-L10-GRAN-Q4555872; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-13-004; afirmacoes; Julgar proposições sobre Estágio probatório e avaliação especial, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "A estabilidade exige concurso, nomeação para cargo efetivo, três anos de efetivo exercício e avaliação especial por comissão. No âmbito federal abrangido pelo Decreto 12.374/2025, o estágio probatório dura 36 meses e a homologação da avaliação é indispensável à aquisição da estabilidade.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-13-L10-GRAN-Q4555872; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim.",
+            "fonteConceitual": "Aula CONST-13-004; CF, art. 41, caput, § 1º, III, e § 4º; Decreto 12.374/2025. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12374.htm; referência metodológica Q-REAL-CONST-13-L10-GRAN-Q4555872",
+            "fonteNormativa": "CF, art. 41, caput, § 1º, III, e § 4º; Decreto 12.374/2025. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12374.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-13-05",
+          "id": "Q-CONST-13-002-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A revisão geral anual não equivale a reajuste de carreira específica. Segundo o Tema 19, a falta de encaminhamento do projeto não gera direito subjetivo a indenização, cabendo ao Executivo pronunciar-se fundamentadamente. A SV 37 impede aumento judicial fundado em isonomia.",
+              "distratores": "Incorreta. A reserva de lei específica impede que o Judiciário substitua o legislador na fixação remuneratória com fundamento exclusivamente isonômico. Incorreta. Reestruturação ou reajuste setorial tem objeto distinto da revisão geral, que observa mesma data e ausência de distinção de índices. Incorreta. O STF, no Tema 19, afastou essa consequência indenizatória automática, sem eliminar o dever de manifestação fundamentada do Executivo. Incorreta. A alteração remuneratória depende de lei específica, observada a iniciativa constitucional, e não de mero ato administrativo.",
+              "explicacoes": "A revisão geral anual não equivale a reajuste de carreira específica. Segundo o Tema 19, a falta de encaminhamento do projeto não gera direito subjetivo a indenização, cabendo ao Executivo pronunciar-se fundamentadamente. A SV 37 impede aumento judicial fundado em isonomia. Reestruturação de uma carreira não obriga extensão judicial de seu índice a todas as demais. A isonomia isolada autoriza aumento judicial de vencimentos? Não.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-CONST-13-L10-GRAN-Q4679627; calibração Q-REAL-CONST-13-L10-GRAN-Q4679627",
+              "dificuldade": "Interpretar detalhe relevante de Remuneração e direitos sociais aplicáveis; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença. Confundir revisão geral, reajuste setorial e indenização automática.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-13-L10-GRAN-Q4679627; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-13-002; classica; Interpretar detalhe relevante de Remuneração e direitos sociais aplicáveis; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "A revisão geral anual não equivale a reajuste de carreira específica. Segundo o Tema 19, a falta de encaminhamento do projeto não gera direito subjetivo a indenização, cabendo ao Executivo pronunciar-se fundamentadamente. A SV 37 impede aumento judicial fundado em isonomia.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-13-L10-GRAN-Q4679627; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-13-002; CF, art. 37, X e XIII; STF, Tema 19 e Súmula Vinculante 37. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=19 ; https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26&sumula=1961; referência metodológica Q-REAL-CONST-13-L10-GRAN-Q4679627",
+            "fonteNormativa": "CF, art. 37, X e XIII; STF, Tema 19 e Súmula Vinculante 37. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=19 ; https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26&sumula=1961",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-13-06",
+          "id": "Q-CONST-13-006-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Identifique primeiro a natureza do vínculo e depois o regime previdenciário. O art. 40 disciplina titulares de cargos efetivos abrangidos por RPPS; seu § 13 direciona emprego público, cargo temporário e comissão exclusiva ao RGPS.",
+              "distratores": "Incorreta. O titular efetivo abrangido pelo RPPS não se confunde com comissionado exclusivo, ao qual o § 13 atribui o RGPS. Incorreta. O emprego público concursado não se transforma em cargo efetivo estatutário; a aprovação em concurso não muda o regime previdenciário previsto no § 13. Incorreta. Embora os dois últimos vínculos conduzam ao RGPS, a associação pede seus fundamentos: comissão exclusiva e emprego público, respectivamente. Incorreta. A sequência atribui regime próprio ao emprego público e troca as causas constitucionais de filiação dos demais vínculos.",
+              "explicacoes": "Identifique primeiro a natureza do vínculo e depois o regime previdenciário. O art. 40 disciplina titulares de cargos efetivos abrangidos por RPPS; seu § 13 direciona emprego público, cargo temporário e comissão exclusiva ao RGPS. Contratado temporário também integra o RGPS conforme o § 13. Todo concursado integra necessariamente RPPS? Não.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-CONST-13-L10-GRAN-Q4321460; calibração Q-REAL-CONST-13-L10-GRAN-Q4321460",
+              "dificuldade": "Integrar Previdência dos servidores e regras constitucionais a Regime constitucional dos servidores em duas etapas verificáveis, com resultado intermediário e conclusão. Deduzir o regime previdenciário apenas da aprovação em concurso.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-13-L10-GRAN-Q4321460; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-13-006; associacao; Integrar Previdência dos servidores e regras constitucionais a Regime constitucional dos servidores em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Identifique primeiro a natureza do vínculo e depois o regime previdenciário. O art. 40 disciplina titulares de cargos efetivos abrangidos por RPPS; seu § 13 direciona emprego público, cargo temporário e comissão exclusiva ao RGPS.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-13-L10-GRAN-Q4321460; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-13-006; CF, art. 40, caput e § 13. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-13-L10-GRAN-Q4321460",
+            "fonteNormativa": "CF, art. 40, caput e § 13. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-13-07",
+          "id": "Q-CONST-13-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A estabilidade admite a perda excepcional por adequação da despesa, após insuficiência das providências do art. 169, § 3º. Exige ato motivado específico, indenização de um mês de remuneração por ano de serviço e restrição à recriação por quatro anos.",
+              "distratores": "Incorreta. A estabilidade não é inamovibilidade absoluta: o art. 169, § 4º, admite perda excepcional após insuficiência das medidas antecedentes. Incorreta. A Constituição exige medidas prévias e ato normativo motivado com delimitação da atividade funcional e do órgão ou unidade atingidos. Incorreta. A indenização decorre diretamente do regime constitucional de redução de pessoal, não de comprovação de falta disciplinar da autoridade. Incorreta. O § 6º considera extinto o cargo e veda criação de cargo, emprego ou função com atribuições iguais ou assemelhadas por quatro anos.",
+              "explicacoes": "A estabilidade admite a perda excepcional por adequação da despesa, após insuficiência das providências do art. 169, § 3º. Exige ato motivado específico, indenização de um mês de remuneração por ano de serviço e restrição à recriação por quatro anos. A redução deve atingir despesas com comissões e funções em pelo menos vinte por cento antes das medidas subsequentes. O servidor estável atingido tem indenização constitucional? Sim.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-CONST-13-L10-GRAN-Q4643089; calibração Q-REAL-CONST-13-L10-GRAN-Q4638041",
+              "dificuldade": "Resolver situação nova sobre Estabilidade e perda do cargo articulada a Remuneração e direitos sociais aplicáveis em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis. Tratar perda por ajuste fiscal como exoneração discricionária ou sanção disciplinar.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-13-L10-GRAN-Q4643089; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-13-003; classica; Resolver situação nova sobre Estabilidade e perda do cargo articulada a Remuneração e direitos sociais aplicáveis em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "A estabilidade admite a perda excepcional por adequação da despesa, após insuficiência das providências do art. 169, § 3º. Exige ato motivado específico, indenização de um mês de remuneração por ano de serviço e restrição à recriação por quatro anos.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-13-L10-GRAN-Q4643089; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim.",
+            "fonteConceitual": "Aula CONST-13-003; CF, arts. 41 e 169, §§ 3º a 6º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-13-L10-GRAN-Q4643089",
+            "fonteNormativa": "CF, arts. 41 e 169, §§ 3º a 6º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-14-01",
+          "id": "Q-CONST-14-002-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O bicameralismo federal combina representação popular proporcional na Câmara e representação igualitária de estados e DF no Senado, com três senadores por unidade e mandato de oito anos. Territórios, se existentes, elegem quatro deputados.",
+              "distratores": "Incorreta. A alternativa inverte os fundamentos das duas Casas: representação popular proporcional na Câmara e representação federativa igualitária no Senado. Incorreta. Os limites de oito a setenta referem-se à representação de estados e DF na Câmara dos Deputados, não à composição do Senado. Incorreta. O bicameralismo organiza duas Casas com representação e mandatos distintos, sem exigir igualdade de composição. Incorreta. A Constituição prevê quatro deputados para cada território, sem atribuir representação senatorial aos territórios.",
+              "explicacoes": "O bicameralismo federal combina representação popular proporcional na Câmara e representação igualitária de estados e DF no Senado, com três senadores por unidade e mandato de oito anos. Territórios, se existentes, elegem quatro deputados. A renovação senatorial ocorre alternadamente por um e dois terços a cada quatro anos. Território federal possui três senadores? Não.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-CONST-14-L11-GRAN-Q4630085; calibração Q-REAL-CONST-14-L11-GRAN-Q4630085",
+              "dificuldade": "Contrastar Composição da Câmara dos Deputados e do Senado com conceito próximo (Congresso Nacional e bicameralismo); exigir distinção por propriedade e aplicação. Inverter representação popular e federativa.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-14-L11-GRAN-Q4630085; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-14-002; classica; Contrastar Composição da Câmara dos Deputados e do Senado com conceito próximo (Congresso Nacional e bicameralismo); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "O bicameralismo federal combina representação popular proporcional na Câmara e representação igualitária de estados e DF no Senado, com três senadores por unidade e mandato de oito anos. Territórios, se existentes, elegem quatro deputados.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-14-L11-GRAN-Q4630085; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-14-002; CF, arts. 44 a 46. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-14-L11-GRAN-Q4630085",
+            "fonteNormativa": "CF, arts. 44 a 46. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-14-02",
+          "id": "Q-CONST-14-004-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A Câmara autoriza por dois terços a instauração de processo contra o Presidente nas hipóteses constitucionais. Ao Senado cabe o julgamento por crime de responsabilidade e a aprovação prévia de autoridades, como ministros do STF. Não se confunde autorização com condenação.",
+              "distratores": "Incorreta. O desenho constitucional é o inverso: autorização pela Câmara e julgamento de responsabilidade pelo Senado. Incorreta. As três atribuições possuem destinatários constitucionais específicos, não se confundindo com competências exclusivas do Congresso. Incorreta. A autorização exige dois terços dos membros da Câmara; crime de responsabilidade presidencial é julgado pelo Senado, não pelo STF. Incorreta. A aprovação prévia do Senado é exigida pelo art. 52, III, a, em conjunto com o art. 101, parágrafo único.",
+              "explicacoes": "A Câmara autoriza por dois terços a instauração de processo contra o Presidente nas hipóteses constitucionais. Ao Senado cabe o julgamento por crime de responsabilidade e a aprovação prévia de autoridades, como ministros do STF. Não se confunde autorização com condenação. Condenação no Senado por crime de responsabilidade exige dois terços de seus votos. A Câmara julga definitivamente o crime de responsabilidade presidencial? Não.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-CONST-14-L11-GRAN-Q4630085; calibração Q-REAL-CONST-14-L11-GRAN-Q4630085",
+              "dificuldade": "Selecionar aplicação válida de Competências privativas de cada Casa em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha. Confundir autorização parlamentar, julgamento e aprovação de nomeações.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-14-L11-GRAN-Q4630085; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-14-004; classica; Selecionar aplicação válida de Competências privativas de cada Casa em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "A Câmara autoriza por dois terços a instauração de processo contra o Presidente nas hipóteses constitucionais. Ao Senado cabe o julgamento por crime de responsabilidade e a aprovação prévia de autoridades, como ministros do STF. Não se confunde autorização com condenação.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-14-L11-GRAN-Q4630085; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-14-004; CF, arts. 51, I, 52, I e III, a, e 101, parágrafo único. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-14-L11-GRAN-Q4630085",
+            "fonteNormativa": "CF, arts. 51, I, 52, I e III, a, e 101, parágrafo único. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-14-03",
+          "id": "Q-CONST-14-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O art. 53, § 2º, restringe a prisão desde a expedição do diploma ao flagrante de crime inafiançável; nessa hipótese os autos são remetidos em 24 horas à Casa, que resolve sobre a prisão pelo voto da maioria de seus membros.",
+              "distratores": "Incorreta. A imunidade formal possui requisito material específico: flagrante de crime inafiançável. A remessa dos autos em 24 horas à Casa integra o procedimento dessa hipótese, não de todo flagrante.",
+              "explicacoes": "O art. 53, § 2º, restringe a prisão desde a expedição do diploma ao flagrante de crime inafiançável; nessa hipótese os autos são remetidos em 24 horas à Casa, que resolve sobre a prisão pelo voto da maioria de seus membros. A imunidade formal não significa irresponsabilidade penal por todos os atos. O prazo de remessa dos autos na hipótese permitida é de 24 horas? Sim.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-CONST-14-L11-GRAN-Q4630085; calibração Q-REAL-CONST-14-L11-GRAN-Q4630085",
+              "dificuldade": "Examinar limites, requisitos ou caso-limite pertinente a Imunidades e incompatibilidades parlamentares; verificar qual condição altera a conclusão. Confundir flagrante de qualquer crime com flagrante de crime inafiançável.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-14-L11-GRAN-Q4630085; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-14-005; ce; Examinar limites, requisitos ou caso-limite pertinente a Imunidades e incompatibilidades parlamentares; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "O art. 53, § 2º, restringe a prisão desde a expedição do diploma ao flagrante de crime inafiançável; nessa hipótese os autos são remetidos em 24 horas à Casa, que resolve sobre a prisão pelo voto da maioria de seus membros.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-14-L11-GRAN-Q4630085; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim.",
+            "fonteConceitual": "Aula CONST-14-005; CF, art. 53, § 2º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-14-L11-GRAN-Q4630085",
+            "fonteNormativa": "CF, art. 53, § 2º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-14-04",
+          "id": "Q-CONST-14-007-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O art. 57 combina calendário legislativo, aprovação da LDO e disciplina das sessões extraordinárias. A pauta extraordinária é limitada à convocação, ressalvadas as medidas provisórias em vigor, que são automaticamente incluídas.",
+              "distratores": "Incorreta. A condição relacionada à LDO é verdadeira, mas as medidas provisórias vigentes também entram automaticamente na pauta extraordinária. Incorreta. A convocação extraordinária possui pauta delimitada; não existe liberdade geral para votar matérias estranhas à convocação. I e III são verdadeiras. Incorreta. III é verdadeira, porém II ignora a restrição constitucional de matérias e I não pode ser excluída. Incorreta. A inclusão de II viola o art. 57, § 7º, que restringe deliberações à matéria da convocação, ressalvada a inclusão prevista no § 8º.",
+              "explicacoes": "O art. 57 combina calendário legislativo, aprovação da LDO e disciplina das sessões extraordinárias. A pauta extraordinária é limitada à convocação, ressalvadas as medidas provisórias em vigor, que são automaticamente incluídas. Medida provisória vigente integra automaticamente pauta de convocação extraordinária. Pode-se interromper a sessão legislativa sem aprovação do projeto de LDO? Não.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-CONST-14-L11-GRAN-Q4630085; calibração Q-REAL-CONST-14-L11-GRAN-Q4630085",
+              "dificuldade": "Julgar proposições sobre Sessões, reuniões e deliberações, com combinação de regra, condição e consequência; cada proposição deve ser independente. Confundir sessão extraordinária com pauta irrestrita.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-14-L11-GRAN-Q4630085; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-14-007; afirmacoes; Julgar proposições sobre Sessões, reuniões e deliberações, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "O art. 57 combina calendário legislativo, aprovação da LDO e disciplina das sessões extraordinárias. A pauta extraordinária é limitada à convocação, ressalvadas as medidas provisórias em vigor, que são automaticamente incluídas.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-14-L11-GRAN-Q4630085; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-14-007; CF, art. 57, §§ 2º e 6º a 8º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-14-L11-GRAN-Q4630085",
+            "fonteNormativa": "CF, art. 57, §§ 2º e 6º a 8º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-14-05",
+          "id": "Q-CONST-14-001-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "No procedimento bicameral ordinário, a Casa revisora pode aprovar, rejeitar ou emendar. Se emendar, a proposição volta à iniciadora. A sanção não resolve por si só divergências de texto entre as Casas.",
+              "distratores": "Incorreta. A sanção não substitui a deliberação da Casa iniciadora acerca da emenda revisora; trata-se de etapa posterior do processo legislativo. Incorreta. A Casa revisora não possui supremacia geral sobre a iniciadora. A Constituição estabelece retorno específico para apreciação das alterações. Incorreta. Não há controle judicial necessário de mérito legislativo nesse procedimento; a própria Constituição define a devolução à Casa iniciadora. Incorreta. Arquivamento é consequência da rejeição pela revisora, não de sua aprovação com emendas, que enseja retorno.",
+              "explicacoes": "No procedimento bicameral ordinário, a Casa revisora pode aprovar, rejeitar ou emendar. Se emendar, a proposição volta à iniciadora. A sanção não resolve por si só divergências de texto entre as Casas. Projeto aprovado sem emenda pela revisora pode seguir à etapa executiva cabível. A rejeição integral pela revisora tem a mesma consequência de emenda? Não.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-CONST-14-L11-GRAN-Q4336051; calibração Q-REAL-CONST-14-L11-GRAN-Q4630085",
+              "dificuldade": "Interpretar detalhe relevante de Congresso Nacional e bicameralismo; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença. Confundir emenda revisora com aprovação integral ou rejeição.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-14-L11-GRAN-Q4336051; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-14-001; classica; Interpretar detalhe relevante de Congresso Nacional e bicameralismo; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "No procedimento bicameral ordinário, a Casa revisora pode aprovar, rejeitar ou emendar. Se emendar, a proposição volta à iniciadora. A sanção não resolve por si só divergências de texto entre as Casas.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-14-L11-GRAN-Q4336051; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-14-001; CF, arts. 44, 65 e 66. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-14-L11-GRAN-Q4336051",
+            "fonteNormativa": "CF, arts. 44, 65 e 66. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-14-06",
+          "id": "Q-CONST-14-003-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Primeiro diferencie competências exclusivas do Congresso e privativas das Casas. A EC 142, publicada em 3/12/2026, acrescentou o art. 49, V-A, limitado à exorbitância regulamentar do CNJ e CNMP nas matérias expressas, além do inciso X-A relativo à atividade de inteligência.",
+              "distratores": "Incorreta. A competência nova de sustação é do Congresso, não isoladamente do Senado; a aprovação de ministro do STF é competência privativa do Senado. Incorreta. A primeira associação é correta, mas a aprovação de ministro é senatorial e a autorização de processo presidencial pertence à Câmara. Incorreta. A Câmara não exerce isoladamente o poder de sustação do inciso V-A, e a autorização presidencial não é ato de sessão conjunta do Congresso. Incorreta. A sequência troca a competência exclusiva do Congresso e as competências privativas das duas Casas, contrariando os arts. 49, 51 e 52.",
+              "explicacoes": "Primeiro diferencie competências exclusivas do Congresso e privativas das Casas. A EC 142, publicada em 3/12/2026, acrescentou o art. 49, V-A, limitado à exorbitância regulamentar do CNJ e CNMP nas matérias expressas, além do inciso X-A relativo à atividade de inteligência. O inciso V-A abrange também atos exorbitantes do CNMP em direito processual penal. A nova competência autoriza sustar qualquer ato do CNJ em qualquer matéria? Não.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-CONST-14-L11-GRAN-Q3032923; calibração Q-REAL-CONST-14-L11-GRAN-Q4630085",
+              "dificuldade": "Integrar Competências do Congresso a Congresso Nacional e bicameralismo em duas etapas verificáveis, com resultado intermediário e conclusão. Aplicar rol desatualizado do art. 49 ou atribuir ao Senado competência do Congresso.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-14-L11-GRAN-Q3032923; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-14-003; associacao; Integrar Competências do Congresso a Congresso Nacional e bicameralismo em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Primeiro diferencie competências exclusivas do Congresso e privativas das Casas. A EC 142, publicada em 3/12/2026, acrescentou o art. 49, V-A, limitado à exorbitância regulamentar do CNJ e CNMP nas matérias expressas, além do inciso X-A relativo à atividade de inteligência.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-14-L11-GRAN-Q3032923; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-14-003; CF, arts. 49, V-A, 51, I, e 52, III, a; EC 142/2026. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm; referência metodológica Q-REAL-CONST-14-L11-GRAN-Q3032923",
+            "fonteNormativa": "CF, arts. 49, V-A, 51, I, e 52, III, a; EC 142/2026. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-14-07",
+          "id": "Q-CONST-14-006-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A CPI é criada com um terço dos membros, fato determinado e prazo certo. Seus poderes de investigação respeitam reserva de jurisdição e garantias fundamentais; testemunha pode silenciar quanto a respostas autoincriminadoras, sem direito geral de mentir ou recusar toda pergunta.",
+              "distratores": "Incorreta. A CPI é instrumento de minoria parlamentar; requerimento de um terço, fato determinado e prazo certo atendem aos pressupostos constitucionais de criação. Incorreta. A garantia contra autoincriminação alcança também testemunha quanto a respostas potencialmente incriminadoras, conforme jurisprudência do STF. Incorreta. Poderes investigatórios próprios de autoridades judiciais não afastam atos reservados à jurisdição; busca domiciliar coercitiva exige ordem judicial nas condições constitucionais. Incorreta. A imunidade material protege opiniões, palavras e votos nos limites constitucionais; não impede controle de atos investigatórios lesivos a direitos.",
+              "explicacoes": "A CPI é criada com um terço dos membros, fato determinado e prazo certo. Seus poderes de investigação respeitam reserva de jurisdição e garantias fundamentais; testemunha pode silenciar quanto a respostas autoincriminadoras, sem direito geral de mentir ou recusar toda pergunta. CPI pode encaminhar conclusões ao Ministério Público sem condenar criminalmente o investigado. Testemunha pode invocar silêncio sobre pergunta autoincriminadora? Sim.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-CONST-14-L11-GRAN-Q4630085; calibração Q-REAL-CONST-14-L11-GRAN-Q4630085",
+              "dificuldade": "Resolver situação nova sobre Comissões parlamentares e CPIs articulada a Imunidades e incompatibilidades parlamentares em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis. Equiparar poderes investigatórios a jurisdição plena.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-14-L11-GRAN-Q4630085; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-14-006; classica; Resolver situação nova sobre Comissões parlamentares e CPIs articulada a Imunidades e incompatibilidades parlamentares em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "A CPI é criada com um terço dos membros, fato determinado e prazo certo. Seus poderes de investigação respeitam reserva de jurisdição e garantias fundamentais; testemunha pode silenciar quanto a respostas autoincriminadoras, sem direito geral de mentir ou recusar toda pergunta.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-14-L11-GRAN-Q4630085; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim.",
+            "fonteConceitual": "Aula CONST-14-006; CF, arts. 5º, XI e LXIII, 53 e 58, § 3º; STF, jurisprudência sobre art. 58. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=58&abrirBase=CF; referência metodológica Q-REAL-CONST-14-L11-GRAN-Q4630085",
+            "fonteNormativa": "CF, arts. 5º, XI e LXIII, 53 e 58, § 3º; STF, jurisprudência sobre art. 58. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=58&abrirBase=CF",
+            "dataNormativa": "2026-12-11"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-050",
+      "disciplina": "const",
+      "modulos": [
+        "CONST-15",
+        "CONST-16"
+      ],
+      "arquivos": [
+        "disciplinas/const/js/data/expansao-2f/dif-050.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-CONST-15-01",
+          "id": "Q-CONST-15-002-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O processo legislativo possui requisitos formais autônomos. A criação de cargos, funções ou empregos na administração direta e autárquica federal ou aumento da remuneração correspondente é matéria de iniciativa privativa presidencial; aprovação parlamentar não elimina o vício inicial.",
+              "distratores": "Incorreta. Espécie normativa depende da matéria constitucionalmente reservada; quórum elevado não altera por si a natureza do projeto nem convalida iniciativa inadequada. Incorreta. A iniciativa geral do caput do art. 61 é limitada pelas hipóteses expressas de iniciativa privativa, incluindo a matéria descrita. Incorreta. O art. 61, § 1º, dispõe precisamente sobre iniciativa privativa de leis; a competência de editar MP é instituto distinto. Incorreta. A deliberação bicameral é etapa posterior e não substitui o pressuposto constitucional de instauração do processo legislativo.",
+              "explicacoes": "O processo legislativo possui requisitos formais autônomos. A criação de cargos, funções ou empregos na administração direta e autárquica federal ou aumento da remuneração correspondente é matéria de iniciativa privativa presidencial; aprovação parlamentar não elimina o vício inicial. Projeto de iniciativa reservada deve ser apresentado pelo titular constitucional. A aprovação unânime sana vício de iniciativa privativa? Não.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-CONST-15-L02-UNIFAE2026-023; calibração Q-REAL-CONST-04-L01-UFT2026-028",
+              "dificuldade": "Contrastar Iniciativa legislativa e iniciativa popular com conceito próximo (Deliberação, votação e quóruns); exigir distinção por propriedade e aplicação. Confundir quórum de aprovação com legitimidade de iniciativa.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-15-L02-UNIFAE2026-023; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-15-002; classica; Contrastar Iniciativa legislativa e iniciativa popular com conceito próximo (Deliberação, votação e quóruns); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "O processo legislativo possui requisitos formais autônomos. A criação de cargos, funções ou empregos na administração direta e autárquica federal ou aumento da remuneração correspondente é matéria de iniciativa privativa presidencial; aprovação parlamentar não elimina o vício inicial.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-15-L02-UNIFAE2026-023; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-15-002; CF, arts. 61, § 1º, II, a, e 65. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-15-L02-UNIFAE2026-023",
+            "fonteNormativa": "CF, arts. 61, § 1º, II, a, e 65. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-15-02",
+          "id": "Q-CONST-15-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Maioria absoluta de 513 é 257. Com 300 presentes, a maioria de votos é 151 se todos votam. Os 180 votos aprovam o projeto ordinário, mas não alcançam a maioria absoluta exigida para lei complementar.",
+              "distratores": "Incorreta. Esse cálculo atende ao quórum de deliberação ordinária, mas a lei complementar exige 257 votos favoráveis, calculados sobre a composição total. Incorreta. A maioria absoluta de membros é requisito de presença no regime geral do art. 47, mas não de votos favoráveis para toda lei ordinária. Incorreta. Três quintos é quórum de proposta de emenda constitucional, não de lei ordinária; o complementar, por sua vez, não alcançou 257 votos. Incorreta. A maioria absoluta de 513 corresponde a 257; 300 presentes superam esse patamar de instalação da deliberação.",
+              "explicacoes": "Maioria absoluta de 513 é 257. Com 300 presentes, a maioria de votos é 151 se todos votam. Os 180 votos aprovam o projeto ordinário, mas não alcançam a maioria absoluta exigida para lei complementar. Com 280 presentes e 260 votos favoráveis, ambos os quóruns seriam satisfeitos. Maioria absoluta de 513 é 256? Não; é 257.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-CONST-15-L11-GRAN-Q2319959; calibração Q-REAL-CONST-04-L01-UFT2026-028",
+              "dificuldade": "Selecionar aplicação válida de Deliberação, votação e quóruns em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha. Confundir quórum de presença e de aprovação.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-15-L11-GRAN-Q2319959; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-15-003; classica; Selecionar aplicação válida de Deliberação, votação e quóruns em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Maioria absoluta de 513 é 257. Com 300 presentes, a maioria de votos é 151 se todos votam. Os 180 votos aprovam o projeto ordinário, mas não alcançam a maioria absoluta exigida para lei complementar.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-15-L11-GRAN-Q2319959; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; é 257.",
+            "fonteConceitual": "Aula CONST-15-003; CF, arts. 47 e 69. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-15-L11-GRAN-Q2319959",
+            "fonteNormativa": "CF, arts. 47 e 69. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-15-03",
+          "id": "Q-CONST-15-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O veto pode ser jurídico ou político, mas deve observar o procedimento constitucional. Quando parcial, só alcança unidade textual integral enumerada no § 2º; não pode incidir sobre palavras isoladas de um inciso.",
+              "distratores": "Incorreta. A existência de fundamento constitucional para veto não dispensa os limites formais do art. 66, § 2º, destinados a impedir modificação textual por recortes arbitrários.",
+              "explicacoes": "O veto pode ser jurídico ou político, mas deve observar o procedimento constitucional. Quando parcial, só alcança unidade textual integral enumerada no § 2º; não pode incidir sobre palavras isoladas de um inciso. Um inciso integral pode ser objeto de veto parcial. O veto parcial pode abranger uma alínea inteira? Sim.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-CONST-15-L02-UNIFAE2026-023; calibração Q-REAL-CONST-04-L01-UFT2026-028",
+              "dificuldade": "Examinar limites, requisitos ou caso-limite pertinente a Sanção, veto, promulgação e publicação; verificar qual condição altera a conclusão. Confundir fundamento do veto com extensão admissível do recorte.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-15-L02-UNIFAE2026-023; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-15-004; ce; Examinar limites, requisitos ou caso-limite pertinente a Sanção, veto, promulgação e publicação; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "O veto pode ser jurídico ou político, mas deve observar o procedimento constitucional. Quando parcial, só alcança unidade textual integral enumerada no § 2º; não pode incidir sobre palavras isoladas de um inciso.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-15-L02-UNIFAE2026-023; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim.",
+            "fonteConceitual": "Aula CONST-15-004; CF, art. 66, §§ 1º e 2º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-15-L02-UNIFAE2026-023",
+            "fonteNormativa": "CF, art. 66, §§ 1º e 2º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-15-04",
+          "id": "Q-CONST-15-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I é verdadeira pela exigência do art. 69. II é verdadeira porque a resolução define conteúdo e termos da delegação. III é falsa: matérias reservadas a lei complementar e outras enumeradas no art. 68, § 1º, não são delegáveis.",
+              "distratores": "Incorreta. A maioria absoluta é correta, mas a resolução do Congresso também é a forma constitucional da delegação legislativa. Incorreta. A resolução é correta, porém a maioria absoluta exigida para lei complementar igualmente decorre de dispositivo expresso. Incorreta. III é falsa: a aprovação de uma Casa não supera proibição material de delegação prevista no § 1º do art. 68. Incorreta. A delegação não pode alcançar matéria de lei complementar, ainda que se imponham condições de controle parlamentar.",
+              "explicacoes": "I é verdadeira pela exigência do art. 69. II é verdadeira porque a resolução define conteúdo e termos da delegação. III é falsa: matérias reservadas a lei complementar e outras enumeradas no art. 68, § 1º, não são delegáveis. A delegação pode prever apreciação parlamentar em votação única sem emendas. Lei delegada pode tratar de matéria reservada a lei complementar? Não.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-CONST-15-L02-UNIFAE2026-023; calibração Q-REAL-CONST-04-L07-Q4387289",
+              "dificuldade": "Julgar proposições sobre Leis ordinárias, complementares e delegadas, com combinação de regra, condição e consequência; cada proposição deve ser independente. Confundir autorização parlamentar com possibilidade ilimitada de delegação.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-15-L02-UNIFAE2026-023; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-15-005; afirmacoes; Julgar proposições sobre Leis ordinárias, complementares e delegadas, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I é verdadeira pela exigência do art. 69. II é verdadeira porque a resolução define conteúdo e termos da delegação. III é falsa: matérias reservadas a lei complementar e outras enumeradas no art. 68, § 1º, não são delegáveis.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-15-L02-UNIFAE2026-023; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-15-005; CF, arts. 59, 68 e 69. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-15-L02-UNIFAE2026-023",
+            "fonteNormativa": "CF, arts. 59, 68 e 69. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-15-05",
+          "id": "Q-CONST-15-007-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Decreto legislativo é instrumento de exercício de competências exclusivas do Congresso, como sustar exorbitância regulamentar. A delegação legislativa ao Presidente possui forma expressamente definida de resolução do Congresso. Não há sanção presidencial nesses atos.",
+              "distratores": "Incorreta. A sustação de exorbitância regulamentar e a delegação são atos parlamentares específicos, não leis ordinárias dependentes de sanção. Incorreta. A sustação é competência do Congresso, e a autorização da delegação deve partir do próprio Congresso por resolução, não do beneficiário. Incorreta. Medida provisória é ato presidencial, inadequado para exercer controle parlamentar; a delegação possui forma constitucional específica. Incorreta. Embora a sustação utilize decreto legislativo, a Constituição determina expressamente resolução para delegação legislativa.",
+              "explicacoes": "Decreto legislativo é instrumento de exercício de competências exclusivas do Congresso, como sustar exorbitância regulamentar. A delegação legislativa ao Presidente possui forma expressamente definida de resolução do Congresso. Não há sanção presidencial nesses atos. Resolução de delegação delimita o conteúdo da futura lei delegada. A delegação é formalizada por resolução? Sim.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-CONST-15-L02-UNIFAE2026-023; calibração Q-REAL-CONST-04-L01-UFT2026-028",
+              "dificuldade": "Interpretar detalhe relevante de Decretos legislativos e resoluções; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença. Tratar decretos legislativos e resoluções como indistintos em qualquer hipótese.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-15-L02-UNIFAE2026-023; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-15-007; classica; Interpretar detalhe relevante de Decretos legislativos e resoluções; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "Decreto legislativo é instrumento de exercício de competências exclusivas do Congresso, como sustar exorbitância regulamentar. A delegação legislativa ao Presidente possui forma expressamente definida de resolução do Congresso. Não há sanção presidencial nesses atos.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-15-L02-UNIFAE2026-023; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim.",
+            "fonteConceitual": "Aula CONST-15-007; CF, arts. 48, 49, V, 59, VI e VII, e 68, § 2º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-15-L02-UNIFAE2026-023",
+            "fonteNormativa": "CF, arts. 48, 49, V, 59, VI e VII, e 68, § 2º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-15-06",
+          "id": "Q-CONST-15-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Primeiro identifique a origem e o procedimento da espécie normativa. A MP é ato presidencial de urgência e relevância; a lei complementar depende de maioria absoluta; a lei delegada requer resolução delimitadora do Congresso.",
+              "distratores": "Incorreta. A MP não depende de maioria absoluta prévia para ser editada, e a lei complementar não é ato unilateral presidencial com força de lei. Incorreta. A primeira associação é correta, mas reserva de lei complementar exige deliberação legislativa e não pode ser objeto de delegação. Incorreta. A MP não exige resolução de delegação anterior; a lei delegada, diferentemente, depende dessa autorização específica. Incorreta. A sequência confunde quórum legislativo, delegação formal e instrumento excepcional de relevância e urgência.",
+              "explicacoes": "Primeiro identifique a origem e o procedimento da espécie normativa. A MP é ato presidencial de urgência e relevância; a lei complementar depende de maioria absoluta; a lei delegada requer resolução delimitadora do Congresso. MP não depende de delegação prévia, mas exige submissão imediata ao Congresso. Lei complementar pode ser elaborada mediante delegação ao Presidente? Não.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-CONST-15-L11-GRAN-Q2319959; calibração Q-REAL-CONST-03-L10-GRAN-Q4665013",
+              "dificuldade": "Integrar Espécies normativas a Medidas provisórias em duas etapas verificáveis, com resultado intermediário e conclusão. Confundir medida provisória com lei delegada por ambas terem origem executiva.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-15-L11-GRAN-Q2319959; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-15-001; associacao; Integrar Espécies normativas a Medidas provisórias em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Primeiro identifique a origem e o procedimento da espécie normativa. A MP é ato presidencial de urgência e relevância; a lei complementar depende de maioria absoluta; a lei delegada requer resolução delimitadora do Congresso.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-15-L11-GRAN-Q2319959; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-15-001; CF, arts. 59, 62, 68 e 69. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-15-L11-GRAN-Q2319959",
+            "fonteNormativa": "CF, arts. 59, 62, 68 e 69. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-15-07",
+          "id": "Q-CONST-15-006-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Relevância e urgência não afastam limitações de matéria. Direito processual penal é vedado à MP. A exceção relativa a créditos extraordinários exige despesas imprevisíveis e urgentes, como nas hipóteses ilustrativas constitucionais; despesas previsíveis não se enquadram pelo simples rótulo de urgência.",
+              "distratores": "Incorreta. Esses pressupostos são necessários, mas não eliminam as vedações temáticas expressas do art. 62, § 1º. Incorreta. A vedação constitucional abrange expressamente direito penal e processual penal, independentemente de alteração de pena. Incorreta. Crédito extraordinário é excepcional, destinado a despesas imprevisíveis e urgentes; despesas ordinárias previsíveis não satisfazem tais condições. Incorreta. O controle parlamentar não transforma matéria expressamente vedada em objeto constitucionalmente permitido de MP.",
+              "explicacoes": "Relevância e urgência não afastam limitações de matéria. Direito processual penal é vedado à MP. A exceção relativa a créditos extraordinários exige despesas imprevisíveis e urgentes, como nas hipóteses ilustrativas constitucionais; despesas previsíveis não se enquadram pelo simples rótulo de urgência. Crédito extraordinário pode atender despesa imprevisível e urgente decorrente de calamidade pública. A MP pode disciplinar processo penal em caso de urgência? Não.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-CONST-15-L02-UNIFAE2026-023; calibração Q-REAL-CONST-04-L01-UFT2026-028",
+              "dificuldade": "Resolver situação nova sobre Medidas provisórias articulada a Espécies normativas em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis. Tratar relevância e urgência como autorização ilimitada.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-15-L02-UNIFAE2026-023; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-15-006; classica; Resolver situação nova sobre Medidas provisórias articulada a Espécies normativas em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Relevância e urgência não afastam limitações de matéria. Direito processual penal é vedado à MP. A exceção relativa a créditos extraordinários exige despesas imprevisíveis e urgentes, como nas hipóteses ilustrativas constitucionais; despesas previsíveis não se enquadram pelo simples rótulo de urgência.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-15-L02-UNIFAE2026-023; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-15-006; CF, arts. 62, § 1º, I, b, e I, d, e 167, § 3º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-15-L02-UNIFAE2026-023",
+            "fonteNormativa": "CF, arts. 62, § 1º, I, b, e I, d, e 167, § 3º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-16-01",
+          "id": "Q-CONST-16-003-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O art. 73 prevê nove ministros no TCU, escolhidos em um terço pelo Presidente com aprovação do Senado e dois terços pelo Congresso. A EC 139/2026 reforçou a permanência dos Tribunais de Contas e vedou sua extinção, criação ou instalação; tribunais estaduais têm sete conselheiros.",
+              "distratores": "Incorreta. A titularidade legislativa do controle externo não autoriza extinguir sua instituição auxiliar permanente, protegida pela redação constitucional vigente. Incorreta. O Presidente escolhe um terço com aprovação do Senado; dois terços são escolhidos pelo Congresso. A Câmara isoladamente não exerce essa aprovação. Incorreta. A EC 139 reforçou sua condição permanente e essencial ao controle externo; não são órgãos de subordinação hierárquica ao Executivo. Incorreta. O art. 75, parágrafo único, prevê sete conselheiros nos tribunais estaduais; o modelo federal de nove ministros não se reproduz numericamente.",
+              "explicacoes": "O art. 73 prevê nove ministros no TCU, escolhidos em um terço pelo Presidente com aprovação do Senado e dois terços pelo Congresso. A EC 139/2026 reforçou a permanência dos Tribunais de Contas e vedou sua extinção, criação ou instalação; tribunais estaduais têm sete conselheiros. A Assembleia exerce controle externo com auxílio do Tribunal de Contas, sem poder extingui-lo. Quantos ministros são escolhidos pelo Congresso no TCU? Seis.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-CONST-16-L11-GRAN-Q4776304; calibração Q-REAL-CONST-16-L04-IFC2026-026",
+              "dificuldade": "Contrastar Composição e garantias dos Tribunais de Contas com conceito próximo (Prestação de contas e responsabilidades); exigir distinção por propriedade e aplicação. Confundir auxílio institucional com subordinação e aplicar redação anterior do art. 75.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-16-L11-GRAN-Q4776304; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-16-003; classica; Contrastar Composição e garantias dos Tribunais de Contas com conceito próximo (Prestação de contas e responsabilidades); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "O art. 73 prevê nove ministros no TCU, escolhidos em um terço pelo Presidente com aprovação do Senado e dois terços pelo Congresso. A EC 139/2026 reforçou a permanência dos Tribunais de Contas e vedou sua extinção, criação ou instalação; tribunais estaduais têm sete conselheiros.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-16-L11-GRAN-Q4776304; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Seis.",
+            "fonteConceitual": "Aula CONST-16-003; CF, arts. 31, § 1º, 73 e 75; EC 139/2026. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc139.htm; referência metodológica Q-REAL-CONST-16-L11-GRAN-Q4776304",
+            "fonteNormativa": "CF, arts. 31, § 1º, 73 e 75; EC 139/2026. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc139.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-16-02",
+          "id": "Q-CONST-16-005-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A obrigação de contas alcança particulares responsáveis por recursos públicos. O TCU julga contas dos administradores e responsáveis por dinheiros, bens e valores federais; decisões que imputem débito ou multa são títulos executivos, distintos do parecer prévio sobre contas presidenciais.",
+              "distratores": "Incorreta. O critério é a utilização, arrecadação, guarda, gerenciamento ou administração de recursos públicos, e não a natureza pública da personalidade jurídica. Incorreta. O parecer prévio refere-se às contas presidenciais do inciso I; o inciso II atribui julgamento das contas dos administradores e demais responsáveis. Incorreta. A própria decisão que imputa débito ou multa tem eficácia de título executivo por determinação constitucional; sua cobrança segue o procedimento cabível. Incorreta. Eficácia de título executivo não equivale a poder irrestrito de execução patrimonial direta pelo tribunal; a cobrança observa os procedimentos e competências legais.",
+              "explicacoes": "A obrigação de contas alcança particulares responsáveis por recursos públicos. O TCU julga contas dos administradores e responsáveis por dinheiros, bens e valores federais; decisões que imputem débito ou multa são títulos executivos, distintos do parecer prévio sobre contas presidenciais. Entidade privada que gerencia verba federal continua sujeita a prestação de contas. A imputação de multa pelo TCU também possui eficácia de título executivo? Sim.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-CONST-16-L11-GRAN-Q4776304; calibração Q-REAL-CONST-16-L11-GRAN-Q4776291",
+              "dificuldade": "Selecionar aplicação válida de Prestação de contas e responsabilidades em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha. Confundir parecer prévio, julgamento de contas e execução patrimonial.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-16-L11-GRAN-Q4776304; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-16-005; classica; Selecionar aplicação válida de Prestação de contas e responsabilidades em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "A obrigação de contas alcança particulares responsáveis por recursos públicos. O TCU julga contas dos administradores e responsáveis por dinheiros, bens e valores federais; decisões que imputem débito ou multa são títulos executivos, distintos do parecer prévio sobre contas presidenciais.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-16-L11-GRAN-Q4776304; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim.",
+            "fonteConceitual": "Aula CONST-16-005; CF, arts. 70, parágrafo único, e 71, I, II, VIII e § 3º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-16-L11-GRAN-Q4776304",
+            "fonteNormativa": "CF, arts. 70, parágrafo único, e 71, I, II, VIII e § 3º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-16-03",
+          "id": "Q-CONST-16-007-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A abertura de crédito suplementar ou especial está sujeita à autorização legislativa prévia e à indicação de recursos. A autorização pode constar da própria LOA nos limites legais, mas a existência de caixa não cria por si autorização orçamentária.",
+              "distratores": "Incorreta. Disponibilidade financeira e autorização orçamentária não são equivalentes. O crédito adicional deve observar condições constitucionais, inclusive a indicação da fonte correspondente.",
+              "explicacoes": "A abertura de crédito suplementar ou especial está sujeita à autorização legislativa prévia e à indicação de recursos. A autorização pode constar da própria LOA nos limites legais, mas a existência de caixa não cria por si autorização orçamentária. A LOA pode conter autorização para abertura de créditos suplementares. Saldo financeiro isolado substitui a autorização legislativa? Não.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-CONST-16-L04-IFC2026-037; calibração Q-REAL-CONST-16-L04-IFC2026-026",
+              "dificuldade": "Examinar limites, requisitos ou caso-limite pertinente a Vedações orçamentárias e limites constitucionais; verificar qual condição altera a conclusão. Confundir disponibilidade de caixa com autorização de gasto.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-16-L04-IFC2026-037; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-16-007; ce; Examinar limites, requisitos ou caso-limite pertinente a Vedações orçamentárias e limites constitucionais; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A abertura de crédito suplementar ou especial está sujeita à autorização legislativa prévia e à indicação de recursos. A autorização pode constar da própria LOA nos limites legais, mas a existência de caixa não cria por si autorização orçamentária.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-16-L04-IFC2026-037; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-16-007; CF, arts. 165, § 8º, e 167, V. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-16-L04-IFC2026-037",
+            "fonteNormativa": "CF, arts. 165, § 8º, e 167, V. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-16-04",
+          "id": "Q-CONST-16-001-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O controle constitucional abrange aspectos contábeis, financeiros, orçamentários, operacionais e patrimoniais, incluindo legalidade, legitimidade, economicidade, aplicação de subvenções e renúncia de receitas. É exercido por controle externo do Congresso com auxílio do TCU e sistemas internos dos Poderes.",
+              "distratores": "Incorreta. A avaliação operacional é correta, mas o art. 70 inclui expressamente a renúncia de receitas no objeto de fiscalização. Incorreta. A renúncia de receitas é objeto de controle, porém a economicidade também é parâmetro constitucional e não pode ser excluída. Incorreta. III contraria os arts. 70 e 71, que atribuem o controle externo ao Congresso Nacional com auxílio do TCU; I permanece verdadeira. Incorreta. A inclusão de III elimina indevidamente a titularidade congressual e confunde órgão auxiliar essencial com titular exclusivo do controle externo.",
+              "explicacoes": "O controle constitucional abrange aspectos contábeis, financeiros, orçamentários, operacionais e patrimoniais, incluindo legalidade, legitimidade, economicidade, aplicação de subvenções e renúncia de receitas. É exercido por controle externo do Congresso com auxílio do TCU e sistemas internos dos Poderes. Auditoria pode avaliar custo e resultado de programa mesmo quando documentos estão formalmente regulares. Renúncia de receita está fora do controle constitucional? Não.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-CONST-16-L11-GRAN-Q4722971; calibração Q-REAL-CONST-16-L11-GRAN-Q4722971",
+              "dificuldade": "Julgar proposições sobre Fiscalização contábil, financeira, orçamentária, operacional e patrimonial, com combinação de regra, condição e consequência; cada proposição deve ser independente. Reduzir fiscalização à legalidade documental ou atribuir titularidade exclusiva ao TCU.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-16-L11-GRAN-Q4722971; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-16-001; afirmacoes; Julgar proposições sobre Fiscalização contábil, financeira, orçamentária, operacional e patrimonial, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "O controle constitucional abrange aspectos contábeis, financeiros, orçamentários, operacionais e patrimoniais, incluindo legalidade, legitimidade, economicidade, aplicação de subvenções e renúncia de receitas. É exercido por controle externo do Congresso com auxílio do TCU e sistemas internos dos Poderes.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-16-L11-GRAN-Q4722971; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-16-001; CF, arts. 70, 71 e 74. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-16-L11-GRAN-Q4722971",
+            "fonteNormativa": "CF, arts. 70, 71 e 74. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-16-05",
+          "id": "Q-CONST-16-004-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Controle interno integrado avalia metas, legalidade, eficácia e eficiência e apoia o controle externo. Ao conhecer irregularidade ou ilegalidade, seus responsáveis devem dar ciência ao TCU; a falta de quantificação definitiva ou autorização hierárquica não é condição constitucional para adiar a comunicação.",
+              "distratores": "Incorreta. O dever constitucional surge do conhecimento de irregularidade ou ilegalidade, não de sentença judicial transitada em julgado. Incorreta. O art. 74, § 1º, indica expressamente o TCU como destinatário da ciência pelos responsáveis do controle interno. Incorreta. Providências corretivas são relevantes, mas não anulam automaticamente o dever constitucional de comunicar a irregularidade já identificada. Incorreta. A Constituição prevê responsabilidade solidária dos responsáveis pelo controle interno que descumpram o dever de ciência, observados os pressupostos de responsabilização.",
+              "explicacoes": "Controle interno integrado avalia metas, legalidade, eficácia e eficiência e apoia o controle externo. Ao conhecer irregularidade ou ilegalidade, seus responsáveis devem dar ciência ao TCU; a falta de quantificação definitiva ou autorização hierárquica não é condição constitucional para adiar a comunicação. Indício ainda não confirmado deve ser apurado; ilegalidade conhecida exige ciência ao TCU. A autorização ministerial é requisito constitucional para comunicar ilegalidade conhecida? Não.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-CONST-16-L11-GRAN-Q4776291; calibração Q-REAL-CONST-16-L11-GRAN-Q4776291",
+              "dificuldade": "Interpretar detalhe relevante de Controle interno; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença. Confundir correção administrativa e comunicação obrigatória.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-16-L11-GRAN-Q4776291; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-16-004; classica; Interpretar detalhe relevante de Controle interno; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "Controle interno integrado avalia metas, legalidade, eficácia e eficiência e apoia o controle externo. Ao conhecer irregularidade ou ilegalidade, seus responsáveis devem dar ciência ao TCU; a falta de quantificação definitiva ou autorização hierárquica não é condição constitucional para adiar a comunicação.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-16-L11-GRAN-Q4776291; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-16-004; CF, art. 74, I, II, IV e § 1º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-16-L11-GRAN-Q4776291",
+            "fonteNormativa": "CF, art. 74, I, II, IV e § 1º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-16-06",
+          "id": "Q-CONST-16-002-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Identifique o objeto antes de aplicar o prazo ou competência. O Tema 445 fixa cinco anos desde a chegada do processo à Corte para julgamento da legalidade de concessão inicial; metas do PPA integram controle interno; contas presidenciais recebem parecer prévio do TCU em sessenta dias desde o recebimento.",
+              "distratores": "Incorreta. O prazo de sessenta dias refere-se às contas anuais presidenciais, enquanto o prazo quinquenal do Tema 445 se refere às concessões iniciais. Incorreta. A primeira associação está correta, mas a avaliação de metas é atribuição de controle interno e as contas presidenciais recebem parecer prévio do TCU. Incorreta. A concessão inicial é apreciada pelo tribunal competente; o prazo quinquenal não é regra de avaliação de metas do PPA. Incorreta. A sequência mistura parecer sobre contas presidenciais, prazo jurisprudencial de aposentadoria e atribuição constitucional do controle interno.",
+              "explicacoes": "Identifique o objeto antes de aplicar o prazo ou competência. O Tema 445 fixa cinco anos desde a chegada do processo à Corte para julgamento da legalidade de concessão inicial; metas do PPA integram controle interno; contas presidenciais recebem parecer prévio do TCU em sessenta dias desde o recebimento. A Corte não dispõe de prazo ilimitado para apreciar concessão inicial de pensão. O quinquênio do Tema 445 inicia-se na chegada do processo à Corte? Sim.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-CONST-16-L11-GRAN-Q4776405; calibração Q-REAL-CONST-16-L11-GRAN-Q4776405",
+              "dificuldade": "Integrar Controle externo e competências do TCU a Plano plurianual, LDO e LOA em duas etapas verificáveis, com resultado intermediário e conclusão. Aplicar indistintamente prazos e competências de controle diferentes.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-16-L11-GRAN-Q4776405; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-16-002; associacao; Integrar Controle externo e competências do TCU a Plano plurianual, LDO e LOA em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Identifique o objeto antes de aplicar o prazo ou competência. O Tema 445 fixa cinco anos desde a chegada do processo à Corte para julgamento da legalidade de concessão inicial; metas do PPA integram controle interno; contas presidenciais recebem parecer prévio do TCU em sessenta dias desde o recebimento.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-16-L11-GRAN-Q4776405; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim.",
+            "fonteConceitual": "Aula CONST-16-002; CF, arts. 71, I e III, e 74, I; STF, Tema 445 (RE 636.553). — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=445; referência metodológica Q-REAL-CONST-16-L11-GRAN-Q4776405",
+            "fonteNormativa": "CF, arts. 71, I e III, e 74, I; STF, Tema 445 (RE 636.553). — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=445",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-16-07",
+          "id": "Q-CONST-16-006-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "PPA, LDO e LOA desempenham funções complementares: planejamento plurianual, orientação anual e orçamento. Para investimento que ultrapasse um exercício, a Constituição exige inclusão prévia no PPA ou lei que autorize a inclusão; o controle deve verificar essa condição independentemente da existência de dotação anual.",
+              "distratores": "Incorreta. A LOA autoriza despesas do exercício, mas não elimina o requisito específico de planejamento plurianual previsto no art. 167, § 1º. Incorreta. A LDO orienta elaboração da LOA e fixa metas e prioridades; essa função não substitui a inclusão ou autorização legal exigida para investimento plurianual. Incorreta. O art. 74, I, inclui avaliação do cumprimento das metas do PPA entre as finalidades do controle interno, e o art. 167 impõe condição específica ao investimento. Incorreta. Não existe proibição absoluta de investimento plurianual; a Constituição permite seu início quando cumprida a condição de inclusão ou autorização legal.",
+              "explicacoes": "PPA, LDO e LOA desempenham funções complementares: planejamento plurianual, orientação anual e orçamento. Para investimento que ultrapasse um exercício, a Constituição exige inclusão prévia no PPA ou lei que autorize a inclusão; o controle deve verificar essa condição independentemente da existência de dotação anual. Obra de três exercícios deve atender à condição específica do PPA antes de ser iniciada. A Constituição admite lei que autorize inclusão do investimento no PPA? Sim.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-CONST-16-L04-IFC2026-055; calibração Q-REAL-CONST-16-L04-IFC2026-026",
+              "dificuldade": "Resolver situação nova sobre Plano plurianual, LDO e LOA articulada a Fiscalização contábil, financeira, orçamentária, operacional e patrimonial em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis. Confundir dotação anual e prioridade genérica com planejamento plurianual.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-16-L04-IFC2026-055; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-16-006; classica; Resolver situação nova sobre Plano plurianual, LDO e LOA articulada a Fiscalização contábil, financeira, orçamentária, operacional e patrimonial em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "PPA, LDO e LOA desempenham funções complementares: planejamento plurianual, orientação anual e orçamento. Para investimento que ultrapasse um exercício, a Constituição exige inclusão prévia no PPA ou lei que autorize a inclusão; o controle deve verificar essa condição independentemente da existência de dotação anual.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-16-L04-IFC2026-055; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim.",
+            "fonteConceitual": "Aula CONST-16-006; CF, arts. 165, §§ 1º, 2º e 5º, 167, § 1º, e 74, I. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-16-L04-IFC2026-055",
+            "fonteNormativa": "CF, arts. 165, §§ 1º, 2º e 5º, 167, § 1º, e 74, I. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        }
+      ]
     }
   ]
 }

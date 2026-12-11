@@ -1,0 +1,22 @@
+# DIF-049 — Direito Constitucional
+
+Base: 958643168b0dcb1db7851e1fe068289ee0052b18. Sete itens por módulo; formatos e âncoras congelados. Referências reais examinadas no repositório; quando de outro subtópico, utilizadas somente como referência de construção e demanda cognitiva. Constituição compilada, normas oficiais e precedentes indicados consultados em 2026-12-11. Pontuação editorial estimada, sem revisão humana independente ou calibração psicométrica.
+
+## Fundamentação individual
+
+- Q-CONST-13-001-2F-01 — classica; gabarito B; CF, arts. 37, II, 39, caput, e 40, caput e § 13; STF, ADI 2135. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://noticias.stf.jus.br/postsnoticias/stf-valida-emenda-que-flexibilizou-regime-de-contratacao-de-servidores-publicos/; Confundir flexibilização prospectiva com conversão dos vínculos existentes.
+- Q-CONST-13-005-2F-02 — classica; gabarito D; CF, art. 38, I a III. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; Generalizar a compatibilidade de horários para todos os mandatos.
+- Q-CONST-13-007-2F-03 — ce; gabarito B; CF, art. 41, §§ 2º e 3º; Lei 8.112/1990, arts. 28 a 30 (regime federal). — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l8112compilado.htm; Inverter as consequências da reintegração para os dois servidores.
+- Q-CONST-13-004-2F-04 — afirmacoes; gabarito C; CF, art. 41, caput, § 1º, III, e § 4º; Decreto 12.374/2025. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/d12374.htm; Confundir avaliação especial de ingresso e avaliação periódica de servidor estável.
+- Q-CONST-13-002-2F-05 — classica; gabarito E; CF, art. 37, X e XIII; STF, Tema 19 e Súmula Vinculante 37. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=19 ; https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26&sumula=1961; Confundir revisão geral, reajuste setorial e indenização automática.
+- Q-CONST-13-006-2F-06 — associacao; gabarito A; CF, art. 40, caput e § 13. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; Deduzir o regime previdenciário apenas da aprovação em concurso.
+- Q-CONST-13-003-2F-07 — classica; gabarito C; CF, arts. 41 e 169, §§ 3º a 6º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; Tratar perda por ajuste fiscal como exoneração discricionária ou sanção disciplinar.
+- Q-CONST-14-002-2F-01 — classica; gabarito B; CF, arts. 44 a 46. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; Inverter representação popular e federativa.
+- Q-CONST-14-004-2F-02 — classica; gabarito D; CF, arts. 51, I, 52, I e III, a, e 101, parágrafo único. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; Confundir autorização parlamentar, julgamento e aprovação de nomeações.
+- Q-CONST-14-005-2F-03 — ce; gabarito B; CF, art. 53, § 2º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; Confundir flagrante de qualquer crime com flagrante de crime inafiançável.
+- Q-CONST-14-007-2F-04 — afirmacoes; gabarito C; CF, art. 57, §§ 2º e 6º a 8º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; Confundir sessão extraordinária com pauta irrestrita.
+- Q-CONST-14-001-2F-05 — classica; gabarito E; CF, arts. 44, 65 e 66. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; Confundir emenda revisora com aprovação integral ou rejeição.
+- Q-CONST-14-003-2F-06 — associacao; gabarito A; CF, arts. 49, V-A, 51, I, e 52, III, a; EC 142/2026. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm; Aplicar rol desatualizado do art. 49 ou atribuir ao Senado competência do Congresso.
+- Q-CONST-14-006-2F-07 — classica; gabarito C; CF, arts. 5º, XI e LXIII, 53 e 58, § 3º; STF, jurisprudência sobre art. 58. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=58&abrirBase=CF; Equiparar poderes investigatórios a jurisdição plena.
+
+Pré-checagem: 14 itens, 64 alternativas comentadas. A auditoria global e preservação dependem do CI.
