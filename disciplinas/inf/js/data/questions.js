@@ -1,3 +1,5 @@
+import { DIF_032_QUESTIONS } from './expansao-2f/dif-032.js';
+import { DIF_033_QUESTIONS } from './expansao-2f/dif-033.js';
 import { DIF_030_QUESTIONS } from './expansao-2f/dif-030.js';
 import { DIF_031_QUESTIONS } from './expansao-2f/dif-031.js';
 import {applyFundamentos2E3} from '../../../../js/data/editorial/fundamentos-2e3.js';
@@ -46,5 +48,5 @@ import {applyEditorialRealInfo} from './editorial/real-editorial-2e2.js';
 
 export const ORIGINAL_QUESTIONS = Object.freeze([...INF_01_QUESTIONS, ...INF_02_QUESTIONS, ...INF_03_QUESTIONS, ...INF_04_QUESTIONS, ...INF_05_QUESTIONS, ...INF_06_QUESTIONS, ...INF_07_QUESTIONS, ...INF_08_QUESTIONS, ...INF_09_QUESTIONS, ...INF_10_QUESTIONS, ...INF_11_QUESTIONS, ...INF_12_QUESTIONS, ...INF_13_QUESTIONS, ...INF_14_QUESTIONS, ...INF_15_QUESTIONS, ...INF_16_QUESTIONS, ...INF_17_QUESTIONS, ...INF_18_QUESTIONS, ...INF_19_QUESTIONS, ...INF_20_QUESTIONS, ...INF_21_QUESTIONS, ...INF_22_QUESTIONS, ...INF_23_QUESTIONS, ...INF_24_QUESTIONS, ...INF_25_QUESTIONS, ...INF_26_QUESTIONS, ...INF_REAL_LOTE_01_QUESTIONS, ...INF_REAL_LOTE_02_QUESTIONS, ...INF_REAL_LOTE_03_QUESTIONS, ...INF_REAL_LOTE_04_QUESTIONS, ...INF_REAL_LOTE_05_QUESTIONS, ...INF_REAL_LOTE_06_QUESTIONS, ...INF_REAL_LOTE_07_QUESTIONS, ...INF_REAL_LOTE_08_QUESTIONS, ...INF_REAL_LOTE_09_QUESTIONS]);
 export const PRE_2E3_QUESTIONS = applyEditorialRealInfo(ORIGINAL_QUESTIONS);
-export const QUESTIONS = [...applyFundamentos2E3("inf",PRE_2E3_QUESTIONS), ...DIF_030_QUESTIONS, ...DIF_031_QUESTIONS];
+export const QUESTIONS = [...applyFundamentos2E3("inf",PRE_2E3_QUESTIONS), ...DIF_030_QUESTIONS, ...DIF_031_QUESTIONS, ...DIF_032_QUESTIONS, ...DIF_033_QUESTIONS];
 export const questionsForModule = id => QUESTIONS.filter(q => q.moduleId === id);
