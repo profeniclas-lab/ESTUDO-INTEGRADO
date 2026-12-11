@@ -1,0 +1,22 @@
+# DIF-047 — Direito Constitucional
+
+Base: 1d99f8bfaaaa8cb5ca0d4d398bc719a3fdb59c0d. Sete itens por módulo; formatos e âncoras congelados. Referências reais examinadas no repositório; quando de outro subtópico, utilizadas somente como referência de construção e demanda cognitiva. Constituição compilada, leis oficiais e precedentes indicados consultados em 2026-12-11. Pontuação editorial estimada, sem revisão humana independente ou calibração psicométrica.
+
+## Fundamentação individual
+
+- Q-CONST-09-001-2F-01 — classica; gabarito B; CF, art. 17, caput, III e § 2º; Lei 9.096/1995, art. 7º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9096compilado.htm; Confundir personalidade civil, registro eleitoral e fiscalização contábil.
+- Q-CONST-09-002-2F-02 — classica; gabarito D; CF, art. 17, I e § 1º; EC 97/2017, arts. 1º e 2º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc97.htm; Confundir caráter nacional com verticalização e autonomia com liberdade sem limites.
+- Q-CONST-09-003-2F-03 — ce; gabarito B; CF, art. 17, II e III; Lei 9.096/1995, arts. 5º e 31, I. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9096compilado.htm; Tratar transparência e ausência de subordinação como exceções à proibição de financiamento estrangeiro.
+- Q-CONST-09-004-2F-04 — afirmacoes; gabarito C; CF, art. 17, II, III e §§ 2º e 3º; Lei 9.096/1995, arts. 30 e 32. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9096compilado.htm; Confundir prestação de contas universal com acesso condicionado ao Fundo.
+- Q-CONST-09-005-2F-05 — classica; gabarito E; CF, art. 17, § 3º; EC 97/2017, art. 3º, parágrafo único, III. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc97.htm; Aplicar antecipadamente a regra plena de 2030 ou ignorar distribuição territorial.
+- Q-CONST-09-001-2F-06 — associacao; gabarito A; CF, art. 17, III e § 2º; Lei 9.096/1995, arts. 7º e 32. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9096compilado.htm; Confundir controles constitutivos com fiscalização posterior.
+- Q-CONST-09-002-2F-07 — classica; gabarito C; CF, art. 17, I, III e § 1º; Lei 9.096/1995, arts. 30 a 34. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9096compilado.htm; Confundir autonomia organizacional com imunidade à fiscalização.
+- Q-CONST-10-003-2F-01 — classica; gabarito D; CF, arts. 21, VII, e 22, I e parágrafo único. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; Estender a autorização legislativa do art. 22 às atribuições materiais do art. 21.
+- Q-CONST-10-004-2F-02 — classica; gabarito B; CF, arts. 23, VI e VII e parágrafo único, e 24, VI. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; Confundir domínio de bem, competência administrativa comum e competência legislativa concorrente.
+- Q-CONST-10-005-2F-03 — ce; gabarito B; CF, art. 24, §§ 1º a 4º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; Confundir suspensão parcial de eficácia com revogação integral.
+- Q-CONST-10-006-2F-04 — afirmacoes; gabarito C; CF, arts. 22, 24, 25, § 1º, e 30, I e II. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; Confundir competência residual estadual com suplementação municipal.
+- Q-CONST-10-007-2F-05 — classica; gabarito E; CF, art. 19, I a III. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; Tratar laicidade como proibição de toda cooperação e autonomia como afastamento de vedações.
+- Q-CONST-10-001-2F-06 — associacao; gabarito A; CF, arts. 18, 25, § 1º, e 30, I e II. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; Confundir autonomia geral com competência legislativa específica.
+- Q-CONST-10-002-2F-07 — classica; gabarito C; CF, arts. 21, X, 22, I, e 30, I e II. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; Usar interesse local como cláusula de competência ilimitada.
+
+Pré-checagem: 14 itens, 64 alternativas comentadas. A auditoria global e preservação dependem do CI.

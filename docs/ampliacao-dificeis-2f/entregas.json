@@ -28654,6 +28654,1350 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-047",
+      "disciplina": "const",
+      "modulos": [
+        "CONST-09",
+        "CONST-10"
+      ],
+      "arquivos": [
+        "disciplinas/const/js/data/expansao-2f/dif-047.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-CONST-09-01",
+          "id": "Q-CONST-09-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A criação partidária é livre nos limites constitucionais, mas a atuação eleitoral exige a etapa de registro estatutário posterior à personalidade civil. Prestação de contas controla recursos e não substitui registro.",
+              "distratores": "Incorreta. A personalidade civil é etapa anterior ao registro do estatuto no TSE. A fiscalização contábil não concede à agremiação a habilitação eleitoral prevista na legislação partidária. Incorreta. A ordem constitucional é inversa: a personalidade é adquirida nos termos da lei civil antes do registro do estatuto perante o Tribunal Superior Eleitoral. Incorreta. O caráter nacional é requisito autônomo. A extensão territorial de atuação não afasta o registro estatutário nem as demais exigências legais para participação eleitoral. Incorreta. A Constituição garante liberdade de criação respeitados os limites constitucionais. Não há autorização política parlamentar; o registro eleitoral tem função jurídica específica.",
+              "explicacoes": "A criação partidária é livre nos limites constitucionais, mas a atuação eleitoral exige a etapa de registro estatutário posterior à personalidade civil. Prestação de contas controla recursos e não substitui registro. Uma agremiação com registro civil pode ainda precisar cumprir exigências eleitorais. A entrega de contas dispensa registro estatutário? Não.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-CONST-04-L01-UFT2026-028; calibração Q-REAL-CONST-04-L01-UFT2026-028",
+              "dificuldade": "Contrastar Criação e extinção de partidos com conceito próximo (Prestação de contas e recursos partidários); exigir distinção por propriedade e aplicação. Confundir personalidade civil, registro eleitoral e fiscalização contábil.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-04-L01-UFT2026-028; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-09-001; classica; Contrastar Criação e extinção de partidos com conceito próximo (Prestação de contas e recursos partidários); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "A criação partidária é livre nos limites constitucionais, mas a atuação eleitoral exige a etapa de registro estatutário posterior à personalidade civil. Prestação de contas controla recursos e não substitui registro.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-04-L01-UFT2026-028; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-09-001; CF, art. 17, caput, III e § 2º; Lei 9.096/1995, art. 7º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9096compilado.htm; referência metodológica Q-REAL-CONST-04-L01-UFT2026-028",
+            "fonteNormativa": "CF, art. 17, caput, III e § 2º; Lei 9.096/1995, art. 7º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9096compilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-09-02",
+          "id": "Q-CONST-09-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O art. 17, § 1º, protege a organização partidária, mas diferencia coligações majoritárias e proporcionais e não exige vinculação de candidaturas entre esferas. Caráter nacional não se confunde com uniformidade de alianças locais.",
+              "distratores": "Incorreta. A exigência de caráter nacional não determina verticalização de alianças. O art. 17, § 1º, dispensa vinculação entre candidaturas nas diferentes esferas. Incorreta. A liberdade de organização e escolha não supera a proibição constitucional de coligações nas disputas proporcionais, como as eleições de vereadores. Incorreta. Prefeito é eleito pelo sistema majoritário; a vedação do art. 17, § 1º, refere-se às coligações nas eleições proporcionais. Incorreta. O registro não transforma o estatuto em norma superior à Constituição ou à legislação eleitoral. A autonomia é exercida dentro do ordenamento.",
+              "explicacoes": "O art. 17, § 1º, protege a organização partidária, mas diferencia coligações majoritárias e proporcionais e não exige vinculação de candidaturas entre esferas. Caráter nacional não se confunde com uniformidade de alianças locais. Partido pode integrar coligação para governador sem formar coligação proporcional. Coligação para vereador é permitida? Não.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-CONST-04-L07-Q3545062; calibração Q-REAL-CONST-04-L01-UFT2026-028",
+              "dificuldade": "Selecionar aplicação válida de Caráter nacional e autonomia partidária em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha. Confundir caráter nacional com verticalização e autonomia com liberdade sem limites.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-04-L07-Q3545062; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-09-002; classica; Selecionar aplicação válida de Caráter nacional e autonomia partidária em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "O art. 17, § 1º, protege a organização partidária, mas diferencia coligações majoritárias e proporcionais e não exige vinculação de candidaturas entre esferas. Caráter nacional não se confunde com uniformidade de alianças locais.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-04-L07-Q3545062; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-09-002; CF, art. 17, I e § 1º; EC 97/2017, arts. 1º e 2º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc97.htm; referência metodológica Q-REAL-CONST-04-L07-Q3545062",
+            "fonteNormativa": "CF, art. 17, I e § 1º; EC 97/2017, arts. 1º e 2º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc97.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-09-03",
+          "id": "Q-CONST-09-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A Constituição veda tanto o recebimento de recursos financeiros de entidade ou governo estrangeiros quanto a subordinação a eles. O controle de contas não transforma fonte proibida em fonte regular.",
+              "distratores": "Incorreta. O art. 17, II, estabelece proibição de recursos financeiros de entidade ou governo estrangeiro, independente da existência de subordinação. Transparência não sana a fonte vedada.",
+              "explicacoes": "A Constituição veda tanto o recebimento de recursos financeiros de entidade ou governo estrangeiros quanto a subordinação a eles. O controle de contas não transforma fonte proibida em fonte regular. Doação de governo estrangeiro continua vedada mesmo registrada contabilmente. A falta de subordinação elimina a proibição financeira? Não.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-CONST-12-L01-UFT2026-029; calibração Q-REAL-CONST-12-L01-UFT2026-029",
+              "dificuldade": "Examinar limites, requisitos ou caso-limite pertinente a Vedações constitucionais; verificar qual condição altera a conclusão. Tratar transparência e ausência de subordinação como exceções à proibição de financiamento estrangeiro.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-12-L01-UFT2026-029; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-09-003; ce; Examinar limites, requisitos ou caso-limite pertinente a Vedações constitucionais; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A Constituição veda tanto o recebimento de recursos financeiros de entidade ou governo estrangeiros quanto a subordinação a eles. O controle de contas não transforma fonte proibida em fonte regular.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-12-L01-UFT2026-029; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-09-003; CF, art. 17, II e III; Lei 9.096/1995, arts. 5º e 31, I. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9096compilado.htm; referência metodológica Q-REAL-CONST-12-L01-UFT2026-029",
+            "fonteNormativa": "CF, art. 17, II e III; Lei 9.096/1995, arts. 5º e 31, I. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9096compilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-09-04",
+          "id": "Q-CONST-09-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I: verdadeira, porque a obrigação de contas decorre do art. 17, III. II: falsa, pois a autonomia não afasta o inciso II. III: verdadeira, porque existem requisitos eleitorais específicos de desempenho para acesso ao Fundo e à propaganda gratuita.",
+              "distratores": "Incorreta. I é verdadeira, mas III também: a habilitação civil não satisfaz, por si, os requisitos constitucionais de acesso ao Fundo Partidário. Incorreta. II contraria proibição constitucional de recebimento de recursos de governo estrangeiro; I e III distinguem controle contábil e direito a recursos. Incorreta. III está correta, mas II é falsa: autorização interna não modifica a origem constitucionalmente proibida. I também é verdadeira, por força da obrigação geral de contas. Incorreta. A inclusão de II torna a combinação incorreta, pois nenhum ato estatutário pode afastar a vedação constitucional de recursos de governos estrangeiros.",
+              "explicacoes": "I: verdadeira, porque a obrigação de contas decorre do art. 17, III. II: falsa, pois a autonomia não afasta o inciso II. III: verdadeira, porque existem requisitos eleitorais específicos de desempenho para acesso ao Fundo e à propaganda gratuita. Partido sem recursos do Fundo continua sujeito à disciplina de contas. A autonomia permite receber recursos de governo estrangeiro? Não.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-CONST-04-L07-Q4387289; calibração Q-REAL-CONST-04-L07-Q4387289",
+              "dificuldade": "Julgar proposições sobre Prestação de contas e recursos partidários, com combinação de regra, condição e consequência; cada proposição deve ser independente. Confundir prestação de contas universal com acesso condicionado ao Fundo.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-04-L07-Q4387289; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-09-004; afirmacoes; Julgar proposições sobre Prestação de contas e recursos partidários, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I: verdadeira, porque a obrigação de contas decorre do art. 17, III. II: falsa, pois a autonomia não afasta o inciso II. III: verdadeira, porque existem requisitos eleitorais específicos de desempenho para acesso ao Fundo e à propaganda gratuita.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-04-L07-Q4387289; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-09-004; CF, art. 17, II, III e §§ 2º e 3º; Lei 9.096/1995, arts. 30 e 32. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9096compilado.htm; referência metodológica Q-REAL-CONST-04-L07-Q4387289",
+            "fonteNormativa": "CF, art. 17, II, III e §§ 2º e 3º; Lei 9.096/1995, arts. 30 e 32. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9096compilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-09-05",
+          "id": "Q-CONST-09-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A EC 97/2017 estabelece para a legislatura posterior às eleições de 2026 duas vias: 2,5% dos votos válidos nacionais com ao menos 1,5% em nove unidades, ou 13 deputados distribuídos em ao menos nove unidades. Um terço de 27 unidades corresponde a nove. Apenas Y atende integralmente uma das vias.",
+              "distratores": "Incorreta. O percentual nacional não basta: é necessário atingir o mínimo estadual em pelo menos nove unidades. X também não elegeu os 13 deputados exigidos pela via alternativa. Incorreta. Proximidade não substitui requisitos: X falha na distribuição territorial e no número de eleitos; Z não atinge o percentual nacional nem distribui os eleitos em nove unidades. Incorreta. Y reúne 13 deputados em nove unidades. Z possui o número de eleitos, mas sua distribuição em apenas oito unidades não satisfaz a regra. Incorreta. Os limiares de 3% e 15 correspondem ao regime pleno a partir de 2030; em 2026 a transição estabelece duas vias alternativas, e não cumulativas.",
+              "explicacoes": "A EC 97/2017 estabelece para a legislatura posterior às eleições de 2026 duas vias: 2,5% dos votos válidos nacionais com ao menos 1,5% em nove unidades, ou 13 deputados distribuídos em ao menos nove unidades. Um terço de 27 unidades corresponde a nove. Apenas Y atende integralmente uma das vias. Treze deputados em nove unidades satisfazem a via parlamentar de 2026. As duas vias precisam ser preenchidas simultaneamente? Não.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-CONST-13-L10-GRAN-Q4321460; calibração Q-REAL-CONST-04-L01-UFT2026-028",
+              "dificuldade": "Interpretar detalhe relevante de Acesso a recursos e propaganda nas condições constitucionais; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença. Aplicar antecipadamente a regra plena de 2030 ou ignorar distribuição territorial.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-13-L10-GRAN-Q4321460; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-09-005; classica; Interpretar detalhe relevante de Acesso a recursos e propaganda nas condições constitucionais; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "A EC 97/2017 estabelece para a legislatura posterior às eleições de 2026 duas vias: 2,5% dos votos válidos nacionais com ao menos 1,5% em nove unidades, ou 13 deputados distribuídos em ao menos nove unidades. Um terço de 27 unidades corresponde a nove. Apenas Y atende integralmente uma das vias.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-13-L10-GRAN-Q4321460; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-09-005; CF, art. 17, § 3º; EC 97/2017, art. 3º, parágrafo único, III. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc97.htm; referência metodológica Q-REAL-CONST-13-L10-GRAN-Q4321460",
+            "fonteNormativa": "CF, art. 17, § 3º; EC 97/2017, art. 3º, parágrafo único, III. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc97.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-09-06",
+          "id": "Q-CONST-09-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Primeiro identifique a existência civil da agremiação e a etapa posterior de registro eleitoral. Depois separe essas condições constitutivas do dever continuado de prestar contas, que incide sobre a atividade financeira.",
+              "distratores": "Incorreta. Inverte a ordem constitucional: a aquisição da personalidade ocorre segundo a lei civil, antes do registro eleitoral do estatuto. Incorreta. A constituição da pessoa jurídica não realiza controle contábil; a apresentação de contas não cria personalidade civil. Incorreta. O registro estatutário não corresponde à auditoria financeira periódica, e a prestação de contas não é instrumento de habilitação eleitoral. Incorreta. As três funções ficam trocadas: a existência civil, a habilitação eleitoral e a fiscalização financeira obedecem a procedimentos diferentes.",
+              "explicacoes": "Primeiro identifique a existência civil da agremiação e a etapa posterior de registro eleitoral. Depois separe essas condições constitutivas do dever continuado de prestar contas, que incide sobre a atividade financeira. A escrituração partidária não substitui a aquisição da personalidade jurídica. O registro estatutário extingue o dever de contas? Não.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-CONST-20-L11-GRAN-Q2144800; calibração Q-REAL-CONST-20-L11-GRAN-Q2144800",
+              "dificuldade": "Integrar Criação e extinção de partidos a Prestação de contas e recursos partidários em duas etapas verificáveis, com resultado intermediário e conclusão. Confundir controles constitutivos com fiscalização posterior.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-20-L11-GRAN-Q2144800; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-09-001; associacao; Integrar Criação e extinção de partidos a Prestação de contas e recursos partidários em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Primeiro identifique a existência civil da agremiação e a etapa posterior de registro eleitoral. Depois separe essas condições constitutivas do dever continuado de prestar contas, que incide sobre a atividade financeira.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-20-L11-GRAN-Q2144800; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-09-001; CF, art. 17, III e § 2º; Lei 9.096/1995, arts. 7º e 32. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9096compilado.htm; referência metodológica Q-REAL-CONST-20-L11-GRAN-Q2144800",
+            "fonteNormativa": "CF, art. 17, III e § 2º; Lei 9.096/1995, arts. 7º e 32. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9096compilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-09-07",
+          "id": "Q-CONST-09-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A autonomia partidária protege a organização interna e não torna o partido imune ao controle de contas. Caráter nacional, descentralização e fiscalização eleitoral são conceitos compatíveis, com funções distintas.",
+              "distratores": "Incorreta. O caráter nacional não impede a existência de órgãos estaduais e municipais. A organização territorial interna é compatível com a autonomia partidária. Incorreta. O dever constitucional de prestar contas à Justiça Eleitoral não está condicionado ao recebimento de recursos públicos. Controle interno não o substitui. Incorreta. Órgãos regionais integram a estrutura do mesmo partido; a administração descentralizada não exige criação de novas agremiações. Incorreta. Fiscalizar a regularidade financeira não equivale a gerir o partido. A autonomia estatutária continua protegida nos limites constitucionais.",
+              "explicacoes": "A autonomia partidária protege a organização interna e não torna o partido imune ao controle de contas. Caráter nacional, descentralização e fiscalização eleitoral são conceitos compatíveis, com funções distintas. Um diretório estadual pode gerir despesas observando a disciplina de contas. Controle contábil eleitoral autoriza a Justiça Eleitoral a administrar o partido? Não.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-CONST-12-L05-UFRJ2026-009; calibração Q-REAL-CONST-04-L01-UFT2026-028",
+              "dificuldade": "Resolver situação nova sobre Caráter nacional e autonomia partidária articulada a Prestação de contas e recursos partidários em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis. Confundir autonomia organizacional com imunidade à fiscalização.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-12-L05-UFRJ2026-009; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-09-002; classica; Resolver situação nova sobre Caráter nacional e autonomia partidária articulada a Prestação de contas e recursos partidários em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "A autonomia partidária protege a organização interna e não torna o partido imune ao controle de contas. Caráter nacional, descentralização e fiscalização eleitoral são conceitos compatíveis, com funções distintas.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-12-L05-UFRJ2026-009; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-09-002; CF, art. 17, I, III e § 1º; Lei 9.096/1995, arts. 30 a 34. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9096compilado.htm; referência metodológica Q-REAL-CONST-12-L05-UFRJ2026-009",
+            "fonteNormativa": "CF, art. 17, I, III e § 1º; Lei 9.096/1995, arts. 30 a 34. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9096compilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-10-01",
+          "id": "Q-CONST-10-003-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A Constituição distingue competência material de execução e competência legislativa de produção normativa. Direito penal é privativo da União, admitida autorização específica por lei complementar federal; emissão monetária é atribuição material e não se transfere por essa cláusula.",
+              "distratores": "Incorreta. A autonomia estadual não inclui matérias constitucionalmente atribuídas à União. Uma lei estadual não pode redefinir unilateralmente as competências. Incorreta. Direito penal integra a competência legislativa privativa da União; emitir moeda constitui competência material da União, fora do rol de atribuições comuns. Incorreta. A autorização do art. 22 limita-se a questões específicas das matérias legislativas enumeradas. Ela não transfere a competência material de emissão monetária. Incorreta. O parágrafo único do art. 22 prevê exatamente a possibilidade de autorização por lei complementar para questões específicas das matérias relacionadas.",
+              "explicacoes": "A Constituição distingue competência material de execução e competência legislativa de produção normativa. Direito penal é privativo da União, admitida autorização específica por lei complementar federal; emissão monetária é atribuição material e não se transfere por essa cláusula. Lei complementar pode autorizar questão específica de matéria do art. 22. A competência de emitir moeda é matéria concorrente? Não.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-CONST-10-L02-UNIFAP2026-032; calibração Q-REAL-CONST-04-L01-UFT2026-028",
+              "dificuldade": "Contrastar Competência legislativa privativa da União com conceito próximo (Competências materiais da União); exigir distinção por propriedade e aplicação. Estender a autorização legislativa do art. 22 às atribuições materiais do art. 21.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-10-L02-UNIFAP2026-032; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-10-003; classica; Contrastar Competência legislativa privativa da União com conceito próximo (Competências materiais da União); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "A Constituição distingue competência material de execução e competência legislativa de produção normativa. Direito penal é privativo da União, admitida autorização específica por lei complementar federal; emissão monetária é atribuição material e não se transfere por essa cláusula.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-10-L02-UNIFAP2026-032; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-10-003; CF, arts. 21, VII, e 22, I e parágrafo único. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-10-L02-UNIFAP2026-032",
+            "fonteNormativa": "CF, arts. 21, VII, e 22, I e parágrafo único. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-10-02",
+          "id": "Q-CONST-10-004-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A proteção ambiental e o combate à poluição são atribuições materiais comuns. O exercício deve respeitar coordenação e competências administrativas específicas; a titularidade do rio e a edição de normas gerais não excluem toda atuação dos demais entes.",
+              "distratores": "Incorreta. A extensão geográfica pode influenciar atribuições específicas de licenciamento ou fiscalização, mas não elimina a competência material comum de proteger o meio ambiente. Incorreta. O dever comum não extingue a repartição administrativa definida pelo ordenamento. Atuação cooperativa não equivale a duplicação indiscriminada de atribuições. Incorreta. Domínio patrimonial do bem e competência material de proteção ambiental são categorias distintas. A titularidade não concentra toda atuação de defesa ambiental. Incorreta. O art. 23 atribui diretamente a competência material comum; não se trata de autorização para legislar sobre matéria privativa federal.",
+              "explicacoes": "A proteção ambiental e o combate à poluição são atribuições materiais comuns. O exercício deve respeitar coordenação e competências administrativas específicas; a titularidade do rio e a edição de normas gerais não excluem toda atuação dos demais entes. União, estado e municípios podem cooperar na recuperação de área degradada. Competência comum significa licenciamento duplicado obrigatório? Não.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-CONST-10-L11-GRAN-Q2565033; calibração Q-REAL-CONST-04-L01-UFT2026-028",
+              "dificuldade": "Selecionar aplicação válida de Competências materiais comuns em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha. Confundir domínio de bem, competência administrativa comum e competência legislativa concorrente.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-10-L11-GRAN-Q2565033; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-10-004; classica; Selecionar aplicação válida de Competências materiais comuns em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "A proteção ambiental e o combate à poluição são atribuições materiais comuns. O exercício deve respeitar coordenação e competências administrativas específicas; a titularidade do rio e a edição de normas gerais não excluem toda atuação dos demais entes.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-10-L11-GRAN-Q2565033; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-10-004; CF, arts. 23, VI e VII e parágrafo único, e 24, VI. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-10-L11-GRAN-Q2565033",
+            "fonteNormativa": "CF, arts. 23, VI e VII e parágrafo único, e 24, VI. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-10-03",
+          "id": "Q-CONST-10-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Na competência concorrente, a União estabelece normas gerais e estados suplementam. Quando inexistem normas gerais federais, os estados exercem competência plena para atender peculiaridades. A norma federal superveniente suspende a eficácia da lei estadual no ponto incompatível, sem revogá-la integralmente.",
+              "distratores": "Incorreta. O art. 24, § 4º, prevê suspensão de eficácia da lei estadual apenas naquilo que contrariar a norma geral federal superveniente; não determina revogação integral.",
+              "explicacoes": "Na competência concorrente, a União estabelece normas gerais e estados suplementam. Quando inexistem normas gerais federais, os estados exercem competência plena para atender peculiaridades. A norma federal superveniente suspende a eficácia da lei estadual no ponto incompatível, sem revogá-la integralmente. Norma estadual compatível pode continuar produzindo efeitos após norma geral federal. A lei federal superveniente revoga necessariamente toda a lei estadual? Não.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-CONST-10-L02-UNIFAP2026-032; calibração Q-REAL-CONST-02-L09-GRAN-Q4873461",
+              "dificuldade": "Examinar limites, requisitos ou caso-limite pertinente a Competência legislativa concorrente; verificar qual condição altera a conclusão. Confundir suspensão parcial de eficácia com revogação integral.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-10-L02-UNIFAP2026-032; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-10-005; ce; Examinar limites, requisitos ou caso-limite pertinente a Competência legislativa concorrente; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Na competência concorrente, a União estabelece normas gerais e estados suplementam. Quando inexistem normas gerais federais, os estados exercem competência plena para atender peculiaridades. A norma federal superveniente suspende a eficácia da lei estadual no ponto incompatível, sem revogá-la integralmente.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-10-L02-UNIFAP2026-032; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-10-005; CF, art. 24, §§ 1º a 4º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-10-L02-UNIFAP2026-032",
+            "fonteNormativa": "CF, art. 24, §§ 1º a 4º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-10-04",
+          "id": "Q-CONST-10-006-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I: verdadeira, pela reserva de competências não vedadas aos estados. II: verdadeira, pela faculdade municipal de suplementação no que couber. III: falsa, pois a repartição envolve diversos critérios e não deriva apenas da ausência de matéria no art. 22.",
+              "distratores": "Incorreta. A competência remanescente estadual é correta, mas II também reproduz a atribuição suplementar expressamente conferida aos municípios. Incorreta. II é verdadeira, mas I também corresponde ao art. 25, § 1º; não há rol estadual integralmente fechado de competências. Incorreta. III ignora competências comuns, concorrentes e remanescentes, além do critério de interesse local. I é verdadeira por previsão constitucional. Incorreta. A inclusão de III transforma o rol privativo federal em critério único de distribuição, o que contraria a estrutura constitucional de competências.",
+              "explicacoes": "I: verdadeira, pela reserva de competências não vedadas aos estados. II: verdadeira, pela faculdade municipal de suplementação no que couber. III: falsa, pois a repartição envolve diversos critérios e não deriva apenas da ausência de matéria no art. 22. Município pode complementar norma estadual dentro de sua esfera constitucional. O art. 24 enumera expressamente os municípios como titulares da concorrência? Não.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-CONST-10-L02-UNIFAP2026-032; calibração Q-REAL-CONST-16-L11-GRAN-Q4776405",
+              "dificuldade": "Julgar proposições sobre Competências residuais e suplementares, com combinação de regra, condição e consequência; cada proposição deve ser independente. Confundir competência residual estadual com suplementação municipal.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-10-L02-UNIFAP2026-032; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-10-006; afirmacoes; Julgar proposições sobre Competências residuais e suplementares, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I: verdadeira, pela reserva de competências não vedadas aos estados. II: verdadeira, pela faculdade municipal de suplementação no que couber. III: falsa, pois a repartição envolve diversos critérios e não deriva apenas da ausência de matéria no art. 22.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-10-L02-UNIFAP2026-032; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-10-006; CF, arts. 22, 24, 25, § 1º, e 30, I e II. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-10-L02-UNIFAP2026-032",
+            "fonteNormativa": "CF, arts. 22, 24, 25, § 1º, e 30, I e II. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-10-05",
+          "id": "Q-CONST-10-007-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O art. 19 estabelece vedações a todos os entes federativos. Recusa de fé a documento público por sua origem é vedada; colaboração de interesse público com entidade religiosa pode ocorrer na forma legal, sem violar a neutralidade estatal.",
+              "distratores": "Incorreta. A recusa de fé é proibida, mas existe ressalva expressa para colaboração de interesse público na forma da lei; não se proíbe toda relação institucional. Incorreta. A autonomia deve respeitar as vedações comuns do art. 19. Recusar fé a documento público somente por sua procedência afronta o inciso II. Incorreta. Decreto não afasta a vedação constitucional de recusa de fé. A colaboração de interesse público na forma da lei constitui exceção prevista no inciso I. Incorreta. A exceção permite colaboração legal de interesse público, não a substituição da laicidade por relação de dependência ou aliança institucional.",
+              "explicacoes": "O art. 19 estabelece vedações a todos os entes federativos. Recusa de fé a documento público por sua origem é vedada; colaboração de interesse público com entidade religiosa pode ocorrer na forma legal, sem violar a neutralidade estatal. Parceria social legal não equivale à instituição de religião oficial. Um estado pode negar fé a documento público apenas por ser de outro estado? Não.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-CONST-10-L11-GRAN-Q2565033; calibração Q-REAL-CONST-08-L09-GRAN-Q4347407",
+              "dificuldade": "Interpretar detalhe relevante de Vedações constitucionais aos entes; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença. Tratar laicidade como proibição de toda cooperação e autonomia como afastamento de vedações.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-10-L11-GRAN-Q2565033; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-10-007; classica; Interpretar detalhe relevante de Vedações constitucionais aos entes; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "O art. 19 estabelece vedações a todos os entes federativos. Recusa de fé a documento público por sua origem é vedada; colaboração de interesse público com entidade religiosa pode ocorrer na forma legal, sem violar a neutralidade estatal.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-10-L11-GRAN-Q2565033; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-10-007; CF, art. 19, I a III. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-10-L11-GRAN-Q2565033",
+            "fonteNormativa": "CF, art. 19, I a III. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-10-06",
+          "id": "Q-CONST-10-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Distinga a autonomia geral de cada ente da regra concreta de competência. A reserva estadual e a suplementação municipal são mecanismos diferentes que operam dentro da autonomia constitucional, sem conferir soberania individual.",
+              "distratores": "Incorreta. O primeiro caso refere-se à competência remanescente dos estados, enquanto a complementação municipal é competência suplementar, não residual estadual. Incorreta. A segunda hipótese possui fundamento específico na suplementação legislativa; a terceira descreve autonomia político-organizatória, não edição complementar de normas. Incorreta. Embora a reserva estadual integre sua autonomia, o fundamento específico do primeiro caso é a competência remanescente; o terceiro não se limita aos estados. Incorreta. As categorias estão deslocadas: a reserva é estadual, a suplementação cabe ao município na hipótese, e a auto-organização decorre da autonomia dos entes.",
+              "explicacoes": "Distinga a autonomia geral de cada ente da regra concreta de competência. A reserva estadual e a suplementação municipal são mecanismos diferentes que operam dentro da autonomia constitucional, sem conferir soberania individual. Município dispõe de autonomia sem possuir soberania internacional. Autonomia permite a um ente ignorar as competências dos demais? Não.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-CONST-10-L11-GRAN-Q2565033; calibração Q-REAL-CONST-05-L07-Q3709546",
+              "dificuldade": "Integrar Federação e autonomia dos entes a Competências residuais e suplementares em duas etapas verificáveis, com resultado intermediário e conclusão. Confundir autonomia geral com competência legislativa específica.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-10-L11-GRAN-Q2565033; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-10-001; associacao; Integrar Federação e autonomia dos entes a Competências residuais e suplementares em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Distinga a autonomia geral de cada ente da regra concreta de competência. A reserva estadual e a suplementação municipal são mecanismos diferentes que operam dentro da autonomia constitucional, sem conferir soberania individual.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-10-L11-GRAN-Q2565033; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-10-001; CF, arts. 18, 25, § 1º, e 30, I e II. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-10-L11-GRAN-Q2565033",
+            "fonteNormativa": "CF, arts. 18, 25, § 1º, e 30, I e II. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-10-07",
+          "id": "Q-CONST-10-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Competência material e competência legislativa devem ser examinadas separadamente. O serviço postal é atribuição da União e a legislação civil é privativa federal; a competência municipal sobre interesse local não suprime essas disposições.",
+              "distratores": "Incorreta. O interesse local não desloca competências expressas federais. O serviço postal e a legislação civil possuem atribuições específicas na Constituição. Incorreta. Manter o serviço postal é competência material atribuída à União, não constante do rol de atribuições administrativas comuns. Incorreta. Uma lei municipal não transfere a competência constitucional de manter o serviço postal. Interesse local não basta para afastar a atribuição federal. Incorreta. Direito civil figura expressamente no art. 22, I. A competência concorrente do art. 24 não o abrange como categoria geral.",
+              "explicacoes": "Competência material e competência legislativa devem ser examinadas separadamente. O serviço postal é atribuição da União e a legislação civil é privativa federal; a competência municipal sobre interesse local não suprime essas disposições. Município pode organizar serviços públicos locais sem assumir serviço postal nacional. A legislação civil geral integra a competência concorrente? Não.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-CONST-10-L02-UNIFAP2026-032; calibração Q-REAL-CONST-12-L05-UFRJ2026-009",
+              "dificuldade": "Resolver situação nova sobre Competências materiais da União articulada a Competência legislativa privativa da União em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis. Usar interesse local como cláusula de competência ilimitada.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-10-L02-UNIFAP2026-032; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-10-002; classica; Resolver situação nova sobre Competências materiais da União articulada a Competência legislativa privativa da União em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Competência material e competência legislativa devem ser examinadas separadamente. O serviço postal é atribuição da União e a legislação civil é privativa federal; a competência municipal sobre interesse local não suprime essas disposições.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-10-L02-UNIFAP2026-032; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-10-002; CF, arts. 21, X, 22, I, e 30, I e II. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-10-L02-UNIFAP2026-032",
+            "fonteNormativa": "CF, arts. 21, X, 22, I, e 30, I e II. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-048",
+      "disciplina": "const",
+      "modulos": [
+        "CONST-11",
+        "CONST-12"
+      ],
+      "arquivos": [
+        "disciplinas/const/js/data/expansao-2f/dif-048.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-CONST-11-01",
+          "id": "Q-CONST-11-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A Constituição Federal estabelece categorias de bens da União e dos estados. Rios que banham mais de um estado e recursos minerais são federais; a autonomia estadual e a propriedade do solo não afastam essas reservas patrimoniais.",
+              "distratores": "Incorreta. A localização territorial não define isoladamente titularidade constitucional; rios interestaduais e recursos minerais possuem regime patrimonial federal expresso. Incorreta. O art. 176 distingue propriedade das jazidas e recursos minerais da propriedade do solo; a titularidade do terreno não transfere o domínio mineral constitucional. Incorreta. A regra do art. 26, I, não abrange indistintamente todas as águas; os rios que banham mais de um estado são bens federais conforme art. 20. Incorreta. Convênios podem disciplinar cooperação administrativa, mas não redefinem os bens constitucionalmente atribuídos à União.",
+              "explicacoes": "A Constituição Federal estabelece categorias de bens da União e dos estados. Rios que banham mais de um estado e recursos minerais são federais; a autonomia estadual e a propriedade do solo não afastam essas reservas patrimoniais. Jazida em terreno privado não se torna automaticamente bem do proprietário do solo. Constituição estadual pode transferir bem federal ao estado? Não.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-CONST-04-L01-UFT2026-028; calibração Q-REAL-CONST-04-L01-UFT2026-028",
+              "dificuldade": "Contrastar União e seus bens com conceito próximo (Estados e constituições estaduais); exigir distinção por propriedade e aplicação. Confundir localização geográfica, propriedade do solo e titularidade constitucional.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-04-L01-UFT2026-028; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-11-001; classica; Contrastar União e seus bens com conceito próximo (Estados e constituições estaduais); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "A Constituição Federal estabelece categorias de bens da União e dos estados. Rios que banham mais de um estado e recursos minerais são federais; a autonomia estadual e a propriedade do solo não afastam essas reservas patrimoniais.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-04-L01-UFT2026-028; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-11-001; CF, arts. 20, III e IX, 25, 26, I, e 176. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-04-L01-UFT2026-028",
+            "fonteNormativa": "CF, arts. 20, III e IX, 25, 26, I, e 176. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-11-02",
+          "id": "Q-CONST-11-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O poder estadual de auto-organização não é soberano. A criação municipal exige lei estadual e o conjunto de condições estabelecidas na Constituição Federal; uma Constituição estadual não pode substituí-las por procedimento unilateral simplificado.",
+              "distratores": "Incorreta. A Constituição estadual é manifestação de poder constituinte decorrente, subordinado aos princípios e regras da Constituição Federal. Incorreta. Os estudos de viabilidade e a consulta prévia às populações envolvidas têm funções distintas e são exigências cumulativas previstas no art. 18, § 4º. Incorreta. A criação se dá por lei estadual, dentro do período determinado por lei complementar federal, com observância das demais condições constitucionais. Incorreta. Quórum parlamentar não substitui requisito constitucional de participação popular prévia nem as demais condições de criação municipal.",
+              "explicacoes": "O poder estadual de auto-organização não é soberano. A criação municipal exige lei estadual e o conjunto de condições estabelecidas na Constituição Federal; uma Constituição estadual não pode substituí-las por procedimento unilateral simplificado. Constituição estadual deve respeitar o processo federalmente delimitado de criação municipal. A unanimidade parlamentar dispensa o plebiscito constitucional? Não.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-CONST-23-L08-GRAN-Q2593478; calibração Q-REAL-CONST-23-L08-GRAN-Q2593478",
+              "dificuldade": "Selecionar aplicação válida de Estados e constituições estaduais em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha. Confundir auto-organização estadual com poder constituinte originário.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-23-L08-GRAN-Q2593478; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-11-002; classica; Selecionar aplicação válida de Estados e constituições estaduais em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "O poder estadual de auto-organização não é soberano. A criação municipal exige lei estadual e o conjunto de condições estabelecidas na Constituição Federal; uma Constituição estadual não pode substituí-las por procedimento unilateral simplificado.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-23-L08-GRAN-Q2593478; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-11-002; CF, arts. 18, § 4º, e 25, caput. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-23-L08-GRAN-Q2593478",
+            "fonteNormativa": "CF, arts. 18, § 4º, e 25, caput. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-11-03",
+          "id": "Q-CONST-11-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A lei orgânica municipal possui rito próprio: dois turnos com interstício de pelo menos dez dias e aprovação por dois terços dos vereadores, seguida de promulgação pela Câmara. Os requisitos são cumulativos.",
+              "distratores": "Incorreta. O quórum de três quartos supera dois terços, mas não sana a falta de interstício mínimo de dez dias, condição autônoma do procedimento.",
+              "explicacoes": "A lei orgânica municipal possui rito próprio: dois turnos com interstício de pelo menos dez dias e aprovação por dois terços dos vereadores, seguida de promulgação pela Câmara. Os requisitos são cumulativos. Dois turnos separados por doze dias atendem ao intervalo mínimo. O prefeito deve sancionar a lei orgânica promulgada pela Câmara? Não.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-CONST-04-L07-Q3545062; calibração Q-REAL-CONST-04-L01-UFT2026-028",
+              "dificuldade": "Examinar limites, requisitos ou caso-limite pertinente a Municípios e leis orgânicas; verificar qual condição altera a conclusão. Compensar irregularidade de procedimento com quórum mais elevado.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-04-L07-Q3545062; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-11-003; ce; Examinar limites, requisitos ou caso-limite pertinente a Municípios e leis orgânicas; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A lei orgânica municipal possui rito próprio: dois turnos com interstício de pelo menos dez dias e aprovação por dois terços dos vereadores, seguida de promulgação pela Câmara. Os requisitos são cumulativos.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-04-L07-Q3545062; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-11-003; CF, art. 29, caput. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-04-L07-Q3545062",
+            "fonteNormativa": "CF, art. 29, caput. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-11-04",
+          "id": "Q-CONST-11-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I: verdadeira, segundo o art. 32. II: verdadeira, pois territórios integram a União e podem ser divididos em municípios. III: falsa, porque o DF exerce competências legislativas reservadas a estados e municípios, ressalvadas competências federais próprias.",
+              "distratores": "Incorreta. I é verdadeira, mas II também: territórios integram a União e a Constituição admite sua divisão municipal. Incorreta. II é verdadeira, mas I decorre de proibição expressa do art. 32; Distrito Federal e território não possuem o mesmo regime. Incorreta. III ignora a atribuição cumulativa prevista no art. 32, § 1º. I também é verdadeira, pela vedação expressa de divisão do DF em municípios. Incorreta. A inclusão de III contraria a estrutura híbrida do Distrito Federal, que exerce competências legislativas estaduais e municipais.",
+              "explicacoes": "I: verdadeira, segundo o art. 32. II: verdadeira, pois territórios integram a União e podem ser divididos em municípios. III: falsa, porque o DF exerce competências legislativas reservadas a estados e municípios, ressalvadas competências federais próprias. O DF possui lei orgânica, e não constituição estadual. Território federal constitui ente federativo autônomo equivalente ao DF? Não.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-CONST-04-L07-Q4387289; calibração Q-REAL-CONST-04-L07-Q4387289",
+              "dificuldade": "Julgar proposições sobre Distrito Federal e Territórios, com combinação de regra, condição e consequência; cada proposição deve ser independente. Equiparar o Distrito Federal a território federal ou estado comum.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-04-L07-Q4387289; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-11-004; afirmacoes; Julgar proposições sobre Distrito Federal e Territórios, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I: verdadeira, segundo o art. 32. II: verdadeira, pois territórios integram a União e podem ser divididos em municípios. III: falsa, porque o DF exerce competências legislativas reservadas a estados e municípios, ressalvadas competências federais próprias.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-04-L07-Q4387289; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-11-004; CF, arts. 18, § 2º, 32, caput e § 1º, e 33, § 1º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-04-L07-Q4387289",
+            "fonteNormativa": "CF, arts. 18, § 2º, 32, caput e § 1º, e 33, § 1º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-11-05",
+          "id": "Q-CONST-11-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A reorganização territorial estadual envolve plebiscito da população diretamente interessada e aprovação do Congresso Nacional mediante lei complementar. A população da área remanescente é afetada pelo desmembramento, não apenas os moradores da área que se separa.",
+              "distratores": "Incorreta. A formação de novo estado não é ato unilateral do estado de origem. O art. 18, § 3º, prevê aprovação popular e lei complementar do Congresso Nacional. Incorreta. A consulta alcança a população diretamente interessada, inclusive a da área remanescente afetada; a aprovação legislativa federal exige lei complementar. Incorreta. O art. 18, § 3º, define procedimento específico de plebiscito e lei complementar. Não estabelece emenda constitucional como substituto dessas exigências. Incorreta. O procedimento exige aprovação da população diretamente interessada por plebiscito, anterior à decisão legislativa conclusiva de formação do novo estado.",
+              "explicacoes": "A reorganização territorial estadual envolve plebiscito da população diretamente interessada e aprovação do Congresso Nacional mediante lei complementar. A população da área remanescente é afetada pelo desmembramento, não apenas os moradores da área que se separa. Desmembramento estadual exige procedimento federal e participação popular. Lei ordinária estadual basta para criar novo estado? Não.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-CONST-20-L11-GRAN-Q2144800; calibração Q-REAL-CONST-20-L11-GRAN-Q2144800",
+              "dificuldade": "Interpretar detalhe relevante de Criação e reorganização de entes; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença. Confundir criação de estado com criação de município e restringir indevidamente a população consultada.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-20-L11-GRAN-Q2144800; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-11-005; classica; Interpretar detalhe relevante de Criação e reorganização de entes; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "A reorganização territorial estadual envolve plebiscito da população diretamente interessada e aprovação do Congresso Nacional mediante lei complementar. A população da área remanescente é afetada pelo desmembramento, não apenas os moradores da área que se separa.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-20-L11-GRAN-Q2144800; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-11-005; CF, art. 18, § 3º; Lei 9.709/1998, art. 7º — https://www.planalto.gov.br/ccivil_03/leis/l9709.htm. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-20-L11-GRAN-Q2144800",
+            "fonteNormativa": "CF, art. 18, § 3º; Lei 9.709/1998, art. 7º — https://www.planalto.gov.br/ccivil_03/leis/l9709.htm. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-11-06",
+          "id": "Q-CONST-11-006-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Primeiro identifique o ente afetado e sua posição federativa. Depois verifique a hipótese taxativa: ordem pública estadual no art. 34, dívida e contas municipais no art. 35. Municípios de territórios federais recebem tratamento específico.",
+              "distratores": "Incorreta. O estado não intervém em si próprio por essa regra; a União não exerce diretamente a intervenção ordinária do art. 35 sobre município situado em estado. Incorreta. A segunda hipótese envolve município estadual, e a terceira município de território federal, que integra a União. A troca ignora a localização institucional dos municípios. Incorreta. Grave comprometimento da ordem pública estadual atrai o art. 34, e não intervenção em município territorial; o terceiro caso envolve município, não estado. Incorreta. A sequência troca todas as relações: intervenção federal estadual, estadual municipal e federal em município territorial são categorias distintas.",
+              "explicacoes": "Primeiro identifique o ente afetado e sua posição federativa. Depois verifique a hipótese taxativa: ordem pública estadual no art. 34, dívida e contas municipais no art. 35. Municípios de territórios federais recebem tratamento específico. Ausência de prestação de contas municipal é hipótese constitucional de intervenção no regime do art. 35. Em município de estado, o art. 35 atribui intervenção ordinariamente ao estado? Sim.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-CONST-03-L10-GRAN-Q4665013; calibração Q-REAL-CONST-03-L10-GRAN-Q4665013",
+              "dificuldade": "Integrar Intervenção federal a Intervenção estadual nos Municípios em duas etapas verificáveis, com resultado intermediário e conclusão. Presumir que a União intervém diretamente em qualquer município.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-03-L10-GRAN-Q4665013; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-11-006; associacao; Integrar Intervenção federal a Intervenção estadual nos Municípios em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Primeiro identifique o ente afetado e sua posição federativa. Depois verifique a hipótese taxativa: ordem pública estadual no art. 34, dívida e contas municipais no art. 35. Municípios de territórios federais recebem tratamento específico.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-03-L10-GRAN-Q4665013; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim.",
+            "fonteConceitual": "Aula CONST-11-006; CF, arts. 34, III, e 35, caput, I e II. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-03-L10-GRAN-Q4665013",
+            "fonteNormativa": "CF, arts. 34, III, e 35, caput, I e II. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-11-07",
+          "id": "Q-CONST-11-007-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A intervenção é medida excepcional. Quando a representação do art. 35, IV, é provida e a suspensão do ato basta, o art. 36, § 3º, determina decreto limitado à suspensão, dispensando apreciação da Assembleia Legislativa.",
+              "distratores": "Incorreta. A medida interventiva deve limitar-se ao necessário. Na hipótese do art. 35, IV, o art. 36, § 3º, permite restringir o decreto à suspensão do ato quando suficiente. Incorreta. A autonomia é a regra, mas a Constituição contempla exceções taxativas, entre elas o provimento da representação nas condições do art. 35, IV. Incorreta. A hipótese descrita é intervenção estadual em município, não federal em estado. Além disso, o art. 36, § 3º, estabelece dispensa de apreciação legislativa. Incorreta. O prefeito não detém poder unilateral de reforma constitucional estadual. O procedimento interventivo obedece à competência e às condições da Constituição Federal.",
+              "explicacoes": "A intervenção é medida excepcional. Quando a representação do art. 35, IV, é provida e a suspensão do ato basta, o art. 36, § 3º, determina decreto limitado à suspensão, dispensando apreciação da Assembleia Legislativa. A suspensão do ato pode restabelecer a normalidade sem afastar autoridades. A apreciação legislativa é dispensada na hipótese descrita? Sim.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-CONST-05-L07-Q3464807; calibração Q-REAL-CONST-04-L01-UFT2026-028",
+              "dificuldade": "Resolver situação nova sobre Intervenção estadual nos Municípios articulada a Municípios e leis orgânicas em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis. Confundir intervenção excepcional com afastamento obrigatório e ignorar a suficiência da suspensão.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-05-L07-Q3464807; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-11-007; classica; Resolver situação nova sobre Intervenção estadual nos Municípios articulada a Municípios e leis orgânicas em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "A intervenção é medida excepcional. Quando a representação do art. 35, IV, é provida e a suspensão do ato basta, o art. 36, § 3º, determina decreto limitado à suspensão, dispensando apreciação da Assembleia Legislativa.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-05-L07-Q3464807; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim.",
+            "fonteConceitual": "Aula CONST-11-007; CF, arts. 29, 35, IV, e 36, § 3º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-05-L07-Q3464807",
+            "fonteNormativa": "CF, arts. 29, 35, IV, e 36, § 3º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-12-01",
+          "id": "Q-CONST-12-004-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A exceção ao concurso para cargos comissionados tem finalidade restrita. Funções de confiança são exercidas exclusivamente por efetivos; comissões não substituem cargos permanentes de rotina e devem cumprir os critérios fixados pelo STF. O teto atua em plano remuneratório distinto.",
+              "distratores": "Incorreta. A lei é necessária, mas não suficiente: comissões devem destinar-se a direção, chefia ou assessoramento, e funções de confiança são exclusivas de servidores efetivos. Incorreta. O teto limita remuneração, mas não convalida formas de provimento incompatíveis com o concurso ou com a destinação constitucional dos cargos. Incorreta. O Tema 1010 do STF exclui atividades burocráticas, técnicas e operacionais da justificativa para cargos em comissão; as duas medidas são inadequadas. Incorreta. O art. 37, V, reserva expressamente as funções de confiança a servidores ocupantes de cargo efetivo, independentemente do teto.",
+              "explicacoes": "A exceção ao concurso para cargos comissionados tem finalidade restrita. Funções de confiança são exercidas exclusivamente por efetivos; comissões não substituem cargos permanentes de rotina e devem cumprir os critérios fixados pelo STF. O teto atua em plano remuneratório distinto. Chefia pode ser função de confiança de servidor efetivo. Atividades exclusivamente operacionais justificam cargos em comissão? Não.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-CONST-12-L04-IFC2026-040; calibração Q-REAL-CONST-12-L01-UFT2026-022",
+              "dificuldade": "Contrastar Cargos em comissão e funções de confiança com conceito próximo (Remuneração, teto e acumulação de cargos); exigir distinção por propriedade e aplicação. Confundir regularidade remuneratória com validade do provimento.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-12-L04-IFC2026-040; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-12-004; classica; Contrastar Cargos em comissão e funções de confiança com conceito próximo (Remuneração, teto e acumulação de cargos); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "A exceção ao concurso para cargos comissionados tem finalidade restrita. Funções de confiança são exercidas exclusivamente por efetivos; comissões não substituem cargos permanentes de rotina e devem cumprir os critérios fixados pelo STF. O teto atua em plano remuneratório distinto.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-12-L04-IFC2026-040; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-12-004; CF, art. 37, II, V e XI; STF, Tema 1010 (RE 1.041.210). — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=1010; referência metodológica Q-REAL-CONST-12-L04-IFC2026-040",
+            "fonteNormativa": "CF, art. 37, II, V e XI; STF, Tema 1010 (RE 1.041.210). — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=1010",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-12-02",
+          "id": "Q-CONST-12-005-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A contratação temporária pressupõe hipóteses legais excepcionais, prazo predeterminado, necessidade transitória, interesse excepcional e indispensabilidade. A reserva de vagas constitui garantia de inclusão independente e não corrige a substituição irregular de concursos para necessidades ordinárias.",
+              "distratores": "Incorreta. A previsão legal é apenas um requisito. Necessidade temporária, excepcionalidade, prazo predeterminado e indispensabilidade também devem ser demonstrados. Incorreta. Reserva e contratação excepcional são institutos diferentes. A política de inclusão não torna, por si, ilícito um contrato temporário que cumpra os requisitos constitucionais. Incorreta. O art. 37, IX, permite contratação por prazo determinado para necessidade temporária de excepcional interesse público, nas hipóteses legais. Incorreta. Prazo determinado não transforma déficit estrutural ordinário em necessidade temporária. O STF exige excepcionalidade material, não apenas duração contratual limitada.",
+              "explicacoes": "A contratação temporária pressupõe hipóteses legais excepcionais, prazo predeterminado, necessidade transitória, interesse excepcional e indispensabilidade. A reserva de vagas constitui garantia de inclusão independente e não corrige a substituição irregular de concursos para necessidades ordinárias. Reforço emergencial por período delimitado pode justificar contratação excepcional quando preenchidos os requisitos. Déficit permanente previsível basta para contratação temporária? Não.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-CONST-12-L05-UFRJ2026-009; calibração Q-REAL-CONST-12-L05-UFRJ2026-009",
+              "dificuldade": "Selecionar aplicação válida de Contratação temporária e reserva de vagas em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha. Confundir duração contratual determinada com necessidade excepcional e transitória.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-12-L05-UFRJ2026-009; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-12-005; classica; Selecionar aplicação válida de Contratação temporária e reserva de vagas em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "A contratação temporária pressupõe hipóteses legais excepcionais, prazo predeterminado, necessidade transitória, interesse excepcional e indispensabilidade. A reserva de vagas constitui garantia de inclusão independente e não corrige a substituição irregular de concursos para necessidades ordinárias.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-12-L05-UFRJ2026-009; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-12-005; CF, art. 37, II, VIII e IX; STF, Tema 612 (RE 658.026). — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=612; referência metodológica Q-REAL-CONST-12-L05-UFRJ2026-009",
+            "fonteNormativa": "CF, art. 37, II, VIII e IX; STF, Tema 612 (RE 658.026). — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=612",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-12-03",
+          "id": "Q-CONST-12-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O Tema 784 distingue aprovação dentro das vagas e cadastro de reserva. Para aprovado fora das vagas, o surgimento de nova vaga ou novo concurso não gera direito automático; a preterição arbitrária e imotivada pode alterar a conclusão quando comprovada nos termos da tese.",
+              "distratores": "Incorreta. A tese do Tema 784 não atribui direito automático à nomeação fora das vagas pela mera vacância ou abertura de novo concurso. São necessárias circunstâncias adicionais juridicamente relevantes.",
+              "explicacoes": "O Tema 784 distingue aprovação dentro das vagas e cadastro de reserva. Para aprovado fora das vagas, o surgimento de nova vaga ou novo concurso não gera direito automático; a preterição arbitrária e imotivada pode alterar a conclusão quando comprovada nos termos da tese. Candidato em cadastro pode demonstrar necessidade inequívoca e preterição para discutir direito à nomeação. A nova vaga isolada gera direito automático fora do edital? Não.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-CONST-12-L06-UFMG2026-013; calibração Q-REAL-CONST-12-L01-UFT2026-023",
+              "dificuldade": "Examinar limites, requisitos ou caso-limite pertinente a Acesso a cargos e empregos e concurso público; verificar qual condição altera a conclusão. Equiparar mera vacância a preterição comprovada.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-12-L06-UFMG2026-013; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-12-003; ce; Examinar limites, requisitos ou caso-limite pertinente a Acesso a cargos e empregos e concurso público; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "O Tema 784 distingue aprovação dentro das vagas e cadastro de reserva. Para aprovado fora das vagas, o surgimento de nova vaga ou novo concurso não gera direito automático; a preterição arbitrária e imotivada pode alterar a conclusão quando comprovada nos termos da tese.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-12-L06-UFMG2026-013; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-12-003; CF, art. 37, II a IV; STF, Tema 784 (RE 837.311). — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=784; referência metodológica Q-REAL-CONST-12-L06-UFMG2026-013",
+            "fonteNormativa": "CF, art. 37, II a IV; STF, Tema 784 (RE 837.311). — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=784",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-12-04",
+          "id": "Q-CONST-12-006-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I: verdadeira, pois a EC 138/2025 alterou a alínea b do art. 37, XVI, para abranger outro cargo de qualquer natureza com professor. II: falsa, pela proibição de vinculação remuneratória. III: verdadeira, pois o teto segue previsto no inciso XI, observada a aplicação própria das acumulações lícitas.",
+              "distratores": "Incorreta. I reflete a alteração constitucional de 2025, mas III também é verdadeira: a ampliação da hipótese de acumulação não revogou o limite remuneratório constitucional. Incorreta. II contraria a proibição de vinculação ou equiparação remuneratória do art. 37, XIII. I e III preservam a redação atual da Constituição. Incorreta. III está correta, porém II é falsa pela vedação expressa de vinculação remuneratória. I também é verdadeira segundo a redação constitucional atual. Incorreta. A combinação inclui II, que autoriza mecanismo de reajuste automático incompatível com o inciso XIII, ainda que os cargos comparados tenham atribuições semelhantes.",
+              "explicacoes": "I: verdadeira, pois a EC 138/2025 alterou a alínea b do art. 37, XVI, para abranger outro cargo de qualquer natureza com professor. II: falsa, pela proibição de vinculação remuneratória. III: verdadeira, pois o teto segue previsto no inciso XI, observada a aplicação própria das acumulações lícitas. Professor pode acumular cargo de natureza administrativa se satisfeitos os requisitos constitucionais aplicáveis. A EC 138 suprimiu a compatibilidade de horários? Não.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-CONST-12-L11-GRAN-Q2433077; calibração Q-REAL-CONST-12-L01-UFT2026-022",
+              "dificuldade": "Julgar proposições sobre Remuneração, teto e acumulação de cargos, com combinação de regra, condição e consequência; cada proposição deve ser independente. Aplicar redação anterior que exigia cargo técnico ou científico ou presumir que acumulação afasta teto.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-12-L11-GRAN-Q2433077; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-12-006; afirmacoes; Julgar proposições sobre Remuneração, teto e acumulação de cargos, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I: verdadeira, pois a EC 138/2025 alterou a alínea b do art. 37, XVI, para abranger outro cargo de qualquer natureza com professor. II: falsa, pela proibição de vinculação remuneratória. III: verdadeira, pois o teto segue previsto no inciso XI, observada a aplicação própria das acumulações lícitas.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-12-L11-GRAN-Q2433077; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-12-006; CF, art. 37, XI, XIII e XVI, b; EC 138/2025. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc138.htm; referência metodológica Q-REAL-CONST-12-L11-GRAN-Q2433077",
+            "fonteNormativa": "CF, art. 37, XI, XIII e XVI, b; EC 138/2025. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc138.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-12-05",
+          "id": "Q-CONST-12-007-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A publicidade institucional pode informar ou educar, mas não promover pessoalmente autoridades. Licitação é regra para contratação pública, salvo exceções legais; inexigibilidade depende de inviabilidade de competição e não de mera conveniência do gestor.",
+              "distratores": "Incorreta. A publicidade educativa não pode caracterizar promoção pessoal, e sua finalidade não constitui hipótese autônoma de contratação direta. Incorreta. Regularidade na contratação não sana a violação do art. 37, § 1º, que disciplina o conteúdo da publicidade oficial. Incorreta. A inexigibilidade pressupõe inviabilidade de competição. A pluralidade de fornecedores aptos indica competição possível na situação descrita. Incorreta. O art. 37, § 1º, admite publicidade de caráter educativo, informativo ou de orientação social, desde que sem promoção pessoal de autoridades ou servidores.",
+              "explicacoes": "A publicidade institucional pode informar ou educar, mas não promover pessoalmente autoridades. Licitação é regra para contratação pública, salvo exceções legais; inexigibilidade depende de inviabilidade de competição e não de mera conveniência do gestor. Campanha de vacinação pode informar locais e horários sem enaltecer a autoridade. Finalidade educativa é hipótese autônoma de inexigibilidade? Não.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-CONST-12-L02-UNIFAE2026-028; calibração Q-REAL-CONST-12-L01-UFT2026-022",
+              "dificuldade": "Interpretar detalhe relevante de Licitação e publicidade institucional; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença. Confundir interesse público da campanha com autorização para promoção pessoal ou contratação direta.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-12-L02-UNIFAE2026-028; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-12-007; classica; Interpretar detalhe relevante de Licitação e publicidade institucional; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "A publicidade institucional pode informar ou educar, mas não promover pessoalmente autoridades. Licitação é regra para contratação pública, salvo exceções legais; inexigibilidade depende de inviabilidade de competição e não de mera conveniência do gestor.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-12-L02-UNIFAE2026-028; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-12-007; CF, art. 37, XXI e § 1º; Lei 14.133/2021, arts. 72 e 74. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm; referência metodológica Q-REAL-CONST-12-L02-UNIFAE2026-028",
+            "fonteNormativa": "CF, art. 37, XXI e § 1º; Lei 14.133/2021, arts. 72 e 74. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-12-06",
+          "id": "Q-CONST-12-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Os princípios do art. 37 se relacionam e podem ser violados simultaneamente. Para o julgamento, identifique a característica predominante: personalização, ocultação de informação obrigatória ou descumprimento de procedimento legal. A licitação deve respeitar todos os princípios pertinentes.",
+              "distratores": "Incorreta. Embora ilegalidade possa coexistir nos três casos, os sinais específicos são personalização, falta de transparência e contrariedade direta à lei, respectivamente. Incorreta. A primeira associação é pertinente, mas a omissão de divulgação compromete especificamente publicidade, e a escolha proibida de modalidade é afronta direta à legalidade. Incorreta. A campanha foi divulgada, mas seu conteúdo viola impessoalidade. A segunda conduta consiste em ocultação, atingindo publicidade, e não primariamente personalização. Incorreta. O primeiro caso envolve promoção pessoal, o segundo divulgação obrigatória, e o terceiro vinculação à lei. A sequência não identifica os princípios mais diretamente atingidos.",
+              "explicacoes": "Os princípios do art. 37 se relacionam e podem ser violados simultaneamente. Para o julgamento, identifique a característica predominante: personalização, ocultação de informação obrigatória ou descumprimento de procedimento legal. A licitação deve respeitar todos os princípios pertinentes. Omissão injustificada de edital prejudica a publicidade e a competição. A observância da publicidade sana procedimento ilegal? Não.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-CONST-12-L02-FAFIPA2026-045; calibração Q-REAL-CONST-12-L01-UFT2026-023",
+              "dificuldade": "Integrar Princípios expressos: legalidade, impessoalidade, moralidade, publicidade e eficiência a Licitação e publicidade institucional em duas etapas verificáveis, com resultado intermediário e conclusão. Tratar princípios como categorias estanques ou ignorar o aspecto predominante do caso.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-12-L02-FAFIPA2026-045; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-12-001; associacao; Integrar Princípios expressos: legalidade, impessoalidade, moralidade, publicidade e eficiência a Licitação e publicidade institucional em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Os princípios do art. 37 se relacionam e podem ser violados simultaneamente. Para o julgamento, identifique a característica predominante: personalização, ocultação de informação obrigatória ou descumprimento de procedimento legal. A licitação deve respeitar todos os princípios pertinentes.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-12-L02-FAFIPA2026-045; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-12-001; CF, art. 37, caput, XXI e § 1º; Lei 14.133/2021, arts. 5º e 54. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm; referência metodológica Q-REAL-CONST-12-L02-FAFIPA2026-045",
+            "fonteNormativa": "CF, art. 37, caput, XXI e § 1º; Lei 14.133/2021, arts. 5º e 54. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-12-07",
+          "id": "Q-CONST-12-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A autarquia é pessoa jurídica da administração indireta criada por lei específica. Em dano comissivo funcional, responde objetivamente nos termos do art. 37, § 6º, demonstrados dano e nexo, ressalvadas excludentes aplicáveis. Conforme Tema 940, a ação dirige-se à entidade responsável, com regresso por dolo ou culpa; improbidade é regime distinto.",
+              "distratores": "Incorreta. A autarquia possui personalidade jurídica de direito público e integra a administração indireta. Não se confunde com órgão municipal despersonalizado. Incorreta. A responsabilidade da pessoa jurídica de direito público por dano funcional comissivo segue o regime objetivo constitucional; dolo ou culpa são relevantes para eventual regresso contra o agente. Incorreta. O Tema 940 determina que a ação por dano causado no exercício da função seja proposta contra a pessoa jurídica responsável, não contra o agente diretamente. Incorreta. Responsabilidade civil por dano a terceiro e responsabilização por improbidade têm pressupostos e finalidades distintos; condenação por improbidade não é requisito da indenização constitucional.",
+              "explicacoes": "A autarquia é pessoa jurídica da administração indireta criada por lei específica. Em dano comissivo funcional, responde objetivamente nos termos do art. 37, § 6º, demonstrados dano e nexo, ressalvadas excludentes aplicáveis. Conforme Tema 940, a ação dirige-se à entidade responsável, com regresso por dolo ou culpa; improbidade é regime distinto. Autarquia pode ser demandada por dano funcional causado por seu agente. O regresso dispensa prova de dolo ou culpa? Não.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-CONST-12-L05-UFRJ2026-009; calibração Q-REAL-CONST-12-L05-UFRJ2026-009",
+              "dificuldade": "Resolver situação nova sobre Abrangência da administração direta e indireta articulada a Responsabilidade civil do Estado e improbidade na CF em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis. Confundir órgão e entidade, responsabilidade objetiva da pessoa jurídica e regresso subjetivo.",
+              "originalidade": "Redação própria e caso distinto de Q-REAL-CONST-12-L05-UFRJ2026-009; referência metodológica não necessariamente temática; triagem global no CI.",
+              "curriculo": "CONST-12-002; classica; Resolver situação nova sobre Abrangência da administração direta e indireta articulada a Responsabilidade civil do Estado e improbidade na CF em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "A autarquia é pessoa jurídica da administração indireta criada por lei específica. Em dano comissivo funcional, responde objetivamente nos termos do art. 37, § 6º, demonstrados dano e nexo, ressalvadas excludentes aplicáveis. Conforme Tema 940, a ação dirige-se à entidade responsável, com regresso por dolo ou culpa; improbidade é regime distinto.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação própria e caso distinto de Q-REAL-CONST-12-L05-UFRJ2026-009; referência metodológica não necessariamente temática; triagem global no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-12-002; CF, art. 37, caput, XIX, §§ 4º e 6º; STF, Tema 940 (RE 1.027.633). — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=940; referência metodológica Q-REAL-CONST-12-L05-UFRJ2026-009",
+            "fonteNormativa": "CF, art. 37, caput, XIX, §§ 4º e 6º; STF, Tema 940 (RE 1.027.633). — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=940",
+            "dataNormativa": "2026-12-11"
+          }
+        }
+      ]
     }
   ]
 }
