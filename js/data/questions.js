@@ -1,3 +1,5 @@
+import { DIF_014_QUESTIONS } from './expansao-2f/dif-014.js';
+import { DIF_013_QUESTIONS } from './expansao-2f/dif-013.js';
 import { DIF_012_QUESTIONS } from './expansao-2f/dif-012.js';
 import { DIF_011_QUESTIONS } from './expansao-2f/dif-011.js';
 import { DIF_010_QUESTIONS } from './expansao-2f/dif-010.js';
@@ -86,5 +88,5 @@ export const ORIGINAL_QUESTIONS = [
   ...REAL_LOTE_08,
   ...REAL_LOTE_09,
 ];
-export const QUESTIONS = [...applyEditorialADM(ORIGINAL_QUESTIONS), ...DIF_001_QUESTIONS, ...DIF_002_QUESTIONS, ...DIF_003_QUESTIONS, ...DIF_004_QUESTIONS, ...DIF_005_QUESTIONS, ...DIF_006_QUESTIONS, ...DIF_007_QUESTIONS, ...DIF_008_QUESTIONS, ...DIF_009_QUESTIONS, ...DIF_010_QUESTIONS, ...DIF_011_QUESTIONS, ...DIF_012_QUESTIONS];
+export const QUESTIONS = [...applyEditorialADM(ORIGINAL_QUESTIONS), ...DIF_001_QUESTIONS, ...DIF_002_QUESTIONS, ...DIF_003_QUESTIONS, ...DIF_004_QUESTIONS, ...DIF_005_QUESTIONS, ...DIF_006_QUESTIONS, ...DIF_007_QUESTIONS, ...DIF_008_QUESTIONS, ...DIF_009_QUESTIONS, ...DIF_010_QUESTIONS, ...DIF_011_QUESTIONS, ...DIF_012_QUESTIONS, ...DIF_013_QUESTIONS, ...DIF_014_QUESTIONS];
 export const questionsForModule = id => QUESTIONS.filter(q=>q.moduleId===id);

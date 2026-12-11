@@ -7208,6 +7208,1350 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-013",
+      "disciplina": "adm",
+      "modulos": [
+        "DA-23",
+        "DA-24"
+      ],
+      "arquivos": [
+        "js/data/expansao-2f/dif-013.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-DA-23-01",
+          "id": "Q-DA-23-002-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 8.5,
+              "curriculo": 10
+            },
+            "pontuacao": 91.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A posição institucional da auditoria define o controle interno; o desfazimento por ilegalidade pela própria Administração é manifestação distinta de autotutela.",
+              "distratores": "Confundir independência funcional do auditor com exterioridade do controle.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo e desafio resolvido.",
+              "metodologia": "UNIFAP-021 diferencia modalidades de controle; caso novo separa recomendação de auditoria e decisão de invalidação. Referências lidas: Q-REAL-DA-23-UNIFAP-2026-021. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Diferenciar conceitos próximos: A posição institucional da auditoria define o controle interno; o desfazimento por ilegalidade pela própria Administração é manifestação distinta de autotutela.",
+              "originalidade": "UNIFAP-021 diferencia modalidades de controle; caso novo separa recomendação de auditoria e decisão de invalidação. Referências lidas: Q-REAL-DA-23-UNIFAP-2026-021. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-23-002; classica; Contrastar Controle administrativo e autotutela com conceito próximo (Controle interno e externo); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "A posição institucional da auditoria define o controle interno; o desfazimento por ilegalidade pela própria Administração é manifestação distinta de autotutela.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "UNIFAP-021 diferencia modalidades de controle; caso novo separa recomendação de auditoria e decisão de invalidação. Referências lidas: Q-REAL-DA-23-UNIFAP-2026-021. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; trata-se de fiscalização no âmbito do controle externo.",
+            "fonteConceitual": "js/data/administracao/da-23-lessons.js; Q-REAL-DA-23-UNIFAP-2026-021",
+            "fonteNormativa": "CF, arts. 70 e 74; Lei 9.784/1999, arts. 50 e 53 — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://planalto.gov.br/ccivil_03/leis/l9784.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-23-02",
+          "id": "Q-DA-23-004-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A margem discricionária não impede controle da veracidade dos pressupostos e da juridicidade; a invalidação por vício difere da substituição livre do mérito.",
+              "distratores": "Confundir controle do motivo com substituição do mérito.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo e desafio resolvido.",
+              "metodologia": "UFAM-034 trata governança e controle; o caso transpõe a exigência de evidências ao controle judicial de ato discricionário. Referências lidas: Q-REAL-DA-23-UFAM-2026-034. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Aplicar em contexto inédito: A margem discricionária não impede controle da veracidade dos pressupostos e da juridicidade; a invalidação por vício difere da substituição livre do mérito.",
+              "originalidade": "UFAM-034 trata governança e controle; o caso transpõe a exigência de evidências ao controle judicial de ato discricionário. Referências lidas: Q-REAL-DA-23-UFAM-2026-034. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-23-004; classica; Selecionar aplicação válida de Controle judicial em processo administrativo em órgão público; indicar esfera e norma; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "A margem discricionária não impede controle da veracidade dos pressupostos e da juridicidade; a invalidação por vício difere da substituição livre do mérito.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "UFAM-034 trata governança e controle; o caso transpõe a exigência de evidências ao controle judicial de ato discricionário. Referências lidas: Q-REAL-DA-23-UFAM-2026-034. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a escolha legítima deve ser respeitada.",
+            "fonteConceitual": "js/data/administracao/da-23-lessons.js; Q-REAL-DA-23-UFAM-2026-034",
+            "fonteNormativa": "CF, art. 5º, XXXV; Lei 9.784/1999, arts. 2º e 50 — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://planalto.gov.br/ccivil_03/leis/l9784.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-23-03",
+          "id": "Q-DA-23-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A Constituição distingue a apreciação das contas presidenciais, com parecer prévio, do julgamento de contas de administradores e responsáveis por recursos públicos.",
+              "distratores": "Confundir parecer prévio sobre contas presidenciais com julgamento de contas de administradores.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo e desafio resolvido.",
+              "metodologia": "UFAM-035 trabalha papel do TCU em governança; o novo caso exige distinguir competências constitucionais em dois processos. Referências lidas: Q-REAL-DA-23-UFAM-2026-035. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: A Constituição distingue a apreciação das contas presidenciais, com parecer prévio, do julgamento de contas de administradores e responsáveis por recursos públicos.",
+              "originalidade": "UFAM-035 trabalha papel do TCU em governança; o novo caso exige distinguir competências constitucionais em dois processos. Referências lidas: Q-REAL-DA-23-UFAM-2026-035. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-23-003; classica; Examinar limites, requisitos ou caso-limite pertinente a Controle legislativo e Tribunais de Contas; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A Constituição distingue a apreciação das contas presidenciais, com parecer prévio, do julgamento de contas de administradores e responsáveis por recursos públicos.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "UFAM-035 trabalha papel do TCU em governança; o novo caso exige distinguir competências constitucionais em dois processos. Referências lidas: Q-REAL-DA-23-UFAM-2026-035. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; cabe ao Congresso julgá-las.",
+            "fonteConceitual": "js/data/administracao/da-23-lessons.js; Q-REAL-DA-23-UFAM-2026-035",
+            "fonteNormativa": "CF, arts. 49, IX, e 71, I e II — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-23-04",
+          "id": "Q-DA-23-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I, II e III correspondem aos requisitos do pedido e à tramitação recursal específica da LAI; IV confunde transparência ativa com acesso mediante requerimento.",
+              "distratores": "Trocar o prazo de recorrer pelo prazo de resposta da autoridade ou confundir transparência ativa e passiva.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo e desafio resolvido.",
+              "metodologia": "UFAC-029 cobra diretrizes da LAI; novo item inclui sequência recursal e prazos distintos. Referências lidas: Q-REAL-DA-23-UFAC-2026-029. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I, II e III correspondem aos requisitos do pedido e à tramitação recursal específica da LAI; IV confunde transparência ativa com acesso mediante requerimento.",
+              "originalidade": "UFAC-029 cobra diretrizes da LAI; novo item inclui sequência recursal e prazos distintos. Referências lidas: Q-REAL-DA-23-UFAC-2026-029. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-23-005; afirmacoes; Julgar proposições sobre Recursos e instrumentos de controle, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I, II e III correspondem aos requisitos do pedido e à tramitação recursal específica da LAI; IV confunde transparência ativa com acesso mediante requerimento.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "UFAC-029 cobra diretrizes da LAI; novo item inclui sequência recursal e prazos distintos. Referências lidas: Q-REAL-DA-23-UFAC-2026-029. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; o direito de acesso mediante requerimento permanece.",
+            "fonteConceitual": "js/data/administracao/da-23-lessons.js; Q-REAL-DA-23-UFAC-2026-029",
+            "fonteNormativa": "Lei 12.527/2011, arts. 8º, 10, § 3º, e 15 — https://planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-23-05",
+          "id": "Q-DA-23-001-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A Constituição impõe ciência ao TCU sob pena de responsabilidade solidária; a comunicação constitui articulação entre controles sem alterar a posição institucional do sistema interno.",
+              "distratores": "Confundir apoio ao controle externo com mudança de natureza do órgão interno.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo e desafio resolvido.",
+              "metodologia": "UFAM-034 examina governança e controles; novo item cobra consequência constitucional de omissão de comunicação. Referências lidas: Q-REAL-DA-23-UFAM-2026-034. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: A Constituição impõe ciência ao TCU sob pena de responsabilidade solidária; a comunicação constitui articulação entre controles sem alterar a posição institucional do sistema interno.",
+              "originalidade": "UFAM-034 examina governança e controles; novo item cobra consequência constitucional de omissão de comunicação. Referências lidas: Q-REAL-DA-23-UFAM-2026-034. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-23-001; ce; Interpretar detalhe relevante de Controle interno e externo; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "A Constituição impõe ciência ao TCU sob pena de responsabilidade solidária; a comunicação constitui articulação entre controles sem alterar a posição institucional do sistema interno.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "UFAM-034 examina governança e controles; novo item cobra consequência constitucional de omissão de comunicação. Referências lidas: Q-REAL-DA-23-UFAM-2026-034. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a posição institucional permanece a mesma.",
+            "fonteConceitual": "js/data/administracao/da-23-lessons.js; Q-REAL-DA-23-UFAM-2026-034",
+            "fonteNormativa": "CF, art. 74, IV e § 1º — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-23-06",
+          "id": "Q-DA-23-002-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 8.5,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Primeiro se identifica a inserção institucional da fiscalização; depois se aplica autotutela à ilegalidade, sem confundir competências complementares de controle.",
+              "distratores": "Confundir a origem da fiscalização com a natureza da decisão corretiva.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo e desafio resolvido.",
+              "metodologia": "UFT-030 e UFAC-029 abordam instrumentos de controle e transparência; o novo caso integra auditoria interna, autotutela e fiscalização externa. Referências lidas: Q-REAL-DA-23-UFT-2026-030; Q-REAL-DA-23-UFAC-2026-029. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Integrar conceitos em etapas: Primeiro se identifica a inserção institucional da fiscalização; depois se aplica autotutela à ilegalidade, sem confundir competências complementares de controle.",
+              "originalidade": "UFT-030 e UFAC-029 abordam instrumentos de controle e transparência; o novo caso integra auditoria interna, autotutela e fiscalização externa. Referências lidas: Q-REAL-DA-23-UFT-2026-030; Q-REAL-DA-23-UFAC-2026-029. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-23-002; classica; Integrar Controle administrativo e autotutela a Controle interno e externo em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Primeiro se identifica a inserção institucional da fiscalização; depois se aplica autotutela à ilegalidade, sem confundir competências complementares de controle.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "UFT-030 e UFAC-029 abordam instrumentos de controle e transparência; o novo caso integra auditoria interna, autotutela e fiscalização externa. Referências lidas: Q-REAL-DA-23-UFT-2026-030; Q-REAL-DA-23-UFAC-2026-029. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; convalidação exige defeito juridicamente sanável.",
+            "fonteConceitual": "js/data/administracao/da-23-lessons.js; Q-REAL-DA-23-UFT-2026-030; Q-REAL-DA-23-UFAC-2026-029",
+            "fonteNormativa": "CF, arts. 71 e 74; Lei 9.784/1999, arts. 53 a 55 — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://planalto.gov.br/ccivil_03/leis/l9784.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-23-07",
+          "id": "Q-DA-23-004-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A inafastabilidade da jurisdição assegura exame de lesão ou ameaça a direito; inexistindo exceção aplicável, não se exige exaurimento administrativo como regra geral.",
+              "distratores": "Tomar controle interno favorável ou recurso disponível como imunidade jurisdicional.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo e desafio resolvido.",
+              "metodologia": "UFRJ-042 aborda linhas de defesa e UFAM-034 controles; novo caso distingue controle interno e tutela jurisdicional de direito individual. Referências lidas: Q-REAL-DA-23-UFRJ-2026-042; Q-REAL-DA-23-UFAM-2026-034. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: A inafastabilidade da jurisdição assegura exame de lesão ou ameaça a direito; inexistindo exceção aplicável, não se exige exaurimento administrativo como regra geral.",
+              "originalidade": "UFRJ-042 aborda linhas de defesa e UFAM-034 controles; novo caso distingue controle interno e tutela jurisdicional de direito individual. Referências lidas: Q-REAL-DA-23-UFRJ-2026-042; Q-REAL-DA-23-UFAM-2026-034. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-23-004; classica; Resolver situação nova sobre Controle judicial articulada a Controle interno e externo em processo administrativo em órgão público; indicar esfera e norma; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "A inafastabilidade da jurisdição assegura exame de lesão ou ameaça a direito; inexistindo exceção aplicável, não se exige exaurimento administrativo como regra geral.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "UFRJ-042 aborda linhas de defesa e UFAM-034 controles; novo caso distingue controle interno e tutela jurisdicional de direito individual. Referências lidas: Q-REAL-DA-23-UFRJ-2026-042; Q-REAL-DA-23-UFAM-2026-034. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; acesso à jurisdição e mérito da pretensão são questões distintas.",
+            "fonteConceitual": "js/data/administracao/da-23-lessons.js; Q-REAL-DA-23-UFRJ-2026-042; Q-REAL-DA-23-UFAM-2026-034",
+            "fonteNormativa": "CF, art. 5º, XXXV; Lei 9.784/1999, arts. 3º e 50 — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://planalto.gov.br/ccivil_03/leis/l9784.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-24-01",
+          "id": "Q-DA-24-005-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 8.5,
+              "curriculo": 10
+            },
+            "pontuacao": 91.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Improbidade exige tipificação e dolo nos termos legais; agentes temporários integram o âmbito subjetivo da lei, e vantagem patrimonial indevida pode configurar enriquecimento ilícito.",
+              "distratores": "Confundir abrangência subjetiva da lei com demonstração dos requisitos do tipo.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo e desafio resolvido.",
+              "metodologia": "CRMV-RN-046 testa vínculo efetivo; novo caso cruza vínculo temporário, erro e vantagem patrimonial. Referências lidas: Q-REAL-DA-24-CRMV-RN-2026-046. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Diferenciar conceitos próximos: Improbidade exige tipificação e dolo nos termos legais; agentes temporários integram o âmbito subjetivo da lei, e vantagem patrimonial indevida pode configurar enriquecimento ilícito.",
+              "originalidade": "CRMV-RN-046 testa vínculo efetivo; novo caso cruza vínculo temporário, erro e vantagem patrimonial. Referências lidas: Q-REAL-DA-24-CRMV-RN-2026-046. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-24-005; classica; Contrastar Distinções entre improbidade e outras irregularidades com conceito próximo (Atos de improbidade e requisitos); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Improbidade exige tipificação e dolo nos termos legais; agentes temporários integram o âmbito subjetivo da lei, e vantagem patrimonial indevida pode configurar enriquecimento ilícito.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "CRMV-RN-046 testa vínculo efetivo; novo caso cruza vínculo temporário, erro e vantagem patrimonial. Referências lidas: Q-REAL-DA-24-CRMV-RN-2026-046. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; cada esfera de responsabilização possui requisitos próprios.",
+            "fonteConceitual": "js/data/administracao/da-24-lessons.js; Q-REAL-DA-24-CRMV-RN-2026-046",
+            "fonteNormativa": "Lei 8.429/1992, arts. 1º, 2º e 9º — https://www.planalto.gov.br/ccivil_03/leis/l8429compilada.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-24-02",
+          "id": "Q-DA-24-001-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A LIA estende sua proteção a determinadas entidades privadas beneficiárias de recursos públicos; a imputação depende dos requisitos legais e da conduta individual demonstrada.",
+              "distratores": "Inferir imunidade pela personalidade privada ou responsabilidade coletiva pelo recebimento da subvenção.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo e desafio resolvido.",
+              "metodologia": "IFC-031 julga incidência em entidades privadas; novo caso aplica desvio de subvenção e individualização. Referências lidas: Q-REAL-DA-24-IFC-2026-031. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Aplicar em contexto inédito: A LIA estende sua proteção a determinadas entidades privadas beneficiárias de recursos públicos; a imputação depende dos requisitos legais e da conduta individual demonstrada.",
+              "originalidade": "IFC-031 julga incidência em entidades privadas; novo caso aplica desvio de subvenção e individualização. Referências lidas: Q-REAL-DA-24-IFC-2026-031. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-24-001; classica; Selecionar aplicação válida de Lei 8.429/1992 e alterações em processo administrativo em órgão público; indicar esfera e norma; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "A LIA estende sua proteção a determinadas entidades privadas beneficiárias de recursos públicos; a imputação depende dos requisitos legais e da conduta individual demonstrada.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "IFC-031 julga incidência em entidades privadas; novo caso aplica desvio de subvenção e individualização. Referências lidas: Q-REAL-DA-24-IFC-2026-031. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; é indispensável apurar conduta e elemento subjetivo individualizados.",
+            "fonteConceitual": "js/data/administracao/da-24-lessons.js; Q-REAL-DA-24-IFC-2026-031",
+            "fonteNormativa": "Lei 8.429/1992, arts. 1º, §§ 6º e 7º, 2º, 3º e 10 — https://www.planalto.gov.br/ccivil_03/leis/l8429compilada.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-24-03",
+          "id": "Q-DA-24-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O STF distingue processos sem trânsito em julgado da coisa julgada; nos primeiros, deve-se considerar a revogação da modalidade culposa e examinar eventual dolo.",
+              "distratores": "Tratar retroatividade benéfica como regra uniforme para coisa julgada e prescrição.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo e desafio resolvido.",
+              "metodologia": "CRA-PR-025 e CRMV-RN-048 abordam dolo e culpa; novo caso testa regra temporal com trânsito em julgado. Referências lidas: Q-REAL-DA-24-CRA-PR-2026-025; Q-REAL-DA-24-CRMV-RN-2026-048. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: O STF distingue processos sem trânsito em julgado da coisa julgada; nos primeiros, deve-se considerar a revogação da modalidade culposa e examinar eventual dolo.",
+              "originalidade": "CRA-PR-025 e CRMV-RN-048 abordam dolo e culpa; novo caso testa regra temporal com trânsito em julgado. Referências lidas: Q-REAL-DA-24-CRA-PR-2026-025; Q-REAL-DA-24-CRMV-RN-2026-048. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-24-003; classica; Examinar limites, requisitos ou caso-limite pertinente a Dolo e responsabilização; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "O STF distingue processos sem trânsito em julgado da coisa julgada; nos primeiros, deve-se considerar a revogação da modalidade culposa e examinar eventual dolo.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "CRA-PR-025 e CRMV-RN-048 abordam dolo e culpa; novo caso testa regra temporal com trânsito em julgado. Referências lidas: Q-REAL-DA-24-CRA-PR-2026-025; Q-REAL-DA-24-CRMV-RN-2026-048. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a tese preserva a coisa julgada nos termos indicados.",
+            "fonteConceitual": "js/data/administracao/da-24-lessons.js; Q-REAL-DA-24-CRA-PR-2026-025; Q-REAL-DA-24-CRMV-RN-2026-048",
+            "fonteNormativa": "Lei 8.429/1992, art. 1º; STF, Tema 1199 — https://www.planalto.gov.br/ccivil_03/leis/l8429compilada.htm ; https://portal.stf.jus.br/jurisprudenciarepercussao/tema.asp?num=1199",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-24-04",
+          "id": "Q-DA-24-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I e II refletem o art. 12, IV distingue reparação de dosimetria; III atribui ao inciso III sanções que não constam desse rol.",
+              "distratores": "Transferir automaticamente sanções de uma categoria legal a outra.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo e desafio resolvido.",
+              "metodologia": "CRMV-RN-047 distingue patrimônio lícito e ilícito; item novo compara rol e dosimetria por categoria. Referências lidas: Q-REAL-DA-24-CRMV-RN-2026-047. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I e II refletem o art. 12, IV distingue reparação de dosimetria; III atribui ao inciso III sanções que não constam desse rol.",
+              "originalidade": "CRMV-RN-047 distingue patrimônio lícito e ilícito; item novo compara rol e dosimetria por categoria. Referências lidas: Q-REAL-DA-24-CRMV-RN-2026-047. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-24-004; afirmacoes; Julgar proposições sobre Sanções e procedimentos, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I e II refletem o art. 12, IV distingue reparação de dosimetria; III atribui ao inciso III sanções que não constam desse rol.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "CRMV-RN-047 distingue patrimônio lícito e ilícito; item novo compara rol e dosimetria por categoria. Referências lidas: Q-REAL-DA-24-CRMV-RN-2026-047. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; essa sanção não integra o rol desse inciso.",
+            "fonteConceitual": "js/data/administracao/da-24-lessons.js; Q-REAL-DA-24-CRMV-RN-2026-047",
+            "fonteNormativa": "Lei 8.429/1992, art. 12, caput e incisos I a III — https://www.planalto.gov.br/ccivil_03/leis/l8429compilada.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-24-05",
+          "id": "Q-DA-24-002-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O art. 10 exige perda patrimonial efetiva e comprovada decorrente de conduta dolosa; irregularidade formal sem dano não basta para esse tipo.",
+              "distratores": "Presumir perda patrimonial a partir da irregularidade formal.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo e desafio resolvido.",
+              "metodologia": "UFT-022 diferencia categorias e dano efetivo; o novo item testa ausência de resultado patrimonial apesar de conduta dolosa. Referências lidas: Q-REAL-DA-24-UFT-2026-022. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: O art. 10 exige perda patrimonial efetiva e comprovada decorrente de conduta dolosa; irregularidade formal sem dano não basta para esse tipo.",
+              "originalidade": "UFT-022 diferencia categorias e dano efetivo; o novo item testa ausência de resultado patrimonial apesar de conduta dolosa. Referências lidas: Q-REAL-DA-24-UFT-2026-022. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-24-002; ce; Interpretar detalhe relevante de Atos de improbidade e requisitos; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "O art. 10 exige perda patrimonial efetiva e comprovada decorrente de conduta dolosa; irregularidade formal sem dano não basta para esse tipo.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "UFT-022 diferencia categorias e dano efetivo; o novo item testa ausência de resultado patrimonial apesar de conduta dolosa. Referências lidas: Q-REAL-DA-24-UFT-2026-022. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; surgem elementos relevantes ao enquadramento, que ainda depende da prova e do processo.",
+            "fonteConceitual": "js/data/administracao/da-24-lessons.js; Q-REAL-DA-24-UFT-2026-022",
+            "fonteNormativa": "Lei 8.429/1992, arts. 1º e 10, caput e § 1º — https://www.planalto.gov.br/ccivil_03/leis/l8429compilada.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-24-06",
+          "id": "Q-DA-24-005-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 8.5,
+              "curriculo": 10
+            },
+            "pontuacao": 91.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A análise do elemento subjetivo exclui imputação automática de A; os resultados de B e C apontam respectivamente vantagem indevida e perda patrimonial efetiva.",
+              "distratores": "Uniformizar tipos legais a partir de uma noção genérica de irregularidade.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo e desafio resolvido.",
+              "metodologia": "IFC-031 distingue culpa e sistema sancionador; novo caso organiza três fatos e duas etapas de classificação. Referências lidas: Q-REAL-DA-24-IFC-2026-031. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Integrar conceitos em etapas: A análise do elemento subjetivo exclui imputação automática de A; os resultados de B e C apontam respectivamente vantagem indevida e perda patrimonial efetiva.",
+              "originalidade": "IFC-031 distingue culpa e sistema sancionador; novo caso organiza três fatos e duas etapas de classificação. Referências lidas: Q-REAL-DA-24-IFC-2026-031. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-24-005; classica; Integrar Distinções entre improbidade e outras irregularidades a Atos de improbidade e requisitos em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A análise do elemento subjetivo exclui imputação automática de A; os resultados de B e C apontam respectivamente vantagem indevida e perda patrimonial efetiva.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "IFC-031 distingue culpa e sistema sancionador; novo caso organiza três fatos e duas etapas de classificação. Referências lidas: Q-REAL-DA-24-IFC-2026-031. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; o núcleo é a lesão patrimonial efetiva e comprovada nas condições legais.",
+            "fonteConceitual": "js/data/administracao/da-24-lessons.js; Q-REAL-DA-24-IFC-2026-031",
+            "fonteNormativa": "Lei 8.429/1992, arts. 1º, 9º, 10 e 11 — https://www.planalto.gov.br/ccivil_03/leis/l8429compilada.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-24-07",
+          "id": "Q-DA-24-001-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A lei alcança, no que couber, quem induz ou concorre dolosamente para a prática de improbidade; a mera relação contratual não demonstra participação do segundo.",
+              "distratores": "Confundir particular contratante com particular que induz dolosamente ato ímprobo.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo e desafio resolvido.",
+              "metodologia": "IFC-031 aborda âmbito subjetivo e sanções; novo caso contrasta participação dolosa e contratação regular. Referências lidas: Q-REAL-DA-24-IFC-2026-031. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: A lei alcança, no que couber, quem induz ou concorre dolosamente para a prática de improbidade; a mera relação contratual não demonstra participação do segundo.",
+              "originalidade": "IFC-031 aborda âmbito subjetivo e sanções; novo caso contrasta participação dolosa e contratação regular. Referências lidas: Q-REAL-DA-24-IFC-2026-031. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-24-001; classica; Resolver situação nova sobre Lei 8.429/1992 e alterações articulada a Atos de improbidade e requisitos em processo administrativo em órgão público; indicar esfera e norma; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "A lei alcança, no que couber, quem induz ou concorre dolosamente para a prática de improbidade; a mera relação contratual não demonstra participação do segundo.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "IFC-031 aborda âmbito subjetivo e sanções; novo caso contrasta participação dolosa e contratação regular. Referências lidas: Q-REAL-DA-24-IFC-2026-031. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; exige-se indução ou concurso doloso nos termos legais.",
+            "fonteConceitual": "js/data/administracao/da-24-lessons.js; Q-REAL-DA-24-IFC-2026-031",
+            "fonteNormativa": "Lei 8.429/1992, arts. 1º, 3º, 10 e 17 — https://www.planalto.gov.br/ccivil_03/leis/l8429compilada.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-014",
+      "disciplina": "adm",
+      "modulos": [
+        "DA-25",
+        "DA-26"
+      ],
+      "arquivos": [
+        "js/data/expansao-2f/dif-014.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-DA-25-01",
+          "id": "Q-DA-25-006-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O art. 64 prevê ciência antes de possível gravame no recurso; o art. 65 veda agravamento na revisão de processo sancionador, mesmo diante de fatos novos.",
+              "distratores": "Aplicar a vedação de agravamento da revisão a todo recurso ou vice-versa.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo e desafio resolvido.",
+              "metodologia": "UFPR-030 trata instâncias e CRMV-RN-054 garantias; novo caso contrasta gravame recursal e revisão. Referências lidas: Q-REAL-DA-25-UFPR-2026-030; Q-REAL-DA-25-CRMV-RN-2026-054. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Diferenciar conceitos próximos: O art. 64 prevê ciência antes de possível gravame no recurso; o art. 65 veda agravamento na revisão de processo sancionador, mesmo diante de fatos novos.",
+              "originalidade": "UFPR-030 trata instâncias e CRMV-RN-054 garantias; novo caso contrasta gravame recursal e revisão. Referências lidas: Q-REAL-DA-25-UFPR-2026-030; Q-REAL-DA-25-CRMV-RN-2026-054. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-25-006; classica; Contrastar Recursos, revisão e prazos com conceito próximo (Fundamentos e princípios da Lei 9.784/1999); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "O art. 64 prevê ciência antes de possível gravame no recurso; o art. 65 veda agravamento na revisão de processo sancionador, mesmo diante de fatos novos.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "UFPR-030 trata instâncias e CRMV-RN-054 garantias; novo caso contrasta gravame recursal e revisão. Referências lidas: Q-REAL-DA-25-UFPR-2026-030; Q-REAL-DA-25-CRMV-RN-2026-054. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; pode ocorrer a qualquer tempo nas condições legais.",
+            "fonteConceitual": "js/data/administracao/da-25-lessons.js; Q-REAL-DA-25-UFPR-2026-030; Q-REAL-DA-25-CRMV-RN-2026-054",
+            "fonteNormativa": "Lei 9.784/1999, arts. 56, 59, 61, 64 e 65 — https://planalto.gov.br/ccivil_03/leis/l9784.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-25-02",
+          "id": "Q-DA-25-001-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O art. 2º, parágrafo único, XIII, associa interpretação ao fim público e veda aplicação retroativa de nova interpretação; o caso exclui fundamento jurídico excepcional.",
+              "distratores": "Confundir mudança interpretativa prospectiva com aplicação retroativa automática.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo e desafio resolvido.",
+              "metodologia": "BOMBINHAS-026 cobra princípios e CRMV-RN-054 garantias; novo caso aplica segurança jurídica à mudança interpretativa. Referências lidas: Q-REAL-DA-25-BOMBINHAS-2026-026; Q-REAL-DA-25-CRMV-RN-2026-054. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Aplicar em contexto inédito: O art. 2º, parágrafo único, XIII, associa interpretação ao fim público e veda aplicação retroativa de nova interpretação; o caso exclui fundamento jurídico excepcional.",
+              "originalidade": "BOMBINHAS-026 cobra princípios e CRMV-RN-054 garantias; novo caso aplica segurança jurídica à mudança interpretativa. Referências lidas: Q-REAL-DA-25-BOMBINHAS-2026-026; Q-REAL-DA-25-CRMV-RN-2026-054. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-25-001; classica; Selecionar aplicação válida de Fundamentos e princípios da Lei 9.784/1999 em processo administrativo em órgão público; indicar esfera e norma; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "O art. 2º, parágrafo único, XIII, associa interpretação ao fim público e veda aplicação retroativa de nova interpretação; o caso exclui fundamento jurídico excepcional.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "BOMBINHAS-026 cobra princípios e CRMV-RN-054 garantias; novo caso aplica segurança jurídica à mudança interpretativa. Referências lidas: Q-REAL-DA-25-BOMBINHAS-2026-026; Q-REAL-DA-25-CRMV-RN-2026-054. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; evolução prospectiva pode ser legítima dentro do ordenamento.",
+            "fonteConceitual": "js/data/administracao/da-25-lessons.js; Q-REAL-DA-25-BOMBINHAS-2026-026; Q-REAL-DA-25-CRMV-RN-2026-054",
+            "fonteNormativa": "Lei 9.784/1999, art. 2º, caput e parágrafo único, XIII — https://planalto.gov.br/ccivil_03/leis/l9784.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-25-03",
+          "id": "Q-DA-25-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O art. 12 admite delegação a órgãos ou titulares não subordinados; o art. 15 condiciona avocação à relação hierárquica inferior e excepcionalidade.",
+              "distratores": "Transportar requisito hierárquico da avocação para a delegação.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo e desafio resolvido.",
+              "metodologia": "UNIFAE-026 julga regras de competência; novo caso usa delegação sem hierarquia e conteúdo do instrumento. Referências lidas: Q-REAL-DA-25-UNIFAE-2026-026. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: O art. 12 admite delegação a órgãos ou titulares não subordinados; o art. 15 condiciona avocação à relação hierárquica inferior e excepcionalidade.",
+              "originalidade": "UNIFAE-026 julga regras de competência; novo caso usa delegação sem hierarquia e conteúdo do instrumento. Referências lidas: Q-REAL-DA-25-UNIFAE-2026-026. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-25-003; classica; Examinar limites, requisitos ou caso-limite pertinente a Competência, delegação e avocação; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "O art. 12 admite delegação a órgãos ou titulares não subordinados; o art. 15 condiciona avocação à relação hierárquica inferior e excepcionalidade.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "UNIFAE-026 julga regras de competência; novo caso usa delegação sem hierarquia e conteúdo do instrumento. Referências lidas: Q-REAL-DA-25-UNIFAE-2026-026. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a decisão recursal é indelegável.",
+            "fonteConceitual": "js/data/administracao/da-25-lessons.js; Q-REAL-DA-25-UNIFAE-2026-026",
+            "fonteNormativa": "Lei 9.784/1999, arts. 11 a 15 — https://planalto.gov.br/ccivil_03/leis/l9784.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-25-04",
+          "id": "Q-DA-25-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I e III decorrem das regras de impedimento, II das de suspeição; IV contraria a previsão expressa de recurso sem efeito suspensivo.",
+              "distratores": "Equiparar efeitos do impedimento ao regime recursal da suspeição.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo e desafio resolvido.",
+              "metodologia": "UFRJ-007 identifica vínculos de suspeição; novo item integra impedimento, dever disciplinar e efeito recursal. Referências lidas: Q-REAL-DA-25-UFRJ-2026-007. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I e III decorrem das regras de impedimento, II das de suspeição; IV contraria a previsão expressa de recurso sem efeito suspensivo.",
+              "originalidade": "UFRJ-007 identifica vínculos de suspeição; novo item integra impedimento, dever disciplinar e efeito recursal. Referências lidas: Q-REAL-DA-25-UFRJ-2026-007. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-25-004; afirmacoes; Julgar proposições sobre Impedimento e suspeição, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I e III decorrem das regras de impedimento, II das de suspeição; IV contraria a previsão expressa de recurso sem efeito suspensivo.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "UFRJ-007 identifica vínculos de suspeição; novo item integra impedimento, dever disciplinar e efeito recursal. Referências lidas: Q-REAL-DA-25-UFRJ-2026-007. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; deve comunicar o impedimento e abster-se.",
+            "fonteConceitual": "js/data/administracao/da-25-lessons.js; Q-REAL-DA-25-UFRJ-2026-007",
+            "fonteNormativa": "Lei 9.784/1999, arts. 18 a 21 — https://planalto.gov.br/ccivil_03/leis/l9784.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-25-05",
+          "id": "Q-DA-25-002-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A assistência por advogado é facultativa salvo exigência legal; prova pertinente não pode ser recusada exclusivamente pela ausência de advogado nas condições narradas.",
+              "distratores": "Converter assistência facultativa em requisito geral de validade da manifestação.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo e desafio resolvido.",
+              "metodologia": "IFSP-042 distingue direitos e deveres; novo julgamento conecta assistência facultativa à recusa de prova. Referências lidas: Q-REAL-DA-25-IFSP-2025-042; Q-REAL-DA-25-CRMV-RN-2026-054. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: A assistência por advogado é facultativa salvo exigência legal; prova pertinente não pode ser recusada exclusivamente pela ausência de advogado nas condições narradas.",
+              "originalidade": "IFSP-042 distingue direitos e deveres; novo julgamento conecta assistência facultativa à recusa de prova. Referências lidas: Q-REAL-DA-25-IFSP-2025-042; Q-REAL-DA-25-CRMV-RN-2026-054. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-25-002; ce; Interpretar detalhe relevante de Direitos e deveres dos administrados; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "A assistência por advogado é facultativa salvo exigência legal; prova pertinente não pode ser recusada exclusivamente pela ausência de advogado nas condições narradas.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "IFSP-042 distingue direitos e deveres; novo julgamento conecta assistência facultativa à recusa de prova. Referências lidas: Q-REAL-DA-25-IFSP-2025-042; Q-REAL-DA-25-CRMV-RN-2026-054. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; o conteúdo da prova e as hipóteses legais permanecem determinantes.",
+            "fonteConceitual": "js/data/administracao/da-25-lessons.js; Q-REAL-DA-25-IFSP-2025-042; Q-REAL-DA-25-CRMV-RN-2026-054",
+            "fonteNormativa": "Lei 9.784/1999, arts. 3º, III e IV, e 38 — https://planalto.gov.br/ccivil_03/leis/l9784.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-25-06",
+          "id": "Q-DA-25-005-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A lei prevê obtenção de ofício de documento em poder da Administração, consideração das provas na motivação e prazo decisório contado após a conclusão instrutória.",
+              "distratores": "Confundir prazo de decisão após instrução com prazo geral desde protocolo.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo e desafio resolvido.",
+              "metodologia": "UFAM-039 aborda fases e impulso oficial; caso novo combina obtenção de ofício, prova e marco temporal. Referências lidas: Q-REAL-DA-25-UFAM-2026-039. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Integrar conceitos em etapas: A lei prevê obtenção de ofício de documento em poder da Administração, consideração das provas na motivação e prazo decisório contado após a conclusão instrutória.",
+              "originalidade": "UFAM-039 aborda fases e impulso oficial; caso novo combina obtenção de ofício, prova e marco temporal. Referências lidas: Q-REAL-DA-25-UFAM-2026-039. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-25-005; classica; Integrar Fases, instrução e decisão a Fundamentos e princípios da Lei 9.784/1999 em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A lei prevê obtenção de ofício de documento em poder da Administração, consideração das provas na motivação e prazo decisório contado após a conclusão instrutória.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "UFAM-039 aborda fases e impulso oficial; caso novo combina obtenção de ofício, prova e marco temporal. Referências lidas: Q-REAL-DA-25-UFAM-2026-039. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; o art. 49 exige motivação.",
+            "fonteConceitual": "js/data/administracao/da-25-lessons.js; Q-REAL-DA-25-UFAM-2026-039",
+            "fonteNormativa": "Lei 9.784/1999, arts. 29, 37, 38, 48 e 49 — https://planalto.gov.br/ccivil_03/leis/l9784.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-25-07",
+          "id": "Q-DA-25-006-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Exclui-se dia 1, inclui-se dia 11 e prorroga-se o vencimento sem expediente para dia 12; o art. 63, § 1º, prevê indicação e devolução do prazo.",
+              "distratores": "Contar dias úteis em vez de contínuos ou ignorar a prorrogação do vencimento.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo e desafio resolvido.",
+              "metodologia": "UFPR-030 cobra limites de instâncias; CRMV-RN-054 garantias. Novo caso exige cálculo e consequência do erro de competência. Referências lidas: Q-REAL-DA-25-UFPR-2026-030; Q-REAL-DA-25-CRMV-RN-2026-054. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Exclui-se dia 1, inclui-se dia 11 e prorroga-se o vencimento sem expediente para dia 12; o art. 63, § 1º, prevê indicação e devolução do prazo.",
+              "originalidade": "UFPR-030 cobra limites de instâncias; CRMV-RN-054 garantias. Novo caso exige cálculo e consequência do erro de competência. Referências lidas: Q-REAL-DA-25-UFPR-2026-030; Q-REAL-DA-25-CRMV-RN-2026-054. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-25-006; classica; Resolver situação nova sobre Recursos, revisão e prazos articulada a Fundamentos e princípios da Lei 9.784/1999 em processo administrativo em órgão público; indicar esfera e norma; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Exclui-se dia 1, inclui-se dia 11 e prorroga-se o vencimento sem expediente para dia 12; o art. 63, § 1º, prevê indicação e devolução do prazo.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "UFPR-030 cobra limites de instâncias; CRMV-RN-054 garantias. Novo caso exige cálculo e consequência do erro de competência. Referências lidas: Q-REAL-DA-25-UFPR-2026-030; Q-REAL-DA-25-CRMV-RN-2026-054. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; sem outro fundamento de prorrogação, venceria no dia 11.",
+            "fonteConceitual": "js/data/administracao/da-25-lessons.js; Q-REAL-DA-25-UFPR-2026-030; Q-REAL-DA-25-CRMV-RN-2026-054",
+            "fonteNormativa": "Lei 9.784/1999, arts. 59, 63, II e § 1º, e 66 — https://planalto.gov.br/ccivil_03/leis/l9784.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-26-01",
+          "id": "Q-DA-26-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A autarquia possui personalidade de direito público e o arquivo é afetado a serviço; patrimônio de estatal privada não entra automaticamente na definição civil de bens públicos.",
+              "distratores": "Classificar pela abertura ao público, ignorando titularidade e afetação.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo e desafio resolvido.",
+              "metodologia": "UNIFAP-020 (DA-17) calibra distinções por natureza jurídica; não há questão real própria DA-26 no acervo consultado. Referências lidas: Q-REAL-DA-17-UNIFAP-2026-020. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Diferenciar conceitos próximos: A autarquia possui personalidade de direito público e o arquivo é afetado a serviço; patrimônio de estatal privada não entra automaticamente na definição civil de bens públicos.",
+              "originalidade": "UNIFAP-020 (DA-17) calibra distinções por natureza jurídica; não há questão real própria DA-26 no acervo consultado. Referências lidas: Q-REAL-DA-17-UNIFAP-2026-020. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-26-001; classica; Contrastar Conceito e classificação dos bens públicos com conceito próximo (Uso e alienação dos bens públicos); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "A autarquia possui personalidade de direito público e o arquivo é afetado a serviço; patrimônio de estatal privada não entra automaticamente na definição civil de bens públicos.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "UNIFAP-020 (DA-17) calibra distinções por natureza jurídica; não há questão real própria DA-26 no acervo consultado. Referências lidas: Q-REAL-DA-17-UNIFAP-2026-020. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; a mudança de destinação deve ser juridicamente efetiva.",
+            "fonteConceitual": "js/data/administracao/da-26-lessons.js; Q-REAL-DA-17-UNIFAP-2026-020",
+            "fonteNormativa": "Código Civil, arts. 98 a 101; Lei 13.303/2016, regime próprio das estatais — https://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm ; https://planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-26-02",
+          "id": "Q-DA-26-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 8.5,
+              "curriculo": 10
+            },
+            "pontuacao": 91.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A praça atende fruição coletiva, o prédio está afetado à atividade administrativa e o terreno não possui afetação indicada; a alienabilidade depende dessas categorias.",
+              "distratores": "Confundir acesso controlado ou manutenção pública com categoria dominical.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo e desafio resolvido.",
+              "metodologia": "UNIFAE-031 (DA-18) calibra aplicação de condições jurídicas a cenário; conteúdo decorre dos arts. 99 e 100, não da questão transversal. Referências lidas: Q-REAL-DA-18-UNIFAE-2026-031. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Aplicar em contexto inédito: A praça atende fruição coletiva, o prédio está afetado à atividade administrativa e o terreno não possui afetação indicada; a alienabilidade depende dessas categorias.",
+              "originalidade": "UNIFAE-031 (DA-18) calibra aplicação de condições jurídicas a cenário; conteúdo decorre dos arts. 99 e 100, não da questão transversal. Referências lidas: Q-REAL-DA-18-UNIFAE-2026-031. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-26-002; classica; Selecionar aplicação válida de Bens de uso comum, uso especial e dominicais em processo administrativo em órgão público; indicar esfera e norma; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "A praça atende fruição coletiva, o prédio está afetado à atividade administrativa e o terreno não possui afetação indicada; a alienabilidade depende dessas categorias.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "UNIFAE-031 (DA-18) calibra aplicação de condições jurídicas a cenário; conteúdo decorre dos arts. 99 e 100, não da questão transversal. Referências lidas: Q-REAL-DA-18-UNIFAE-2026-031. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; permanece a inalienabilidade enquanto conservar a qualificação.",
+            "fonteConceitual": "js/data/administracao/da-26-lessons.js; Q-REAL-DA-18-UNIFAE-2026-031",
+            "fonteNormativa": "Código Civil, arts. 99, 100 e 101 — https://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-26-03",
+          "id": "Q-DA-26-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O art. 76, I, exige autorização legislativa e leilão no regime geral de alienação imobiliária, inclusive de autarquias; a hipótese exclui exceções.",
+              "distratores": "Tomar disponibilidade civil como dispensa de procedimento de alienação.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo e desafio resolvido.",
+              "metodologia": "UFAC-059 (DA-20) e UNIFAP-020 (DA-17) calibram aplicação e distinções; legislação de alienação é a fonte específica. Referências lidas: Q-REAL-DA-20-UFAC-2026-059; Q-REAL-DA-17-UNIFAP-2026-020. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: O art. 76, I, exige autorização legislativa e leilão no regime geral de alienação imobiliária, inclusive de autarquias; a hipótese exclui exceções.",
+              "originalidade": "UFAC-059 (DA-20) e UNIFAP-020 (DA-17) calibram aplicação e distinções; legislação de alienação é a fonte específica. Referências lidas: Q-REAL-DA-20-UFAC-2026-059; Q-REAL-DA-17-UNIFAP-2026-020. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-26-004; classica; Examinar limites, requisitos ou caso-limite pertinente a Uso e alienação dos bens públicos; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "O art. 76, I, exige autorização legislativa e leilão no regime geral de alienação imobiliária, inclusive de autarquias; a hipótese exclui exceções.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "UFAC-059 (DA-20) e UNIFAP-020 (DA-17) calibram aplicação e distinções; legislação de alienação é a fonte específica. Referências lidas: Q-REAL-DA-20-UFAC-2026-059; Q-REAL-DA-17-UNIFAP-2026-020. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; a exceção depende de seus requisitos próprios.",
+            "fonteConceitual": "js/data/administracao/da-26-lessons.js; Q-REAL-DA-20-UFAC-2026-059; Q-REAL-DA-17-UNIFAP-2026-020",
+            "fonteNormativa": "Código Civil, art. 101; Lei 14.133/2021, art. 76, caput e I — https://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm ; https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-26-04",
+          "id": "Q-DA-26-003-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 8.5,
+              "curriculo": 10
+            },
+            "pontuacao": 91.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I corresponde ao art. 103, II e III distinguem regimes de alienação; IV confunde possibilidade legal de venda com aquisição por usucapião, vedada pelo art. 102.",
+              "distratores": "Confundir alienabilidade condicionada, retribuição pelo uso e prescrição aquisitiva.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo e desafio resolvido.",
+              "metodologia": "UFAM-029 (DA-16) calibra proposições sobre critérios independentes; não é fonte normativa de bens. Referências lidas: Q-REAL-DA-16-UFAM-2026-029. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I corresponde ao art. 103, II e III distinguem regimes de alienação; IV confunde possibilidade legal de venda com aquisição por usucapião, vedada pelo art. 102.",
+              "originalidade": "UFAM-029 (DA-16) calibra proposições sobre critérios independentes; não é fonte normativa de bens. Referências lidas: Q-REAL-DA-16-UFAM-2026-029. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-26-003; afirmacoes; Julgar proposições sobre Características e regime jurídico, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I corresponde ao art. 103, II e III distinguem regimes de alienação; IV confunde possibilidade legal de venda com aquisição por usucapião, vedada pelo art. 102.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "UFAM-029 (DA-16) calibra proposições sobre critérios independentes; não é fonte normativa de bens. Referências lidas: Q-REAL-DA-16-UFAM-2026-029. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a vedação alcança todos os bens públicos.",
+            "fonteConceitual": "js/data/administracao/da-26-lessons.js; Q-REAL-DA-16-UFAM-2026-029",
+            "fonteNormativa": "Código Civil, arts. 100 a 103; CF, arts. 183, § 3º, e 191, parágrafo único — https://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm ; https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-26-05",
+          "id": "Q-DA-26-001-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O art. 103 admite uso comum gratuito ou retribuído; a cobrança isolada não altera destinação jurídica do bem nem transfere domínio.",
+              "distratores": "Deduzir a natureza dominical apenas da cobrança pelo uso.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo e desafio resolvido.",
+              "metodologia": "UNIFAP-022 (DA-20) calibra distinção entre natureza e forma de prestação; o item usa regra civil própria. Referências lidas: Q-REAL-DA-20-UNIFAP-2026-022. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: O art. 103 admite uso comum gratuito ou retribuído; a cobrança isolada não altera destinação jurídica do bem nem transfere domínio.",
+              "originalidade": "UNIFAP-022 (DA-20) calibra distinção entre natureza e forma de prestação; o item usa regra civil própria. Referências lidas: Q-REAL-DA-20-UNIFAP-2026-022. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-26-001; ce; Interpretar detalhe relevante de Conceito e classificação dos bens públicos; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "O art. 103 admite uso comum gratuito ou retribuído; a cobrança isolada não altera destinação jurídica do bem nem transfere domínio.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "UNIFAP-022 (DA-20) calibra distinção entre natureza e forma de prestação; o item usa regra civil própria. Referências lidas: Q-REAL-DA-20-UNIFAP-2026-022. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; remuneração pelo uso não é título de transmissão de propriedade.",
+            "fonteConceitual": "js/data/administracao/da-26-lessons.js; Q-REAL-DA-20-UNIFAP-2026-022",
+            "fonteNormativa": "Código Civil, arts. 98, 99, I, e 103 — https://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-26-06",
+          "id": "Q-DA-26-002-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A desafetação altera destinação jurídica e pode permitir classificação dominical; o domínio permanece público até alienação realizada conforme os requisitos aplicáveis.",
+              "distratores": "Confundir desafetação com alienação consumada.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo e desafio resolvido.",
+              "metodologia": "UFAC-023 (DA-17) calibra julgamento de requisitos; novo caso usa duas etapas normativas de bens públicos. Referências lidas: Q-REAL-DA-17-UFAC-2026-023. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Integrar conceitos em etapas: A desafetação altera destinação jurídica e pode permitir classificação dominical; o domínio permanece público até alienação realizada conforme os requisitos aplicáveis.",
+              "originalidade": "UFAC-023 (DA-17) calibra julgamento de requisitos; novo caso usa duas etapas normativas de bens públicos. Referências lidas: Q-REAL-DA-17-UFAC-2026-023. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-26-002; classica; Integrar Bens de uso comum, uso especial e dominicais a Uso e alienação dos bens públicos em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A desafetação altera destinação jurídica e pode permitir classificação dominical; o domínio permanece público até alienação realizada conforme os requisitos aplicáveis.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "UFAC-023 (DA-17) calibra julgamento de requisitos; novo caso usa duas etapas normativas de bens públicos. Referências lidas: Q-REAL-DA-17-UFAC-2026-023. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; ainda é necessária alienação válida e formalização correspondente.",
+            "fonteConceitual": "js/data/administracao/da-26-lessons.js; Q-REAL-DA-17-UFAC-2026-023",
+            "fonteNormativa": "Código Civil, arts. 99 a 101; Lei 14.133/2021, art. 76 — https://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm ; https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-26-07",
+          "id": "Q-DA-26-004-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Uso especial por terceiro pode ser juridicamente disciplinado sem transferência de domínio; a alienação de bem afetado permanece impedida enquanto conservar a qualificação.",
+              "distratores": "Tratar utilização temporária, ociosidade e disponibilidade do domínio como equivalentes.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo e desafio resolvido.",
+              "metodologia": "UFAC-044 (DA-20) calibra contextualização de serviço público; base específica é a disciplina de uso e alienação. Referências lidas: Q-REAL-DA-20-UFAC-2026-044. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Uso especial por terceiro pode ser juridicamente disciplinado sem transferência de domínio; a alienação de bem afetado permanece impedida enquanto conservar a qualificação.",
+              "originalidade": "UFAC-044 (DA-20) calibra contextualização de serviço público; base específica é a disciplina de uso e alienação. Referências lidas: Q-REAL-DA-20-UFAC-2026-044. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-26-004; classica; Resolver situação nova sobre Uso e alienação dos bens públicos articulada a Conceito e classificação dos bens públicos em processo administrativo em órgão público; indicar esfera e norma; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Uso especial por terceiro pode ser juridicamente disciplinado sem transferência de domínio; a alienação de bem afetado permanece impedida enquanto conservar a qualificação.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "UFAC-044 (DA-20) calibra contextualização de serviço público; base específica é a disciplina de uso e alienação. Referências lidas: Q-REAL-DA-20-UFAC-2026-044. Comparação interna com enunciados preexistentes e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; ainda incidem os requisitos legais de alienação.",
+            "fonteConceitual": "js/data/administracao/da-26-lessons.js; Q-REAL-DA-20-UFAC-2026-044",
+            "fonteNormativa": "Código Civil, arts. 99, II, 100 e 101; Lei 14.133/2021, art. 76 — https://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm ; https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        }
+      ]
     }
   ]
 }
