@@ -70,3 +70,16 @@ Referências consultadas nesta entrega:
 - [Lei Orgânica de Manaus](https://www.cmm.am.gov.br/wp-content/uploads/2023/09/loman_atualizada_ate_emenda_110.pdf).
 
 A auditoria automatizada não certifica semanticamente cada comentário; referências bibliográficas citadas pelas bancas não foram todas consultadas integralmente. Nenhum repositório original foi alterado.
+
+## Entrega incremental 15–19 — lote de origem 09 e conclusão da prioridade ADM
+
+97 questões e 456 comentários específicos (20/94, 20/91, 20/86, 20/100, 17/85). Acumulado: 366 questões prioritárias e 1.730 comentários adicionados, cobrindo a totalidade das questões reais de Administração anteriormente sem comentários. As 503 questões reais devem possuir comentários completos e não vazios em todas as alternativas; o teste verifica essa condição e compara o conjunto exato de IDs revisados com o conjunto sem comentários da Fase 2E. Comparação com a entrega anterior 135ca4a413212f6ced4cc436b32c053f2be87359 preserva os 1.274 comentários editoriais anteriores. Os arquivos originais de questões permanecem intactos e os demais campos não são alterados. Testes cumulativos de renderização no Banco e na correção de Simulados para todas as 366 questões.
+
+Temas: princípios constitucionais, gestão por resultados, estrutura formal e informal, papéis gerenciais, recrutamento, seleção, aprendizagem permanente, gestão por competências, qualidade, BPM, motivação, liderança, materiais, patrimônio, controle, processo administrativo e licitações. Questões negativas (EXCETO/INCORRETA), assertivas e cálculos receberam justificativas específicas, inclusive a matriz GUT (125, 30, 15, 1). A distinção entre liderança democrática e liberal nos experimentos de White e Lippitt segue a síntese didática cobrada, sem apresentar resultados universais. Nos itens de diálogo competitivo, a inovação técnica não basta isoladamente; nos de contratos, o aditivo não sana automaticamente execução anterior irregular. Nos de improbidade, distinguem-se dolo, tipificação e sanções.
+
+Referências verificadas nesta entrega:
+- [Lei estadual PR 20.656/2021, texto oficial](https://www.legislacao.pr.gov.br/legislacao/exibirAto.do?action=iniciarProcesso&codAto=251680), processo administrativo, segurança jurídica e delegação.
+- [Lei 14.133/2021, texto oficial](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm), modalidades, contratação direta, objetivos, prazo e alterações contratuais.
+- [Lei 13.726/2018](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13726.htm), atribuições dos grupos de trabalho e critérios do selo.
+
+Conclusão da prioridade: 366/366. Não implica conclusão da revisão de todos os alertas pedagógicos do projeto: permanecem alertas em outras disciplinas, além de questões autorais. A auditoria lexical não certifica semântica ou correção jurídica; não houve conferência independente de todas as provas oficiais ou leitura integral de todas as fontes doutrinárias. Nenhum repositório original foi alterado.
