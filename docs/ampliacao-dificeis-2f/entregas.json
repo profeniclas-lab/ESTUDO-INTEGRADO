@@ -1616,6 +1616,650 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-004",
+      "disciplina": "adm",
+      "modulos": [
+        "ADM-05",
+        "ADM-06"
+      ],
+      "arquivos": [
+        "js/data/expansao-2f/dif-004.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-ADM-05-01",
+          "id": "Q-ADM-05-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9.5,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 95.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Domínio já demonstrado; barreira social plausível; colega influencia, chefia decide. C trata as condições de comunicação sem atribuir autoridade automática.",
+              "distratores": "Interpretar silêncio como incapacidade ou transformar confiança pessoal em autorização formal para decidir. Alternativas justificadas individualmente conforme o mecanismo do erro.",
+              "explicacoes": "Fundamento, cinco comentários específicos, conceito, exemplo e desafio com solução.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-05-UFCA-2026-021; Q-REAL-ADM-05-CRA-MG-2026-037. UFCA-021 considera pessoa e ambiente; CRA-MG-037 distingue chefe de líder. O caso aborda silêncio após críticas, não o conflito de prioridades do DIF-002 ou capacitação do DIF-001.",
+              "dificuldade": "Diferenciar conceitos próximos: Domínio já demonstrado; barreira social plausível; colega influencia, chefia decide. C trata as condições de comunicação sem atribuir autoridade automática.",
+              "originalidade": "UFCA-021 considera pessoa e ambiente; CRA-MG-037 distingue chefe de líder. O caso aborda silêncio após críticas, não o conflito de prioridades do DIF-002 ou capacitação do DIF-001. Comparação qualitativa com os enunciados dos 90 itens dos módulos e casos DIF anteriores; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-05-001: Direção e comportamento organizacional; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Domínio já demonstrado; barreira social plausível; colega influencia, chefia decide. C trata as condições de comunicação sem atribuir autoridade automática.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "UFCA-021 considera pessoa e ambiente; CRA-MG-037 distingue chefe de líder. O caso aborda silêncio após críticas, não o conflito de prioridades do DIF-002 ou capacitação do DIF-001.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; a comunicação melhorou nesse indicador, mas as dificuldades relatadas precisam ser investigadas e resolvidas.",
+            "fonteConceitual": "js/data/administracao/adm-05-lessons.js, ADM-05-001; referências metodológicas Q-REAL-ADM-05-UFCA-2026-021; Q-REAL-ADM-05-CRA-MG-2026-037. Sem delimitação de competências jurídicas específicas."
+          }
+        },
+        {
+          "planoId": "2F-ADM-05-02",
+          "id": "Q-ADM-05-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9.5,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 94.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Contingência conhecida e urgente → decisão diretiva; redesenho com equipe experiente e prazo → participação com aprovação da chefia. A.",
+              "distratores": "Supor que liderança democrática exige unanimidade ou que aprovação final torna toda atuação autocrática. Alternativas justificadas individualmente conforme o mecanismo do erro.",
+              "explicacoes": "Fundamento, cinco comentários específicos, conceito, exemplo e desafio com solução.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-05-IFPB-2025-038; Q-REAL-ADM-05-CRA-MG-2026-037. IFPB-038 classifica estilos já observados em três fases; este caso exige escolher prospectivamente duas atuações sob restrições de tempo e responsabilidade, sem reproduzir seu evento.",
+              "dificuldade": "Aplicar em contexto inédito: Contingência conhecida e urgente → decisão diretiva; redesenho com equipe experiente e prazo → participação com aprovação da chefia. A.",
+              "originalidade": "IFPB-038 classifica estilos já observados em três fases; este caso exige escolher prospectivamente duas atuações sob restrições de tempo e responsabilidade, sem reproduzir seu evento. Comparação qualitativa com os enunciados dos 90 itens dos módulos e casos DIF anteriores; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-05-003: Estilos de liderança; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Contingência conhecida e urgente → decisão diretiva; redesenho com equipe experiente e prazo → participação com aprovação da chefia. A.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "IFPB-038 classifica estilos já observados em três fases; este caso exige escolher prospectivamente duas atuações sob restrições de tempo e responsabilidade, sem reproduzir seu evento.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; a participação passa a ser mais útil à qualidade da decisão, conforme as condições.",
+            "fonteConceitual": "js/data/administracao/adm-05-lessons.js, ADM-05-003; referências metodológicas Q-REAL-ADM-05-IFPB-2025-038; Q-REAL-ADM-05-CRA-MG-2026-037. Sem delimitação de competências jurídicas específicas."
+          }
+        },
+        {
+          "planoId": "2F-ADM-05-03",
+          "id": "Q-ADM-05-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 97,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Condições e políticas → higiênicos; autonomia/reconhecimento → motivadores; Maslow não autoriza requisito universal de satisfação completa. D.",
+              "distratores": "Equiparar modelos, impor uma sequência rígida de satisfação e interpretar ausência de reclamações como motivação alta. Alternativas justificadas individualmente conforme o mecanismo do erro.",
+              "explicacoes": "Fundamento, cinco comentários específicos, conceito, exemplo e desafio com solução.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-05-IFES-2026-046; Q-REAL-ADM-05-CRA-MG-2026-037. IFES-046 identifica estima; CRA-MG-037 explora motivação e liderança. Ao contrário dos casos anteriores de salário versus reconhecimento, o item testa a falsa equivalência entre modelos e a condição rígida de sequência.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Condições e políticas → higiênicos; autonomia/reconhecimento → motivadores; Maslow não autoriza requisito universal de satisfação completa. D.",
+              "originalidade": "IFES-046 identifica estima; CRA-MG-037 explora motivação e liderança. Ao contrário dos casos anteriores de salário versus reconhecimento, o item testa a falsa equivalência entre modelos e a condição rígida de sequência. Comparação qualitativa com os enunciados dos 90 itens dos módulos e casos DIF anteriores; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-05-005: Motivação: Maslow e Herzberg; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Condições e políticas → higiênicos; autonomia/reconhecimento → motivadores; Maslow não autoriza requisito universal de satisfação completa. D.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "IFES-046 identifica estima; CRA-MG-037 explora motivação e liderança. Ao contrário dos casos anteriores de salário versus reconhecimento, o item testa a falsa equivalência entre modelos e a condição rígida de sequência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; fatores podem coexistir, e o reconhecimento não substitui a correção das condições.",
+            "fonteConceitual": "js/data/administracao/adm-05-lessons.js, ADM-05-005; referências metodológicas Q-REAL-ADM-05-IFES-2026-046; Q-REAL-ADM-05-CRA-MG-2026-037. Sem delimitação de competências jurídicas específicas."
+          }
+        },
+        {
+          "planoId": "2F-ADM-05-04",
+          "id": "Q-ADM-05-006-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 96.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I verdadeira; II falsa por instrumentalidade; III verdadeira; IV falsa por rótulo fixo. C.",
+              "distratores": "Confundir valor da recompensa com percepção de que o desempenho será reconhecido e rotular trabalhadores como tipos fixos. Alternativas justificadas individualmente conforme o mecanismo do erro.",
+              "explicacoes": "Fundamento, cinco comentários específicos, conceito, exemplo e desafio com solução.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-05-IFSP-2025-034; Q-REAL-ADM-05-CRA-MG-2026-035. IFSP-034 explora participação, inovação e reconhecimento; CRA-MG-035 rejeita imutabilidade de características. O novo item distingue três modelos em um problema de critérios e rastreabilidade de contribuições.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I verdadeira; II falsa por instrumentalidade; III verdadeira; IV falsa por rótulo fixo. C.",
+              "originalidade": "IFSP-034 explora participação, inovação e reconhecimento; CRA-MG-035 rejeita imutabilidade de características. O novo item distingue três modelos em um problema de critérios e rastreabilidade de contribuições. Comparação qualitativa com os enunciados dos 90 itens dos módulos e casos DIF anteriores; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-05-006: Motivação: McGregor e outras abordagens; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "I verdadeira; II falsa por instrumentalidade; III verdadeira; IV falsa por rótulo fixo. C.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "IFSP-034 explora participação, inovação e reconhecimento; CRA-MG-035 rejeita imutabilidade de características. O novo item distingue três modelos em um problema de critérios e rastreabilidade de contribuições.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; a teoria considera a percepção comparativa de contribuições e retornos, além do contexto.",
+            "fonteConceitual": "js/data/administracao/adm-05-lessons.js, ADM-05-006; referências metodológicas Q-REAL-ADM-05-IFSP-2025-034; Q-REAL-ADM-05-CRA-MG-2026-035. Sem delimitação de competências jurídicas específicas."
+          }
+        },
+        {
+          "planoId": "2F-ADM-05-05",
+          "id": "Q-ADM-05-004-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 95.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Atributos=1; ações aprendidas=2; interação com contexto=3; ações sob condições semelhantes=2. E.",
+              "distratores": "Classificar todo estudo com comportamento observado como comportamental, mesmo quando o foco é sua interação com condições, ou presumir que cada categoria só aparece uma vez. Alternativas justificadas individualmente conforme o mecanismo do erro.",
+              "explicacoes": "Fundamento, cinco comentários específicos, conceito, exemplo e desafio com solução.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-05-CRA-MG-2026-035. CRA-MG-035 discute possibilidade de aprender comportamentos carismáticos; o novo item distingue objetos de pesquisa e repete categoria, não copia classificação direta de estilos.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Atributos=1; ações aprendidas=2; interação com contexto=3; ações sob condições semelhantes=2. E.",
+              "originalidade": "CRA-MG-035 discute possibilidade de aprender comportamentos carismáticos; o novo item distingue objetos de pesquisa e repete categoria, não copia classificação direta de estilos. Comparação qualitativa com os enunciados dos 90 itens dos módulos e casos DIF anteriores; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-05-004: Teorias de liderança; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Atributos=1; ações aprendidas=2; interação com contexto=3; ações sob condições semelhantes=2. E.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "CRA-MG-035 discute possibilidade de aprender comportamentos carismáticos; o novo item distingue objetos de pesquisa e repete categoria, não copia classificação direta de estilos.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "comportamental, pois o objeto é a conduta aprendida.",
+            "fonteConceitual": "js/data/administracao/adm-05-lessons.js, ADM-05-004; referências metodológicas Q-REAL-ADM-05-CRA-MG-2026-035. Sem delimitação de competências jurídicas específicas."
+          }
+        },
+        {
+          "planoId": "2F-ADM-05-06",
+          "id": "Q-ADM-05-002-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 94.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Cargo→legítimo; testes e conhecimento→especialista; identificação→referência. B preserva responsabilidades e aproveita as influências.",
+              "distratores": "Tratar toda influência informal como carisma ou supor que a fonte de poder confere automaticamente competência formal. Alternativas justificadas individualmente conforme o mecanismo do erro.",
+              "explicacoes": "Fundamento, cinco comentários específicos, conceito, exemplo e desafio com solução.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-05-CRA-MG-2026-037. CRA-MG-037 distingue chefia e liderança. O item compara simultaneamente três fontes e o desdobramento gerencial, diferente da pergunta anterior sobre uma única referência técnica.",
+              "dificuldade": "Integrar conceitos em etapas: Cargo→legítimo; testes e conhecimento→especialista; identificação→referência. B preserva responsabilidades e aproveita as influências.",
+              "originalidade": "CRA-MG-037 distingue chefia e liderança. O item compara simultaneamente três fontes e o desdobramento gerencial, diferente da pergunta anterior sobre uma única referência técnica. Comparação qualitativa com os enunciados dos 90 itens dos módulos e casos DIF anteriores; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-05-002: Liderança, poder e autoridade; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Cargo→legítimo; testes e conhecimento→especialista; identificação→referência. B preserva responsabilidades e aproveita as influências.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "CRA-MG-037 distingue chefia e liderança. O item compara simultaneamente três fontes e o desdobramento gerencial, diferente da pergunta anterior sobre uma única referência técnica.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; a nova autoridade formal pode coexistir com a influência decorrente de conhecimento.",
+            "fonteConceitual": "js/data/administracao/adm-05-lessons.js, ADM-05-002; referências metodológicas Q-REAL-ADM-05-CRA-MG-2026-037. Sem delimitação de competências jurídicas específicas."
+          }
+        },
+        {
+          "planoId": "2F-ADM-05-07",
+          "id": "Q-ADM-05-001-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 97,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Ranking penaliza ajuda; norma informal reforça não cooperação. A revisa incentivo, mobiliza e mede resultado coletivo, sem suprimir liderança informal.",
+              "distratores": "Tratar uma consequência do sistema de reconhecimento como traço imutável das pessoas ou eliminar relações informais indiscriminadamente. Alternativas justificadas individualmente conforme o mecanismo do erro.",
+              "explicacoes": "Fundamento, cinco comentários específicos, conceito, exemplo e desafio com solução.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-05-CRMV-RN-2026-082; Q-REAL-ADM-05-CRA-MG-2026-037. CRMV-RN-082 destaca fatores sociais e psicológicos; CRA-MG-037 aborda liderança e motivação. O caso analisa incentivo competitivo e norma de grupo, não os conflitos de metas entre etapas do DIF-002.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Ranking penaliza ajuda; norma informal reforça não cooperação. A revisa incentivo, mobiliza e mede resultado coletivo, sem suprimir liderança informal.",
+              "originalidade": "CRMV-RN-082 destaca fatores sociais e psicológicos; CRA-MG-037 aborda liderança e motivação. O caso analisa incentivo competitivo e norma de grupo, não os conflitos de metas entre etapas do DIF-002. Comparação qualitativa com os enunciados dos 90 itens dos módulos e casos DIF anteriores; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-05-001: Direção e comportamento organizacional; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Ranking penaliza ajuda; norma informal reforça não cooperação. A revisa incentivo, mobiliza e mede resultado coletivo, sem suprimir liderança informal.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "CRMV-RN-082 destaca fatores sociais e psicológicos; CRA-MG-037 aborda liderança e motivação. O caso analisa incentivo competitivo e norma de grupo, não os conflitos de metas entre etapas do DIF-002.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; é necessário observar comportamentos e resultados após a mudança.",
+            "fonteConceitual": "js/data/administracao/adm-05-lessons.js, ADM-05-001; referências metodológicas Q-REAL-ADM-05-CRMV-RN-2026-082; Q-REAL-ADM-05-CRA-MG-2026-037. Sem delimitação de competências jurídicas específicas."
+          }
+        },
+        {
+          "planoId": "2F-ADM-06-01",
+          "id": "Q-ADM-06-003-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 93.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Referência=impressão do lote. Antes→preventivo; durante→concomitante; encerrado→posterior. D.",
+              "distratores": "Confundir a finalidade preventiva de uma aprendizagem com o momento em que a verificação ocorreu. Alternativas justificadas individualmente conforme o mecanismo do erro.",
+              "explicacoes": "Fundamento, cinco comentários específicos, conceito, exemplo e desafio com solução.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-06-UFAC-2026-053. UFAC-053 destaca parâmetros e registros. O novo item explora a referência temporal e a retroalimentação entre ciclos, ausentes da associação simples dos itens antigos.",
+              "dificuldade": "Diferenciar conceitos próximos: Referência=impressão do lote. Antes→preventivo; durante→concomitante; encerrado→posterior. D.",
+              "originalidade": "UFAC-053 destaca parâmetros e registros. O novo item explora a referência temporal e a retroalimentação entre ciclos, ausentes da associação simples dos itens antigos. Comparação qualitativa com os enunciados dos 90 itens dos módulos e casos DIF anteriores; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-06-003: Controle preventivo, concomitante e posterior; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Referência=impressão do lote. Antes→preventivo; durante→concomitante; encerrado→posterior. D.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "UFAC-053 destaca parâmetros e registros. O novo item explora a referência temporal e a retroalimentação entre ciclos, ausentes da associação simples dos itens antigos.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "posterior ao lote anterior e preventiva ao próximo, respectivamente.",
+            "fonteConceitual": "js/data/administracao/adm-06-lessons.js, ADM-06-003; referências metodológicas Q-REAL-ADM-06-UFAC-2026-053. Sem delimitação de competências jurídicas específicas."
+          }
+        },
+        {
+          "planoId": "2F-ADM-06-02",
+          "id": "Q-ADM-06-005-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 94.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Painel→gestão; avaliação interna→registros/conformidade; fórum→participação; evidências→fiscalização. B.",
+              "distratores": "Tomar bom resultado gerencial como dispensa de outros controles ou confundir participação social com competência formal de fiscalização. Alternativas justificadas individualmente conforme o mecanismo do erro.",
+              "explicacoes": "Fundamento, cinco comentários específicos, conceito, exemplo e desafio com solução.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-06-SEFA-PR-2026-021; Q-REAL-ADM-06-UFAC-2026-053. SEFA-PR-021 avalia adequação de ferramentas de controle em serviços públicos; UFAC-053 destaca critérios. O caso distingue finalidades e agentes, não replica cálculo de indicadores do DIF-002.",
+              "dificuldade": "Aplicar em contexto inédito: Painel→gestão; avaliação interna→registros/conformidade; fórum→participação; evidências→fiscalização. B.",
+              "originalidade": "SEFA-PR-021 avalia adequação de ferramentas de controle em serviços públicos; UFAC-053 destaca critérios. O caso distingue finalidades e agentes, não replica cálculo de indicadores do DIF-002. Comparação qualitativa com os enunciados dos 90 itens dos módulos e casos DIF anteriores; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-06-005: Controle gerencial e controle da Administração Pública; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Painel→gestão; avaliação interna→registros/conformidade; fórum→participação; evidências→fiscalização. B.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "SEFA-PR-021 avalia adequação de ferramentas de controle em serviços públicos; UFAC-053 destaca critérios. O caso distingue finalidades e agentes, não replica cálculo de indicadores do DIF-002.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; cumprimento de metas e conformidade exigem evidências próprias.",
+            "fonteConceitual": "js/data/administracao/adm-06-lessons.js, ADM-06-005; referências metodológicas Q-REAL-ADM-06-SEFA-PR-2026-021; Q-REAL-ADM-06-UFAC-2026-053. Sem delimitação de competências jurídicas específicas."
+          }
+        },
+        {
+          "planoId": "2F-ADM-06-03",
+          "id": "Q-ADM-06-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 96.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "18 kits completos=correção; sincronização e versão=intervenção sobre causa; nova medição=Check; padronização condicionada=Act. E.",
+              "distratores": "Confundir aprovação após retrabalho com eliminação da causa, ou considerar a hipótese de causa uma confirmação suficiente. Alternativas justificadas individualmente conforme o mecanismo do erro.",
+              "explicacoes": "Fundamento, cinco comentários específicos, conceito, exemplo e desafio com solução.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-06-UFAC-2026-053. UFAC-053 exige parâmetros e registros; o novo caso usa falha de sincronização de versões e distingue contenção, ação sobre causa e verificação, além da definição de ação corretiva anterior.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: 18 kits completos=correção; sincronização e versão=intervenção sobre causa; nova medição=Check; padronização condicionada=Act. E.",
+              "originalidade": "UFAC-053 exige parâmetros e registros; o novo caso usa falha de sincronização de versões e distingue contenção, ação sobre causa e verificação, além da definição de ação corretiva anterior. Comparação qualitativa com os enunciados dos 90 itens dos módulos e casos DIF anteriores; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-06-004: Ação corretiva e melhoria contínua; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "18 kits completos=correção; sincronização e versão=intervenção sobre causa; nova medição=Check; padronização condicionada=Act. E.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "UFAC-053 exige parâmetros e registros; o novo caso usa falha de sincronização de versões e distingue contenção, ação sobre causa e verificação, além da definição de ação corretiva anterior.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; a evidência é favorável, mas deve ser acompanhada em condições representativas.",
+            "fonteConceitual": "js/data/administracao/adm-06-lessons.js, ADM-06-004; referências metodológicas Q-REAL-ADM-06-UFAC-2026-053. Sem delimitação de competências jurídicas específicas."
+          }
+        },
+        {
+          "planoId": "2F-ADM-06-04",
+          "id": "Q-ADM-06-002-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 97,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I,V: +10%; II,V: −2 p.p.; III,F: sem prova causal; IV,V. D.",
+              "distratores": "Confundir diferença em pontos percentuais com variação relativa e usar superação de uma meta como compensação automática de outra. Alternativas justificadas individualmente conforme o mecanismo do erro.",
+              "explicacoes": "Fundamento, cinco comentários específicos, conceito, exemplo e desafio com solução.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-06-UFAC-2026-049; Q-REAL-ADM-06-SEFA-PR-2026-021. UFAC-049 trata de múltiplos indicadores; SEFA-PR-021 exige interpretação contextual. O caso julga três metas de dimensões diferentes, não a taxa por categoria do DIF-002.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I,V: +10%; II,V: −2 p.p.; III,F: sem prova causal; IV,V. D.",
+              "originalidade": "UFAC-049 trata de múltiplos indicadores; SEFA-PR-021 exige interpretação contextual. O caso julga três metas de dimensões diferentes, não a taxa por categoria do DIF-002. Comparação qualitativa com os enunciados dos 90 itens dos módulos e casos DIF anteriores; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-06-002: Padrões, indicadores e avaliação de desempenho; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "I,V: +10%; II,V: −2 p.p.; III,F: sem prova causal; IV,V. D.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "UFAC-049 trata de múltiplos indicadores; SEFA-PR-021 exige interpretação contextual. O caso julga três metas de dimensões diferentes, não a taxa por categoria do DIF-002.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "(450−500)/500=−10%; as demais dimensões continuam separadas.",
+            "fonteConceitual": "js/data/administracao/adm-06-lessons.js, ADM-06-002; referências metodológicas Q-REAL-ADM-06-UFAC-2026-049; Q-REAL-ADM-06-SEFA-PR-2026-021. Sem delimitação de competências jurídicas específicas."
+          }
+        },
+        {
+          "planoId": "2F-ADM-06-05",
+          "id": "Q-ADM-06-001-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 93.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "12/200=6%; padrão 4%; diferença +2 p.p.; testar ajuste. Sequência 2–1–3–4. A.",
+              "distratores": "Classificar uma medição já numérica como comparação automática ou seguir a ordem tradicional das etapas sem interpretar as descrições. Alternativas justificadas individualmente conforme o mecanismo do erro.",
+              "explicacoes": "Fundamento, cinco comentários específicos, conceito, exemplo e desafio com solução.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-06-UFAM-2026-022. UFAM-022 integra comparação e correção com objetivos operacionais; o novo item exige separar medição e comparação mesmo quando a medida já está disponível, com verificação quantitativa.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: 12/200=6%; padrão 4%; diferença +2 p.p.; testar ajuste. Sequência 2–1–3–4. A.",
+              "originalidade": "UFAM-022 integra comparação e correção com objetivos operacionais; o novo item exige separar medição e comparação mesmo quando a medida já está disponível, com verificação quantitativa. Comparação qualitativa com os enunciados dos 90 itens dos módulos e casos DIF anteriores; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-06-001: Conceito, objetivos e etapas do controle; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "12/200=6%; padrão 4%; diferença +2 p.p.; testar ajuste. Sequência 2–1–3–4. A.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "UFAM-022 integra comparação e correção com objetivos operacionais; o novo item exige separar medição e comparação mesmo quando a medida já está disponível, com verificação quantitativa.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; 8/200=4%, exatamente o limite.",
+            "fonteConceitual": "js/data/administracao/adm-06-lessons.js, ADM-06-001; referências metodológicas Q-REAL-ADM-06-UFAM-2026-022. Sem delimitação de competências jurídicas específicas."
+          }
+        },
+        {
+          "planoId": "2F-ADM-06-06",
+          "id": "Q-ADM-06-003-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 97,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "6+5+7=18; 18×4=72; 18×1=18; diferença 54 condicional. C integra os três momentos sem afirmar economia líquida.",
+              "distratores": "Confundir economia potencial de correção com economia líquida do sistema e assumir que uma barreira preventiva elimina todo risco. Alternativas justificadas individualmente conforme o mecanismo do erro.",
+              "explicacoes": "Fundamento, cinco comentários específicos, conceito, exemplo e desafio com solução.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-06-UNIFAP-2026-058; Q-REAL-ADM-06-UFAC-2026-053. UNIFAP-058 distingue controle de demais funções; UFAC-053 trata de parâmetros. O novo caso integra cálculo de tempo de correção e custo desconhecido, distinto da classificação temporal do item 01.",
+              "dificuldade": "Integrar conceitos em etapas: 6+5+7=18; 18×4=72; 18×1=18; diferença 54 condicional. C integra os três momentos sem afirmar economia líquida.",
+              "originalidade": "UNIFAP-058 distingue controle de demais funções; UFAC-053 trata de parâmetros. O novo caso integra cálculo de tempo de correção e custo desconhecido, distinto da classificação temporal do item 01. Comparação qualitativa com os enunciados dos 90 itens dos módulos e casos DIF anteriores; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-06-003: Controle preventivo, concomitante e posterior; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "6+5+7=18; 18×4=72; 18×1=18; diferença 54 condicional. C integra os três momentos sem afirmar economia líquida.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "UNIFAP-058 distingue controle de demais funções; UFAC-053 trata de parâmetros. O novo caso integra cálculo de tempo de correção e custo desconhecido, distinto da classificação temporal do item 01.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; o saldo será seis minutos adicionais, embora outros benefícios possam justificar o controle.",
+            "fonteConceitual": "js/data/administracao/adm-06-lessons.js, ADM-06-003; referências metodológicas Q-REAL-ADM-06-UNIFAP-2026-058; Q-REAL-ADM-06-UFAC-2026-053. Sem delimitação de competências jurídicas específicas."
+          }
+        },
+        {
+          "planoId": "2F-ADM-06-07",
+          "id": "Q-ADM-06-005-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 97,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Meta aparente=90%; confiabilidade questionada. D preserva, investiga, corrige, mede e fornece evidências; nenhuma outra opção resolve a falha de registro.",
+              "distratores": "Confundir o estado registrado com o resultado real ou alterar metas para encobrir deficiências de mensuração. Alternativas justificadas individualmente conforme o mecanismo do erro.",
+              "explicacoes": "Fundamento, cinco comentários específicos, conceito, exemplo e desafio com solução.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-06-UFAC-2026-053. UFAC-053 relaciona efetividade do controle a parâmetros e registros; o novo caso combina rastreabilidade, evidências sociais e confiabilidade de estados, distinto do denominador de pendências do DIF-002.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Meta aparente=90%; confiabilidade questionada. D preserva, investiga, corrige, mede e fornece evidências; nenhuma outra opção resolve a falha de registro.",
+              "originalidade": "UFAC-053 relaciona efetividade do controle a parâmetros e registros; o novo caso combina rastreabilidade, evidências sociais e confiabilidade de estados, distinto do denominador de pendências do DIF-002. Comparação qualitativa com os enunciados dos 90 itens dos módulos e casos DIF anteriores; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-06-005: Controle gerencial e controle da Administração Pública; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Meta aparente=90%; confiabilidade questionada. D preserva, investiga, corrige, mede e fornece evidências; nenhuma outra opção resolve a falha de registro.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "UFAC-053 relaciona efetividade do controle a parâmetros e registros; o novo caso combina rastreabilidade, evidências sociais e confiabilidade de estados, distinto do denominador de pendências do DIF-002.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "quatro pontos percentuais abaixo; investigar causas e acompanhar ações corretivas.",
+            "fonteConceitual": "js/data/administracao/adm-06-lessons.js, ADM-06-005; referências metodológicas Q-REAL-ADM-06-UFAC-2026-053. Sem delimitação de competências jurídicas específicas."
+          }
+        }
+      ]
     }
   ]
 }
