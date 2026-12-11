@@ -10826,6 +10826,1294 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-019",
+      "disciplina": "pt",
+      "modulos": [
+        "POR-07",
+        "POR-08"
+      ],
+      "arquivos": [
+        "disciplinas/pt/js/data/expansao-2f/dif-019.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-POR-07-01",
+          "id": "Q-POR-07-003-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Onde indica lugar estático; mas restringe o acesso; aonde expressa destino regido por a; má qualifica conservação.",
+              "distratores": "Escolher formas pela pronúncia, não pela função. Incorreta. Funcionar não indica destino; encaminhar a exige preposição no relativo; o adjetivo feminino adequado é má. Incorreta. Mais quantifica ou intensifica; a restrição de acesso exige a conjunção adversativa mas, sem i. Incorreta. O relativo de destino deve incorporar a preposição a; mal não funciona aqui como adjetivo feminino. Incorreta. Lugar estático pede onde, enquanto a oposição entre abertura e exigência de identificação pede mas.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFC-2026-004; Q-REAL-UFAM-2026-002. Estratégia: Diferenciar conceitos próximos. A referência orienta demanda cognitiva, sem reprodução do enunciado.",
+              "dificuldade": "Diferenciar conceitos próximos: Escolher formas pela pronúncia, não pela função. Onde indica lugar estático; mas restringe o acesso; aonde expressa destino regido por a; má qualifica conservação.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-07-003; classica; Contrastar Onde, aonde, mas, mais e demais contrastes com conceito próximo (Sistema ortográfico e emprego de letras); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Onde indica lugar estático; mas restringe o acesso; aonde expressa destino regido por a; má qualifica conservação.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFC-2026-004; Q-REAL-UFAM-2026-002. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; mal modifica conservadas, indicando modo.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-07-lessons.js; Q-REAL-IFC-2026-004; Q-REAL-UFAM-2026-002; Decreto 6.583/2008, Anexo I, Acordo Ortográfico; Decreto 7.875/2012; https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm ; https://planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7875.htm"
+          }
+        },
+        {
+          "planoId": "2F-POR-07-02",
+          "id": "Q-POR-07-004-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Março e diretora estão em minúsculas; o nome oficial antecede a sigla e p. contém o ponto abreviativo.",
+              "distratores": "Confundir escolha editorial expressa com obrigação universal. Incorreta. Meses são nomes comuns no contexto e a inicial minúscula foi explicitamente exigida pela norma editorial. Incorreta. O enunciado determina minúscula para cargos comuns; eventuais convenções honoríficas de outros documentos não se aplicam. Incorreta. A primeira menção deve desenvolver a denominação conforme o protocolo; a abreviação isolada pode dificultar a identificação. Incorreta. A norma fornecida exige p. como redução de página; a omissão do ponto contraria esse padrão.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFAM-2026-002. Estratégia: Aplicar em contexto inédito. A referência orienta demanda cognitiva, sem reprodução do enunciado.",
+              "dificuldade": "Aplicar em contexto inédito: Confundir escolha editorial expressa com obrigação universal. Março e diretora estão em minúsculas; o nome oficial antecede a sigla e p. contém o ponto abreviativo.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-07-004; classica; Selecionar aplicação válida de Uso de maiúsculas, minúsculas e abreviações em texto original de comunicação institucional ou gênero adequado; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Março e diretora estão em minúsculas; o nome oficial antecede a sigla e p. contém o ponto abreviativo.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFAM-2026-002. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não, se o referente continuar inequívoco.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-07-lessons.js; Q-REAL-UFAM-2026-002; Decreto 6.583/2008, Anexo I, Acordo Ortográfico; Decreto 7.875/2012; https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm ; https://planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7875.htm; Manual de Revisão da FUNAG, Maiúsculas e minúsculas; Reduções, abreviaturas e siglas; https://funag.gov.br/manual/index.php?title=Mai%C3%BAsculas_e_min%C3%BAsculas ; https://www.funag.gov.br/manual/index.php?title=Redu%C3%A7%C3%B5es%2C_abreviaturas_e_siglas"
+          }
+        },
+        {
+          "planoId": "2F-POR-07-03",
+          "id": "Q-POR-07-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Descrição nomeia o ato de descrever, enquanto discrição significa reserva ou prudência; a troca exige mudança semântica.",
+              "distratores": "Confundir paronímia com variantes facultativas. Incorreta. Sigilo não altera o significado de descrição; um documento confidencial pode exigir caracterização detalhada de um ambiente. Incorreta. Classe e gênero iguais não garantem sinonímia; as palavras representam conceitos distintos e têm grafias próprias. Incorreta. O substantivo relacionado ao verbo descrever é descrição, não discrição, que nomeia uma qualidade de reserva. Incorreta. A semelhança formal caracteriza paronímia, não variantes ortográficas; cada palavra possui acepção diferente no uso padrão.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFAM-2026-006; Q-REAL-UFAM-2026-002. Estratégia: Analisar condições, limites ou casos-limite. A referência orienta demanda cognitiva, sem reprodução do enunciado.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Confundir paronímia com variantes facultativas. Descrição nomeia o ato de descrever, enquanto discrição significa reserva ou prudência; a troca exige mudança semântica.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-07-005; classica; Examinar limites, requisitos ou caso-limite pertinente a Grafia de palavras e casos de dúvida recorrente; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Descrição nomeia o ato de descrever, enquanto discrição significa reserva ou prudência; a troca exige mudança semântica.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFAM-2026-006; Q-REAL-UFAM-2026-002. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Discrição, por expressar prudência.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-07-lessons.js; Q-REAL-UFAM-2026-006; Q-REAL-UFAM-2026-002; Decreto 6.583/2008, Anexo I, Acordo Ortográfico; Decreto 7.875/2012; https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm ; https://planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7875.htm"
+          }
+        },
+        {
+          "planoId": "2F-POR-07-04",
+          "id": "Q-POR-07-002-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): A oração funciona como complemento de sabemos e indaga a causa sem exigir interrogação direta. II (V): A falha do sensor é apresentada como motivo da manutenção; a conjunção causal escreve-se junta. III (F): A posição final antes do ponto torna quê tônico; a natureza indireta não suprime esse acento. IV (V): A presença do artigo e a possibilidade de substituição por o motivo evidenciam o emprego nominal.",
+              "distratores": "Decidir apenas pela presença de ponto de interrogação. Incorreta. I deve ser considerada verdadeira: A oração funciona como complemento de sabemos e indaga a causa sem exigir interrogação direta. Incorreta. II deve ser considerada verdadeira: A falha do sensor é apresentada como motivo da manutenção; a conjunção causal escreve-se junta. Incorreta. III deve ser considerada falsa: A posição final antes do ponto torna quê tônico; a natureza indireta não suprime esse acento. Incorreta. IV deve ser considerada verdadeira: A presença do artigo e a possibilidade de substituição por o motivo evidenciam o emprego nominal.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRMV-RN-2026-009; Q-REAL-UFAM-2026-002. Estratégia: Julgar proposições parcialmente corretas. A referência orienta demanda cognitiva, sem reprodução do enunciado.",
+              "dificuldade": "Julgar proposições parcialmente corretas: Decidir apenas pela presença de ponto de interrogação. I (V): A oração funciona como complemento de sabemos e indaga a causa sem exigir interrogação direta. II (V): A falha do sensor é apresentada como motivo da manutenção; a conjunção causal escreve-se junta. III (F): A posição final antes do ponto torna quê tônico; a natureza indireta não suprime esse acento. IV (V): A presença do artigo e a possibilidade de substituição por o motivo evidenciam o emprego nominal.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-07-002; afirmacoes; Julgar proposições sobre Por que, porque, por quê e porquê, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (V): A oração funciona como complemento de sabemos e indaga a causa sem exigir interrogação direta. II (V): A falha do sensor é apresentada como motivo da manutenção; a conjunção causal escreve-se junta. III (F): A posição final antes do ponto torna quê tônico; a natureza indireta não suprime esse acento. IV (V): A presença do artigo e a possibilidade de substituição por o motivo evidenciam o emprego nominal.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRMV-RN-2026-009; Q-REAL-UFAM-2026-002. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; por que equivale a pelas quais.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-07-lessons.js; Q-REAL-CRMV-RN-2026-009; Q-REAL-UFAM-2026-002; Decreto 6.583/2008, Anexo I, Acordo Ortográfico; Decreto 7.875/2012; https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm ; https://planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7875.htm"
+          }
+        },
+        {
+          "planoId": "2F-POR-07-05",
+          "id": "Q-POR-07-001-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): A duplicação gráfica representa um fonema consonantal no interior da palavra, não duas consoantes pronunciadas separadamente. II (F): A coincidência sonora parcial não autoriza trocar ç por ss; cada vocábulo possui sua grafia estabelecida. III (V): A ortografia não é transcrição fonética perfeita; pesquisa conserva a letra s apesar da realização sonora. IV (F): A pronúncia não torna grafias intercambiáveis; o sufixo -osa mantém sua forma convencional na escrita padrão.",
+              "distratores": "Deduzir toda grafia exclusivamente pela pronúncia. Incorreta. I deve ser considerada verdadeira: A duplicação gráfica representa um fonema consonantal no interior da palavra, não duas consoantes pronunciadas separadamente. Incorreta. II deve ser considerada falsa: A coincidência sonora parcial não autoriza trocar ç por ss; cada vocábulo possui sua grafia estabelecida. Incorreta. III deve ser considerada verdadeira: A ortografia não é transcrição fonética perfeita; pesquisa conserva a letra s apesar da realização sonora. Incorreta. IV deve ser considerada falsa: A pronúncia não torna grafias intercambiáveis; o sufixo -osa mantém sua forma convencional na escrita padrão.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFAM-2026-006. Estratégia: Interpretar efeitos ou detalhes discretos. A referência orienta demanda cognitiva, sem reprodução do enunciado.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Deduzir toda grafia exclusivamente pela pronúncia. I (V): A duplicação gráfica representa um fonema consonantal no interior da palavra, não duas consoantes pronunciadas separadamente. II (F): A coincidência sonora parcial não autoriza trocar ç por ss; cada vocábulo possui sua grafia estabelecida. III (V): A ortografia não é transcrição fonética perfeita; pesquisa conserva a letra s apesar da realização sonora. IV (F): A pronúncia não torna grafias intercambiáveis; o sufixo -osa mantém sua forma convencional na escrita padrão.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-07-001; vfseq; Interpretar detalhe relevante de Sistema ortográfico e emprego de letras; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "I (V): A duplicação gráfica representa um fonema consonantal no interior da palavra, não duas consoantes pronunciadas separadamente. II (F): A coincidência sonora parcial não autoriza trocar ç por ss; cada vocábulo possui sua grafia estabelecida. III (V): A ortografia não é transcrição fonética perfeita; pesquisa conserva a letra s apesar da realização sonora. IV (F): A pronúncia não torna grafias intercambiáveis; o sufixo -osa mantém sua forma convencional na escrita padrão.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFAM-2026-006. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a forma padrão é exceção.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-07-lessons.js; Q-REAL-UFAM-2026-006; Decreto 6.583/2008, Anexo I, Acordo Ortográfico; Decreto 7.875/2012; https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm ; https://planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7875.htm"
+          }
+        },
+        {
+          "planoId": "2F-POR-07-06",
+          "id": "Q-POR-07-003-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Há marca tempo decorrido, mau qualifica uso, a integra a expressão futura e inspeção é a grafia convencional.",
+              "distratores": "Resolver há/a pela pronúncia ou confundir mal e mau. Incorreta. Tempo decorrido exige haver nesse contexto; mau é contrário de bom; daqui a projeta intervalo futuro. Incorreta. Mal pode ser advérbio ou substantivo; o nome uso exige aqui o adjetivo masculino mau. Incorreta. A expressão daqui a marca distância temporal futura; haver expressa tempo transcorrido na construção em questão. Incorreta. A grafia padrão é inspeção; c sem cedilha diante de a não representa o mesmo fonema consonantal.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFAM-2026-002. Estratégia: Integrar conceitos em etapas. A referência orienta demanda cognitiva, sem reprodução do enunciado.",
+              "dificuldade": "Integrar conceitos em etapas: Resolver há/a pela pronúncia ou confundir mal e mau. Há marca tempo decorrido, mau qualifica uso, a integra a expressão futura e inspeção é a grafia convencional.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-07-003; classica; Integrar Onde, aonde, mas, mais e demais contrastes a Sistema ortográfico e emprego de letras em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Há marca tempo decorrido, mau qualifica uso, a integra a expressão futura e inspeção é a grafia convencional.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFAM-2026-002. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; mal modifica utilizados.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-07-lessons.js; Q-REAL-UFAM-2026-002; Decreto 6.583/2008, Anexo I, Acordo Ortográfico; Decreto 7.875/2012; https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm ; https://planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7875.htm"
+          }
+        },
+        {
+          "planoId": "2F-POR-07-07",
+          "id": "Q-POR-07-004-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O mês fica em minúscula, a sigla é desenvolvida, conservação usa s e acervo dispensa circunflexo.",
+              "distratores": "Corrigir apenas a ortografia ou apenas a padronização. Incorreta. Conservação relaciona-se a conservar e tem s na grafia padrão; a alternativa mantém erro lexical. Incorreta. O mês é nome comum no contexto; a inicial minúscula atende à convenção expressa do documento. Incorreta. A ortografia foi ajustada, mas a primeira ocorrência não desenvolve a denominação oficial, contrariando o protocolo. Incorreta. O nome oficial exige as iniciais estabelecidas; acervo é paroxítona terminada em o e não recebe circunflexo.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFAM-2026-002. Estratégia: Resolver situação-problema e justificar escolha. A referência orienta demanda cognitiva, sem reprodução do enunciado.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Corrigir apenas a ortografia ou apenas a padronização. O mês fica em minúscula, a sigla é desenvolvida, conservação usa s e acervo dispensa circunflexo.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-07-004; classica; Resolver situação nova sobre Uso de maiúsculas, minúsculas e abreviações articulada a Sistema ortográfico e emprego de letras em texto original de comunicação institucional ou gênero adequado; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "O mês fica em minúscula, a sigla é desenvolvida, conservação usa s e acervo dispensa circunflexo.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFAM-2026-002. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não, se CPD já foi apresentado.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-07-lessons.js; Q-REAL-UFAM-2026-002; Decreto 6.583/2008, Anexo I, Acordo Ortográfico; Decreto 7.875/2012; https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm ; https://planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7875.htm; Manual de Revisão da FUNAG, Maiúsculas e minúsculas; Reduções, abreviaturas e siglas; https://funag.gov.br/manual/index.php?title=Mai%C3%BAsculas_e_min%C3%BAsculas ; https://www.funag.gov.br/manual/index.php?title=Redu%C3%A7%C3%B5es%2C_abreviaturas_e_siglas"
+          }
+        },
+        {
+          "planoId": "2F-POR-08-01",
+          "id": "Q-POR-08-002-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A posição tônica distingue armazém de jovem; túnel recebe acento pela terminação l na classe das paroxítonas.",
+              "distratores": "Generalizar terminações sem localizar a sílaba tônica. Incorreta. Armazém tem última sílaba tônica, mas jovem tem penúltima; a terminação não determina sozinha a classe. Incorreta. Túnel tem penúltima tônica e jovem possui apenas duas sílabas; acento gráfico não define sozinho a classe. Incorreta. Cajá possui última tônica, e túnel termina em l, enquanto armazém termina em em, com regras diferentes. Incorreta. Jovem tem tonicidade em jo sem marca gráfica; túnel apresenta duas sílabas e tonicidade na primeira.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFAM-2026-008; Q-REAL-IFES-2026-010. Estratégia: Diferenciar conceitos próximos. A referência orienta demanda cognitiva, sem reprodução do enunciado.",
+              "dificuldade": "Diferenciar conceitos próximos: Generalizar terminações sem localizar a sílaba tônica. A posição tônica distingue armazém de jovem; túnel recebe acento pela terminação l na classe das paroxítonas.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-08-002; classica; Contrastar Regras de acentuação de oxítonas e paroxítonas com conceito próximo (Sílaba tônica e classificação quanto à tonicidade); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "A posição tônica distingue armazém de jovem; túnel recebe acento pela terminação l na classe das paroxítonas.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFAM-2026-008; Q-REAL-IFES-2026-010. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Papel é oxítona em l; móvel, paroxítona em l.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-08-lessons.js; Q-REAL-UFAM-2026-008; Q-REAL-IFES-2026-010; Decreto 6.583/2008, Anexo I, Acordo Ortográfico; Decreto 7.875/2012; https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm ; https://planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7875.htm"
+          }
+        },
+        {
+          "planoId": "2F-POR-08-02",
+          "id": "Q-POR-08-004-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Paroxítonas com ditongos abertos perderam acento e leem perdeu circunflexo; painéis conserva agudo por ser oxítona.",
+              "distratores": "Generalizar a supressão a todas as posições tônicas. Incorreta. Painéis é oxítona em ditongo aberto éis; a supressão nas paroxítonas não abrange essa classe. Incorreta. Assembleia é paroxítona com ditongo aberto ei, abrangida pela mesma mudança de ideia, sem exceção aplicável. Incorreta. O circunflexo de leem foi abolido na sequência ee; não se confunde com a distinção tem/têm. Incorreta. A supressão em paroxítonas com ditongos abertos não depende de gênero nem de classe nominal ou verbal.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRT-2026-015; Q-REAL-UFSC-COPERVE-2026-009. Estratégia: Aplicar em contexto inédito. A referência orienta demanda cognitiva, sem reprodução do enunciado.",
+              "dificuldade": "Aplicar em contexto inédito: Generalizar a supressão a todas as posições tônicas. Paroxítonas com ditongos abertos perderam acento e leem perdeu circunflexo; painéis conserva agudo por ser oxítona.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-08-004; classica; Selecionar aplicação válida de Acordo Ortográfico e alterações relevantes em texto original de comunicação institucional ou gênero adequado; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Paroxítonas com ditongos abertos perderam acento e leem perdeu circunflexo; painéis conserva agudo por ser oxítona.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRT-2026-015; Q-REAL-UFSC-COPERVE-2026-009. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; ideia é paroxítona.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-08-lessons.js; Q-REAL-CRT-2026-015; Q-REAL-UFSC-COPERVE-2026-009; Decreto 6.583/2008, Anexo I, Acordo Ortográfico; Decreto 7.875/2012; https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm ; https://planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7875.htm"
+          }
+        },
+        {
+          "planoId": "2F-POR-08-03",
+          "id": "Q-POR-08-001-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O contraste fabrica/fábrica desloca a sílaba tônica e muda a classe; os verbos finais compartilham posição tônica.",
+              "distratores": "Contar sílabas sem localizar a tônica. Incorreta. O número total de sílabas não determina a posição tônica; fábrica tem antepenúltima tônica e é substantivo. Incorreta. Ambos têm última sílaba tônica, mesmo que calculou não receba marca gráfica; o total de sílabas é irrelevante. Incorreta. Nesse par, a retirada do acento produz fabrica, forma verbal com tonicidade em bri, e altera a classe. Incorreta. Ambas são oxítonas; a troca modifica tempo verbal de pretérito para futuro, sem mudar posição relativa.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRT-2026-006; Q-REAL-CRMV-RN-2026-019. Estratégia: Analisar condições, limites ou casos-limite. A referência orienta demanda cognitiva, sem reprodução do enunciado.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Contar sílabas sem localizar a tônica. O contraste fabrica/fábrica desloca a sílaba tônica e muda a classe; os verbos finais compartilham posição tônica.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-08-001; classica; Examinar limites, requisitos ou caso-limite pertinente a Sílaba tônica e classificação quanto à tonicidade; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "O contraste fabrica/fábrica desloca a sílaba tônica e muda a classe; os verbos finais compartilham posição tônica.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRT-2026-006; Q-REAL-CRMV-RN-2026-019. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; sua última sílaba é tônica.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-08-lessons.js; Q-REAL-CRT-2026-006; Q-REAL-CRMV-RN-2026-019; Decreto 6.583/2008, Anexo I, Acordo Ortográfico; Decreto 7.875/2012; https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm ; https://planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7875.htm"
+          }
+        },
+        {
+          "planoId": "2F-POR-08-04",
+          "id": "Q-POR-08-003-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): O contraste temporal previsto no Acordo permite distinguir formas verbais cuja grafia básica seria igual. II (V): O Acordo mantém esse acento; em pôr o equipamento, o termo funciona como núcleo verbal. III (F): Acentua-se o i tônico em hiato, sozinho na sílaba; a terminação a não justifica essa acentuação. IV (V): A tonicidade na antepenúltima sílaba exige acento gráfico; a presença de artigo não altera a regra.",
+              "distratores": "Acertar grafia e atribuir a regra à classe errada. Incorreta. I deve ser considerada verdadeira: O contraste temporal previsto no Acordo permite distinguir formas verbais cuja grafia básica seria igual. Incorreta. II deve ser considerada verdadeira: O Acordo mantém esse acento; em pôr o equipamento, o termo funciona como núcleo verbal. Incorreta. III deve ser considerada falsa: Acentua-se o i tônico em hiato, sozinho na sílaba; a terminação a não justifica essa acentuação. Incorreta. IV deve ser considerada verdadeira: A tonicidade na antepenúltima sílaba exige acento gráfico; a presença de artigo não altera a regra.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRT-2026-007; Q-REAL-CEFET-MG-2026-009. Estratégia: Julgar proposições parcialmente corretas. A referência orienta demanda cognitiva, sem reprodução do enunciado.",
+              "dificuldade": "Julgar proposições parcialmente corretas: Acertar grafia e atribuir a regra à classe errada. I (V): O contraste temporal previsto no Acordo permite distinguir formas verbais cuja grafia básica seria igual. II (V): O Acordo mantém esse acento; em pôr o equipamento, o termo funciona como núcleo verbal. III (F): Acentua-se o i tônico em hiato, sozinho na sílaba; a terminação a não justifica essa acentuação. IV (V): A tonicidade na antepenúltima sílaba exige acento gráfico; a presença de artigo não altera a regra.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-08-003; afirmacoes; Julgar proposições sobre Proparoxítonas, hiatos e acentos diferenciais, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (V): O contraste temporal previsto no Acordo permite distinguir formas verbais cuja grafia básica seria igual. II (V): O Acordo mantém esse acento; em pôr o equipamento, o termo funciona como núcleo verbal. III (F): Acentua-se o i tônico em hiato, sozinho na sílaba; a terminação a não justifica essa acentuação. IV (V): A tonicidade na antepenúltima sílaba exige acento gráfico; a presença de artigo não altera a regra.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRT-2026-007; Q-REAL-CEFET-MG-2026-009. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; o i tônico em hiato admite s na sílaba.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-08-lessons.js; Q-REAL-CRT-2026-007; Q-REAL-CEFET-MG-2026-009; Decreto 6.583/2008, Anexo I, Acordo Ortográfico; Decreto 7.875/2012; https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm ; https://planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7875.htm"
+          }
+        },
+        {
+          "planoId": "2F-POR-08-05",
+          "id": "Q-POR-08-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): A repetição da mesma vogal na fronteira exige hífen na formação regular com micro-. II (F): Na união de prefixo terminado em vogal com base iniciada em r, geralmente duplica-se r sem hífen. III (V): A presença de h inicial justifica o hífen nessa formação prefixal, conforme a regra geral do Acordo. IV (F): O final o e o inicial e são vogais distintas; nesse caso regular a união dispensa hífen.",
+              "distratores": "Generalizar hífen para todo encontro vocálico ou antes de r. Incorreta. I deve ser considerada verdadeira: A repetição da mesma vogal na fronteira exige hífen na formação regular com micro-. Incorreta. II deve ser considerada falsa: Na união de prefixo terminado em vogal com base iniciada em r, geralmente duplica-se r sem hífen. Incorreta. III deve ser considerada verdadeira: A presença de h inicial justifica o hífen nessa formação prefixal, conforme a regra geral do Acordo. Incorreta. IV deve ser considerada falsa: O final o e o inicial e são vogais distintas; nesse caso regular a união dispensa hífen.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-PROCON-RJ-2026-006; Q-REAL-CEFET-MG-2026-004. Estratégia: Interpretar efeitos ou detalhes discretos. A referência orienta demanda cognitiva, sem reprodução do enunciado.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Generalizar hífen para todo encontro vocálico ou antes de r. I (V): A repetição da mesma vogal na fronteira exige hífen na formação regular com micro-. II (F): Na união de prefixo terminado em vogal com base iniciada em r, geralmente duplica-se r sem hífen. III (V): A presença de h inicial justifica o hífen nessa formação prefixal, conforme a regra geral do Acordo. IV (F): O final o e o inicial e são vogais distintas; nesse caso regular a união dispensa hífen.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-08-005; vfseq; Interpretar detalhe relevante de Hífen em prefixos e palavras compostas; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "I (V): A repetição da mesma vogal na fronteira exige hífen na formação regular com micro-. II (F): Na união de prefixo terminado em vogal com base iniciada em r, geralmente duplica-se r sem hífen. III (V): A presença de h inicial justifica o hífen nessa formação prefixal, conforme a regra geral do Acordo. IV (F): O final o e o inicial e são vogais distintas; nesse caso regular a união dispensa hífen.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-PROCON-RJ-2026-006; Q-REAL-CEFET-MG-2026-004. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Antissintético, com ss e sem hífen.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-08-lessons.js; Q-REAL-PROCON-RJ-2026-006; Q-REAL-CEFET-MG-2026-004; Decreto 6.583/2008, Anexo I, Acordo Ortográfico; Decreto 7.875/2012; https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm ; https://planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7875.htm"
+          }
+        },
+        {
+          "planoId": "2F-POR-08-06",
+          "id": "Q-POR-08-002-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A posição tônica é verificada antes da terminação; a sílaba pa de rapaz torna-se penúltima no plural.",
+              "distratores": "Transferir automaticamente o acento do singular ao plural. Incorreta. Hifens tem penúltima tônica; a regra de oxítonas em em/ens não se aplica a essa paroxítona. Incorreta. Fácil tem penúltima tônica e terminação l; rapaz tem última tônica e terminação z, sem acento gráfico. Incorreta. A tônica pa é penúltima em rapazes; número de sílabas e plural não justificam classificação como proparoxítona. Incorreta. A terminação en do singular torna-se ens no plural; a paroxítona hifens não recebe o acento do singular.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CEFET-MG-2026-002. Q-REAL-UFMG-2026-006 não localizada na consulta; mantida como referência planejada não examinada. Estratégia: Integrar conceitos em etapas. A referência orienta demanda cognitiva, sem reprodução do enunciado.",
+              "dificuldade": "Integrar conceitos em etapas: Transferir automaticamente o acento do singular ao plural. A posição tônica é verificada antes da terminação; a sílaba pa de rapaz torna-se penúltima no plural.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-08-002; classica; Integrar Regras de acentuação de oxítonas e paroxítonas a Sílaba tônica e classificação quanto à tonicidade em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A posição tônica é verificada antes da terminação; a sílaba pa de rapaz torna-se penúltima no plural.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CEFET-MG-2026-002. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; é oxítona terminada em ens.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-08-lessons.js; Q-REAL-CEFET-MG-2026-002; Decreto 6.583/2008, Anexo I, Acordo Ortográfico; Decreto 7.875/2012; https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm ; https://planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7875.htm"
+          }
+        },
+        {
+          "planoId": "2F-POR-08-07",
+          "id": "Q-POR-08-004-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Herói conserva agudo de oxítona; ideia e voos perderam acentos; plateia singular exige vê com circunflexo.",
+              "distratores": "Eliminar todo circunflexo ou tratar coletivo singular como plural. Incorreta. O ditongo aberto de herói está na sílaba final tônica; a supressão não se estende às oxítonas. Incorreta. Ideia é paroxítona com ditongo aberto ei e perdeu o acento; não há exceção aplicável nesse caso. Incorreta. Plateia é núcleo singular; exige vê, e vêem também não corresponde à grafia atual da terceira pessoa plural. Incorreta. O Acordo suprimiu o circunflexo de voos; a versão mantém uma grafia anterior que deve ser atualizada.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRT-2026-011; Q-REAL-UFSC-COPERVE-2026-009. Estratégia: Resolver situação-problema e justificar escolha. A referência orienta demanda cognitiva, sem reprodução do enunciado.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Eliminar todo circunflexo ou tratar coletivo singular como plural. Herói conserva agudo de oxítona; ideia e voos perderam acentos; plateia singular exige vê com circunflexo.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-08-004; classica; Resolver situação nova sobre Acordo Ortográfico e alterações relevantes articulada a Sílaba tônica e classificação quanto à tonicidade em texto original de comunicação institucional ou gênero adequado; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Herói conserva agudo de oxítona; ideia e voos perderam acentos; plateia singular exige vê com circunflexo.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRT-2026-011; Q-REAL-UFSC-COPERVE-2026-009. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Veem, terceira pessoa plural sem circunflexo.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-08-lessons.js; Q-REAL-CRT-2026-011; Q-REAL-UFSC-COPERVE-2026-009; Decreto 6.583/2008, Anexo I, Acordo Ortográfico; Decreto 7.875/2012; https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm ; https://planalto.gov.br/ccivil_03/_ato2011-2014/2012/decreto/d7875.htm"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-020",
+      "disciplina": "pt",
+      "modulos": [
+        "POR-09",
+        "POR-10"
+      ],
+      "arquivos": [
+        "disciplinas/pt/js/data/expansao-2f/dif-020.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-POR-09-01",
+          "id": "Q-POR-09-003-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Guarda e chuva preservam formas; planalto altera as bases plano e alto; re- acrescenta sentido; s flexiona número.",
+              "distratores": "Usar hífen como critério absoluto de composição. Incorreta. O critério é integridade substancial das bases, não o hífen; planalto apresenta alteração na fronteira lexical. Incorreta. Chuva e alto são bases lexicais autônomas nesses compostos, não elementos flexionais ou sufixos de derivação. Incorreta. Re- é prefixo e não palavra independente; livraria pertence à família de livro, recebendo depois plural. Incorreta. Os dois primeiros têm duas bases; livraria contém formação derivacional anterior à marca flexional de número.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFT-COPESE-2026-010. Estratégia: Diferenciar conceitos próximos. A referência orienta demanda cognitiva, sem reprodução do enunciado.",
+              "dificuldade": "Diferenciar conceitos próximos: Usar hífen como critério absoluto de composição. Guarda e chuva preservam formas; planalto altera as bases plano e alto; re- acrescenta sentido; s flexiona número.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-09-003; classica; Contrastar Composição por justaposição e aglutinação com conceito próximo (Radical, afixos e desinências); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Guarda e chuva preservam formas; planalto altera as bases plano e alto; re- acrescenta sentido; s flexiona número.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFT-COPESE-2026-010. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; marca número plural.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-09-lessons.js; Q-REAL-UFT-COPESE-2026-010"
+          }
+        },
+        {
+          "planoId": "2F-POR-09-02",
+          "id": "Q-POR-09-004-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "As iniciais representam uma denominação, foto reduz uma palavra, bipe imita som e software veio de outra língua.",
+              "distratores": "Chamar toda forma curta de sigla. Incorreta. ROC reúne iniciais, foto reduz um vocábulo, bipe não reúne bases e software é unidade lexical emprestada. Incorreta. Foto não reúne iniciais de expressão múltipla; o texto explicita a motivação sonora de bipe. Incorreta. A sigla representa três palavras; foto e bipe são unidades lexicais autônomas, não marcas de flexão. Incorreta. A pronúncia de iniciais não constitui imitação sonora; software é empréstimo e foto resulta de redução vocabular.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-PROCON-RJ-2026-009. Estratégia: Aplicar em contexto inédito. A referência orienta demanda cognitiva, sem reprodução do enunciado.",
+              "dificuldade": "Aplicar em contexto inédito: Chamar toda forma curta de sigla. As iniciais representam uma denominação, foto reduz uma palavra, bipe imita som e software veio de outra língua.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-09-004; classica; Selecionar aplicação válida de Abreviação, siglas e outros processos em texto original de comunicação institucional ou gênero adequado; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "As iniciais representam uma denominação, foto reduz uma palavra, bipe imita som e software veio de outra língua.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-PROCON-RJ-2026-009. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim, na classificação que distingue acrônimos pronunciáveis.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-09-lessons.js; Q-REAL-PROCON-RJ-2026-009; Manual de Revisão da FUNAG, Maiúsculas e minúsculas; Reduções, abreviaturas e siglas; https://funag.gov.br/manual/index.php?title=Mai%C3%BAsculas_e_min%C3%BAsculas ; https://www.funag.gov.br/manual/index.php?title=Redu%C3%A7%C3%B5es%2C_abreviaturas_e_siglas"
+          }
+        },
+        {
+          "planoId": "2F-POR-09-03",
+          "id": "Q-POR-09-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A nova execução confirma o valor de repetição; digital e vend- constituem bases lexicais diferentes.",
+              "distratores": "Confundir parentesco lexical com tema comum. Incorreta. Um prefixo pode integrar famílias diferentes; identidade gráfica parcial não basta para estabelecer parentesco entre palavras. Incorreta. A coocorrência temática não estabelece relação morfológica; digitalização relaciona-se a digitalizar, e vendedor, ao verbo vender. Incorreta. O texto explicita a repetição de digitalizar; negar o estado digital contraria o processo descrito no relatório. Incorreta. Digitalização é substantivo derivado, não forma verbal flexionada; re- é prefixo lexical, não desinência temporal.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFT-COPESE-2026-010. Estratégia: Analisar condições, limites ou casos-limite. A referência orienta demanda cognitiva, sem reprodução do enunciado.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Confundir parentesco lexical com tema comum. A nova execução confirma o valor de repetição; digital e vend- constituem bases lexicais diferentes.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-09-005; classica; Examinar limites, requisitos ou caso-limite pertinente a Famílias de palavras e sentido dos afixos; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A nova execução confirma o valor de repetição; digital e vend- constituem bases lexicais diferentes.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFT-COPESE-2026-010. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; é necessário verificar base e sentido.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-09-lessons.js; Q-REAL-UFT-COPESE-2026-010"
+          }
+        },
+        {
+          "planoId": "2F-POR-09-04",
+          "id": "Q-POR-09-001-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): A marca de número distingue pesquisadoras de pesquisadora sem criar uma nova atividade ou um novo lexema. II (F): O segmento marca pretérito imperfeito verbal; sua função e posição não correspondem a prefixo de negação. III (V): A oposição relatório/relatórios é flexional; o s não acrescenta significado lexical de produção do documento. IV (F): São formas verbais com diferenças de tempo, aspecto e pessoa ou número; não são flexões nominais.",
+              "distratores": "Confundir posição e função dos morfemas. Incorreta. I deve ser considerada verdadeira: A marca de número distingue pesquisadoras de pesquisadora sem criar uma nova atividade ou um novo lexema. Incorreta. II deve ser considerada falsa: O segmento marca pretérito imperfeito verbal; sua função e posição não correspondem a prefixo de negação. Incorreta. III deve ser considerada verdadeira: A oposição relatório/relatórios é flexional; o s não acrescenta significado lexical de produção do documento. Incorreta. IV deve ser considerada falsa: São formas verbais com diferenças de tempo, aspecto e pessoa ou número; não são flexões nominais.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-PROCON-RJ-2026-009. Estratégia: Julgar proposições parcialmente corretas. A referência orienta demanda cognitiva, sem reprodução do enunciado.",
+              "dificuldade": "Julgar proposições parcialmente corretas: Confundir posição e função dos morfemas. I (V): A marca de número distingue pesquisadoras de pesquisadora sem criar uma nova atividade ou um novo lexema. II (F): O segmento marca pretérito imperfeito verbal; sua função e posição não correspondem a prefixo de negação. III (V): A oposição relatório/relatórios é flexional; o s não acrescenta significado lexical de produção do documento. IV (F): São formas verbais com diferenças de tempo, aspecto e pessoa ou número; não são flexões nominais.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-09-001; afirmacoes; Julgar proposições sobre Radical, afixos e desinências, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (V): A marca de número distingue pesquisadoras de pesquisadora sem criar uma nova atividade ou um novo lexema. II (F): O segmento marca pretérito imperfeito verbal; sua função e posição não correspondem a prefixo de negação. III (V): A oposição relatório/relatórios é flexional; o s não acrescenta significado lexical de produção do documento. IV (F): São formas verbais com diferenças de tempo, aspecto e pessoa ou número; não são flexões nominais.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-PROCON-RJ-2026-009. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; expressa número nominal.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-09-lessons.js; Q-REAL-PROCON-RJ-2026-009"
+          }
+        },
+        {
+          "planoId": "2F-POR-09-05",
+          "id": "Q-POR-09-002-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): In- introduz negação da qualidade indicada pela base feliz e não funciona como marca de número. II (V): O sufixo forma um advérbio a partir da base adjetiva; não é marca de pessoa verbal. III (F): Infeliz e felizmente existem autonomamente, de modo que a coexistência de afixos não exige acréscimo simultâneo. IV (V): A formação verbal com o sentido indicado depende da combinação a- e -ecer em relação a noite.",
+              "distratores": "Classificar como parassíntese toda forma com dois afixos. Incorreta. I deve ser considerada verdadeira: In- introduz negação da qualidade indicada pela base feliz e não funciona como marca de número. Incorreta. II deve ser considerada verdadeira: O sufixo forma um advérbio a partir da base adjetiva; não é marca de pessoa verbal. Incorreta. III deve ser considerada falsa: Infeliz e felizmente existem autonomamente, de modo que a coexistência de afixos não exige acréscimo simultâneo. Incorreta. IV deve ser considerada verdadeira: A formação verbal com o sentido indicado depende da combinação a- e -ecer em relação a noite.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFT-COPESE-2026-010. Estratégia: Interpretar efeitos ou detalhes discretos. A referência orienta demanda cognitiva, sem reprodução do enunciado.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Classificar como parassíntese toda forma com dois afixos. I (V): In- introduz negação da qualidade indicada pela base feliz e não funciona como marca de número. II (V): O sufixo forma um advérbio a partir da base adjetiva; não é marca de pessoa verbal. III (F): Infeliz e felizmente existem autonomamente, de modo que a coexistência de afixos não exige acréscimo simultâneo. IV (V): A formação verbal com o sentido indicado depende da combinação a- e -ecer em relação a noite.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-09-002; vfseq; Interpretar detalhe relevante de Derivação prefixal, sufixal e parassintética; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "I (V): In- introduz negação da qualidade indicada pela base feliz e não funciona como marca de número. II (V): O sufixo forma um advérbio a partir da base adjetiva; não é marca de pessoa verbal. III (F): Infeliz e felizmente existem autonomamente, de modo que a coexistência de afixos não exige acréscimo simultâneo. IV (V): A formação verbal com o sentido indicado depende da combinação a- e -ecer em relação a noite.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFT-COPESE-2026-010. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; desnecessário existe e admite -mente.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-09-lessons.js; Q-REAL-UFT-COPESE-2026-010"
+          }
+        },
+        {
+          "planoId": "2F-POR-09-06",
+          "id": "Q-POR-09-003-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "As bases de passatempo e guarda-chuva permanecem reconhecíveis; aguardente apresenta alteração, e s em guarda-chuvas marca número.",
+              "distratores": "Confundir ausência de hífen com aglutinação. Incorreta. A ausência de hífen e a terminação não definem composição; a alteração de água na união caracteriza aglutinação. Incorreta. Chuva é base lexical e guarda-chuva é composto; passatempos flexiona o composto passatempo, não apenas tempo. Incorreta. Ardente constitui base lexical adjetiva, não marca de gênero; a união produz palavra composta com alteração formal. Incorreta. A justaposição permite reunir bases sem perda substancial; passatempo e guarda-chuva não se tornam aglutinações por serem compostos.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFT-COPESE-2026-010. Estratégia: Integrar conceitos em etapas. A referência orienta demanda cognitiva, sem reprodução do enunciado.",
+              "dificuldade": "Integrar conceitos em etapas: Confundir ausência de hífen com aglutinação. As bases de passatempo e guarda-chuva permanecem reconhecíveis; aguardente apresenta alteração, e s em guarda-chuvas marca número.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-09-003; classica; Integrar Composição por justaposição e aglutinação a Radical, afixos e desinências em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "As bases de passatempo e guarda-chuva permanecem reconhecíveis; aguardente apresenta alteração, e s em guarda-chuvas marca número.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFT-COPESE-2026-010. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; flexiona o composto já formado.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-09-lessons.js; Q-REAL-UFT-COPESE-2026-010"
+          }
+        },
+        {
+          "planoId": "2F-POR-09-07",
+          "id": "Q-POR-09-004-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "NAT representa iniciais, micro reduz uma palavra e reconfiguração integra a família de configurar com valor de repetição.",
+              "distratores": "Tratar qualquer segmento breve como abreviação. Incorreta. NAT não expressa categoria flexional; micro funciona aqui como nome reduzido e não como elemento preso. Incorreta. Micro não representa iniciais de expressão múltipla; reconfiguração é derivação, sem condensação de uma denominação. Incorreta. O tema não determina formação; os dados explicitam sigla, redução de vocábulo e derivação em português. Incorreta. Re- indica nova execução do ajuste; sua supressão elimina esse conteúdo sem alterar a categoria de número.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-PROCON-RJ-2026-009. Estratégia: Resolver situação-problema e justificar escolha. A referência orienta demanda cognitiva, sem reprodução do enunciado.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Tratar qualquer segmento breve como abreviação. NAT representa iniciais, micro reduz uma palavra e reconfiguração integra a família de configurar com valor de repetição.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-09-004; classica; Resolver situação nova sobre Abreviação, siglas e outros processos articulada a Radical, afixos e desinências em texto original de comunicação institucional ou gênero adequado; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "NAT representa iniciais, micro reduz uma palavra e reconfiguração integra a família de configurar com valor de repetição.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-PROCON-RJ-2026-009. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; integra a formação lexical.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-09-lessons.js; Q-REAL-PROCON-RJ-2026-009; Manual de Revisão da FUNAG, Maiúsculas e minúsculas; Reduções, abreviaturas e siglas; https://funag.gov.br/manual/index.php?title=Mai%C3%BAsculas_e_min%C3%BAsculas ; https://www.funag.gov.br/manual/index.php?title=Redu%C3%A7%C3%B5es%2C_abreviaturas_e_siglas"
+          }
+        },
+        {
+          "planoId": "2F-POR-10-01",
+          "id": "Q-POR-10-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O gênero gramatical permanece feminino independentemente do sexo, e os artigos marcam determinação de formas diferentes.",
+              "distratores": "Alterar concordância segundo sexo em vez de gênero gramatical. Incorreta. Substantivos sobrecomuns têm gênero gramatical fixo; o sexo do referente não exige alteração dos determinantes femininos. Incorreta. Artigos determinam substantivos; não modificam automaticamente a classe lexical nem impõem leitura numérica contrastiva ao contexto. Incorreta. A possibilidade de referir ambos os sexos não basta; vítima não alterna artigo masculino e feminino nesse uso. Incorreta. O indefinido apresenta uma entidade não individualizada, enquanto o definido indica referente presumido acessível ou determinado.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFC-2026-008; Q-REAL-CRT-2026-001. Estratégia: Diferenciar conceitos próximos. A referência orienta demanda cognitiva, sem reprodução do enunciado.",
+              "dificuldade": "Diferenciar conceitos próximos: Alterar concordância segundo sexo em vez de gênero gramatical. O gênero gramatical permanece feminino independentemente do sexo, e os artigos marcam determinação de formas diferentes.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-10-001; classica; Contrastar Substantivo: classificação e flexões com conceito próximo (Artigos e efeitos de determinação); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "O gênero gramatical permanece feminino independentemente do sexo, e os artigos marcam determinação de formas diferentes.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFC-2026-008; Q-REAL-CRT-2026-001. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "O determinante distingue gênero de um substantivo comum de dois gêneros.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-10-lessons.js; Q-REAL-IFC-2026-008; Q-REAL-CRT-2026-001"
+          }
+        },
+        {
+          "planoId": "2F-POR-10-02",
+          "id": "Q-POR-10-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Um introduz entidade; o recupera o referente; conveniados restringe a categoria genérica autorizada no último período.",
+              "distratores": "Confundir definição com autorização universal. Incorreta. O indefinido repetido pode introduzir outra entidade; não assegura a retomada inequívoca estabelecida pelo artigo definido. Incorreta. A restrição vem do adjetivo conveniados; a eliminação desse modificador amplia potencialmente a categoria abrangida pela autorização. Incorreta. A primeira forma plural introduz um conjunto, não um solicitante singular; a retomada passa a exigir esclarecimento. Incorreta. A omissão pode produzir leitura genérica ou telegráfica; não estabelece a progressão de introdução e retomada individual.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFC-2026-008; Q-REAL-UFSC-COPERVE-2026-009. Estratégia: Aplicar em contexto inédito. A referência orienta demanda cognitiva, sem reprodução do enunciado.",
+              "dificuldade": "Aplicar em contexto inédito: Confundir definição com autorização universal. Um introduz entidade; o recupera o referente; conveniados restringe a categoria genérica autorizada no último período.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-10-002; classica; Selecionar aplicação válida de Artigos e efeitos de determinação em texto original de comunicação institucional ou gênero adequado; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Um introduz entidade; o recupera o referente; conveniados restringe a categoria genérica autorizada no último período.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFC-2026-008; Q-REAL-UFSC-COPERVE-2026-009. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; outro introduz um referente diferente.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-10-lessons.js; Q-REAL-IFC-2026-008; Q-REAL-UFSC-COPERVE-2026-009"
+          }
+        },
+        {
+          "planoId": "2F-POR-10-03",
+          "id": "Q-POR-10-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Digital caracteriza formato; digitalizado indica resultado de processo; a equivalência depende da coincidência efetiva dos dois conjuntos.",
+              "distratores": "Confundir função adjetiva com sinonímia. Incorreta. A função adjetiva comum não assegura identidade semântica; as formas estabelecem propriedades e extensões potencialmente diferentes. Incorreta. Particípios podem qualificar substantivos, e os conjuntos podem coincidir em contexto que imponha a mesma propriedade. Incorreta. A existência de documento nascido digital demonstra que formato digital não implica um processo prévio de digitalização. Incorreta. A exclusão impede a coincidência das classes e faz a substituição selecionar um conjunto diferente de documentos.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFC-2026-008; Q-REAL-CRMV-RN-2026-019. Estratégia: Analisar condições, limites ou casos-limite. A referência orienta demanda cognitiva, sem reprodução do enunciado.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Confundir função adjetiva com sinonímia. Digital caracteriza formato; digitalizado indica resultado de processo; a equivalência depende da coincidência efetiva dos dois conjuntos.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-10-003; classica; Examinar limites, requisitos ou caso-limite pertinente a Adjetivos, locuções e valor discursivo; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Digital caracteriza formato; digitalizado indica resultado de processo; a equivalência depende da coincidência efetiva dos dois conjuntos.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFC-2026-008; Q-REAL-CRMV-RN-2026-019. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; pode ter nascido digital.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-10-lessons.js; Q-REAL-IFC-2026-008; Q-REAL-CRMV-RN-2026-019"
+          }
+        },
+        {
+          "planoId": "2F-POR-10-04",
+          "id": "Q-POR-10-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): Novas flexiona gênero e número; cadastrais manifesta plural, embora possua forma comum para os dois gêneros. II (V): Mapa tem gênero masculino apesar da terminação a; os adjetivos flexionáveis acompanham seu gênero e número. III (F): O adjetivo simples mantém a forma no plural; determinante e substantivo já manifestam o número do sintagma. IV (V): O núcleo singular determina artigo e modificadores; cadastrais passa a cadastral e novas passa a nova.",
+              "distratores": "Inferir gênero pela terminação ou pluralizar adjetivo invariável. Incorreta. I deve ser considerada verdadeira: Novas flexiona gênero e número; cadastrais manifesta plural, embora possua forma comum para os dois gêneros. Incorreta. II deve ser considerada verdadeira: Mapa tem gênero masculino apesar da terminação a; os adjetivos flexionáveis acompanham seu gênero e número. Incorreta. III deve ser considerada falsa: O adjetivo simples mantém a forma no plural; determinante e substantivo já manifestam o número do sintagma. Incorreta. IV deve ser considerada verdadeira: O núcleo singular determina artigo e modificadores; cadastrais passa a cadastral e novas passa a nova.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFC-2026-008; Q-REAL-UNIFAE-2026-005. Estratégia: Julgar proposições parcialmente corretas. A referência orienta demanda cognitiva, sem reprodução do enunciado.",
+              "dificuldade": "Julgar proposições parcialmente corretas: Inferir gênero pela terminação ou pluralizar adjetivo invariável. I (V): Novas flexiona gênero e número; cadastrais manifesta plural, embora possua forma comum para os dois gêneros. II (V): Mapa tem gênero masculino apesar da terminação a; os adjetivos flexionáveis acompanham seu gênero e número. III (F): O adjetivo simples mantém a forma no plural; determinante e substantivo já manifestam o número do sintagma. IV (V): O núcleo singular determina artigo e modificadores; cadastrais passa a cadastral e novas passa a nova.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-10-005; afirmacoes; Julgar proposições sobre Relações de concordância no sintagma nominal, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (V): Novas flexiona gênero e número; cadastrais manifesta plural, embora possua forma comum para os dois gêneros. II (V): Mapa tem gênero masculino apesar da terminação a; os adjetivos flexionáveis acompanham seu gênero e número. III (F): O adjetivo simples mantém a forma no plural; determinante e substantivo já manifestam o número do sintagma. IV (V): O núcleo singular determina artigo e modificadores; cadastrais passa a cadastral e novas passa a nova.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFC-2026-008; Q-REAL-UNIFAE-2026-005. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Mapas simples, com a forma simples mantida.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-10-lessons.js; Q-REAL-IFC-2026-008; Q-REAL-UNIFAE-2026-005"
+          }
+        },
+        {
+          "planoId": "2F-POR-10-05",
+          "id": "Q-POR-10-004-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): A forma menor estabelece comparação de tamanho sem necessidade de construção analítica com mais nesse contexto. II (F): O diminutivo pode expressar atenuação avaliativa ou ironia, especialmente quando contrasta com a gravidade do fato narrado. III (V): Azul forma plural azuis, mas apresenta a mesma forma para substantivos masculinos e femininos no singular. IV (F): Gravíssimo é superlativo absoluto sintético e intensifica a avaliação, de modo que não é semanticamente neutro.",
+              "distratores": "Interpretar diminutivo apenas literalmente ou atribuir gênero formal a todo adjetivo. Incorreta. I deve ser considerada verdadeira: A forma menor estabelece comparação de tamanho sem necessidade de construção analítica com mais nesse contexto. Incorreta. II deve ser considerada falsa: O diminutivo pode expressar atenuação avaliativa ou ironia, especialmente quando contrasta com a gravidade do fato narrado. Incorreta. III deve ser considerada verdadeira: Azul forma plural azuis, mas apresenta a mesma forma para substantivos masculinos e femininos no singular. Incorreta. IV deve ser considerada falsa: Gravíssimo é superlativo absoluto sintético e intensifica a avaliação, de modo que não é semanticamente neutro.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFC-2026-008; Q-REAL-CEFET-MG-2026-009. Estratégia: Interpretar efeitos ou detalhes discretos. A referência orienta demanda cognitiva, sem reprodução do enunciado.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Interpretar diminutivo apenas literalmente ou atribuir gênero formal a todo adjetivo. I (V): A forma menor estabelece comparação de tamanho sem necessidade de construção analítica com mais nesse contexto. II (F): O diminutivo pode expressar atenuação avaliativa ou ironia, especialmente quando contrasta com a gravidade do fato narrado. III (V): Azul forma plural azuis, mas apresenta a mesma forma para substantivos masculinos e femininos no singular. IV (F): Gravíssimo é superlativo absoluto sintético e intensifica a avaliação, de modo que não é semanticamente neutro.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-10-004; vfseq; Interpretar detalhe relevante de Flexão nominal e graus; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "I (V): A forma menor estabelece comparação de tamanho sem necessidade de construção analítica com mais nesse contexto. II (F): O diminutivo pode expressar atenuação avaliativa ou ironia, especialmente quando contrasta com a gravidade do fato narrado. III (V): Azul forma plural azuis, mas apresenta a mesma forma para substantivos masculinos e femininos no singular. IV (F): Gravíssimo é superlativo absoluto sintético e intensifica a avaliação, de modo que não é semanticamente neutro.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFC-2026-008; Q-REAL-CEFET-MG-2026-009. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; um é sintético, o outro analítico.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-10-lessons.js; Q-REAL-IFC-2026-008; Q-REAL-CEFET-MG-2026-009"
+          }
+        },
+        {
+          "planoId": "2F-POR-10-06",
+          "id": "Q-POR-10-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A alternância de artigos distingue gênero em intérprete; pessoa mantém feminino, e seguinte marca sucessão, não retomada.",
+              "distratores": "Tratar todo artigo definido como retomada obrigatória. Incorreta. Intérprete admite determinantes de ambos os gêneros, ao contrário de pessoa, que apresenta gênero gramatical fixo. Incorreta. Pessoa mantém feminino independentemente do sexo; o artigo concorda com o gênero gramatical do núcleo nominal. Incorreta. Definidos podem identificar referentes por descrição contextual; seguinte distingue outro integrante da sequência em relação à primeira profissional. Incorreta. Os artigos são palavras externas ao substantivo, marcam gênero e determinação, não constituem desinências internas do nome.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFC-2026-008; Q-REAL-CEFET-MG-2026-002. Estratégia: Integrar conceitos em etapas. A referência orienta demanda cognitiva, sem reprodução do enunciado.",
+              "dificuldade": "Integrar conceitos em etapas: Tratar todo artigo definido como retomada obrigatória. A alternância de artigos distingue gênero em intérprete; pessoa mantém feminino, e seguinte marca sucessão, não retomada.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-10-001; classica; Integrar Substantivo: classificação e flexões a Artigos e efeitos de determinação em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A alternância de artigos distingue gênero em intérprete; pessoa mantém feminino, e seguinte marca sucessão, não retomada.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFC-2026-008; Q-REAL-CEFET-MG-2026-002. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; pessoa mantém gênero feminino gramatical.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-10-lessons.js; Q-REAL-IFC-2026-008; Q-REAL-CEFET-MG-2026-002"
+          }
+        },
+        {
+          "planoId": "2F-POR-10-07",
+          "id": "Q-POR-10-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O demonstrativo fixa a obrigação individual; somente com habilitados delimita explicitamente a classe autorizada a receber acesso.",
+              "distratores": "Generalizar obrigação individual ou eliminar adjetivo restritivo. Incorreta. O plural amplia fato e obrigação a vários indivíduos, contrariando a ocorrência individual que a direção confirmou. Incorreta. A repetição do indefinido não fixa a identidade, e todos elimina a restrição de habilitação da regra. Incorreta. A revisão atribui habilitação ao primeiro candidato sem evidência e elimina a propriedade restritiva na regra de acesso. Incorreta. A obrigação é transferida à classe dos habilitados e o acesso é prometido individualmente sem comprovação de habilitação.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFC-2026-008; Q-REAL-UFSC-COPERVE-2026-009. Estratégia: Resolver situação-problema e justificar escolha. A referência orienta demanda cognitiva, sem reprodução do enunciado.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Generalizar obrigação individual ou eliminar adjetivo restritivo. O demonstrativo fixa a obrigação individual; somente com habilitados delimita explicitamente a classe autorizada a receber acesso.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-10-002; classica; Resolver situação nova sobre Artigos e efeitos de determinação articulada a Adjetivos, locuções e valor discursivo em texto original de comunicação institucional ou gênero adequado; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "O demonstrativo fixa a obrigação individual; somente com habilitados delimita explicitamente a classe autorizada a receber acesso.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFC-2026-008; Q-REAL-UFSC-COPERVE-2026-009. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a expressão passa a designar uma classe mais ampla.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-10-lessons.js; Q-REAL-IFC-2026-008; Q-REAL-UFSC-COPERVE-2026-009"
+          }
+        }
+      ]
     }
   ]
 }
