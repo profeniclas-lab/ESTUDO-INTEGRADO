@@ -14690,6 +14690,1294 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-025",
+      "disciplina": "pt",
+      "modulos": [
+        "POR-19",
+        "POR-20"
+      ],
+      "arquivos": [
+        "disciplinas/pt/js/data/expansao-2f/dif-025.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-POR-19-01",
+          "id": "Q-POR-19-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O infinitivo situa temporalmente as ações; as demais predicações relacionam-se por justaposição, adição e oposição, respectivamente.",
+              "distratores": "Confundir ausência de conjunção com coordenação obrigatória. Incorreta. A ausência de conjunção não exclui subordinação: o infinitivo exprime circunstância temporal em relação à predicação principal. Incorreta. Lacrou não contém relativo nem caracteriza caixa como antecedente; seu sujeito recuperável é a técnica e a oração é coordenada. Incorreta. A comunicação é apresentada como ação realizada e coordenada por e; mas estabelece oposição por coordenação, não subordinação. Incorreta. A identidade do agente não define o vínculo sintático; existe reduzida temporal e há coordenação sem conjunção.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFMG-2026-005. Estratégia: Diferenciar conceitos próximos. Aplicação contextual e comparação de critérios sem reprodução da prova. Convenções tradicionais de colocação delimitadas quando pertinentes.",
+              "dificuldade": "Diferenciar conceitos próximos: Confundir ausência de conjunção com coordenação obrigatória. O infinitivo situa temporalmente as ações; as demais predicações relacionam-se por justaposição, adição e oposição, respectivamente.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-19-001; classica; Contrastar Orações coordenadas sindéticas e assindéticas com conceito próximo (Orações reduzidas, desenvolvidas e reescritas); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "O infinitivo situa temporalmente as ações; as demais predicações relacionam-se por justaposição, adição e oposição, respectivamente.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFMG-2026-005. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; permanece subordinada temporal, agora desenvolvida.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-19-lessons.js; Q-REAL-UFMG-2026-005"
+          }
+        },
+        {
+          "planoId": "2F-POR-19-02",
+          "id": "Q-POR-19-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A primeira funciona como sujeito de é necessário; a segunda completa confirmou, a terceira completa certeza e a quarta predica condição.",
+              "distratores": "Classificar apenas pela conjunção que. Incorreta. Não há verbo transitivo direto na primeira principal; confirmou seleciona objeto direto, certeza é nome e condição é sujeito. Incorreta. Necessário predica a primeira subordinada subjetiva; a segunda completa diretamente confirmou, e a terceira não apresenta antecedente relativo. Incorreta. Embora a primeira classificação esteja correta, a segunda não é relativa, a terceira completa certeza e a quarta é predicativa. Incorreta. A primeira é sujeito da principal, não explicação de nome anterior; a terceira depende do substantivo certeza, não de verbo.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-FAFIPA-FOZ-2026-005; Q-REAL-UFMG-2026-005. Estratégia: Aplicar em contexto inédito. Aplicação contextual e comparação de critérios sem reprodução da prova. Convenções tradicionais de colocação delimitadas quando pertinentes.",
+              "dificuldade": "Aplicar em contexto inédito: Classificar apenas pela conjunção que. A primeira funciona como sujeito de é necessário; a segunda completa confirmou, a terceira completa certeza e a quarta predica condição.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-19-002; classica; Selecionar aplicação válida de Subordinadas substantivas e funções em texto original de comunicação institucional ou gênero adequado; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "A primeira funciona como sujeito de é necessário; a segunda completa confirmou, a terceira completa certeza e a quarta predica condição.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-FAFIPA-FOZ-2026-005; Q-REAL-UFMG-2026-005. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Predicativa, pois completa a predicação de a dúvida.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-19-lessons.js; Q-REAL-FAFIPA-FOZ-2026-005; Q-REAL-UFMG-2026-005"
+          }
+        },
+        {
+          "planoId": "2F-POR-19-03",
+          "id": "Q-POR-19-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A coincidência entre conjunto total e subconjunto inspecionado permite atribuir a propriedade a todos sem ampliar os referentes liberados.",
+              "distratores": "Inserir vírgulas sem verificar a extensão dos referentes. Incorreta. A explicativa atribuiria a inspeção ao conjunto de doze já mencionado, não conservaria a delimitação aos cinco aprovados. Incorreta. A diferença entre conjunto total e subconjunto aprovado continua relevante, exigindo a relativa restritiva para identificar os computadores liberados. Incorreta. A ampliação da autorização não torna verdadeira a propriedade de inspeção para todos os doze referentes da oração explicativa. Incorreta. A troca lexical não altera a extensão dos conjuntos, nem elimina a necessidade de restringir o grupo de computadores liberados.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFMG-2026-005. Estratégia: Analisar condições, limites ou casos-limite. Aplicação contextual e comparação de critérios sem reprodução da prova. Convenções tradicionais de colocação delimitadas quando pertinentes.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Inserir vírgulas sem verificar a extensão dos referentes. A coincidência entre conjunto total e subconjunto inspecionado permite atribuir a propriedade a todos sem ampliar os referentes liberados.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-19-003; classica; Examinar limites, requisitos ou caso-limite pertinente a Subordinadas adjetivas restritivas e explicativas; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A coincidência entre conjunto total e subconjunto inspecionado permite atribuir a propriedade a todos sem ampliar os referentes liberados.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFMG-2026-005. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim, se a informação for verdadeira para todos.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-19-lessons.js; Q-REAL-UFMG-2026-005"
+          }
+        },
+        {
+          "planoId": "2F-POR-19-04",
+          "id": "Q-POR-19-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): A reduzida de particípio indica conclusão anterior à abertura; a desenvolvida temporal conserva a sequência dos acontecimentos. II (V): A reduzida de infinitivo situa temporalmente a detecção, e a expansão conserva o participante responsável pela conferência. III (F): Finalidade projetada não equivale a causa baseada em resultado já realizado; o texto não garante que a ocorrência foi evitada. IV (V): A advertência anterior contrasta com a repetição do erro, e a desenvolvida mantém tanto a anterioridade quanto a concessão.",
+              "distratores": "Trocar finalidade por causa ou alterar sujeito implícito. Incorreta. I deve ser considerada verdadeira: A reduzida de particípio indica conclusão anterior à abertura; a desenvolvida temporal conserva a sequência dos acontecimentos. Incorreta. II deve ser considerada verdadeira: A reduzida de infinitivo situa temporalmente a detecção, e a expansão conserva o participante responsável pela conferência. Incorreta. III deve ser considerada falsa: Finalidade projetada não equivale a causa baseada em resultado já realizado; o texto não garante que a ocorrência foi evitada. Incorreta. IV deve ser considerada verdadeira: A advertência anterior contrasta com a repetição do erro, e a desenvolvida mantém tanto a anterioridade quanto a concessão.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFMG-2026-005. Estratégia: Julgar proposições parcialmente corretas. Aplicação contextual e comparação de critérios sem reprodução da prova. Convenções tradicionais de colocação delimitadas quando pertinentes.",
+              "dificuldade": "Julgar proposições parcialmente corretas: Trocar finalidade por causa ou alterar sujeito implícito. I (V): A reduzida de particípio indica conclusão anterior à abertura; a desenvolvida temporal conserva a sequência dos acontecimentos. II (V): A reduzida de infinitivo situa temporalmente a detecção, e a expansão conserva o participante responsável pela conferência. III (F): Finalidade projetada não equivale a causa baseada em resultado já realizado; o texto não garante que a ocorrência foi evitada. IV (V): A advertência anterior contrasta com a repetição do erro, e a desenvolvida mantém tanto a anterioridade quanto a concessão.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-19-005; afirmacoes; Julgar proposições sobre Orações reduzidas, desenvolvidas e reescritas, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (V): A reduzida de particípio indica conclusão anterior à abertura; a desenvolvida temporal conserva a sequência dos acontecimentos. II (V): A reduzida de infinitivo situa temporalmente a detecção, e a expansão conserva o participante responsável pela conferência. III (F): Finalidade projetada não equivale a causa baseada em resultado já realizado; o texto não garante que a ocorrência foi evitada. IV (V): A advertência anterior contrasta com a repetição do erro, e a desenvolvida mantém tanto a anterioridade quanto a concessão.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFMG-2026-005. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; finalidade torna-se causa factual.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-19-lessons.js; Q-REAL-UFMG-2026-005"
+          }
+        },
+        {
+          "planoId": "2F-POR-19-05",
+          "id": "Q-POR-19-004-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): A interdição é apresentada como razão da entrega atrasada, sem comparação entre modos de realizar uma ação. II (F): A concessiva mantém a reposição apenas amanhã mesmo diante da possibilidade de a via reabrir no dia atual. III (V): O intensificador tão correlaciona o grau da demora ao resultado de suspensão do atendimento, configurando relação consecutiva. IV (V): A chegada cedo é hipótese associada à abertura antecipada, e o período não afirma que a condição ocorreu.",
+              "distratores": "Confundir concessão com condição suficiente e intensidade com causa. Incorreta. I deve ser considerada verdadeira: A interdição é apresentada como razão da entrega atrasada, sem comparação entre modos de realizar uma ação. Incorreta. II deve ser considerada falsa: A concessiva mantém a reposição apenas amanhã mesmo diante da possibilidade de a via reabrir no dia atual. Incorreta. III deve ser considerada verdadeira: O intensificador tão correlaciona o grau da demora ao resultado de suspensão do atendimento, configurando relação consecutiva. Incorreta. IV deve ser considerada verdadeira: A chegada cedo é hipótese associada à abertura antecipada, e o período não afirma que a condição ocorreu.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFMG-2026-005. Estratégia: Interpretar efeitos ou detalhes discretos. Aplicação contextual e comparação de critérios sem reprodução da prova. Convenções tradicionais de colocação delimitadas quando pertinentes.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Confundir concessão com condição suficiente e intensidade com causa. I (V): A interdição é apresentada como razão da entrega atrasada, sem comparação entre modos de realizar uma ação. II (F): A concessiva mantém a reposição apenas amanhã mesmo diante da possibilidade de a via reabrir no dia atual. III (V): O intensificador tão correlaciona o grau da demora ao resultado de suspensão do atendimento, configurando relação consecutiva. IV (V): A chegada cedo é hipótese associada à abertura antecipada, e o período não afirma que a condição ocorreu.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-19-004; vfseq; Interpretar detalhe relevante de Subordinadas adverbiais e valores semânticos; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "I (V): A interdição é apresentada como razão da entrega atrasada, sem comparação entre modos de realizar uma ação. II (F): A concessiva mantém a reposição apenas amanhã mesmo diante da possibilidade de a via reabrir no dia atual. III (V): O intensificador tão correlaciona o grau da demora ao resultado de suspensão do atendimento, configurando relação consecutiva. IV (V): A chegada cedo é hipótese associada à abertura antecipada, e o período não afirma que a condição ocorreu.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFMG-2026-005. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; porque introduz causa ou explicação.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-19-lessons.js; Q-REAL-UFMG-2026-005"
+          }
+        },
+        {
+          "planoId": "2F-POR-19-06",
+          "id": "Q-POR-19-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A temporal desenvolvida mantém anterioridade, e as predicações posteriores preservam justaposição, adição e adversação sem mudar fatos.",
+              "distratores": "Modificar conectivos e fatos não abrangidos pela revisão. Incorreta. A expansão torna o encerramento objetivo das ações, em vez de indicar que elas ocorreram após a conferência. Incorreta. A simultaneidade substitui anterioridade, porque cria causa onde havia adição e a não divulgação desaparece da versão. Incorreta. A coordenação atribui o encerramento a agente antes não especificado e modifica a negação da divulgação para afirmação. Incorreta. A concessão substitui a temporalidade, ou sugere alternativas em vez de ações acumuladas e a negação final foi retirada.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFMG-2026-005. Estratégia: Integrar conceitos em etapas. Aplicação contextual e comparação de critérios sem reprodução da prova. Convenções tradicionais de colocação delimitadas quando pertinentes.",
+              "dificuldade": "Integrar conceitos em etapas: Modificar conectivos e fatos não abrangidos pela revisão. A temporal desenvolvida mantém anterioridade, e as predicações posteriores preservam justaposição, adição e adversação sem mudar fatos.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-19-001; classica; Integrar Orações coordenadas sindéticas e assindéticas a Orações reduzidas, desenvolvidas e reescritas em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A temporal desenvolvida mantém anterioridade, e as predicações posteriores preservam justaposição, adição e adversação sem mudar fatos.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFMG-2026-005. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; portanto sinaliza conclusão.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-19-lessons.js; Q-REAL-UFMG-2026-005"
+          }
+        },
+        {
+          "planoId": "2F-POR-19-07",
+          "id": "Q-POR-19-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A subordinada maior funciona como sujeito de é indispensável, e a relativa delimita o conjunto aos projetos aprovados.",
+              "distratores": "Classificar todos os que como relativos ou perder a restrição interna. Incorreta. A principal não tem verbo transitivo direto; a relativa é restritiva, e todos amplia a obrigação para projetos não aprovados. Incorreta. O período exige inscrição dos aprovados, não aprovação de todos; a oração relativa caracteriza o antecedente nominal projetos. Incorreta. A aprovação é condição prévia de pertencimento ao grupo, não efeito assegurado pela inscrição; a principal apresenta uma exigência. Incorreta. A primeira subordinada não retoma nome antecedente; a relativa restringe projetos, e a versão elimina essa condição explícita.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFMG-2026-005. Estratégia: Resolver situação-problema e justificar escolha. Aplicação contextual e comparação de critérios sem reprodução da prova. Convenções tradicionais de colocação delimitadas quando pertinentes.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Classificar todos os que como relativos ou perder a restrição interna. A subordinada maior funciona como sujeito de é indispensável, e a relativa delimita o conjunto aos projetos aprovados.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-19-002; classica; Resolver situação nova sobre Subordinadas substantivas e funções articulada a Subordinadas adjetivas restritivas e explicativas em texto original de comunicação institucional ou gênero adequado; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "A subordinada maior funciona como sujeito de é indispensável, e a relativa delimita o conjunto aos projetos aprovados.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFMG-2026-005. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim, se a propriedade fosse comum a todos.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-19-lessons.js; Q-REAL-UFMG-2026-005"
+          }
+        },
+        {
+          "planoId": "2F-POR-20-01",
+          "id": "Q-POR-20-003-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O primeiro par delimita intercalação; os demais sinais rompem diretamente a relação verbo-objeto e nome-complemento, sem justificar inciso.",
+              "distratores": "Proibir toda vírgula entre sujeito e verbo mesmo com inciso. Incorreta. A pausa não basta para autorizar vírgulas que rompem ligações essenciais como verificar os registros e necessidade de reparos. Incorreta. O inciso pode ser delimitado por vírgulas mesmo entre sujeito e verbo; as separações indevidas estão nas outras frases. Incorreta. A enumeração não justifica separar verbo de seu primeiro objeto, e a vírgula restante continuaria separando o complemento nominal. Incorreta. De reparos completa necessidade, não funciona como aposto; os objetos coordenados não exigem sinal antes do primeiro complemento.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRMV-RN-2026-012. Estratégia: Diferenciar conceitos próximos. Aplicação contextual e comparação de critérios sem reprodução da prova. Convenções tradicionais de colocação delimitadas quando pertinentes.",
+              "dificuldade": "Diferenciar conceitos próximos: Proibir toda vírgula entre sujeito e verbo mesmo com inciso. O primeiro par delimita intercalação; os demais sinais rompem diretamente a relação verbo-objeto e nome-complemento, sem justificar inciso.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-20-003; classica; Contrastar Restrições: sujeito, verbo e complementos com conceito próximo (Vírgula e termos deslocados, intercalados ou enumerados); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "O primeiro par delimita intercalação; os demais sinais rompem diretamente a relação verbo-objeto e nome-complemento, sem justificar inciso.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRMV-RN-2026-012. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; delimita adjunto intercalado.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-20-lessons.js; Q-REAL-CRMV-RN-2026-012"
+          }
+        },
+        {
+          "planoId": "2F-POR-20-02",
+          "id": "Q-POR-20-004-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Dois-pontos anunciam a lista, pontos e vírgulas separam grupos internamente pontuados, e travessões isolam o comentário ligado ao suporte.",
+              "distratores": "Pontuar a lista sem preservar os limites dos grupos ou a referência do inciso. Incorreta. O ponto e vírgula inicial não cumpre a função de anúncio solicitada, que deve ser marcada por dois-pontos. Incorreta. Os sinais cortam tarefas do mesmo grupo e confundem os limites das atribuições; a informação intercalada de plantão foi omitida. Incorreta. A pontuação dos grupos funciona, mas o comentário foi ligado à recepção e não ao suporte, alterando informação explícita. Incorreta. A série de dois-pontos não usa os separadores pedidos; o comentário final não está intercalado junto ao termo suporte.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CEFET-MG-2026-008; Q-REAL-CRMV-RN-2026-012. Estratégia: Aplicar em contexto inédito. Aplicação contextual e comparação de critérios sem reprodução da prova. Convenções tradicionais de colocação delimitadas quando pertinentes.",
+              "dificuldade": "Aplicar em contexto inédito: Pontuar a lista sem preservar os limites dos grupos ou a referência do inciso. Dois-pontos anunciam a lista, pontos e vírgulas separam grupos internamente pontuados, e travessões isolam o comentário ligado ao suporte.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-20-004; classica; Selecionar aplicação válida de Ponto e vírgula, dois-pontos e travessão em texto original de comunicação institucional ou gênero adequado; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Dois-pontos anunciam a lista, pontos e vírgulas separam grupos internamente pontuados, e travessões isolam o comentário ligado ao suporte.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CEFET-MG-2026-008; Q-REAL-CRMV-RN-2026-012. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; conserva-se apenas a pontuação exigida pela estrutura principal.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-20-lessons.js; Q-REAL-CEFET-MG-2026-008; Q-REAL-CRMV-RN-2026-012"
+          }
+        },
+        {
+          "planoId": "2F-POR-20-03",
+          "id": "Q-POR-20-002-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A restritiva seleciona usuários credenciados; a explicativa atribui a propriedade ao conjunto identificado, cuja extensão deve coincidir para preservar a referência.",
+              "distratores": "Generalizar a vírgula a qualquer conjunção ou relativa. Incorreta. A oração concessiva anteposta é tradicionalmente separada da principal por vírgula; sua posição não exige a retirada desse sinal. Incorreta. Mas introduz oposição entre abertura e redução do horário, e a vírgula antes da coordenada adversativa é característica. Incorreta. O verbo e seu objeto não devem ser diretamente separados por vírgula; destaque informacional não justifica essa ruptura sintática. Incorreta. Embora introduz a oração concessiva e não constitui expressão intercalada; não cabe isolá-la como se fosse um inciso.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFMG-2026-007. Estratégia: Analisar condições, limites ou casos-limite. Aplicação contextual e comparação de critérios sem reprodução da prova. Convenções tradicionais de colocação delimitadas quando pertinentes.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Generalizar a vírgula a qualquer conjunção ou relativa. A restritiva seleciona usuários credenciados; a explicativa atribui a propriedade ao conjunto identificado, cuja extensão deve coincidir para preservar a referência.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-20-002; classica; Examinar limites, requisitos ou caso-limite pertinente a Vírgula entre orações e conjunções; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A restritiva seleciona usuários credenciados; a explicativa atribui a propriedade ao conjunto identificado, cuja extensão deve coincidir para preservar a referência.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFMG-2026-007. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim, embora mude a organização informacional.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-20-lessons.js; Q-REAL-UFMG-2026-007"
+          }
+        },
+        {
+          "planoId": "2F-POR-20-04",
+          "id": "Q-POR-20-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): A explicativa atribui a entrega ao conjunto já identificado; a restritiva seleciona aqueles que entregaram o relatório. II (V): A expressão intercalada entre sujeito e verbo requer delimitação coerente; manter somente o sinal final deixa o inciso incompleto. III (F): Sem o sinal, não passa a negar enviaremos, alterando a polaridade da afirmação de envio futuro dos originais. IV (V): A enumeração nomeia atraso e ausência de assinatura como elementos integrantes do conjunto anunciado na oração anterior.",
+              "distratores": "Supor que mudanças de pontuação não alteram conteúdo. Incorreta. I deve ser considerada verdadeira: A explicativa atribui a entrega ao conjunto já identificado; a restritiva seleciona aqueles que entregaram o relatório. Incorreta. II deve ser considerada verdadeira: A expressão intercalada entre sujeito e verbo requer delimitação coerente; manter somente o sinal final deixa o inciso incompleto. Incorreta. III deve ser considerada falsa: Sem o sinal, não passa a negar enviaremos, alterando a polaridade da afirmação de envio futuro dos originais. Incorreta. IV deve ser considerada verdadeira: A enumeração nomeia atraso e ausência de assinatura como elementos integrantes do conjunto anunciado na oração anterior.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFAM-2026-005. Estratégia: Julgar proposições parcialmente corretas. Aplicação contextual e comparação de critérios sem reprodução da prova. Convenções tradicionais de colocação delimitadas quando pertinentes.",
+              "dificuldade": "Julgar proposições parcialmente corretas: Supor que mudanças de pontuação não alteram conteúdo. I (V): A explicativa atribui a entrega ao conjunto já identificado; a restritiva seleciona aqueles que entregaram o relatório. II (V): A expressão intercalada entre sujeito e verbo requer delimitação coerente; manter somente o sinal final deixa o inciso incompleto. III (F): Sem o sinal, não passa a negar enviaremos, alterando a polaridade da afirmação de envio futuro dos originais. IV (V): A enumeração nomeia atraso e ausência de assinatura como elementos integrantes do conjunto anunciado na oração anterior.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-20-005; afirmacoes; Julgar proposições sobre Pontuação, sentido e reescrita de textos, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (V): A explicativa atribui a entrega ao conjunto já identificado; a restritiva seleciona aqueles que entregaram o relatório. II (V): A expressão intercalada entre sujeito e verbo requer delimitação coerente; manter somente o sinal final deixa o inciso incompleto. III (F): Sem o sinal, não passa a negar enviaremos, alterando a polaridade da afirmação de envio futuro dos originais. IV (V): A enumeração nomeia atraso e ausência de assinatura como elementos integrantes do conjunto anunciado na oração anterior.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFAM-2026-005. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; também podem introduzir enumeração ou explicação.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-20-lessons.js; Q-REAL-UFAM-2026-005"
+          }
+        },
+        {
+          "planoId": "2F-POR-20-05",
+          "id": "Q-POR-20-001-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): A expressão na manhã de segunda-feira situa a ação de reunir e aparece deslocada antes do sujeito, justificando o sinal. II (F): O par delimita aposto explicativo intercalado; não se trata de separar diretamente sujeito e verbo sem termo interveniente. III (V): Mapas e fotografias são itens coordenados do objeto direto de reuniu; a vírgula delimita os primeiros termos da série. IV (V): A expressão interpela os destinatários e não constitui sujeito da oração seguinte, cujo núcleo nominal é análise.",
+              "distratores": "Confundir aposto ou vocativo com sujeito sintático. Incorreta. I deve ser considerada verdadeira: A expressão na manhã de segunda-feira situa a ação de reunir e aparece deslocada antes do sujeito, justificando o sinal. Incorreta. II deve ser considerada falsa: O par delimita aposto explicativo intercalado; não se trata de separar diretamente sujeito e verbo sem termo interveniente. Incorreta. III deve ser considerada verdadeira: Mapas e fotografias são itens coordenados do objeto direto de reuniu; a vírgula delimita os primeiros termos da série. Incorreta. IV deve ser considerada verdadeira: A expressão interpela os destinatários e não constitui sujeito da oração seguinte, cujo núcleo nominal é análise.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRMV-RN-2026-012. Estratégia: Interpretar efeitos ou detalhes discretos. Aplicação contextual e comparação de critérios sem reprodução da prova. Convenções tradicionais de colocação delimitadas quando pertinentes.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Confundir aposto ou vocativo com sujeito sintático. I (V): A expressão na manhã de segunda-feira situa a ação de reunir e aparece deslocada antes do sujeito, justificando o sinal. II (F): O par delimita aposto explicativo intercalado; não se trata de separar diretamente sujeito e verbo sem termo interveniente. III (V): Mapas e fotografias são itens coordenados do objeto direto de reuniu; a vírgula delimita os primeiros termos da série. IV (V): A expressão interpela os destinatários e não constitui sujeito da oração seguinte, cujo núcleo nominal é análise.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-20-001; vfseq; Interpretar detalhe relevante de Vírgula e termos deslocados, intercalados ou enumerados; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "I (V): A expressão na manhã de segunda-feira situa a ação de reunir e aparece deslocada antes do sujeito, justificando o sinal. II (F): O par delimita aposto explicativo intercalado; não se trata de separar diretamente sujeito e verbo sem termo interveniente. III (V): Mapas e fotografias são itens coordenados do objeto direto de reuniu; a vírgula delimita os primeiros termos da série. IV (V): A expressão interpela os destinatários e não constitui sujeito da oração seguinte, cujo núcleo nominal é análise.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRMV-RN-2026-012. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; sujeito e verbo não se separam diretamente.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-20-lessons.js; Q-REAL-CRMV-RN-2026-012"
+          }
+        },
+        {
+          "planoId": "2F-POR-20-06",
+          "id": "Q-POR-20-003-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A primeira e a última vírgula separam vínculos essenciais; a vírgula acrescentada completa a delimitação do adjunto intercalado.",
+              "distratores": "Eliminar todos os sinais próximos de verbo sem distinguir intercalação. Incorreta. Embora corrija o inciso e o objeto, mantém separação direta do sujeito os relatórios do laboratório e seu predicado. Incorreta. A transferência separa afirmou de sua oração objetiva direta e elimina a abertura do inciso solicitado dentro da subordinada. Incorreta. O último sinal ainda separa verbo e objeto direto sem intercalação; destacar o objeto não justifica a ruptura sintática. Incorreta. Do laboratório modifica o núcleo relatórios e não foi apresentado como inciso; a segunda intervenção deixa o adjunto sem delimitação simétrica.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFMG-2026-007. Estratégia: Integrar conceitos em etapas. Aplicação contextual e comparação de critérios sem reprodução da prova. Convenções tradicionais de colocação delimitadas quando pertinentes.",
+              "dificuldade": "Integrar conceitos em etapas: Eliminar todos os sinais próximos de verbo sem distinguir intercalação. A primeira e a última vírgula separam vínculos essenciais; a vírgula acrescentada completa a delimitação do adjunto intercalado.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-20-003; classica; Integrar Restrições: sujeito, verbo e complementos a Vírgula e termos deslocados, intercalados ou enumerados em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A primeira e a última vírgula separam vínculos essenciais; a vírgula acrescentada completa a delimitação do adjunto intercalado.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFMG-2026-007. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; deixa de existir o inciso que a justificava.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-20-lessons.js; Q-REAL-UFMG-2026-007"
+          }
+        },
+        {
+          "planoId": "2F-POR-20-07",
+          "id": "Q-POR-20-004-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Dois-pontos anunciam os prazos, ponto e vírgula separa grupos e travessões delimitam comentário vinculado ao portal, preservando documentos.",
+              "distratores": "Usar sinais adequados e alterar as condições de atendimento. Incorreta. O sinal inicial não é o anúncio solicitado, e o comentário final pode ficar associado ao documento em vez do portal. Incorreta. Os grupos estão pontuados, mas os prazos foram invertidos, alterando as obrigações expressamente fornecidas para inscrição e recurso. Incorreta. O sujeito foi separado do verbo, a ficha passou ao recurso e a informação de indisponibilidade do portal desapareceu. Incorreta. A organização gráfica é possível, mas a indisponibilidade foi atribuída ao balcão, quando o comentário deveria modificar portal.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UNIFAE-2026-009; Q-REAL-CRMV-RN-2026-012. Estratégia: Resolver situação-problema e justificar escolha. Aplicação contextual e comparação de critérios sem reprodução da prova. Convenções tradicionais de colocação delimitadas quando pertinentes.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Usar sinais adequados e alterar as condições de atendimento. Dois-pontos anunciam os prazos, ponto e vírgula separa grupos e travessões delimitam comentário vinculado ao portal, preservando documentos.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-20-004; classica; Resolver situação nova sobre Ponto e vírgula, dois-pontos e travessão articulada a Vírgula e termos deslocados, intercalados ou enumerados em texto original de comunicação institucional ou gênero adequado; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Dois-pontos anunciam os prazos, ponto e vírgula separa grupos e travessões delimitam comentário vinculado ao portal, preservando documentos.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UNIFAE-2026-009; Q-REAL-CRMV-RN-2026-012. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; pode atribuir indisponibilidade ao local errado.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-20-lessons.js; Q-REAL-UNIFAE-2026-009; Q-REAL-CRMV-RN-2026-012"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-026",
+      "disciplina": "pt",
+      "modulos": [
+        "POR-21",
+        "POR-22"
+      ],
+      "arquivos": [
+        "disciplinas/pt/js/data/expansao-2f/dif-026.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-POR-21-01",
+          "id": "Q-POR-21-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O clítico segue o verbo em I, antecede o verbo em II e fica intercalado na forma de futuro em III.",
+              "distratores": "Usar como referência o substantivo ou o advérbio, não o verbo. Incorreta. A classificação depende da posição relativamente ao verbo, não da ordem em relação ao objeto nominal ou à palavra negativa. Incorreta. O pronome está antes da terminação de futuro ão e dentro da forma verbal, caracterizando mesóclise, não ênclise. Incorreta. Na tradição formal adotada, a palavra negativa exige próclise na oração, e a forma negativa proposta desconsidera a atração. Incorreta. Me é pronome pessoal oblíquo átono nas três construções; a mudança de posição não altera sua classificação morfológica.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CEFET-MG-2026-005; Q-REAL-UFT-COPESE-2026-005. Estratégia: Diferenciar conceitos próximos. Aplicação contextual e comparação de critérios sem reprodução da prova. Convenções tradicionais de colocação delimitadas quando pertinentes.",
+              "dificuldade": "Diferenciar conceitos próximos: Usar como referência o substantivo ou o advérbio, não o verbo. O clítico segue o verbo em I, antecede o verbo em II e fica intercalado na forma de futuro em III.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-21-001; classica; Contrastar Posições pronominais e critérios gerais com conceito próximo (Ênclise e construções formais); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "O clítico segue o verbo em I, antecede o verbo em II e fica intercalado na forma de futuro em III.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CEFET-MG-2026-005; Q-REAL-UFT-COPESE-2026-005. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a negação exige próclise na convenção indicada.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-21-lessons.js; Q-REAL-CEFET-MG-2026-005; Q-REAL-UFT-COPESE-2026-005"
+          }
+        },
+        {
+          "planoId": "2F-POR-21-02",
+          "id": "Q-POR-21-004-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A mesóclise no primeiro futuro sem atrativo é adequada; na segunda frase, a negação determina próclise de lhe.",
+              "distratores": "Manter mesóclise mesmo diante de negação ou trocar tempos futuros. Incorreta. A ênclise ao futuro completo não segue a convenção indicada, e a negação impede a mesóclise na segunda frase. Incorreta. A primeira inicia pelo clítico, contra a exigência; a segunda apresenta ênclise ao futuro e ignora a atração negativa. Incorreta. A colocação combina com os pretéritos, mas a troca de tempos transforma ações futuras em fatos passados já ocorridos. Incorreta. A colocação é possível, porém as formas são futuro do pretérito, não o futuro do presente explicitamente exigido.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFT-COPESE-2026-005. Estratégia: Aplicar em contexto inédito. Aplicação contextual e comparação de critérios sem reprodução da prova. Convenções tradicionais de colocação delimitadas quando pertinentes.",
+              "dificuldade": "Aplicar em contexto inédito: Manter mesóclise mesmo diante de negação ou trocar tempos futuros. A mesóclise no primeiro futuro sem atrativo é adequada; na segunda frase, a negação determina próclise de lhe.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-21-004; classica; Selecionar aplicação válida de Mesóclise e tempos verbais em texto original de comunicação institucional ou gênero adequado; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "A mesóclise no primeiro futuro sem atrativo é adequada; na segunda frase, a negação determina próclise de lhe.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFT-COPESE-2026-005. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; jamais atrai próclise na convenção tradicional.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-21-lessons.js; Q-REAL-UFT-COPESE-2026-005"
+          }
+        },
+        {
+          "planoId": "2F-POR-21-03",
+          "id": "Q-POR-21-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Na primeira, lhe liga-se ao auxiliar; na segunda, a palavra negativa determina posição anterior ao auxiliar, não ao particípio.",
+              "distratores": "Anexar clítico ao particípio ou confundir objeto direto e indireto. Incorreta. A ênclise ao particípio contraria a convenção estipulada; a negativa também não observa a atração junto ao auxiliar. Incorreta. A primeira forma atende ao recorte, mas a segunda conserva ênclise ao auxiliar mesmo diante do fator atrativo não. Incorreta. A primeira abandona a locução solicitada; a negativa mantém ênclise em contexto de atração, contrariando o critério fornecido. Incorreta. O retoma o objeto direto resultado; o pedido é substituir o destinatário ao diretor pelo clítico de objeto indireto.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFT-COPESE-2026-005. Estratégia: Analisar condições, limites ou casos-limite. Aplicação contextual e comparação de critérios sem reprodução da prova. Convenções tradicionais de colocação delimitadas quando pertinentes.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Anexar clítico ao particípio ou confundir objeto direto e indireto. Na primeira, lhe liga-se ao auxiliar; na segunda, a palavra negativa determina posição anterior ao auxiliar, não ao particípio.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-21-005; classica; Examinar limites, requisitos ou caso-limite pertinente a Colocação pronominal em locuções e reescrita; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Na primeira, lhe liga-se ao auxiliar; na segunda, a palavra negativa determina posição anterior ao auxiliar, não ao particípio.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFT-COPESE-2026-005. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; o infinitivo admite outras colocações conforme a construção.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-21-lessons.js; Q-REAL-UFT-COPESE-2026-005"
+          }
+        },
+        {
+          "planoId": "2F-POR-21-04",
+          "id": "Q-POR-21-002-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): O indefinido negativo antecede o verbo na mesma oração e favorece a próclise do clítico na convenção formal tradicional. II (V): Que introduz a oração relativa e determina a posição do pronome antes do verbo enviaram, dentro dessa mesma predicação. III (F): A conjunção temporal é fator atrativo do pronome nos na oração de chamarem; a ordem das orações não muda essa regra. IV (V): O interrogativo antecede informou na própria oração e integra os fatores tradicionalmente associados à atração do pronome átono.",
+              "distratores": "Procurar fator atrativo em oração diferente. Incorreta. I deve ser considerada verdadeira: O indefinido negativo antecede o verbo na mesma oração e favorece a próclise do clítico na convenção formal tradicional. Incorreta. II deve ser considerada verdadeira: Que introduz a oração relativa e determina a posição do pronome antes do verbo enviaram, dentro dessa mesma predicação. Incorreta. III deve ser considerada falsa: A conjunção temporal é fator atrativo do pronome nos na oração de chamarem; a ordem das orações não muda essa regra. Incorreta. IV deve ser considerada verdadeira: O interrogativo antecede informou na própria oração e integra os fatores tradicionalmente associados à atração do pronome átono.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRMV-RN-2026-011; Q-REAL-UFT-COPESE-2026-005. Estratégia: Julgar proposições parcialmente corretas. Aplicação contextual e comparação de critérios sem reprodução da prova. Convenções tradicionais de colocação delimitadas quando pertinentes.",
+              "dificuldade": "Julgar proposições parcialmente corretas: Procurar fator atrativo em oração diferente. I (V): O indefinido negativo antecede o verbo na mesma oração e favorece a próclise do clítico na convenção formal tradicional. II (V): Que introduz a oração relativa e determina a posição do pronome antes do verbo enviaram, dentro dessa mesma predicação. III (F): A conjunção temporal é fator atrativo do pronome nos na oração de chamarem; a ordem das orações não muda essa regra. IV (V): O interrogativo antecede informou na própria oração e integra os fatores tradicionalmente associados à atração do pronome átono.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-21-002; afirmacoes; Julgar proposições sobre Fatores de atração da próclise, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (V): O indefinido negativo antecede o verbo na mesma oração e favorece a próclise do clítico na convenção formal tradicional. II (V): Que introduz a oração relativa e determina a posição do pronome antes do verbo enviaram, dentro dessa mesma predicação. III (F): A conjunção temporal é fator atrativo do pronome nos na oração de chamarem; a ordem das orações não muda essa regra. IV (V): O interrogativo antecede informou na própria oração e integra os fatores tradicionalmente associados à atração do pronome átono.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRMV-RN-2026-011; Q-REAL-UFT-COPESE-2026-005. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; pertence à relativa de chegou.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-21-lessons.js; Q-REAL-CRMV-RN-2026-011; Q-REAL-UFT-COPESE-2026-005"
+          }
+        },
+        {
+          "planoId": "2F-POR-21-05",
+          "id": "Q-POR-21-003-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): O clítico segue a forma verbal do imperativo afirmativo, conforme a colocação normativa tradicional delimitada pelo item. II (F): No é variante de o depois de terminação verbal nasal; funciona como pronome oblíquo átono de objeto direto. III (V): O advérbio negativo atrai o clítico nos para antes do verbo, distinguindo a ordem negativa da construção afirmativa. IV (V): A retoma um objeto direto feminino singular e ocorre depois de devolveu, sem fator atrativo anterior no contexto.",
+              "distratores": "Confundir o no de entregaram-no com contração prepositiva. Incorreta. I deve ser considerada verdadeira: O clítico segue a forma verbal do imperativo afirmativo, conforme a colocação normativa tradicional delimitada pelo item. Incorreta. II deve ser considerada falsa: No é variante de o depois de terminação verbal nasal; funciona como pronome oblíquo átono de objeto direto. Incorreta. III deve ser considerada verdadeira: O advérbio negativo atrai o clítico nos para antes do verbo, distinguindo a ordem negativa da construção afirmativa. Incorreta. IV deve ser considerada verdadeira: A retoma um objeto direto feminino singular e ocorre depois de devolveu, sem fator atrativo anterior no contexto.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFT-COPESE-2026-005. Estratégia: Interpretar efeitos ou detalhes discretos. Aplicação contextual e comparação de critérios sem reprodução da prova. Convenções tradicionais de colocação delimitadas quando pertinentes.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Confundir o no de entregaram-no com contração prepositiva. I (V): O clítico segue a forma verbal do imperativo afirmativo, conforme a colocação normativa tradicional delimitada pelo item. II (F): No é variante de o depois de terminação verbal nasal; funciona como pronome oblíquo átono de objeto direto. III (V): O advérbio negativo atrai o clítico nos para antes do verbo, distinguindo a ordem negativa da construção afirmativa. IV (V): A retoma um objeto direto feminino singular e ocorre depois de devolveu, sem fator atrativo anterior no contexto.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-21-003; vfseq; Interpretar detalhe relevante de Ênclise e construções formais; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "I (V): O clítico segue a forma verbal do imperativo afirmativo, conforme a colocação normativa tradicional delimitada pelo item. II (F): No é variante de o depois de terminação verbal nasal; funciona como pronome oblíquo átono de objeto direto. III (V): O advérbio negativo atrai o clítico nos para antes do verbo, distinguindo a ordem negativa da construção afirmativa. IV (V): A retoma um objeto direto feminino singular e ocorre depois de devolveu, sem fator atrativo anterior no contexto.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFT-COPESE-2026-005. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; é variante do pronome a após terminação nasal.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-21-lessons.js; Q-REAL-UFT-COPESE-2026-005"
+          }
+        },
+        {
+          "planoId": "2F-POR-21-06",
+          "id": "Q-POR-21-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Os retoma formulários; nas retoma fichas depois de terminação nasal, e não exige a posição proclítica na última oração.",
+              "distratores": "Selecionar clítico por proximidade de outro substantivo ou esquecer a variante nasal. Incorreta. As duas primeiras começam com clítico, contra a exigência do recorte; a última mantém ênclise apesar do fator negativo. Incorreta. Lhes representa objeto indireto pessoal; os verbos em questão selecionam como objetos diretos os formulários e as fichas. Incorreta. A versão inverte gênero dos referentes: formulários é masculino plural, e fichas é feminino plural, não o contrário. Incorreta. Receberam termina em segmento nasal, requerendo nas na ênclise; na negativa, a próclise é exigida pela convenção.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CEFET-MG-2026-005; Q-REAL-UFT-COPESE-2026-005. Estratégia: Integrar conceitos em etapas. Aplicação contextual e comparação de critérios sem reprodução da prova. Convenções tradicionais de colocação delimitadas quando pertinentes.",
+              "dificuldade": "Integrar conceitos em etapas: Selecionar clítico por proximidade de outro substantivo ou esquecer a variante nasal. Os retoma formulários; nas retoma fichas depois de terminação nasal, e não exige a posição proclítica na última oração.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-21-001; classica; Integrar Posições pronominais e critérios gerais a Ênclise e construções formais em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Os retoma formulários; nas retoma fichas depois de terminação nasal, e não exige a posição proclítica na última oração.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CEFET-MG-2026-005; Q-REAL-UFT-COPESE-2026-005. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Recebeu-as, pois a forma verbal não termina em nasal.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-21-lessons.js; Q-REAL-CEFET-MG-2026-005; Q-REAL-UFT-COPESE-2026-005"
+          }
+        },
+        {
+          "planoId": "2F-POR-21-07",
+          "id": "Q-POR-21-004-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Lhes representa os destinatários em mesóclise do futuro do pretérito; no retoma parecer após a terminação nasal do imperativo.",
+              "distratores": "Confundir futuro do presente e pretérito ou usar lhes como objeto direto. Incorreta. O futuro completo recebe ênclise inadequada no recorte; a ordem afirmativa começa por clítico, contrariando a exigência formal. Incorreta. O imperativo está adequado, mas o futuro do presente substitui o futuro do pretérito e altera a correlação hipotética. Incorreta. No é objeto direto, não destinatário plural; lhes não retoma o parecer como objeto direto do verbo devolver. Incorreta. O perfeito transforma consequência hipotética em passado factual; a ordem afirmativa também se converte indevidamente em proibição.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFT-COPESE-2026-005. Estratégia: Resolver situação-problema e justificar escolha. Aplicação contextual e comparação de critérios sem reprodução da prova. Convenções tradicionais de colocação delimitadas quando pertinentes.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Confundir futuro do presente e pretérito ou usar lhes como objeto direto. Lhes representa os destinatários em mesóclise do futuro do pretérito; no retoma parecer após a terminação nasal do imperativo.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-21-004; classica; Resolver situação nova sobre Mesóclise e tempos verbais articulada a Ênclise e construções formais em texto original de comunicação institucional ou gênero adequado; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Lhes representa os destinatários em mesóclise do futuro do pretérito; no retoma parecer após a terminação nasal do imperativo.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFT-COPESE-2026-005. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não lhes encaminharia o parecer, com próclise.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-21-lessons.js; Q-REAL-UFT-COPESE-2026-005"
+          }
+        },
+        {
+          "planoId": "2F-POR-22-01",
+          "id": "Q-POR-22-002-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Nas passivas, os antigos objetos passam a sujeitos pacientes; nas nominalizações, as ações são expressas por nomes coordenados.",
+              "distratores": "Tratar qualquer nome de ação como passiva ou misturar estruturas. Incorreta. A passiva analítica exige auxiliar e particípio em predicação verbal; nomes de ação não constituem automaticamente orações passivas. Incorreta. A primeira estrutura é passiva finita, mas a segunda é infinitivo ativo, que não corresponde ao padrão sintático exigido. Incorreta. A versão inverte agente e paciente: a comissão praticou as ações, não foi alvo do exame e da aprovação. Incorreta. O primeiro segmento troca o alvo do exame, e o segundo permanece forma verbal; as estruturas tampouco são paralelas.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFT-COPESE-2026-003. Estratégia: Diferenciar conceitos próximos. Aplicação contextual e comparação de critérios sem reprodução da prova. Convenções tradicionais de colocação delimitadas quando pertinentes.",
+              "dificuldade": "Diferenciar conceitos próximos: Tratar qualquer nome de ação como passiva ou misturar estruturas. Nas passivas, os antigos objetos passam a sujeitos pacientes; nas nominalizações, as ações são expressas por nomes coordenados.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-22-002; classica; Contrastar Voz passiva, nominalização e transformação com conceito próximo (Paralelismo sintático e semântico); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Nas passivas, os antigos objetos passam a sujeitos pacientes; nas nominalizações, as ações são expressas por nomes coordenados.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFT-COPESE-2026-003. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a nominalização não marca tempo verbal por si.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-22-lessons.js; Q-REAL-UFT-COPESE-2026-003"
+          }
+        },
+        {
+          "planoId": "2F-POR-22-02",
+          "id": "Q-POR-22-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Três infinitivos coordenados dependem de pretende e recuperam a equipe como agente, conservando o caráter de objetivos projetados.",
+              "distratores": "Corrigir a enumeração mas trocar intenção por fato ou adição por alternativa. Incorreta. Há paralelismo formal, mas o perfeito do indicativo converte ações pretendidas em fatos realizados, contrariando a condição fornecida. Incorreta. A série mistura sintagmas nominais e infinitivo, sem restabelecer a correspondência estrutural solicitada para os três objetivos. Incorreta. A última oração é desenvolvida com agente diferente; a versão não conserva nem o paralelismo nem a atribuição original. Incorreta. Ou sugere alternativa em vez de três objetivos cumulativos; a correção formal não garante a correspondência semântica pedida.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRT-2026-008. Estratégia: Aplicar em contexto inédito. Aplicação contextual e comparação de critérios sem reprodução da prova. Convenções tradicionais de colocação delimitadas quando pertinentes.",
+              "dificuldade": "Aplicar em contexto inédito: Corrigir a enumeração mas trocar intenção por fato ou adição por alternativa. Três infinitivos coordenados dependem de pretende e recuperam a equipe como agente, conservando o caráter de objetivos projetados.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-22-003; classica; Selecionar aplicação válida de Paralelismo sintático e semântico em texto original de comunicação institucional ou gênero adequado; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Três infinitivos coordenados dependem de pretende e recuperam a equipe como agente, conservando o caráter de objetivos projetados.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRT-2026-008. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; é necessário distinguir fato de objetivo.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-22-lessons.js; Q-REAL-CRT-2026-008"
+          }
+        },
+        {
+          "planoId": "2F-POR-22-03",
+          "id": "Q-POR-22-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A titularidade confirmada fica explícita, a redundância contextual é eliminada, e a identidade desconhecida de quem retornará permanece indeterminada.",
+              "distratores": "Resolver ambiguidade por suposição ou apagar informação relevante. Incorreta. A titularidade é atribuída à pessoa errada e a identidade de quem retornará é afirmada sem confirmação no contexto. Incorreta. O possessivo ainda pode retomar ambas as pessoas, e a identidade do retorno é atribuída à assistente sem evidência. Incorreta. A titularidade foi resolvida, mas a redundância contextual permanece e se atribui o retorno à gerente sem confirmação. Incorreta. A ambiguidade foi eliminada por mudança indevida dos fatos: expiração vira validade e a previsão de retorno é negada.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRMV-RN-2026-007. Estratégia: Analisar condições, limites ou casos-limite. Aplicação contextual e comparação de critérios sem reprodução da prova. Convenções tradicionais de colocação delimitadas quando pertinentes.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Resolver ambiguidade por suposição ou apagar informação relevante. A titularidade confirmada fica explícita, a redundância contextual é eliminada, e a identidade desconhecida de quem retornará permanece indeterminada.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-22-004; classica; Examinar limites, requisitos ou caso-limite pertinente a Correção de períodos com ambiguidade ou redundância; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A titularidade confirmada fica explícita, a redundância contextual é eliminada, e a identidade desconhecida de quem retornará permanece indeterminada.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRMV-RN-2026-007. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; pode indicar repetição do próprio retorno.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-22-lessons.js; Q-REAL-CRMV-RN-2026-007"
+          }
+        },
+        {
+          "planoId": "2F-POR-22-04",
+          "id": "Q-POR-22-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): A coincidência dos conjuntos permite preservar a referência na explicativa, e a direção continua sendo destinatária do encaminhamento. II (V): A regência de encaminhar admite ao conselho, mas a equivalência informacional requer conservar a identidade do destinatário original. III (F): O inciso situado entre sujeito e verbo exige delimitação coerente; retirar apenas a abertura deixa o sinal final sem par. IV (V): O sujeito paciente passa ao masculino singular, e tanto o auxiliar quanto o particípio precisam acompanhar essa alteração.",
+              "distratores": "Avaliar correção gramatical sem controlar equivalência informacional. Incorreta. I deve ser considerada verdadeira: A coincidência dos conjuntos permite preservar a referência na explicativa, e a direção continua sendo destinatária do encaminhamento. Incorreta. II deve ser considerada verdadeira: A regência de encaminhar admite ao conselho, mas a equivalência informacional requer conservar a identidade do destinatário original. Incorreta. III deve ser considerada falsa: O inciso situado entre sujeito e verbo exige delimitação coerente; retirar apenas a abertura deixa o sinal final sem par. Incorreta. IV deve ser considerada verdadeira: O sujeito paciente passa ao masculino singular, e tanto o auxiliar quanto o particípio precisam acompanhar essa alteração.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFT-COPESE-2026-003. Estratégia: Julgar proposições parcialmente corretas. Aplicação contextual e comparação de critérios sem reprodução da prova. Convenções tradicionais de colocação delimitadas quando pertinentes.",
+              "dificuldade": "Julgar proposições parcialmente corretas: Avaliar correção gramatical sem controlar equivalência informacional. I (V): A coincidência dos conjuntos permite preservar a referência na explicativa, e a direção continua sendo destinatária do encaminhamento. II (V): A regência de encaminhar admite ao conselho, mas a equivalência informacional requer conservar a identidade do destinatário original. III (F): O inciso situado entre sujeito e verbo exige delimitação coerente; retirar apenas a abertura deixa o sinal final sem par. IV (V): O sujeito paciente passa ao masculino singular, e tanto o auxiliar quanto o particípio precisam acompanhar essa alteração.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-22-005; afirmacoes; Julgar proposições sobre Coesão, pontuação, regência e concordância integradas, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (V): A coincidência dos conjuntos permite preservar a referência na explicativa, e a direção continua sendo destinatária do encaminhamento. II (V): A regência de encaminhar admite ao conselho, mas a equivalência informacional requer conservar a identidade do destinatário original. III (F): O inciso situado entre sujeito e verbo exige delimitação coerente; retirar apenas a abertura deixa o sinal final sem par. IV (V): O sujeito paciente passa ao masculino singular, e tanto o auxiliar quanto o particípio precisam acompanhar essa alteração.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFT-COPESE-2026-003. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Foi encaminhada, feminino singular.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-22-lessons.js; Q-REAL-UFT-COPESE-2026-003"
+          }
+        },
+        {
+          "planoId": "2F-POR-22-05",
+          "id": "Q-POR-22-001-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): As construções localizam o início da revisão no contexto do recebimento, sem necessariamente afirmar causalidade entre os dois eventos. II (F): A concessiva admite circunstância contrária à conclusão da tarefa; a causal apresenta a brevidade como motivo, alterando a argumentação. III (V): A paráfrase conserva o objetivo de impedir atrasos, sem afirmar que o resultado pretendido tenha sido efetivamente alcançado. IV (F): Somente restringe a categoria autorizada; também acrescenta a categoria a outras possíveis, eliminando a exclusividade originalmente afirmada.",
+              "distratores": "Trocar conectivos e operadores sem verificar seu efeito no alcance. Incorreta. I deve ser considerada verdadeira: As construções localizam o início da revisão no contexto do recebimento, sem necessariamente afirmar causalidade entre os dois eventos. Incorreta. II deve ser considerada falsa: A concessiva admite circunstância contrária à conclusão da tarefa; a causal apresenta a brevidade como motivo, alterando a argumentação. Incorreta. III deve ser considerada verdadeira: A paráfrase conserva o objetivo de impedir atrasos, sem afirmar que o resultado pretendido tenha sido efetivamente alcançado. Incorreta. IV deve ser considerada falsa: Somente restringe a categoria autorizada; também acrescenta a categoria a outras possíveis, eliminando a exclusividade originalmente afirmada.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFC-2026-007; Q-REAL-CRMV-RN-2026-007. Estratégia: Interpretar efeitos ou detalhes discretos. Aplicação contextual e comparação de critérios sem reprodução da prova. Convenções tradicionais de colocação delimitadas quando pertinentes.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Trocar conectivos e operadores sem verificar seu efeito no alcance. I (V): As construções localizam o início da revisão no contexto do recebimento, sem necessariamente afirmar causalidade entre os dois eventos. II (F): A concessiva admite circunstância contrária à conclusão da tarefa; a causal apresenta a brevidade como motivo, alterando a argumentação. III (V): A paráfrase conserva o objetivo de impedir atrasos, sem afirmar que o resultado pretendido tenha sido efetivamente alcançado. IV (F): Somente restringe a categoria autorizada; também acrescenta a categoria a outras possíveis, eliminando a exclusividade originalmente afirmada.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-22-001; vfseq; Interpretar detalhe relevante de Manutenção de sentido em substituições; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "I (V): As construções localizam o início da revisão no contexto do recebimento, sem necessariamente afirmar causalidade entre os dois eventos. II (F): A concessiva admite circunstância contrária à conclusão da tarefa; a causal apresenta a brevidade como motivo, alterando a argumentação. III (V): A paráfrase conserva o objetivo de impedir atrasos, sem afirmar que o resultado pretendido tenha sido efetivamente alcançado. IV (F): Somente restringe a categoria autorizada; também acrescenta a categoria a outras possíveis, eliminando a exclusividade originalmente afirmada.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFC-2026-007; Q-REAL-CRMV-RN-2026-007. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a segunda indica causa ligada a fato anterior.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-22-lessons.js; Q-REAL-IFC-2026-007; Q-REAL-CRMV-RN-2026-007"
+          }
+        },
+        {
+          "planoId": "2F-POR-22-06",
+          "id": "Q-POR-22-002-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Ambas as passivas preservam o mais-que-perfeito composto, os sujeitos pacientes, o agente original e a circunstância temporal comum.",
+              "distratores": "Preservar a voz mas alterar tempo ou concordância de cada oração. Incorreta. A primeira forma muda para perfeito e a segunda para futuro, rompendo a anterioridade compartilhada das duas ações originais. Incorreta. O primeiro termo é nome de ação e o segundo é oração passiva; não há duas estruturas verbais paralelas. Incorreta. A forma passiva foi construída invertendo os papéis: equipe originalmente é agente, e amostras e recipientes são pacientes. Incorreta. O particípio deve concordar com amostras no feminino plural, e o auxiliar e o particípio da segunda exigem plural masculino.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRT-2026-008. Estratégia: Integrar conceitos em etapas. Aplicação contextual e comparação de critérios sem reprodução da prova. Convenções tradicionais de colocação delimitadas quando pertinentes.",
+              "dificuldade": "Integrar conceitos em etapas: Preservar a voz mas alterar tempo ou concordância de cada oração. Ambas as passivas preservam o mais-que-perfeito composto, os sujeitos pacientes, o agente original e a circunstância temporal comum.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-22-002; classica; Integrar Voz passiva, nominalização e transformação a Paralelismo sintático e semântico em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Ambas as passivas preservam o mais-que-perfeito composto, os sujeitos pacientes, o agente original e a circunstância temporal comum.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRT-2026-008. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Havia sido revisado, masculino singular.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-22-lessons.js; Q-REAL-CRT-2026-008"
+          }
+        },
+        {
+          "planoId": "2F-POR-22-07",
+          "id": "Q-POR-22-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Os infinitivos dependem de pretende, retira-se a separação sujeito-verbo e conserva-se a regência de necessitar de e a restrição.",
+              "distratores": "Corrigir um único aspecto e esquecer referência, regência ou modalidade. Incorreta. Intenções viram fatos concluídos, e a explicativa pode ampliar a extensão dos destinatários, contrariando a restrição expressamente confirmada. Incorreta. A primeira série foi ajustada, mas a vírgula separa sujeito e verbo e o clítico desrespeita a regência de necessitar de. Incorreta. Permanece mistura de substantivos e infinitivo, enquanto todos amplia o conjunto autorizado para além dos servidores necessitados de orientação. Incorreta. Ou converte objetivos cumulativos em alternativas; a passiva singular não concorda com o sujeito plural as orientações.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRT-2026-008. Estratégia: Resolver situação-problema e justificar escolha. Aplicação contextual e comparação de critérios sem reprodução da prova. Convenções tradicionais de colocação delimitadas quando pertinentes.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Corrigir um único aspecto e esquecer referência, regência ou modalidade. Os infinitivos dependem de pretende, retira-se a separação sujeito-verbo e conserva-se a regência de necessitar de e a restrição.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-22-003; classica; Resolver situação nova sobre Paralelismo sintático e semântico articulada a Coesão, pontuação, regência e concordância integradas em texto original de comunicação institucional ou gênero adequado; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Os infinitivos dependem de pretende, retira-se a separação sujeito-verbo e conserva-se a regência de necessitar de e a restrição.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRT-2026-008. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a explicativa pode atribuir necessidade a todo o conjunto.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-22-lessons.js; Q-REAL-CRT-2026-008"
+          }
+        }
+      ]
     }
   ]
 }
