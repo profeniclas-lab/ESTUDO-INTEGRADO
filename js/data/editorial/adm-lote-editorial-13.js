@@ -206,7 +206,7 @@ export const EDITORIAL_13 = {
       "O art. 74, V, admite inexigibilidade para imóvel cujas características e localização tornem necessária sua escolha. Exige avaliação, justificativa da singularidade e vantagem e verificação de inexistência de imóvel público disponível adequado.",
       "O art. 74, III, exclui serviços de publicidade e divulgação da hipótese de inexigibilidade por serviços técnicos especializados de natureza predominantemente intelectual. Notória especialização não afasta essa vedação.",
       "Fornecimento de refeições pode, em regra, ser objeto de competição entre fornecedores. O simples fato de atender evento público não configura inviabilidade de disputa.",
-      "A aquisição de produtos para pesquisa e desenvolvimento é hipótese de dispensa prevista no art. 75, IV, b, sob condições e limites aplicáveis, não de inexigibilidade por sua natureza."
+      "A aquisição de produtos para pesquisa e desenvolvimento é hipótese de dispensa prevista no art. 75, IV, c, sob condições e limites aplicáveis, não de inexigibilidade por sua natureza."
     ]
   },
   "Q-REAL-DA-17-IFSP-2025-044": {
