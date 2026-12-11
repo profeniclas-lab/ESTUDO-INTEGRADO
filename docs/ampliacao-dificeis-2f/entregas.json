@@ -5864,6 +5864,1350 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-011",
+      "disciplina": "adm",
+      "modulos": [
+        "DA-19",
+        "DA-20"
+      ],
+      "arquivos": [
+        "js/data/expansao-2f/dif-011.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-DA-19-01",
+          "id": "Q-DA-19-006-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O ato era válido quando emitido e o beneficiário deixou de cumprir condição de manutenção; a cassação decorre desse fato posterior, não de vício inicial.",
+              "distratores": "Confundir vício originário com fato superveniente.",
+              "explicacoes": "Fundamento específico, comentário individual de cada opção, exemplo distinto e desafio resolvido.",
+              "metodologia": "IFC-048 aborda contraposição e UFAM-038 diferencia anulação e revogação; o novo caso trata cassação e presunção relativa. Referências examinadas: Q-REAL-DA-19-IFC-2026-048; Q-REAL-DA-19-UFAM-2026-038. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "dificuldade": "Diferenciar conceitos próximos: O ato era válido quando emitido e o beneficiário deixou de cumprir condição de manutenção; a cassação decorre desse fato posterior, não de vício inicial.",
+              "originalidade": "IFC-048 aborda contraposição e UFAM-038 diferencia anulação e revogação; o novo caso trata cassação e presunção relativa. Referências examinadas: Q-REAL-DA-19-IFC-2026-048; Q-REAL-DA-19-UFAM-2026-038. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-19-006; classica; Contrastar Outras formas de extinção dos atos com conceito próximo (Atributos dos atos administrativos); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "O ato era válido quando emitido e o beneficiário deixou de cumprir condição de manutenção; a cassação decorre desse fato posterior, não de vício inicial.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "IFC-048 aborda contraposição e UFAM-038 diferencia anulação e revogação; o novo caso trata cassação e presunção relativa. Referências examinadas: Q-REAL-DA-19-IFC-2026-048; Q-REAL-DA-19-UFAM-2026-038. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Extinção natural pelo advento do termo.",
+            "fonteConceitual": "js/data/administracao/da-19-lessons.js; Q-REAL-DA-19-IFC-2026-048; Q-REAL-DA-19-UFAM-2026-038",
+            "fonteNormativa": "Lei 9.784/1999, arts. 2º e 50; classificação doutrinária da aula DA-19-006 — https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-19-02",
+          "id": "Q-DA-19-001-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O fato exigido pela norma não foi comprovado; a suspensão constitui efeito jurídico imediato e a finalidade corresponde ao objetivo público fixado pela disciplina aplicável.",
+              "distratores": "Confundir a descrição escrita com a existência do fato exigido.",
+              "explicacoes": "Fundamento específico, comentário individual de cada opção, exemplo distinto e desafio resolvido.",
+              "metodologia": "UFCA-024 explora conceito de ato; UFAM-038 examina motivação. Caso novo separa três elementos por prova técnica. Referências examinadas: Q-REAL-DA-19-UFCA-2026-024; Q-REAL-DA-19-UFAM-2026-038. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "dificuldade": "Aplicar em contexto inédito: O fato exigido pela norma não foi comprovado; a suspensão constitui efeito jurídico imediato e a finalidade corresponde ao objetivo público fixado pela disciplina aplicável.",
+              "originalidade": "UFCA-024 explora conceito de ato; UFAM-038 examina motivação. Caso novo separa três elementos por prova técnica. Referências examinadas: Q-REAL-DA-19-UFCA-2026-024; Q-REAL-DA-19-UFAM-2026-038. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-19-001; classica; Selecionar aplicação válida de Conceito e elementos do ato administrativo em processo administrativo em órgão público; indicar esfera e norma; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "O fato exigido pela norma não foi comprovado; a suspensão constitui efeito jurídico imediato e a finalidade corresponde ao objetivo público fixado pela disciplina aplicável.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "UFCA-024 explora conceito de ato; UFAM-038 examina motivação. Caso novo separa três elementos por prova técnica. Referências examinadas: Q-REAL-DA-19-UFCA-2026-024; Q-REAL-DA-19-UFAM-2026-038. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a condição fática estaria demonstrada, sem dispensar análise dos demais elementos.",
+            "fonteConceitual": "js/data/administracao/da-19-lessons.js; Q-REAL-DA-19-UFCA-2026-024; Q-REAL-DA-19-UFAM-2026-038",
+            "fonteNormativa": "Lei 4.717/1965, art. 2º; Lei 9.784/1999, art. 50 — https://www.planalto.gov.br/ccivil_03/leis/l4717.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-19-03",
+          "id": "Q-DA-19-002-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A Lei 9.784 permite delegação dentro de seus limites, mas proíbe expressamente delegar decisões recursais; finalidade não substitui competência legal.",
+              "distratores": "Tomar a validade da finalidade como prova de competência.",
+              "explicacoes": "Fundamento específico, comentário individual de cada opção, exemplo distinto e desafio resolvido.",
+              "metodologia": "FAFIPA-025 aborda requisitos; UNIFAE-034 contrapõe vinculação e discricionariedade. Novo caso testa limite de delegabilidade. Referências examinadas: Q-REAL-DA-19-FAFIPA-2026-025; Q-REAL-DA-19-UNIFAE-2026-034. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: A Lei 9.784 permite delegação dentro de seus limites, mas proíbe expressamente delegar decisões recursais; finalidade não substitui competência legal.",
+              "originalidade": "FAFIPA-025 aborda requisitos; UNIFAE-034 contrapõe vinculação e discricionariedade. Novo caso testa limite de delegabilidade. Referências examinadas: Q-REAL-DA-19-FAFIPA-2026-025; Q-REAL-DA-19-UNIFAE-2026-034. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-19-002; classica; Examinar limites, requisitos ou caso-limite pertinente a Competência, finalidade, forma, motivo e objeto; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A Lei 9.784 permite delegação dentro de seus limites, mas proíbe expressamente delegar decisões recursais; finalidade não substitui competência legal.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "FAFIPA-025 aborda requisitos; UNIFAE-034 contrapõe vinculação e discricionariedade. Novo caso testa limite de delegabilidade. Referências examinadas: Q-REAL-DA-19-FAFIPA-2026-025; Q-REAL-DA-19-UNIFAE-2026-034. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; competência exclusiva também é indelegável.",
+            "fonteConceitual": "js/data/administracao/da-19-lessons.js; Q-REAL-DA-19-FAFIPA-2026-025; Q-REAL-DA-19-UNIFAE-2026-034",
+            "fonteNormativa": "Lei 9.784/1999, arts. 11 a 14 e 55 — https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-19-04",
+          "id": "Q-DA-19-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I e IV distinguem critérios de destinatários e margem de escolha, III identifica declaração de conhecimento; II erra ao excluir controle de finalidade.",
+              "distratores": "Tratar classificações de critérios distintos como categorias excludentes.",
+              "explicacoes": "Fundamento específico, comentário individual de cada opção, exemplo distinto e desafio resolvido.",
+              "metodologia": "UNIFAE-034 examina alvará e margem de escolha; o item combina destinatário, conteúdo e legalidade. Referências examinadas: Q-REAL-DA-19-UNIFAE-2026-034. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I e IV distinguem critérios de destinatários e margem de escolha, III identifica declaração de conhecimento; II erra ao excluir controle de finalidade.",
+              "originalidade": "UNIFAE-034 examina alvará e margem de escolha; o item combina destinatário, conteúdo e legalidade. Referências examinadas: Q-REAL-DA-19-UNIFAE-2026-034. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-19-004; afirmacoes; Julgar proposições sobre Classificações e espécies, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I e IV distinguem critérios de destinatários e margem de escolha, III identifica declaração de conhecimento; II erra ao excluir controle de finalidade.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "UNIFAE-034 examina alvará e margem de escolha; o item combina destinatário, conteúdo e legalidade. Referências examinadas: Q-REAL-DA-19-UNIFAE-2026-034. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; seu conteúdo declaratório é a característica decisiva.",
+            "fonteConceitual": "js/data/administracao/da-19-lessons.js; Q-REAL-DA-19-UNIFAE-2026-034",
+            "fonteNormativa": "Lei 9.784/1999, arts. 2º e 50; classificação doutrinária DA-19-004 — https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-19-05",
+          "id": "Q-DA-19-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O art. 55 admite convalidação de defeito sanável quando ausentes lesão ao interesse público e prejuízo a terceiros; a hipótese apresenta essas condições.",
+              "distratores": "Transformar toda irregularidade em causa obrigatória de invalidação integral.",
+              "explicacoes": "Fundamento específico, comentário individual de cada opção, exemplo distinto e desafio resolvido.",
+              "metodologia": "UFAM-038 contrapõe retirada por ilegalidade e mérito; novo caso testa convalidação condicionada. Referências examinadas: Q-REAL-DA-19-UFAM-2026-038. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: O art. 55 admite convalidação de defeito sanável quando ausentes lesão ao interesse público e prejuízo a terceiros; a hipótese apresenta essas condições.",
+              "originalidade": "UFAM-038 contrapõe retirada por ilegalidade e mérito; novo caso testa convalidação condicionada. Referências examinadas: Q-REAL-DA-19-UFAM-2026-038. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-19-005; ce; Interpretar detalhe relevante de Anulação, revogação e convalidação; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "O art. 55 admite convalidação de defeito sanável quando ausentes lesão ao interesse público e prejuízo a terceiros; a hipótese apresenta essas condições.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "UFAM-038 contrapõe retirada por ilegalidade e mérito; novo caso testa convalidação condicionada. Referências examinadas: Q-REAL-DA-19-UFAM-2026-038. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a ausência de prejuízo é requisito legal.",
+            "fonteConceitual": "js/data/administracao/da-19-lessons.js; Q-REAL-DA-19-UFAM-2026-038",
+            "fonteNormativa": "Lei 9.784/1999, arts. 50, 53 e 55 — https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-19-06",
+          "id": "Q-DA-19-003-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Imposição unilateral e execução direta são atributos distintos; o isolamento tem suporte específico, mas sua execução perde sentido quando desaparece seu objeto material.",
+              "distratores": "Deduzir execução direta de qualquer ato imperativo.",
+              "explicacoes": "Fundamento específico, comentário individual de cada opção, exemplo distinto e desafio resolvido.",
+              "metodologia": "PROCON-RJ-036 trata interdição e UNIFAP-018 distingue atributos; novo item cruza multa, isolamento e perda de objeto. Referências examinadas: Q-REAL-DA-19-PROCON-RJ-2026-036; Q-REAL-DA-19-UNIFAP-2026-018. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "dificuldade": "Integrar conceitos em etapas: Imposição unilateral e execução direta são atributos distintos; o isolamento tem suporte específico, mas sua execução perde sentido quando desaparece seu objeto material.",
+              "originalidade": "PROCON-RJ-036 trata interdição e UNIFAP-018 distingue atributos; novo item cruza multa, isolamento e perda de objeto. Referências examinadas: Q-REAL-DA-19-PROCON-RJ-2026-036; Q-REAL-DA-19-UNIFAP-2026-018. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-19-003; classica; Integrar Atributos dos atos administrativos a Outras formas de extinção dos atos em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Imposição unilateral e execução direta são atributos distintos; o isolamento tem suporte específico, mas sua execução perde sentido quando desaparece seu objeto material.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "PROCON-RJ-036 trata interdição e UNIFAP-018 distingue atributos; novo item cruza multa, isolamento e perda de objeto. Referências examinadas: Q-REAL-DA-19-PROCON-RJ-2026-036; Q-REAL-DA-19-UNIFAP-2026-018. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; o crédito possui fundamento distinto e precisa ser examinado separadamente.",
+            "fonteConceitual": "js/data/administracao/da-19-lessons.js; Q-REAL-DA-19-PROCON-RJ-2026-036; Q-REAL-DA-19-UNIFAP-2026-018",
+            "fonteNormativa": "CF, art. 5º, LIV; Lei 9.784/1999, arts. 2º e 50; doutrina de atributos e extinção — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-19-07",
+          "id": "Q-DA-19-006-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A norma posterior incompatível é a causa extintiva descrita na hipótese; caducidade não depende de infração do titular nem implica vício originário.",
+              "distratores": "Confundir presunção de legitimidade com imutabilidade do regime.",
+              "explicacoes": "Fundamento específico, comentário individual de cada opção, exemplo distinto e desafio resolvido.",
+              "metodologia": "IFC-048 diferencia contraposição; UFAM-038 diferencia invalidação e revogação. Novo caso delimita incompatibilidade normativa e direito intertemporal. Referências examinadas: Q-REAL-DA-19-IFC-2026-048; Q-REAL-DA-19-UFAM-2026-038. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: A norma posterior incompatível é a causa extintiva descrita na hipótese; caducidade não depende de infração do titular nem implica vício originário.",
+              "originalidade": "IFC-048 diferencia contraposição; UFAM-038 diferencia invalidação e revogação. Novo caso delimita incompatibilidade normativa e direito intertemporal. Referências examinadas: Q-REAL-DA-19-IFC-2026-048; Q-REAL-DA-19-UFAM-2026-038. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-19-006; classica; Resolver situação nova sobre Outras formas de extinção dos atos articulada a Atributos dos atos administrativos em processo administrativo em órgão público; indicar esfera e norma; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "A norma posterior incompatível é a causa extintiva descrita na hipótese; caducidade não depende de infração do titular nem implica vício originário.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "IFC-048 diferencia contraposição; UFAM-038 diferencia invalidação e revogação. Novo caso delimita incompatibilidade normativa e direito intertemporal. Referências examinadas: Q-REAL-DA-19-IFC-2026-048; Q-REAL-DA-19-UFAM-2026-038. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a regra de transição altera a análise.",
+            "fonteConceitual": "js/data/administracao/da-19-lessons.js; Q-REAL-DA-19-IFC-2026-048; Q-REAL-DA-19-UFAM-2026-038",
+            "fonteNormativa": "Lei 9.784/1999, arts. 2º e 50; doutrina de extinção DA-19-006 — https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-20-01",
+          "id": "Q-DA-20-004-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A natureza da atividade e a base constitucional e setorial determinam o instrumento; rótulo isolado não afasta a disciplina da delegação do serviço municipal.",
+              "distratores": "Usar a palavra autorização como atalho para afastar licitação.",
+              "explicacoes": "Fundamento específico, comentário individual de cada opção, exemplo distinto e desafio resolvido.",
+              "metodologia": "CRA-PR-042 usa classificação por usuários e UFAC-044 digitalização; novo caso usa distinção de instrumentos por natureza e base legal. Referências examinadas: Q-REAL-DA-20-CRA-PR-2026-042; Q-REAL-DA-20-UFAC-2026-044. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "dificuldade": "Diferenciar conceitos próximos: A natureza da atividade e a base constitucional e setorial determinam o instrumento; rótulo isolado não afasta a disciplina da delegação do serviço municipal.",
+              "originalidade": "CRA-PR-042 usa classificação por usuários e UFAC-044 digitalização; novo caso usa distinção de instrumentos por natureza e base legal. Referências examinadas: Q-REAL-DA-20-CRA-PR-2026-042; Q-REAL-DA-20-UFAC-2026-044. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-20-004; classica; Contrastar Autorização e outras formas de delegação com conceito próximo (Classificação e formas de prestação); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "A natureza da atividade e a base constitucional e setorial determinam o instrumento; rótulo isolado não afasta a disciplina da delegação do serviço municipal.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "CRA-PR-042 usa classificação por usuários e UFAC-044 digitalização; novo caso usa distinção de instrumentos por natureza e base legal. Referências examinadas: Q-REAL-DA-20-CRA-PR-2026-042; Q-REAL-DA-20-UFAC-2026-044. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; é preciso verificar o regime especial e sua compatibilidade constitucional.",
+            "fonteConceitual": "js/data/administracao/da-20-lessons.js; Q-REAL-DA-20-CRA-PR-2026-042; Q-REAL-DA-20-UFAC-2026-044",
+            "fonteNormativa": "CF, arts. 30, V, e 175; Lei 8.987/1995, arts. 1º e 2º — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l8987compilada.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-20-02",
+          "id": "Q-DA-20-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "As características de X e Y correspondem aos conceitos legais de concessão e permissão; esta última também exige licitação e contrato de adesão.",
+              "distratores": "Confundir precariedade com unilateralidade e dispensa de licitação.",
+              "explicacoes": "Fundamento específico, comentário individual de cada opção, exemplo distinto e desafio resolvido.",
+              "metodologia": "UFAC-044 emprega lacunas e contexto digital; o novo caso aplica condições legais de duas minutas. Referências examinadas: Q-REAL-DA-20-UFAC-2026-044. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "dificuldade": "Aplicar em contexto inédito: As características de X e Y correspondem aos conceitos legais de concessão e permissão; esta última também exige licitação e contrato de adesão.",
+              "originalidade": "UFAC-044 emprega lacunas e contexto digital; o novo caso aplica condições legais de duas minutas. Referências examinadas: Q-REAL-DA-20-UFAC-2026-044. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-20-003; classica; Selecionar aplicação válida de Concessão e permissão em processo administrativo em órgão público; indicar esfera e norma; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "As características de X e Y correspondem aos conceitos legais de concessão e permissão; esta última também exige licitação e contrato de adesão.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "UFAC-044 emprega lacunas e contexto digital; o novo caso aplica condições legais de duas minutas. Referências examinadas: Q-REAL-DA-20-UFAC-2026-044. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a exigência permanece.",
+            "fonteConceitual": "js/data/administracao/da-20-lessons.js; Q-REAL-DA-20-UFAC-2026-044",
+            "fonteNormativa": "Lei 8.987/1995, arts. 2º, II e IV, e 40 — https://www.planalto.gov.br/ccivil_03/leis/l8987compilada.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-20-03",
+          "id": "Q-DA-20-002-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Individualização depende da identificação ou mensuração dos usuários, enquanto a delegação altera o sujeito executor; os critérios não são equivalentes.",
+              "distratores": "Classificar destinatários pela personalidade do prestador.",
+              "explicacoes": "Fundamento específico, comentário individual de cada opção, exemplo distinto e desafio resolvido.",
+              "metodologia": "CRA-PR-042 distingue iluminação e terminal; UFAC-059 analisa processos digitais. Novo caso separa mudança de executor e divisibilidade. Referências examinadas: Q-REAL-DA-20-CRA-PR-2026-042; Q-REAL-DA-20-UFAC-2026-059. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Individualização depende da identificação ou mensuração dos usuários, enquanto a delegação altera o sujeito executor; os critérios não são equivalentes.",
+              "originalidade": "CRA-PR-042 distingue iluminação e terminal; UFAC-059 analisa processos digitais. Novo caso separa mudança de executor e divisibilidade. Referências examinadas: Q-REAL-DA-20-CRA-PR-2026-042; Q-REAL-DA-20-UFAC-2026-059. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-20-002; classica; Examinar limites, requisitos ou caso-limite pertinente a Classificação e formas de prestação; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Individualização depende da identificação ou mensuração dos usuários, enquanto a delegação altera o sujeito executor; os critérios não são equivalentes.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "CRA-PR-042 distingue iluminação e terminal; UFAC-059 analisa processos digitais. Novo caso separa mudança de executor e divisibilidade. Referências examinadas: Q-REAL-DA-20-CRA-PR-2026-042; Q-REAL-DA-20-UFAC-2026-059. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; permanecendo a individualização, a categoria não muda.",
+            "fonteConceitual": "js/data/administracao/da-20-lessons.js; Q-REAL-DA-20-CRA-PR-2026-042; Q-REAL-DA-20-UFAC-2026-059",
+            "fonteNormativa": "CF, art. 175; Lei 8.987/1995, arts. 2º e 6º; classificação doutrinária DA-20-002 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l8987compilada.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-20-04",
+          "id": "Q-DA-20-001-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I e II reconhecem exceções legais, IV identifica componentes de adequação; III transforma continuidade em proibição absoluta que a lei não estabelece.",
+              "distratores": "Generalizar princípio sem considerar exceções expressas.",
+              "explicacoes": "Fundamento específico, comentário individual de cada opção, exemplo distinto e desafio resolvido.",
+              "metodologia": "UNIFAP-022 trata elementos do conceito; o novo caso testa combinação de condições de continuidade e serviço adequado. Referências examinadas: Q-REAL-DA-20-UNIFAP-2026-022. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I e II reconhecem exceções legais, IV identifica componentes de adequação; III transforma continuidade em proibição absoluta que a lei não estabelece.",
+              "originalidade": "UNIFAP-022 trata elementos do conceito; o novo caso testa combinação de condições de continuidade e serviço adequado. Referências examinadas: Q-REAL-DA-20-UNIFAP-2026-022. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-20-001; afirmacoes; Julgar proposições sobre Conceito e princípios dos serviços públicos, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I e II reconhecem exceções legais, IV identifica componentes de adequação; III transforma continuidade em proibição absoluta que a lei não estabelece.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "UNIFAP-022 trata elementos do conceito; o novo caso testa combinação de condições de continuidade e serviço adequado. Referências examinadas: Q-REAL-DA-20-UNIFAP-2026-022. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a lei veda início nessa data, assim como nos demais dias indicados.",
+            "fonteConceitual": "js/data/administracao/da-20-lessons.js; Q-REAL-DA-20-UNIFAP-2026-022",
+            "fonteNormativa": "Lei 8.987/1995, art. 6º, §§ 1º, 3º e 4º — https://www.planalto.gov.br/ccivil_03/leis/l8987compilada.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-20-05",
+          "id": "Q-DA-20-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A legislação torna facultativa a utilização do formulário simplificado; a manifestação regular não pode ser recusada exclusivamente por não adotar esse modelo.",
+              "distratores": "Confundir instrumento de facilitação com condição de admissibilidade.",
+              "explicacoes": "Fundamento específico, comentário individual de cada opção, exemplo distinto e desafio resolvido.",
+              "metodologia": "UFAC-059 e UFAC-044 abordam digitalização e participação; o caso novo testa limite à imposição de formulário. Referências examinadas: Q-REAL-DA-20-UFAC-2026-059; Q-REAL-DA-20-UFAC-2026-044. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: A legislação torna facultativa a utilização do formulário simplificado; a manifestação regular não pode ser recusada exclusivamente por não adotar esse modelo.",
+              "originalidade": "UFAC-059 e UFAC-044 abordam digitalização e participação; o caso novo testa limite à imposição de formulário. Referências examinadas: Q-REAL-DA-20-UFAC-2026-059; Q-REAL-DA-20-UFAC-2026-044. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-20-005; ce; Interpretar detalhe relevante de Direitos dos usuários e serviço adequado; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "A legislação torna facultativa a utilização do formulário simplificado; a manifestação regular não pode ser recusada exclusivamente por não adotar esse modelo.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "UFAC-059 e UFAC-044 abordam digitalização e participação; o caso novo testa limite à imposição de formulário. Referências examinadas: Q-REAL-DA-20-UFAC-2026-059; Q-REAL-DA-20-UFAC-2026-044. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a manifestação deve ser analisada e respondida conforme o regime aplicável.",
+            "fonteConceitual": "js/data/administracao/da-20-lessons.js; Q-REAL-DA-20-UFAC-2026-059; Q-REAL-DA-20-UFAC-2026-044",
+            "fonteNormativa": "Lei 13.460/2017, arts. 9º, 10, § 6º, e 11 — https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-20-06",
+          "id": "Q-DA-20-004-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O ministério executa Y na estrutura da própria União; em X há previsão constitucional de diferentes instrumentos, cuja aplicação depende do regime setorial.",
+              "distratores": "Inferir execução direta a partir da fiscalização ou da titularidade.",
+              "explicacoes": "Fundamento específico, comentário individual de cada opção, exemplo distinto e desafio resolvido.",
+              "metodologia": "UFAC-044 usa digitalização, transparência e participação; o novo caso exige duas etapas de classificação e regime setorial. Referências examinadas: Q-REAL-DA-20-UFAC-2026-044. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "dificuldade": "Integrar conceitos em etapas: O ministério executa Y na estrutura da própria União; em X há previsão constitucional de diferentes instrumentos, cuja aplicação depende do regime setorial.",
+              "originalidade": "UFAC-044 usa digitalização, transparência e participação; o novo caso exige duas etapas de classificação e regime setorial. Referências examinadas: Q-REAL-DA-20-UFAC-2026-044. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-20-004; classica; Integrar Autorização e outras formas de delegação a Classificação e formas de prestação em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "O ministério executa Y na estrutura da própria União; em X há previsão constitucional de diferentes instrumentos, cuja aplicação depende do regime setorial.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "UFAC-044 usa digitalização, transparência e participação; o novo caso exige duas etapas de classificação e regime setorial. Referências examinadas: Q-REAL-DA-20-UFAC-2026-044. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; fiscalização não modifica por si a personalidade do executor.",
+            "fonteConceitual": "js/data/administracao/da-20-lessons.js; Q-REAL-DA-20-UFAC-2026-044",
+            "fonteNormativa": "CF, art. 21, XI, e art. 175 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-20-07",
+          "id": "Q-DA-20-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O art. 38 prevê comunicação prévia das falhas, prazo para correção e processo com defesa; a continuidade deve ser planejada sem suprimir essas garantias.",
+              "distratores": "Usar continuidade como justificativa para eliminar defesa.",
+              "explicacoes": "Fundamento específico, comentário individual de cada opção, exemplo distinto e desafio resolvido.",
+              "metodologia": "UFAC-044 contextualiza melhoria de serviços; novo problema articula qualidade, continuidade e procedimento de extinção. Referências examinadas: Q-REAL-DA-20-UFAC-2026-044. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: O art. 38 prevê comunicação prévia das falhas, prazo para correção e processo com defesa; a continuidade deve ser planejada sem suprimir essas garantias.",
+              "originalidade": "UFAC-044 contextualiza melhoria de serviços; novo problema articula qualidade, continuidade e procedimento de extinção. Referências examinadas: Q-REAL-DA-20-UFAC-2026-044. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-20-003; classica; Resolver situação nova sobre Concessão e permissão articulada a Conceito e princípios dos serviços públicos em processo administrativo em órgão público; indicar esfera e norma; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "O art. 38 prevê comunicação prévia das falhas, prazo para correção e processo com defesa; a continuidade deve ser planejada sem suprimir essas garantias.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "UFAC-044 contextualiza melhoria de serviços; novo problema articula qualidade, continuidade e procedimento de extinção. Referências examinadas: Q-REAL-DA-20-UFAC-2026-044. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a Administração deve reavaliar os fatos e a base jurídica da medida.",
+            "fonteConceitual": "js/data/administracao/da-20-lessons.js; Q-REAL-DA-20-UFAC-2026-044",
+            "fonteNormativa": "Lei 8.987/1995, arts. 6º, 37 e 38 — https://www.planalto.gov.br/ccivil_03/leis/l8987compilada.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-012",
+      "disciplina": "adm",
+      "modulos": [
+        "DA-21",
+        "DA-22"
+      ],
+      "arquivos": [
+        "js/data/expansao-2f/dif-012.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-DA-21-01",
+          "id": "Q-DA-21-003-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O retorno corresponde à economia estimada deduzida da proposta de preço; Y resulta em 380 mil e X em 360 mil, mantendo avaliação objetiva.",
+              "distratores": "Confundir benefício bruto com retorno líquido.",
+              "explicacoes": "Fundamento específico, comentário individual de cada opção, exemplo distinto e desafio resolvido.",
+              "metodologia": "IFC-059 identifica maior retorno; IFC-028 distingue institutos. O novo caso compara propostas numericamente, sem copiar o enunciado original. Referências examinadas: Q-REAL-DA-21-IFC-2026-059; Q-REAL-DA-21-IFC-2026-028. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "dificuldade": "Diferenciar conceitos próximos: O retorno corresponde à economia estimada deduzida da proposta de preço; Y resulta em 380 mil e X em 360 mil, mantendo avaliação objetiva.",
+              "originalidade": "IFC-059 identifica maior retorno; IFC-028 distingue institutos. O novo caso compara propostas numericamente, sem copiar o enunciado original. Referências examinadas: Q-REAL-DA-21-IFC-2026-059; Q-REAL-DA-21-IFC-2026-028. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-21-003; classica; Contrastar Critérios de julgamento com conceito próximo (Fundamentos e princípios da Lei 14.133/2021); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "O retorno corresponde à economia estimada deduzida da proposta de preço; Y resulta em 380 mil e X em 360 mil, mantendo avaliação objetiva.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "IFC-059 identifica maior retorno; IFC-028 distingue institutos. O novo caso compara propostas numericamente, sem copiar o enunciado original. Referências examinadas: Q-REAL-DA-21-IFC-2026-059; Q-REAL-DA-21-IFC-2026-028. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "R$ 390 mil, superior aos R$ 380 mil de Y.",
+            "fonteConceitual": "js/data/administracao/da-21-lessons.js; Q-REAL-DA-21-IFC-2026-059; Q-REAL-DA-21-IFC-2026-028",
+            "fonteNormativa": "Lei 14.133/2021, arts. 5º, 33, VI, e 39 — https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-21-02",
+          "id": "Q-DA-21-006-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Quatrocentos mil representam 40% do valor inicial atualizado; a exceção de reforma admite até 50% para acréscimos, sem afastar os demais limites.",
+              "distratores": "Aplicar automaticamente 25% ou interpretar 50% como autorização geral.",
+              "explicacoes": "Fundamento específico, comentário individual de cada opção, exemplo distinto e desafio resolvido.",
+              "metodologia": "IFPI-034 exige identificar competência sancionatória; o novo item exige identificar hipótese legal especial e cálculo de limite. Referências examinadas: Q-REAL-DA-21-IFPI-2026-034. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "dificuldade": "Aplicar em contexto inédito: Quatrocentos mil representam 40% do valor inicial atualizado; a exceção de reforma admite até 50% para acréscimos, sem afastar os demais limites.",
+              "originalidade": "IFPI-034 exige identificar competência sancionatória; o novo item exige identificar hipótese legal especial e cálculo de limite. Referências examinadas: Q-REAL-DA-21-IFPI-2026-034. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-21-006; classica; Selecionar aplicação válida de Alterações, sanções e responsabilidades em processo administrativo em órgão público; indicar esfera e norma; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Quatrocentos mil representam 40% do valor inicial atualizado; a exceção de reforma admite até 50% para acréscimos, sem afastar os demais limites.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "IFPI-034 exige identificar competência sancionatória; o novo item exige identificar hipótese legal especial e cálculo de limite. Referências examinadas: Q-REAL-DA-21-IFPI-2026-034. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; o limite geral indicado é de 25%.",
+            "fonteConceitual": "js/data/administracao/da-21-lessons.js; Q-REAL-DA-21-IFPI-2026-034",
+            "fonteNormativa": "Lei 14.133/2021, arts. 124, 125, 126 e 130 — https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-21-03",
+          "id": "Q-DA-21-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A escolha injustificada de marca não demonstra inviabilidade de competição para o objeto legítimo; deve-se verificar mercado e base jurídica da contratação direta.",
+              "distratores": "Confundir exclusividade de marca com inviabilidade de competição.",
+              "explicacoes": "Fundamento específico, comentário individual de cada opção, exemplo distinto e desafio resolvido.",
+              "metodologia": "UNIFAE-028 enumera hipóteses de inexigibilidade; novo caso testa suficiência probatória e delimitação do objeto. Referências examinadas: Q-REAL-DA-21-UNIFAE-2026-028. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: A escolha injustificada de marca não demonstra inviabilidade de competição para o objeto legítimo; deve-se verificar mercado e base jurídica da contratação direta.",
+              "originalidade": "UNIFAE-028 enumera hipóteses de inexigibilidade; novo caso testa suficiência probatória e delimitação do objeto. Referências examinadas: Q-REAL-DA-21-UNIFAE-2026-028. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-21-004; classica; Examinar limites, requisitos ou caso-limite pertinente a Contratação direta: dispensa e inexigibilidade; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A escolha injustificada de marca não demonstra inviabilidade de competição para o objeto legítimo; deve-se verificar mercado e base jurídica da contratação direta.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "UNIFAE-028 enumera hipóteses de inexigibilidade; novo caso testa suficiência probatória e delimitação do objeto. Referências examinadas: Q-REAL-DA-21-UNIFAE-2026-028. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; ainda se exige instrução, justificativa de preço e demais requisitos legais.",
+            "fonteConceitual": "js/data/administracao/da-21-lessons.js; Q-REAL-DA-21-UNIFAE-2026-028",
+            "fonteNormativa": "Lei 14.133/2021, arts. 41, 72 e 74, I e § 1º — https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-21-04",
+          "id": "Q-DA-21-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I e II correspondem aos deveres de fiscalização, IV preserva responsabilidade do contratado; III erra ao converter apoio técnico em substituição integral do fiscal.",
+              "distratores": "Confundir assessoramento técnico com transferência de responsabilidade.",
+              "explicacoes": "Fundamento específico, comentário individual de cada opção, exemplo distinto e desafio resolvido.",
+              "metodologia": "IFC-049 discute prerrogativas contratuais; novo item distingue fiscal, apoio e responsabilidade do contratado. Referências examinadas: Q-REAL-DA-21-IFC-2026-049. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I e II correspondem aos deveres de fiscalização, IV preserva responsabilidade do contratado; III erra ao converter apoio técnico em substituição integral do fiscal.",
+              "originalidade": "IFC-049 discute prerrogativas contratuais; novo item distingue fiscal, apoio e responsabilidade do contratado. Referências examinadas: Q-REAL-DA-21-IFC-2026-049. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-21-005; afirmacoes; Julgar proposições sobre Contratos administrativos e fiscalização, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I e II correspondem aos deveres de fiscalização, IV preserva responsabilidade do contratado; III erra ao converter apoio técnico em substituição integral do fiscal.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "IFC-049 discute prerrogativas contratuais; novo item distingue fiscal, apoio e responsabilidade do contratado. Referências examinadas: Q-REAL-DA-21-IFC-2026-049. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; o dever de comunicação permanece.",
+            "fonteConceitual": "js/data/administracao/da-21-lessons.js; Q-REAL-DA-21-IFC-2026-049",
+            "fonteNormativa": "Lei 14.133/2021, arts. 117 e 120 — https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-21-05",
+          "id": "Q-DA-21-002-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O art. 17, § 1º, exige ato motivado com explicitação de benefícios e previsão expressa no edital; o segundo requisito falta na hipótese.",
+              "distratores": "Aceitar apenas uma das condições cumulativas.",
+              "explicacoes": "Fundamento específico, comentário individual de cada opção, exemplo distinto e desafio resolvido.",
+              "metodologia": "IFPB-032 enumera modalidades e IFC-028 procedimentos auxiliares; novo item exige distinguir fase e requisitos cumulativos. Referências examinadas: Q-REAL-DA-21-IFPB-2025-032; Q-REAL-DA-21-IFC-2026-028. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: O art. 17, § 1º, exige ato motivado com explicitação de benefícios e previsão expressa no edital; o segundo requisito falta na hipótese.",
+              "originalidade": "IFPB-032 enumera modalidades e IFC-028 procedimentos auxiliares; novo item exige distinguir fase e requisitos cumulativos. Referências examinadas: Q-REAL-DA-21-IFPB-2025-032; Q-REAL-DA-21-IFC-2026-028. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-21-002; ce; Interpretar detalhe relevante de Fases e modalidades da licitação; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "O art. 17, § 1º, exige ato motivado com explicitação de benefícios e previsão expressa no edital; o segundo requisito falta na hipótese.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "IFPB-032 enumera modalidades e IFC-028 procedimentos auxiliares; novo item exige distinguir fase e requisitos cumulativos. Referências examinadas: Q-REAL-DA-21-IFPB-2025-032; Q-REAL-DA-21-IFC-2026-028. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; são exigências cumulativas.",
+            "fonteConceitual": "js/data/administracao/da-21-lessons.js; Q-REAL-DA-21-IFPB-2025-032; Q-REAL-DA-21-IFC-2026-028",
+            "fonteNormativa": "Lei 14.133/2021, art. 17, caput e § 1º — https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-21-06",
+          "id": "Q-DA-21-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O objeto descrito é comum, para o qual o pregão é obrigatório; requisito ambiental pertinente deve ser planejado e divulgado previamente para julgamento objetivo.",
+              "distratores": "Confundir sustentabilidade com complexidade incompatível com pregão.",
+              "explicacoes": "Fundamento específico, comentário individual de cada opção, exemplo distinto e desafio resolvido.",
+              "metodologia": "UFCA-018 examina definições legais; UFAC-034 sustentabilidade. O caso integra escolha de modalidade e momento de divulgação. Referências examinadas: Q-REAL-DA-21-UFCA-2026-018; Q-REAL-DA-21-UFAC-2026-034. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "dificuldade": "Integrar conceitos em etapas: O objeto descrito é comum, para o qual o pregão é obrigatório; requisito ambiental pertinente deve ser planejado e divulgado previamente para julgamento objetivo.",
+              "originalidade": "UFCA-018 examina definições legais; UFAC-034 sustentabilidade. O caso integra escolha de modalidade e momento de divulgação. Referências examinadas: Q-REAL-DA-21-UFCA-2026-018; Q-REAL-DA-21-UFAC-2026-034. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-21-001; classica; Integrar Fundamentos e princípios da Lei 14.133/2021 a Fases e modalidades da licitação em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "O objeto descrito é comum, para o qual o pregão é obrigatório; requisito ambiental pertinente deve ser planejado e divulgado previamente para julgamento objetivo.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "UFCA-018 examina definições legais; UFAC-034 sustentabilidade. O caso integra escolha de modalidade e momento de divulgação. Referências examinadas: Q-REAL-DA-21-UFCA-2026-018; Q-REAL-DA-21-UFAC-2026-034. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a inclusão tardia compromete a vinculação ao edital e a isonomia.",
+            "fonteConceitual": "js/data/administracao/da-21-lessons.js; Q-REAL-DA-21-UFCA-2026-018; Q-REAL-DA-21-UFAC-2026-034",
+            "fonteNormativa": "Lei 14.133/2021, arts. 5º, 6º, XIII, 11 e 29 — https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-21-07",
+          "id": "Q-DA-21-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O desconto de X não compensa o descumprimento técnico; Y custa 170 mil e Z 176 mil, sendo Y mais vantajosa segundo o critério entre propostas conformes.",
+              "distratores": "Confundir vantagem econômica nominal com proposta admissível.",
+              "explicacoes": "Fundamento específico, comentário individual de cada opção, exemplo distinto e desafio resolvido.",
+              "metodologia": "IFC-059 trata maior retorno econômico e IFPI-034 pressupostos legais; novo caso combina admissibilidade técnica e cálculo de descontos. Referências examinadas: Q-REAL-DA-21-IFC-2026-059; Q-REAL-DA-21-IFPI-2026-034. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: O desconto de X não compensa o descumprimento técnico; Y custa 170 mil e Z 176 mil, sendo Y mais vantajosa segundo o critério entre propostas conformes.",
+              "originalidade": "IFC-059 trata maior retorno econômico e IFPI-034 pressupostos legais; novo caso combina admissibilidade técnica e cálculo de descontos. Referências examinadas: Q-REAL-DA-21-IFC-2026-059; Q-REAL-DA-21-IFPI-2026-034. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-21-003; classica; Resolver situação nova sobre Critérios de julgamento articulada a Fundamentos e princípios da Lei 14.133/2021 em processo administrativo em órgão público; indicar esfera e norma; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "O desconto de X não compensa o descumprimento técnico; Y custa 170 mil e Z 176 mil, sendo Y mais vantajosa segundo o critério entre propostas conformes.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "IFC-059 trata maior retorno econômico e IFPI-034 pressupostos legais; novo caso combina admissibilidade técnica e cálculo de descontos. Referências examinadas: Q-REAL-DA-21-IFC-2026-059; Q-REAL-DA-21-IFPI-2026-034. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "R$ 164 mil, correspondente ao desconto de 18%.",
+            "fonteConceitual": "js/data/administracao/da-21-lessons.js; Q-REAL-DA-21-IFC-2026-059; Q-REAL-DA-21-IFPI-2026-034",
+            "fonteNormativa": "Lei 14.133/2021, arts. 5º, 33, II, 34 e 59, II — https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-22-01",
+          "id": "Q-DA-22-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 8.5,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A responsabilidade objetiva dispensa prova de culpa do ente, mas exige conduta imputável, dano e nexo; Y não apresenta o último elemento.",
+              "distratores": "Tratar contemporaneidade como prova de causalidade.",
+              "explicacoes": "Fundamento específico, comentário individual de cada opção, exemplo distinto e desafio resolvido.",
+              "metodologia": "UNIFAE-030 examina atuação do agente nessa qualidade; novo caso distingue causa independente e coincidência temporal, sem copiar os acidentes. Referências examinadas: Q-REAL-DA-22-UNIFAE-2026-030. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "dificuldade": "Diferenciar conceitos próximos: A responsabilidade objetiva dispensa prova de culpa do ente, mas exige conduta imputável, dano e nexo; Y não apresenta o último elemento.",
+              "originalidade": "UNIFAE-030 examina atuação do agente nessa qualidade; novo caso distingue causa independente e coincidência temporal, sem copiar os acidentes. Referências examinadas: Q-REAL-DA-22-UNIFAE-2026-030. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-22-001; classica; Contrastar Fundamentos da responsabilidade estatal com conceito próximo (Responsabilidade objetiva e teoria do risco administrativo); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "A responsabilidade objetiva dispensa prova de culpa do ente, mas exige conduta imputável, dano e nexo; Y não apresenta o último elemento.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "UNIFAE-030 examina atuação do agente nessa qualidade; novo caso distingue causa independente e coincidência temporal, sem copiar os acidentes. Referências examinadas: Q-REAL-DA-22-UNIFAE-2026-030. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; deve existir dano juridicamente reparável.",
+            "fonteConceitual": "js/data/administracao/da-22-lessons.js; Q-REAL-DA-22-UNIFAE-2026-030",
+            "fonteNormativa": "CF, art. 37, § 6º — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-22-02",
+          "id": "Q-DA-22-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O Tema 592 reconhece responsabilidade pela morte quando inobservado dever específico de proteção; a situação descreve possibilidade de atuação e nexo causal.",
+              "distratores": "Generalizar regime subjetivo para qualquer omissão ou objetivo para qualquer dano.",
+              "explicacoes": "Fundamento específico, comentário individual de cada opção, exemplo distinto e desafio resolvido.",
+              "metodologia": "FAFIPA-049 trata erro funcional e UNIFAE-030 nexo com qualidade de agente; novo caso aplica dever específico e Tema 592. Referências examinadas: Q-REAL-DA-22-FAFIPA-2026-049; Q-REAL-DA-22-UNIFAE-2026-030. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "dificuldade": "Aplicar em contexto inédito: O Tema 592 reconhece responsabilidade pela morte quando inobservado dever específico de proteção; a situação descreve possibilidade de atuação e nexo causal.",
+              "originalidade": "FAFIPA-049 trata erro funcional e UNIFAE-030 nexo com qualidade de agente; novo caso aplica dever específico e Tema 592. Referências examinadas: Q-REAL-DA-22-FAFIPA-2026-049; Q-REAL-DA-22-UNIFAE-2026-030. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-22-003; classica; Selecionar aplicação válida de Responsabilidade por omissão e hipóteses de responsabilidade subjetiva em processo administrativo em órgão público; indicar esfera e norma; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "O Tema 592 reconhece responsabilidade pela morte quando inobservado dever específico de proteção; a situação descreve possibilidade de atuação e nexo causal.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "FAFIPA-049 trata erro funcional e UNIFAE-030 nexo com qualidade de agente; novo caso aplica dever específico e Tema 592. Referências examinadas: Q-REAL-DA-22-FAFIPA-2026-049; Q-REAL-DA-22-UNIFAE-2026-030. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a possibilidade de proteção e o nexo precisam ser examinados.",
+            "fonteConceitual": "js/data/administracao/da-22-lessons.js; Q-REAL-DA-22-FAFIPA-2026-049; Q-REAL-DA-22-UNIFAE-2026-030",
+            "fonteNormativa": "CF, arts. 5º, XLIX, e 37, § 6º; STF, Tema 592 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=592",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-22-03",
+          "id": "Q-DA-22-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Havendo causalidade concorrente, não há exclusividade apta a romper totalmente o nexo; a contribuição da vítima pode influenciar a extensão da reparação.",
+              "distratores": "Converter participação parcial da vítima em exclusão integral automática.",
+              "explicacoes": "Fundamento específico, comentário individual de cada opção, exemplo distinto e desafio resolvido.",
+              "metodologia": "MANAUS-041 distingue culpa concorrente de excludentes; UNIFAE-030 examina causalidade. Novo caso exige avaliar participação sem divisão fixa. Referências examinadas: Q-REAL-DA-22-MANAUS-2025-041; Q-REAL-DA-22-UNIFAE-2026-030. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Havendo causalidade concorrente, não há exclusividade apta a romper totalmente o nexo; a contribuição da vítima pode influenciar a extensão da reparação.",
+              "originalidade": "MANAUS-041 distingue culpa concorrente de excludentes; UNIFAE-030 examina causalidade. Novo caso exige avaliar participação sem divisão fixa. Referências examinadas: Q-REAL-DA-22-MANAUS-2025-041; Q-REAL-DA-22-UNIFAE-2026-030. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-22-004; classica; Examinar limites, requisitos ou caso-limite pertinente a Excludentes e atenuantes; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Havendo causalidade concorrente, não há exclusividade apta a romper totalmente o nexo; a contribuição da vítima pode influenciar a extensão da reparação.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "MANAUS-041 distingue culpa concorrente de excludentes; UNIFAE-030 examina causalidade. Novo caso exige avaliar participação sem divisão fixa. Referências examinadas: Q-REAL-DA-22-MANAUS-2025-041; Q-REAL-DA-22-UNIFAE-2026-030. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; essa causa pode afastar a responsabilidade pelo rompimento do nexo.",
+            "fonteConceitual": "js/data/administracao/da-22-lessons.js; Q-REAL-DA-22-MANAUS-2025-041; Q-REAL-DA-22-UNIFAE-2026-030",
+            "fonteNormativa": "CF, art. 37, § 6º; Código Civil, art. 945 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-22-04",
+          "id": "Q-DA-22-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I e II distinguem os regimes, III corresponde à tese do STF; IV é falsa porque o pagamento pelo ente não prova culpa pessoal.",
+              "distratores": "Presumir culpa pessoal pela condenação objetiva do ente.",
+              "explicacoes": "Fundamento específico, comentário individual de cada opção, exemplo distinto e desafio resolvido.",
+              "metodologia": "FAFIPA-049 trata responsabilidade e ressarcimento; UNIFAE-030 qualidade do agente. Novo item integra legitimidade processual e pressuposto subjetivo. Referências examinadas: Q-REAL-DA-22-FAFIPA-2026-049; Q-REAL-DA-22-UNIFAE-2026-030. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I e II distinguem os regimes, III corresponde à tese do STF; IV é falsa porque o pagamento pelo ente não prova culpa pessoal.",
+              "originalidade": "FAFIPA-049 trata responsabilidade e ressarcimento; UNIFAE-030 qualidade do agente. Novo item integra legitimidade processual e pressuposto subjetivo. Referências examinadas: Q-REAL-DA-22-FAFIPA-2026-049; Q-REAL-DA-22-UNIFAE-2026-030. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-22-005; afirmacoes; Julgar proposições sobre Ação regressiva, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I e II distinguem os regimes, III corresponde à tese do STF; IV é falsa porque o pagamento pelo ente não prova culpa pessoal.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "FAFIPA-049 trata responsabilidade e ressarcimento; UNIFAE-030 qualidade do agente. Novo item integra legitimidade processual e pressuposto subjetivo. Referências examinadas: Q-REAL-DA-22-FAFIPA-2026-049; Q-REAL-DA-22-UNIFAE-2026-030. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; falta o pressuposto subjetivo constitucional.",
+            "fonteConceitual": "js/data/administracao/da-22-lessons.js; Q-REAL-DA-22-FAFIPA-2026-049; Q-REAL-DA-22-UNIFAE-2026-030",
+            "fonteNormativa": "CF, art. 37, § 6º; STF, Tema 940 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=5136782&numeroProcesso=1027633&numeroTema=940",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-22-05",
+          "id": "Q-DA-22-002-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O art. 37, § 6º, alcança prestadoras privadas de serviço público; o Tema 130 do STF abrange usuários e não usuários, mantidos dano e nexo.",
+              "distratores": "Confundir responsabilidade constitucional com responsabilidade exclusivamente contratual.",
+              "explicacoes": "Fundamento específico, comentário individual de cada opção, exemplo distinto e desafio resolvido.",
+              "metodologia": "UNIFAE-030 contrasta qualidade do agente; o novo item desloca a análise para prestadora e terceiro não usuário. Referências examinadas: Q-REAL-DA-22-UNIFAE-2026-030. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: O art. 37, § 6º, alcança prestadoras privadas de serviço público; o Tema 130 do STF abrange usuários e não usuários, mantidos dano e nexo.",
+              "originalidade": "UNIFAE-030 contrasta qualidade do agente; o novo item desloca a análise para prestadora e terceiro não usuário. Referências examinadas: Q-REAL-DA-22-UNIFAE-2026-030. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-22-002; ce; Interpretar detalhe relevante de Responsabilidade objetiva e teoria do risco administrativo; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "O art. 37, § 6º, alcança prestadoras privadas de serviço público; o Tema 130 do STF abrange usuários e não usuários, mantidos dano e nexo.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "UNIFAE-030 contrasta qualidade do agente; o novo item desloca a análise para prestadora e terceiro não usuário. Referências examinadas: Q-REAL-DA-22-UNIFAE-2026-030. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; é necessário examinar atuação nessa qualidade e imputação causal.",
+            "fonteConceitual": "js/data/administracao/da-22-lessons.js; Q-REAL-DA-22-UNIFAE-2026-030",
+            "fonteNormativa": "CF, art. 37, § 6º; STF, Tema 130 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=130",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-22-06",
+          "id": "Q-DA-22-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 8.5,
+              "curriculo": 10
+            },
+            "pontuacao": 91.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A primeira etapa identifica atuação nessa qualidade; X tem conexão funcional e Y não. A segunda aplica o regime objetivo constitucional quando presentes seus pressupostos.",
+              "distratores": "Usar condição pessoal de servidor como substituto do vínculo da conduta ao serviço.",
+              "explicacoes": "Fundamento específico, comentário individual de cada opção, exemplo distinto e desafio resolvido.",
+              "metodologia": "UNIFAE-030 também compara qualidade do agente; novo caso evita reproduzir parque, cão e acidente de trânsito e separa duas etapas de imputação. Referências examinadas: Q-REAL-DA-22-UNIFAE-2026-030. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "dificuldade": "Integrar conceitos em etapas: A primeira etapa identifica atuação nessa qualidade; X tem conexão funcional e Y não. A segunda aplica o regime objetivo constitucional quando presentes seus pressupostos.",
+              "originalidade": "UNIFAE-030 também compara qualidade do agente; novo caso evita reproduzir parque, cão e acidente de trânsito e separa duas etapas de imputação. Referências examinadas: Q-REAL-DA-22-UNIFAE-2026-030. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-22-001; classica; Integrar Fundamentos da responsabilidade estatal a Responsabilidade objetiva e teoria do risco administrativo em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A primeira etapa identifica atuação nessa qualidade; X tem conexão funcional e Y não. A segunda aplica o regime objetivo constitucional quando presentes seus pressupostos.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "UNIFAE-030 também compara qualidade do agente; novo caso evita reproduzir parque, cão e acidente de trânsito e separa duas etapas de imputação. Referências examinadas: Q-REAL-DA-22-UNIFAE-2026-030. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; o uso da função pode estabelecer conexão relevante, a depender dos fatos.",
+            "fonteConceitual": "js/data/administracao/da-22-lessons.js; Q-REAL-DA-22-UNIFAE-2026-030",
+            "fonteNormativa": "CF, art. 37, § 6º — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-22-07",
+          "id": "Q-DA-22-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 8.5,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O primeiro reúne pressupostos de responsabilidade por dever específico de proteção; no segundo, a alegação genérica não demonstra falha imputável nem causalidade suficientes.",
+              "distratores": "Equiparar toda omissão à custódia ou negar toda responsabilidade objetiva omissiva.",
+              "explicacoes": "Fundamento específico, comentário individual de cada opção, exemplo distinto e desafio resolvido.",
+              "metodologia": "FAFIPA-049 e UNIFAE-030 tratam imputação estatal; novo caso contrasta dever específico e alegação genérica, com pressupostos probatórios explícitos. Referências examinadas: Q-REAL-DA-22-FAFIPA-2026-049; Q-REAL-DA-22-UNIFAE-2026-030. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: O primeiro reúne pressupostos de responsabilidade por dever específico de proteção; no segundo, a alegação genérica não demonstra falha imputável nem causalidade suficientes.",
+              "originalidade": "FAFIPA-049 e UNIFAE-030 tratam imputação estatal; novo caso contrasta dever específico e alegação genérica, com pressupostos probatórios explícitos. Referências examinadas: Q-REAL-DA-22-FAFIPA-2026-049; Q-REAL-DA-22-UNIFAE-2026-030. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-22-003; classica; Resolver situação nova sobre Responsabilidade por omissão e hipóteses de responsabilidade subjetiva articulada a Responsabilidade objetiva e teoria do risco administrativo em processo administrativo em órgão público; indicar esfera e norma; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "O primeiro reúne pressupostos de responsabilidade por dever específico de proteção; no segundo, a alegação genérica não demonstra falha imputável nem causalidade suficientes.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "FAFIPA-049 e UNIFAE-030 tratam imputação estatal; novo caso contrasta dever específico e alegação genérica, com pressupostos probatórios explícitos. Referências examinadas: Q-REAL-DA-22-FAFIPA-2026-049; Q-REAL-DA-22-UNIFAE-2026-030. Comparação semântica interna focada nos enunciados e referências, com triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; os novos elementos podem alterar a análise de imputação e do regime aplicável.",
+            "fonteConceitual": "js/data/administracao/da-22-lessons.js; Q-REAL-DA-22-FAFIPA-2026-049; Q-REAL-DA-22-UNIFAE-2026-030",
+            "fonteNormativa": "CF, arts. 5º, XLIX, e 37, § 6º; STF, Tema 592 — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=592",
+            "dataNormativa": "2026-12-11"
+          }
+        }
+      ]
     }
   ]
 }
