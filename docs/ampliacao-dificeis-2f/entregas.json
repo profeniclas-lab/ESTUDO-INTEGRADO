@@ -15978,6 +15978,1622 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-027",
+      "disciplina": "pt",
+      "modulos": [
+        "POR-23",
+        "POR-24"
+      ],
+      "arquivos": [
+        "disciplinas/pt/js/data/expansao-2f/dif-027.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-POR-23-01",
+          "id": "Q-POR-23-002-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O contraste dia/noite e atividade/repouso aproxima opostos; coração transfere sentido por semelhança funcional; silêncio ensurdecedor reúne incompatíveis; encerrar atividades suaviza a falência.",
+              "distratores": "Confundir oposição entre situações distintas com incompatibilidade concentrada em uma expressão. Incorreta. O primeiro contraste não é contradição simultânea; coração não substitui o bairro por contiguidade, mas associa centralidade vital à estação. Incorreta. Coração é identificação implícita, não comparação com marcador; silêncio ensurdecedor exprime incompatibilidade aparente, e o boletim suaviza o fato. Incorreta. A oposição entre dia e noite não é transferência metafórica; a terceira passagem não contém relação comparativa explicitada entre dois referentes. Incorreta. A primeira passagem não suaviza informação dura, enquanto silêncio ensurdecedor vai além de justapor opostos e os reúne na mesma expressão.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRA-MG-2026-007; Q-REAL-CRT-2026-001. Estratégia: Diferenciar conceitos próximos. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Diferenciar conceitos próximos: Confundir oposição entre situações distintas com incompatibilidade concentrada em uma expressão. O contraste dia/noite e atividade/repouso aproxima opostos; coração transfere sentido por semelhança funcional; silêncio ensurdecedor reúne incompatíveis; encerrar atividades suaviza a falência.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-23-002; classica; Contrastar Antítese, paradoxo e eufemismo com conceito próximo (Metáfora, metonímia e comparação); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "O contraste dia/noite e atividade/repouso aproxima opostos; coração transfere sentido por semelhança funcional; silêncio ensurdecedor reúne incompatíveis; encerrar atividades suaviza a falência.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRA-MG-2026-007; Q-REAL-CRT-2026-001. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Comparação explícita, marcada por como.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-23-lessons.js; Q-REAL-CRA-MG-2026-007; Q-REAL-CRT-2026-001"
+          }
+        },
+        {
+          "planoId": "2F-POR-23-02",
+          "id": "Q-POR-23-004-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O verbo omitido já apareceu; o complemento preposicionado precede o verbo e o sujeito; a repetição semântica pode reforçar o testemunho.",
+              "distratores": "Tratar toda omissão como erro e todo pleonasmo como vício. Incorreta. Manuscritos está expresso; o complemento de cuidava está deslocado, e a expressão de visão reforça informação já contida em vi. Incorreta. Encontraram aparece na primeira oração e é recuperado na segunda; a terceira desloca um complemento sem repetir seu conteúdo. Incorreta. Pesquisadores é sujeito da oração com verbo omitido; cuidar rege de, e o testemunho não apresenta inversão irônica da intenção. Incorreta. O contexto permite recuperar encontraram; pleonasmo pode ter finalidade expressiva, embora repetições gratuitas sejam evitadas em textos objetivos.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRT-2026-004; Q-REAL-UFSC-COPERVE-2026-009. Estratégia: Aplicar em contexto inédito. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Aplicar em contexto inédito: Tratar toda omissão como erro e todo pleonasmo como vício. O verbo omitido já apareceu; o complemento preposicionado precede o verbo e o sujeito; a repetição semântica pode reforçar o testemunho.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-23-004; classica; Selecionar aplicação válida de Elipse, pleonasmo e inversão em texto original de comunicação institucional ou gênero adequado; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "O verbo omitido já apareceu; o complemento preposicionado precede o verbo e o sujeito; a repetição semântica pode reforçar o testemunho.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRT-2026-004; Q-REAL-UFSC-COPERVE-2026-009. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; zelador permanece sujeito.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-23-lessons.js; Q-REAL-CRT-2026-004; Q-REAL-UFSC-COPERVE-2026-009"
+          }
+        },
+        {
+          "planoId": "2F-POR-23-03",
+          "id": "Q-POR-23-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A ironia depende da discrepância entre elogio literal e situação de atraso; pontualidade real e elogio sincero removem essa discrepância.",
+              "distratores": "Identificar ironia apenas por ponto de exclamação ou elogio enfático. Incorreta. A contradição entre elogio literal e atraso continua, podendo até intensificar o efeito irônico da mesma fala. Incorreta. A alteração elimina o exagero do primeiro enunciado, não o contraste irônico do segundo com a situação descrita. Incorreta. A atribuição humana deixa de recair sobre cidade como entidade figurada; a ironia do elogio ao atraso permanece. Incorreta. A explicitação torna a intenção crítica mais evidente; não retira a oposição entre avaliação literal e situação efetiva.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFSC-COPERVE-2026-006; Q-REAL-CRMV-RN-2026-019. Estratégia: Analisar condições, limites ou casos-limite. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Identificar ironia apenas por ponto de exclamação ou elogio enfático. A ironia depende da discrepância entre elogio literal e situação de atraso; pontualidade real e elogio sincero removem essa discrepância.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-23-003; classica; Examinar limites, requisitos ou caso-limite pertinente a Hipérbole, personificação e ironia; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A ironia depende da discrepância entre elogio literal e situação de atraso; pontualidade real e elogio sincero removem essa discrepância.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFSC-COPERVE-2026-006; Q-REAL-CRMV-RN-2026-019. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a informação é literal.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-23-lessons.js; Q-REAL-UFSC-COPERVE-2026-006; Q-REAL-CRMV-RN-2026-019"
+          }
+        },
+        {
+          "planoId": "2F-POR-23-04",
+          "id": "Q-POR-23-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): Pedir é ação humana atribuída ao rio; a formulação dramatiza o obstáculo ao fluxo sem afirmar uma fala literal. II (V): A transferência da ação de engolir para o concreto representa ocupação do espaço, reforçando a percepção de perda. III (F): O contexto crítico e o efeito negativo anunciado depois dos dois-pontos sustentam uma leitura irônica, não uma aprovação literal. IV (V): A quantidade e a data informam ação concreta; não há elemento contextual que obrigue interpretação figurada desse enunciado.",
+              "distratores": "Presumir que todo trecho de campanha precisa ser figurado. Incorreta. I deve ser considerada verdadeira: Pedir é ação humana atribuída ao rio; a formulação dramatiza o obstáculo ao fluxo sem afirmar uma fala literal. Incorreta. III deve ser considerada falsa: O contexto crítico e o efeito negativo anunciado depois dos dois-pontos sustentam uma leitura irônica, não uma aprovação literal. Incorreta. II deve ser considerada verdadeira: A transferência da ação de engolir para o concreto representa ocupação do espaço, reforçando a percepção de perda. III deve ser considerada falsa: O contexto crítico e o efeito negativo anunciado depois dos dois-pontos sustentam uma leitura irônica, não uma aprovação literal. Incorreta. I deve ser considerada verdadeira: Pedir é ação humana atribuída ao rio; a formulação dramatiza o obstáculo ao fluxo sem afirmar uma fala literal. IV deve ser considerada verdadeira: A quantidade e a data informam ação concreta; não há elemento contextual que obrigue interpretação figurada desse enunciado.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFC-2026-006; Q-REAL-UFAM-2026-001. Estratégia: Julgar proposições parcialmente corretas. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Julgar proposições parcialmente corretas: Presumir que todo trecho de campanha precisa ser figurado. I (V): Pedir é ação humana atribuída ao rio; a formulação dramatiza o obstáculo ao fluxo sem afirmar uma fala literal. II (V): A transferência da ação de engolir para o concreto representa ocupação do espaço, reforçando a percepção de perda. III (F): O contexto crítico e o efeito negativo anunciado depois dos dois-pontos sustentam uma leitura irônica, não uma aprovação literal. IV (V): A quantidade e a data informam ação concreta; não há elemento contextual que obrigue interpretação figurada desse enunciado.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-23-005; afirmacoes; Julgar proposições sobre Efeito expressivo e interpretação contextual, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (V): Pedir é ação humana atribuída ao rio; a formulação dramatiza o obstáculo ao fluxo sem afirmar uma fala literal. II (V): A transferência da ação de engolir para o concreto representa ocupação do espaço, reforçando a percepção de perda. III (F): O contexto crítico e o efeito negativo anunciado depois dos dois-pontos sustentam uma leitura irônica, não uma aprovação literal. IV (V): A quantidade e a data informam ação concreta; não há elemento contextual que obrigue interpretação figurada desse enunciado.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFC-2026-006; Q-REAL-UFAM-2026-001. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; depende da intenção e do contexto.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-23-lessons.js; Q-REAL-IFC-2026-006; Q-REAL-UFAM-2026-001"
+          }
+        },
+        {
+          "planoId": "2F-POR-23-05",
+          "id": "Q-POR-23-001-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): O nome da autora designa livros produzidos por ela, por contiguidade entre autora e obra, não semelhança. II (F): O contexto associa exposição à possibilidade de acesso ao passado por analogia; não informa que exista janela física na exposição. III (V): A construção aproxima a experiência do visitante à exploração de lembranças familiares mediante o marcador comparativo como. IV (V): A identidade lexical não impõe identidade de sentido: fechar uma abertura física da sala é compatível com interpretação literal.",
+              "distratores": "Classificar toda substituição de palavra como metáfora. Incorreta. I deve ser considerada verdadeira: O nome da autora designa livros produzidos por ela, por contiguidade entre autora e obra, não semelhança. Incorreta. II deve ser considerada falsa: O contexto associa exposição à possibilidade de acesso ao passado por analogia; não informa que exista janela física na exposição. Incorreta. I deve ser considerada verdadeira: O nome da autora designa livros produzidos por ela, por contiguidade entre autora e obra, não semelhança. III deve ser considerada verdadeira: A construção aproxima a experiência do visitante à exploração de lembranças familiares mediante o marcador comparativo como. Incorreta. II deve ser considerada falsa: O contexto associa exposição à possibilidade de acesso ao passado por analogia; não informa que exista janela física na exposição. IV deve ser considerada verdadeira: A identidade lexical não impõe identidade de sentido: fechar uma abertura física da sala é compatível com interpretação literal.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFT-COPESE-2026-006; Q-REAL-CEFET-MG-2026-009. Estratégia: Interpretar efeitos ou detalhes discretos. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Classificar toda substituição de palavra como metáfora. I (V): O nome da autora designa livros produzidos por ela, por contiguidade entre autora e obra, não semelhança. II (F): O contexto associa exposição à possibilidade de acesso ao passado por analogia; não informa que exista janela física na exposição. III (V): A construção aproxima a experiência do visitante à exploração de lembranças familiares mediante o marcador comparativo como. IV (V): A identidade lexical não impõe identidade de sentido: fechar uma abertura física da sala é compatível com interpretação literal.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-23-001; vfseq; Interpretar detalhe relevante de Metáfora, metonímia e comparação; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "I (V): O nome da autora designa livros produzidos por ela, por contiguidade entre autora e obra, não semelhança. II (F): O contexto associa exposição à possibilidade de acesso ao passado por analogia; não informa que exista janela física na exposição. III (V): A construção aproxima a experiência do visitante à exploração de lembranças familiares mediante o marcador comparativo como. IV (V): A identidade lexical não impõe identidade de sentido: fechar uma abertura física da sala é compatível com interpretação literal.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFT-COPESE-2026-006; Q-REAL-CEFET-MG-2026-009. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Comparação explícita.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-23-lessons.js; Q-REAL-UFT-COPESE-2026-006; Q-REAL-CEFET-MG-2026-009"
+          }
+        },
+        {
+          "planoId": "2F-POR-23-06",
+          "id": "Q-POR-23-002-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O primeiro contraste distingue grupos; o segundo combina ideias aparentemente incompatíveis; ponte aproxima acesso e ligação por analogia funcional.",
+              "distratores": "Reduzir toda linguagem figurada a uma única figura. Incorreta. A oposição se refere a grupos diferentes e não exige simultaneidade física impossível; ponte designa figuradamente uma conexão, não material. Incorreta. A combinação de liberdade e aprisionamento exprime tensão paradoxal; tornou-se estabelece identificação metafórica, sem marcador explícito de semelhança. Incorreta. O enunciado delimita o sentido de oportunidades; liberdade e aprisionamento não repetem o mesmo conteúdo, mas formam incompatibilidade aparente. Incorreta. A ponte representa ligação entre cidadãos e serviços, não grandeza exagerada; o contraste denuncia desigualdade em vez de suavizá-la.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFT-COPESE-2026-004; Q-REAL-CEFET-MG-2026-002. Estratégia: Integrar conceitos em etapas. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Integrar conceitos em etapas: Reduzir toda linguagem figurada a uma única figura. O primeiro contraste distingue grupos; o segundo combina ideias aparentemente incompatíveis; ponte aproxima acesso e ligação por analogia funcional.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-23-002; classica; Integrar Antítese, paradoxo e eufemismo a Metáfora, metonímia e comparação em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "O primeiro contraste distingue grupos; o segundo combina ideias aparentemente incompatíveis; ponte aproxima acesso e ligação por analogia funcional.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFT-COPESE-2026-004; Q-REAL-CEFET-MG-2026-002. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; poderia ser literal.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-23-lessons.js; Q-REAL-UFT-COPESE-2026-004; Q-REAL-CEFET-MG-2026-002"
+          }
+        },
+        {
+          "planoId": "2F-POR-23-07",
+          "id": "Q-POR-23-004-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A versão recupera encontram, antepõe o sujeito uma voz ao verbo e traduz a metáfora espelho como representação, sem criar novo agente.",
+              "distratores": "Corrigir a forma alterando os fatos ou transformar metáfora em descrição física. Incorreta. A distribuição dos objetos foi invertida e o sentido metafórico convertido em objeto físico não mencionado pelo texto. Incorreta. A omissão e a inversão permanecem, enquanto a última formulação substitui uma metáfora por outra em vez de explicitá-la. Incorreta. A versão perde as fotografias da segunda sala, inverte o sentido de emergência da voz e mantém uma comparação figurada. Incorreta. O passado verbal e a localização foram alterados; a afirmação sobre produção de espelhos não decorre da metáfora original.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRA-MG-2026-007; Q-REAL-UFSC-COPERVE-2026-009. Estratégia: Resolver situação-problema e justificar escolha. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Corrigir a forma alterando os fatos ou transformar metáfora em descrição física. A versão recupera encontram, antepõe o sujeito uma voz ao verbo e traduz a metáfora espelho como representação, sem criar novo agente.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-23-004; classica; Resolver situação nova sobre Elipse, pleonasmo e inversão articulada a Metáfora, metonímia e comparação em texto original de comunicação institucional ou gênero adequado; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "A versão recupera encontram, antepõe o sujeito uma voz ao verbo e traduz a metáfora espelho como representação, sem criar novo agente.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRA-MG-2026-007; Q-REAL-UFSC-COPERVE-2026-009. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; passa a uma comparação explícita.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-23-lessons.js; Q-REAL-CRA-MG-2026-007; Q-REAL-UFSC-COPERVE-2026-009"
+          }
+        },
+        {
+          "planoId": "2F-POR-24-01",
+          "id": "Q-POR-24-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A tese responde ao recorte e assume posição; o plano prevê as duas dimensões exigidas, sem expandir a discussão para toda a digitalização.",
+              "distratores": "Confundir assunto geral com recorte ou tese com simples descrição. Incorreta. O plano substitui a dissertação por narrativa e abandona o público e os dois critérios que delimitam a proposta. Incorreta. A conclusão absolutiza uma alternativa que o comando não exige e não analisa a relação de complementaridade entre canais. Incorreta. O plano identifica parte do assunto, mas não assume posição sobre complementaridade e não contempla o limite solicitado. Incorreta. O recorte amplo não responde à operação argumentativa específica, e a frase final é descrição genérica, não posição defendida.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRT-2026-001. Estratégia: Diferenciar conceitos próximos. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Diferenciar conceitos próximos: Confundir assunto geral com recorte ou tese com simples descrição. A tese responde ao recorte e assume posição; o plano prevê as duas dimensões exigidas, sem expandir a discussão para toda a digitalização.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-24-001; classica; Contrastar Compreensão do comando e delimitação do tema com conceito próximo (Planejamento, tese e recorte argumentativo); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "A tese responde ao recorte e assume posição; o plano prevê as duas dimensões exigidas, sem expandir a discussão para toda a digitalização.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRT-2026-001. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; falta cumprir parte da operação exigida.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-24-lessons.js; Q-REAL-CRT-2026-001"
+          }
+        },
+        {
+          "planoId": "2F-POR-24-02",
+          "id": "Q-POR-24-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A tese é específica e limitada aos dados; diferencia o fator abordado de outra causa, sem prometer que uma medida resolverá todos os casos.",
+              "distratores": "Converter frequência observada em garantia de solução integral. Incorreta. A afirmação inventa uma frequência e não explica como uma proibição atua sobre as duas causas informadas no caso. Incorreta. As 25 ocorrências são atribuídas a porções fixas, não à preferência; a justificativa inverte o sentido dos dados. Incorreta. A descrição pode contextualizar, mas não atende ao comando de defender uma medida nem estabelece relação entre razão e tese. Incorreta. Os dados não vinculam sobras à infraestrutura; a proposta pressupõe causalidade ausente e exclui outras medidas sem fundamentação.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFSC-COPERVE-2026-009. Estratégia: Aplicar em contexto inédito. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Aplicar em contexto inédito: Converter frequência observada em garantia de solução integral. A tese é específica e limitada aos dados; diferencia o fator abordado de outra causa, sem prometer que uma medida resolverá todos os casos.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-24-002; classica; Selecionar aplicação válida de Planejamento, tese e recorte argumentativo em texto original de comunicação institucional ou gênero adequado; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "A tese é específica e limitada aos dados; diferencia o fator abordado de outra causa, sem prometer que uma medida resolverá todos os casos.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFSC-COPERVE-2026-009. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; ausência de dado não prova ausência de causa.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-24-lessons.js; Q-REAL-UFSC-COPERVE-2026-009"
+          }
+        },
+        {
+          "planoId": "2F-POR-24-03",
+          "id": "Q-POR-24-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O controle dos fatores concorrentes permite avaliar melhor a contribuição da medida; limitar a conclusão evita generalizar além do desenho observado.",
+              "distratores": "Confundir sucessão temporal com causalidade exclusiva. Incorreta. A repetição não acrescenta razão nem resolve fatores concorrentes que podem ter contribuído para a redução observada. Incorreta. A simultaneidade das alterações impede isolar automaticamente o efeito; a ordem dos acontecimentos não exclui explicações alternativas. Incorreta. A mera distância geográfica não constitui comparação adequada quando as variáveis relevantes não foram descritas ou consideradas. Incorreta. Uma sequência temporal é insuficiente para demonstrar causalidade exclusiva, especialmente quando existem intervenções e mudanças concorrentes.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRMV-RN-2026-019. Estratégia: Analisar condições, limites ou casos-limite. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Confundir sucessão temporal com causalidade exclusiva. O controle dos fatores concorrentes permite avaliar melhor a contribuição da medida; limitar a conclusão evita generalizar além do desenho observado.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-24-003; classica; Examinar limites, requisitos ou caso-limite pertinente a Desenvolvimento de argumentos e exemplos; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "O controle dos fatores concorrentes permite avaliar melhor a contribuição da medida; limitar a conclusão evita generalizar além do desenho observado.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRMV-RN-2026-019. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim, embora ainda dependa da qualidade da comparação.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-24-lessons.js; Q-REAL-CRMV-RN-2026-019"
+          }
+        },
+        {
+          "planoId": "2F-POR-24-04",
+          "id": "Q-POR-24-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): A progressão vai do obstáculo geográfico à necessidade de previsibilidade, evitando apenas repetir que a distância restringe acesso. II (F): A tese defende ampliação condicionada por itinerários; eliminar todas as bibliotecas fixas acrescentaria posição absoluta sem sustentação anterior. III (V): O segundo parágrafo acrescenta razão complementar à primeira, e o conector pode explicitar essa articulação sem substituir a argumentação. IV (V): A exemplificação precisa ser interpretada para mostrar como o dado sustenta a condição defendida, não apenas inserida como número isolado.",
+              "distratores": "Usar conclusão para defender proposição mais ampla que os argumentos. Incorreta. I deve ser considerada verdadeira: A progressão vai do obstáculo geográfico à necessidade de previsibilidade, evitando apenas repetir que a distância restringe acesso. Incorreta. II deve ser considerada falsa: A tese defende ampliação condicionada por itinerários; eliminar todas as bibliotecas fixas acrescentaria posição absoluta sem sustentação anterior. Incorreta. I deve ser considerada verdadeira: A progressão vai do obstáculo geográfico à necessidade de previsibilidade, evitando apenas repetir que a distância restringe acesso. III deve ser considerada verdadeira: O segundo parágrafo acrescenta razão complementar à primeira, e o conector pode explicitar essa articulação sem substituir a argumentação. Incorreta. II deve ser considerada falsa: A tese defende ampliação condicionada por itinerários; eliminar todas as bibliotecas fixas acrescentaria posição absoluta sem sustentação anterior. IV deve ser considerada verdadeira: A exemplificação precisa ser interpretada para mostrar como o dado sustenta a condição defendida, não apenas inserida como número isolado.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CEFET-MG-2026-009. Estratégia: Julgar proposições parcialmente corretas. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Julgar proposições parcialmente corretas: Usar conclusão para defender proposição mais ampla que os argumentos. I (V): A progressão vai do obstáculo geográfico à necessidade de previsibilidade, evitando apenas repetir que a distância restringe acesso. II (F): A tese defende ampliação condicionada por itinerários; eliminar todas as bibliotecas fixas acrescentaria posição absoluta sem sustentação anterior. III (V): O segundo parágrafo acrescenta razão complementar à primeira, e o conector pode explicitar essa articulação sem substituir a argumentação. IV (V): A exemplificação precisa ser interpretada para mostrar como o dado sustenta a condição defendida, não apenas inserida como número isolado.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-24-004; afirmacoes; Julgar proposições sobre Coesão, progressão e conclusão, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (V): A progressão vai do obstáculo geográfico à necessidade de previsibilidade, evitando apenas repetir que a distância restringe acesso. II (F): A tese defende ampliação condicionada por itinerários; eliminar todas as bibliotecas fixas acrescentaria posição absoluta sem sustentação anterior. III (V): O segundo parágrafo acrescenta razão complementar à primeira, e o conector pode explicitar essa articulação sem substituir a argumentação. IV (V): A exemplificação precisa ser interpretada para mostrar como o dado sustenta a condição defendida, não apenas inserida como número isolado.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CEFET-MG-2026-009. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não necessariamente; convém sintetizar as razões e o alcance.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-24-lessons.js; Q-REAL-CEFET-MG-2026-009"
+          }
+        },
+        {
+          "planoId": "2F-POR-24-05",
+          "id": "Q-POR-24-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): O auxiliar e o particípio devem concordar com o sujeito paciente plural, preservando a informação de avaliação. II (F): O limite de linhas não elimina a exigência de dois argumentos; a revisão precisa reduzir redundâncias sem suprimir essa parte. III (V): A concisão elimina material repetido que não acrescenta sustentação, conservando a estrutura argumentativa exigida pela banca. IV (V): Os critérios são simultâneos; a adequação formal não dispensa a conferência do conteúdo e das condições expressas no comando.",
+              "distratores": "Priorizar ortografia ou extensão e negligenciar a operação argumentativa. Incorreta. I deve ser considerada verdadeira: O auxiliar e o particípio devem concordar com o sujeito paciente plural, preservando a informação de avaliação. Incorreta. III deve ser considerada verdadeira: A concisão elimina material repetido que não acrescenta sustentação, conservando a estrutura argumentativa exigida pela banca. Incorreta. II deve ser considerada falsa: O limite de linhas não elimina a exigência de dois argumentos; a revisão precisa reduzir redundâncias sem suprimir essa parte. III deve ser considerada verdadeira: A concisão elimina material repetido que não acrescenta sustentação, conservando a estrutura argumentativa exigida pela banca. Incorreta. I deve ser considerada verdadeira: O auxiliar e o particípio devem concordar com o sujeito paciente plural, preservando a informação de avaliação. IV deve ser considerada verdadeira: Os critérios são simultâneos; a adequação formal não dispensa a conferência do conteúdo e das condições expressas no comando.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-PROCON-RJ-2026-001; Q-REAL-CEFET-MG-2026-009. Estratégia: Interpretar efeitos ou detalhes discretos. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Priorizar ortografia ou extensão e negligenciar a operação argumentativa. I (V): O auxiliar e o particípio devem concordar com o sujeito paciente plural, preservando a informação de avaliação. II (F): O limite de linhas não elimina a exigência de dois argumentos; a revisão precisa reduzir redundâncias sem suprimir essa parte. III (V): A concisão elimina material repetido que não acrescenta sustentação, conservando a estrutura argumentativa exigida pela banca. IV (V): Os critérios são simultâneos; a adequação formal não dispensa a conferência do conteúdo e das condições expressas no comando.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-24-005; vfseq; Interpretar detalhe relevante de Revisão, concisão, norma-padrão e critérios da banca; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "I (V): O auxiliar e o particípio devem concordar com o sujeito paciente plural, preservando a informação de avaliação. II (F): O limite de linhas não elimina a exigência de dois argumentos; a revisão precisa reduzir redundâncias sem suprimir essa parte. III (V): A concisão elimina material repetido que não acrescenta sustentação, conservando a estrutura argumentativa exigida pela banca. IV (V): Os critérios são simultâneos; a adequação formal não dispensa a conferência do conteúdo e das condições expressas no comando.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-PROCON-RJ-2026-001; Q-REAL-CEFET-MG-2026-009. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; o limite não substitui os requisitos de conteúdo.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-24-lessons.js; Q-REAL-PROCON-RJ-2026-001; Q-REAL-CEFET-MG-2026-009"
+          }
+        },
+        {
+          "planoId": "2F-POR-24-06",
+          "id": "Q-POR-24-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A leitura identifica operação, recorte e exclusão; a tese responde diretamente à necessidade de formação e permite desenvolver os dois eixos.",
+              "distratores": "Escolher tese antes de identificar as restrições do comando. Incorreta. Custos de aquisição foram excluídos, e o plano não aborda treinamento nem os critérios de qualidade e transição. Incorreta. A narrativa histórica não cumpre a operação argumentativa nem examina as condições atuais de implantação delimitadas na proposta. Incorreta. A tese ignora o eixo de dificuldades da transição e promete resultado absoluto sem razão suficiente nos termos do comando. Incorreta. O plano amplia indevidamente o tema e não formula tese relativa à medida cuja necessidade deve ser discutida.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRT-2026-008. Estratégia: Integrar conceitos em etapas. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Integrar conceitos em etapas: Escolher tese antes de identificar as restrições do comando. A leitura identifica operação, recorte e exclusão; a tese responde diretamente à necessidade de formação e permite desenvolver os dois eixos.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-24-001; classica; Integrar Compreensão do comando e delimitação do tema a Planejamento, tese e recorte argumentativo em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A leitura identifica operação, recorte e exclusão; a tese responde diretamente à necessidade de formação e permite desenvolver os dois eixos.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRT-2026-008. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; esse é um dos eixos exigidos.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-24-lessons.js; Q-REAL-CRT-2026-008"
+          }
+        },
+        {
+          "planoId": "2F-POR-24-07",
+          "id": "Q-POR-24-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O recorte usa a causa mais frequente sem prometer redução exata; a segunda etapa reconhece limites e mantém a conclusão proporcional aos dados.",
+              "distratores": "Confundir proporção das causas com previsão de redução garantida. Incorreta. A medida aborda um fator específico; a conclusão universal extrapola a evidência e desconsidera as outras 40 ocorrências. Incorreta. O plano atribui ao problema de comprovantes uma contagem que pertence às instruções, comprometendo a fundamentação da tese. Incorreta. O dado descreve causas, mas não demonstra inevitabilidade; o plano não argumenta a favor de medida para reduzir devoluções. Incorreta. Os números apontam instruções e comprovantes, não culpa exclusiva dos usuários nem evidência sobre o canal de atendimento.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFSC-COPERVE-2026-009. Estratégia: Resolver situação-problema e justificar escolha. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Confundir proporção das causas com previsão de redução garantida. O recorte usa a causa mais frequente sem prometer redução exata; a segunda etapa reconhece limites e mantém a conclusão proporcional aos dados.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-24-002; classica; Resolver situação nova sobre Planejamento, tese e recorte argumentativo articulada a Desenvolvimento de argumentos e exemplos em texto original de comunicação institucional ou gênero adequado; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "O recorte usa a causa mais frequente sem prometer redução exata; a segunda etapa reconhece limites e mantém a conclusão proporcional aos dados.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFSC-COPERVE-2026-009. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não sem avaliar representatividade.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-24-lessons.js; Q-REAL-UFSC-COPERVE-2026-009"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-028",
+      "disciplina": "pt",
+      "modulos": [
+        "RED-01",
+        "RED-02"
+      ],
+      "arquivos": [
+        "disciplinas/pt/js/data/expansao-2f/dif-028.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-RED-01-01",
+          "id": "Q-RED-01-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A finalidade institucional exige foco no serviço e nos cidadãos; um texto pode ser inteligível e mesmo assim servir indevidamente à promoção pessoal.",
+              "distratores": "Confundir texto claro com texto necessariamente impessoal. Incorreta. Clareza trata de compreensão; impessoalidade trata de finalidade e tratamento institucional, que não se resolve apenas com redação acessível. Incorreta. A identificação institucional e as informações do serviço bastam; elogios pessoais não são condição para o caráter oficial da mensagem. Incorreta. Participação administrativa pode ser informada quando relevante, mas não justifica transformar comunicação de serviço em promoção pessoal. Incorreta. Motivo operacional pertinente pode auxiliar a compreensão da mudança; objetividade elimina desvios, não informações necessárias ao destinatário.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFSC-COPERVE-2026-044. Estratégia: Diferenciar conceitos próximos. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Diferenciar conceitos próximos: Confundir texto claro com texto necessariamente impessoal. A finalidade institucional exige foco no serviço e nos cidadãos; um texto pode ser inteligível e mesmo assim servir indevidamente à promoção pessoal.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "RED-01-001; classica; Contrastar Finalidade da comunicação oficial e interesse público com conceito próximo (Clareza, precisão e objetividade); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "A finalidade institucional exige foco no serviço e nos cidadãos; um texto pode ser inteligível e mesmo assim servir indevidamente à promoção pessoal.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFSC-COPERVE-2026-044. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; identificação funcional não é elogio promocional.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/red-01-lessons.js; Q-REAL-UFSC-COPERVE-2026-044; Manual de Redação da Presidência da República, 3ª ed., 2018, aprovado pela Portaria nº 1.369/2018 — https://www.gov.br/cidades/pt-br/midia/documentos/pdf/manualderedacao.pdf; Lei nº 15.263/2025 — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15263.htm"
+          }
+        },
+        {
+          "planoId": "2F-RED-01-02",
+          "id": "Q-RED-01-004-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O título informa o assunto, a sigla é desenvolvida, a data fica explícita e o texto usa linguagem formal acessível sem rebuscamento.",
+              "distratores": "Trocar rebuscamento por informalidade ou simplificar alterando os fatos. Incorreta. A versão mantém sigla sem explicação, estrangeirismo evitável e referência temporal relativa que dificulta identificar a data do atendimento. Incorreta. O tom pomposo e a nominalização obscurecem a providência; faltam explicação da sigla e data concreta fornecida no enunciado. Incorreta. A data foi preservada, mas a sigla não é explicada e a abreviação coloquial vc contraria a norma-padrão e o protocolo. Incorreta. Embora a forma seja simples e a sigla desenvolvida, a redação inverte a indisponibilidade e elimina a orientação de atendimento.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFAM-2026-009; Q-REAL-UFSC-COPERVE-2026-044. Estratégia: Aplicar em contexto inédito. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Aplicar em contexto inédito: Trocar rebuscamento por informalidade ou simplificar alterando os fatos. O título informa o assunto, a sigla é desenvolvida, a data fica explícita e o texto usa linguagem formal acessível sem rebuscamento.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "RED-01-004; classica; Selecionar aplicação válida de Formalidade, padronização e norma-padrão em documento original ou revisão de comunicação oficial; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "O título informa o assunto, a sigla é desenvolvida, a data fica explícita e o texto usa linguagem formal acessível sem rebuscamento.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFAM-2026-009; Q-REAL-UFSC-COPERVE-2026-044. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não, desde que a referência permaneça clara.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/red-01-lessons.js; Q-REAL-UFAM-2026-009; Q-REAL-UFSC-COPERVE-2026-044; Manual de Redação da Presidência da República, 3ª ed., 2018, aprovado pela Portaria nº 1.369/2018 — https://www.gov.br/cidades/pt-br/midia/documentos/pdf/manualderedacao.pdf; Lei nº 15.263/2025 — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15263.htm"
+          }
+        },
+        {
+          "planoId": "2F-RED-01-03",
+          "id": "Q-RED-01-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O nexo causal passa a ligar a indisponibilidade à alternativa confirmada; a incerteza sobre prazo permanece explícita, sem criar prorrogação.",
+              "distratores": "Substituir conector sem resolver contradição factual. Incorreta. Mantém a contradição entre indisponibilidade e recebimento no mesmo canal e afirma prorrogação que não foi decidida. Incorreta. A versão elimina a contradição por negar o fato confirmado sobre indisponibilidade, sem justificar a exclusividade introduzida. Incorreta. O conector adversativo não resolve a informação operacional; cancelamento não foi comunicado e contraria o canal substituto confirmado. Incorreta. A contradição de conteúdo permanece mesmo sem conectivo; coesão formal e compatibilidade lógica são aspectos diferentes da comunicação.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFAM-2026-009. Estratégia: Analisar condições, limites ou casos-limite. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Substituir conector sem resolver contradição factual. O nexo causal passa a ligar a indisponibilidade à alternativa confirmada; a incerteza sobre prazo permanece explícita, sem criar prorrogação.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "RED-01-005; classica; Examinar limites, requisitos ou caso-limite pertinente a Coesão e coerência na redação institucional; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "O nexo causal passa a ligar a indisponibilidade à alternativa confirmada; a incerteza sobre prazo permanece explícita, sem criar prorrogação.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFAM-2026-009. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; a informação deve ser atualizada com base na decisão competente.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/red-01-lessons.js; Q-REAL-UFAM-2026-009; Manual de Redação da Presidência da República, 3ª ed., 2018, aprovado pela Portaria nº 1.369/2018 — https://www.gov.br/cidades/pt-br/midia/documentos/pdf/manualderedacao.pdf; Lei nº 15.263/2025 — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15263.htm"
+          }
+        },
+        {
+          "planoId": "2F-RED-01-04",
+          "id": "Q-RED-01-006-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): O elogio promove o gestor em vez de informar a providência institucional; a autoria funcional pode ser mantida sem adjetivação pessoal. II (V): A data concreta indica o prazo verificável para cumprir a obrigação, diferentemente de um advérbio temporal indeterminado. III (F): As duas qualificações são incompatíveis para a mesma providência nas condições informadas; deve-se preservar apenas a obrigatoriedade confirmada. IV (V): A explicação da sigla facilita a leitura e a concordância nominal e verbal é ajustada sem alterar a providência.",
+              "distratores": "Corrigir gramática e manter contradição ou promoção pessoal. Incorreta. I deve ser considerada verdadeira: O elogio promove o gestor em vez de informar a providência institucional; a autoria funcional pode ser mantida sem adjetivação pessoal. Incorreta. III deve ser considerada falsa: As duas qualificações são incompatíveis para a mesma providência nas condições informadas; deve-se preservar apenas a obrigatoriedade confirmada. Incorreta. II deve ser considerada verdadeira: A data concreta indica o prazo verificável para cumprir a obrigação, diferentemente de um advérbio temporal indeterminado. III deve ser considerada falsa: As duas qualificações são incompatíveis para a mesma providência nas condições informadas; deve-se preservar apenas a obrigatoriedade confirmada. Incorreta. I deve ser considerada verdadeira: O elogio promove o gestor em vez de informar a providência institucional; a autoria funcional pode ser mantida sem adjetivação pessoal. IV deve ser considerada verdadeira: A explicação da sigla facilita a leitura e a concordância nominal e verbal é ajustada sem alterar a providência.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFAM-2026-009. Estratégia: Julgar proposições parcialmente corretas. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Julgar proposições parcialmente corretas: Corrigir gramática e manter contradição ou promoção pessoal. I (V): O elogio promove o gestor em vez de informar a providência institucional; a autoria funcional pode ser mantida sem adjetivação pessoal. II (V): A data concreta indica o prazo verificável para cumprir a obrigação, diferentemente de um advérbio temporal indeterminado. III (F): As duas qualificações são incompatíveis para a mesma providência nas condições informadas; deve-se preservar apenas a obrigatoriedade confirmada. IV (V): A explicação da sigla facilita a leitura e a concordância nominal e verbal é ajustada sem alterar a providência.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "RED-01-006; afirmacoes; Julgar proposições sobre Identificação de inadequações em documentos, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (V): O elogio promove o gestor em vez de informar a providência institucional; a autoria funcional pode ser mantida sem adjetivação pessoal. II (V): A data concreta indica o prazo verificável para cumprir a obrigação, diferentemente de um advérbio temporal indeterminado. III (F): As duas qualificações são incompatíveis para a mesma providência nas condições informadas; deve-se preservar apenas a obrigatoriedade confirmada. IV (V): A explicação da sigla facilita a leitura e a concordância nominal e verbal é ajustada sem alterar a providência.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFAM-2026-009. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; basta que a retomada seja clara.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/red-01-lessons.js; Q-REAL-UFAM-2026-009; Manual de Redação da Presidência da República, 3ª ed., 2018, aprovado pela Portaria nº 1.369/2018 — https://www.gov.br/cidades/pt-br/midia/documentos/pdf/manualderedacao.pdf; Lei nº 15.263/2025 — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15263.htm"
+          }
+        },
+        {
+          "planoId": "2F-RED-01-05",
+          "id": "Q-RED-01-003-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A formulação retira autoelogio e rodeios, mas preserva motivo, quantidade, prazo e finalidade da devolução solicitada.",
+              "distratores": "Confundir concisão com redução máxima de palavras. Incorreta. A extrema redução elimina o prazo, a quantidade, a causa e os campos a corrigir, tornando a providência incompleta. Incorreta. Mantém manifestação subjetiva e omite a quantidade de formulários e a identificação dos campos que precisam de correção. Incorreta. A redação inventa consequência de cancelamento e transforma solicitação de devolução em afirmação de ato administrativo não previsto. Incorreta. Embora impessoal, contradiz a finalidade confirmada de corrigir os campos 3 e 4 e suprime informações essenciais.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFC-2026-033; Q-REAL-UFAM-2026-009. Estratégia: Interpretar efeitos ou detalhes discretos. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Confundir concisão com redução máxima de palavras. A formulação retira autoelogio e rodeios, mas preserva motivo, quantidade, prazo e finalidade da devolução solicitada.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "RED-01-003; classica; Interpretar detalhe relevante de Concisão e impessoalidade; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "A formulação retira autoelogio e rodeios, mas preserva motivo, quantidade, prazo e finalidade da devolução solicitada.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFC-2026-033; Q-REAL-UFAM-2026-009. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; primeira pessoa institucional pode ser adequada quando não expressa interesse particular.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/red-01-lessons.js; Q-REAL-IFC-2026-033; Q-REAL-UFAM-2026-009; Manual de Redação da Presidência da República, 3ª ed., 2018, aprovado pela Portaria nº 1.369/2018 — https://www.gov.br/cidades/pt-br/midia/documentos/pdf/manualderedacao.pdf; Lei nº 15.263/2025 — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15263.htm"
+          }
+        },
+        {
+          "planoId": "2F-RED-01-06",
+          "id": "Q-RED-01-002-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A mensagem permite identificar a condição e a consequência aplicável a cada requerimento, sem acrescentar sanção ou esconder o prazo.",
+              "distratores": "Transformar prioridade de análise em condição de admissibilidade. Incorreta. A versão omite a hora e inventa perda de direito, embora os requerimentos posteriores continuem sujeitos à análise em janeiro. Incorreta. A redação elimina a análise antes do recesso para os requerimentos tempestivos, contrariando a distinção confirmada. Incorreta. O texto desvia a finalidade institucional e promete resposta imediata sem indicar corte, grupos de requerimentos ou calendário real. Incorreta. A mensagem vaga não comunica a regra que o cidadão precisa aplicar; detalhes técnicos não substituem prazo e consequência.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFSC-COPERVE-2026-044. Estratégia: Integrar conceitos em etapas. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Integrar conceitos em etapas: Transformar prioridade de análise em condição de admissibilidade. A mensagem permite identificar a condição e a consequência aplicável a cada requerimento, sem acrescentar sanção ou esconder o prazo.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "RED-01-002; classica; Integrar Clareza, precisão e objetividade a Finalidade da comunicação oficial e interesse público em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A mensagem permite identificar a condição e a consequência aplicável a cada requerimento, sem acrescentar sanção ou esconder o prazo.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFSC-COPERVE-2026-044. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; omite o horário que define a regra.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/red-01-lessons.js; Q-REAL-UFSC-COPERVE-2026-044; Manual de Redação da Presidência da República, 3ª ed., 2018, aprovado pela Portaria nº 1.369/2018 — https://www.gov.br/cidades/pt-br/midia/documentos/pdf/manualderedacao.pdf; Lei nº 15.263/2025 — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15263.htm"
+          }
+        },
+        {
+          "planoId": "2F-RED-01-07",
+          "id": "Q-RED-01-001-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O aviso explicita data, intervalo, motivo, alternativa para urgência e retomada, permitindo que o cidadão escolha a providência correta.",
+              "distratores": "Eliminar exceções para deixar o aviso curto ou garantir resultado não informado. Incorreta. A redação amplia o fechamento para todo o dia e inventa transferência definitiva para todos os atendimentos. Incorreta. Jargão e ausência de data, horário e alternativa impedem que a população localize a informação e utilize o serviço. Incorreta. O elogio pessoal desvia a finalidade e a afirmação de funcionamento normal contradiz a manutenção confirmada. Incorreta. A mensagem não informa a data e desconsidera o atendimento urgente no posto B, condição essencial da comunicação.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFSC-COPERVE-2026-044. Estratégia: Resolver situação-problema e justificar escolha. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Eliminar exceções para deixar o aviso curto ou garantir resultado não informado. O aviso explicita data, intervalo, motivo, alternativa para urgência e retomada, permitindo que o cidadão escolha a providência correta.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "RED-01-001; classica; Resolver situação nova sobre Finalidade da comunicação oficial e interesse público articulada a Clareza, precisão e objetividade em documento original ou revisão de comunicação oficial; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "O aviso explicita data, intervalo, motivo, alternativa para urgência e retomada, permitindo que o cidadão escolha a providência correta.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFSC-COPERVE-2026-044. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a informação precisa ser atualizada pelos canais oficiais.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/red-01-lessons.js; Q-REAL-UFSC-COPERVE-2026-044; Manual de Redação da Presidência da República, 3ª ed., 2018, aprovado pela Portaria nº 1.369/2018 — https://www.gov.br/cidades/pt-br/midia/documentos/pdf/manualderedacao.pdf; Lei nº 15.263/2025 — https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15263.htm"
+          }
+        },
+        {
+          "planoId": "2F-RED-02-01",
+          "id": "Q-RED-02-002-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Cabeçalho, endereçamento, assunto e vocativo exercem funções distintas; o tratamento senhor/senhora respeita o decreto no âmbito federal delimitado.",
+              "distratores": "Confundir o cabeçalho do emissor com o endereçamento e o assunto com o vocativo. Incorreta. A versão mantém trocados o assunto e o chamamento, além de atribuir ao cabeçalho a identificação exclusiva do destinatário. Incorreta. O decreto restringe tratamento e, quando cargo e setor bastam, dispensa nome e pronome no endereçamento, vedando Excelentíssima nesse âmbito. Incorreta. O assunto deve sintetizar o conteúdo; o vocativo é a saudação que introduz o texto, não se confunde com o endereçamento. Incorreta. Local e data indicam expedição; assunto resume o documento e vocativo interpela o destinatário, sem equivalência funcional entre eles.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFAM-2026-042. Estratégia: Diferenciar conceitos próximos. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Diferenciar conceitos próximos: Confundir o cabeçalho do emissor com o endereçamento e o assunto com o vocativo. Cabeçalho, endereçamento, assunto e vocativo exercem funções distintas; o tratamento senhor/senhora respeita o decreto no âmbito federal delimitado.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "RED-02-002; classica; Contrastar Cabeçalho, local, data, assunto e vocativo com conceito próximo (Escolha de vocativo, fecho e tratamento); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Cabeçalho, endereçamento, assunto e vocativo exercem funções distintas; o tratamento senhor/senhora respeita o decreto no âmbito federal delimitado.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFAM-2026-042. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim, na hipótese do art. 4º, parágrafo único.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/red-02-lessons.js; Q-REAL-UFAM-2026-042; Manual de Redação da Presidência da República, 3ª ed., 2018, aprovado pela Portaria nº 1.369/2018 — https://www.gov.br/cidades/pt-br/midia/documentos/pdf/manualderedacao.pdf; Decreto nº 9.758/2019, arts. 1º a 4º — https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9758.htm"
+          }
+        },
+        {
+          "planoId": "2F-RED-02-02",
+          "id": "Q-RED-02-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O fecho corresponde à hierarquia superior; a identificação da signatária é distinta do destinatário e segue a apresentação de nome e cargo do manual.",
+              "distratores": "Aplicar o fecho padrão de e-mail indiscriminadamente ao ofício ou confundir remetente e destinatário. Incorreta. O ofício dirigido a autoridade superior usa Respeitosamente; a identificação funcional da signatária não deve ser substituída apenas pela unidade. Incorreta. O prazo pertence ao conteúdo essencial; o fecho não é um dos dois previstos e o nome a identificar é o da signatária. Incorreta. O fecho não recebe numeração de parágrafo; o cabeçalho identifica o órgão, mas não substitui assinatura e identificação da autoridade emissora. Incorreta. Senhora Diretora é vocativo da destinatária, não identificação da coordenadora que expede e assina o ofício.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFAM-2026-042. Estratégia: Aplicar em contexto inédito. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Aplicar em contexto inédito: Aplicar o fecho padrão de e-mail indiscriminadamente ao ofício ou confundir remetente e destinatário. O fecho corresponde à hierarquia superior; a identificação da signatária é distinta do destinatário e segue a apresentação de nome e cargo do manual.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "RED-02-003; classica; Selecionar aplicação válida de Corpo do texto, fecho, assinatura e identificação em documento original ou revisão de comunicação oficial; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "O fecho corresponde à hierarquia superior; a identificação da signatária é distinta do destinatário e segue a apresentação de nome e cargo do manual.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFAM-2026-042. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Atenciosamente.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/red-02-lessons.js; Q-REAL-UFAM-2026-042; Manual de Redação da Presidência da República, 3ª ed., 2018, aprovado pela Portaria nº 1.369/2018 — https://www.gov.br/cidades/pt-br/midia/documentos/pdf/manualderedacao.pdf; Decreto nº 9.758/2019, arts. 1º a 4º — https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9758.htm"
+          }
+        },
+        {
+          "planoId": "2F-RED-02-03",
+          "id": "Q-RED-02-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A terceira edição de 2018 unificou os expedientes antes separados por finalidade; ela orienta a nova emissão sem exigir adulterar a denominação histórica.",
+              "distratores": "Aplicar a divisão da segunda edição como regra vigente ou alterar o documento histórico. Incorreta. A medida altera retroativamente o registro e reaplica distinção histórica superada pela terceira edição para os três expedientes. Incorreta. Na distinção anterior, aviso tinha destinatários específicos de mesma hierarquia ministerial; o modelo atual unifica as três hipóteses em ofício. Incorreta. A alteração do manual abrangeu a nomenclatura e a diagramação, não somente margens; memorando interno deixou de ser espécie separada nesse modelo. Incorreta. A unificação refere-se a ofício, aviso e memorando; o correio eletrônico pode ser oficial, mas não elimina necessidade de expediente apropriado.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFSC-COPERVE-2026-029. Estratégia: Analisar condições, limites ou casos-limite. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Aplicar a divisão da segunda edição como regra vigente ou alterar o documento histórico. A terceira edição de 2018 unificou os expedientes antes separados por finalidade; ela orienta a nova emissão sem exigir adulterar a denominação histórica.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "RED-02-005; classica; Examinar limites, requisitos ou caso-limite pertinente a Distinção entre padrões anteriores e modelo vigente; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A terceira edição de 2018 unificou os expedientes antes separados por finalidade; ela orienta a nova emissão sem exigir adulterar a denominação histórica.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFSC-COPERVE-2026-029. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; é necessário responder ao recorte temporal indicado.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/red-02-lessons.js; Q-REAL-UFSC-COPERVE-2026-029; Manual de Redação da Presidência da República, 3ª ed., 2018, aprovado pela Portaria nº 1.369/2018 — https://www.gov.br/cidades/pt-br/midia/documentos/pdf/manualderedacao.pdf; Decreto nº 9.758/2019, arts. 1º a 4º — https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9758.htm"
+          }
+        },
+        {
+          "planoId": "2F-RED-02-04",
+          "id": "Q-RED-02-006-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): O decreto adota senhor, flexionado quando necessário, para agentes federais abrangidos; o vocativo pode combinar tratamento e cargo. II (V): O art. 4º estabelece a regra de ausência de nome e pronome, ressalvando hipóteses específicas de identificação insuficiente ou destinatário pessoal. III (F): O MRPR distingue fecho pela hierarquia no ofício: Respeitosamente para superior e Atenciosamente para mesma hierarquia ou inferior. IV (V): O art. 3º, § 2º, veda a negativa de ato ou admoestação nos autos em razão desse erro, sem impedir orientação adequada.",
+              "distratores": "Confundir vocativo, endereçamento e fecho ou transformar erro formal em sanção. Incorreta. I deve ser considerada verdadeira: O decreto adota senhor, flexionado quando necessário, para agentes federais abrangidos; o vocativo pode combinar tratamento e cargo. Incorreta. II deve ser considerada verdadeira: O art. 4º estabelece a regra de ausência de nome e pronome, ressalvando hipóteses específicas de identificação insuficiente ou destinatário pessoal. Incorreta. I deve ser considerada verdadeira: O decreto adota senhor, flexionado quando necessário, para agentes federais abrangidos; o vocativo pode combinar tratamento e cargo. III deve ser considerada falsa: O MRPR distingue fecho pela hierarquia no ofício: Respeitosamente para superior e Atenciosamente para mesma hierarquia ou inferior. Incorreta. II deve ser considerada verdadeira: O art. 4º estabelece a regra de ausência de nome e pronome, ressalvando hipóteses específicas de identificação insuficiente ou destinatário pessoal. IV deve ser considerada verdadeira: O art. 3º, § 2º, veda a negativa de ato ou admoestação nos autos em razão desse erro, sem impedir orientação adequada.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFAM-2026-042. Estratégia: Julgar proposições parcialmente corretas. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Julgar proposições parcialmente corretas: Confundir vocativo, endereçamento e fecho ou transformar erro formal em sanção. I (V): O decreto adota senhor, flexionado quando necessário, para agentes federais abrangidos; o vocativo pode combinar tratamento e cargo. II (V): O art. 4º estabelece a regra de ausência de nome e pronome, ressalvando hipóteses específicas de identificação insuficiente ou destinatário pessoal. III (F): O MRPR distingue fecho pela hierarquia no ofício: Respeitosamente para superior e Atenciosamente para mesma hierarquia ou inferior. IV (V): O art. 3º, § 2º, veda a negativa de ato ou admoestação nos autos em razão desse erro, sem impedir orientação adequada.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "RED-02-006; afirmacoes; Julgar proposições sobre Escolha de vocativo, fecho e tratamento, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (V): O decreto adota senhor, flexionado quando necessário, para agentes federais abrangidos; o vocativo pode combinar tratamento e cargo. II (V): O art. 4º estabelece a regra de ausência de nome e pronome, ressalvando hipóteses específicas de identificação insuficiente ou destinatário pessoal. III (F): O MRPR distingue fecho pela hierarquia no ofício: Respeitosamente para superior e Atenciosamente para mesma hierarquia ou inferior. IV (V): O art. 3º, § 2º, veda a negativa de ato ou admoestação nos autos em razão desse erro, sem impedir orientação adequada.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFAM-2026-042. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; o art. 1º, § 3º, I, prevê exceção.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/red-02-lessons.js; Q-REAL-UFAM-2026-042; Manual de Redação da Presidência da República, 3ª ed., 2018, aprovado pela Portaria nº 1.369/2018 — https://www.gov.br/cidades/pt-br/midia/documentos/pdf/manualderedacao.pdf; Decreto nº 9.758/2019, arts. 1º a 4º — https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9758.htm"
+          }
+        },
+        {
+          "planoId": "2F-RED-02-05",
+          "id": "Q-RED-02-001-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O padrão ofício serve a comunicação oficial, inclusive com particulares; o conteúdo determina a solicitação e o destinatário, e a identificação viabiliza rastreamento.",
+              "distratores": "Tratar toda comunicação externa como mensagem presidencial ou ignorar a identificação formal. Incorreta. Vínculo contratual não transforma empresa em unidade administrativa interna; o modelo atual também não reserva memorando como expediente separado. Incorreta. Exposição de motivos tem finalidade e destinatário próprios no MRPR; uma solicitação contratual a particular não se enquadra automaticamente nesse gênero. Incorreta. Mensagem possui hipóteses específicas de comunicação entre chefes de Poder e não substitui genericamente o ofício dirigido a particulares. Incorreta. A identificação do expediente e da autoridade emissora é relevante para formalidade e rastreabilidade; o caráter particular do destinatário não a elimina.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFT-COPESE-2026-035; Q-REAL-UFAM-2026-042. Estratégia: Interpretar efeitos ou detalhes discretos. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Tratar toda comunicação externa como mensagem presidencial ou ignorar a identificação formal. O padrão ofício serve a comunicação oficial, inclusive com particulares; o conteúdo determina a solicitação e o destinatário, e a identificação viabiliza rastreamento.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "RED-02-001; classica; Interpretar detalhe relevante de Padrão ofício: finalidade, destinatário e identificação; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "O padrão ofício serve a comunicação oficial, inclusive com particulares; o conteúdo determina a solicitação e o destinatário, e a identificação viabiliza rastreamento.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFT-COPESE-2026-035; Q-REAL-UFAM-2026-042. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; deve-se observar finalidade e procedimento aplicável.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/red-02-lessons.js; Q-REAL-UFT-COPESE-2026-035; Q-REAL-UFAM-2026-042; Manual de Redação da Presidência da República, 3ª ed., 2018, aprovado pela Portaria nº 1.369/2018 — https://www.gov.br/cidades/pt-br/midia/documentos/pdf/manualderedacao.pdf; Decreto nº 9.758/2019, arts. 1º a 4º — https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9758.htm"
+          }
+        },
+        {
+          "planoId": "2F-RED-02-06",
+          "id": "Q-RED-02-004-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A regra geral federal dispensa nome e tratamento no endereçamento quando a identificação é suficiente; comunicações com autoridades estrangeiras estão fora desse decreto.",
+              "distratores": "Aplicar a regra federal fora de seu âmbito ou fundir vocativo e fecho. Incorreta. O art. 1º, § 3º, I, exclui as comunicações com autoridades estrangeiras e organismos internacionais, impedindo a generalização proposta. Incorreta. O decreto veda Vossa Excelência no âmbito abrangido e não impõe suas regras a autoridades estrangeiras; ambas as decisões contrariam o alcance normativo. Incorreta. A primeira identificação contraria a regra geral para cargo e setor suficientes, e a segunda ignora a natureza estrangeira da autoridade. Incorreta. O MRPR distingue fechos e ressalva autoridades estrangeiras com rito próprio; vocativo e fecho não são funções automaticamente equivalentes.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFSC-COPERVE-2026-029. Estratégia: Integrar conceitos em etapas. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Integrar conceitos em etapas: Aplicar a regra federal fora de seu âmbito ou fundir vocativo e fecho. A regra geral federal dispensa nome e tratamento no endereçamento quando a identificação é suficiente; comunicações com autoridades estrangeiras estão fora desse decreto.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "RED-02-004; classica; Integrar Tratamento e endereçamento conforme normas aplicáveis a Escolha de vocativo, fecho e tratamento em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A regra geral federal dispensa nome e tratamento no endereçamento quando a identificação é suficiente; comunicações com autoridades estrangeiras estão fora desse decreto.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFSC-COPERVE-2026-029. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim, art. 4º, parágrafo único, II.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/red-02-lessons.js; Q-REAL-UFSC-COPERVE-2026-029; Manual de Redação da Presidência da República, 3ª ed., 2018, aprovado pela Portaria nº 1.369/2018 — https://www.gov.br/cidades/pt-br/midia/documentos/pdf/manualderedacao.pdf; Decreto nº 9.758/2019, arts. 1º a 4º — https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9758.htm"
+          }
+        },
+        {
+          "planoId": "2F-RED-02-07",
+          "id": "Q-RED-02-007-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A conferência preserva campos válidos e corrige conteúdo verificável, tratamento federal e fecho adequado à hierarquia superior.",
+              "distratores": "Corrigir aparência do ofício e deixar anexos inexistentes ou tratamento desatualizado. Incorreta. A referência a anexos inexistentes compromete precisão e tramitação; a revisão também precisa verificar o vocativo vedado no âmbito informado. Incorreta. O modelo atual unifica o padrão ofício; a data é campo relevante e o tratamento Excelentíssimo contraria o decreto aplicável. Incorreta. Hierarquia não excepciona automaticamente o decreto; o fecho de ofício a superior é Respeitosamente, e signatário deve ser identificado. Incorreta. O vocativo foi corrigido, mas a versão inventa identificação e documentos; padronização exige fidelidade às informações efetivamente conferidas.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFAM-2026-042. Estratégia: Resolver situação-problema e justificar escolha. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Corrigir aparência do ofício e deixar anexos inexistentes ou tratamento desatualizado. A conferência preserva campos válidos e corrige conteúdo verificável, tratamento federal e fecho adequado à hierarquia superior.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "RED-02-007; classica; Resolver situação nova sobre Padronização e conferência de informações articulada a Escolha de vocativo, fecho e tratamento em documento original ou revisão de comunicação oficial; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "A conferência preserva campos válidos e corrige conteúdo verificável, tratamento federal e fecho adequado à hierarquia superior.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFAM-2026-042. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Atenciosamente, conforme o MRPR.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/red-02-lessons.js; Q-REAL-UFAM-2026-042; Manual de Redação da Presidência da República, 3ª ed., 2018, aprovado pela Portaria nº 1.369/2018 — https://www.gov.br/cidades/pt-br/midia/documentos/pdf/manualderedacao.pdf; Decreto nº 9.758/2019, arts. 1º a 4º — https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/decreto/d9758.htm"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-029",
+      "disciplina": "pt",
+      "modulos": [
+        "RED-03"
+      ],
+      "arquivos": [
+        "disciplinas/pt/js/data/expansao-2f/dif-029.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-RED-03-01",
+          "id": "Q-RED-03-002-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O e-mail tem função comunicativa e documental, mas a comprovação de tramitação e a autenticidade são dimensões distintas que requerem controles adequados.",
+              "distratores": "Confundir transmissão, confirmação de leitura, rastreabilidade e autenticidade. Incorreta. Um campo descritivo facilita busca, mas não autentica signatário nem identifica inequivocamente a versão arquivada no processo. Incorreta. Formato PDF não garante autoria ou integridade por si só; é necessário observar os requisitos de assinatura e registro aplicáveis. Incorreta. A hora isolada não permite reconstruir a comunicação, identificar quem recebeu ou verificar qual documento foi efetivamente transmitido. Incorreta. E-mail pode constituir documento oficial; sua guarda e valor dependem dos procedimentos e requisitos pertinentes, não de descarte automático.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFC-2026-052; Q-REAL-UFSC-COPERVE-2026-044. Estratégia: Diferenciar conceitos próximos. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Diferenciar conceitos próximos: Confundir transmissão, confirmação de leitura, rastreabilidade e autenticidade. O e-mail tem função comunicativa e documental, mas a comprovação de tramitação e a autenticidade são dimensões distintas que requerem controles adequados.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "RED-03-002; classica; Contrastar Comunicação eletrônica, registro e rastreabilidade com conceito próximo (E-mail institucional: assunto, texto e anexos); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "O e-mail tem função comunicativa e documental, mas a comprovação de tramitação e a autenticidade são dimensões distintas que requerem controles adequados.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFC-2026-052; Q-REAL-UFSC-COPERVE-2026-044. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; são evidências de naturezas distintas.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/red-03-lessons.js; Q-REAL-IFC-2026-052; Q-REAL-UFSC-COPERVE-2026-044; Manual de Redação da Presidência da República, 3ª ed., 2018, aprovado pela Portaria nº 1.369/2018 — https://www.gov.br/cidades/pt-br/midia/documentos/pdf/manualderedacao.pdf; Lei nº 14.063/2020 — https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14063.htm"
+          }
+        },
+        {
+          "planoId": "2F-RED-03-02",
+          "id": "Q-RED-03-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O convite distingue participação e confirmação, explicita tema, data, horário, local, prazo e alternativa sem converter convite em convocação obrigatória.",
+              "distratores": "Transformar convite em convocação ou confundir data de confirmação com data do evento. Incorreta. A redação altera a natureza facultativa do convite e elimina alternativa expressamente oferecida, além de omitir horário e local. Incorreta. O assunto vago e a ausência de data, horário, local e prazo de confirmação tornam o convite insuficiente para o destinatário agir. Incorreta. O prazo de confirmação foi deslocado do dia 17 para o dia 19 e o canal alternativo escrito foi suprimido. Incorreta. A data do evento e a de confirmação foram invertidas, comprometendo a organização da participação e a finalidade da mensagem.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFC-2026-052; Q-REAL-UFAM-2026-042. Estratégia: Aplicar em contexto inédito. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Aplicar em contexto inédito: Transformar convite em convocação ou confundir data de confirmação com data do evento. O convite distingue participação e confirmação, explicita tema, data, horário, local, prazo e alternativa sem converter convite em convocação obrigatória.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "RED-03-003; classica; Selecionar aplicação válida de Convites, solicitações e respostas institucionais em documento original ou revisão de comunicação oficial; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "O convite distingue participação e confirmação, explicita tema, data, horário, local, prazo e alternativa sem converter convite em convocação obrigatória.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFC-2026-052; Q-REAL-UFAM-2026-042. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; a modalidade deve refletir a decisão confirmada.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/red-03-lessons.js; Q-REAL-IFC-2026-052; Q-REAL-UFAM-2026-042; Manual de Redação da Presidência da República, 3ª ed., 2018, aprovado pela Portaria nº 1.369/2018 — https://www.gov.br/cidades/pt-br/midia/documentos/pdf/manualderedacao.pdf"
+          }
+        },
+        {
+          "planoId": "2F-RED-03-03",
+          "id": "Q-RED-03-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A transparência é satisfeita pelos campos previstos; os dados adicionais não são necessários à divulgação e permanecem no ambiente interno protegido.",
+              "distratores": "Confundir transparência com publicação integral de toda base interna. Incorreta. Publicidade deve ser conciliada com proteção da intimidade e necessidade do tratamento; divulgação integral não decorre automaticamente do caráter público do ato. Incorreta. O caso estabelece divulgação desses campos; a proteção exige avaliação de finalidade e necessidade, não proibição indistinta de toda informação. Incorreta. A versão divulga dados pessoais desnecessários e remove justamente as informações que permitem consultar o resultado conforme a norma do certame. Incorreta. Existência de registro interno não implica autorização de divulgação indiscriminada; o acesso deve considerar requisitos legais e informações pessoais.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFC-2026-052; Q-REAL-UFSC-COPERVE-2026-029. Estratégia: Analisar condições, limites ou casos-limite. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Confundir transparência com publicação integral de toda base interna. A transparência é satisfeita pelos campos previstos; os dados adicionais não são necessários à divulgação e permanecem no ambiente interno protegido.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "RED-03-004; classica; Examinar limites, requisitos ou caso-limite pertinente a Publicidade, destinatário e dados pessoais no texto; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A transparência é satisfeita pelos campos previstos; os dados adicionais não são necessários à divulgação e permanecem no ambiente interno protegido.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFC-2026-052; Q-REAL-UFSC-COPERVE-2026-029. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; deve-se avaliar a base legal, necessidade e alcance da divulgação.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/red-03-lessons.js; Q-REAL-IFC-2026-052; Q-REAL-UFSC-COPERVE-2026-029; Manual de Redação da Presidência da República, 3ª ed., 2018, aprovado pela Portaria nº 1.369/2018 — https://www.gov.br/cidades/pt-br/midia/documentos/pdf/manualderedacao.pdf; Lei nº 13.709/2018, arts. 6º, 23 e 46 — https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm; Lei nº 12.527/2011, art. 31 — https://planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
+          }
+        },
+        {
+          "planoId": "2F-RED-03-04",
+          "id": "Q-RED-03-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): O assunto específico indica providência e prazo, favorecendo compreensão e posterior localização da mensagem na caixa institucional. II (F): O manual desaconselha destaque agressivo em caixa alta e manifestações emocionais; a data objetiva informa a urgência real sem dramatização. III (V): A descrição do arquivo permite ao destinatário identificar sua função; a orientação de envio explicita a providência esperada. IV (V): Abreviações próprias de conversas informais e fechos coloquiais não correspondem à mensagem oficial profissional descrita no manual.",
+              "distratores": "Confundir rapidez do meio com informalidade da mensagem. Incorreta. I deve ser considerada verdadeira: O assunto específico indica providência e prazo, favorecendo compreensão e posterior localização da mensagem na caixa institucional. Incorreta. III deve ser considerada verdadeira: A descrição do arquivo permite ao destinatário identificar sua função; a orientação de envio explicita a providência esperada. Incorreta. II deve ser considerada falsa: O manual desaconselha destaque agressivo em caixa alta e manifestações emocionais; a data objetiva informa a urgência real sem dramatização. III deve ser considerada verdadeira: A descrição do arquivo permite ao destinatário identificar sua função; a orientação de envio explicita a providência esperada. Incorreta. I deve ser considerada verdadeira: O assunto específico indica providência e prazo, favorecendo compreensão e posterior localização da mensagem na caixa institucional. IV deve ser considerada verdadeira: Abreviações próprias de conversas informais e fechos coloquiais não correspondem à mensagem oficial profissional descrita no manual.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFC-2026-052; Q-REAL-UFAM-2026-042. Estratégia: Julgar proposições parcialmente corretas. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Julgar proposições parcialmente corretas: Confundir rapidez do meio com informalidade da mensagem. I (V): O assunto específico indica providência e prazo, favorecendo compreensão e posterior localização da mensagem na caixa institucional. II (F): O manual desaconselha destaque agressivo em caixa alta e manifestações emocionais; a data objetiva informa a urgência real sem dramatização. III (V): A descrição do arquivo permite ao destinatário identificar sua função; a orientação de envio explicita a providência esperada. IV (V): Abreviações próprias de conversas informais e fechos coloquiais não correspondem à mensagem oficial profissional descrita no manual.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "RED-03-005; afirmacoes; Julgar proposições sobre Revisão de tom, concisão e organização de mensagens, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (V): O assunto específico indica providência e prazo, favorecendo compreensão e posterior localização da mensagem na caixa institucional. II (F): O manual desaconselha destaque agressivo em caixa alta e manifestações emocionais; a data objetiva informa a urgência real sem dramatização. III (V): A descrição do arquivo permite ao destinatário identificar sua função; a orientação de envio explicita a providência esperada. IV (V): Abreviações próprias de conversas informais e fechos coloquiais não correspondem à mensagem oficial profissional descrita no manual.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFC-2026-052; Q-REAL-UFAM-2026-042. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; basta explicitar prazo, motivo e ação requerida.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/red-03-lessons.js; Q-REAL-IFC-2026-052; Q-REAL-UFAM-2026-042; Manual de Redação da Presidência da República, 3ª ed., 2018, aprovado pela Portaria nº 1.369/2018 — https://www.gov.br/cidades/pt-br/midia/documentos/pdf/manualderedacao.pdf"
+          }
+        },
+        {
+          "planoId": "2F-RED-03-05",
+          "id": "Q-RED-03-006-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O texto comunica a decisão institucional, delimita a providência e o novo prazo, sem julgamento pessoal nem ampliação da prorrogação.",
+              "distratores": "Simplificar uma decisão alterando sua extensão ou modalidade. Incorreta. O tom pessoal persiste e a ampliação para todo o calendário altera a decisão, que abrange somente a entrega de fichas. Incorreta. A versão transforma prorrogação em dispensa e inventa situação de prazo indefinido e motivo não fornecido no caso. Incorreta. A redação elimina o limite de 19 de dezembro e torna a decisão mais ampla que a prorrogação efetivamente autorizada. Incorreta. Mantém avaliação subjetiva dos destinatários e conserva prazo anterior, contradizendo a decisão formal de prorrogação.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFC-2026-052; Q-REAL-UFAM-2026-042. Estratégia: Interpretar efeitos ou detalhes discretos. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Simplificar uma decisão alterando sua extensão ou modalidade. O texto comunica a decisão institucional, delimita a providência e o novo prazo, sem julgamento pessoal nem ampliação da prorrogação.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "RED-03-006; classica; Interpretar detalhe relevante de Reescrita com clareza e impessoalidade; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "O texto comunica a decisão institucional, delimita a providência e o novo prazo, sem julgamento pessoal nem ampliação da prorrogação.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFC-2026-052; Q-REAL-UFAM-2026-042. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim, depois de confirmada a nova decisão.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/red-03-lessons.js; Q-REAL-IFC-2026-052; Q-REAL-UFAM-2026-042; Manual de Redação da Presidência da República, 3ª ed., 2018, aprovado pela Portaria nº 1.369/2018 — https://www.gov.br/cidades/pt-br/midia/documentos/pdf/manualderedacao.pdf"
+          }
+        },
+        {
+          "planoId": "2F-RED-03-06",
+          "id": "Q-RED-03-007-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A primeira etapa cumpre o instrumento formal e o registro; a segunda comunica o documento com identificação clara e permite acompanhar o recebimento.",
+              "distratores": "Confundir canal de envio com gênero exigido ou confirmação com juntada processual. Incorreta. A norma interna exige ofício assinado e registro no processo; o e-mail não substitui o instrumento formal nessa hipótese. Incorreta. A assinatura não corrige ausência de vínculo processual e conteúdo; o e-mail não permite localizar a cópia do documento solicitado. Incorreta. Confirmação de leitura é evidência de comunicação, não cumprimento automático da exigência de juntada do expediente assinado ao processo. Incorreta. A troca de identificadores modifica objeto e vínculo processual, comprometendo a fidelidade, mesmo que a forma documental esteja correta.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFC-2026-052; Q-REAL-UFRJ-SELECON-2026-023. Estratégia: Integrar conceitos em etapas. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Integrar conceitos em etapas: Confundir canal de envio com gênero exigido ou confirmação com juntada processual. A primeira etapa cumpre o instrumento formal e o registro; a segunda comunica o documento com identificação clara e permite acompanhar o recebimento.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "RED-03-007; classica; Integrar Casos integradores de protocolo, ofício e e-mail a E-mail institucional: assunto, texto e anexos em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A primeira etapa cumpre o instrumento formal e o registro; a segunda comunica o documento com identificação clara e permite acompanhar o recebimento.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFC-2026-052; Q-REAL-UFRJ-SELECON-2026-023. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; deve seguir o requisito aplicável.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/red-03-lessons.js; Q-REAL-IFC-2026-052; Q-REAL-UFRJ-SELECON-2026-023; Manual de Redação da Presidência da República, 3ª ed., 2018, aprovado pela Portaria nº 1.369/2018 — https://www.gov.br/cidades/pt-br/midia/documentos/pdf/manualderedacao.pdf"
+          }
+        },
+        {
+          "planoId": "2F-RED-03-07",
+          "id": "Q-RED-03-001-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A separação garante que cada destinatário receba apenas o conteúdo necessário à finalidade, com identificação clara e proteção dos dados pessoais.",
+              "distratores": "Confundir proteção dos endereços do e-mail com proteção dos dados no anexo. Incorreta. Cópia oculta protege a visualização de endereços entre destinatários, mas não impede que cada receptor acesse os dados pessoais anexados. Incorreta. Assunto genérico não restringe o acesso ao arquivo e dificulta a localização; os dados adicionais continuam expostos ao público indevidamente. Incorreta. A versão não atende à finalidade funcional confirmada dos gestores e divulga dados de contato desnecessários aos cidadãos. Incorreta. A proteção não impede comunicação legítima e proporcional; gestores autorizados e público podem receber conteúdos distintos conforme finalidade e necessidade.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas localizadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFC-2026-052; Q-REAL-UFAM-2026-042. Estratégia: Resolver situação-problema e justificar escolha. Aplicação contextual e comparação de critérios sem reprodução da prova; referências indiretas orientam a metodologia, não a autoridade teórica ou normativa.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Confundir proteção dos endereços do e-mail com proteção dos dados no anexo. A separação garante que cada destinatário receba apenas o conteúdo necessário à finalidade, com identificação clara e proteção dos dados pessoais.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "RED-03-001; classica; Resolver situação nova sobre E-mail institucional: assunto, texto e anexos articulada a Publicidade, destinatário e dados pessoais no texto em documento original ou revisão de comunicação oficial; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "A separação garante que cada destinatário receba apenas o conteúdo necessário à finalidade, com identificação clara e proteção dos dados pessoais.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFC-2026-052; Q-REAL-UFAM-2026-042. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; deve-se avaliar risco de identificação e ajustar a divulgação.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/red-03-lessons.js; Q-REAL-IFC-2026-052; Q-REAL-UFAM-2026-042; Manual de Redação da Presidência da República, 3ª ed., 2018, aprovado pela Portaria nº 1.369/2018 — https://www.gov.br/cidades/pt-br/midia/documentos/pdf/manualderedacao.pdf; Lei nº 13.709/2018, arts. 6º, 23 e 46 — https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm; Lei nº 12.527/2011, art. 31 — https://planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm"
+          }
+        }
+      ]
     }
   ]
 }
