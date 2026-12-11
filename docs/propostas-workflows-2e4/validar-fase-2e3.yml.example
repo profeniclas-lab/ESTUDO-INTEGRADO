@@ -1,0 +1,30 @@
+name: Histórico — Validar fundamentos residuais 2E.3
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: fase-2e3
+  cancel-in-progress: false
+jobs:
+  revisar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 2ad3561cc005870d47c843e8e84baa0df1d08630
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preparar referência imutável
+        run: |
+          mkdir baseline-2e3
+          git archive 935915f6a0fbbe12c4583abf72fa15bda7a22aef | tar -x -C baseline-2e3
+      - name: Testar integridade, renderização e auditoria
+        shell: bash
+        run: |
+          set -o pipefail
+          node tools/test-fase-2e3.mjs | tee docs/TESTES-FASE-2E3.txt
+          git diff --exit-code 935915f6a0fbbe12c4583abf72fa15bda7a22aef -- js disciplinas ':(exclude)js/data/editorial/fundamentos-2e3.js' ':(exclude)disciplinas/pt/js/data/questions.js' ':(exclude)disciplinas/inf/js/data/questions.js' ':(exclude)disciplinas/const/js/data/questions.js'

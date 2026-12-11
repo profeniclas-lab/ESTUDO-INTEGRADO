@@ -1,0 +1,39 @@
+name: Histórico — Validar e incorporar Fase 2E
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: fase-2e
+  cancel-in-progress: false
+jobs:
+  validar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 37ee2d1f1e655ffb03a949d293289821a0b9a0a1
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preparar referência Fase 2D
+        run: |
+          mkdir baseline-2d
+          git archive e6e4c772afbcec3f9dd90303da8c60cdd8348dfc | tar -x -C baseline-2d
+      - name: Testar e auditar
+        shell: bash
+        run: |
+          set -o pipefail
+          node tools/test-fase-2e.mjs | tee docs/TESTES-FASE-2E.txt
+          git diff --exit-code -- js/data disciplinas/const/js/data disciplinas/pt/js/data disciplinas/inf/js/data disciplinas/mat/js/data
+      - name: Preparar prévia Chrome
+        run: |
+          mkdir preview-fase-2d
+          git archive HEAD | tar -x -C preview-fase-2d
+          cp -a js disciplinas preview-fase-2d/
+          npm install --no-save --no-package-lock playwright@1.56.1
+          google-chrome --version
+      - name: Regressão de navegação
+        run: node tools/browser-fase-2d.mjs

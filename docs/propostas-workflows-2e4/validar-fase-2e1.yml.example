@@ -1,0 +1,32 @@
+name: Histórico — Validar revisão editorial 2E.1
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: fase-2e1
+  cancel-in-progress: false
+jobs:
+  revisar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 971d1943888d803c69501281eed06d17bbb98ff7
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preparar referência imutável
+        run: |
+          mkdir baseline-2e
+          git archive 37ee2d1f1e655ffb03a949d293289821a0b9a0a1 | tar -x -C baseline-2e
+          mkdir baseline-2e1
+          git archive 135ca4a413212f6ced4cc436b32c053f2be87359 | tar -x -C baseline-2e1
+      - name: Testar integridade, correções e auditoria
+        shell: bash
+        run: |
+          set -o pipefail
+          node tools/test-fase-2e1.mjs | tee docs/TESTES-FASE-2E1.txt
+          git diff --exit-code -- js/data/administracao disciplinas

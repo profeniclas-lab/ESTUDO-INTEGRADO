@@ -1,0 +1,3 @@
+# Propostas de workflows — NÃO ATIVOS
+
+Arquivos .yml.example destinados à revisão e posterior ativação em .github/workflows/. Sete workflows históricos (2E a 2E.3) devem ficar manuais, com checkout fixo e sem push; o novo 2E.4 deverá validar o estado atual e reproduzir o histórico 2E.1 no snapshot apropriado. A publicação dos YAML ativos foi rejeitada pelo conector; não houve execução dos scripts novos. Antes de aplicar: revisar permissões, confirmar igualdade do plano gerado com o plano publicado, executar teste cumulativo e replay histórico. Não reativar os workflows de construção contra main. Veja ../ESTRATEGIA-FASE-2E4.md.

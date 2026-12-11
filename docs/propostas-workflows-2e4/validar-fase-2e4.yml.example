@@ -1,0 +1,79 @@
+name: Validar auditoria e revisão autoral 2E.4
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/audit-fase-2e4.mjs'
+      - 'tools/test-fase-2e4.mjs'
+      - 'tools/guard-fase-2e4.mjs'
+      - '.github/workflows/validar-fase-2e4.yml'
+      - 'docs/auditoria-pedagogica-2e4/entregas.json'
+      - 'js/data/**'
+      - 'disciplinas/**/js/data/**'
+permissions:
+  contents: write
+concurrency:
+  group: fase-2e4
+  cancel-in-progress: false
+jobs:
+  validar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preparar referência imutável
+        run: |
+          mkdir baseline-2e4
+          git archive 2ad3561cc005870d47c843e8e84baa0df1d08630 | tar -x -C baseline-2e4
+      - name: Proteger conteúdo e entregas anteriores
+        env:
+          PREVIOUS_SHA: ${{ github.event.before }}
+        run: node tools/guard-fase-2e4.mjs
+      - name: Validar escopo, auditoria e correções
+        shell: bash
+        run: |
+          set -o pipefail
+          node tools/test-fase-2e4.mjs | tee docs/TESTES-FASE-2E4.txt
+      - name: Publicar relatórios validados
+        run: |
+          git add docs/auditoria-pedagogica-2e4 docs/TESTES-FASE-2E4.txt
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if ! git diff --cached --quiet; then
+            git commit -m 'Fase 2E.4: publicar auditoria e planejamento validados'
+            git push origin HEAD:main
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: AUDITORIA-FASE-2E4
+          path: |
+            docs/auditoria-pedagogica-2e4/
+            docs/TESTES-FASE-2E4.txt
+            docs/ESTRATEGIA-FASE-2E4.md
+          if-no-files-found: error
+  historico-2e1:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 971d1943888d803c69501281eed06d17bbb98ff7
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reproduzir teste 2E.1 no snapshot correto
+        run: |
+          mkdir baseline-2e baseline-2e1
+          git archive 37ee2d1f1e655ffb03a949d293289821a0b9a0a1 | tar -x -C baseline-2e
+          git archive 135ca4a413212f6ced4cc436b32c053f2be87359 | tar -x -C baseline-2e1
+          node tools/test-fase-2e1.mjs

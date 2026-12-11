@@ -1,0 +1,30 @@
+name: Histórico — Validar revisão qualitativa 2E.2 MAT-RAC
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: fase-2e2-mat
+  cancel-in-progress: false
+jobs:
+  revisar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 9babc18b807b129474d82f3cce666f5b9f3681c3
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preparar referência imutável
+        run: |
+          mkdir baseline-2e2
+          git archive 971d1943888d803c69501281eed06d17bbb98ff7 | tar -x -C baseline-2e2
+      - name: Testar integridade, correções e auditoria
+        shell: bash
+        run: |
+          set -o pipefail
+          node tools/test-fase-2e2-mat.mjs | tee docs/TESTES-FASE-2E2-MAT.txt
+          git diff --exit-code 971d1943888d803c69501281eed06d17bbb98ff7 -- js disciplinas/const disciplinas/pt disciplinas/inf disciplinas/mat/js/data/matematica disciplinas/mat/js/data/raciocinio disciplinas/mat/js/data/question-versions.js disciplinas/mat/js/data/question-versions-e05.js disciplinas/mat/js/data/question-versions-real.js disciplinas/mat/js/data/question-editorial-e06.js disciplinas/mat/assets disciplinas/mat/content
