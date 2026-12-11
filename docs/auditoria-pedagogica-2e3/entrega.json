@@ -1,0 +1,63 @@
+{
+  "fase": "2E.3",
+  "fundamentosAmpliados": 11,
+  "questoesComparadas": 4560,
+  "comentariosEditoriaisPreservados": 2805,
+  "questoesEditoriaisAnteriores": 602,
+  "gabaritosAlterados": 0,
+  "comentariosAlterados": 0,
+  "demaisCamposAlterados": 0,
+  "textosBasePTPreservados": 26,
+  "alertasReaisAntes": 11,
+  "alertasReaisDepois": 0,
+  "alertasAutoraisRestantes": 1569,
+  "testeBanco": 22,
+  "testeSimulado": 22,
+  "disciplinas": [
+    {
+      "disciplina": "adm",
+      "ativas": 1260,
+      "reais": 503,
+      "questoesEditoriaisPreservadas": 366,
+      "comentariosEditoriaisPreservados": 1730,
+      "fundamentosAmpliados": 0,
+      "sha256Anterior": "b39a9ccef1c041c1f604dd3acbaeeae9319db8188077621a38969d067d3fece5"
+    },
+    {
+      "disciplina": "mat",
+      "ativas": 1053,
+      "reais": 113,
+      "questoesEditoriaisPreservadas": 107,
+      "comentariosEditoriaisPreservados": 473,
+      "fundamentosAmpliados": 0,
+      "sha256Anterior": "29693bb6b8dd4da65203b736f5ebd412542bcb8bce3c095a120605d9a04ef634"
+    },
+    {
+      "disciplina": "inf",
+      "ativas": 679,
+      "reais": 159,
+      "questoesEditoriaisPreservadas": 44,
+      "comentariosEditoriaisPreservados": 192,
+      "fundamentosAmpliados": 1,
+      "sha256Anterior": "9685e712ccbbe3a8476903e8c4931d8ecc2dce64f38471d783568895567a7efc"
+    },
+    {
+      "disciplina": "const",
+      "ativas": 854,
+      "reais": 234,
+      "questoesEditoriaisPreservadas": 45,
+      "comentariosEditoriaisPreservados": 213,
+      "fundamentosAmpliados": 1,
+      "sha256Anterior": "2c1d11d1a5751faf623de67f50257fb4e6708c0dce438791d0c59992a7df66bc"
+    },
+    {
+      "disciplina": "pt",
+      "ativas": 714,
+      "reais": 154,
+      "questoesEditoriaisPreservadas": 40,
+      "comentariosEditoriaisPreservados": 197,
+      "fundamentosAmpliados": 9,
+      "sha256Anterior": "a3b2499a70dac28ca3cfbbf13a259b2157010dd5013a9c3a90dc85af48ab04cc"
+    }
+  ]
+}

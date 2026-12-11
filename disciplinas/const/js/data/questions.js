@@ -1,3 +1,4 @@
+import {applyFundamentos2E3} from '../../../../js/data/editorial/fundamentos-2e3.js';
 /** DIR-CONSTITUCIONAL — Fase D06: somente módulos publicados. */
 import { CONST_01_QUESTIONS } from './constitucional/const-01-questions.js';
 import { CONST_02_QUESTIONS } from './constitucional/const-02-questions.js';
@@ -35,5 +36,6 @@ import { CONST_REAL_LOTE_10 } from './constitucional/questoes-reais-lote-10.js';
 import { CONST_REAL_LOTE_11 } from './constitucional/questoes-reais-lote-11.js';
 import {applyEditorialRealConst} from './editorial/real-editorial-2e2.js';
 export const ORIGINAL_QUESTIONS = [...CONST_01_QUESTIONS, ...CONST_02_QUESTIONS, ...CONST_03_QUESTIONS, ...CONST_04_QUESTIONS, ...CONST_05_QUESTIONS, ...CONST_06_QUESTIONS, ...CONST_07_QUESTIONS, ...CONST_08_QUESTIONS, ...CONST_09_QUESTIONS, ...CONST_10_QUESTIONS, ...CONST_11_QUESTIONS, ...CONST_12_QUESTIONS, ...CONST_13_QUESTIONS, ...CONST_14_QUESTIONS, ...CONST_15_QUESTIONS, ...CONST_16_QUESTIONS, ...CONST_17_QUESTIONS, ...CONST_18_QUESTIONS, ...CONST_19_QUESTIONS, ...CONST_20_QUESTIONS, ...CONST_21_QUESTIONS, ...CONST_22_QUESTIONS, ...CONST_23_QUESTIONS, ...CONST_REAL_LOTE_01_UFT, ...CONST_REAL_LOTE_02, ...CONST_REAL_LOTE_03, ...CONST_REAL_LOTE_04, ...CONST_REAL_LOTE_05, ...CONST_REAL_LOTE_06, ...CONST_REAL_LOTE_07, ...CONST_REAL_LOTE_08, ...CONST_REAL_LOTE_09, ...CONST_REAL_LOTE_10, ...CONST_REAL_LOTE_11];
-export const QUESTIONS = applyEditorialRealConst(ORIGINAL_QUESTIONS);
+export const PRE_2E3_QUESTIONS = applyEditorialRealConst(ORIGINAL_QUESTIONS);
+export const QUESTIONS = applyFundamentos2E3("const",PRE_2E3_QUESTIONS);
 export const questionsForModule = id => QUESTIONS.filter(q=>q.moduleId===id);
