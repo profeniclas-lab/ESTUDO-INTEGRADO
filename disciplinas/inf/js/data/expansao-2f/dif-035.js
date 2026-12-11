@@ -429,21 +429,21 @@ export const DIF_035_QUESTIONS = [
       "Usar Ctrl+W para recarregar e Ctrl+T para salvar o endereço atual como favorito em ambos.",
       "Usar Ctrl+L e apagar o endereço, pois remover a URL da barra elimina cache e salva cópia persistente da página.",
       "Usar a janela privada de cada navegador, pois ela necessariamente atualiza qualquer cache intermediário e salva o conteúdo integral como marcador.",
-      "Usar Ctrl+F5 na aba da página para recarga ignorando cache e Ctrl+D para salvar o endereço como favorito ou marcador, sem fechar as demais abas."
+      "Usar Ctrl+Shift+R na aba da página para recarga ignorando cache e Ctrl+D para salvar o endereço como favorito ou marcador, sem fechar as demais abas."
     ],
     "answer": 4,
-    "explanation": "Atalhos de recarga e criação de favorito são operações distintas; algumas combinações são compartilhadas entre navegadores.\n\nAplicação ao caso: Ctrl+F5 solicita recarga ignorando o cache local no desktop; Ctrl+D salva a referência. Nenhuma ação exige fechar outras abas ou limpar todos os dados.",
+    "explanation": "Atalhos de recarga e criação de favorito são operações distintas; algumas combinações são compartilhadas entre navegadores.\n\nAplicação ao caso: Ctrl+Shift+R solicita recarga ignorando o cache local no desktop; Ctrl+D salva a referência. Nenhuma ação exige fechar outras abas ou limpar todos os dados.",
     "concept": "Atalhos de recarga e criação de favorito são operações distintas; algumas combinações são compartilhadas entre navegadores.",
     "trap": "Confundir recarregar, fechar aba, limpar dados e guardar referência.",
-    "examTip": "Observe a condição decisiva: Ctrl+F5 solicita recarga ignorando o cache local no desktop; Ctrl+D salva a referência. Nenhuma ação exige fechar outras abas ou limpar todos os dados.",
+    "examTip": "Observe a condição decisiva: Ctrl+Shift+R solicita recarga ignorando o cache local no desktop; Ctrl+D salva a referência. Nenhuma ação exige fechar outras abas ou limpar todos os dados.",
     "newExample": "É possível recarregar uma página sem apagar os favoritos existentes.",
-    "challenge": "Se o servidor continuar entregando conteúdo antigo, Ctrl+F5 garante correção? Solução: Não; investigar caches intermediários e estado do servidor.",
+    "challenge": "Se o servidor continuar entregando conteúdo antigo, Ctrl+Shift+R garante correção? Solução: Não; investigar caches intermediários e estado do servidor.",
     "optionComments": [
       "Incorreta. Limpeza ampla pode remover cookies e histórico e não é necessária para a recarga indicada; não salva automaticamente endereço.",
       "Incorreta. Ctrl+W fecha a aba e Ctrl+T abre outra aba; não são comandos de recarga nem criação de favorito.",
       "Incorreta. Ctrl+L focaliza a barra de endereços; editar esse campo não elimina cache nem cria favorito por si.",
       "Incorreta. Janela privada reduz registros locais, mas não garante atualizar todos os caches intermediários; marcador não armazena conteúdo integral.",
-      "Correta. Ctrl+F5 solicita recarga ignorando o cache local no desktop; Ctrl+D salva a referência. Nenhuma ação exige fechar outras abas ou limpar todos os dados."
+      "Correta. Ctrl+Shift+R solicita recarga ignorando o cache local no desktop; Ctrl+D salva a referência. Nenhuma ação exige fechar outras abas ou limpar todos os dados."
     ],
     "tipo": "AUTORAL",
     "origem": "AUTORAL_INEDITA"
