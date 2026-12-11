@@ -1,0 +1,269 @@
+{
+  "metodo": "Triagem estrutural e lexical; alertas são candidatos à revisão humana, não laudo de qualidade ou correção técnica.",
+  "ativas": {
+    "total": 4560,
+    "comAlertas": 1580,
+    "alta": 0,
+    "semComentarios": 0,
+    "flags": {
+      "comentario_curto": 1410,
+      "comentario_repetido_na_questao": 117,
+      "fundamento_curto": 200
+    }
+  },
+  "reais": {
+    "total": 1163,
+    "comAlertas": 11,
+    "alta": 0,
+    "semComentarios": 0,
+    "flags": {
+      "fundamento_curto": 11
+    }
+  },
+  "autorais": {
+    "total": 3397,
+    "comAlertas": 1569,
+    "alta": 0,
+    "semComentarios": 0,
+    "flags": {
+      "comentario_curto": 1410,
+      "comentario_repetido_na_questao": 117,
+      "fundamento_curto": 189
+    }
+  },
+  "arquivadas": {
+    "total": 53,
+    "comAlertas": 8,
+    "alta": 0,
+    "semComentarios": 0,
+    "flags": {
+      "comentario_curto": 8,
+      "fundamento_curto": 1
+    }
+  },
+  "soEstudo": {
+    "total": 4,
+    "comAlertas": 3,
+    "alta": 0,
+    "semComentarios": 0,
+    "flags": {
+      "comentario_curto": 3,
+      "comentario_repetido_na_questao": 1
+    }
+  },
+  "disciplinas": [
+    {
+      "id": "adm",
+      "ativas": {
+        "total": 1260,
+        "comAlertas": 177,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 49,
+          "comentario_repetido_na_questao": 114,
+          "fundamento_curto": 15
+        }
+      },
+      "reais": {
+        "total": 503,
+        "comAlertas": 0,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {}
+      }
+    },
+    {
+      "id": "const",
+      "ativas": {
+        "total": 854,
+        "comAlertas": 582,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 581,
+          "comentario_repetido_na_questao": 3,
+          "fundamento_curto": 96
+        }
+      },
+      "reais": {
+        "total": 234,
+        "comAlertas": 1,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "fundamento_curto": 1
+        }
+      }
+    },
+    {
+      "id": "pt",
+      "ativas": {
+        "total": 714,
+        "comAlertas": 324,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 297,
+          "fundamento_curto": 66
+        }
+      },
+      "reais": {
+        "total": 154,
+        "comAlertas": 9,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "fundamento_curto": 9
+        }
+      }
+    },
+    {
+      "id": "inf",
+      "ativas": {
+        "total": 679,
+        "comAlertas": 114,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 113,
+          "fundamento_curto": 1
+        }
+      },
+      "reais": {
+        "total": 159,
+        "comAlertas": 1,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "fundamento_curto": 1
+        }
+      }
+    },
+    {
+      "id": "mat",
+      "ativas": {
+        "total": 1053,
+        "comAlertas": 383,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {
+          "comentario_curto": 370,
+          "fundamento_curto": 22
+        }
+      },
+      "reais": {
+        "total": 113,
+        "comAlertas": 0,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {}
+      }
+    }
+  ]
+}
+ENTREGA {
+  "fase": "2E.2",
+  "disciplina": "PT",
+  "questoesRevisadas": 40,
+  "comentariosRevisados": 197,
+  "questoesReaisSemAlteracao": 114,
+  "questoesAutoraisPreservadas": 560,
+  "questoesAtivas": 714,
+  "questoesReais": 154,
+  "gabaritosAlterados": 0,
+  "idsAlterados": 0,
+  "demaisCamposAlterados": 0,
+  "alertasReaisPTAntes": 40,
+  "alertasReaisPTDepois": 9,
+  "questoesComComentariosCurtosAntes": 38,
+  "questoesComComentariosCurtosDepois": 0,
+  "alertasDeComentariosPTDepois": 0,
+  "alertasReaisProjetoDepois": 11,
+  "textosBasePreservados": 26,
+  "testeBanco": 80,
+  "testeSimulado": 80,
+  "sha256Original": "0ca8c4036103ecd4d31fa351cb7b6c21173a99f06b6029b8e74c21fc78330ea9",
+  "lotes": [
+    {
+      "lote": 1,
+      "questoes": 13,
+      "comentarios": 64
+    },
+    {
+      "lote": 2,
+      "questoes": 17,
+      "comentarios": 85
+    },
+    {
+      "lote": 3,
+      "questoes": 10,
+      "comentarios": 48
+    }
+  ],
+  "residual": [
+    {
+      "id": "Q-REAL-PROCON-RJ-2026-005",
+      "campo": "explanation",
+      "flag": "fundamento_curto",
+      "texto": "Visto que expressa causa ou justificativa, introduzindo oração subordinada adverbial causal.",
+      "motivo": "Fundamento original mantido por requisito de preservação; definições ampliadas nos comentários."
+    },
+    {
+      "id": "Q-REAL-IFC-2026-004",
+      "campo": "explanation",
+      "flag": "fundamento_curto",
+      "texto": "crença (ç), ingênua (g) e inconscientemente (sc).",
+      "motivo": "Fundamento original mantido por requisito de preservação; definições ampliadas nos comentários."
+    },
+    {
+      "id": "Q-REAL-IFC-2026-005",
+      "campo": "explanation",
+      "flag": "fundamento_curto",
+      "texto": "“visto que” introduz causa ou explicação, e não oposição adversativa.",
+      "motivo": "Fundamento original mantido por requisito de preservação; definições ampliadas nos comentários."
+    },
+    {
+      "id": "Q-REAL-IFC-2026-009",
+      "campo": "explanation",
+      "flag": "fundamento_curto",
+      "texto": "“atrevimento” conserva a ideia de ousadia expressa por “audácia”.",
+      "motivo": "Fundamento original mantido por requisito de preservação; definições ampliadas nos comentários."
+    },
+    {
+      "id": "Q-REAL-CRT-2026-005",
+      "campo": "explanation",
+      "flag": "fundamento_curto",
+      "texto": "o pronome “ela” recupera “casca da árvore”, mencionada imediatamente antes.",
+      "motivo": "Fundamento original mantido por requisito de preservação; definições ampliadas nos comentários."
+    },
+    {
+      "id": "Q-REAL-CRT-2026-010",
+      "campo": "explanation",
+      "flag": "fundamento_curto",
+      "texto": "“protuberantes” designa algo saliente, que se destaca da superfície.",
+      "motivo": "Fundamento original mantido por requisito de preservação; definições ampliadas nos comentários."
+    },
+    {
+      "id": "Q-REAL-CRT-2026-011",
+      "campo": "explanation",
+      "flag": "fundamento_curto",
+      "texto": "“e-nig-ma” representa adequadamente a divisão silábica da palavra.",
+      "motivo": "Fundamento original mantido por requisito de preservação; definições ampliadas nos comentários."
+    },
+    {
+      "id": "Q-REAL-CRT-2026-012",
+      "campo": "explanation",
+      "flag": "fundamento_curto",
+      "texto": "três alterações — “sua linha estreita gravada”.",
+      "motivo": "Fundamento original mantido por requisito de preservação; definições ampliadas nos comentários."
+    },
+    {
+      "id": "Q-REAL-CRT-2026-015",
+      "campo": "explanation",
+      "flag": "fundamento_curto",
+      "texto": "“pró-ativo” mantém hífen com o prefixo tônico pró-.",
+      "motivo": "Fundamento original mantido por requisito de preservação; definições ampliadas nos comentários."
+    }
+  ]
+}
