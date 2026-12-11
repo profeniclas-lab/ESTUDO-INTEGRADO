@@ -8552,6 +8552,992 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-015",
+      "disciplina": "adm",
+      "modulos": [
+        "DA-27"
+      ],
+      "arquivos": [
+        "js/data/expansao-2f/dif-015.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-DA-27-01",
+          "id": "Q-DA-27-002-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 8.5,
+              "curriculo": 10
+            },
+            "pontuacao": 91.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A servidão impõe ônus específico sobre imóvel para finalidade pública; a requisição atende perigo iminente e o direito à reparação depende de dano.",
+              "distratores": "Classificar toda intervenção sem perda do domínio como o mesmo instituto.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo independente e desafio resolvido.",
+              "metodologia": "UFSC-050 (DA-17) calibra distinção de requisitos próximos; novo tema e cenário, sem reprodução da referência. Referências de técnica de cobrança examinadas: Q-REAL-DA-17-UFSC-2026-050. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "dificuldade": "Diferenciar conceitos próximos: A servidão impõe ônus específico sobre imóvel para finalidade pública; a requisição atende perigo iminente e o direito à reparação depende de dano.",
+              "originalidade": "UFSC-050 (DA-17) calibra distinção de requisitos próximos; novo tema e cenário, sem reprodução da referência. Referências de técnica de cobrança examinadas: Q-REAL-DA-17-UFSC-2026-050. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "curriculo": "DA-27-002; classica; Contrastar Servidão administrativa com conceito próximo (Requisição administrativa); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "A servidão impõe ônus específico sobre imóvel para finalidade pública; a requisição atende perigo iminente e o direito à reparação depende de dano.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "UFSC-050 (DA-17) calibra distinção de requisitos próximos; novo tema e cenário, sem reprodução da referência. Referências de técnica de cobrança examinadas: Q-REAL-DA-17-UFSC-2026-050. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a mera conveniência não demonstra perigo público iminente.",
+            "fonteConceitual": "js/data/administracao/da-27-lessons.js; Q-REAL-DA-17-UFSC-2026-050",
+            "fonteNormativa": "CF, art. 5º, XXV; Decreto-Lei 3.365/1941, art. 40 — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365compilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-27-02",
+          "id": "Q-DA-27-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A hipótese contém perigo iminente, atuação competente, uso temporário e dano causalmente comprovado; a Constituição assegura indenização posterior ao proprietário nessas condições.",
+              "distratores": "Importar a regra indenizatória da desapropriação ou negar reparação em nome da urgência.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo independente e desafio resolvido.",
+              "metodologia": "UFAC-038 (DA-15) calibra análise de situação com requisitos jurídicos; novo caso aplica perigo, duração e dano. Referências de técnica de cobrança examinadas: Q-REAL-DA-15-UFAC-2026-038. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "dificuldade": "Aplicar em contexto inédito: A hipótese contém perigo iminente, atuação competente, uso temporário e dano causalmente comprovado; a Constituição assegura indenização posterior ao proprietário nessas condições.",
+              "originalidade": "UFAC-038 (DA-15) calibra análise de situação com requisitos jurídicos; novo caso aplica perigo, duração e dano. Referências de técnica de cobrança examinadas: Q-REAL-DA-15-UFAC-2026-038. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "curriculo": "DA-27-003; classica; Selecionar aplicação válida de Requisição administrativa em processo administrativo em órgão público; indicar esfera e norma; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "A hipótese contém perigo iminente, atuação competente, uso temporário e dano causalmente comprovado; a Constituição assegura indenização posterior ao proprietário nessas condições.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "UFAC-038 (DA-15) calibra análise de situação com requisitos jurídicos; novo caso aplica perigo, duração e dano. Referências de técnica de cobrança examinadas: Q-REAL-DA-15-UFAC-2026-038. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; o dispositivo condiciona a indenização ulterior à ocorrência de dano.",
+            "fonteConceitual": "js/data/administracao/da-27-lessons.js; Q-REAL-DA-15-UFAC-2026-038",
+            "fonteNormativa": "CF, art. 5º, XXV — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-27-03",
+          "id": "Q-DA-27-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O art. 36 descreve terrenos não edificados, vizinhos e necessários à realização da obra; A reúne as condições, enquanto B não satisfaz uma delas.",
+              "distratores": "Generalizar a regra de ocupação específica ignorando a ausência de edificação.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo independente e desafio resolvido.",
+              "metodologia": "UNIFAP-020 e UFAC-038 calibram condições e classificação; o novo problema verifica cumulatividade e caso-limite. Referências de técnica de cobrança examinadas: Q-REAL-DA-17-UNIFAP-2026-020; Q-REAL-DA-15-UFAC-2026-038. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: O art. 36 descreve terrenos não edificados, vizinhos e necessários à realização da obra; A reúne as condições, enquanto B não satisfaz uma delas.",
+              "originalidade": "UNIFAP-020 e UFAC-038 calibram condições e classificação; o novo problema verifica cumulatividade e caso-limite. Referências de técnica de cobrança examinadas: Q-REAL-DA-17-UNIFAP-2026-020; Q-REAL-DA-15-UFAC-2026-038. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "curriculo": "DA-27-004; classica; Examinar limites, requisitos ou caso-limite pertinente a Ocupação temporária; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "O art. 36 descreve terrenos não edificados, vizinhos e necessários à realização da obra; A reúne as condições, enquanto B não satisfaz uma delas.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "UNIFAP-020 e UFAC-038 calibram condições e classificação; o novo problema verifica cumulatividade e caso-limite. Referências de técnica de cobrança examinadas: Q-REAL-DA-17-UNIFAP-2026-020; Q-REAL-DA-15-UFAC-2026-038. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a vizinhança e a necessidade também integram a hipótese descrita.",
+            "fonteConceitual": "js/data/administracao/da-27-lessons.js; Q-REAL-DA-17-UNIFAP-2026-020; Q-REAL-DA-15-UFAC-2026-038",
+            "fonteNormativa": "Decreto-Lei 3.365/1941, art. 36; CF, art. 5º, XXV — https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365compilado.htm ; https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-27-04",
+          "id": "Q-DA-27-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I e II distinguem restrição e titularidade, IV diferencia fundamentos; III ignora a exigência de autorização para reparar, pintar ou restaurar coisa tombada.",
+              "distratores": "Deduzir liberdade de intervenção física da permanência do domínio privado.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo independente e desafio resolvido.",
+              "metodologia": "UFAM-029 (DA-16) calibra proposições independentes e critérios de classificação; conteúdo novo sobre patrimônio cultural. Referências de técnica de cobrança examinadas: Q-REAL-DA-16-UFAM-2026-029. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I e II distinguem restrição e titularidade, IV diferencia fundamentos; III ignora a exigência de autorização para reparar, pintar ou restaurar coisa tombada.",
+              "originalidade": "UFAM-029 (DA-16) calibra proposições independentes e critérios de classificação; conteúdo novo sobre patrimônio cultural. Referências de técnica de cobrança examinadas: Q-REAL-DA-16-UFAM-2026-029. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "curriculo": "DA-27-005; afirmacoes; Julgar proposições sobre Limitações administrativas e tombamento, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I e II distinguem restrição e titularidade, IV diferencia fundamentos; III ignora a exigência de autorização para reparar, pintar ou restaurar coisa tombada.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "UFAM-029 (DA-16) calibra proposições independentes e critérios de classificação; conteúdo novo sobre patrimônio cultural. Referências de técnica de cobrança examinadas: Q-REAL-DA-16-UFAM-2026-029. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; os instrumentos têm fundamentos e procedimentos diferentes.",
+            "fonteConceitual": "js/data/administracao/da-27-lessons.js; Q-REAL-DA-16-UFAM-2026-029",
+            "fonteNormativa": "CF, arts. 5º, XXIII, e 216, § 1º; Decreto-Lei 25/1937, art. 17; Lei 10.257/2001, art. 4º — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/decreto-lei/del0025.htm ; https://www.planalto.gov.br/ccivil_03/leis/leis_2001/l10257.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-27-05",
+          "id": "Q-DA-27-001-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O decreto declaratório identifica o interesse expropriatório, mas não consuma por si a aquisição do domínio nem afasta a indenização prevista na Constituição.",
+              "distratores": "Confundir declaração de utilidade pública com consumação da desapropriação.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo independente e desafio resolvido.",
+              "metodologia": "UFAM-028 calibra julgamento de consequência jurídica; novo item distingue marcos procedimentais. Referências de técnica de cobrança examinadas: Q-REAL-DA-15-UFAM-2026-028. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: O decreto declaratório identifica o interesse expropriatório, mas não consuma por si a aquisição do domínio nem afasta a indenização prevista na Constituição.",
+              "originalidade": "UFAM-028 calibra julgamento de consequência jurídica; novo item distingue marcos procedimentais. Referências de técnica de cobrança examinadas: Q-REAL-DA-15-UFAM-2026-028. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "curriculo": "DA-27-001; ce; Interpretar detalhe relevante de Desapropriação; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "O decreto declaratório identifica o interesse expropriatório, mas não consuma por si a aquisição do domínio nem afasta a indenização prevista na Constituição.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "UFAM-028 calibra julgamento de consequência jurídica; novo item distingue marcos procedimentais. Referências de técnica de cobrança examinadas: Q-REAL-DA-15-UFAM-2026-028. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a declaração não elimina a garantia constitucional.",
+            "fonteConceitual": "js/data/administracao/da-27-lessons.js; Q-REAL-DA-15-UFAM-2026-028",
+            "fonteNormativa": "CF, art. 5º, XXIV; Decreto-Lei 3.365/1941, arts. 6º e 10 — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365compilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-27-06",
+          "id": "Q-DA-27-002-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 8.5,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A infraestrutura permanente justifica ônus específico sobre imóvel, enquanto incêndio iminente fundamenta uso emergencial; as consequências indenizatórias não são idênticas.",
+              "distratores": "Resolver indenização antes de identificar a modalidade de intervenção.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo independente e desafio resolvido.",
+              "metodologia": "UFAC-023 (DA-17) calibra encadeamento; novo cenário integra fundamento e efeito patrimonial. Referências de técnica de cobrança examinadas: Q-REAL-DA-17-UFAC-2026-023. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "dificuldade": "Integrar conceitos em etapas: A infraestrutura permanente justifica ônus específico sobre imóvel, enquanto incêndio iminente fundamenta uso emergencial; as consequências indenizatórias não são idênticas.",
+              "originalidade": "UFAC-023 (DA-17) calibra encadeamento; novo cenário integra fundamento e efeito patrimonial. Referências de técnica de cobrança examinadas: Q-REAL-DA-17-UFAC-2026-023. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "curriculo": "DA-27-002; classica; Integrar Servidão administrativa a Requisição administrativa em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A infraestrutura permanente justifica ônus específico sobre imóvel, enquanto incêndio iminente fundamenta uso emergencial; as consequências indenizatórias não são idênticas.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "UFAC-023 (DA-17) calibra encadeamento; novo cenário integra fundamento e efeito patrimonial. Referências de técnica de cobrança examinadas: Q-REAL-DA-17-UFAC-2026-023. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; deve ser apurada indenização ulterior pelo dano imputável à medida.",
+            "fonteConceitual": "js/data/administracao/da-27-lessons.js; Q-REAL-DA-17-UFAC-2026-023",
+            "fonteNormativa": "CF, art. 5º, XXV; Decreto-Lei 3.365/1941, art. 40 — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365compilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-27-07",
+          "id": "Q-DA-27-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 8.5,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O abrigo temporário atende perigo público iminente; a faixa permanente possui finalidade diversa e pode justificar servidão regularmente constituída, sem prolongar artificialmente a emergência.",
+              "distratores": "Prolongar intervenção de emergência para resolver necessidade estrutural ordinária.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo independente e desafio resolvido.",
+              "metodologia": "CRA-PR-038 e UFAC-038 calibram confrontação de soluções e condições; cenário próprio sobre emergência e necessidade estrutural. Referências de técnica de cobrança examinadas: Q-REAL-DA-17-CRA-PR-2026-038; Q-REAL-DA-15-UFAC-2026-038. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: O abrigo temporário atende perigo público iminente; a faixa permanente possui finalidade diversa e pode justificar servidão regularmente constituída, sem prolongar artificialmente a emergência.",
+              "originalidade": "CRA-PR-038 e UFAC-038 calibram confrontação de soluções e condições; cenário próprio sobre emergência e necessidade estrutural. Referências de técnica de cobrança examinadas: Q-REAL-DA-17-CRA-PR-2026-038; Q-REAL-DA-15-UFAC-2026-038. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "curriculo": "DA-27-003; classica; Resolver situação nova sobre Requisição administrativa articulada a Servidão administrativa em processo administrativo em órgão público; indicar esfera e norma; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "O abrigo temporário atende perigo público iminente; a faixa permanente possui finalidade diversa e pode justificar servidão regularmente constituída, sem prolongar artificialmente a emergência.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "CRA-PR-038 e UFAC-038 calibram confrontação de soluções e condições; cenário próprio sobre emergência e necessidade estrutural. Referências de técnica de cobrança examinadas: Q-REAL-DA-17-CRA-PR-2026-038; Q-REAL-DA-15-UFAC-2026-038. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; é preciso base jurídica própria para eventual utilização posterior.",
+            "fonteConceitual": "js/data/administracao/da-27-lessons.js; Q-REAL-DA-17-CRA-PR-2026-038; Q-REAL-DA-15-UFAC-2026-038",
+            "fonteNormativa": "CF, art. 5º, XXV; Decreto-Lei 3.365/1941, art. 40 — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/decreto-lei/del3365compilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-016",
+      "disciplina": "pt",
+      "modulos": [
+        "POR-01",
+        "POR-02"
+      ],
+      "arquivos": [
+        "disciplinas/pt/js/data/expansao-2f/dif-016.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-POR-01-01",
+          "id": "Q-POR-01-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A resposta hierarquiza o tema amplo, o recorte concreto, a tese sobre uso e avaliação das medidas e o dado explicitamente localizado.",
+              "distratores": "Tomar dado quantitativo ou localização específica como ideia central, ignorando a oposição e o fecho.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo independente e desafio resolvido.",
+              "metodologia": "CEFET-MG-001 relaciona título e desenvolvimento, CRA-MG-005 exige captar crítica implícita; texto e recorte inéditos. Referências de técnica de cobrança examinadas: Q-REAL-CEFET-MG-2026-001; Q-REAL-CRA-MG-2026-005. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "dificuldade": "Diferenciar conceitos próximos: A resposta hierarquiza o tema amplo, o recorte concreto, a tese sobre uso e avaliação das medidas e o dado explicitamente localizado.",
+              "originalidade": "CEFET-MG-001 relaciona título e desenvolvimento, CRA-MG-005 exige captar crítica implícita; texto e recorte inéditos. Referências de técnica de cobrança examinadas: Q-REAL-CEFET-MG-2026-001; Q-REAL-CRA-MG-2026-005. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "curriculo": "POR-01-001; classica; Contrastar Tema, assunto e ideia central com conceito próximo (Informações explícitas e localização textual); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "A resposta hierarquiza o tema amplo, o recorte concreto, a tese sobre uso e avaliação das medidas e o dado explicitamente localizado.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "CEFET-MG-001 relaciona título e desenvolvimento, CRA-MG-005 exige captar crítica implícita; texto e recorte inéditos. Referências de técnica de cobrança examinadas: Q-REAL-CEFET-MG-2026-001; Q-REAL-CRA-MG-2026-005. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; o dado é acessório à ideia central.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-01-lessons.js; Q-REAL-CEFET-MG-2026-001; Q-REAL-CRA-MG-2026-005"
+          }
+        },
+        {
+          "planoId": "2F-POR-01-02",
+          "id": "Q-POR-01-004-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O número é verificável, insuficiente expressa avaliação, deveria introduz a proposta defendida e a fonte especializada oferece razão para antecipar as compras.",
+              "distratores": "Trocar a função argumentativa da fonte especializada pela tese ou pelo dado numérico.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo independente e desafio resolvido.",
+              "metodologia": "UFT-COPESE-009 cobra argumento de autoridade; item novo integra dado, opinião, tese e fonte num texto fictício próprio. Referências de técnica de cobrança examinadas: Q-REAL-UFT-COPESE-2026-009. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "dificuldade": "Aplicar em contexto inédito: O número é verificável, insuficiente expressa avaliação, deveria introduz a proposta defendida e a fonte especializada oferece razão para antecipar as compras.",
+              "originalidade": "UFT-COPESE-009 cobra argumento de autoridade; item novo integra dado, opinião, tese e fonte num texto fictício próprio. Referências de técnica de cobrança examinadas: Q-REAL-UFT-COPESE-2026-009. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "curriculo": "POR-01-004; classica; Selecionar aplicação válida de Fato, opinião, tese e argumentos em texto original de comunicação institucional ou gênero adequado; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "O número é verificável, insuficiente expressa avaliação, deveria introduz a proposta defendida e a fonte especializada oferece razão para antecipar as compras.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "UFT-COPESE-009 cobra argumento de autoridade; item novo integra dado, opinião, tese e fonte num texto fictício próprio. Referências de técnica de cobrança examinadas: Q-REAL-UFT-COPESE-2026-009. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; apresenta uma recomendação, não um fato realizado.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-01-lessons.js; Q-REAL-UFT-COPESE-2026-009"
+          }
+        },
+        {
+          "planoId": "2F-POR-01-03",
+          "id": "Q-POR-01-002-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A formulação conserva o caráter condicional de poderão ser examinados, a natureza prevista da data e a ressalva explícita sobre não garantir financiamento.",
+              "distratores": "Transformar condição ou previsão em certeza e substituir parcial por definitivo.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo independente e desafio resolvido.",
+              "metodologia": "UFT-COPESE-007 exige recuperação precisa de informação; novo texto contém intervalos e condições, sem copiar assunto. Referências de técnica de cobrança examinadas: Q-REAL-UFT-COPESE-2026-007. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: A formulação conserva o caráter condicional de poderão ser examinados, a natureza prevista da data e a ressalva explícita sobre não garantir financiamento.",
+              "originalidade": "UFT-COPESE-007 exige recuperação precisa de informação; novo texto contém intervalos e condições, sem copiar assunto. Referências de técnica de cobrança examinadas: Q-REAL-UFT-COPESE-2026-007. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "curriculo": "POR-01-002; classica; Examinar limites, requisitos ou caso-limite pertinente a Informações explícitas e localização textual; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A formulação conserva o caráter condicional de poderão ser examinados, a natureza prevista da data e a ressalva explícita sobre não garantir financiamento.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "UFT-COPESE-007 exige recuperação precisa de informação; novo texto contém intervalos e condições, sem copiar assunto. Referências de técnica de cobrança examinadas: Q-REAL-UFT-COPESE-2026-007. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a condição expressa não estará demonstrada.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-01-lessons.js; Q-REAL-UFT-COPESE-2026-007"
+          }
+        },
+        {
+          "planoId": "2F-POR-01-04",
+          "id": "Q-POR-01-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I, II e IV articulam o contraste entre aparência e funcionamento, a ironia do elogio e o gesto de concordância simulada; III extrapola.",
+              "distratores": "Interpretar elogio literal sem verificar a incompatibilidade entre o efeito esperado e o alvo da frase.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo independente e desafio resolvido.",
+              "metodologia": "UFAM-001 cobra crítica social e leitura de efeitos de sentido; texto novo em gênero verbal, não reproduz as charges. Referências de técnica de cobrança examinadas: Q-REAL-UFAM-2026-001. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I, II e IV articulam o contraste entre aparência e funcionamento, a ironia do elogio e o gesto de concordância simulada; III extrapola.",
+              "originalidade": "UFAM-001 cobra crítica social e leitura de efeitos de sentido; texto novo em gênero verbal, não reproduz as charges. Referências de técnica de cobrança examinadas: Q-REAL-UFAM-2026-001. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "curriculo": "POR-01-005; afirmacoes; Julgar proposições sobre Intenção comunicativa, ponto de vista e efeitos de sentido, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I, II e IV articulam o contraste entre aparência e funcionamento, a ironia do elogio e o gesto de concordância simulada; III extrapola.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "UFAM-001 cobra crítica social e leitura de efeitos de sentido; texto novo em gênero verbal, não reproduz as charges. Referências de técnica de cobrança examinadas: Q-REAL-UFAM-2026-001. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; o contraste determinante deixaria de existir.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-01-lessons.js; Q-REAL-UFAM-2026-001"
+          }
+        },
+        {
+          "planoId": "2F-POR-01-05",
+          "id": "Q-POR-01-003-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I recupera pressuposto de retomada, II inventa data, III identifica valor aditivo de também e IV atribui causa expressamente não indicada.",
+              "distratores": "Converter expectativa associada a ainda em previsão certa ou acrescentar causa não indicada.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo independente e desafio resolvido.",
+              "metodologia": "UFSC-011 exige inferência contextual e CRA-MG-005 crítica implícita; texto autossuficiente e sequência inéditos. Referências de técnica de cobrança examinadas: Q-REAL-UFSC-COPERVE-2026-011; Q-REAL-CRA-MG-2026-005. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: I recupera pressuposto de retomada, II inventa data, III identifica valor aditivo de também e IV atribui causa expressamente não indicada.",
+              "originalidade": "UFSC-011 exige inferência contextual e CRA-MG-005 crítica implícita; texto autossuficiente e sequência inéditos. Referências de técnica de cobrança examinadas: Q-REAL-UFSC-COPERVE-2026-011; Q-REAL-CRA-MG-2026-005. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "curriculo": "POR-01-003; vfseq; Interpretar detalhe relevante de Inferências e pressupostos autorizados; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "I recupera pressuposto de retomada, II inventa data, III identifica valor aditivo de também e IV atribui causa expressamente não indicada.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "UFSC-011 exige inferência contextual e CRA-MG-005 crítica implícita; texto autossuficiente e sequência inéditos. Referências de técnica de cobrança examinadas: Q-REAL-UFSC-COPERVE-2026-011; Q-REAL-CRA-MG-2026-005. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; pressupõe atendimento anterior, sem fixar a data inicial.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-01-lessons.js; Q-REAL-UFSC-COPERVE-2026-011; Q-REAL-CRA-MG-2026-005"
+          }
+        },
+        {
+          "planoId": "2F-POR-01-06",
+          "id": "Q-POR-01-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A diferença entre dezenove e onze é de oito pontos percentuais; o texto reconhece coincidência temporal e exige investigação antes de recomendar expansão.",
+              "distratores": "Confundir diferença em pontos percentuais com redução relativa e coincidência com causalidade exclusiva.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo independente e desafio resolvido.",
+              "metodologia": "CEFET-MG-001 e UFSC-007 calibram integração de informação explícita e interpretação; dados e cenário próprios. Referências de técnica de cobrança examinadas: Q-REAL-CEFET-MG-2026-001; Q-REAL-UFSC-COPERVE-2026-007. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "dificuldade": "Integrar conceitos em etapas: A diferença entre dezenove e onze é de oito pontos percentuais; o texto reconhece coincidência temporal e exige investigação antes de recomendar expansão.",
+              "originalidade": "CEFET-MG-001 e UFSC-007 calibram integração de informação explícita e interpretação; dados e cenário próprios. Referências de técnica de cobrança examinadas: Q-REAL-CEFET-MG-2026-001; Q-REAL-UFSC-COPERVE-2026-007. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "curriculo": "POR-01-001; classica; Integrar Tema, assunto e ideia central a Informações explícitas e localização textual em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A diferença entre dezenove e onze é de oito pontos percentuais; o texto reconhece coincidência temporal e exige investigação antes de recomendar expansão.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "CEFET-MG-001 e UFSC-007 calibram integração de informação explícita e interpretação; dados e cenário próprios. Referências de técnica de cobrança examinadas: Q-REAL-CEFET-MG-2026-001; Q-REAL-UFSC-COPERVE-2026-007. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Cinco pontos percentuais; isso não prova isoladamente a causa da mudança.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-01-lessons.js; Q-REAL-CEFET-MG-2026-001; Q-REAL-UFSC-COPERVE-2026-007"
+          }
+        },
+        {
+          "planoId": "2F-POR-01-07",
+          "id": "Q-POR-01-004-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Setenta e oito de cento e vinte corresponde a sessenta e cinco por cento da amostra; o argumento sustenta teste, não aprovação definitiva.",
+              "distratores": "Transformar proposta de teste em política já aprovada ou generalizar indevidamente uma amostra.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo independente e desafio resolvido.",
+              "metodologia": "UFT-COPESE-009 cobra função de argumento; texto novo integra evidência amostral, tese e conclusão condicionada. Referências de técnica de cobrança examinadas: Q-REAL-UFT-COPESE-2026-009. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Setenta e oito de cento e vinte corresponde a sessenta e cinco por cento da amostra; o argumento sustenta teste, não aprovação definitiva.",
+              "originalidade": "UFT-COPESE-009 cobra função de argumento; texto novo integra evidência amostral, tese e conclusão condicionada. Referências de técnica de cobrança examinadas: Q-REAL-UFT-COPESE-2026-009. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "curriculo": "POR-01-004; classica; Resolver situação nova sobre Fato, opinião, tese e argumentos articulada a Informações explícitas e localização textual em texto original de comunicação institucional ou gênero adequado; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Setenta e oito de cento e vinte corresponde a sessenta e cinco por cento da amostra; o argumento sustenta teste, não aprovação definitiva.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "UFT-COPESE-009 cobra função de argumento; texto novo integra evidência amostral, tese e conclusão condicionada. Referências de técnica de cobrança examinadas: Q-REAL-UFT-COPESE-2026-009. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a afirmação está limitada à amostra informada.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-01-lessons.js; Q-REAL-UFT-COPESE-2026-009"
+          }
+        },
+        {
+          "planoId": "2F-POR-02-01",
+          "id": "Q-POR-02-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A abertura estabelece a tese, o desenvolvimento justifica com consequência e caso concreto, e o fechamento deriva a proposta de inspeção regular.",
+              "distratores": "Confundir tema repetido com identidade de função textual ou considerar todo dado o núcleo do parágrafo.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo independente e desafio resolvido.",
+              "metodologia": "UFSC-009 exige identificar ideia principal e relações referenciais; novo artigo numerado focaliza funções globais e internas. Referências de técnica de cobrança examinadas: Q-REAL-UFSC-COPERVE-2026-009. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "dificuldade": "Diferenciar conceitos próximos: A abertura estabelece a tese, o desenvolvimento justifica com consequência e caso concreto, e o fechamento deriva a proposta de inspeção regular.",
+              "originalidade": "UFSC-009 exige identificar ideia principal e relações referenciais; novo artigo numerado focaliza funções globais e internas. Referências de técnica de cobrança examinadas: Q-REAL-UFSC-COPERVE-2026-009. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "curriculo": "POR-02-001; classica; Contrastar Introdução, desenvolvimento e conclusão com conceito próximo (Parágrafos, tópico frasal e hierarquia das ideias); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "A abertura estabelece a tese, o desenvolvimento justifica com consequência e caso concreto, e o fechamento deriva a proposta de inspeção regular.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "UFSC-009 exige identificar ideia principal e relações referenciais; novo artigo numerado focaliza funções globais e internas. Referências de técnica de cobrança examinadas: Q-REAL-UFSC-COPERVE-2026-009. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a introdução pode apresentar a tese que será desenvolvida.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-02-lessons.js; Q-REAL-UFSC-COPERVE-2026-009"
+          }
+        },
+        {
+          "planoId": "2F-POR-02-02",
+          "id": "Q-POR-02-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O tópico frasal recupera o eixo comparativo dos exemplos e conserva a cautela sugerida pelo relato, sem transformar indício em causalidade universal.",
+              "distratores": "Generalizar observação limitada ou introduzir informação que os exemplos não sustentam.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo independente e desafio resolvido.",
+              "metodologia": "UFSC-009 calibra interpretação de ideia principal; item novo pede formulação de tópico frasal baseado em exemplos. Referências de técnica de cobrança examinadas: Q-REAL-UFSC-COPERVE-2026-009. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "dificuldade": "Aplicar em contexto inédito: O tópico frasal recupera o eixo comparativo dos exemplos e conserva a cautela sugerida pelo relato, sem transformar indício em causalidade universal.",
+              "originalidade": "UFSC-009 calibra interpretação de ideia principal; item novo pede formulação de tópico frasal baseado em exemplos. Referências de técnica de cobrança examinadas: Q-REAL-UFSC-COPERVE-2026-009. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "curriculo": "POR-02-002; classica; Selecionar aplicação válida de Parágrafos, tópico frasal e hierarquia das ideias em texto original de comunicação institucional ou gênero adequado; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "O tópico frasal recupera o eixo comparativo dos exemplos e conserva a cautela sugerida pelo relato, sem transformar indício em causalidade universal.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "UFSC-009 calibra interpretação de ideia principal; item novo pede formulação de tópico frasal baseado em exemplos. Referências de técnica de cobrança examinadas: Q-REAL-UFSC-COPERVE-2026-009. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; intensifica indevidamente o grau de certeza.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-02-lessons.js; Q-REAL-UFSC-COPERVE-2026-009"
+          }
+        },
+        {
+          "planoId": "2F-POR-02-03",
+          "id": "Q-POR-02-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A alternativa mantém contraste entre recuperação e rodízio, condição para eventual revisão e ressalva expressa contra garantia de normalização imediata.",
+              "distratores": "Conservar palavras temáticas e perder os vínculos de concessão, condição ou modalidade.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo independente e desafio resolvido.",
+              "metodologia": "UNIFAE-004 cobra sequência de acontecimentos; UFSC-008 ordenação coerente. Novo item exige preservar relações lógicas simultâneas. Referências de técnica de cobrança examinadas: Q-REAL-UNIFAE-2026-004; Q-REAL-UFSC-COPERVE-2026-008. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: A alternativa mantém contraste entre recuperação e rodízio, condição para eventual revisão e ressalva expressa contra garantia de normalização imediata.",
+              "originalidade": "UNIFAE-004 cobra sequência de acontecimentos; UFSC-008 ordenação coerente. Novo item exige preservar relações lógicas simultâneas. Referências de técnica de cobrança examinadas: Q-REAL-UNIFAE-2026-004; Q-REAL-UFSC-COPERVE-2026-008. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "curriculo": "POR-02-004; classica; Examinar limites, requisitos ou caso-limite pertinente a Relações lógicas entre partes do texto; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A alternativa mantém contraste entre recuperação e rodízio, condição para eventual revisão e ressalva expressa contra garantia de normalização imediata.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "UNIFAE-004 cobra sequência de acontecimentos; UFSC-008 ordenação coerente. Novo item exige preservar relações lógicas simultâneas. Referências de técnica de cobrança examinadas: Q-REAL-UNIFAE-2026-004; Q-REAL-UFSC-COPERVE-2026-008. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; altera possibilidade para obrigação e acrescenta imediatidade.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-02-lessons.js; Q-REAL-UNIFAE-2026-004; Q-REAL-UFSC-COPERVE-2026-008"
+          }
+        },
+        {
+          "planoId": "2F-POR-02-04",
+          "id": "Q-POR-02-003-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I identifica retomada nominal, II reconhece encapsulamento de processo e IV articula retomada e acréscimo informativo; III rompe indevidamente a cadeia.",
+              "distratores": "Buscar antecedente somente na palavra mais próxima ou tratar retomada como ausência de informação nova.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo independente e desafio resolvido.",
+              "metodologia": "UFSC-009 calibra análise de elemento anafórico e progressão; cadeia referencial e contexto são originais. Referências de técnica de cobrança examinadas: Q-REAL-UFSC-COPERVE-2026-009. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I identifica retomada nominal, II reconhece encapsulamento de processo e IV articula retomada e acréscimo informativo; III rompe indevidamente a cadeia.",
+              "originalidade": "UFSC-009 calibra análise de elemento anafórico e progressão; cadeia referencial e contexto são originais. Referências de técnica de cobrança examinadas: Q-REAL-UFSC-COPERVE-2026-009. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "curriculo": "POR-02-003; afirmacoes; Julgar proposições sobre Progressão temática e continuidade referencial, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I identifica retomada nominal, II reconhece encapsulamento de processo e IV articula retomada e acréscimo informativo; III rompe indevidamente a cadeia.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "UFSC-009 calibra análise de elemento anafórico e progressão; cadeia referencial e contexto são originais. Referências de técnica de cobrança examinadas: Q-REAL-UFSC-COPERVE-2026-009. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; retoma o ajuste e acrescenta a avaliação futura.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-02-lessons.js; Q-REAL-UFSC-COPERVE-2026-009"
+          }
+        },
+        {
+          "planoId": "2F-POR-02-05",
+          "id": "Q-POR-02-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I mantém alcance dos dados, II generaliza indevidamente, III admite reorganização com preservação do sentido e IV extrapola a procura total semanal.",
+              "distratores": "Generalizar quantificadores ou eliminar ressalvas ao resumir e reorganizar.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo independente e desafio resolvido.",
+              "metodologia": "UFSC-008 avalia reordenação coesa; novo texto testa síntese, paráfrase, condição e limite inferencial. Referências de técnica de cobrança examinadas: Q-REAL-UFSC-COPERVE-2026-008. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: I mantém alcance dos dados, II generaliza indevidamente, III admite reorganização com preservação do sentido e IV extrapola a procura total semanal.",
+              "originalidade": "UFSC-008 avalia reordenação coesa; novo texto testa síntese, paráfrase, condição e limite inferencial. Referências de técnica de cobrança examinadas: Q-REAL-UFSC-COPERVE-2026-008. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "curriculo": "POR-02-005; vfseq; Interpretar detalhe relevante de Síntese, paráfrase e reorganização de informações; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "I mantém alcance dos dados, II generaliza indevidamente, III admite reorganização com preservação do sentido e IV extrapola a procura total semanal.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "UFSC-008 avalia reordenação coesa; novo texto testa síntese, paráfrase, condição e limite inferencial. Referências de técnica de cobrança examinadas: Q-REAL-UFSC-COPERVE-2026-008. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; elimina uma condição expressamente exigida.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-02-lessons.js; Q-REAL-UFSC-COPERVE-2026-008"
+          }
+        },
+        {
+          "planoId": "2F-POR-02-06",
+          "id": "Q-POR-02-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A estabelece posição geral, B sustenta-a com princípio e exemplo, e C explicita consequência prática marcada por por essa razão, sem mudar de tema.",
+              "distratores": "Classificar trechos apenas pela posição de palavras novas ou tomar o exemplo como tese global.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo independente e desafio resolvido.",
+              "metodologia": "UFSC-009 calibra hierarquização e retomada; novo percurso argumentativo numerado integra função global e núcleo local. Referências de técnica de cobrança examinadas: Q-REAL-UFSC-COPERVE-2026-009. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "dificuldade": "Integrar conceitos em etapas: A estabelece posição geral, B sustenta-a com princípio e exemplo, e C explicita consequência prática marcada por por essa razão, sem mudar de tema.",
+              "originalidade": "UFSC-009 calibra hierarquização e retomada; novo percurso argumentativo numerado integra função global e núcleo local. Referências de técnica de cobrança examinadas: Q-REAL-UFSC-COPERVE-2026-009. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "curriculo": "POR-02-001; classica; Integrar Introdução, desenvolvimento e conclusão a Parágrafos, tópico frasal e hierarquia das ideias em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A estabelece posição geral, B sustenta-a com princípio e exemplo, e C explicita consequência prática marcada por por essa razão, sem mudar de tema.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "UFSC-009 calibra hierarquização e retomada; novo percurso argumentativo numerado integra função global e núcleo local. Referências de técnica de cobrança examinadas: Q-REAL-UFSC-COPERVE-2026-009. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; o princípio permanece, embora o desenvolvimento perca uma ilustração.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-02-lessons.js; Q-REAL-UFSC-COPERVE-2026-009"
+          }
+        },
+        {
+          "planoId": "2F-POR-02-07",
+          "id": "Q-POR-02-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Essa separação retoma a causa explicitada, relaciona-a à disponibilidade e introduz prospectivamente a avaliação de uma solução sem apresentá-la como executada.",
+              "distratores": "Repetir palavras do parágrafo sem preservar relações causais e o estatuto futuro da solução.",
+              "explicacoes": "Fundamento específico, comentário individual de todas as opções, exemplo independente e desafio resolvido.",
+              "metodologia": "UFSC-009 calibra continuidade referencial e progressão; texto e tarefa editorial inéditos. Referências de técnica de cobrança examinadas: Q-REAL-UFSC-COPERVE-2026-009. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Essa separação retoma a causa explicitada, relaciona-a à disponibilidade e introduz prospectivamente a avaliação de uma solução sem apresentá-la como executada.",
+              "originalidade": "UFSC-009 calibra continuidade referencial e progressão; texto e tarefa editorial inéditos. Referências de técnica de cobrança examinadas: Q-REAL-UFSC-COPERVE-2026-009. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+              "curriculo": "POR-02-002; classica; Resolver situação nova sobre Parágrafos, tópico frasal e hierarquia das ideias articulada a Progressão temática e continuidade referencial em texto original de comunicação institucional ou gênero adequado; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Essa separação retoma a causa explicitada, relaciona-a à disponibilidade e introduz prospectivamente a avaliação de uma solução sem apresentá-la como executada.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "UFSC-009 calibra continuidade referencial e progressão; texto e tarefa editorial inéditos. Referências de técnica de cobrança examinadas: Q-REAL-UFSC-COPERVE-2026-009. Comparação semântica interna por enunciado e triagem textual cumulativa no CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; indica ação futura a ser considerada.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-02-lessons.js; Q-REAL-UFSC-COPERVE-2026-009"
+          }
+        }
+      ]
     }
   ]
 }
