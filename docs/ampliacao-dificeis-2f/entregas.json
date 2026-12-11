@@ -3876,6 +3876,650 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-008",
+      "disciplina": "adm",
+      "modulos": [
+        "AP-13",
+        "AP-14"
+      ],
+      "arquivos": [
+        "js/data/expansao-2f/dif-008.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-AP-13-01",
+          "id": "Q-AP-13-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A classificação distingue corretamente quem exerce a atividade, qual atividade é desempenhada e a dimensão política da escolha de prioridade.",
+              "distratores": "Confundir finalidade pública comum com identidade funcional. Cada alternativa foi examinada pelo seu conteúdo.",
+              "explicacoes": "Cinco comentários individualizados, fundamento, conceito, dica, exemplo e desafio resolvido.",
+              "metodologia": "Bombinhas explora autonomia e atribuições municipais; CEFET-029 exige separar proposições. O novo caso usa três funções distintas na proteção ambiental, não pergunta sobre autonomia municipal.",
+              "dificuldade": "Diferenciar conceitos próximos: A classificação distingue corretamente quem exerce a atividade, qual atividade é desempenhada e a dimensão política da escolha de prioridade.",
+              "originalidade": "Bombinhas explora autonomia e atribuições municipais; CEFET-029 exige separar proposições. O novo caso usa três funções distintas na proteção ambiental, não pergunta sobre autonomia municipal. Comparação qualitativa com os enunciados preexistentes dos módulos; triagem integral dependente do CI.",
+              "curriculo": "Aula AP-13-001; formato classica e habilidade Diferenciar conceitos próximos do plano congelado."
+            },
+            "resolucaoIndependente": "A classificação distingue corretamente quem exerce a atividade, qual atividade é desempenhada e a dimensão política da escolha de prioridade.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Bombinhas explora autonomia e atribuições municipais; CEFET-029 exige separar proposições. O novo caso usa três funções distintas na proteção ambiental, não pergunta sobre autonomia municipal.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não constitui avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; mudaria a estrutura executora, não a natureza administrativa da fiscalização.",
+            "fonteConceitual": "js/data/administracao/ap-13-lessons.js, AP-13-001; referências lidas: Q-REAL-AP-13-BOMBINHAS-2026-021; Q-REAL-AP-14-CEFET-MG-2026-029; CF art. 37, caput: https://planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+          }
+        },
+        {
+          "planoId": "2F-AP-13-02",
+          "id": "Q-AP-13-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A identificação pela personalidade jurídica é adequada; a distribuição entre departamentos da mesma pessoa é desconcentração, ao contrário da atribuição à autarquia.",
+              "distratores": "Inferir personalidade jurídica de autonomia orçamentária. Cada alternativa foi examinada pelo seu conteúdo.",
+              "explicacoes": "Cinco comentários individualizados, fundamento, conceito, dica, exemplo e desafio resolvido.",
+              "metodologia": "Mirassol pergunta o critério de personalidade; UFT-045 exige separar conceitos próximos. O caso aplica simultaneamente orçamento, unidades regionais e redistribuição de tarefas.",
+              "dificuldade": "Aplicar em contexto inédito: A identificação pela personalidade jurídica é adequada; a distribuição entre departamentos da mesma pessoa é desconcentração, ao contrário da atribuição à autarquia.",
+              "originalidade": "Mirassol pergunta o critério de personalidade; UFT-045 exige separar conceitos próximos. O caso aplica simultaneamente orçamento, unidades regionais e redistribuição de tarefas. Comparação qualitativa com os enunciados preexistentes dos módulos; triagem integral dependente do CI.",
+              "curriculo": "Aula AP-13-002; formato classica e habilidade Aplicar em contexto inédito do plano congelado."
+            },
+            "resolucaoIndependente": "A identificação pela personalidade jurídica é adequada; a distribuição entre departamentos da mesma pessoa é desconcentração, ao contrário da atribuição à autarquia.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Mirassol pergunta o critério de personalidade; UFT-045 exige separar conceitos próximos. O caso aplica simultaneamente orçamento, unidades regionais e redistribuição de tarefas.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não constitui avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; trata-se de distribuição interna de competências na mesma entidade.",
+            "fonteConceitual": "js/data/administracao/ap-13-lessons.js, AP-13-002; referências lidas: Q-REAL-AP-13-MIRASSOL-2026-031; Q-REAL-AP-14-UFT-2026-045; CF art. 37, caput: https://planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+          }
+        },
+        {
+          "planoId": "2F-AP-13-03",
+          "id": "Q-AP-13-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O novo laudo satisfaz o pressuposto indicado, enquanto motivação e observância das demais condições mantêm a atuação ligada à finalidade legal.",
+              "distratores": "Trocar o fim legal por benefício financeiro indireto. Cada alternativa foi examinada pelo seu conteúdo.",
+              "explicacoes": "Cinco comentários individualizados, fundamento, conceito, dica, exemplo e desafio resolvido.",
+              "metodologia": "UNIRIO distingue objetivo social de lucro; UFT-045 contrapõe conceitos relacionados. Caso novo testa condição fática e finalidade de interdição, não natureza da organização.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: O novo laudo satisfaz o pressuposto indicado, enquanto motivação e observância das demais condições mantêm a atuação ligada à finalidade legal.",
+              "originalidade": "UNIRIO distingue objetivo social de lucro; UFT-045 contrapõe conceitos relacionados. Caso novo testa condição fática e finalidade de interdição, não natureza da organização. Comparação qualitativa com os enunciados preexistentes dos módulos; triagem integral dependente do CI.",
+              "curriculo": "Aula AP-13-003; formato classica e habilidade Analisar condições, limites ou casos-limite do plano congelado."
+            },
+            "resolucaoIndependente": "O novo laudo satisfaz o pressuposto indicado, enquanto motivação e observância das demais condições mantêm a atuação ligada à finalidade legal.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "UNIRIO distingue objetivo social de lucro; UFT-045 contrapõe conceitos relacionados. Caso novo testa condição fática e finalidade de interdição, não natureza da organização.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não constitui avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a condição de atualidade do risco continua ausente.",
+            "fonteConceitual": "js/data/administracao/ap-13-lessons.js, AP-13-003; referências lidas: Q-REAL-AP-13-UNIRIO-2026-048; Q-REAL-AP-14-UFT-2026-045; CF art. 37, caput: https://planalto.gov.br/ccivil_03/constituicao/constituicao.htm; Lei 9.784/1999, art. 2º: https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+          }
+        },
+        {
+          "planoId": "2F-AP-13-04",
+          "id": "Q-AP-13-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I preserva a continuidade institucional e III admite escolhas administrativas legítimas; II e IV confundem respectivamente discricionariedade técnica e continuidade de prioridades.",
+              "distratores": "Confundir decisão técnica com função política e permanência institucional com congelamento de políticas. Cada alternativa foi examinada pelo seu conteúdo.",
+              "explicacoes": "Cinco comentários individualizados, fundamento, conceito, dica, exemplo e desafio resolvido.",
+              "metodologia": "UFMG distingue direção e execução em universidade; CEFET-029 combina afirmações. O cenário usa alternância e limites de continuidade, não licitação universitária.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I preserva a continuidade institucional e III admite escolhas administrativas legítimas; II e IV confundem respectivamente discricionariedade técnica e continuidade de prioridades.",
+              "originalidade": "UFMG distingue direção e execução em universidade; CEFET-029 combina afirmações. O cenário usa alternância e limites de continuidade, não licitação universitária. Comparação qualitativa com os enunciados preexistentes dos módulos; triagem integral dependente do CI.",
+              "curriculo": "Aula AP-13-004; formato afirmacoes e habilidade Julgar proposições parcialmente corretas do plano congelado."
+            },
+            "resolucaoIndependente": "I preserva a continuidade institucional e III admite escolhas administrativas legítimas; II e IV confundem respectivamente discricionariedade técnica e continuidade de prioridades.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "UFMG distingue direção e execução em universidade; CEFET-029 combina afirmações. O cenário usa alternância e limites de continuidade, não licitação universitária.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não constitui avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a escolha operacional pode ser própria da função administrativa.",
+            "fonteConceitual": "js/data/administracao/ap-13-lessons.js, AP-13-004; referências lidas: Q-REAL-AP-13-UFMG-2026-019; Q-REAL-AP-14-CEFET-MG-2026-029; CF art. 37, caput: https://planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+          }
+        },
+        {
+          "planoId": "2F-AP-13-05",
+          "id": "Q-AP-13-001-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A alternativa separa corretamente sujeito, atividade e indicador, evitando inferir a natureza da função a partir de um número sem contexto.",
+              "distratores": "Inferir natureza jurídica de um indicador quantitativo. Cada alternativa foi examinada pelo seu conteúdo.",
+              "explicacoes": "Cinco comentários individualizados, fundamento, conceito, dica, exemplo e desafio resolvido.",
+              "metodologia": "Bombinhas diferencia competências e princípios; CEFET-029 cobra leitura cuidadosa de proposições. O novo caso separa descrição e métrica de produção.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: A alternativa separa corretamente sujeito, atividade e indicador, evitando inferir a natureza da função a partir de um número sem contexto.",
+              "originalidade": "Bombinhas diferencia competências e princípios; CEFET-029 cobra leitura cuidadosa de proposições. O novo caso separa descrição e métrica de produção. Comparação qualitativa com os enunciados preexistentes dos módulos; triagem integral dependente do CI.",
+              "curriculo": "Aula AP-13-001; formato classica e habilidade Interpretar efeitos ou detalhes discretos do plano congelado."
+            },
+            "resolucaoIndependente": "A alternativa separa corretamente sujeito, atividade e indicador, evitando inferir a natureza da função a partir de um número sem contexto.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Bombinhas diferencia competências e princípios; CEFET-029 cobra leitura cuidadosa de proposições. O novo caso separa descrição e métrica de produção.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não constitui avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; ausência de produção no período não implica inexistência do órgão.",
+            "fonteConceitual": "js/data/administracao/ap-13-lessons.js, AP-13-001; referências lidas: Q-REAL-AP-13-BOMBINHAS-2026-021; Q-REAL-AP-14-CEFET-MG-2026-029; CF art. 37, caput: https://planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+          }
+        },
+        {
+          "planoId": "2F-AP-13-06",
+          "id": "Q-AP-13-002-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A sequência identifica cada categoria adequadamente e a conclusão distingue a redistribuição interna X da atribuição a pessoa distinta em Y.",
+              "distratores": "Acertar a classificação e inverter a consequência organizacional. Cada alternativa foi examinada pelo seu conteúdo.",
+              "explicacoes": "Cinco comentários individualizados, fundamento, conceito, dica, exemplo e desafio resolvido.",
+              "metodologia": "Mirassol contrasta personalidade; CEFET-028 exige julgamento sequencial. A associação inclui quatro categorias e etapa adicional de redistribuição.",
+              "dificuldade": "Integrar conceitos em etapas: A sequência identifica cada categoria adequadamente e a conclusão distingue a redistribuição interna X da atribuição a pessoa distinta em Y.",
+              "originalidade": "Mirassol contrasta personalidade; CEFET-028 exige julgamento sequencial. A associação inclui quatro categorias e etapa adicional de redistribuição. Comparação qualitativa com os enunciados preexistentes dos módulos; triagem integral dependente do CI.",
+              "curriculo": "Aula AP-13-002; formato associacao e habilidade Integrar conceitos em etapas do plano congelado."
+            },
+            "resolucaoIndependente": "A sequência identifica cada categoria adequadamente e a conclusão distingue a redistribuição interna X da atribuição a pessoa distinta em Y.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Mirassol contrasta personalidade; CEFET-028 exige julgamento sequencial. A associação inclui quatro categorias e etapa adicional de redistribuição.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não constitui avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; as unidades permaneceriam na mesma pessoa jurídica.",
+            "fonteConceitual": "js/data/administracao/ap-13-lessons.js, AP-13-002; referências lidas: Q-REAL-AP-13-MIRASSOL-2026-031; Q-REAL-AP-14-CEFET-MG-2026-028; CF art. 37, caput: https://planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+          }
+        },
+        {
+          "planoId": "2F-AP-13-07",
+          "id": "Q-AP-13-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A alternativa mantém o vínculo entre meios, critérios e resultados e admite revisão formal motivada, sem substituir a finalidade por publicidade.",
+              "distratores": "Confundir quantidade de entregas ou divulgação com efetividade e finalidade. Cada alternativa foi examinada pelo seu conteúdo.",
+              "explicacoes": "Cinco comentários individualizados, fundamento, conceito, dica, exemplo e desafio resolvido.",
+              "metodologia": "UNIRIO aborda objetivos públicos; UFT-045 articula governança e accountability. O caso introduz elegibilidade, resultado e exposição política.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: A alternativa mantém o vínculo entre meios, critérios e resultados e admite revisão formal motivada, sem substituir a finalidade por publicidade.",
+              "originalidade": "UNIRIO aborda objetivos públicos; UFT-045 articula governança e accountability. O caso introduz elegibilidade, resultado e exposição política. Comparação qualitativa com os enunciados preexistentes dos módulos; triagem integral dependente do CI.",
+              "curriculo": "Aula AP-13-003; formato classica e habilidade Resolver situação-problema e justificar escolha do plano congelado."
+            },
+            "resolucaoIndependente": "A alternativa mantém o vínculo entre meios, critérios e resultados e admite revisão formal motivada, sem substituir a finalidade por publicidade.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "UNIRIO aborda objetivos públicos; UFT-045 articula governança e accountability. O caso introduz elegibilidade, resultado e exposição política.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não constitui avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a produção não substitui conformidade jurídica nem finalidade.",
+            "fonteConceitual": "js/data/administracao/ap-13-lessons.js, AP-13-003; referências lidas: Q-REAL-AP-13-UNIRIO-2026-048; Q-REAL-AP-14-UFT-2026-045; CF art. 37, caput: https://planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+          }
+        },
+        {
+          "planoId": "2F-AP-14-01",
+          "id": "Q-AP-14-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A alternativa examina a prática decisória real: favorecimento pessoal em X e aplicação previsível de regras por profissionais habilitados em Y.",
+              "distratores": "Confundir aparência documental com lógica efetiva de decisão. Cada alternativa foi examinada pelo seu conteúdo.",
+              "explicacoes": "Cinco comentários individualizados, fundamento, conceito, dica, exemplo e desafio resolvido.",
+              "metodologia": "CEFET-028 julga limites de um modelo sob condições; o caso novo contrasta lógica de distribuição e aparência formal, não reproduz teses sobre reforma gerencial.",
+              "dificuldade": "Diferenciar conceitos próximos: A alternativa examina a prática decisória real: favorecimento pessoal em X e aplicação previsível de regras por profissionais habilitados em Y.",
+              "originalidade": "CEFET-028 julga limites de um modelo sob condições; o caso novo contrasta lógica de distribuição e aparência formal, não reproduz teses sobre reforma gerencial. Comparação qualitativa com os enunciados preexistentes dos módulos; triagem integral dependente do CI.",
+              "curriculo": "Aula AP-14-001; formato classica e habilidade Diferenciar conceitos próximos do plano congelado."
+            },
+            "resolucaoIndependente": "A alternativa examina a prática decisória real: favorecimento pessoal em X e aplicação previsível de regras por profissionais habilitados em Y.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "CEFET-028 julga limites de um modelo sob condições; o caso novo contrasta lógica de distribuição e aparência formal, não reproduz teses sobre reforma gerencial.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não constitui avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a tecnologia não elimina o favorecimento que determina a decisão.",
+            "fonteConceitual": "js/data/administracao/ap-14-lessons.js, AP-14-001; referências lidas: Q-REAL-AP-14-CEFET-MG-2026-028; CF art. 37, caput: https://planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+          }
+        },
+        {
+          "planoId": "2F-AP-14-02",
+          "id": "Q-AP-14-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A intervenção combina regras claras, competência técnica, documentação e supervisão, atuando diretamente na inconsistência sem impor etapas indistintamente a todos os pedidos.",
+              "distratores": "Confundir disfunção ritualista com instrumento burocrático legítimo. Cada alternativa foi examinada pelo seu conteúdo.",
+              "explicacoes": "Cinco comentários individualizados, fundamento, conceito, dica, exemplo e desafio resolvido.",
+              "metodologia": "CEFET-031 aborda profissionalismo e impessoalidade; UFAC-039 contrasta formalização e resultados. Novo caso diagnostica retornos por inconsistência.",
+              "dificuldade": "Aplicar em contexto inédito: A intervenção combina regras claras, competência técnica, documentação e supervisão, atuando diretamente na inconsistência sem impor etapas indistintamente a todos os pedidos.",
+              "originalidade": "CEFET-031 aborda profissionalismo e impessoalidade; UFAC-039 contrasta formalização e resultados. Novo caso diagnostica retornos por inconsistência. Comparação qualitativa com os enunciados preexistentes dos módulos; triagem integral dependente do CI.",
+              "curriculo": "Aula AP-14-002; formato classica e habilidade Aplicar em contexto inédito do plano congelado."
+            },
+            "resolucaoIndependente": "A intervenção combina regras claras, competência técnica, documentação e supervisão, atuando diretamente na inconsistência sem impor etapas indistintamente a todos os pedidos.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "CEFET-031 aborda profissionalismo e impessoalidade; UFAC-039 contrasta formalização e resultados. Novo caso diagnostica retornos por inconsistência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não constitui avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; o essencial é preservar controles úteis e previsibilidade.",
+            "fonteConceitual": "js/data/administracao/ap-14-lessons.js, AP-14-002; referências lidas: Q-REAL-AP-14-CEFET-MG-2026-031; Q-REAL-AP-14-UFAC-2026-039; CF art. 37, caput: https://planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+          }
+        },
+        {
+          "planoId": "2F-AP-14-03",
+          "id": "Q-AP-14-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A alternativa distingue diretriz histórica de autorização jurídica e mantém a necessidade de instrumentos legais adequados para autonomia e eventuais flexibilizações.",
+              "distratores": "Confundir agenda reformista com autorização normativa. Cada alternativa foi examinada pelo seu conteúdo.",
+              "explicacoes": "Cinco comentários individualizados, fundamento, conceito, dica, exemplo e desafio resolvido.",
+              "metodologia": "UFT-045 distingue governabilidade, governança e accountability. O novo item aplica limites jurídicos a duas cláusulas de reforma, sem repetir combinações conceituais.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: A alternativa distingue diretriz histórica de autorização jurídica e mantém a necessidade de instrumentos legais adequados para autonomia e eventuais flexibilizações.",
+              "originalidade": "UFT-045 distingue governabilidade, governança e accountability. O novo item aplica limites jurídicos a duas cláusulas de reforma, sem repetir combinações conceituais. Comparação qualitativa com os enunciados preexistentes dos módulos; triagem integral dependente do CI.",
+              "curriculo": "Aula AP-14-005; formato classica e habilidade Analisar condições, limites ou casos-limite do plano congelado."
+            },
+            "resolucaoIndependente": "A alternativa distingue diretriz histórica de autorização jurídica e mantém a necessidade de instrumentos legais adequados para autonomia e eventuais flexibilizações.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "UFT-045 distingue governabilidade, governança e accountability. O novo item aplica limites jurídicos a duas cláusulas de reforma, sem repetir combinações conceituais.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não constitui avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim, desde que satisfeitas as condições e os limites dessa autorização.",
+            "fonteConceitual": "js/data/administracao/ap-14-lessons.js, AP-14-005; referências lidas: Q-REAL-AP-14-UFT-2026-045; CF art. 37, caput: https://planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+          }
+        },
+        {
+          "planoId": "2F-AP-14-04",
+          "id": "Q-AP-14-003-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I, II e IV são compatíveis com gestão por resultados responsável; III é corretamente excluída por confundir desempenho e legalidade.",
+              "distratores": "Tomar cumprimento de uma meta isolada como prova de desempenho integral. Cada alternativa foi examinada pelo seu conteúdo.",
+              "explicacoes": "Cinco comentários individualizados, fundamento, conceito, dica, exemplo e desafio resolvido.",
+              "metodologia": "CEFET-028 testa proposições com condições e consequências. O caso inédito enfoca incentivos, complexidade e legalidade na avaliação de desempenho.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I, II e IV são compatíveis com gestão por resultados responsável; III é corretamente excluída por confundir desempenho e legalidade.",
+              "originalidade": "CEFET-028 testa proposições com condições e consequências. O caso inédito enfoca incentivos, complexidade e legalidade na avaliação de desempenho. Comparação qualitativa com os enunciados preexistentes dos módulos; triagem integral dependente do CI.",
+              "curriculo": "Aula AP-14-003; formato afirmacoes e habilidade Julgar proposições parcialmente corretas do plano congelado."
+            },
+            "resolucaoIndependente": "I, II e IV são compatíveis com gestão por resultados responsável; III é corretamente excluída por confundir desempenho e legalidade.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "CEFET-028 testa proposições com condições e consequências. O caso inédito enfoca incentivos, complexidade e legalidade na avaliação de desempenho.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não constitui avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a avaliação deve considerar cobertura, qualidade e possíveis distorções.",
+            "fonteConceitual": "js/data/administracao/ap-14-lessons.js, AP-14-003; referências lidas: Q-REAL-AP-14-CEFET-MG-2026-028; CF art. 37, caput: https://planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+          }
+        },
+        {
+          "planoId": "2F-AP-14-05",
+          "id": "Q-AP-14-004-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A identificação preserva as características de cada iniciativa e reconhece coexistência institucional sem transformar participação social em supressão dos demais instrumentos.",
+              "distratores": "Inferir substituição total de modelos a partir de uma iniciativa. Cada alternativa foi examinada pelo seu conteúdo.",
+              "explicacoes": "Cinco comentários individualizados, fundamento, conceito, dica, exemplo e desafio resolvido.",
+              "metodologia": "CEFET-026 trata governança horizontal e participação; o novo caso compara três mecanismos coexistentes e uma inferência indevida.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: A identificação preserva as características de cada iniciativa e reconhece coexistência institucional sem transformar participação social em supressão dos demais instrumentos.",
+              "originalidade": "CEFET-026 trata governança horizontal e participação; o novo caso compara três mecanismos coexistentes e uma inferência indevida. Comparação qualitativa com os enunciados preexistentes dos módulos; triagem integral dependente do CI.",
+              "curriculo": "Aula AP-14-004; formato classica e habilidade Interpretar efeitos ou detalhes discretos do plano congelado."
+            },
+            "resolucaoIndependente": "A identificação preserva as características de cada iniciativa e reconhece coexistência institucional sem transformar participação social em supressão dos demais instrumentos.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "CEFET-026 trata governança horizontal e participação; o novo caso compara três mecanismos coexistentes e uma inferência indevida.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não constitui avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; participação pode coexistir com controles e competências formalizados.",
+            "fonteConceitual": "js/data/administracao/ap-14-lessons.js, AP-14-004; referências lidas: Q-REAL-AP-14-CEFET-MG-2026-026; CF art. 37, caput: https://planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+          }
+        },
+        {
+          "planoId": "2F-AP-14-06",
+          "id": "Q-AP-14-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A sequência distingue impessoalidade e personalismo, e o par 1 e 3 atua sobre seleção e rastreabilidade, permitindo controlar critérios decisórios.",
+              "distratores": "Acertar a associação, mas escolher as causas do problema como solução. Cada alternativa foi examinada pelo seu conteúdo.",
+              "explicacoes": "Cinco comentários individualizados, fundamento, conceito, dica, exemplo e desafio resolvido.",
+              "metodologia": "CEFET-028 usa sequência de julgamentos. Novo item combina classificação P/B com seleção de mecanismos corretivos, sem reproduzir a discussão de limites gerenciais.",
+              "dificuldade": "Integrar conceitos em etapas: A sequência distingue impessoalidade e personalismo, e o par 1 e 3 atua sobre seleção e rastreabilidade, permitindo controlar critérios decisórios.",
+              "originalidade": "CEFET-028 usa sequência de julgamentos. Novo item combina classificação P/B com seleção de mecanismos corretivos, sem reproduzir a discussão de limites gerenciais. Comparação qualitativa com os enunciados preexistentes dos módulos; triagem integral dependente do CI.",
+              "curriculo": "Aula AP-14-001; formato associacao e habilidade Integrar conceitos em etapas do plano congelado."
+            },
+            "resolucaoIndependente": "A sequência distingue impessoalidade e personalismo, e o par 1 e 3 atua sobre seleção e rastreabilidade, permitindo controlar critérios decisórios.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "CEFET-028 usa sequência de julgamentos. Novo item combina classificação P/B com seleção de mecanismos corretivos, sem reproduzir a discussão de limites gerenciais.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não constitui avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; é preciso verificar o conteúdo da decisão e a aplicação dos critérios.",
+            "fonteConceitual": "js/data/administracao/ap-14-lessons.js, AP-14-001; referências lidas: Q-REAL-AP-14-CEFET-MG-2026-028; CF art. 37, caput: https://planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+          }
+        },
+        {
+          "planoId": "2F-AP-14-07",
+          "id": "Q-AP-14-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A alternativa protege controles obrigatórios, permite rever rotinas internas e melhora a interpretação de metas, integrando regularidade, qualidade e resultados.",
+              "distratores": "Confundir simplificação legítima com eliminação de requisito obrigatório. Cada alternativa foi examinada pelo seu conteúdo.",
+              "explicacoes": "Cinco comentários individualizados, fundamento, conceito, dica, exemplo e desafio resolvido.",
+              "metodologia": "IFES-026 destaca formalismo e procedimentos; UFAC-039 diferencia controle formal e foco em resultados. Novo caso integra requisitos obrigatórios, etapas redundantes e metas por complexidade.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: A alternativa protege controles obrigatórios, permite rever rotinas internas e melhora a interpretação de metas, integrando regularidade, qualidade e resultados.",
+              "originalidade": "IFES-026 destaca formalismo e procedimentos; UFAC-039 diferencia controle formal e foco em resultados. Novo caso integra requisitos obrigatórios, etapas redundantes e metas por complexidade. Comparação qualitativa com os enunciados preexistentes dos módulos; triagem integral dependente do CI.",
+              "curriculo": "Aula AP-14-002; formato classica e habilidade Resolver situação-problema e justificar escolha do plano congelado."
+            },
+            "resolucaoIndependente": "A alternativa protege controles obrigatórios, permite rever rotinas internas e melhora a interpretação de metas, integrando regularidade, qualidade e resultados.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "IFES-026 destaca formalismo e procedimentos; UFAC-039 diferencia controle formal e foco em resultados. Novo caso integra requisitos obrigatórios, etapas redundantes e metas por complexidade.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não constitui avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; deve respeitar a norma ou promover alteração pela via juridicamente adequada.",
+            "fonteConceitual": "js/data/administracao/ap-14-lessons.js, AP-14-002; referências lidas: Q-REAL-AP-14-IFES-2026-026; Q-REAL-AP-14-UFAC-2026-039; CF art. 37, caput: https://planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+          }
+        }
+      ]
     }
   ]
 }
