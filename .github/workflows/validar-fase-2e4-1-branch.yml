@@ -1,7 +1,7 @@
-name: Fase 2E.4.1 - validacao isolada
+name: Fase 2E.4 - validacao cumulativa e historicos
 on:
   push:
-    branches: [fase-2e4-1-validacao]
+    branches: [fase-2e4-1-validacao, main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -203,3 +203,17 @@ jobs:
           set -o pipefail
           node tools/test-fase-2e3.mjs | tee docs/TESTES-FASE-2E3.txt
           git diff --exit-code 935915f6a0fbbe12c4583abf72fa15bda7a22aef -- js disciplinas ':(exclude)js/data/editorial/fundamentos-2e3.js' ':(exclude)disciplinas/pt/js/data/questions.js' ':(exclude)disciplinas/inf/js/data/questions.js' ':(exclude)disciplinas/const/js/data/questions.js'
+  pacote:
+    needs: [cumulativo, historico-2e, historico-2e1, historico-2e2-const, historico-2e2-info, historico-2e2-mat, historico-2e2-pt, historico-2e3]
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Gerar ZIP do código validado
+        run: git archive --format=zip --prefix=ESTUDO-INTEGRADO/ --output=ESTUDO-INTEGRADO-2E4.zip HEAD
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ESTUDO-INTEGRADO-2E4
+          path: ESTUDO-INTEGRADO-2E4.zip
+          if-no-files-found: error

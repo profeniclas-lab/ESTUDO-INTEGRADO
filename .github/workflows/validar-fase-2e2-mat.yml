@@ -1,15 +1,8 @@
-name: Validar revisão qualitativa 2E.2 MAT-RAC
+name: Histórico — Validar revisão qualitativa 2E.2 MAT-RAC
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'tools/apply-fase-2e2-mat.mjs'
-      - 'tools/test-fase-2e2-mat.mjs'
-      - '.github/workflows/validar-fase-2e2-mat.yml'
-      - 'disciplinas/mat/js/data/editorial/**'
 permissions:
-  contents: write
+  contents: read
 concurrency:
   group: fase-2e2-mat
   cancel-in-progress: false
@@ -20,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: 9babc18b807b129474d82f3cce666f5b9f3681c3
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
@@ -29,29 +22,9 @@ jobs:
         run: |
           mkdir baseline-2e2
           git archive 971d1943888d803c69501281eed06d17bbb98ff7 | tar -x -C baseline-2e2
-      - name: Aplicar camada editorial
-        run: node tools/apply-fase-2e2-mat.mjs
       - name: Testar integridade, correções e auditoria
         shell: bash
         run: |
           set -o pipefail
           node tools/test-fase-2e2-mat.mjs | tee docs/TESTES-FASE-2E2-MAT.txt
           git diff --exit-code 971d1943888d803c69501281eed06d17bbb98ff7 -- js disciplinas/const disciplinas/pt disciplinas/inf disciplinas/mat/js/data/matematica disciplinas/mat/js/data/raciocinio disciplinas/mat/js/data/question-versions.js disciplinas/mat/js/data/question-versions-e05.js disciplinas/mat/js/data/question-versions-real.js disciplinas/mat/js/data/question-editorial-e06.js disciplinas/mat/assets disciplinas/mat/content
-      - name: Publicar versão validada
-        run: |
-          git add disciplinas/mat/js/data/questions.js docs/auditoria-pedagogica-2e2 docs/TESTES-FASE-2E2-MAT.txt
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          if ! git diff --cached --quiet; then
-            git commit -m 'Fase 2E.2: ativar 107 revisões qualitativas MAT/RAC e registrar auditoria'
-            git push origin HEAD:main
-          fi
-      - name: Gerar pacote completo
-        run: |
-          mkdir entrega-fase-2e2
-          git archive --format=zip --output=entrega-fase-2e2/ESTUDO-INTEGRADO-FASE-2E2-MAT-RAC.zip HEAD
-      - uses: actions/upload-artifact@v4
-        with:
-          name: ESTUDO-INTEGRADO-FASE-2E2-MAT-RAC
-          path: entrega-fase-2e2/
-          if-no-files-found: error

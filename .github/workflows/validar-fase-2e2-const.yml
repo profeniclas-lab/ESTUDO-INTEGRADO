@@ -1,15 +1,8 @@
-name: Validar revisão qualitativa 2E.2 CONST
+name: Histórico — Validar revisão qualitativa 2E.2 CONST
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'tools/apply-fase-2e2-const.mjs'
-      - 'tools/test-fase-2e2-const.mjs'
-      - '.github/workflows/validar-fase-2e2-const.yml'
-      - 'disciplinas/const/js/data/editorial/**'
 permissions:
-  contents: write
+  contents: read
 concurrency:
   group: fase-2e2-const
   cancel-in-progress: false
@@ -20,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: 89b9d828a6a03a8b89b675ef366940b1c9a49a50
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
@@ -29,29 +22,9 @@ jobs:
         run: |
           mkdir baseline-2e2-const
           git archive 2c581c764d1c5c39bfd4932a970739e89b5db152 | tar -x -C baseline-2e2-const
-      - name: Aplicar camada editorial
-        run: node tools/apply-fase-2e2-const.mjs
       - name: Testar integridade, correções e auditoria
         shell: bash
         run: |
           set -o pipefail
           node tools/test-fase-2e2-const.mjs | tee docs/TESTES-FASE-2E2-CONST.txt
           git diff --exit-code 2c581c764d1c5c39bfd4932a970739e89b5db152 -- js disciplinas/inf disciplinas/pt disciplinas/mat disciplinas/const/js/data/constitucional disciplinas/const/assets disciplinas/const/content disciplinas/const/js/core disciplinas/const/js/features
-      - name: Publicar versão validada
-        run: |
-          git add disciplinas/const/js/data/questions.js docs/auditoria-pedagogica-2e2-const docs/TESTES-FASE-2E2-CONST.txt
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          if ! git diff --cached --quiet; then
-            git commit -m 'Fase 2E.2: ativar 45 revisões qualitativas CONST e registrar auditoria'
-            git push origin HEAD:main
-          fi
-      - name: Gerar pacote completo
-        run: |
-          mkdir entrega-fase-2e2-const
-          git archive --format=zip --output=entrega-fase-2e2-const/ESTUDO-INTEGRADO-FASE-2E2-CONST.zip HEAD
-      - uses: actions/upload-artifact@v4
-        with:
-          name: ESTUDO-INTEGRADO-FASE-2E2-CONST
-          path: entrega-fase-2e2-const/
-          if-no-files-found: error

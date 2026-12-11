@@ -1,15 +1,8 @@
-name: Validar revisão editorial 2E.1
+name: Histórico — Validar revisão editorial 2E.1
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - 'js/data/editorial/**'
-      - 'tools/apply-fase-2e1.mjs'
-      - 'tools/test-fase-2e1.mjs'
-      - '.github/workflows/validar-fase-2e1.yml'
 permissions:
-  contents: write
+  contents: read
 concurrency:
   group: fase-2e1
   cancel-in-progress: false
@@ -20,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: 971d1943888d803c69501281eed06d17bbb98ff7
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
@@ -31,29 +24,9 @@ jobs:
           git archive 37ee2d1f1e655ffb03a949d293289821a0b9a0a1 | tar -x -C baseline-2e
           mkdir baseline-2e1
           git archive 135ca4a413212f6ced4cc436b32c053f2be87359 | tar -x -C baseline-2e1
-      - name: Aplicar camada editorial
-        run: node tools/apply-fase-2e1.mjs
       - name: Testar integridade, correções e auditoria
         shell: bash
         run: |
           set -o pipefail
           node tools/test-fase-2e1.mjs | tee docs/TESTES-FASE-2E1.txt
           git diff --exit-code -- js/data/administracao disciplinas
-      - name: Publicar versão validada
-        run: |
-          git add js/data/questions.js js/data/editorial/adm-editorial.js docs/auditoria-pedagogica-2e1 docs/TESTES-FASE-2E1.txt
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          if ! git diff --cached --quiet; then
-            git commit -m 'Fase 2E.1: ativar 366 questões revisadas e registrar auditoria cumulativa'
-            git push origin HEAD:main
-          fi
-      - name: Gerar pacote completo
-        run: |
-          mkdir entrega-fase-2e1
-          git archive --format=zip --output=entrega-fase-2e1/ESTUDO-INTEGRADO-FASE-2E1-LOTES-01-19.zip HEAD
-      - uses: actions/upload-artifact@v4
-        with:
-          name: ESTUDO-INTEGRADO-FASE-2E1-LOTES-01-19
-          path: entrega-fase-2e1/
-          if-no-files-found: error
