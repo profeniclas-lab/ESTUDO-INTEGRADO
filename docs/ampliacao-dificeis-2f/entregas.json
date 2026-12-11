@@ -18882,6 +18882,1294 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-032",
+      "disciplina": "inf",
+      "modulos": [
+        "INF-05",
+        "INF-06"
+      ],
+      "arquivos": [
+        "disciplinas/inf/js/data/expansao-2f/dif-032.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-INF-05-01",
+          "id": "Q-INF-05-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Quatro PDFs foram materializados e testados offline; o USB independente guarda os doze de ontem. Os oito somente remotos não podem ser acessados na sessão desconectada.",
+              "distratores": "Confundir presença de nome, presença de conteúdo e independência da cópia. Incorreta. Metadados e nomes apresentados na interface não demonstram presença de todos os bytes no disco local. Incorreta. A leitura de um SSD conectado não depende da disponibilidade da infraestrutura remota, dadas as premissas. Incorreta. A mídia foi definida como independente; nenhuma relação de sincronização foi configurada para propagar alterações. Incorreta. A pausa temporária da conexão não transforma a réplica sincronizável em backup isolado e permanente.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Armazenamento remoto, disponibilidade offline e cópia independente descrevem propriedades distintas de acesso e recuperação.",
+              "metodologia": "Referências reais do banco consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-UFT-2026-018. Em vez de julgar definições de tipos de backup como na UFT, examina a presença efetiva de dados locais em modo de transmissão, o alcance offline e a atualidade de uma mídia independente.",
+              "dificuldade": "Diferenciar conceitos próximos: Quatro PDFs foram materializados e testados offline; o USB independente guarda os doze de ontem. Os oito somente remotos não podem ser acessados na sessão desconectada. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Em vez de julgar definições de tipos de backup como na UFT, examina a presença efetiva de dados locais em modo de transmissão, o alcance offline e a atualidade de uma mídia independente. Triagem textual com 267 registros anteriores de Informática (quatro módulos, nove coleções reais e DIF-030/031) e as 28 propostas: sem duplicidade exata ou candidato de trigramas ≥ 0,55. Validação global depende do CI.",
+              "curriculo": "INF-05-001; classica; Contrastar Armazenamento local, removível e virtual com conceito próximo (Nuvem: armazenamento, sincronização e disponibilidade); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Quatro PDFs foram materializados e testados offline; o USB independente guarda os doze de ontem. Os oito somente remotos não podem ser acessados na sessão desconectada.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Em vez de julgar definições de tipos de backup como na UFT, examina a presença efetiva de dados locais em modo de transmissão, o alcance offline e a atualidade de uma mídia independente.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; é preciso atualizar a cópia por procedimento específico.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-05-lessons.js; aula INF-05-001; Google Drive Help, Stream & mirror files — https://support.google.com/drive/answer/13401938?hl=en-11; Google Drive Help, Use Google Drive files offline — https://support.google.com/drive/answer/2375012?hl=en; Referências metodológicas (não fontes teóricas): Q-REAL-INF-UFT-2026-018"
+          }
+        },
+        {
+          "planoId": "2F-INF-05-02",
+          "id": "Q-INF-05-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "10h12 é o ponto recuperado após reaplicar registros na base das 10h. 10h20 − 10h12 = 8 minutos, dentro do limite; ambiente separado preserva evidência.",
+              "distratores": "Confundir horário da falha, horário do backup e ponto de recuperação após reaplicação. Incorreta. Entre 9h e 10h existe uma lacuna sem transações fornecidas; reaplicar apenas o trecho posterior não reconstrói esse intervalo. Incorreta. A cópia das 10h perde vinte minutos, acima do máximo, e a sobrescrita compromete a evidência exigida. Incorreta. Essa ação coloca em risco uma cópia íntegra e não transforma dados corrompidos em transações válidas. Incorreta. Registro de transações permite reconstrução a partir de base apropriada, mas não equivale a imagem integral já existente.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. O ponto objetivo de recuperação limita a perda temporal tolerada; restauração e reaplicação verificadas podem reconstruir um estado mais recente.",
+              "metodologia": "Referências reais do banco consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-UFRJ-2026-030-L06; Q-REAL-INF-UFT-2026-018. A referência UFRJ trata benefícios de IaaS; o problema novo exige recompor estado recuperável a partir de base e registros, calcular lacuna temporal e preservar evidência.",
+              "dificuldade": "Aplicar em contexto inédito: 10h12 é o ponto recuperado após reaplicar registros na base das 10h. 10h20 − 10h12 = 8 minutos, dentro do limite; ambiente separado preserva evidência. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "A referência UFRJ trata benefícios de IaaS; o problema novo exige recompor estado recuperável a partir de base e registros, calcular lacuna temporal e preservar evidência. Triagem textual com 267 registros anteriores de Informática (quatro módulos, nove coleções reais e DIF-030/031) e as 28 propostas: sem duplicidade exata ou candidato de trigramas ≥ 0,55. Validação global depende do CI.",
+              "curriculo": "INF-05-003; classica; Selecionar aplicação válida de Restauração, versões, verificação e perda de dados em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "10h12 é o ponto recuperado após reaplicar registros na base das 10h. 10h20 − 10h12 = 8 minutos, dentro do limite; ambiente separado preserva evidência.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "A referência UFRJ trata benefícios de IaaS; o problema novo exige recompor estado recuperável a partir de base e registros, calcular lacuna temporal e preservar evidência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a perda seria de 12 minutos.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-05-lessons.js; aula INF-05-003; CISA, StopRansomware Guide, p. 5 — https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf#page=5 (trecho indexado sobre cópias isoladas e testes; PDF integral indisponível na consulta); Referências metodológicas (não fontes teóricas): Q-REAL-INF-UFRJ-2026-030-L06; Q-REAL-INF-UFT-2026-018"
+          }
+        },
+        {
+          "planoId": "2F-INF-05-03",
+          "id": "Q-INF-05-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Bruno possui edição via grupo, independentemente de eventual convite direto. É necessário retirar todas as concessões de edição relevantes e preservar os demais papéis.",
+              "distratores": "Tratar acesso geral restrito como bloqueio de todas as concessões nominais. Incorreta. Acesso geral restrito impede acesso indiscriminado pelo link, mas não elimina convites ou grupos com acesso legítimo. Incorreta. Bruno ainda recebe edição pelo grupo; excluir eventual entrada individual não resolve a concessão remanescente. Incorreta. O papel de Ana é independente dos direitos de Bruno e seria alterado contra a exigência expressa. Incorreta. Renomear altera a identificação exibida, mas normalmente mantém o mesmo objeto e suas permissões de compartilhamento.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Revogação efetiva exige examinar todas as origens de permissão, inclusive grupos e heranças aplicáveis.",
+              "metodologia": "Referências reais do banco consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-UFT-2026-018. A referência UFT distingue tipos de backup; o cenário novo exige raciocinar sobre concessões simultâneas a uma pessoa e a um grupo, sem copiar estruturas de alternativas.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Bruno possui edição via grupo, independentemente de eventual convite direto. É necessário retirar todas as concessões de edição relevantes e preservar os demais papéis. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "A referência UFT distingue tipos de backup; o cenário novo exige raciocinar sobre concessões simultâneas a uma pessoa e a um grupo, sem copiar estruturas de alternativas. Triagem textual com 267 registros anteriores de Informática (quatro módulos, nove coleções reais e DIF-030/031) e as 28 propostas: sem duplicidade exata ou candidato de trigramas ≥ 0,55. Validação global depende do CI.",
+              "curriculo": "INF-05-005; classica; Examinar limites, requisitos ou caso-limite pertinente a Compartilhamento: links, permissões e colaboração segura; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Bruno possui edição via grupo, independentemente de eventual convite direto. É necessário retirar todas as concessões de edição relevantes e preservar os demais papéis.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "A referência UFT distingue tipos de backup; o cenário novo exige raciocinar sobre concessões simultâneas a uma pessoa e a um grupo, sem copiar estruturas de alternativas.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a segunda concessão também precisa ser revista.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-05-lessons.js; aula INF-05-005; Google Drive Help, Share and manage access to files and folders — https://support.google.com/drive/answer/7166529; Google Workspace Learning Center, Share a final document — https://support.google.com/a/users/answer/9283053?hl=en; Referências metodológicas (não fontes teóricas): Q-REAL-INF-UFT-2026-018"
+          }
+        },
+        {
+          "planoId": "2F-INF-05-04",
+          "id": "Q-INF-05-002-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I verdadeira: completo mais três incrementais. II falsa: diferencial de quarta depende da base completa, não de diferenciais anteriores. III verdadeira: 100+21=121 GB.",
+              "distratores": "Aplicar a cadeia de restauração incremental ao diferencial. Incorreta. I é verdadeira, mas II atribui ao diferencial uma dependência de cópias diárias que pertence à cadeia incremental. Incorreta. III calcula corretamente 121 GB; II é falsa porque o último diferencial contém as alterações acumuladas necessárias. Incorreta. II é falsa: sob as premissas, o diferencial final e sua base completa bastam para aquele ponto. Incorreta. O conjunto inclui II, que confunde alterações desde a última cópia com alterações desde o último completo.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Incrementais encadeiam mudanças desde a cópia anterior; diferenciais acumulam mudanças desde o completo.",
+              "metodologia": "Referências reais do banco consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-UFT-2026-018. A referência UFT pede reconhecimento de definições e afirmações sobre espaço; este caso usa cadeia quantificada e exige identificar elos da restauração e calcular 121 GB e 126 GB.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I verdadeira: completo mais três incrementais. II falsa: diferencial de quarta depende da base completa, não de diferenciais anteriores. III verdadeira: 100+21=121 GB. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "A referência UFT pede reconhecimento de definições e afirmações sobre espaço; este caso usa cadeia quantificada e exige identificar elos da restauração e calcular 121 GB e 126 GB. Triagem textual com 267 registros anteriores de Informática (quatro módulos, nove coleções reais e DIF-030/031) e as 28 propostas: sem duplicidade exata ou candidato de trigramas ≥ 0,55. Validação global depende do CI.",
+              "curriculo": "INF-05-002; afirmacoes; Julgar proposições sobre Cópias de segurança: tipos, periodicidade e retenção, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I verdadeira: completo mais três incrementais. II falsa: diferencial de quarta depende da base completa, não de diferenciais anteriores. III verdadeira: 100+21=121 GB.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "A referência UFT pede reconhecimento de definições e afirmações sobre espaço; este caso usa cadeia quantificada e exige identificar elos da restauração e calcular 121 GB e 126 GB.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "126 GB, pois 100+8+12+6.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-05-lessons.js; aula INF-05-002; Referências metodológicas (não fontes teóricas): Q-REAL-INF-UFT-2026-018"
+          }
+        },
+        {
+          "planoId": "2F-INF-05-05",
+          "id": "Q-INF-05-004-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "V F V V: exclusão sincronizável, offline não garante versões, mídia isolada não recebe a propagação, retenção depende do serviço.",
+              "distratores": "Confundir acesso sem internet com proteção contra exclusão futura. Incorreta. A segunda é falsa porque cópia local não constitui histórico ilimitado; a quarta é verdadeira por depender da política de retenção. Incorreta. A primeira é verdadeira: alterações locais pendentes podem ser propagadas ao reconectar o cliente de sincronização. Incorreta. A terceira é verdadeira: a mídia desconectada e independente não está no mecanismo de propagação especificado. Incorreta. A primeira e terceira são verdadeiras, enquanto a segunda confunde disponibilidade de conteúdo com retenção histórica.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Sincronização mantém estados entre locais; backup independente e retenção de versões são mecanismos diferentes.",
+              "metodologia": "Referências reais do banco consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-UFRJ-2026-030-L06. A referência UFRJ compara modelos de serviço; a nova sequência examina exclusão propagada, acesso offline, mídia isolada e limite de retenção, sem pedir identificação de IaaS.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: V F V V: exclusão sincronizável, offline não garante versões, mídia isolada não recebe a propagação, retenção depende do serviço. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "A referência UFRJ compara modelos de serviço; a nova sequência examina exclusão propagada, acesso offline, mídia isolada e limite de retenção, sem pedir identificação de IaaS. Triagem textual com 267 registros anteriores de Informática (quatro módulos, nove coleções reais e DIF-030/031) e as 28 propostas: sem duplicidade exata ou candidato de trigramas ≥ 0,55. Validação global depende do CI.",
+              "curriculo": "INF-05-004; vfseq; Interpretar detalhe relevante de Nuvem: armazenamento, sincronização e disponibilidade; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "V F V V: exclusão sincronizável, offline não garante versões, mídia isolada não recebe a propagação, retenção depende do serviço.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "A referência UFRJ compara modelos de serviço; a nova sequência examina exclusão propagada, acesso offline, mídia isolada e limite de retenção, sem pedir identificação de IaaS.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; é necessário avaliar isolamento e permissões.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-05-lessons.js; aula INF-05-004; Google Drive Help, Stream & mirror files — https://support.google.com/drive/answer/13401938?hl=en-11; CISA, StopRansomware Guide, p. 5 — https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf#page=5 (trecho indexado sobre cópias isoladas e testes; PDF integral indisponível na consulta); Referências metodológicas (não fontes teóricas): Q-REAL-INF-UFRJ-2026-030-L06"
+          }
+        },
+        {
+          "planoId": "2F-INF-05-06",
+          "id": "Q-INF-05-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "18−11=7 GB de insuficiência remota. 11+10=21 GB livres, suficientes para 18 GB. Transferir e verificar a disponibilidade efetiva no servidor.",
+              "distratores": "Confundir espaço livre local, quota de serviço e estado da sincronização. Incorreta. Espaço do dispositivo e quota do serviço são limites independentes; capacidade local não acrescenta automaticamente espaço remoto. Incorreta. O deslocamento local não comprova que o servidor recebeu todos os bytes, e a exclusão precoce pode eliminar cópia ainda necessária. Incorreta. Capacidade disponível é condição para armazenar, mas não realiza a transferência nem assegura integridade do conteúdo. Incorreta. Atalhos não armazenam o conteúdo integral dos arquivos restantes; não satisfazem o requisito de envio completo.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Capacidade local e quota remota são independentes; armazenamento em nuvem exige transferência concluída e verificação de acesso.",
+              "metodologia": "Referências reais do banco consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-UFRJ-2026-030-L06. A referência UFRJ enfoca redução de infraestrutura local; o caso novo separa quota remota de espaço no disco e calcula insuficiência e capacidade após ampliação.",
+              "dificuldade": "Integrar conceitos em etapas: 18−11=7 GB de insuficiência remota. 11+10=21 GB livres, suficientes para 18 GB. Transferir e verificar a disponibilidade efetiva no servidor. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "A referência UFRJ enfoca redução de infraestrutura local; o caso novo separa quota remota de espaço no disco e calcula insuficiência e capacidade após ampliação. Triagem textual com 267 registros anteriores de Informática (quatro módulos, nove coleções reais e DIF-030/031) e as 28 propostas: sem duplicidade exata ou candidato de trigramas ≥ 0,55. Validação global depende do CI.",
+              "curriculo": "INF-05-001; classica; Integrar Armazenamento local, removível e virtual a Nuvem: armazenamento, sincronização e disponibilidade em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "18−11=7 GB de insuficiência remota. 11+10=21 GB livres, suficientes para 18 GB. Transferir e verificar a disponibilidade efetiva no servidor.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "A referência UFRJ enfoca redução de infraestrutura local; o caso novo separa quota remota de espaço no disco e calcula insuficiência e capacidade após ampliação.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; haveria apenas 16 GB livres.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-05-lessons.js; aula INF-05-001; Google Account Help, Manage your storage — https://support.google.com/accounts/answer/6374270?hl=En; Google Docs Editors Help, How your Google storage works — https://support.google.com/docs/answer/9312312?hl=en-br; Referências metodológicas (não fontes teóricas): Q-REAL-INF-UFRJ-2026-030-L06"
+          }
+        },
+        {
+          "planoId": "2F-INF-05-07",
+          "id": "Q-INF-05-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Segunda 12h até terça 15h = 27 horas. Cópia isolada recuperável, mas ultrapassa 24 horas; não confiar na cadeia comprometida.",
+              "distratores": "Presumir que uma cópia íntegra sempre atende ao limite temporal. Incorreta. O incremental depende da base e dos elos necessários; a cadeia descrita está comprometida e não oferece recuperação garantida. Incorreta. A urgência não torna uma cadeia comprometida confiável; restaurar diretamente em produção pode agravar o incidente. Incorreta. O limite é medido em horas desde o ponto recuperável, não apenas pela diferença entre datas do calendário. Incorreta. Log de execução registra eventos e resultados; não contém necessariamente os dados necessários para recompor todos os arquivos.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Recuperabilidade e atendimento ao ponto objetivo de recuperação são verificações independentes.",
+              "metodologia": "Referências reais do banco consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-UFT-2026-018. Em vez de identificar tipos de backup da UFT, decide a recuperação possível após comprometimento da cadeia e verifica quantitativamente o limite temporal de 24 horas.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Segunda 12h até terça 15h = 27 horas. Cópia isolada recuperável, mas ultrapassa 24 horas; não confiar na cadeia comprometida. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Em vez de identificar tipos de backup da UFT, decide a recuperação possível após comprometimento da cadeia e verifica quantitativamente o limite temporal de 24 horas. Triagem textual com 267 registros anteriores de Informática (quatro módulos, nove coleções reais e DIF-030/031) e as 28 propostas: sem duplicidade exata ou candidato de trigramas ≥ 0,55. Validação global depende do CI.",
+              "curriculo": "INF-05-003; classica; Resolver situação nova sobre Restauração, versões, verificação e perda de dados articulada a Cópias de segurança: tipos, periodicidade e retenção em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Segunda 12h até terça 15h = 27 horas. Cópia isolada recuperável, mas ultrapassa 24 horas; não confiar na cadeia comprometida.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Em vez de identificar tipos de backup da UFT, decide a recuperação possível após comprometimento da cadeia e verifica quantitativamente o limite temporal de 24 horas.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Se reaplicados corretamente, seis horas.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-05-lessons.js; aula INF-05-003; CISA, StopRansomware Guide, p. 5 — https://www.cisa.gov/sites/default/files/2025-03/StopRansomware-Guide%20508.pdf#page=5 (trecho indexado sobre cópias isoladas e testes; PDF integral indisponível na consulta); Referências metodológicas (não fontes teóricas): Q-REAL-INF-UFT-2026-018"
+          }
+        },
+        {
+          "planoId": "2F-INF-06-01",
+          "id": "Q-INF-06-002-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Identificar a minuta por sua pasta e copiar apenas a frase preserva a origem e o restante do destino; nomes iguais não identificam um arquivo único.",
+              "distratores": "Identificar arquivos exclusivamente pelo nome ou confundir cópia integral com cópia de texto. Incorreta. Recortar, quando permitido, remove o trecho de origem; a igualdade do nome não protege o conteúdo do documento. Incorreta. O nome do arquivo é metadado de identificação, não o corpo textual nem a localização no Drive. Incorreta. Fazer uma cópia cria outro objeto completo; apagar a minuta pode eliminar trabalho não presente no modelo. Incorreta. Nomes iguais não provam conteúdo igual e substituir toda a minuta excede o escopo da operação solicitada.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Seleção, cópia de trecho, título de arquivo e identidade do documento são operações e propriedades distintas.",
+              "metodologia": "Referências reais do banco consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-GRAN-Q4309699-L08; Q-REAL-INF-UNIFAP-2026-13. A referência GRAN Q4309699 examina recursos gerais do editor; o novo problema distingue identidade de documentos homônimos, seleção e cópia parcial.",
+              "dificuldade": "Diferenciar conceitos próximos: Identificar a minuta por sua pasta e copiar apenas a frase preserva a origem e o restante do destino; nomes iguais não identificam um arquivo único. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "A referência GRAN Q4309699 examina recursos gerais do editor; o novo problema distingue identidade de documentos homônimos, seleção e cópia parcial. Triagem textual com 267 registros anteriores de Informática (quatro módulos, nove coleções reais e DIF-030/031) e as 28 propostas: sem duplicidade exata ou candidato de trigramas ≥ 0,55. Validação global depende do CI.",
+              "curriculo": "INF-06-002; classica; Contrastar Texto, seleção, edição, copiar e colar com conceito próximo (Interface, criação, abertura e nomes de documentos); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Identificar a minuta por sua pasta e copiar apenas a frase preserva a origem e o restante do destino; nomes iguais não identificam um arquivo único.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "A referência GRAN Q4309699 examina recursos gerais do editor; o novo problema distingue identidade de documentos homônimos, seleção e cópia parcial.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "O trecho selecionado pode ser substituído; conferir o ponto de inserção.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-06-lessons.js; aula INF-06-002; Google Docs Editors Help, Copy and paste text and images — https://support.google.com/docs/answer/161768?ctx=topic&hl=en&topic=1361461; Google Docs Editors Help, Create, view, or download a file — https://support.google.com/docs/answer/49114/?co=GENIE.Platform%3DDesktop; Referências metodológicas (não fontes teóricas): Q-REAL-INF-GRAN-Q4309699-L08; Q-REAL-INF-UNIFAP-2026-13"
+          }
+        },
+        {
+          "planoId": "2F-INF-06-02",
+          "id": "Q-INF-06-004-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Lista numerada comunica ordem; tabela estrutura atributos; hyperlink aponta para formulário, cujo acesso precisa de autorização separada.",
+              "distratores": "Usar recurso visual como substituto do conteúdo estruturado ou link como autorização. Incorreta. Capturas de tela não são necessariamente texto selecionável ou pesquisável e dificultam a estruturação acessível dos dados. Incorreta. Marcadores não expressam tão claramente ordem obrigatória; notas dispersas não atendem à comparação estruturada exigida. Incorreta. Links conectam destinos, mas não concedem acesso por si mesmos; imagens de dados prejudicam a pesquisabilidade solicitada. Incorreta. A URL não fornece automaticamente horários e telefones nem substitui uma tabela com atributos explícitos dos postos.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Listas ordenadas, tabelas e links são elementos com funções complementares; acesso ao destino depende de suas permissões.",
+              "metodologia": "Referências reais do banco consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-GRAN-Q4634433-L08; Q-REAL-INF-CASAN-2026-30. A questão GRAN Q4634433 identifica cabeçalho; este cenário mapeia três necessidades a lista, tabela e hyperlink, incluindo autorização do recurso vinculado.",
+              "dificuldade": "Aplicar em contexto inédito: Lista numerada comunica ordem; tabela estrutura atributos; hyperlink aponta para formulário, cujo acesso precisa de autorização separada. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "A questão GRAN Q4634433 identifica cabeçalho; este cenário mapeia três necessidades a lista, tabela e hyperlink, incluindo autorização do recurso vinculado. Triagem textual com 267 registros anteriores de Informática (quatro módulos, nove coleções reais e DIF-030/031) e as 28 propostas: sem duplicidade exata ou candidato de trigramas ≥ 0,55. Validação global depende do CI.",
+              "curriculo": "INF-06-004; classica; Selecionar aplicação válida de Inserção de tabelas, listas, imagens e links em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Lista numerada comunica ordem; tabela estrutura atributos; hyperlink aponta para formulário, cujo acesso precisa de autorização separada.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "A questão GRAN Q4634433 identifica cabeçalho; este cenário mapeia três necessidades a lista, tabela e hyperlink, incluindo autorização do recurso vinculado.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; verificar permissões do formulário.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-06-lessons.js; aula INF-06-004; Google Docs Editors Help, Use Google Docs with a screen reader — https://support.google.com/docs/answer/1632201?hl=en; Google Drive Help, Share and manage access to files and folders — https://support.google.com/drive/answer/7166529; Referências metodológicas (não fontes teóricas): Q-REAL-INF-GRAN-Q4634433-L08; Q-REAL-INF-CASAN-2026-30"
+          }
+        },
+        {
+          "planoId": "2F-INF-06-03",
+          "id": "Q-INF-06-001-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A foi preparada e testada offline, logo pode ser editada localmente sob essas condições. B não foi materializado; sincronização requer reconexão.",
+              "distratores": "Generalizar a disponibilidade de um arquivo a toda a conta ou confundir salvamento local e sincronização. Incorreta. Autenticação prévia não materializa todos os documentos do Drive nem assegura disponibilidade offline para arquivos não preparados. Incorreta. O recurso offline permite edição em situações configuradas, exatamente como estabelecido para o documento A. Incorreta. Renomear altera um metadado de A, não recupera conteúdo de outro documento identificado por objeto distinto. Incorreta. Alterações locais não são necessariamente recebidas pelo servidor antes da reconexão; os demais podem ver versão anterior.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. A abertura e edição offline dependem da configuração e da disponibilidade local de cada documento.",
+              "metodologia": "Referências reais do banco consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-GRAN-Q4309699-L08; Q-REAL-INF-CRAPR-2026-17. A referência GRAN Q4309699 confronta afirmação geral de impossibilidade offline; o caso novo especifica duas condições de cache distintas e o estado de sincronização.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: A foi preparada e testada offline, logo pode ser editada localmente sob essas condições. B não foi materializado; sincronização requer reconexão. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "A referência GRAN Q4309699 confronta afirmação geral de impossibilidade offline; o caso novo especifica duas condições de cache distintas e o estado de sincronização. Triagem textual com 267 registros anteriores de Informática (quatro módulos, nove coleções reais e DIF-030/031) e as 28 propostas: sem duplicidade exata ou candidato de trigramas ≥ 0,55. Validação global depende do CI.",
+              "curriculo": "INF-06-001; classica; Examinar limites, requisitos ou caso-limite pertinente a Interface, criação, abertura e nomes de documentos; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A foi preparada e testada offline, logo pode ser editada localmente sob essas condições. B não foi materializado; sincronização requer reconexão.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "A referência GRAN Q4309699 confronta afirmação geral de impossibilidade offline; o caso novo especifica duas condições de cache distintas e o estado de sincronização.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim, se a preparação for concluída e as condições do recurso forem satisfeitas.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-06-lessons.js; aula INF-06-001; Google Drive Help, Use Google Drive files offline — https://support.google.com/drive/answer/2375012?hl=en; Google Docs Editors Help, Create, view, or download a file — https://support.google.com/docs/answer/49114/?co=GENIE.Platform%3DDesktop; Referências metodológicas (não fontes teóricas): Q-REAL-INF-GRAN-Q4309699-L08; Q-REAL-INF-CRAPR-2026-17"
+          }
+        },
+        {
+          "planoId": "2F-INF-06-04",
+          "id": "Q-INF-06-003-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I e III verdadeiras: estilo de título estrutura navegação e alinhamento não é orientação de página. II falsa: atributos visuais não garantem estilo semântico.",
+              "distratores": "Confundir semelhança visual com hierarquia reconhecida pelo editor. Incorreta. I procede, mas II confunde propriedades visuais individuais com a atribuição do estilo de título reconhecido pelo editor. Incorreta. III é verdadeira, porém II não se sustenta: formatação manual pode imitar aparência sem estabelecer a hierarquia desejada. Incorreta. II é falsa porque tamanho e negrito não são evidência suficiente de aplicação de um estilo semântico de título. Incorreta. A inclusão de II invalida a combinação, embora I e III descrevam funções distintas corretamente.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Estilos de título estruturam o documento; formatação visual, alinhamento e configuração de página têm escopos diferentes.",
+              "metodologia": "Referências reais do banco consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-GRAN-Q4387559-L08; Q-REAL-INF-CRAPR-2026-20. A referência GRAN Q4387559 identifica pincel de formatação; aqui são julgados estilos semânticos, formatação visual e escopo de configuração de página.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I e III verdadeiras: estilo de título estrutura navegação e alinhamento não é orientação de página. II falsa: atributos visuais não garantem estilo semântico. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "A referência GRAN Q4387559 identifica pincel de formatação; aqui são julgados estilos semânticos, formatação visual e escopo de configuração de página. Triagem textual com 267 registros anteriores de Informática (quatro módulos, nove coleções reais e DIF-030/031) e as 28 propostas: sem duplicidade exata ou candidato de trigramas ≥ 0,55. Validação global depende do CI.",
+              "curriculo": "INF-06-003; afirmacoes; Julgar proposições sobre Formatação de fonte, parágrafos e estilos, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I e III verdadeiras: estilo de título estrutura navegação e alinhamento não é orientação de página. II falsa: atributos visuais não garantem estilo semântico.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "A referência GRAN Q4387559 identifica pincel de formatação; aqui são julgados estilos semânticos, formatação visual e escopo de configuração de página.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; conferir e atualizar o sumário após mudanças.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-06-lessons.js; aula INF-06-003; Google Docs Editors Help, Add a title, heading, or table of contents — https://support.google.com/docs/answer/116338?co=GENIE.Platform%3DDesktop&hl=en-en-4; Google Docs Editors Help, Use Google Docs with a screen reader — https://support.google.com/docs/answer/1632201?hl=en; Referências metodológicas (não fontes teóricas): Q-REAL-INF-GRAN-Q4387559-L08; Q-REAL-INF-CRAPR-2026-20"
+          }
+        },
+        {
+          "planoId": "2F-INF-06-05",
+          "id": "Q-INF-06-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "V V F V: rolagem contínua, layout em páginas para controle físico, exportação separada da origem, conferência do PDF.",
+              "distratores": "Supor que aparência em modo sem páginas garante paginação de PDF. Incorreta. A segunda é verdadeira para o objetivo físico descrito e a terceira é falsa: exportar não implica eliminar a origem editável. Incorreta. A primeira é verdadeira porque o formato sem páginas foi concebido para leitura contínua, sem quebras normais de folha. Incorreta. A terceira é falsa e a quarta verdadeira: gerar PDF não substitui a necessidade de conferir sua apresentação final. Incorreta. As duas primeiras são verdadeiras e a terceira falsa; o formato de edição e o arquivo exportado são distintos.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Formato de página define layout físico; exportar produz representação em outro formato sem necessariamente modificar o original.",
+              "metodologia": "Referências reais do banco consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-GRAN-Q4634433-L08; Q-REAL-INF-CRAPR-2026-20. A referência GRAN Q4634433 pede recurso de cabeçalho; a nova sequência distingue layout sem páginas, paginação física, exportação e verificação do PDF.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: V V F V: rolagem contínua, layout em páginas para controle físico, exportação separada da origem, conferência do PDF. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "A referência GRAN Q4634433 pede recurso de cabeçalho; a nova sequência distingue layout sem páginas, paginação física, exportação e verificação do PDF. Triagem textual com 267 registros anteriores de Informática (quatro módulos, nove coleções reais e DIF-030/031) e as 28 propostas: sem duplicidade exata ou candidato de trigramas ≥ 0,55. Validação global depende do CI.",
+              "curriculo": "INF-06-005; vfseq; Interpretar detalhe relevante de Configuração de página, impressão e exportação; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "V V F V: rolagem contínua, layout em páginas para controle físico, exportação separada da origem, conferência do PDF.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "A referência GRAN Q4634433 pede recurso de cabeçalho; a nova sequência distingue layout sem páginas, paginação física, exportação e verificação do PDF.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Ajustar a largura ou orientação no documento e exportar novamente.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-06-lessons.js; aula INF-06-005; Google Docs Editors Help, Change a document’s page setup — https://support.google.com/docs/answer/11528737?co=GENIE.Platform%3DDesktop&hl=en; Google Docs Editors Help, Print a file — https://support.google.com/docs/answer/143346?co=GENIE_PLATFORM%3DDesktop&hl=en-GB; Google Docs Editors Help, Create, view, or download a file — https://support.google.com/docs/answer/49114/?co=GENIE.Platform%3DDesktop; Referências metodológicas (não fontes teóricas): Q-REAL-INF-GRAN-Q4634433-L08; Q-REAL-INF-CRAPR-2026-20"
+          }
+        },
+        {
+          "planoId": "2F-INF-06-06",
+          "id": "Q-INF-06-002-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Seleção correta limita a substituição à expressão; colar sem formatação evita trazer fonte e cor da origem.",
+              "distratores": "Confundir escopo de seleção com método de colagem ou pincel de formatação. Incorreta. O campo de título é distinto do corpo e o foco da operação é decisivo; editar o título não substitui a expressão selecionada. Incorreta. Pincel transfere propriedades de formatação, não o conteúdo textual necessário para a alteração do prazo. Incorreta. Recortar muda a origem e não elimina necessariamente atributos de formatação da área de transferência. Incorreta. Selecionar tudo amplia o escopo para o documento inteiro; colagem sem formatação não restringe a operação à seleção anterior.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Colar sem formatação controla atributos importados; a seleção controla a extensão da substituição no documento ativo.",
+              "metodologia": "Referências reais do banco consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-GRAN-Q4309699-L08; Q-REAL-INF-GRAN-Q4752625-L08. A referência GRAN Q4309699 aborda criação e edição em nuvem; este item exige controlar seleção e atributos de origem durante substituição localizada.",
+              "dificuldade": "Integrar conceitos em etapas: Seleção correta limita a substituição à expressão; colar sem formatação evita trazer fonte e cor da origem. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "A referência GRAN Q4309699 aborda criação e edição em nuvem; este item exige controlar seleção e atributos de origem durante substituição localizada. Triagem textual com 267 registros anteriores de Informática (quatro módulos, nove coleções reais e DIF-030/031) e as 28 propostas: sem duplicidade exata ou candidato de trigramas ≥ 0,55. Validação global depende do CI.",
+              "curriculo": "INF-06-002; classica; Integrar Texto, seleção, edição, copiar e colar a Interface, criação, abertura e nomes de documentos em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Seleção correta limita a substituição à expressão; colar sem formatação evita trazer fonte e cor da origem.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "A referência GRAN Q4309699 aborda criação e edição em nuvem; este item exige controlar seleção e atributos de origem durante substituição localizada.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "O conteúdo tende a ser inserido ali, sem substituir o trecho anterior.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-06-lessons.js; aula INF-06-002; Google Docs Editors Help, Copy and paste text and images — https://support.google.com/docs/answer/161768?ctx=topic&hl=en&topic=1361461; Google Docs Editors Help, Keyboard shortcuts — https://support.google.com/docs/answer/179738?hl=en; Referências metodológicas (não fontes teóricas): Q-REAL-INF-GRAN-Q4309699-L08; Q-REAL-INF-GRAN-Q4752625-L08"
+          }
+        },
+        {
+          "planoId": "2F-INF-06-07",
+          "id": "Q-INF-06-004-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Cópia independente preserva modelo; renomear não cria novo objeto. Alterar a tabela e o destino dos links e validar as permissões da circular.",
+              "distratores": "Confundir renomear com duplicar e rótulo do link com URL. Incorreta. Renomeação modifica o título do mesmo objeto, não cria arquivo independente e portanto expõe o modelo a alterações. Incorreta. Duplicar um elemento dentro do mesmo arquivo não cria uma circular autônoma nem preserva necessariamente o modelo. Incorreta. Texto exibido e endereço do hyperlink podem ser independentes; é indispensável verificar o destino efetivamente vinculado. Incorreta. PDF exportado é uma representação daquele momento e não acompanha automaticamente as mudanças futuras do documento editável.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Uma cópia de documento permite edição independente; tabelas e hyperlinks exigem conferência estrutural e de destino.",
+              "metodologia": "Referências reais do banco consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-GRAN-Q4634433-L08; Q-REAL-INF-CASAN-2026-30. A referência GRAN Q4634433 identifica elemento repetido de página; o cenário novo exige criar documento independente, alterar estrutura tabular e verificar destino dos links.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Cópia independente preserva modelo; renomear não cria novo objeto. Alterar a tabela e o destino dos links e validar as permissões da circular. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "A referência GRAN Q4634433 identifica elemento repetido de página; o cenário novo exige criar documento independente, alterar estrutura tabular e verificar destino dos links. Triagem textual com 267 registros anteriores de Informática (quatro módulos, nove coleções reais e DIF-030/031) e as 28 propostas: sem duplicidade exata ou candidato de trigramas ≥ 0,55. Validação global depende do CI.",
+              "curriculo": "INF-06-004; classica; Resolver situação nova sobre Inserção de tabelas, listas, imagens e links articulada a Interface, criação, abertura e nomes de documentos em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Cópia independente preserva modelo; renomear não cria novo objeto. Alterar a tabela e o destino dos links e validar as permissões da circular.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "A referência GRAN Q4634433 identifica elemento repetido de página; o cenário novo exige criar documento independente, alterar estrutura tabular e verificar destino dos links.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; editar o destino do hyperlink explicitamente.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-06-lessons.js; aula INF-06-004; Google Docs Editors Help, Create, view, or download a file — https://support.google.com/docs/answer/49114/?co=GENIE.Platform%3DDesktop; Google Docs Editors Help, Use Google Docs with a screen reader — https://support.google.com/docs/answer/1632201?hl=en; Google Drive Help, Share and manage access to files and folders — https://support.google.com/drive/answer/7166529; Referências metodológicas (não fontes teóricas): Q-REAL-INF-GRAN-Q4634433-L08; Q-REAL-INF-CASAN-2026-30"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-033",
+      "disciplina": "inf",
+      "modulos": [
+        "INF-07",
+        "INF-08"
+      ],
+      "arquivos": [
+        "disciplinas/inf/js/data/expansao-2f/dif-033.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-INF-07-01",
+          "id": "Q-INF-07-004-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "18 ocorrências, cinco elegíveis, treze preservadas. Busca não é edição; sugestões individuais podem ser submetidas por comentador sem consolidação imediata.",
+              "distratores": "Confundir localização com alteração e comentário com substituição pendente. Incorreta. Substituição global atingiria treze contextos válidos e o histórico de versões não impede alterações no conteúdo vigente. Incorreta. Comentários registram observações, mas não executam automaticamente a edição textual que constitui uma sugestão de substituição. Incorreta. A permissão de leitor não permite propor alterações nas condições usuais, e aceitação exige direito de edição. Incorreta. Correção ortográfica não determina a adequação semântica de uma palavra válida em todos os contextos.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Localizar identifica ocorrências; sugerir propõe alteração pendente, enquanto substituir diretamente modifica o texto conforme permissões.",
+              "metodologia": "Referências reais do banco consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-GRAN-Q4369697-L08. A referência GRAN Q4369697 trata exigência de login para edição; o novo cenário exige distinguir localizar, alterar diretamente e sugerir seletivamente com papel de comentador.",
+              "dificuldade": "Diferenciar conceitos próximos: 18 ocorrências, cinco elegíveis, treze preservadas. Busca não é edição; sugestões individuais podem ser submetidas por comentador sem consolidação imediata. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "A referência GRAN Q4369697 trata exigência de login para edição; o novo cenário exige distinguir localizar, alterar diretamente e sugerir seletivamente com papel de comentador. Triagem textual com 267 registros anteriores de Informática (quatro módulos, nove coleções reais e DIF-030/031) e as 28 propostas: sem duplicidade exata ou candidato de trigramas ≥ 0,55. Validação global depende do CI.",
+              "curriculo": "INF-07-004; classica; Contrastar Localizar, substituir e ferramentas de revisão com conceito próximo (Comentários, sugestões e modo de edição); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "18 ocorrências, cinco elegíveis, treze preservadas. Busca não é edição; sugestões individuais podem ser submetidas por comentador sem consolidação imediata.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "A referência GRAN Q4369697 trata exigência de login para edição; o novo cenário exige distinguir localizar, alterar diretamente e sugerir seletivamente com papel de comentador.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Três.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-07-lessons.js; aula INF-07-004; Google Docs Editors Help, Search and use find and replace — https://support.google.com/docs/answer/62754?hl=en; Google Docs Editors Help, Suggest edits — https://support.google.com/docs/answer/6033474/; Referências metodológicas (não fontes teóricas): Q-REAL-INF-GRAN-Q4369697-L08"
+          }
+        },
+        {
+          "planoId": "2F-INF-07-02",
+          "id": "Q-INF-07-005-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Corretor não valida datas ou acesso externo; conferir fonte autorizada, corrigir conteúdo e testar anexo como destinatário, preservando minuta interna.",
+              "distratores": "Usar corretor ou teste pelo proprietário como certificação completa. Incorreta. A edição pública expõe a minuta e não assegura correção factual antes da publicação, contrariando duas restrições. Incorreta. Ortografia não valida datas nem autorização sobre outro arquivo; exportação também não concede automaticamente acesso ao anexo. Incorreta. Proprietário possui direitos que podem não ser compartilhados pelo público; seu teste isolado não confirma a configuração externa. Incorreta. Transformar texto em imagem não resolve datas conflitantes nem altera direitos do recurso vinculado, além de prejudicar acessibilidade.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Validação final integra consistência factual, permissões, acessibilidade e conferência da saída publicada.",
+              "metodologia": "Referências reais do banco consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-GRAN-Q4386378-L08. A referência GRAN Q4386378 examina sessão anônima como teste de acesso; o caso novo integra validação factual, acesso representativo ao anexo e saída aprovada.",
+              "dificuldade": "Aplicar em contexto inédito: Corretor não valida datas ou acesso externo; conferir fonte autorizada, corrigir conteúdo e testar anexo como destinatário, preservando minuta interna. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "A referência GRAN Q4386378 examina sessão anônima como teste de acesso; o caso novo integra validação factual, acesso representativo ao anexo e saída aprovada. Triagem textual com 267 registros anteriores de Informática (quatro módulos, nove coleções reais e DIF-030/031) e as 28 propostas: sem duplicidade exata ou candidato de trigramas ≥ 0,55. Validação global depende do CI.",
+              "curriculo": "INF-07-005; classica; Selecionar aplicação válida de Documentos administrativos: padronização e revisão final em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Corretor não valida datas ou acesso externo; conferir fonte autorizada, corrigir conteúdo e testar anexo como destinatário, preservando minuta interna.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "A referência GRAN Q4386378 examina sessão anônima como teste de acesso; o caso novo integra validação factual, acesso representativo ao anexo e saída aprovada.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; testar como destinatário autorizado externo.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-07-lessons.js; aula INF-07-005; Google Workspace Learning Center, Share a final document — https://support.google.com/a/users/answer/9283053?hl=en; Google Drive Help, Share and manage access to files and folders — https://support.google.com/drive/answer/7166529; Google Docs Editors Help, Print a file — https://support.google.com/docs/answer/143346?co=GENIE_PLATFORM%3DDesktop&hl=en-GB; Referências metodológicas (não fontes teóricas): Q-REAL-INF-GRAN-Q4386378-L08"
+          }
+        },
+        {
+          "planoId": "2F-INF-07-03",
+          "id": "Q-INF-07-001-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Rejeitar proposta não efetiva 45 dias. Comentário independente continua pendente e papel de comentadora permanece, sem edição direta.",
+              "distratores": "Confundir rejeição de proposta individual com restauração de documento ou revogação de acesso. Incorreta. A proposta não é edição consolidada; sua rejeição mantém a redação anterior em vez de efetivar os 45 dias. Incorreta. Decisão sobre uma sugestão não equivale a alterar permissões de compartilhamento ou resolver todos os tópicos de comentário. Incorreta. Comentário é discussão ancorada, não comando que torna efetiva uma alteração textual rejeitada pelo editor. Incorreta. Rejeitar mudança individual não é restaurar uma versão completa, portanto não implica desfazer contribuições independentes.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Comentários, sugestões, decisões sobre sugestões e permissões têm ciclos de vida distintos.",
+              "metodologia": "Referências reais do banco consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-CRAPR-2026-18; Q-REAL-INF-GRAN-Q4369697-L08. A referência CRA-PR pede identificação do modo de sugestões; este cenário investiga efeitos de rejeição de uma proposta, comentário independente e papel de acesso.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Rejeitar proposta não efetiva 45 dias. Comentário independente continua pendente e papel de comentadora permanece, sem edição direta. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "A referência CRA-PR pede identificação do modo de sugestões; este cenário investiga efeitos de rejeição de uma proposta, comentário independente e papel de acesso. Triagem textual com 267 registros anteriores de Informática (quatro módulos, nove coleções reais e DIF-030/031) e as 28 propostas: sem duplicidade exata ou candidato de trigramas ≥ 0,55. Validação global depende do CI.",
+              "curriculo": "INF-07-001; classica; Examinar limites, requisitos ou caso-limite pertinente a Comentários, sugestões e modo de edição; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Rejeitar proposta não efetiva 45 dias. Comentário independente continua pendente e papel de comentadora permanece, sem edição direta.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "A referência CRA-PR pede identificação do modo de sugestões; este cenário investiga efeitos de rejeição de uma proposta, comentário independente e papel de acesso.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; são ações separadas.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-07-lessons.js; aula INF-07-001; Google Docs Editors Help, Suggest edits — https://support.google.com/docs/answer/6033474/; Google Docs Editors Help, Collaborate and comment — https://support.google.com/docs/answer/6239410?hl=en-GB; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CRAPR-2026-18; Q-REAL-INF-GRAN-Q4369697-L08"
+          }
+        },
+        {
+          "planoId": "2F-INF-07-04",
+          "id": "Q-INF-07-003-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I e III verdadeiras; II falsa: restaurar V1 muda o estado vigente inteiro, enquanto uma cópia permite recuperar seletivamente trecho.",
+              "distratores": "Presumir que restauração mescla automaticamente trechos antigos e recentes. Incorreta. I é verdadeira, mas restaurar versão anterior não é uma operação de mesclagem seletiva de um único trecho. Incorreta. III descreve alternativa conservadora; II desconsidera que a restauração faz daquela versão o conteúdo vigente. Incorreta. II é falsa: restaurar V1 afeta o documento como um todo, e não apenas o fragmento pretendido. Incorreta. A inclusão de II confunde restauração integral com extração de conteúdo de uma versão anterior.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Histórico de versões permite inspecionar estados; copiar versão e restaurar versão são operações de escopos diferentes.",
+              "metodologia": "Referências reais do banco consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-GRAN-Q4386122-L08; Q-REAL-INF-GRAN-Q4369697-L08. A referência GRAN Q4386122 reconhece controle de versões; o caso novo distingue recuperação seletiva de restauração integral de estados identificados.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I e III verdadeiras; II falsa: restaurar V1 muda o estado vigente inteiro, enquanto uma cópia permite recuperar seletivamente trecho. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "A referência GRAN Q4386122 reconhece controle de versões; o caso novo distingue recuperação seletiva de restauração integral de estados identificados. Triagem textual com 267 registros anteriores de Informática (quatro módulos, nove coleções reais e DIF-030/031) e as 28 propostas: sem duplicidade exata ou candidato de trigramas ≥ 0,55. Validação global depende do CI.",
+              "curriculo": "INF-07-003; afirmacoes; Julgar proposições sobre Histórico de versões e recuperação, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I e III verdadeiras; II falsa: restaurar V1 muda o estado vigente inteiro, enquanto uma cópia permite recuperar seletivamente trecho.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "A referência GRAN Q4386122 reconhece controle de versões; o caso novo distingue recuperação seletiva de restauração integral de estados identificados.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; o estado restaurado passa a vigorar.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-07-lessons.js; aula INF-07-003; Google Docs Editors Help, Find what's changed in a file — https://support.google.com/docs/answer/190843?hl=en; Referências metodológicas (não fontes teóricas): Q-REAL-INF-GRAN-Q4386122-L08; Q-REAL-INF-GRAN-Q4369697-L08"
+          }
+        },
+        {
+          "planoId": "2F-INF-07-05",
+          "id": "Q-INF-07-002-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "V V F V: leitor consulta, comentador sugere, direito de compartilhar pode ser limitado, link restrito não concede acesso automaticamente.",
+              "distratores": "Supor que editar conteúdo implica poder irrestrito de compartilhar. Incorreta. A segunda é verdadeira no Google Documentos; a terceira é falsa porque o proprietário pode limitar redistribuição por editores. Incorreta. A primeira é verdadeira: papel de leitor não inclui alteração direta do conteúdo sob as condições indicadas. Incorreta. A terceira é falsa diante da possibilidade de restrição e a quarta é verdadeira para link de acesso restrito. Incorreta. As duas primeiras são verdadeiras; a terceira ignora a separação entre edição de conteúdo e concessão de novos acessos.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Papéis de acesso determinam operações permitidas; administração de compartilhamento depende também das configurações do proprietário.",
+              "metodologia": "Referências reais do banco consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-GRAN-Q4369697-L08. A referência GRAN Q4369697 examina edição por link; a sequência nova diferencia papéis individuais, concessão de acesso e alcance de link restrito.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: V V F V: leitor consulta, comentador sugere, direito de compartilhar pode ser limitado, link restrito não concede acesso automaticamente. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "A referência GRAN Q4369697 examina edição por link; a sequência nova diferencia papéis individuais, concessão de acesso e alcance de link restrito. Triagem textual com 267 registros anteriores de Informática (quatro módulos, nove coleções reais e DIF-030/031) e as 28 propostas: sem duplicidade exata ou candidato de trigramas ≥ 0,55. Validação global depende do CI.",
+              "curriculo": "INF-07-002; vfseq; Interpretar detalhe relevante de Compartilhamento e níveis de permissão; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "V V F V: leitor consulta, comentador sugere, direito de compartilhar pode ser limitado, link restrito não concede acesso automaticamente.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "A referência GRAN Q4369697 examina edição por link; a sequência nova diferencia papéis individuais, concessão de acesso e alcance de link restrito.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; pode ampliar o público conforme o papel escolhido e as políticas vigentes.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-07-lessons.js; aula INF-07-002; Google Drive Help, Share and manage access to files and folders — https://support.google.com/drive/answer/7166529; Google Docs Editors Help, Suggest edits — https://support.google.com/docs/answer/6033474/; Referências metodológicas (não fontes teóricas): Q-REAL-INF-GRAN-Q4369697-L08"
+          }
+        },
+        {
+          "planoId": "2F-INF-07-06",
+          "id": "Q-INF-07-004-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Contexto distingue cessão de sessão. Localizar erro, sugerir a substituição e comentar a justificativa são operações diferentes, sem decisão automática do corretor.",
+              "distratores": "Tratar indicação do corretor como decisão editorial ou confundir palavras semelhantes. Incorreta. O corretor oferece indícios linguísticos, não exerce autoridade editorial; aceitação direta modifica o texto sem a decisão exigida. Incorreta. A substituição global destruiria dois usos válidos, pois cessão e sessão designam conceitos distintos apesar da semelhança sonora. Incorreta. O comentário explicita a observação, mas não cria por si mesmo a sugestão de alteração textual pedida para o editor decidir. Incorreta. Restauração modifica o estado do documento e não comprova adequação semântica de palavras que continuem presentes naquela versão.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Revisão ortográfica e localização auxiliam diagnóstico; sugestões e comentários documentam proposta e justificativa separadamente.",
+              "metodologia": "Referências reais do banco consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-CRAPR-2026-18; Q-REAL-INF-GRAN-Q4369697-L08. A referência CRA-PR identifica modo de sugestão; o cenário novo exige localizar erro semântico de homófonos, separar proposta e justificativa e preservar decisão humana.",
+              "dificuldade": "Integrar conceitos em etapas: Contexto distingue cessão de sessão. Localizar erro, sugerir a substituição e comentar a justificativa são operações diferentes, sem decisão automática do corretor. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "A referência CRA-PR identifica modo de sugestão; o cenário novo exige localizar erro semântico de homófonos, separar proposta e justificativa e preservar decisão humana. Triagem textual com 267 registros anteriores de Informática (quatro módulos, nove coleções reais e DIF-030/031) e as 28 propostas: sem duplicidade exata ou candidato de trigramas ≥ 0,55. Validação global depende do CI.",
+              "curriculo": "INF-07-004; classica; Integrar Localizar, substituir e ferramentas de revisão a Comentários, sugestões e modo de edição em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Contexto distingue cessão de sessão. Localizar erro, sugerir a substituição e comentar a justificativa são operações diferentes, sem decisão automática do corretor.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "A referência CRA-PR identifica modo de sugestão; o cenário novo exige localizar erro semântico de homófonos, separar proposta e justificativa e preservar decisão humana.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; palavras válidas podem estar inadequadas ao contexto.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-07-lessons.js; aula INF-07-004; Google Docs Editors Help, Search and use find and replace — https://support.google.com/docs/answer/62754?hl=en; Google Docs Editors Help, Suggest edits — https://support.google.com/docs/answer/6033474/; Google Docs Editors Help, Collaborate and comment — https://support.google.com/docs/answer/6239410?hl=en-GB; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CRAPR-2026-18; Q-REAL-INF-GRAN-Q4369697-L08"
+          }
+        },
+        {
+          "planoId": "2F-INF-07-07",
+          "id": "Q-INF-07-005-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Busca literal não captura necessariamente variantes. Conferir cada data com seu fato de referência e aplicar o formato da seção sem mudar fatos distintos.",
+              "distratores": "Confundir uniformidade visual com equivalência factual ou limitar revisão a uma busca literal. Incorreta. Trocar delimitadores não escreve nomes de meses, não resolve anos abreviados e pode afetar outras ocorrências de barras. Incorreta. Datas históricas representam eventos diferentes; substituí-las pela vigência alteraria o conteúdo factual do documento. Incorreta. Busca literal não garante localizar formatos distintos ou anos abreviados; é preciso pesquisar variantes e examinar a tabela. Incorreta. Formatação e ortografia não comprovam correção de uma data nem sua conformidade com o ato institucional aprovado.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Revisão final combina busca de variantes, validação factual e padronização dependente da seção do documento.",
+              "metodologia": "Referências reais do banco consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-GRAN-Q4386378-L08. A referência GRAN Q4386378 trata teste de compartilhamento; este caso exige reconhecer variantes de datas, preservar fatos distintos e padronizar segundo seção.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Busca literal não captura necessariamente variantes. Conferir cada data com seu fato de referência e aplicar o formato da seção sem mudar fatos distintos. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "A referência GRAN Q4386378 trata teste de compartilhamento; este caso exige reconhecer variantes de datas, preservar fatos distintos e padronizar segundo seção. Triagem textual com 267 registros anteriores de Informática (quatro módulos, nove coleções reais e DIF-030/031) e as 28 propostas: sem duplicidade exata ou candidato de trigramas ≥ 0,55. Validação global depende do CI.",
+              "curriculo": "INF-07-005; classica; Resolver situação nova sobre Documentos administrativos: padronização e revisão final articulada a Localizar, substituir e ferramentas de revisão em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Busca literal não captura necessariamente variantes. Conferir cada data com seu fato de referência e aplicar o formato da seção sem mudar fatos distintos.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "A referência GRAN Q4386378 trata teste de compartilhamento; este caso exige reconhecer variantes de datas, preservar fatos distintos e padronizar segundo seção.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; padronizar formato sem mudar o fato.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-07-lessons.js; aula INF-07-005; Google Docs Editors Help, Search and use find and replace — https://support.google.com/docs/answer/62754?hl=en; Google Docs Editors Help, Add a title, heading, or table of contents — https://support.google.com/docs/answer/116338?co=GENIE.Platform%3DDesktop&hl=en-en-4; Google Docs Editors Help, Print a file — https://support.google.com/docs/answer/143346?co=GENIE_PLATFORM%3DDesktop&hl=en-GB; Referências metodológicas (não fontes teóricas): Q-REAL-INF-GRAN-Q4386378-L08"
+          }
+        },
+        {
+          "planoId": "2F-INF-08-01",
+          "id": "Q-INF-08-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "3 colunas × 3 linhas = 9 células na aba indicada; mesmas coordenadas em outra aba identificam outro conjunto.",
+              "distratores": "Contar linhas e colunas por soma ou ignorar o escopo da aba. Incorreta. A quantidade de interseções de uma região retangular é o produto das dimensões, não sua soma. Incorreta. Cada aba possui grade própria; coordenadas iguais em abas diferentes não identificam automaticamente a mesma posição lógica. Incorreta. Uma aba é parte do arquivo; referência a outro arquivo exige mecanismo distinto de simples qualificação de aba. Incorreta. A notação com dois pontos inclui todas as células do retângulo delimitado pelos endereços extremos.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Endereço identifica interseção de linha e coluna em uma aba; intervalo retangular reúne todas as posições delimitadas.",
+              "metodologia": "Referências reais do banco consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-CRAPR-2026-17. A referência CRA-PR trata proteção de aba; o cenário novo contrasta escopo de coordenadas em abas e cardinalidade de retângulo de células.",
+              "dificuldade": "Diferenciar conceitos próximos: 3 colunas × 3 linhas = 9 células na aba indicada; mesmas coordenadas em outra aba identificam outro conjunto. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "A referência CRA-PR trata proteção de aba; o cenário novo contrasta escopo de coordenadas em abas e cardinalidade de retângulo de células. Triagem textual com 267 registros anteriores de Informática (quatro módulos, nove coleções reais e DIF-030/031) e as 28 propostas: sem duplicidade exata ou candidato de trigramas ≥ 0,55. Validação global depende do CI.",
+              "curriculo": "INF-08-001; classica; Contrastar Planilhas, abas, linhas, colunas e células com conceito próximo (Endereços, intervalos e referências relativas); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "3 colunas × 3 linhas = 9 células na aba indicada; mesmas coordenadas em outra aba identificam outro conjunto.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "A referência CRA-PR trata proteção de aba; o cenário novo contrasta escopo de coordenadas em abas e cardinalidade de retângulo de células.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "12 células, três colunas por quatro linhas.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-08-lessons.js; aula INF-08-001; Google Docs Editors Help, Reference data from other sheets — https://support.google.com/docs/answer/75943?hl=en-NP; Google Docs Editors Help, Edit & format a spreadsheet — https://support.google.com/docs/answer/46973?hl=en; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CRAPR-2026-17"
+          }
+        },
+        {
+          "planoId": "2F-INF-08-02",
+          "id": "Q-INF-08-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "De D5 para F8, Δcol=2 e Δlinha=3: B5 vira D8, C5 vira E8, $C$2 não muda.",
+              "distratores": "Ajustar somente uma dimensão quando a cópia desloca duas ou mover referência absoluta. Incorreta. A linha relativa foi deslocada, mas as colunas relativas B e C também deveriam avançar duas posições na cópia. Incorreta. Os cifrões fixam coluna e linha de C2; deslocá-la para E5 contradiz a referência absoluta. Incorreta. As colunas avançaram corretamente, porém as linhas relativas precisam avançar de 5 para 8. Incorreta. Essa é a fórmula de origem; copiar para outro endereço ajusta referências relativas conforme o deslocamento.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Na cópia de fórmulas, componentes relativos se deslocam e componentes marcados com cifrão permanecem fixos.",
+              "metodologia": "Referências reais do banco consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-CRAPR-2026-17. A referência CRA-PR envolve permissão de editar aba; o caso novo calcula deslocamento em dois eixos e preserva parâmetro absoluto.",
+              "dificuldade": "Aplicar em contexto inédito: De D5 para F8, Δcol=2 e Δlinha=3: B5 vira D8, C5 vira E8, $C$2 não muda. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "A referência CRA-PR envolve permissão de editar aba; o caso novo calcula deslocamento em dois eixos e preserva parâmetro absoluto. Triagem textual com 267 registros anteriores de Informática (quatro módulos, nove coleções reais e DIF-030/031) e as 28 propostas: sem duplicidade exata ou candidato de trigramas ≥ 0,55. Validação global depende do CI.",
+              "curriculo": "INF-08-002; classica; Selecionar aplicação válida de Endereços, intervalos e referências relativas em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "De D5 para F8, Δcol=2 e Δlinha=3: B5 vira D8, C5 vira E8, $C$2 não muda.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "A referência CRA-PR envolve permissão de editar aba; o caso novo calcula deslocamento em dois eixos e preserva parâmetro absoluto.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "=B6*$C$2+C6.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-08-lessons.js; aula INF-08-002; Google Docs Editors Help, Conditional formatting rules (referências relativas e absolutas) — https://support.google.com/docs/answer/78413?hl=en; Google Docs Editors Help, Edit & format a spreadsheet — https://support.google.com/docs/answer/46973?hl=en; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CRAPR-2026-17"
+          }
+        },
+        {
+          "planoId": "2F-INF-08-03",
+          "id": "Q-INF-08-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Códigos devem manter seis caracteres de texto; quantidades são números. Formato de zeros não garante tipo textual ou preservação na exportação.",
+              "distratores": "Confundir zeros exibidos por formatação com zeros efetivamente armazenados no identificador. Incorreta. O formato personalizado pode mostrar zeros, mas não transforma necessariamente o valor interno numérico em sequência textual, nem garante exportação idêntica. Incorreta. Texto pode exigir conversão ou apresentar comportamentos distintos em cálculos e ordenação; a quantidade é semanticamente numérica. Incorreta. Percentual altera apresentação de uma magnitude numérica, não preserva a identidade textual do código de seis caracteres. Incorreta. Datas representam valores temporais e podem ser interpretadas ou convertidas automaticamente, contrariando a preservação literal do identificador.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Identificadores devem preservar caracteres; formato de apresentação numérica não equivale a tipo de dado textual.",
+              "metodologia": "Referências reais do banco consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-GRAN-Q4752625-L08. A referência GRAN Q4752625 trata proteção de intervalo; este problema exige distinguir identificadores literais, tipo numérico e formato de exibição, com zeros iniciais.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Códigos devem manter seis caracteres de texto; quantidades são números. Formato de zeros não garante tipo textual ou preservação na exportação. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "A referência GRAN Q4752625 trata proteção de intervalo; este problema exige distinguir identificadores literais, tipo numérico e formato de exibição, com zeros iniciais. Triagem textual com 267 registros anteriores de Informática (quatro módulos, nove coleções reais e DIF-030/031) e as 28 propostas: sem duplicidade exata ou candidato de trigramas ≥ 0,55. Validação global depende do CI.",
+              "curriculo": "INF-08-003; classica; Examinar limites, requisitos ou caso-limite pertinente a Entrada e tipos de dados; edição e preenchimento; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Códigos devem manter seis caracteres de texto; quantidades são números. Formato de zeros não garante tipo textual ou preservação na exportação.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "A referência GRAN Q4752625 trata proteção de intervalo; este problema exige distinguir identificadores literais, tipo numérico e formato de exibição, com zeros iniciais.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; reconstruir a partir de fonte confiável ou regra de comprimento confirmada.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-08-lessons.js; aula INF-08-003; Google Docs Editors Help, Format numbers in a spreadsheet — https://support.google.com/docs/answer/56470?hl=en-en-2; Google Docs Editors Help, Edit & format a spreadsheet — https://support.google.com/docs/answer/46973?hl=en; Referências metodológicas (não fontes teóricas): Q-REAL-INF-GRAN-Q4752625-L08"
+          }
+        },
+        {
+          "planoId": "2F-INF-08-04",
+          "id": "Q-INF-08-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I verdadeira: 0,075 exibe 7,5%. II falsa: 7,5 formatado em percentual exibe 750%, sem mudar valor. III verdadeira: formato pode arredondar somente a exibição.",
+              "distratores": "Confundir arredondamento visual e formatação com alteração da magnitude. Incorreta. I é verdadeira, mas II confunde exibição em porcentagem com transformação da magnitude numérica original de B2. Incorreta. III é válida; II é falsa porque 7,5 sob formato percentual corresponde a 750%, não a valor interno 0,075. Incorreta. II é falsa: o formato altera a apresentação do número 7,5 sem convertê-lo na fração 0,075. Incorreta. A presença de II invalida a combinação; a formatação de percentual e moeda controla principalmente a exibição.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Formatação percentual multiplica por cem na exibição; casas decimais e moeda controlam representação, não necessariamente o valor armazenado.",
+              "metodologia": "Referências reais do banco consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-CRAPR-2026-17. A referência CRA-PR protege índices; o item novo julga representação percentual e monetária com três valores e distingue apresentação e magnitude.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I verdadeira: 0,075 exibe 7,5%. II falsa: 7,5 formatado em percentual exibe 750%, sem mudar valor. III verdadeira: formato pode arredondar somente a exibição. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "A referência CRA-PR protege índices; o item novo julga representação percentual e monetária com três valores e distingue apresentação e magnitude. Triagem textual com 267 registros anteriores de Informática (quatro módulos, nove coleções reais e DIF-030/031) e as 28 propostas: sem duplicidade exata ou candidato de trigramas ≥ 0,55. Validação global depende do CI.",
+              "curriculo": "INF-08-004; afirmacoes; Julgar proposições sobre Formatação de números, datas, moedas e percentuais, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I verdadeira: 0,075 exibe 7,5%. II falsa: 7,5 formatado em percentual exibe 750%, sem mudar valor. III verdadeira: formato pode arredondar somente a exibição.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "A referência CRA-PR protege índices; o item novo julga representação percentual e monetária com três valores e distingue apresentação e magnitude.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "0,075 ou entrada percentual equivalente.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-08-lessons.js; aula INF-08-004; Google Docs Editors Help, Format numbers in a spreadsheet — https://support.google.com/docs/answer/56470?hl=en-en-2; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CRAPR-2026-17"
+          }
+        },
+        {
+          "planoId": "2F-INF-08-05",
+          "id": "Q-INF-08-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "V F V V: faixa restrita bloqueia edição não autorizada; aviso não impede; ocultação não garante sigilo e proteção não impede toda cópia.",
+              "distratores": "Usar ocultação ou aviso como garantia de confidencialidade ou bloqueio efetivo. Incorreta. A segunda é falsa porque o aviso permite prosseguir; a quarta é verdadeira, pois proteger edição não equivale a proteção de conteúdo contra leitura. Incorreta. A primeira é verdadeira para restrição efetiva a pessoas autorizadas, diferentemente da configuração que apenas exibe aviso. Incorreta. A terceira é verdadeira: ocultação da aba é organização visual, não barreira de confidencialidade perante editores do arquivo. Incorreta. A primeira e a terceira são verdadeiras, e a segunda ignora a diferença entre alerta e restrição de edição.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Proteção de faixa restringe edição conforme configuração; aviso, ocultação e controle de acesso ao arquivo são mecanismos distintos.",
+              "metodologia": "Referências reais do banco consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-CRAPR-2026-17. Em vez de identificar o recurso de proteção da aba da questão CRA-PR, julga efeito de restrição, aviso, ocultação e limites contra cópia, sob configurações explicitadas.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: V F V V: faixa restrita bloqueia edição não autorizada; aviso não impede; ocultação não garante sigilo e proteção não impede toda cópia. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Em vez de identificar o recurso de proteção da aba da questão CRA-PR, julga efeito de restrição, aviso, ocultação e limites contra cópia, sob configurações explicitadas. Triagem textual com 267 registros anteriores de Informática (quatro módulos, nove coleções reais e DIF-030/031) e as 28 propostas: sem duplicidade exata ou candidato de trigramas ≥ 0,55. Validação global depende do CI.",
+              "curriculo": "INF-08-005; vfseq; Interpretar detalhe relevante de Organização, compartilhamento e proteção básica; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "V F V V: faixa restrita bloqueia edição não autorizada; aviso não impede; ocultação não garante sigilo e proteção não impede toda cópia.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Em vez de identificar o recurso de proteção da aba da questão CRA-PR, julga efeito de restrição, aviso, ocultação e limites contra cópia, sob configurações explicitadas.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; separar dados em arquivo com controle de acesso apropriado.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-08-lessons.js; aula INF-08-005; Google Docs Editors Help, Protect, hide and edit sheets — https://support.google.com/docs/answer/1218656?hl=en-to; Google Drive Help, Share and manage access to files and folders — https://support.google.com/drive/answer/7166529; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CRAPR-2026-17"
+          }
+        },
+        {
+          "planoId": "2F-INF-08-06",
+          "id": "Q-INF-08-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Qualificar a aba 'Dados brutos' e copiar referência relativa B4 uma linha abaixo produz B5, mantendo a aba.",
+              "distratores": "Omitir o nome da aba ou fixar referência que deveria avançar. Incorreta. Sem qualificação de aba, as referências apontam para a grade de Painel, não para o conjunto de dados requerido. Incorreta. A referência $B$4 é absoluta; copiar abaixo a mantém em B4, portanto o resultado proposto não decorre da operação. Incorreta. Nome de aba com espaço requer delimitação apropriada por aspas simples na sintaxe apresentada, não essa referência sem delimitação. Incorreta. Copiar verticalmente a fórmula mantém a aba de origem especificada; o nome da aba não muda para Painel automaticamente.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Referência qualificada identifica outra aba do mesmo arquivo; deslocamento relativo ajusta a coordenada, mantendo a aba indicada.",
+              "metodologia": "Referências reais do banco consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-CRAPR-2026-17. A referência CRA-PR trabalha abas e restrição de edição; o novo item exige referência qualificada a nome com espaço e ajuste de coordenada em cópia.",
+              "dificuldade": "Integrar conceitos em etapas: Qualificar a aba 'Dados brutos' e copiar referência relativa B4 uma linha abaixo produz B5, mantendo a aba. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "A referência CRA-PR trabalha abas e restrição de edição; o novo item exige referência qualificada a nome com espaço e ajuste de coordenada em cópia. Triagem textual com 267 registros anteriores de Informática (quatro módulos, nove coleções reais e DIF-030/031) e as 28 propostas: sem duplicidade exata ou candidato de trigramas ≥ 0,55. Validação global depende do CI.",
+              "curriculo": "INF-08-001; classica; Integrar Planilhas, abas, linhas, colunas e células a Endereços, intervalos e referências relativas em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Qualificar a aba 'Dados brutos' e copiar referência relativa B4 uma linha abaixo produz B5, mantendo a aba.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "A referência CRA-PR trabalha abas e restrição de edição; o novo item exige referência qualificada a nome com espaço e ajuste de coordenada em cópia.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "'Dados brutos'!$B$4.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-08-lessons.js; aula INF-08-001; Google Docs Editors Help, Reference data from other sheets — https://support.google.com/docs/answer/75943?hl=en-NP; Google Docs Editors Help, Conditional formatting rules (referências relativas e absolutas) — https://support.google.com/docs/answer/78413?hl=en; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CRAPR-2026-17"
+          }
+        },
+        {
+          "planoId": "2F-INF-08-07",
+          "id": "Q-INF-08-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Usar B2 relativo e $C$1 absoluto: 2×7,5=15, 3×7,5=22,5, 4×7,5=30. Preservar A como identificador textual.",
+              "distratores": "Usar código como quantidade ou travar a referência errada durante o preenchimento. Incorreta. A contém identificadores, não quantidades, e converter códigos em números pode perder zeros iniciais sem atender ao cálculo desejado. Incorreta. C1 é relativa; na cópia para D3 passaria a C2, que não contém a tarifa fixa estabelecida. Incorreta. $B$2 permanece a mesma quantidade 2 em todas as linhas, produzindo 15 repetidamente em vez dos custos individuais. Incorreta. Preencher a coluna A substituiria os identificadores por resultados calculados, contrariando a exigência de preservação dos códigos.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Tipo de dado e referência determinam o significado do cálculo; referência absoluta permite reutilizar parâmetro constante.",
+              "metodologia": "Referências reais do banco consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-CRAPR-2026-17. A referência CRA-PR trata parâmetros de uma aba protegida; o cenário novo combina tipo textual de códigos, tarifa absoluta e quantidades relativas com três resultados calculados.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Usar B2 relativo e $C$1 absoluto: 2×7,5=15, 3×7,5=22,5, 4×7,5=30. Preservar A como identificador textual. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "A referência CRA-PR trata parâmetros de uma aba protegida; o cenário novo combina tipo textual de códigos, tarifa absoluta e quantidades relativas com três resultados calculados. Triagem textual com 267 registros anteriores de Informática (quatro módulos, nove coleções reais e DIF-030/031) e as 28 propostas: sem duplicidade exata ou candidato de trigramas ≥ 0,55. Validação global depende do CI.",
+              "curriculo": "INF-08-002; classica; Resolver situação nova sobre Endereços, intervalos e referências relativas articulada a Entrada e tipos de dados; edição e preenchimento em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Usar B2 relativo e $C$1 absoluto: 2×7,5=15, 3×7,5=22,5, 4×7,5=30. Preservar A como identificador textual.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "A referência CRA-PR trata parâmetros de uma aba protegida; o cenário novo combina tipo textual de códigos, tarifa absoluta e quantidades relativas com três resultados calculados.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "32, pois B4 vale 4.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-08-lessons.js; aula INF-08-002; Google Docs Editors Help, Edit & format a spreadsheet — https://support.google.com/docs/answer/46973?hl=en; Google Docs Editors Help, Conditional formatting rules (referências relativas e absolutas) — https://support.google.com/docs/answer/78413?hl=en; Google Docs Editors Help, Automatically create a series or list — https://support.google.com/docs/answer/75509?hl=en-001; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CRAPR-2026-17"
+          }
+        }
+      ]
     }
   ]
 }
