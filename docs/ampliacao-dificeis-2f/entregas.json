@@ -20170,6 +20170,1294 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-034",
+      "disciplina": "inf",
+      "modulos": [
+        "INF-09",
+        "INF-10"
+      ],
+      "arquivos": [
+        "disciplinas/inf/js/data/expansao-2f/dif-034.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-INF-09-01",
+          "id": "Q-INF-09-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "20/4=5; 120−5=115; (120−20)/4=25. Conferido por cálculo aritmético independente do texto da alternativa.",
+              "distratores": "Confundir ausência de mensagem de erro com cálculo correto. Incorreta. A divisão tem precedência sobre a subtração, ainda que o operador de subtração apareça primeiro. Incorreta. 120/(20+4)=5, mas essa expressão soma desconto e quantidade, grandezas com funções diferentes. Incorreta. Referências existentes e operadores válidos podem coexistir; o erro é de modelagem, não de referência. Incorreta. O divisor participa normalmente da expressão, reduzindo o desconto a 5 antes da subtração.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Precedência e correção semântica são verificações distintas.",
+              "metodologia": "Referências reais consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-GRAN-Q4394698-L08. Referência GRAN Q4394698 discute média condicionada; caso novo verifica precedência e erro semântico de cálculo unitário com números próprios.",
+              "dificuldade": "Diferenciar conceitos próximos: 20/4=5; 120−5=115; (120−20)/4=25. Conferido por cálculo aritmético independente do texto da alternativa. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Referência GRAN Q4394698 discute média condicionada; caso novo verifica precedência e erro semântico de cálculo unitário com números próprios. Triagem textual com 295 registros anteriores de Informática e 28 propostas sem duplicidade exata ou candidato de trigramas ≥ 0,55; verificação cumulativa global pelo CI.",
+              "curriculo": "INF-09-001; classica; Contrastar Fórmulas, operadores e ordem de precedência com conceito próximo (Erros de fórmula, diagnóstico e conferência); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "20/4=5; 120−5=115; (120−20)/4=25. Conferido por cálculo aritmético independente do texto da alternativa.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência GRAN Q4394698 discute média condicionada; caso novo verifica precedência e erro semântico de cálculo unitário com números próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a divisão por zero precisa de tratamento conforme a regra de negócio.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-09-lessons.js; aula INF-09-001; Google Docs Editors Help — Google Sheets function list: https://support.google.com/docs/table/25273/; Google Docs Editors Help — Add formulas & functions: https://support.google.com/docs/answer/46977?hl=en; Referências metodológicas (não fontes teóricas): Q-REAL-INF-GRAN-Q4394698-L08"
+          }
+        },
+        {
+          "planoId": "2F-INF-09-02",
+          "id": "Q-INF-09-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Em E5, =$B5*E$2=6×8=48; em D4, 4×5=20. A coluna B e linha 2 ficam fixas.",
+              "distratores": "Fixar toda a célula quando apenas um eixo deve ser constante. Incorreta. Ao copiar para E5, B3 vira D5 e a tarifa continua C2; perde-se a referência à quantidade da coluna B. Incorreta. A quantidade permanece B3=2; com a tarifa E2=8 o produto fica 16, não 48. Incorreta. A quantidade avança a B5=6, mas a tarifa permanece C2=3 e o produto é 18. Incorreta. A linha da quantidade fica presa à 3 e a tarifa passa a E4 ao copiar, em vez de usar o cabeçalho E2.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Referências mistas fixam apenas o eixo marcado por cifrão.",
+              "metodologia": "Referências reais consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-GRAN-Q4320885-L08; Q-REAL-INF-GRAN-Q4394698-L08. Referência GRAN Q4320885 calcula desconto sobre soma; novo problema usa matriz bidimensional, duas referências mistas e verificação de célula de destino.",
+              "dificuldade": "Aplicar em contexto inédito: Em E5, =$B5*E$2=6×8=48; em D4, 4×5=20. A coluna B e linha 2 ficam fixas. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Referência GRAN Q4320885 calcula desconto sobre soma; novo problema usa matriz bidimensional, duas referências mistas e verificação de célula de destino. Triagem textual com 295 registros anteriores de Informática e 28 propostas sem duplicidade exata ou candidato de trigramas ≥ 0,55; verificação cumulativa global pelo CI.",
+              "curriculo": "INF-09-002; classica; Selecionar aplicação válida de Referências relativas, absolutas e mistas em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Em E5, =$B5*E$2=6×8=48; em D4, 4×5=20. A coluna B e linha 2 ficam fixas.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência GRAN Q4320885 calcula desconto sobre soma; novo problema usa matriz bidimensional, duas referências mistas e verificação de célula de destino.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "4×5=20.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-09-lessons.js; aula INF-09-002; Google Docs Editors Help — Add formulas & functions: https://support.google.com/docs/answer/46977?hl=en; Google Docs Editors Help — conditional formatting: https://support.google.com/docs/answer/78413?hl=en; Referências metodológicas (não fontes teóricas): Q-REAL-INF-GRAN-Q4320885-L08; Q-REAL-INF-GRAN-Q4394698-L08"
+          }
+        },
+        {
+          "planoId": "2F-INF-09-03",
+          "id": "Q-INF-09-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "C2=5 produz 0/5=0; C3=0 aciona ramo Sem base. Testar denominador preserva a semântica.",
+              "distratores": "Mascarar ausência de base como zero. Incorreta. Numerador zero com divisor positivo é válido; esse teste ainda permite divisão por zero na segunda linha. Incorreta. IFERROR produz zero também quando o divisor é zero, confundindo estados que a regra exige separar. Incorreta. Com C3=0 retornaria 12, contagem bruta, e não produtividade por unidade de base. Incorreta. Somar um ao divisor altera cálculos válidos: 10/5=2, enquanto 10/6 é aproximadamente 1,67.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Tratamento de erro deve respeitar o significado do indicador.",
+              "metodologia": "Referências reais consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-GRAN-Q4394698-L08. Referência GRAN Q4394698 discute possibilidade de média por critério; aqui a regra de negócio separa zero numérico de ausência de denominador.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: C2=5 produz 0/5=0; C3=0 aciona ramo Sem base. Testar denominador preserva a semântica. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Referência GRAN Q4394698 discute possibilidade de média por critério; aqui a regra de negócio separa zero numérico de ausência de denominador. Triagem textual com 295 registros anteriores de Informática e 28 propostas sem duplicidade exata ou candidato de trigramas ≥ 0,55; verificação cumulativa global pelo CI.",
+              "curriculo": "INF-09-005; classica; Examinar limites, requisitos ou caso-limite pertinente a Erros de fórmula, diagnóstico e conferência; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "C2=5 produz 0/5=0; C3=0 aciona ramo Sem base. Testar denominador preserva a semântica.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência GRAN Q4394698 discute possibilidade de média por critério; aqui a regra de negócio separa zero numérico de ausência de denominador.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sem base.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-09-lessons.js; aula INF-09-005; Google Docs Editors Help — Google Sheets function list: https://support.google.com/docs/table/25273/; Google Docs Editors Help — Add formulas & functions: https://support.google.com/docs/answer/46977?hl=en; Google Docs Editors Help — spreadsheet locale and calculation settings: https://support.google.com/docs/answer/58515?hl=en; Referências metodológicas (não fontes teóricas): Q-REAL-INF-GRAN-Q4394698-L08"
+          }
+        },
+        {
+          "planoId": "2F-INF-09-04",
+          "id": "Q-INF-09-003-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I e III verdadeiras: 8+0+12−4=16, média 4, extremos −4 e 12. II falsa: quatro números.",
+              "distratores": "Usar quantidade de linhas como denominador da média. Incorreta. I procede, mas II confunde célula vazia com zero numérico explicitamente armazenado, que é contado. Incorreta. III procede; II é falsa porque a contagem numérica desconsidera tanto texto quanto vazio real. Incorreta. II é falsa: somente quatro células têm números, inclusive o zero armazenado explicitamente. Incorreta. II invalida o conjunto apesar de I e III representarem soma, média e extremos corretamente.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Agregações numéricas sobre intervalos ignoram texto e vazio real; zero numérico integra a amostra.",
+              "metodologia": "Referências reais consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-GRAN-Q4314442-L08; Q-REAL-INF-GRAN-Q4394698-L08. Referência GRAN Q4314442 distingue média e soma; novo conjunto mistura zero, negativo, texto e vazio e exige avaliar simultaneamente agregações.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I e III verdadeiras: 8+0+12−4=16, média 4, extremos −4 e 12. II falsa: quatro números. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Referência GRAN Q4314442 distingue média e soma; novo conjunto mistura zero, negativo, texto e vazio e exige avaliar simultaneamente agregações. Triagem textual com 295 registros anteriores de Informática e 28 propostas sem duplicidade exata ou candidato de trigramas ≥ 0,55; verificação cumulativa global pelo CI.",
+              "curriculo": "INF-09-003; afirmacoes; Julgar proposições sobre SOMA, MÉDIA, MÍNIMO, MÁXIMO e CONTAGEM, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I e III verdadeiras: 8+0+12−4=16, média 4, extremos −4 e 12. II falsa: quatro números.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência GRAN Q4314442 distingue média e soma; novo conjunto mistura zero, negativo, texto e vazio e exige avaliar simultaneamente agregações.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "(16+4)/5=4.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-09-lessons.js; aula INF-09-003; Google Docs Editors Help — Google Sheets function list: https://support.google.com/docs/table/25273/; Referências metodológicas (não fontes teóricas): Q-REAL-INF-GRAN-Q4314442-L08; Q-REAL-INF-GRAN-Q4394698-L08"
+          }
+        },
+        {
+          "planoId": "2F-INF-09-05",
+          "id": "Q-INF-09-004-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "V V F V: 3 estados Pago; 80+20+0=100; 0>0 é falso; apenas dois pagos têm valor positivo.",
+              "distratores": "Confundir critério textual de estado com condição numérica. Incorreta. A segunda proposição é verdadeira pela soma dos valores associados aos estados; a terceira é falsa pelo teste estrito. Incorreta. A primeira é verdadeira porque o critério Pago encontra três linhas, inclusive a de valor zero. Incorreta. A terceira é falsa porque 0>0 não se verifica; a quarta é verdadeira pela diferença de critérios. Incorreta. As duas primeiras são verdadeiras: estado textual determina a seleção para contagem e soma, independentemente do zero.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. COUNTIF conta correspondências; SUMIF soma valores relacionados; IF seleciona resultado conforme condição.",
+              "metodologia": "Referências reais consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-GRAN-Q4394698-L08. Referência GRAN Q4394698 aborda critérios de média; novo cenário compara contagem, soma por estado e teste lógico, inclusive pagamento de valor zero.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: V V F V: 3 estados Pago; 80+20+0=100; 0>0 é falso; apenas dois pagos têm valor positivo. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Referência GRAN Q4394698 aborda critérios de média; novo cenário compara contagem, soma por estado e teste lógico, inclusive pagamento de valor zero. Triagem textual com 295 registros anteriores de Informática e 28 propostas sem duplicidade exata ou candidato de trigramas ≥ 0,55; verificação cumulativa global pelo CI.",
+              "curriculo": "INF-09-004; vfseq; Interpretar detalhe relevante de SE e condições lógicas; CONT.SE e SOMASE; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "V V F V: 3 estados Pago; 80+20+0=100; 0>0 é falso; apenas dois pagos têm valor positivo.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência GRAN Q4394698 aborda critérios de média; novo cenário compara contagem, soma por estado e teste lógico, inclusive pagamento de valor zero.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "150.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-09-lessons.js; aula INF-09-004; Google Docs Editors Help — Google Sheets function list: https://support.google.com/docs/table/25273/; Google Docs Editors Help — spreadsheet locale and calculation settings: https://support.google.com/docs/answer/58515?hl=en; Referências metodológicas (não fontes teóricas): Q-REAL-INF-GRAN-Q4394698-L08"
+          }
+        },
+        {
+          "planoId": "2F-INF-09-06",
+          "id": "Q-INF-09-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "100−80/80=99, exibível como 9900%; (100−80)/80=0,25, exibível como 25%.",
+              "distratores": "Confundir valor interno, apresentação percentual e denominador. Incorreta. Formatação altera a apresentação, não a precedência dos operadores; a expressão original continua calculando 99. Incorreta. O número 99 corresponde a 9900%; dividir a diferença por C2=100 calcula 20% sobre a base final. Incorreta. Reutilizar referência é permitido e o divisor informado é 80, não zero, portanto não ocorre esse erro. Incorreta. A expressão não calcula a diferença isolada; formatação decimal tampouco muda a magnitude para 0,25.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Variação relativa usa diferença dividida pela base; precedência e exibição são etapas distintas.",
+              "metodologia": "Referências reais consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-GRAN-Q4394698-L08. Referência GRAN Q4394698 trata médias; novo cálculo contrasta precedência, variação relativa e representação percentual, em duas etapas.",
+              "dificuldade": "Integrar conceitos em etapas: 100−80/80=99, exibível como 9900%; (100−80)/80=0,25, exibível como 25%. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Referência GRAN Q4394698 trata médias; novo cálculo contrasta precedência, variação relativa e representação percentual, em duas etapas. Triagem textual com 295 registros anteriores de Informática e 28 propostas sem duplicidade exata ou candidato de trigramas ≥ 0,55; verificação cumulativa global pelo CI.",
+              "curriculo": "INF-09-001; classica; Integrar Fórmulas, operadores e ordem de precedência a Erros de fórmula, diagnóstico e conferência em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "100−80/80=99, exibível como 9900%; (100−80)/80=0,25, exibível como 25%.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência GRAN Q4394698 trata médias; novo cálculo contrasta precedência, variação relativa e representação percentual, em duas etapas.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "−20%.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-09-lessons.js; aula INF-09-001; Google Docs Editors Help — Add formulas & functions: https://support.google.com/docs/answer/46977?hl=en; Google Docs Editors Help — spreadsheet locale and calculation settings: https://support.google.com/docs/answer/58515?hl=en; Referências metodológicas (não fontes teóricas): Q-REAL-INF-GRAN-Q4394698-L08"
+          }
+        },
+        {
+          "planoId": "2F-INF-09-07",
+          "id": "Q-INF-09-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Copiar B6 para C6 desloca intervalo para C2:C4 e conserva $F$1. (2+8+2)/3×0,5=2.",
+              "distratores": "Fixar o intervalo que deveria mudar ou usar soma no lugar de média. Incorreta. SUM retorna 12 na coluna C e o produto é 6; soma não é média. Incorreta. O intervalo absoluto permanece na coluna B, cuja média é 20/3; vezes 0,5 dá 10/3. Incorreta. F1 sem cifrões torna-se G1 na cópia horizontal; não há garantia do fator requerido. Incorreta. COUNT retorna três valores numéricos e o produto 1,5 não representa a média das magnitudes.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Agregação adequada e parâmetro fixo permitem reproduzir cálculos por coluna.",
+              "metodologia": "Referências reais consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-GRAN-Q4320885-L08; Q-REAL-INF-GRAN-Q4394698-L08. Referência GRAN Q4320885 usa soma e desconto fixo; caso novo exige média por coluna e fator absoluto durante cópia horizontal.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Copiar B6 para C6 desloca intervalo para C2:C4 e conserva $F$1. (2+8+2)/3×0,5=2. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Referência GRAN Q4320885 usa soma e desconto fixo; caso novo exige média por coluna e fator absoluto durante cópia horizontal. Triagem textual com 295 registros anteriores de Informática e 28 propostas sem duplicidade exata ou candidato de trigramas ≥ 0,55; verificação cumulativa global pelo CI.",
+              "curriculo": "INF-09-002; classica; Resolver situação nova sobre Referências relativas, absolutas e mistas articulada a SOMA, MÉDIA, MÍNIMO, MÁXIMO e CONTAGEM em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Copiar B6 para C6 desloca intervalo para C2:C4 e conserva $F$1. (2+8+2)/3×0,5=2.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência GRAN Q4320885 usa soma e desconto fixo; caso novo exige média por coluna e fator absoluto durante cópia horizontal.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "3.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-09-lessons.js; aula INF-09-002; Google Docs Editors Help — Google Sheets function list: https://support.google.com/docs/table/25273/; Google Docs Editors Help — conditional formatting: https://support.google.com/docs/answer/78413?hl=en; Referências metodológicas (não fontes teóricas): Q-REAL-INF-GRAN-Q4320885-L08; Q-REAL-INF-GRAN-Q4394698-L08"
+          }
+        },
+        {
+          "planoId": "2F-INF-10-01",
+          "id": "Q-INF-10-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Filtrar mantém registros não exibidos; ordenar registros completos mantém pares; validação com rejeição controla entradas.",
+              "distratores": "Confundir ocultação com exclusão ou cor com bloqueio. Incorreta. Ordenar coluna isolada pode dissociar prazo e ID; a cor identifica valores mas não rejeita entradas. Incorreta. Excluir registros viola preservação e formatação condicional altera aparência, sem estabelecer bloqueio de entrada. Incorreta. Proteção integral impede edições legítimas e ordenar IDs isolados pode romper a associação entre campos. Incorreta. Validação controla admissibilidade de entrada, não substitui seleção de linhas exibidas nem sua ordenação.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Filtro, ordenação e validação são operações diferentes e complementares.",
+              "metodologia": "Referências reais consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-GRAN-Q4328942-L08; Q-REAL-INF-UNIFAP-2026-13. Referência GRAN Q4328942 seleciona gráfico de setores; novo problema distingue filtro, ordenação de registros e validação restritiva, por aplicação.",
+              "dificuldade": "Diferenciar conceitos próximos: Filtrar mantém registros não exibidos; ordenar registros completos mantém pares; validação com rejeição controla entradas. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Referência GRAN Q4328942 seleciona gráfico de setores; novo problema distingue filtro, ordenação de registros e validação restritiva, por aplicação. Triagem textual com 295 registros anteriores de Informática e 28 propostas sem duplicidade exata ou candidato de trigramas ≥ 0,55; verificação cumulativa global pelo CI.",
+              "curriculo": "INF-10-001; classica; Contrastar Classificação e filtros de dados com conceito próximo (Validação de dados e formatação condicional); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Filtrar mantém registros não exibidos; ordenar registros completos mantém pares; validação com rejeição controla entradas.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência GRAN Q4328942 seleciona gráfico de setores; novo problema distingue filtro, ordenação de registros e validação restritiva, por aplicação.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Uma visualização de filtro apropriada.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-10-lessons.js; aula INF-10-001; Google Docs Editors Help — sort & filter: https://support.google.com/docs/answer/3540681?hl=en; Google Docs Editors Help — dropdown list: https://support.google.com/docs/answer/186103?co=GENIE.Platform%3DDesktop&hl=en-en; Google Workspace Learning Center — format & clean up data: https://support.google.com/a/users/answer/9604139?hl=en-IE&rd=1; Referências metodológicas (não fontes teóricas): Q-REAL-INF-GRAN-Q4328942-L08; Q-REAL-INF-UNIFAP-2026-13"
+          }
+        },
+        {
+          "planoId": "2F-INF-10-02",
+          "id": "Q-INF-10-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Domínio de entrada [0,100]; regra visual exige valor numérico inferior a 60; vazio não deve ser destacado.",
+              "distratores": "Confundir limite de alerta com limite de validade. Incorreta. Formatação condicional não rejeita entradas; a regra visual deve tratar notas válidas de acordo com o objetivo. Incorreta. Notas de zero até menos de 60 são válidas pelo enunciado, embora exijam destaque; seriam rejeitadas indevidamente. Incorreta. Uma lista restritiva de duas opções admite somente os valores listados, não todos os números intermediários. Incorreta. Filtro modifica visibilidade e proteção integral impede lançamentos legítimos; não atendem aos dois critérios definidos.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Validação define admissibilidade; formatação condicional define aparência conforme regra.",
+              "metodologia": "Referências reais consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-GRAN-Q4328942-L08; Q-REAL-INF-CASAN-2026-30. Referência GRAN Q4328942 trata visualização; novo item separa domínio válido, alerta visual e tratamento de vazios.",
+              "dificuldade": "Aplicar em contexto inédito: Domínio de entrada [0,100]; regra visual exige valor numérico inferior a 60; vazio não deve ser destacado. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Referência GRAN Q4328942 trata visualização; novo item separa domínio válido, alerta visual e tratamento de vazios. Triagem textual com 295 registros anteriores de Informática e 28 propostas sem duplicidade exata ou candidato de trigramas ≥ 0,55; verificação cumulativa global pelo CI.",
+              "curriculo": "INF-10-002; classica; Selecionar aplicação válida de Validação de dados e formatação condicional em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Domínio de entrada [0,100]; regra visual exige valor numérico inferior a 60; vazio não deve ser destacado.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência GRAN Q4328942 trata visualização; novo item separa domínio válido, alerta visual e tratamento de vazios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; viola a regra de entrada.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-10-lessons.js; aula INF-10-002; Google Workspace Learning Center — format & clean up data: https://support.google.com/a/users/answer/9604139?hl=en-IE&rd=1; Google Docs Editors Help — conditional formatting: https://support.google.com/docs/answer/78413?hl=en; Referências metodológicas (não fontes teóricas): Q-REAL-INF-GRAN-Q4328942-L08; Q-REAL-INF-CASAN-2026-30"
+          }
+        },
+        {
+          "planoId": "2F-INF-10-03",
+          "id": "Q-INF-10-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Três campos: 00037, Taxa; segunda via, 12,50. Aspas protegem delimitador interno; código é texto, valor é número.",
+              "distratores": "Confundir separador decimal e delimitador estrutural. Incorreta. Divisão indiscriminada fragmenta a descrição; conversão numérica pode eliminar zeros e não preserva texto. Incorreta. A vírgula é decimal neste exemplo, não delimitador; usá-la como separador romperia o valor informado. Incorreta. Descrição é texto; formato monetário não reconstrói dados perdidos nem campos separados de forma incorreta. Incorreta. CSV representa texto delimitado, sem conservar automaticamente tipos e gráficos; conferir a interpretação é indispensável.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Importação exige reconhecer delimitador, aspas, localidade e tipo de coluna.",
+              "metodologia": "Referências reais consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-GRAN-Q4328942-L08; Q-REAL-INF-CRAPR-2026-17. Referência GRAN Q4328942 trabalha visualização de dados prontos; aqui exige interpretar delimitador, aspas, vírgula decimal e identificador literal.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Três campos: 00037, Taxa; segunda via, 12,50. Aspas protegem delimitador interno; código é texto, valor é número. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Referência GRAN Q4328942 trabalha visualização de dados prontos; aqui exige interpretar delimitador, aspas, vírgula decimal e identificador literal. Triagem textual com 295 registros anteriores de Informática e 28 propostas sem duplicidade exata ou candidato de trigramas ≥ 0,55; verificação cumulativa global pelo CI.",
+              "curriculo": "INF-10-004; classica; Examinar limites, requisitos ou caso-limite pertinente a Importação e obtenção de dados externos; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Três campos: 00037, Taxa; segunda via, 12,50. Aspas protegem delimitador interno; código é texto, valor é número.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência GRAN Q4328942 trabalha visualização de dados prontos; aqui exige interpretar delimitador, aspas, vírgula decimal e identificador literal.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Usar fonte ou regra confirmada de cinco caracteres e conferir.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-10-lessons.js; aula INF-10-004; Google Docs Editors Help — data ingestion: https://support.google.com/docs/answer/12236443?hl=en; Google Docs Editors Help — spreadsheet locale and calculation settings: https://support.google.com/docs/answer/58515?hl=en; Referências metodológicas (não fontes teóricas): Q-REAL-INF-GRAN-Q4328942-L08; Q-REAL-INF-CRAPR-2026-17"
+          }
+        },
+        {
+          "planoId": "2F-INF-10-04",
+          "id": "Q-INF-10-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I e III verdadeiras; II falsa porque escala reduzida não garante legibilidade. Restringir a área e conferir a prévia.",
+              "distratores": "Presumir que uma página única é sempre a melhor saída. Incorreta. I é verdadeira, mas escala de página única não garante fonte suficientemente grande nem leitura dos dados. Incorreta. III é válida, porém II confunde caber fisicamente no papel com manter legibilidade do relatório. Incorreta. II é falsa: tabela extensa pode caber em uma página apenas com redução excessiva da escala. Incorreta. A inclusão de II invalida o conjunto apesar da seleção e da repetição do cabeçalho estarem corretas.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Área, escala e repetição de cabeçalho são controles diferentes.",
+              "metodologia": "Referências reais consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-GRAN-Q4328942-L08; Q-REAL-INF-CRAPR-2026-16. Referência GRAN Q4328942 pede tipo de gráfico; proposições inéditas distinguem área de impressão, escala e repetição de cabeçalho.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I e III verdadeiras; II falsa porque escala reduzida não garante legibilidade. Restringir a área e conferir a prévia. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Referência GRAN Q4328942 pede tipo de gráfico; proposições inéditas distinguem área de impressão, escala e repetição de cabeçalho. Triagem textual com 295 registros anteriores de Informática e 28 propostas sem duplicidade exata ou candidato de trigramas ≥ 0,55; verificação cumulativa global pelo CI.",
+              "curriculo": "INF-10-005; afirmacoes; Julgar proposições sobre Layout, impressão, exportação e revisão dos resultados, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I e III verdadeiras; II falsa porque escala reduzida não garante legibilidade. Restringir a área e conferir a prévia.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência GRAN Q4328942 pede tipo de gráfico; proposições inéditas distinguem área de impressão, escala e repetição de cabeçalho.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Rever seleção e área antes de exportar.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-10-lessons.js; aula INF-10-005; Google Docs Editors Help — print from Google Sheets: https://support.google.com/docs/answer/7663148?hl=en-TT; Referências metodológicas (não fontes teóricas): Q-REAL-INF-GRAN-Q4328942-L08; Q-REAL-INF-CRAPR-2026-16"
+          }
+        },
+        {
+          "planoId": "2F-INF-10-05",
+          "id": "Q-INF-10-003-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "V V F V: série mensal, composição 100, queda 25→18 e comparação por barras.",
+              "distratores": "Interpretar extremos como se representassem todos os pontos. Incorreta. A segunda é verdadeira porque setores formam partes sem sobreposição do total; a terceira é falsa pela queda em março. Incorreta. A primeira é verdadeira: meses ordenados constituem série temporal e linhas permitem acompanhar suas variações. Incorreta. A terceira é falsa pela queda entre fevereiro e março; a quarta é verdadeira pela escala comum das barras. Incorreta. As duas primeiras são verdadeiras pelas diferentes finalidades dos gráficos; aumento entre extremos não implica crescimento contínuo.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Escolher gráfico conforme estrutura dos dados e objetivo; tendência final não implica monotonicidade.",
+              "metodologia": "Referências reais consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-GRAN-Q4328942-L08; Q-REAL-INF-CRAPR-2026-16. Referência GRAN Q4328942 pede representação de proporções; nova sequência integra série temporal, partes exclusivas, comparação e ausência de monotonicidade.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: V V F V: série mensal, composição 100, queda 25→18 e comparação por barras. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Referência GRAN Q4328942 pede representação de proporções; nova sequência integra série temporal, partes exclusivas, comparação e ausência de monotonicidade. Triagem textual com 295 registros anteriores de Informática e 28 propostas sem duplicidade exata ou candidato de trigramas ≥ 0,55; verificação cumulativa global pelo CI.",
+              "curriculo": "INF-10-003; vfseq; Interpretar detalhe relevante de Gráficos: seleção do tipo e leitura; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "V V F V: série mensal, composição 100, queda 25→18 e comparação por barras.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência GRAN Q4328942 pede representação de proporções; nova sequência integra série temporal, partes exclusivas, comparação e ausência de monotonicidade.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "35%.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-10-lessons.js; aula INF-10-003; Google Docs Editors Help — types of charts: https://support.google.com/docs/answer/190718; Referências metodológicas (não fontes teóricas): Q-REAL-INF-GRAN-Q4328942-L08; Q-REAL-INF-CRAPR-2026-16"
+          }
+        },
+        {
+          "planoId": "2F-INF-10-06",
+          "id": "Q-INF-10-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Pendentes em ordem 2,4,7,9: A6,A3,A5,A1; somente A6 e A3 satisfazem limite ≤4.",
+              "distratores": "Confundir critério de destaque com critério de inclusão. Incorreta. Filtrar concluídos mostra A2 e A4, não os quatro pendentes; destaque exige também a situação correta. Incorreta. Prazos 7 e 9 são válidos e devem permanecer visíveis; excluir registros contradiz a regra de seleção. Incorreta. Ordenar prazos isoladamente pode deslocá-los para IDs errados, corrompendo a associação entre campos. Incorreta. A cor modifica apresentação, mas não executa automaticamente o filtro de situação nem a ordenação por prazo.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Regra visual combina critérios; filtro e classificação operam sobre registros.",
+              "metodologia": "Referências reais consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-GRAN-Q4328942-L08; Q-REAL-INF-CASAN-2026-26. Referência GRAN Q4328942 visualiza orçamento por setor; novo caso calcula seleção, ordenação e destaque de registros de prazo sem romper pares ID/campo.",
+              "dificuldade": "Integrar conceitos em etapas: Pendentes em ordem 2,4,7,9: A6,A3,A5,A1; somente A6 e A3 satisfazem limite ≤4. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Referência GRAN Q4328942 visualiza orçamento por setor; novo caso calcula seleção, ordenação e destaque de registros de prazo sem romper pares ID/campo. Triagem textual com 295 registros anteriores de Informática e 28 propostas sem duplicidade exata ou candidato de trigramas ≥ 0,55; verificação cumulativa global pelo CI.",
+              "curriculo": "INF-10-001; classica; Integrar Classificação e filtros de dados a Validação de dados e formatação condicional em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Pendentes em ordem 2,4,7,9: A6,A3,A5,A1; somente A6 e A3 satisfazem limite ≤4.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência GRAN Q4328942 visualiza orçamento por setor; novo caso calcula seleção, ordenação e destaque de registros de prazo sem romper pares ID/campo.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "A6, A3 e A5.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-10-lessons.js; aula INF-10-001; Google Docs Editors Help — sort & filter: https://support.google.com/docs/answer/3540681?hl=en; Google Docs Editors Help — conditional formatting: https://support.google.com/docs/answer/78413?hl=en; Referências metodológicas (não fontes teóricas): Q-REAL-INF-GRAN-Q4328942-L08; Q-REAL-INF-CASAN-2026-26"
+          }
+        },
+        {
+          "planoId": "2F-INF-10-07",
+          "id": "Q-INF-10-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Validar novos dados não implica corrigir valores anteriores. Preservar fonte, verificar inconsistências, corrigir mediante evidência.",
+              "distratores": "Presumir que validação saneia automaticamente histórico. Incorreta. Criar validação não garante transformar retroativamente valores inválidos em autorizados; correção depende de evidência. Incorreta. Cor é apresentação e não muda conteúdo; sobrescrever a fonte compromete a preservação exigida. Incorreta. Aberto também é autorizado, e apagar registros sem investigar elimina dados potencialmente válidos ou recuperáveis. Incorreta. Localidade afeta convenções de interpretação e apresentação, não traduz automaticamente abreviações textuais arbitrárias.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Qualidade de dados importados requer diagnóstico rastreável; validação atua sobre entrada.",
+              "metodologia": "Referências reais consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-GRAN-Q4328942-L08; Q-REAL-INF-CASAN-2026-30. Referência GRAN Q4328942 parte de dados já organizados; cenário novo separa saneamento de dados importados, preservação de origem e validação prospectiva.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Validar novos dados não implica corrigir valores anteriores. Preservar fonte, verificar inconsistências, corrigir mediante evidência. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Referência GRAN Q4328942 parte de dados já organizados; cenário novo separa saneamento de dados importados, preservação de origem e validação prospectiva. Triagem textual com 295 registros anteriores de Informática e 28 propostas sem duplicidade exata ou candidato de trigramas ≥ 0,55; verificação cumulativa global pelo CI.",
+              "curriculo": "INF-10-002; classica; Resolver situação nova sobre Validação de dados e formatação condicional articulada a Importação e obtenção de dados externos em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Validar novos dados não implica corrigir valores anteriores. Preservar fonte, verificar inconsistências, corrigir mediante evidência.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência GRAN Q4328942 parte de dados já organizados; cenário novo separa saneamento de dados importados, preservação de origem e validação prospectiva.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; seguir regra institucional e fonte confiável.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-10-lessons.js; aula INF-10-002; Google Docs Editors Help — data ingestion: https://support.google.com/docs/answer/12236443?hl=en; Google Docs Editors Help — dropdown list: https://support.google.com/docs/answer/186103?co=GENIE.Platform%3DDesktop&hl=en-en; Google Workspace Learning Center — format & clean up data: https://support.google.com/a/users/answer/9604139?hl=en-IE&rd=1; Referências metodológicas (não fontes teóricas): Q-REAL-INF-GRAN-Q4328942-L08; Q-REAL-INF-CASAN-2026-30"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-035",
+      "disciplina": "inf",
+      "modulos": [
+        "INF-11",
+        "INF-12"
+      ],
+      "arquivos": [
+        "disciplinas/inf/js/data/expansao-2f/dif-035.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-INF-11-01",
+          "id": "Q-INF-11-002-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "DNS resolve o host comum; caminho pertence à aplicação e autorização não decorre do IP.",
+              "distratores": "Confundir nome de recurso com nome de host e resolução com autorização. Incorreta. DNS não resolve caminhos de URL; recursos distintos podem compartilhar host e endereço de rede. Incorreta. O IP identifica destino de comunicação, não determina identidade de todos os recursos nem regras de autorização. Incorreta. O caminho não é nome DNS; resolver host não autentica usuário nem autoriza acesso a recursos. Incorreta. HTTPS protege o transporte, mas não define por si só se um serviço é público ou restrito.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. URL, resolução de host e autorização são camadas distintas.",
+              "metodologia": "Referências reais consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-CRAPR-2026-20. Referência CRA-PR distingue Web e Internet; novo caso contrasta host DNS, caminho URL e autorização independente por recurso.",
+              "dificuldade": "Diferenciar conceitos próximos: DNS resolve o host comum; caminho pertence à aplicação e autorização não decorre do IP. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Referência CRA-PR distingue Web e Internet; novo caso contrasta host DNS, caminho URL e autorização independente por recurso. Triagem textual com 295 registros anteriores de Informática e 28 propostas sem duplicidade exata ou candidato de trigramas ≥ 0,55; verificação cumulativa global pelo CI.",
+              "curriculo": "INF-11-002; classica; Contrastar URLs, domínios, DNS e endereços IP com conceito próximo (Internet, intranet, extranet e World Wide Web); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "DNS resolve o host comum; caminho pertence à aplicação e autorização não decorre do IP.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência CRA-PR distingue Web e Internet; novo caso contrasta host DNS, caminho URL e autorização independente por recurso.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a autoridade e o serviço podem ser diferentes.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-11-lessons.js; aula INF-11-002; MDN — How the web works: https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works; MDN — What is a URL?: https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_URL; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CRAPR-2026-20"
+          }
+        },
+        {
+          "planoId": "2F-INF-11-02",
+          "id": "Q-INF-11-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Nome do certificado não corresponde ao host pretendido; interromper transmissão e verificar com TI.",
+              "distratores": "Tratar certificado de nome diferente como autorização genérica. Incorreta. Um certificado abrange os nomes previstos em seus campos pertinentes; parentesco de domínios não implica cobertura universal. Incorreta. HTTP não oferece a proteção de transporte de HTTPS; trocar o esquema não corrige autenticação e aumenta exposição. Incorreta. Criptografia não basta para garantir o destinatário pretendido se a verificação de identidade não foi concluída. Incorreta. Histórico local não altera o certificado apresentado pelo servidor nem corrige a divergência de nome.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. TLS protege o transporte e autentica o servidor conforme a validação do certificado.",
+              "metodologia": "Referências reais consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-EPTC-2026-34; Q-REAL-INF-CRAPR-2026-20. Referência EPTC define download; caso novo exige decidir sobre falha de identidade TLS antes de upload sensível, sem confundir criptografia e autenticação.",
+              "dificuldade": "Aplicar em contexto inédito: Nome do certificado não corresponde ao host pretendido; interromper transmissão e verificar com TI. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Referência EPTC define download; caso novo exige decidir sobre falha de identidade TLS antes de upload sensível, sem confundir criptografia e autenticação. Triagem textual com 295 registros anteriores de Informática e 28 propostas sem duplicidade exata ou candidato de trigramas ≥ 0,55; verificação cumulativa global pelo CI.",
+              "curriculo": "INF-11-003; classica; Selecionar aplicação válida de HTTP, HTTPS, conexões e certificados em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Nome do certificado não corresponde ao host pretendido; interromper transmissão e verificar com TI.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência EPTC define download; caso novo exige decidir sobre falha de identidade TLS antes de upload sensível, sem confundir criptografia e autenticação.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; ainda é preciso verificar o serviço e a finalidade.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-11-lessons.js; aula INF-11-003; MDN — Transport Layer Security: https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Transport_Layer_Security; MDN — What is a URL?: https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_URL; Referências metodológicas (não fontes teóricas): Q-REAL-INF-EPTC-2026-34; Q-REAL-INF-CRAPR-2026-20"
+          }
+        },
+        {
+          "planoId": "2F-INF-11-03",
+          "id": "Q-INF-11-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Limpar cache não exclui cookie nem invalida estado remoto nas premissas; a folha de estilos pode ser obtida novamente.",
+              "distratores": "Confundir remover recursos temporários com encerrar sessão no servidor. Incorreta. Limpar recursos locais não executa necessariamente logout nem invalida sessões de outros usuários mantidas remotamente. Incorreta. A operação especificada atinge justamente recursos em cache, e não os cookies que identificam a sessão. Incorreta. Registros no servidor estão fora do armazenamento local do navegador e não são removidos por essa operação. Incorreta. Cookie transporta informação de sessão; certificado TLS pertence a mecanismo distinto de autenticação de transporte.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Cache reutiliza recursos; cookie pode transportar identificador de sessão.",
+              "metodologia": "Referências reais consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-CRAPR-2026-20. Referência CRA-PR aborda serviços web; aqui são explicitados cookie de sessão, estado no servidor e cache de folha de estilos.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Limpar cache não exclui cookie nem invalida estado remoto nas premissas; a folha de estilos pode ser obtida novamente. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Referência CRA-PR aborda serviços web; aqui são explicitados cookie de sessão, estado no servidor e cache de folha de estilos. Triagem textual com 295 registros anteriores de Informática e 28 propostas sem duplicidade exata ou candidato de trigramas ≥ 0,55; verificação cumulativa global pelo CI.",
+              "curriculo": "INF-11-005; classica; Examinar limites, requisitos ou caso-limite pertinente a Cookies, cache, sessões e privacidade na web; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Limpar cache não exclui cookie nem invalida estado remoto nas premissas; a folha de estilos pode ser obtida novamente.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência CRA-PR aborda serviços web; aqui são explicitados cookie de sessão, estado no servidor e cache de folha de estilos.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; o estado remoto precisa continuar válido.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-11-lessons.js; aula INF-11-005; MDN — Using HTTP cookies: https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Cookies; MDN — HTTP caching: https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CRAPR-2026-20"
+          }
+        },
+        {
+          "planoId": "2F-INF-11-04",
+          "id": "Q-INF-11-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I e III verdadeiras; II falsa. 24×8/8=24 s; 12×8/2=48 s; total 72 s.",
+              "distratores": "Aplicar taxa de download à transferência de upload. Incorreta. I é verdadeira, mas II é falsa porque upload ocorre a 2 Mbit/s e exige 48 segundos. Incorreta. III é verdadeira; II é falsa porque tamanho menor não garante duração menor quando a taxa também é menor. Incorreta. II não procede: 12 MB equivalem a 96 Mbit, que a 2 Mbit/s requerem 48 segundos. Incorreta. Incluir II torna a combinação falsa, embora os cálculos de I e III estejam corretos.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Direção da transferência define qual taxa usar; bytes devem ser convertidos em bits.",
+              "metodologia": "Referências reais consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-EPTC-2026-37; Q-REAL-INF-CRAPR-2026-20. Referência EPTC avalia funcionalidades de videoconferência; proposições novas calculam tempos de upload/download assimétricos com unidades explícitas.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I e III verdadeiras; II falsa. 24×8/8=24 s; 12×8/2=48 s; total 72 s. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Referência EPTC avalia funcionalidades de videoconferência; proposições novas calculam tempos de upload/download assimétricos com unidades explícitas. Triagem textual com 295 registros anteriores de Informática e 28 propostas sem duplicidade exata ou candidato de trigramas ≥ 0,55; verificação cumulativa global pelo CI.",
+              "curriculo": "INF-11-004; afirmacoes; Julgar proposições sobre Downloads, uploads e serviços online, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I e III verdadeiras; II falsa. 24×8/8=24 s; 12×8/2=48 s; total 72 s.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência EPTC avalia funcionalidades de videoconferência; proposições novas calculam tempos de upload/download assimétricos com unidades explícitas.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "24+24=48 s.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-11-lessons.js; aula INF-11-004; MDN — How the web works: https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works; Referências metodológicas (não fontes teóricas): Q-REAL-INF-EPTC-2026-37; Q-REAL-INF-CRAPR-2026-20"
+          }
+        },
+        {
+          "planoId": "2F-INF-11-05",
+          "id": "Q-INF-11-001-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "V V F V: Web pode ser pública, intranet pode usar HTTPS, extranet não exige anonimato, e-mail é serviço distinto.",
+              "distratores": "Classificar redes pelo protocolo HTTP em vez das regras de acesso. Incorreta. A segunda é verdadeira porque tecnologias web não definem publicidade; a terceira é falsa porque extranet admite acesso controlado. Incorreta. A primeira é verdadeira: site público pode ser alcançado por tecnologias web sobre a infraestrutura da Internet. Incorreta. A terceira é falsa porque extranet pode exigir autenticação; a quarta é verdadeira pela separação entre serviços de rede. Incorreta. As duas primeiras são verdadeiras; a terceira confunde acesso de parceiros autorizados com acesso anônimo universal.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Internet é infraestrutura; WWW é serviço; intranet e extranet distinguem escopos de acesso.",
+              "metodologia": "Referências reais consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-CRAPR-2026-20. Referência CRA-PR distingue Internet e Web e inclui videoconferência; sequência nova classifica três serviços sob escopos de acesso distintos e e-mail.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: V V F V: Web pode ser pública, intranet pode usar HTTPS, extranet não exige anonimato, e-mail é serviço distinto. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Referência CRA-PR distingue Internet e Web e inclui videoconferência; sequência nova classifica três serviços sob escopos de acesso distintos e e-mail. Triagem textual com 295 registros anteriores de Informática e 28 propostas sem duplicidade exata ou candidato de trigramas ≥ 0,55; verificação cumulativa global pelo CI.",
+              "curriculo": "INF-11-001; vfseq; Interpretar detalhe relevante de Internet, intranet, extranet e World Wide Web; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "V V F V: Web pode ser pública, intranet pode usar HTTPS, extranet não exige anonimato, e-mail é serviço distinto.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência CRA-PR distingue Internet e Web e inclui videoconferência; sequência nova classifica três serviços sob escopos de acesso distintos e e-mail.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; o controle de acesso permanece.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-11-lessons.js; aula INF-11-001; MDN — How the web works: https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CRAPR-2026-20"
+          }
+        },
+        {
+          "planoId": "2F-INF-11-06",
+          "id": "Q-INF-11-002-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "DNS retornou IP; política bloqueou transporte. Dentro da rede, consulta e autenticação são etapas da aplicação.",
+              "distratores": "Interpretar resolução de nome como prova de acesso autorizado. Incorreta. Resposta DNS fornece resolução, mas não comprova alcance de rede, acesso público ou permissão do recurso. Incorreta. DNS resolve nomes, não caminho ou consulta; retirar parâmetro não altera a política de transporte informada. Incorreta. O login é requisito de aplicação após estabelecer a conexão, e não evidencia falha na resolução previamente confirmada. Incorreta. TLS autentica servidor conforme certificado; resolução de IP não autentica a conta do usuário.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. DNS, conectividade, URL e autenticação de aplicação são condições distintas.",
+              "metodologia": "Referências reais consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-CRAPR-2026-20. Referência CRA-PR distingue infraestrutura e serviço; o caso novo exige encadear DNS, alcance de rede, parâmetro URL e autenticação.",
+              "dificuldade": "Integrar conceitos em etapas: DNS retornou IP; política bloqueou transporte. Dentro da rede, consulta e autenticação são etapas da aplicação. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Referência CRA-PR distingue infraestrutura e serviço; o caso novo exige encadear DNS, alcance de rede, parâmetro URL e autenticação. Triagem textual com 295 registros anteriores de Informática e 28 propostas sem duplicidade exata ou candidato de trigramas ≥ 0,55; verificação cumulativa global pelo CI.",
+              "curriculo": "INF-11-002; classica; Integrar URLs, domínios, DNS e endereços IP a Internet, intranet, extranet e World Wide Web em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "DNS retornou IP; política bloqueou transporte. Dentro da rede, consulta e autenticação são etapas da aplicação.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência CRA-PR distingue infraestrutura e serviço; o caso novo exige encadear DNS, alcance de rede, parâmetro URL e autenticação.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; parâmetro não altera automaticamente a política de acesso.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-11-lessons.js; aula INF-11-002; MDN — How the web works: https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works; MDN — What is a URL?: https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_URL; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CRAPR-2026-20"
+          }
+        },
+        {
+          "planoId": "2F-INF-11-07",
+          "id": "Q-INF-11-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "HTTPS estabelecido; 403 é recusa HTTP por papel insuficiente conforme enunciado. Revisar autorização, não enfraquecer TLS.",
+              "distratores": "Confundir resposta HTTP de autorização com falha de DNS ou TLS. Incorreta. HTTP 403 é resposta de aplicação, não erro exclusivo de TLS; remover HTTPS não concede direito ao recurso. Incorreta. Receber resposta HTTP indica que a comunicação com o servidor ocorreu; mudar resolvedor não corrige papel da conta. Incorreta. A conexão foi estabelecida com certificado válido; desativar validação enfraqueceria a proteção sem alterar a autorização. Incorreta. Página inicial acessível não concede acesso a todos os recursos; utilizar credenciais de terceiro contraria o controle individual.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Segurança de transporte e autorização a recursos web são propriedades independentes.",
+              "metodologia": "Referências reais consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-EPTC-2026-34; Q-REAL-INF-CRAPR-2026-20. Referência EPTC define download; novo item interpreta HTTP 403 de um portal de parceiros com HTTPS válido e autorização insuficiente.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: HTTPS estabelecido; 403 é recusa HTTP por papel insuficiente conforme enunciado. Revisar autorização, não enfraquecer TLS. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Referência EPTC define download; novo item interpreta HTTP 403 de um portal de parceiros com HTTPS válido e autorização insuficiente. Triagem textual com 295 registros anteriores de Informática e 28 propostas sem duplicidade exata ou candidato de trigramas ≥ 0,55; verificação cumulativa global pelo CI.",
+              "curriculo": "INF-11-003; classica; Resolver situação nova sobre HTTP, HTTPS, conexões e certificados articulada a Internet, intranet, extranet e World Wide Web em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "HTTPS estabelecido; 403 é recusa HTTP por papel insuficiente conforme enunciado. Revisar autorização, não enfraquecer TLS.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência EPTC define download; novo item interpreta HTTP 403 de um portal de parceiros com HTTPS válido e autorização insuficiente.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a proteção de transporte permanece necessária.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-11-lessons.js; aula INF-11-003; MDN — Transport Layer Security: https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Transport_Layer_Security; MDN — 403 Forbidden: https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/403; Referências metodológicas (não fontes teóricas): Q-REAL-INF-EPTC-2026-34; Q-REAL-INF-CRAPR-2026-20"
+          }
+        },
+        {
+          "planoId": "2F-INF-12-01",
+          "id": "Q-INF-12-004-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Nova aba não cria perfil; favoritos e extensões permanecem associados ao perfil e configuração de sincronização.",
+              "distratores": "Confundir aba com perfil e sincronização de uma conta com outra. Incorreta. Criar aba não cria perfil; instalar ou sincronizar extensão é operação distinta e dependente das configurações do navegador. Incorreta. Favoritos persistem como dados do perfil, não como estado exclusivo de uma aba aberta. Incorreta. Sincronização está associada à conta e às categorias habilitadas; perfis distintos não são automaticamente reunidos. Incorreta. Extensões ampliam funcionalidades e podem solicitar acesso a dados de sites; favoritos apenas guardam referências de navegação.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Perfis separam contextos; abas, favoritos e extensões são elementos diferentes.",
+              "metodologia": "Referências reais consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-CASAN-2026-26. Referência CASAN avalia conceitos básicos de favoritos e navegação privada; novo cenário distingue perfis, abas, extensões e sincronização seletiva.",
+              "dificuldade": "Diferenciar conceitos próximos: Nova aba não cria perfil; favoritos e extensões permanecem associados ao perfil e configuração de sincronização. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Referência CASAN avalia conceitos básicos de favoritos e navegação privada; novo cenário distingue perfis, abas, extensões e sincronização seletiva. Triagem textual com 295 registros anteriores de Informática e 28 propostas sem duplicidade exata ou candidato de trigramas ≥ 0,55; verificação cumulativa global pelo CI.",
+              "curriculo": "INF-12-004; classica; Contrastar Extensões, perfis e sincronização entre dispositivos com conceito próximo (Interface: abas, janelas, barra de endereços e favoritos); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Nova aba não cria perfil; favoritos e extensões permanecem associados ao perfil e configuração de sincronização.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência CASAN avalia conceitos básicos de favoritos e navegação privada; novo cenário distingue perfis, abas, extensões e sincronização seletiva.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; verificar as extensões instaladas naquele perfil.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-12-lessons.js; aula INF-12-004; Google Chrome Help — multiple profiles: https://support.google.com/chrome/answer/2364824?co=GENIE.Platform%3DDesktop&hl=en; Chrome Web Store Help — install/manage extensions: https://support.google.com/chrome_webstore/answer/2664769?hl=en; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CASAN-2026-26"
+          }
+        },
+        {
+          "planoId": "2F-INF-12-02",
+          "id": "Q-INF-12-005-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Edge Windows: Ctrl+Shift+N. Firefox Windows: Ctrl+Shift+P, segundo documentação oficial.",
+              "distratores": "Generalizar atalhos de um navegador para outro. Incorreta. A uniformidade de diversas operações não torna todos os atalhos idênticos; Firefox usa Ctrl+Shift+P para essa função. Incorreta. A associação está invertida: Edge usa Ctrl+Shift+N, enquanto Firefox usa Ctrl+Shift+P. Incorreta. Ctrl+T normalmente abre nova aba na janela atual, não cria necessariamente janela privada nem encerra sessão. Incorreta. Ctrl+L focaliza a barra de endereços e Ctrl+D adiciona favorito; não são os atalhos padrão solicitados.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Recursos equivalentes podem ter atalhos e nomes distintos entre navegadores.",
+              "metodologia": "Referências reais consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-CEFET-MG-2026-025; Q-REAL-INF-UFPR-2026-24. Referência CEFET-MG trata indicador de segurança; novo caso compara atalhos oficialmente documentados para janela privada no Edge e Firefox.",
+              "dificuldade": "Aplicar em contexto inédito: Edge Windows: Ctrl+Shift+N. Firefox Windows: Ctrl+Shift+P, segundo documentação oficial. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Referência CEFET-MG trata indicador de segurança; novo caso compara atalhos oficialmente documentados para janela privada no Edge e Firefox. Triagem textual com 295 registros anteriores de Informática e 28 propostas sem duplicidade exata ou candidato de trigramas ≥ 0,55; verificação cumulativa global pelo CI.",
+              "curriculo": "INF-12-005; classica; Selecionar aplicação válida de Recursos e diferenças por navegador e versão em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Edge Windows: Ctrl+Shift+N. Firefox Windows: Ctrl+Shift+P, segundo documentação oficial.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência CEFET-MG trata indicador de segurança; novo caso compara atalhos oficialmente documentados para janela privada no Edge e Firefox.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; limita principalmente registros locais.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-12-lessons.js; aula INF-12-005; Microsoft Support — Edge shortcuts: https://support.microsoft.com/en-us/edge/keyboard-shortcuts-in-microsoft-edge; Mozilla Support — Firefox keyboard shortcuts: https://support.mozilla.org/en-US/kb/keyboard-shortcuts-perform-firefox-tasks-quickly; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CEFET-MG-2026-025; Q-REAL-INF-UFPR-2026-24"
+          }
+        },
+        {
+          "planoId": "2F-INF-12-03",
+          "id": "Q-INF-12-002-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Remover registro de download não exclui arquivo em disco, nem implica remover marcador ou cookie.",
+              "distratores": "Supor que limpar histórico exclui arquivos físicos ou registros remotos. Incorreta. Arquivo baixado reside no sistema de arquivos; remover entrada da lista não implica apagar os dados armazenados. Incorreta. Marcador, cache e arquivo baixado têm finalidades distintas; não há movimentação automática indicada nas premissas. Incorreta. Uma entrada de download não controla a validade da sessão remota, que depende de cookies e estado de autenticação. Incorreta. O navegador não controla registros mantidos independentemente pelo servidor remoto que entregou o arquivo.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Histórico de downloads e arquivos gravados em disco são objetos distintos.",
+              "metodologia": "Referências reais consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-CRA-MG-2026-020; Q-REAL-INF-CASAN-2026-26. Referência CRA-MG aborda cache de página desatualizada; novo problema distingue registro de transferência, arquivo físico, marcador e sessão.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Remover registro de download não exclui arquivo em disco, nem implica remover marcador ou cookie. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Referência CRA-MG aborda cache de página desatualizada; novo problema distingue registro de transferência, arquivo físico, marcador e sessão. Triagem textual com 295 registros anteriores de Informática e 28 propostas sem duplicidade exata ou candidato de trigramas ≥ 0,55; verificação cumulativa global pelo CI.",
+              "curriculo": "INF-12-002; classica; Examinar limites, requisitos ou caso-limite pertinente a Histórico, downloads, cache e cookies; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Remover registro de download não exclui arquivo em disco, nem implica remover marcador ou cookie.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência CRA-MG aborda cache de página desatualizada; novo problema distingue registro de transferência, arquivo físico, marcador e sessão.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; excluir o arquivo pelo procedimento apropriado.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-12-lessons.js; aula INF-12-002; Mozilla Support — delete browsing/download history: https://support.mozilla.org/en-US/kb/delete-browsing-search-download-history-firefox; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CRA-MG-2026-020; Q-REAL-INF-CASAN-2026-26"
+          }
+        },
+        {
+          "planoId": "2F-INF-12-04",
+          "id": "Q-INF-12-003-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I e III verdadeiras; II falsa: escopo de permissão e dados de cache são distintos; modo anônimo não garante invisibilidade externa.",
+              "distratores": "Confundir privacidade local com invisibilidade de rede. Incorreta. I é verdadeira, mas II extrapola proteção local para observadores externos que podem continuar registrando acessos. Incorreta. III é verdadeira; II é falsa porque modo anônimo não impede necessariamente monitoramento da organização ou identificação pelo site. Incorreta. II é falsa: sessão privada reduz registros locais, mas não elimina visibilidade do tráfego ou atividade remota. Incorreta. A inclusão de II invalida o conjunto, apesar da distinção correta entre permissões e cache nas demais proposições.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Permissões de site controlam recursos; navegação privada limita registros locais sem anonimato garantido.",
+              "metodologia": "Referências reais consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-CASAN-2026-26. Referência CASAN afirma limites da navegação privada; proposições novas combinam política de câmera, origem de site e diferença entre cache e permissão.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I e III verdadeiras; II falsa: escopo de permissão e dados de cache são distintos; modo anônimo não garante invisibilidade externa. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Referência CASAN afirma limites da navegação privada; proposições novas combinam política de câmera, origem de site e diferença entre cache e permissão. Triagem textual com 295 registros anteriores de Informática e 28 propostas sem duplicidade exata ou candidato de trigramas ≥ 0,55; verificação cumulativa global pelo CI.",
+              "curriculo": "INF-12-003; afirmacoes; Julgar proposições sobre Configurações de privacidade e permissões do site, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I e III verdadeiras; II falsa: escopo de permissão e dados de cache são distintos; modo anônimo não garante invisibilidade externa.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência CASAN afirma limites da navegação privada; proposições novas combinam política de câmera, origem de site e diferença entre cache e permissão.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; revisar as permissões próprias do site.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-12-lessons.js; aula INF-12-003; Google Chrome Help — site permissions: https://support.google.com/chrome/answer/114662?hl=en-GB; Google Chrome Help — incognito: https://support.google.com/chrome/answer/95464?client=safari&hl=en; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CASAN-2026-26"
+          }
+        },
+        {
+          "planoId": "2F-INF-12-05",
+          "id": "Q-INF-12-001-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "V V F V: favorito é referência, barra aceita URL/pesquisa, fechar aba não apaga favorito, conteúdo remoto pode mudar.",
+              "distratores": "Confundir salvar endereço com salvar cópia offline. Incorreta. A segunda é verdadeira pelas funções da barra de endereços; a terceira é falsa porque favorito persiste independentemente da aba. Incorreta. A primeira é verdadeira: salvar favorito não materializa uma cópia completa e imutável do conteúdo remoto. Incorreta. A terceira é falsa e a quarta verdadeira: um endereço salvo pode apontar posteriormente para conteúdo alterado. Incorreta. As primeiras proposições são verdadeiras; a terceira confunde o estado de navegação atual com dado persistente do perfil.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Aba é contexto de navegação; favorito guarda endereço e não congela conteúdo.",
+              "metodologia": "Referências reais consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-UFPR-2026-24. Referência UFPR aborda pesquisas na barra; nova sequência distingue referência salva, conteúdo remoto, aba e atualização posterior.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: V V F V: favorito é referência, barra aceita URL/pesquisa, fechar aba não apaga favorito, conteúdo remoto pode mudar. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Referência UFPR aborda pesquisas na barra; nova sequência distingue referência salva, conteúdo remoto, aba e atualização posterior. Triagem textual com 295 registros anteriores de Informática e 28 propostas sem duplicidade exata ou candidato de trigramas ≥ 0,55; verificação cumulativa global pelo CI.",
+              "curriculo": "INF-12-001; vfseq; Interpretar detalhe relevante de Interface: abas, janelas, barra de endereços e favoritos; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "V V F V: favorito é referência, barra aceita URL/pesquisa, fechar aba não apaga favorito, conteúdo remoto pode mudar.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência UFPR aborda pesquisas na barra; nova sequência distingue referência salva, conteúdo remoto, aba e atualização posterior.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não necessariamente; a referência pode deixar de funcionar.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-12-lessons.js; aula INF-12-001; Google Chrome Help — keyboard shortcuts: https://support.google.com/chrome/answer/157179?hl=en; Mozilla Support — Firefox keyboard shortcuts: https://support.mozilla.org/en-US/kb/keyboard-shortcuts-perform-firefox-tasks-quickly; MDN — What is a URL?: https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_URL; Referências metodológicas (não fontes teóricas): Q-REAL-INF-UFPR-2026-24"
+          }
+        },
+        {
+          "planoId": "2F-INF-12-06",
+          "id": "Q-INF-12-004-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Perfil corporativo e categoria favoritos devem ser conferidos; extensão não pode ser presumida sincronizada quando sua categoria está desativada.",
+              "distratores": "Tratar sincronização de favoritos como replicação universal de estado e extensões. Incorreta. O perfil escolhido determina contexto e permissões; acessar endereço não troca automaticamente conta nem instala componente adicional. Incorreta. Histórico, favoritos e extensões são categorias distintas; ativar histórico não garante sincronizar as outras. Incorreta. Abrir uma aba não executa instalação de extensão em outro dispositivo, sobretudo com sincronização correspondente desativada. Incorreta. A separação de perfis é compatível com sincronização seletiva; importar dados pessoais é desnecessário e contraria a separação.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Sincronização seletiva depende de conta, perfil e categorias de dados habilitadas.",
+              "metodologia": "Referências reais consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-CASAN-2026-26. Referência CASAN aborda recursos de navegação; cenário novo exige verificar conta, perfil, sincronização de favoritos e extensão em dois dispositivos.",
+              "dificuldade": "Integrar conceitos em etapas: Perfil corporativo e categoria favoritos devem ser conferidos; extensão não pode ser presumida sincronizada quando sua categoria está desativada. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Referência CASAN aborda recursos de navegação; cenário novo exige verificar conta, perfil, sincronização de favoritos e extensão em dois dispositivos. Triagem textual com 295 registros anteriores de Informática e 28 propostas sem duplicidade exata ou candidato de trigramas ≥ 0,55; verificação cumulativa global pelo CI.",
+              "curriculo": "INF-12-004; classica; Integrar Extensões, perfis e sincronização entre dispositivos a Interface: abas, janelas, barra de endereços e favoritos em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Perfil corporativo e categoria favoritos devem ser conferidos; extensão não pode ser presumida sincronizada quando sua categoria está desativada.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência CASAN aborda recursos de navegação; cenário novo exige verificar conta, perfil, sincronização de favoritos e extensão em dois dispositivos.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; conferir a configuração e o estado da sincronização.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-12-lessons.js; aula INF-12-004; Microsoft Support — customize sync settings: https://support.microsoft.com/en-us/edge/change-and-customize-sync-settings-in-microsoft-edge; Google Chrome Help — multiple profiles: https://support.google.com/chrome/answer/2364824?co=GENIE.Platform%3DDesktop&hl=en; Chrome Web Store Help — install/manage extensions: https://support.google.com/chrome_webstore/answer/2664769?hl=en; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CASAN-2026-26"
+          }
+        },
+        {
+          "planoId": "2F-INF-12-07",
+          "id": "Q-INF-12-005-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Chrome e Firefox no Windows documentam Ctrl+Shift+R para recarga ignorando cache e Ctrl+D para marcador da página.",
+              "distratores": "Confundir recarregar, fechar aba, limpar dados e guardar referência. Incorreta. Limpeza ampla pode remover cookies e histórico e não é necessária para a recarga indicada; não salva automaticamente endereço. Incorreta. Ctrl+W fecha a aba e Ctrl+T abre outra aba; não são comandos de recarga nem criação de favorito. Incorreta. Ctrl+L focaliza a barra de endereços; editar esse campo não elimina cache nem cria favorito por si. Incorreta. Janela privada reduz registros locais, mas não garante atualizar todos os caches intermediários; marcador não armazena conteúdo integral.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Atalhos de recarga e criação de favorito são operações distintas; algumas combinações são compartilhadas entre navegadores.",
+              "metodologia": "Referências reais consultadas por enunciados, alternativas e gabaritos disponíveis: Q-REAL-INF-CEFET-MG-2026-025; Q-REAL-INF-UFPR-2026-24. Referência CEFET-MG identifica indicador de conexão; novo problema compara atalhos comuns de recarga e marcador, sem apagar dados ou fechar abas.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Chrome e Firefox no Windows documentam Ctrl+Shift+R para recarga ignorando cache e Ctrl+D para marcador da página. Exige aplicar as condições do cenário e distinguir consequências operacionais.",
+              "originalidade": "Referência CEFET-MG identifica indicador de conexão; novo problema compara atalhos comuns de recarga e marcador, sem apagar dados ou fechar abas. Triagem textual com 295 registros anteriores de Informática e 28 propostas sem duplicidade exata ou candidato de trigramas ≥ 0,55; verificação cumulativa global pelo CI.",
+              "curriculo": "INF-12-005; classica; Resolver situação nova sobre Recursos e diferenças por navegador e versão articulada a Interface: abas, janelas, barra de endereços e favoritos em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Chrome e Firefox no Windows documentam Ctrl+Shift+R para recarga ignorando cache e Ctrl+D para marcador da página.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência CEFET-MG identifica indicador de conexão; novo problema compara atalhos comuns de recarga e marcador, sem apagar dados ou fechar abas.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; investigar caches intermediários e estado do servidor.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-12-lessons.js; aula INF-12-005; Google Chrome Help — keyboard shortcuts: https://support.google.com/chrome/answer/157179?hl=en; Mozilla Support — Firefox keyboard shortcuts: https://support.mozilla.org/en-US/kb/keyboard-shortcuts-perform-firefox-tasks-quickly; MDN — HTTP caching: https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CEFET-MG-2026-025; Q-REAL-INF-UFPR-2026-24"
+          }
+        }
+      ]
     }
   ]
 }
