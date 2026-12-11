@@ -1,11 +1,16 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import assert from 'node:assert/strict';
-import {buildPlan,writePlan,at,ROOTS,BASE} from './audit-fase-2e4.mjs';
+import {buildPlan,at,ROOTS,BASE} from './audit-fase-2e4.mjs';
 import {inspectFeedback,runAudit} from './audit-pedagogical-2e.mjs';
 import {isRealQuestion,isScorableQuestion} from '../js/core/pedagogical-contract.js';
 const base=path.resolve('baseline-2e4'),root=process.cwd(),out=path.resolve('docs/auditoria-pedagogica-2e4');
 const plan=await buildPlan(base);
+const frozen=JSON.parse(await fs.readFile(path.join(out,'plano.json'),'utf8'));
+assert.equal(frozen.base,BASE);
+assert.deepEqual(plan.summary,frozen.summary,'Contagens do plano congelado divergentes');
+assert.deepEqual(plan.batches,frozen.batches,'IDs, ordem ou composicao de lotes divergentes do plano congelado');
+assert.equal(plan.batches.length,111);
 const ledger=JSON.parse(await fs.readFile(path.join(out,'entregas.json'),'utf8'));
 assert.equal(ledger.base,BASE);assert.ok(Array.isArray(ledger.lotes));
 const accepted=new Map(),batches=new Set();
@@ -85,7 +90,7 @@ for(const [d,dir] of ROOTS){
 assert.equal(total,4560);assert.equal(real,1163);assert.equal(changed,accepted.size);
 const ptFile='disciplinas/pt/js/data/portugues/textos-base.js';
 assert.deepEqual((await at(root,ptFile)).PT_TEXTOS_BASE,(await at(base,ptFile)).PT_TEXTOS_BASE);
-await writePlan(plan,out);
+// Preservar os relatórios do plano original; escrever apenas auditoria atual.
 const audit=await runAudit(root,path.join(out,'auditoria-atual'));
 assert.equal(audit.reais.comAlertas,0);assert.equal(audit.autorais.comAlertas,1569-changed);assert.equal(audit.ativas.total,4560);
 const oldAudit=JSON.parse(await fs.readFile(path.join(base,'docs/auditoria-pedagogica-2e3/resumo.json'),'utf8'));

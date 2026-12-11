@@ -1,0 +1,205 @@
+name: Fase 2E.4.1 - validacao isolada
+on:
+  push:
+    branches: [fase-2e4-1-validacao]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cumulativo:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preparar referencia
+        run: |
+          mkdir baseline-2e4
+          git archive 2ad3561cc005870d47c843e8e84baa0df1d08630 | tar -x -C baseline-2e4
+      - name: Proteger dados e entregas
+        env:
+          PREVIOUS_SHA: ${{ github.event.before || '8cd7ac0984a0bd39c488ac666114c0068257f2c0' }}
+        run: node tools/guard-fase-2e4.mjs
+      - name: Conferir plano congelado e testar
+        shell: bash
+        run: |
+          set -o pipefail
+          node tools/test-fase-2e4.mjs | tee docs/TESTES-FASE-2E4.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: AUDITORIA-2E4-VALIDACAO
+          path: |
+            docs/auditoria-pedagogica-2e4/
+            docs/TESTES-FASE-2E4.txt
+          if-no-files-found: error
+  historico-2e:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 37ee2d1f1e655ffb03a949d293289821a0b9a0a1
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preparar referência Fase 2D
+        run: |
+          mkdir baseline-2d
+          git archive e6e4c772afbcec3f9dd90303da8c60cdd8348dfc | tar -x -C baseline-2d
+      - name: Testar e auditar
+        shell: bash
+        run: |
+          set -o pipefail
+          node tools/test-fase-2e.mjs | tee docs/TESTES-FASE-2E.txt
+          git diff --exit-code -- js/data disciplinas/const/js/data disciplinas/pt/js/data disciplinas/inf/js/data disciplinas/mat/js/data
+      - name: Preparar prévia Chrome
+        run: |
+          mkdir preview-fase-2d
+          git archive HEAD | tar -x -C preview-fase-2d
+          cp -a js disciplinas preview-fase-2d/
+          npm install --no-save --no-package-lock playwright@1.56.1
+          google-chrome --version
+      - name: Regressão de navegação
+        run: node tools/browser-fase-2d.mjs
+  historico-2e1:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 971d1943888d803c69501281eed06d17bbb98ff7
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preparar referência imutável
+        run: |
+          mkdir baseline-2e
+          git archive 37ee2d1f1e655ffb03a949d293289821a0b9a0a1 | tar -x -C baseline-2e
+          mkdir baseline-2e1
+          git archive 135ca4a413212f6ced4cc436b32c053f2be87359 | tar -x -C baseline-2e1
+      - name: Testar integridade, correções e auditoria
+        shell: bash
+        run: |
+          set -o pipefail
+          node tools/test-fase-2e1.mjs | tee docs/TESTES-FASE-2E1.txt
+          git diff --exit-code -- js/data/administracao disciplinas
+  historico-2e2-const:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 89b9d828a6a03a8b89b675ef366940b1c9a49a50
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preparar referência imutável
+        run: |
+          mkdir baseline-2e2-const
+          git archive 2c581c764d1c5c39bfd4932a970739e89b5db152 | tar -x -C baseline-2e2-const
+      - name: Testar integridade, correções e auditoria
+        shell: bash
+        run: |
+          set -o pipefail
+          node tools/test-fase-2e2-const.mjs | tee docs/TESTES-FASE-2E2-CONST.txt
+          git diff --exit-code 2c581c764d1c5c39bfd4932a970739e89b5db152 -- js disciplinas/inf disciplinas/pt disciplinas/mat disciplinas/const/js/data/constitucional disciplinas/const/assets disciplinas/const/content disciplinas/const/js/core disciplinas/const/js/features
+  historico-2e2-info:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 2c581c764d1c5c39bfd4932a970739e89b5db152
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preparar referência imutável
+        run: |
+          mkdir baseline-2e2-info
+          git archive 9babc18b807b129474d82f3cce666f5b9f3681c3 | tar -x -C baseline-2e2-info
+      - name: Testar integridade, correções e auditoria
+        shell: bash
+        run: |
+          set -o pipefail
+          node tools/test-fase-2e2-info.mjs | tee docs/TESTES-FASE-2E2-INFO.txt
+          git diff --exit-code 9babc18b807b129474d82f3cce666f5b9f3681c3 -- js disciplinas/const disciplinas/pt disciplinas/mat disciplinas/inf/js/data/informatica disciplinas/inf/assets disciplinas/inf/content disciplinas/inf/js/core disciplinas/inf/js/features
+  historico-2e2-mat:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 9babc18b807b129474d82f3cce666f5b9f3681c3
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preparar referência imutável
+        run: |
+          mkdir baseline-2e2
+          git archive 971d1943888d803c69501281eed06d17bbb98ff7 | tar -x -C baseline-2e2
+      - name: Testar integridade, correções e auditoria
+        shell: bash
+        run: |
+          set -o pipefail
+          node tools/test-fase-2e2-mat.mjs | tee docs/TESTES-FASE-2E2-MAT.txt
+          git diff --exit-code 971d1943888d803c69501281eed06d17bbb98ff7 -- js disciplinas/const disciplinas/pt disciplinas/inf disciplinas/mat/js/data/matematica disciplinas/mat/js/data/raciocinio disciplinas/mat/js/data/question-versions.js disciplinas/mat/js/data/question-versions-e05.js disciplinas/mat/js/data/question-versions-real.js disciplinas/mat/js/data/question-editorial-e06.js disciplinas/mat/assets disciplinas/mat/content
+  historico-2e2-pt:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 935915f6a0fbbe12c4583abf72fa15bda7a22aef
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preparar referência imutável
+        run: |
+          mkdir baseline-2e2-pt
+          git archive 89b9d828a6a03a8b89b675ef366940b1c9a49a50 | tar -x -C baseline-2e2-pt
+      - name: Testar integridade, correções e auditoria
+        shell: bash
+        run: |
+          set -o pipefail
+          node tools/test-fase-2e2-pt.mjs | tee docs/TESTES-FASE-2E2-PT.txt
+          git diff --exit-code 89b9d828a6a03a8b89b675ef366940b1c9a49a50 -- js disciplinas/inf disciplinas/const disciplinas/mat disciplinas/pt/js/data/portugues disciplinas/pt/assets disciplinas/pt/content disciplinas/pt/js/core disciplinas/pt/js/features
+  historico-2e3:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 2ad3561cc005870d47c843e8e84baa0df1d08630
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preparar referência imutável
+        run: |
+          mkdir baseline-2e3
+          git archive 935915f6a0fbbe12c4583abf72fa15bda7a22aef | tar -x -C baseline-2e3
+      - name: Testar integridade, renderização e auditoria
+        shell: bash
+        run: |
+          set -o pipefail
+          node tools/test-fase-2e3.mjs | tee docs/TESTES-FASE-2E3.txt
+          git diff --exit-code 935915f6a0fbbe12c4583abf72fa15bda7a22aef -- js disciplinas ':(exclude)js/data/editorial/fundamentos-2e3.js' ':(exclude)disciplinas/pt/js/data/questions.js' ':(exclude)disciplinas/inf/js/data/questions.js' ':(exclude)disciplinas/const/js/data/questions.js'
