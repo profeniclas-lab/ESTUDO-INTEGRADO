@@ -22746,6 +22746,1294 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-038",
+      "disciplina": "inf",
+      "modulos": [
+        "INF-17",
+        "INF-18"
+      ],
+      "arquivos": [
+        "disciplinas/inf/js/data/expansao-2f/dif-038.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-INF-17-01",
+          "id": "Q-INF-17-003-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "DHCP distribui parâmetros de rede, DNS resolve nomes, switch encaminha quadros e roteador encaminha pacotes entre redes. Uma falha DNS não cancela automaticamente a concessão IP.",
+              "distratores": "Incorreta. Comutação de camada de enlace não exige que o equipamento forneça respostas a consultas de nomes. Incorreta. A concessão DHCP tem condições e prazo próprios, independentes da disponibilidade de um resolvedor DNS. Incorreta. Roteamento utiliza o endereço de destino dos pacotes, não depende de resolver novamente cada nome. Incorreta. O DHCP pode informar o servidor DNS, mas distribuir parâmetros não equivale a resolver consultas de nomes.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. DHCP distribui parâmetros de rede, DNS resolve nomes, switch encaminha quadros e roteador encaminha pacotes entre redes. Uma falha DNS não cancela automaticamente a concessão IP.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-INF-CRMV-RN-2026-036-L06; calibração Q-REAL-INF-UNIFAP-2026-13",
+              "dificuldade": "Diferenciar conceitos próximos; Confundir resolução, configuração e encaminhamento. DHCP distribui parâmetros de rede, DNS resolve nomes, switch encaminha quadros e roteador encaminha pacotes entre redes. Uma falha DNS não cancela automaticamente a concessão IP.",
+              "originalidade": "Referência metodológica Q-REAL-INF-CRMV-RN-2026-036-L06: novo cenário sobre DNS, DHCP e atribuição de endereços; Confundir resolução, configuração e encaminhamento. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-17-003; classica; Contrastar DNS, DHCP e atribuição de endereços com conceito próximo (Modem, roteador, switch e ponto de acesso); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "DHCP distribui parâmetros de rede, DNS resolve nomes, switch encaminha quadros e roteador encaminha pacotes entre redes. Uma falha DNS não cancela automaticamente a concessão IP.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-CRMV-RN-2026-036-L06: novo cenário sobre DNS, DHCP e atribuição de endereços; Confundir resolução, configuração e encaminhamento. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não, se a comutação estiver funcional.",
+            "fonteConceitual": "INF-17-003; https://www.rfc-editor.org/info/rfc2131/; https://www.rfc-editor.org/info/rfc1034/; https://www.rfc-editor.org/info/rfc5321/; https://www.rfc-editor.org/info/rfc9051/; https://www.cisco.com/site/us/en/learn/topics/small-business/network-switch-how.html; https://www.cisco.com/site/us/en/learn/topics/small-business/what-is-a-router.html; referência metodológica Q-REAL-INF-CRMV-RN-2026-036-L06"
+          }
+        },
+        {
+          "planoId": "2F-INF-17-02",
+          "id": "Q-INF-17-004-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "SMTP transporta mensagens; IMAP permite acessar e manipular caixas postais no servidor; HTTPS é HTTP protegido por TLS. Funções de aplicação são diferentes.",
+              "distratores": "Incorreta. IMAP não é o protocolo de submissão de mensagens e SMTP não oferece sincronização de pastas. Incorreta. FTP transfere arquivos, não gerencia caixas postais; HTTP simples não oferece a proteção TLS exigida. Incorreta. TLS protege comunicação, mas não substitui automaticamente protocolos de aplicação configurados em um cliente de correio. Incorreta. FTP não realiza submissão de correio; SMTP não é o protocolo de envio de formulários de um portal web.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. SMTP transporta mensagens; IMAP permite acessar e manipular caixas postais no servidor; HTTPS é HTTP protegido por TLS. Funções de aplicação são diferentes.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-INF-PROCON-RJ-2026-018-L06; calibração Q-REAL-INF-QC-4306870-L09",
+              "dificuldade": "Aplicar em contexto inédito; Confundir finalidade de aplicação com proteção do canal. SMTP transporta mensagens; IMAP permite acessar e manipular caixas postais no servidor; HTTPS é HTTP protegido por TLS. Funções de aplicação são diferentes.",
+              "originalidade": "Referência metodológica Q-REAL-INF-PROCON-RJ-2026-018-L06: novo cenário sobre Protocolos e serviços: SMTP, IMAP, FTP, HTTPS; Confundir finalidade de aplicação com proteção do canal. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-17-004; classica; Selecionar aplicação válida de Protocolos e serviços: SMTP, IMAP, FTP, HTTPS em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "SMTP transporta mensagens; IMAP permite acessar e manipular caixas postais no servidor; HTTPS é HTTP protegido por TLS. Funções de aplicação são diferentes.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-PROCON-RJ-2026-018-L06: novo cenário sobre Protocolos e serviços: SMTP, IMAP, FTP, HTTPS; Confundir finalidade de aplicação com proteção do canal. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; as funções são complementares.",
+            "fonteConceitual": "INF-17-004; https://www.rfc-editor.org/info/rfc2131/; https://www.rfc-editor.org/info/rfc1034/; https://www.rfc-editor.org/info/rfc5321/; https://www.rfc-editor.org/info/rfc9051/; https://www.cisco.com/site/us/en/learn/topics/small-business/network-switch-how.html; https://www.cisco.com/site/us/en/learn/topics/small-business/what-is-a-router.html; referência metodológica Q-REAL-INF-PROCON-RJ-2026-018-L06"
+          }
+        },
+        {
+          "planoId": "2F-INF-17-03",
+          "id": "Q-INF-17-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Acesso por IP indica que o caminho até o serviço funcionou no teste. Respostas DNS divergentes em duas máquinas orientam a investigação de resolução, sem provar causa final.",
+              "distratores": "Incorreta. O sucesso do acesso por IP não sustenta a hipótese de interrupção completa dos adaptadores de rede. Incorreta. Gateway encaminha tráfego a outras redes, mas não determina por si só registros retornados pelo resolvedor. Incorreta. Renovação pode alterar parâmetros locais, porém não necessariamente corrige registros mantidos em servidores de nomes. Incorreta. O acesso direto bem-sucedido mostra que o serviço respondeu nas condições especificadas para o teste.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Acesso por IP indica que o caminho até o serviço funcionou no teste. Respostas DNS divergentes em duas máquinas orientam a investigação de resolução, sem provar causa final.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-INF-CRMV-RN-2026-036-L06; calibração Q-REAL-INF-CRAPR-2026-17",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Confundir indício localizado e diagnóstico definitivo. Acesso por IP indica que o caminho até o serviço funcionou no teste. Respostas DNS divergentes em duas máquinas orientam a investigação de resolução, sem provar causa final.",
+              "originalidade": "Referência metodológica Q-REAL-INF-CRMV-RN-2026-036-L06: novo cenário sobre Diagnóstico básico e situações de conectividade; Confundir indício localizado e diagnóstico definitivo. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-17-005; classica; Examinar limites, requisitos ou caso-limite pertinente a Diagnóstico básico e situações de conectividade; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Acesso por IP indica que o caminho até o serviço funcionou no teste. Respostas DNS divergentes em duas máquinas orientam a investigação de resolução, sem provar causa final.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-CRMV-RN-2026-036-L06: novo cenário sobre Diagnóstico básico e situações de conectividade; Confundir indício localizado e diagnóstico definitivo. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; investigue rota, serviço e enlace.",
+            "fonteConceitual": "INF-17-005; https://www.rfc-editor.org/info/rfc2131/; https://www.rfc-editor.org/info/rfc1034/; https://www.rfc-editor.org/info/rfc5321/; https://www.rfc-editor.org/info/rfc9051/; https://www.cisco.com/site/us/en/learn/topics/small-business/network-switch-how.html; https://www.cisco.com/site/us/en/learn/topics/small-business/what-is-a-router.html; referência metodológica Q-REAL-INF-CRMV-RN-2026-036-L06"
+          }
+        },
+        {
+          "planoId": "2F-INF-17-04",
+          "id": "Q-INF-17-001-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (verdadeiro): O roteador seleciona o próximo salto com base no destino IP e nas rotas configuradas ou aprendidas. II (falso): O switch de camada dois utiliza endereços de enlace; consultas DNS não são requisito para encaminhar quadros. III (verdadeiro): A função bridge integra os segmentos; o serviço DHCP pode estar em outro equipamento da rede.",
+              "distratores": "Incorreta. I deve ser classificado como verdadeiro. O roteador seleciona o próximo salto com base no destino IP e nas rotas configuradas ou aprendidas. Incorreta. II deve ser classificado como falso. O switch de camada dois utiliza endereços de enlace; consultas DNS não são requisito para encaminhar quadros. Incorreta. III deve ser classificado como verdadeiro. A função bridge integra os segmentos; o serviço DHCP pode estar em outro equipamento da rede. Incorreta. I deve ser classificado como verdadeiro. O roteador seleciona o próximo salto com base no destino IP e nas rotas configuradas ou aprendidas. II deve ser classificado como falso. O switch de camada dois utiliza endereços de enlace; consultas DNS não são requisito para encaminhar quadros.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. I (verdadeiro): O roteador seleciona o próximo salto com base no destino IP e nas rotas configuradas ou aprendidas. II (falso): O switch de camada dois utiliza endereços de enlace; consultas DNS não são requisito para encaminhar quadros. III (verdadeiro): A função bridge integra os segmentos; o serviço DHCP pode estar em outro equipamento da rede.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-INF-PROCON-RJ-2026-018-L06; calibração Q-REAL-INF-CRAPR-2026-20",
+              "dificuldade": "Julgar proposições parcialmente corretas; Confundir funções lógicas com equipamentos integrados. I (verdadeiro): O roteador seleciona o próximo salto com base no destino IP e nas rotas configuradas ou aprendidas. II (falso): O switch de camada dois utiliza endereços de enlace; consultas DNS não são requisito para encaminhar quadros. III (verdadeiro): A função bridge integra os segmentos; o serviço DHCP pode estar em outro equipamento da rede.",
+              "originalidade": "Referência metodológica Q-REAL-INF-PROCON-RJ-2026-018-L06: novo cenário sobre Modem, roteador, switch e ponto de acesso; Confundir funções lógicas com equipamentos integrados. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-17-001; afirmacoes; Julgar proposições sobre Modem, roteador, switch e ponto de acesso, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (verdadeiro): O roteador seleciona o próximo salto com base no destino IP e nas rotas configuradas ou aprendidas. II (falso): O switch de camada dois utiliza endereços de enlace; consultas DNS não são requisito para encaminhar quadros. III (verdadeiro): A função bridge integra os segmentos; o serviço DHCP pode estar em outro equipamento da rede.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-PROCON-RJ-2026-018-L06: novo cenário sobre Modem, roteador, switch e ponto de acesso; Confundir funções lógicas com equipamentos integrados. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; funções lógicas permanecem distintas.",
+            "fonteConceitual": "INF-17-001; https://www.rfc-editor.org/info/rfc2131/; https://www.rfc-editor.org/info/rfc1034/; https://www.rfc-editor.org/info/rfc5321/; https://www.rfc-editor.org/info/rfc9051/; https://www.cisco.com/site/us/en/learn/topics/small-business/network-switch-how.html; https://www.cisco.com/site/us/en/learn/topics/small-business/what-is-a-router.html; referência metodológica Q-REAL-INF-PROCON-RJ-2026-018-L06"
+          }
+        },
+        {
+          "planoId": "2F-INF-17-05",
+          "id": "Q-INF-17-002-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Item 1 (verdadeiro): A máscara de 24 bits coloca os dois endereços no mesmo prefixo, permitindo entrega direta local. Item 2 (falso): ARP resolve vizinhos no segmento local, não endereços MAC de servidores situados além dos roteadores. Item 3 (falso): Roteamento ordinário não exige alterar endereço IP de destino; tradução de endereços é mecanismo diferente. Item 4 (verdadeiro): Endereço de enlace identifica próximo salto, enquanto endereço IP de destino pode permanecer o do servidor remoto.",
+              "distratores": "Incorreta. Item 1 deve ser classificado como verdadeiro. A máscara de 24 bits coloca os dois endereços no mesmo prefixo, permitindo entrega direta local. Incorreta. Item 2 deve ser classificado como falso. ARP resolve vizinhos no segmento local, não endereços MAC de servidores situados além dos roteadores. Incorreta. Item 3 deve ser classificado como falso. Roteamento ordinário não exige alterar endereço IP de destino; tradução de endereços é mecanismo diferente. Incorreta. Item 4 deve ser classificado como verdadeiro. Endereço de enlace identifica próximo salto, enquanto endereço IP de destino pode permanecer o do servidor remoto.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Item 1 (verdadeiro): A máscara de 24 bits coloca os dois endereços no mesmo prefixo, permitindo entrega direta local. Item 2 (falso): ARP resolve vizinhos no segmento local, não endereços MAC de servidores situados além dos roteadores. Item 3 (falso): Roteamento ordinário não exige alterar endereço IP de destino; tradução de endereços é mecanismo diferente. Item 4 (verdadeiro): Endereço de enlace identifica próximo salto, enquanto endereço IP de destino pode permanecer o do servidor remoto.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-INF-CRMV-RN-2026-036-L06; calibração Q-REAL-INF-CRAPR-2026-16",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Confundir destino IP de ponta a ponta e destinatário do quadro. Item 1 (verdadeiro): A máscara de 24 bits coloca os dois endereços no mesmo prefixo, permitindo entrega direta local. Item 2 (falso): ARP resolve vizinhos no segmento local, não endereços MAC de servidores situados além dos roteadores. Item 3 (falso): Roteamento ordinário não exige alterar endereço IP de destino; tradução de endereços é mecanismo diferente. Item 4 (verdadeiro): Endereço de enlace identifica próximo salto, enquanto endereço IP de destino pode permanecer o do servidor remoto.",
+              "originalidade": "Referência metodológica Q-REAL-INF-CRMV-RN-2026-036-L06: novo cenário sobre Endereço IP, endereço MAC e gateway; Confundir destino IP de ponta a ponta e destinatário do quadro. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-17-002; vfseq; Interpretar detalhe relevante de Endereço IP, endereço MAC e gateway; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "Item 1 (verdadeiro): A máscara de 24 bits coloca os dois endereços no mesmo prefixo, permitindo entrega direta local. Item 2 (falso): ARP resolve vizinhos no segmento local, não endereços MAC de servidores situados além dos roteadores. Item 3 (falso): Roteamento ordinário não exige alterar endereço IP de destino; tradução de endereços é mecanismo diferente. Item 4 (verdadeiro): Endereço de enlace identifica próximo salto, enquanto endereço IP de destino pode permanecer o do servidor remoto.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-CRMV-RN-2026-036-L06: novo cenário sobre Endereço IP, endereço MAC e gateway; Confundir destino IP de ponta a ponta e destinatário do quadro. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; use a rota aplicável.",
+            "fonteConceitual": "INF-17-002; https://www.rfc-editor.org/info/rfc2131/; https://www.rfc-editor.org/info/rfc1034/; https://www.rfc-editor.org/info/rfc5321/; https://www.rfc-editor.org/info/rfc9051/; https://www.cisco.com/site/us/en/learn/topics/small-business/network-switch-how.html; https://www.cisco.com/site/us/en/learn/topics/small-business/what-is-a-router.html; referência metodológica Q-REAL-INF-CRMV-RN-2026-036-L06"
+          }
+        },
+        {
+          "planoId": "2F-INF-17-06",
+          "id": "Q-INF-17-003-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Associação ao rádio não garante comunicação com o servidor DHCP. É necessário verificar o caminho até a VLAN e os parâmetros obtidos antes de testar resolução e aplicação.",
+              "distratores": "Incorreta. Servidores não coordenados podem entregar parâmetros conflitantes; obter endereço isoladamente não comprova conectividade com a rede prevista. Incorreta. Corrigir registros de nomes não restabelece por si só a comunicação necessária para adquirir concessão DHCP. Incorreta. A associação confirma conexão ao rádio, mas não comprova mapeamento correto da VLAN ou trânsito até DHCP. Incorreta. Endereços duplicados podem gerar conflitos e não demonstram que o tráfego DHCP percorre o caminho esperado.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Associação ao rádio não garante comunicação com o servidor DHCP. É necessário verificar o caminho até a VLAN e os parâmetros obtidos antes de testar resolução e aplicação.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-INF-CRMV-RN-2026-036-L06; calibração Q-REAL-INF-CASAN-2026-26",
+              "dificuldade": "Integrar conceitos em etapas; Tomar associação sem fio como prova de conectividade integral. Associação ao rádio não garante comunicação com o servidor DHCP. É necessário verificar o caminho até a VLAN e os parâmetros obtidos antes de testar resolução e aplicação.",
+              "originalidade": "Referência metodológica Q-REAL-INF-CRMV-RN-2026-036-L06: novo cenário sobre DNS, DHCP e atribuição de endereços; Tomar associação sem fio como prova de conectividade integral. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-17-003; classica; Integrar DNS, DHCP e atribuição de endereços a Modem, roteador, switch e ponto de acesso em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Associação ao rádio não garante comunicação com o servidor DHCP. É necessário verificar o caminho até a VLAN e os parâmetros obtidos antes de testar resolução e aplicação.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-CRMV-RN-2026-036-L06: novo cenário sobre DNS, DHCP e atribuição de endereços; Tomar associação sem fio como prova de conectividade integral. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "parâmetros DNS e respostas do resolvedor.",
+            "fonteConceitual": "INF-17-003; https://www.rfc-editor.org/info/rfc2131/; https://www.rfc-editor.org/info/rfc1034/; https://www.rfc-editor.org/info/rfc5321/; https://www.rfc-editor.org/info/rfc9051/; https://www.cisco.com/site/us/en/learn/topics/small-business/network-switch-how.html; https://www.cisco.com/site/us/en/learn/topics/small-business/what-is-a-router.html; referência metodológica Q-REAL-INF-CRMV-RN-2026-036-L06"
+          }
+        },
+        {
+          "planoId": "2F-INF-17-07",
+          "id": "Q-INF-17-004-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Serviços distintos funcionam independentemente sobre a mesma infraestrutura. A falha de submissão deve ser isolada conforme parâmetros previstos e não confundida com falha geral de acesso.",
+              "distratores": "Incorreta. IMAP e SMTP podem coexistir; o funcionamento da leitura não impede por si só a submissão. Incorreta. SMTP é protocolo de aplicação independente do meio de acesso e o defeito também ocorre em Ethernet. Incorreta. Remover proteção amplia riscos e não garante solução de falhas de autenticação, acesso ou configuração do serviço. Incorreta. O endereço do portal HTTPS não identifica necessariamente o servidor de submissão; os parâmetros devem ser confirmados.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Serviços distintos funcionam independentemente sobre a mesma infraestrutura. A falha de submissão deve ser isolada conforme parâmetros previstos e não confundida com falha geral de acesso.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-INF-CRMV-RN-2026-036-L06; calibração Q-REAL-INF-QC-4306870-L09",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Confundir falha de serviço com falha de infraestrutura. Serviços distintos funcionam independentemente sobre a mesma infraestrutura. A falha de submissão deve ser isolada conforme parâmetros previstos e não confundida com falha geral de acesso.",
+              "originalidade": "Referência metodológica Q-REAL-INF-CRMV-RN-2026-036-L06: novo cenário sobre Protocolos e serviços: SMTP, IMAP, FTP, HTTPS; Confundir falha de serviço com falha de infraestrutura. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-17-004; classica; Resolver situação nova sobre Protocolos e serviços: SMTP, IMAP, FTP, HTTPS articulada a Modem, roteador, switch e ponto de acesso em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Serviços distintos funcionam independentemente sobre a mesma infraestrutura. A falha de submissão deve ser isolada conforme parâmetros previstos e não confundida com falha geral de acesso.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-CRMV-RN-2026-036-L06: novo cenário sobre Protocolos e serviços: SMTP, IMAP, FTP, HTTPS; Confundir falha de serviço com falha de infraestrutura. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "amplie diagnóstico para infraestrutura compartilhada.",
+            "fonteConceitual": "INF-17-004; https://www.rfc-editor.org/info/rfc2131/; https://www.rfc-editor.org/info/rfc1034/; https://www.rfc-editor.org/info/rfc5321/; https://www.rfc-editor.org/info/rfc9051/; https://www.cisco.com/site/us/en/learn/topics/small-business/network-switch-how.html; https://www.cisco.com/site/us/en/learn/topics/small-business/what-is-a-router.html; referência metodológica Q-REAL-INF-CRMV-RN-2026-036-L06"
+          }
+        },
+        {
+          "planoId": "2F-INF-18-01",
+          "id": "Q-INF-18-004-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Correção de software, recuperação e confidencialidade têm objetivos complementares. Criptografia não impede leitura por pessoas com acesso ao arquivo e à chave.",
+              "distratores": "Incorreta. Correções de software não modificam automaticamente permissões nem justificam que pessoas sem necessidade acessem informações. Incorreta. A proteção depende de controlar as chaves e o acesso aos dados; quem pode decifrar pode lê-los. Incorreta. Cópias mantêm exigências de finalidade, necessidade e segurança aplicáveis ao tratamento de informações pessoais. Incorreta. Eliminar cópias pode comprometer recuperação e não corrige permissões excessivas nos dados originais de produção.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Correção de software, recuperação e confidencialidade têm objetivos complementares. Criptografia não impede leitura por pessoas com acesso ao arquivo e à chave.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-INF-UFAC-2026-015; calibração Q-REAL-INF-UFAC-2026-015",
+              "dificuldade": "Diferenciar conceitos próximos; Tratar controles complementares como substitutos. Correção de software, recuperação e confidencialidade têm objetivos complementares. Criptografia não impede leitura por pessoas com acesso ao arquivo e à chave.",
+              "originalidade": "Referência metodológica Q-REAL-INF-UFAC-2026-015: novo cenário sobre Atualizações, cópias de segurança e proteção de dados; Tratar controles complementares como substitutos. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-18-004; classica; Contrastar Atualizações, cópias de segurança e proteção de dados com conceito próximo (Privacidade e proteção de informações institucionais); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Correção de software, recuperação e confidencialidade têm objetivos complementares. Criptografia não impede leitura por pessoas com acesso ao arquivo e à chave.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-UFAC-2026-015: novo cenário sobre Atualizações, cópias de segurança e proteção de dados; Tratar controles complementares como substitutos. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "sim, se custódia e permissões forem controladas.",
+            "fonteConceitual": "INF-18-004; https://pages.nist.gov/800-63-4/sp800-63b/authenticators/; https://pages.nist.gov/800-63-4/sp800-63/model/; https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte; https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm; referência metodológica Q-REAL-INF-UFAC-2026-015"
+          }
+        },
+        {
+          "planoId": "2F-INF-18-02",
+          "id": "Q-INF-18-005-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Necessidade limita os dados ao propósito legítimo; agregação reduz exposição, mas grupos raros e cruzamentos podem revelar pessoas, exigindo avaliação contextual.",
+              "distratores": "Incorreta. Vínculo institucional não elimina a obrigação de limitar acesso à finalidade e às atribuições do destinatário. Incorreta. Outros atributos podem identificar pessoas diretamente ou por cruzamento; remover apenas nomes não garante anonimização. Incorreta. Grupos pequenos podem revelar atributos de indivíduos conhecidos; a agregação não garante anonimização em todos os contextos. Incorreta. Proteção de trânsito não torna necessário fornecer dados individuais quando somente totais foram requeridos.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Necessidade limita os dados ao propósito legítimo; agregação reduz exposição, mas grupos raros e cruzamentos podem revelar pessoas, exigindo avaliação contextual.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-INF-PROCON-RJ-2026-041-L06; calibração Q-REAL-INF-UFAC-2026-015",
+              "dificuldade": "Aplicar em contexto inédito; Confundir ausência de nomes com anonimização. Necessidade limita os dados ao propósito legítimo; agregação reduz exposição, mas grupos raros e cruzamentos podem revelar pessoas, exigindo avaliação contextual.",
+              "originalidade": "Referência metodológica Q-REAL-INF-PROCON-RJ-2026-041-L06: novo cenário sobre Privacidade e proteção de informações institucionais; Confundir ausência de nomes com anonimização. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-18-005; classica; Selecionar aplicação válida de Privacidade e proteção de informações institucionais em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Necessidade limita os dados ao propósito legítimo; agregação reduz exposição, mas grupos raros e cruzamentos podem revelar pessoas, exigindo avaliação contextual.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-PROCON-RJ-2026-041-L06: novo cenário sobre Privacidade e proteção de informações institucionais; Confundir ausência de nomes com anonimização. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; avalie base, necessidade e controles.",
+            "fonteConceitual": "INF-18-005; https://pages.nist.gov/800-63-4/sp800-63b/authenticators/; https://pages.nist.gov/800-63-4/sp800-63/model/; https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte; https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm; referência metodológica Q-REAL-INF-PROCON-RJ-2026-041-L06"
+          }
+        },
+        {
+          "planoId": "2F-INF-18-03",
+          "id": "Q-INF-18-001-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Integridade protege correção e completude; confidencialidade restringe divulgação; disponibilidade assegura acesso oportuno. Uma alteração acidental pode afetar apenas a integridade nas condições dadas.",
+              "distratores": "Incorreta. Alteração e divulgação são eventos diferentes; o enunciado não informa acesso ou exposição indevida a terceiros. Incorreta. O sistema continua disponível para consultas; o defeito descrito é a correção do conteúdo apresentado. Incorreta. Não há indício de falsificação de identidade; a causa relatada é o processamento incorreto dos valores. Incorreta. São propriedades relacionadas, mas podem sofrer comprometimentos distintos conforme as condições do incidente analisado.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Integridade protege correção e completude; confidencialidade restringe divulgação; disponibilidade assegura acesso oportuno. Uma alteração acidental pode afetar apenas a integridade nas condições dadas.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-INF-EPTC-2026-36; calibração Q-REAL-INF-UFAC-2026-015",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Confundir correção do dado e possibilidade de acesso. Integridade protege correção e completude; confidencialidade restringe divulgação; disponibilidade assegura acesso oportuno. Uma alteração acidental pode afetar apenas a integridade nas condições dadas.",
+              "originalidade": "Referência metodológica Q-REAL-INF-EPTC-2026-36: novo cenário sobre Confidencialidade, integridade e disponibilidade; Confundir correção do dado e possibilidade de acesso. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-18-001; classica; Examinar limites, requisitos ou caso-limite pertinente a Confidencialidade, integridade e disponibilidade; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Integridade protege correção e completude; confidencialidade restringe divulgação; disponibilidade assegura acesso oportuno. Uma alteração acidental pode afetar apenas a integridade nas condições dadas.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-EPTC-2026-36: novo cenário sobre Confidencialidade, integridade e disponibilidade; Confundir correção do dado e possibilidade de acesso. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "disponibilidade.",
+            "fonteConceitual": "INF-18-001; https://pages.nist.gov/800-63-4/sp800-63b/authenticators/; https://pages.nist.gov/800-63-4/sp800-63/model/; https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte; https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm; referência metodológica Q-REAL-INF-EPTC-2026-36"
+          }
+        },
+        {
+          "planoId": "2F-INF-18-04",
+          "id": "Q-INF-18-002-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (verdadeiro): Autenticação verifica identidade ou controle de credencial; autorização define quais operações podem ser realizadas por essa identidade. II (verdadeiro): Menor privilégio limita direitos às atribuições necessárias, reduzindo a exposição decorrente de erros e ações indevidas. III (falso): Auditoria registra e auxilia detecção, mas não impede necessariamente uma operação que deveria ser bloqueada previamente.",
+              "distratores": "Incorreta. I deve ser classificado como verdadeiro. Autenticação verifica identidade ou controle de credencial; autorização define quais operações podem ser realizadas por essa identidade. Incorreta. II deve ser classificado como verdadeiro. Menor privilégio limita direitos às atribuições necessárias, reduzindo a exposição decorrente de erros e ações indevidas. Incorreta. III deve ser classificado como falso. Auditoria registra e auxilia detecção, mas não impede necessariamente uma operação que deveria ser bloqueada previamente. Incorreta. I deve ser classificado como verdadeiro. Autenticação verifica identidade ou controle de credencial; autorização define quais operações podem ser realizadas por essa identidade. II deve ser classificado como verdadeiro. Menor privilégio limita direitos às atribuições necessárias, reduzindo a exposição decorrente de erros e ações indevidas.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. I (verdadeiro): Autenticação verifica identidade ou controle de credencial; autorização define quais operações podem ser realizadas por essa identidade. II (verdadeiro): Menor privilégio limita direitos às atribuições necessárias, reduzindo a exposição decorrente de erros e ações indevidas. III (falso): Auditoria registra e auxilia detecção, mas não impede necessariamente uma operação que deveria ser bloqueada previamente.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-INF-PROCON-RJ-2026-041-L06; calibração Q-REAL-INF-UFAC-2026-015",
+              "dificuldade": "Julgar proposições parcialmente corretas; Confundir autenticação, autorização e auditoria. I (verdadeiro): Autenticação verifica identidade ou controle de credencial; autorização define quais operações podem ser realizadas por essa identidade. II (verdadeiro): Menor privilégio limita direitos às atribuições necessárias, reduzindo a exposição decorrente de erros e ações indevidas. III (falso): Auditoria registra e auxilia detecção, mas não impede necessariamente uma operação que deveria ser bloqueada previamente.",
+              "originalidade": "Referência metodológica Q-REAL-INF-PROCON-RJ-2026-041-L06: novo cenário sobre Autenticação, autorização e princípio do menor privilégio; Confundir autenticação, autorização e auditoria. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-18-002; afirmacoes; Julgar proposições sobre Autenticação, autorização e princípio do menor privilégio, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (verdadeiro): Autenticação verifica identidade ou controle de credencial; autorização define quais operações podem ser realizadas por essa identidade. II (verdadeiro): Menor privilégio limita direitos às atribuições necessárias, reduzindo a exposição decorrente de erros e ações indevidas. III (falso): Auditoria registra e auxilia detecção, mas não impede necessariamente uma operação que deveria ser bloqueada previamente.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-PROCON-RJ-2026-041-L06: novo cenário sobre Autenticação, autorização e princípio do menor privilégio; Confundir autenticação, autorização e auditoria. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; reavalie permissões conforme atribuições.",
+            "fonteConceitual": "INF-18-002; https://pages.nist.gov/800-63-4/sp800-63b/authenticators/; https://pages.nist.gov/800-63-4/sp800-63/model/; https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte; https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm; referência metodológica Q-REAL-INF-PROCON-RJ-2026-041-L06"
+          }
+        },
+        {
+          "planoId": "2F-INF-18-05",
+          "id": "Q-INF-18-003-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Item 1 (falso): Senha e PIN memorizados são fatores da categoria conhecimento; dois segredos da mesma categoria não constituem fatores distintos. Item 2 (verdadeiro): Um gerenciador confiável gera e guarda senhas únicas, reduzindo reutilização e exposição simultânea de várias contas. Item 3 (verdadeiro): Autenticadores vinculados criptograficamente ao verificador, como FIDO2, podem resistir ao uso da prova em um domínio impostor. Item 4 (falso): MFA reduz riscos de autenticação, mas não elimina roubo de sessão, comprometimento de dispositivos ou todas as fraudes.",
+              "distratores": "Incorreta. Item 1 deve ser classificado como falso. Senha e PIN memorizados são fatores da categoria conhecimento; dois segredos da mesma categoria não constituem fatores distintos. Incorreta. Item 2 deve ser classificado como verdadeiro. Um gerenciador confiável gera e guarda senhas únicas, reduzindo reutilização e exposição simultânea de várias contas. Incorreta. Item 3 deve ser classificado como verdadeiro. Autenticadores vinculados criptograficamente ao verificador, como FIDO2, podem resistir ao uso da prova em um domínio impostor. Incorreta. Item 4 deve ser classificado como falso. MFA reduz riscos de autenticação, mas não elimina roubo de sessão, comprometimento de dispositivos ou todas as fraudes.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio resolvido. Item 1 (falso): Senha e PIN memorizados são fatores da categoria conhecimento; dois segredos da mesma categoria não constituem fatores distintos. Item 2 (verdadeiro): Um gerenciador confiável gera e guarda senhas únicas, reduzindo reutilização e exposição simultânea de várias contas. Item 3 (verdadeiro): Autenticadores vinculados criptograficamente ao verificador, como FIDO2, podem resistir ao uso da prova em um domínio impostor. Item 4 (falso): MFA reduz riscos de autenticação, mas não elimina roubo de sessão, comprometimento de dispositivos ou todas as fraudes.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-INF-UFAC-2026-015; calibração Q-REAL-INF-UFAC-2026-015",
+              "dificuldade": "Confundir quantidade de segredos e categorias de fatores. Item 1 (falso): Senha e PIN memorizados são fatores da categoria conhecimento; dois segredos da mesma categoria não constituem fatores distintos. Item 2 (verdadeiro): Um gerenciador confiável gera e guarda senhas únicas, reduzindo reutilização e exposição simultânea de várias contas. Item 3 (verdadeiro): Autenticadores vinculados criptograficamente ao verificador, como FIDO2, podem resistir ao uso da prova em um domínio impostor. Item 4 (falso): MFA reduz riscos de autenticação, mas não elimina roubo de sessão, comprometimento de dispositivos ou todas as fraudes.",
+              "originalidade": "Cenário inédito de Senhas, gerenciadores e autenticação multifator, com confundir quantidade de segredos e categorias de fatores. Referência do plano usada como calibração metodológica. Triagem global pelo CI.",
+              "curriculo": "INF-18-003; vfseq; Interpretar detalhe relevante de Senhas, gerenciadores e autenticação multifator; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "Item 1 (falso): Senha e PIN memorizados são fatores da categoria conhecimento; dois segredos da mesma categoria não constituem fatores distintos. Item 2 (verdadeiro): Um gerenciador confiável gera e guarda senhas únicas, reduzindo reutilização e exposição simultânea de várias contas. Item 3 (verdadeiro): Autenticadores vinculados criptograficamente ao verificador, como FIDO2, podem resistir ao uso da prova em um domínio impostor. Item 4 (falso): MFA reduz riscos de autenticação, mas não elimina roubo de sessão, comprometimento de dispositivos ou todas as fraudes.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Cenário inédito de Senhas, gerenciadores e autenticação multifator, com confundir quantidade de segredos e categorias de fatores. Referência do plano usada como calibração metodológica.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "fonteConceitual": "INF-18-003; https://pages.nist.gov/800-63-4/sp800-63b/authenticators/; https://pages.nist.gov/800-63-4/sp800-63/model/; https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte; https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm; referência metodológica Q-REAL-INF-UFAC-2026-015",
+            "solucaoDesafio": "não; são necessários fatores de categorias distintas."
+          }
+        },
+        {
+          "planoId": "2F-INF-18-06",
+          "id": "Q-INF-18-004-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Cópia recuperável limita impacto de falhas; acesso e custódia preservam sigilo. Planejamento de manutenção, reversão e testes completam o controle.",
+              "distratores": "Incorreta. Conta pessoal pode violar controles institucionais, enquanto apagar origem antes da verificação aumenta risco de perda. Incorreta. Atualizações podem falhar ou modificar dependências; preparação de recuperação reduz impacto sobre dados e serviços. Incorreta. Sem chave recuperável, os dados criptografados podem ficar indisponíveis quando houver necessidade de restaurar o serviço. Incorreta. Permissões excessivas aumentam exposição; manutenção deve usar somente acessos necessários e formalmente autorizados.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Cópia recuperável limita impacto de falhas; acesso e custódia preservam sigilo. Planejamento de manutenção, reversão e testes completam o controle.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-INF-UFAC-2026-015; calibração Q-REAL-INF-UFAC-2026-015",
+              "dificuldade": "Integrar conceitos em etapas; Confundir existência de cópia com restauração viável. Cópia recuperável limita impacto de falhas; acesso e custódia preservam sigilo. Planejamento de manutenção, reversão e testes completam o controle.",
+              "originalidade": "Referência metodológica Q-REAL-INF-UFAC-2026-015: novo cenário sobre Atualizações, cópias de segurança e proteção de dados; Confundir existência de cópia com restauração viável. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-18-004; classica; Integrar Atualizações, cópias de segurança e proteção de dados a Privacidade e proteção de informações institucionais em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Cópia recuperável limita impacto de falhas; acesso e custódia preservam sigilo. Planejamento de manutenção, reversão e testes completam o controle.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-UFAC-2026-015: novo cenário sobre Atualizações, cópias de segurança e proteção de dados; Confundir existência de cópia com restauração viável. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; utilize procedimento aprovado e cópia íntegra.",
+            "fonteConceitual": "INF-18-004; https://pages.nist.gov/800-63-4/sp800-63b/authenticators/; https://pages.nist.gov/800-63-4/sp800-63/model/; https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte; https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm; referência metodológica Q-REAL-INF-UFAC-2026-015"
+          }
+        },
+        {
+          "planoId": "2F-INF-18-07",
+          "id": "Q-INF-18-005-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Backups também contêm dados pessoais. A gestão deve conciliar conservação necessária, segurança e recuperação, inclusive evitando reintrodução indevida de registros após restauração.",
+              "distratores": "Incorreta. Eliminação indiscriminada pode contrariar obrigações de conservação e impedir recuperação de dados necessários à continuidade institucional. Incorreta. Finalidade de recuperação não exclui os dados pessoais dos princípios de necessidade e segurança aplicáveis ao tratamento. Incorreta. O local de armazenamento não elimina necessidade de restringir direitos conforme as atribuições de cada usuário. Incorreta. A restauração pode reintroduzir registros no tratamento ativo, exigindo reaplicação dos controles de retenção e eliminação.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Backups também contêm dados pessoais. A gestão deve conciliar conservação necessária, segurança e recuperação, inclusive evitando reintrodução indevida de registros após restauração.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-INF-PROCON-RJ-2026-041-L06; calibração Q-REAL-INF-UFAC-2026-015",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Confundir eliminação no sistema ativo e no ciclo de vida. Backups também contêm dados pessoais. A gestão deve conciliar conservação necessária, segurança e recuperação, inclusive evitando reintrodução indevida de registros após restauração.",
+              "originalidade": "Referência metodológica Q-REAL-INF-PROCON-RJ-2026-041-L06: novo cenário sobre Privacidade e proteção de informações institucionais; Confundir eliminação no sistema ativo e no ciclo de vida. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-18-005; classica; Resolver situação nova sobre Privacidade e proteção de informações institucionais articulada a Atualizações, cópias de segurança e proteção de dados em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Backups também contêm dados pessoais. A gestão deve conciliar conservação necessária, segurança e recuperação, inclusive evitando reintrodução indevida de registros após restauração.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-PROCON-RJ-2026-041-L06: novo cenário sobre Privacidade e proteção de informações institucionais; Confundir eliminação no sistema ativo e no ciclo de vida. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; conserve com proteção adequada.",
+            "fonteConceitual": "INF-18-005; https://pages.nist.gov/800-63-4/sp800-63b/authenticators/; https://pages.nist.gov/800-63-4/sp800-63/model/; https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte; https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm; referência metodológica Q-REAL-INF-PROCON-RJ-2026-041-L06"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-039",
+      "disciplina": "inf",
+      "modulos": [
+        "INF-19",
+        "INF-20"
+      ],
+      "arquivos": [
+        "disciplinas/inf/js/data/expansao-2f/dif-039.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-INF-19-01",
+          "id": "Q-INF-19-004-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Engenharia social pode induzir o usuário a conceder uma autorização tecnicamente válida, mas indevida. Análise de arquivo não substitui avaliação de permissões e finalidade.",
+              "distratores": "Incorreta. Detectar códigos maliciosos não equivale a avaliar a finalidade administrativa de direitos solicitados por aplicativo terceiro. Incorreta. A plataforma pode ser autêntica, enquanto o aplicativo solicitante e seu escopo ainda precisam ser avaliados. Incorreta. Documentos comuns podem conter links ou instruções persuasivas para obter dados, credenciais ou autorizações indevidas. Incorreta. A permissão de leitura pode expor conteúdo confidencial mesmo sem possibilidade de editar ou excluir mensagens.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Engenharia social pode induzir o usuário a conceder uma autorização tecnicamente válida, mas indevida. Análise de arquivo não substitui avaliação de permissões e finalidade.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-INF-CRMV-RN-2026-037-L06; calibração Q-REAL-INF-UNIFAP-2026-13",
+              "dificuldade": "Diferenciar conceitos próximos; Confundir ausência de malware detectado com legitimidade do pedido. Engenharia social pode induzir o usuário a conceder uma autorização tecnicamente válida, mas indevida. Análise de arquivo não substitui avaliação de permissões e finalidade.",
+              "originalidade": "Referência metodológica Q-REAL-INF-CRMV-RN-2026-037-L06: novo cenário sobre Links, anexos, downloads e permissões suspeitas; Confundir ausência de malware detectado com legitimidade do pedido. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-19-004; classica; Contrastar Links, anexos, downloads e permissões suspeitas com conceito próximo (Phishing, engenharia social e mensagens suspeitas); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Engenharia social pode induzir o usuário a conceder uma autorização tecnicamente válida, mas indevida. Análise de arquivo não substitui avaliação de permissões e finalidade.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-CRMV-RN-2026-037-L06: novo cenário sobre Links, anexos, downloads e permissões suspeitas; Confundir ausência de malware detectado com legitimidade do pedido. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; verifique necessidade e procedência.",
+            "fonteConceitual": "INF-19-004; https://www.cartilha.cert.br/docs/notificacoes/; https://www.cartilha.cert.br/docs/ddos/; https://pages.nist.gov/800-63-4/sp800-63b/security/; https://www.cisa.gov/resources-tools/resources/stopransomware-guide; referência metodológica Q-REAL-INF-CRMV-RN-2026-037-L06"
+          }
+        },
+        {
+          "planoId": "2F-INF-19-02",
+          "id": "Q-INF-19-005-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Exposição de senha pode permitir acesso mesmo após fechar a página. Contenção de credenciais, sessões e preservação de informações auxiliam a resposta coordenada.",
+              "distratores": "Incorreta. Captura de credenciais pode comprometer a conta sem instalar qualquer programa malicioso no dispositivo da vítima. Incorreta. Omissão atrasa a contenção; apagar registros pode remover elementos necessários para investigar a ocorrência de segurança. Incorreta. A página pode capturar a nova senha; sessões ou tokens antigos podem continuar válidos conforme o serviço. Incorreta. Compartilhar segredos por canal inadequado amplia exposição e não é necessário para relatar o comprometimento.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Exposição de senha pode permitir acesso mesmo após fechar a página. Contenção de credenciais, sessões e preservação de informações auxiliam a resposta coordenada.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-INF-CRT-RS-2026-036; calibração Q-REAL-INF-CASAN-2026-30",
+              "dificuldade": "Aplicar em contexto inédito; Tratar fechamento da página como encerramento do risco. Exposição de senha pode permitir acesso mesmo após fechar a página. Contenção de credenciais, sessões e preservação de informações auxiliam a resposta coordenada.",
+              "originalidade": "Referência metodológica Q-REAL-INF-CRT-RS-2026-036: novo cenário sobre Resposta inicial e comunicação de incidentes; Tratar fechamento da página como encerramento do risco. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-19-005; classica; Selecionar aplicação válida de Resposta inicial e comunicação de incidentes em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Exposição de senha pode permitir acesso mesmo após fechar a página. Contenção de credenciais, sessões e preservação de informações auxiliam a resposta coordenada.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-CRT-RS-2026-036: novo cenário sobre Resposta inicial e comunicação de incidentes; Tratar fechamento da página como encerramento do risco. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "substitua também por credencial única em ambiente confiável.",
+            "fonteConceitual": "INF-19-005; https://www.cartilha.cert.br/docs/notificacoes/; https://www.cartilha.cert.br/docs/ddos/; https://pages.nist.gov/800-63-4/sp800-63b/security/; https://www.cisa.gov/resources-tools/resources/stopransomware-guide; referência metodológica Q-REAL-INF-CRT-RS-2026-036"
+          }
+        },
+        {
+          "planoId": "2F-INF-19-03",
+          "id": "Q-INF-19-002-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Autenticação do envio não prova que o titular autorizou o conteúdo nem que o pagamento é legítimo. Contas reais comprometidas podem enviar mensagens autenticadas.",
+              "distratores": "Incorreta. Autenticação de domínio valida aspectos do envio, mas não garante que a conta esteja sob controle legítimo. Incorreta. Uma conta comprometida pode expor conversas antigas e possibilitar respostas em tópicos que já existiam. Incorreta. A resposta permanece no canal potencialmente comprometido, sem oferecer uma verificação separada da solicitação recebida. Incorreta. Mensagens fraudulentas podem usar linguagem correta e contexto real; conteúdo e procedimento precisam ser avaliados.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Autenticação do envio não prova que o titular autorizou o conteúdo nem que o pagamento é legítimo. Contas reais comprometidas podem enviar mensagens autenticadas.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-INF-CRT-RS-2026-036; calibração Q-REAL-INF-CRAPR-2026-17",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Confundir autenticação técnica com autorização da operação. Autenticação do envio não prova que o titular autorizou o conteúdo nem que o pagamento é legítimo. Contas reais comprometidas podem enviar mensagens autenticadas.",
+              "originalidade": "Referência metodológica Q-REAL-INF-CRT-RS-2026-036: novo cenário sobre Phishing, engenharia social e mensagens suspeitas; Confundir autenticação técnica com autorização da operação. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-19-002; classica; Examinar limites, requisitos ou caso-limite pertinente a Phishing, engenharia social e mensagens suspeitas; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Autenticação do envio não prova que o titular autorizou o conteúdo nem que o pagamento é legítimo. Contas reais comprometidas podem enviar mensagens autenticadas.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-CRT-RS-2026-036: novo cenário sobre Phishing, engenharia social e mensagens suspeitas; Confundir autenticação técnica com autorização da operação. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; mantenha os controles.",
+            "fonteConceitual": "INF-19-002; https://www.cartilha.cert.br/docs/notificacoes/; https://www.cartilha.cert.br/docs/ddos/; https://pages.nist.gov/800-63-4/sp800-63b/security/; https://www.cisa.gov/resources-tools/resources/stopransomware-guide; referência metodológica Q-REAL-INF-CRT-RS-2026-036"
+          }
+        },
+        {
+          "planoId": "2F-INF-19-04",
+          "id": "Q-INF-19-001-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (verdadeiro): Worm caracteriza-se por autorreplicação e pode propagar-se entre sistemas sem depender de arquivo hospedeiro em cada máquina. II (falso): Trojan apresenta função ou aparência enganosa; a autorreplicação não é requisito definidor dessa categoria de malware. III (verdadeiro): Ransomware tem finalidade extorsiva e pode utilizar diferentes mecanismos de entrada, execução e propagação, incluindo comportamento de worm.",
+              "distratores": "Incorreta. I deve ser classificado como verdadeiro. Worm caracteriza-se por autorreplicação e pode propagar-se entre sistemas sem depender de arquivo hospedeiro em cada máquina. Incorreta. II deve ser classificado como falso. Trojan apresenta função ou aparência enganosa; a autorreplicação não é requisito definidor dessa categoria de malware. Incorreta. III deve ser classificado como verdadeiro. Ransomware tem finalidade extorsiva e pode utilizar diferentes mecanismos de entrada, execução e propagação, incluindo comportamento de worm. Incorreta. I deve ser classificado como verdadeiro. Worm caracteriza-se por autorreplicação e pode propagar-se entre sistemas sem depender de arquivo hospedeiro em cada máquina. II deve ser classificado como falso. Trojan apresenta função ou aparência enganosa; a autorreplicação não é requisito definidor dessa categoria de malware.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio resolvido. I (verdadeiro): Worm caracteriza-se por autorreplicação e pode propagar-se entre sistemas sem depender de arquivo hospedeiro em cada máquina. II (falso): Trojan apresenta função ou aparência enganosa; a autorreplicação não é requisito definidor dessa categoria de malware. III (verdadeiro): Ransomware tem finalidade extorsiva e pode utilizar diferentes mecanismos de entrada, execução e propagação, incluindo comportamento de worm.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-INF-EPTC-2026-33; calibração Q-REAL-INF-CRAPR-2026-16",
+              "dificuldade": "Confundir categorias baseadas em atributos distintos. I (verdadeiro): Worm caracteriza-se por autorreplicação e pode propagar-se entre sistemas sem depender de arquivo hospedeiro em cada máquina. II (falso): Trojan apresenta função ou aparência enganosa; a autorreplicação não é requisito definidor dessa categoria de malware. III (verdadeiro): Ransomware tem finalidade extorsiva e pode utilizar diferentes mecanismos de entrada, execução e propagação, incluindo comportamento de worm.",
+              "originalidade": "Cenário inédito de Malware, vírus, worm, trojan e ransomware, com confundir categorias baseadas em atributos distintos. Referência do plano usada como calibração metodológica. Triagem global pelo CI.",
+              "curriculo": "INF-19-001; afirmacoes; Julgar proposições sobre Malware, vírus, worm, trojan e ransomware, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (verdadeiro): Worm caracteriza-se por autorreplicação e pode propagar-se entre sistemas sem depender de arquivo hospedeiro em cada máquina. II (falso): Trojan apresenta função ou aparência enganosa; a autorreplicação não é requisito definidor dessa categoria de malware. III (verdadeiro): Ransomware tem finalidade extorsiva e pode utilizar diferentes mecanismos de entrada, execução e propagação, incluindo comportamento de worm.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Cenário inédito de Malware, vírus, worm, trojan e ransomware, com confundir categorias baseadas em atributos distintos. Referência do plano usada como calibração metodológica.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "fonteConceitual": "INF-19-001; https://www.cartilha.cert.br/docs/notificacoes/; https://www.cartilha.cert.br/docs/ddos/; https://pages.nist.gov/800-63-4/sp800-63b/security/; https://www.cisa.gov/resources-tools/resources/stopransomware-guide; referência metodológica Q-REAL-INF-EPTC-2026-33",
+            "solucaoDesafio": "não; a apresentação enganosa é a característica relevante."
+          }
+        },
+        {
+          "planoId": "2F-INF-19-05",
+          "id": "Q-INF-19-003-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Item 1 (verdadeiro): Firewall controla fluxos conforme regras e características que consegue observar; sua função não implica analisar todo arquivo transmitido. Item 2 (verdadeiro): Antimalware pode combinar assinaturas e análise comportamental, ampliando cobertura sem garantir detecção de todos os ataques possíveis. Item 3 (falso): Permitir conexão HTTPS não prova benignidade do conteúdo; arquivos maliciosos podem trafegar por conexões autorizadas e criptografadas. Item 4 (falso): Resultado sem detecção depende de cobertura, configuração e visibilidade; não prova inexistência de ameaça ou comprometimento.",
+              "distratores": "Incorreta. Item 1 deve ser classificado como verdadeiro. Firewall controla fluxos conforme regras e características que consegue observar; sua função não implica analisar todo arquivo transmitido. Incorreta. Item 2 deve ser classificado como verdadeiro. Antimalware pode combinar assinaturas e análise comportamental, ampliando cobertura sem garantir detecção de todos os ataques possíveis. Incorreta. Item 3 deve ser classificado como falso. Permitir conexão HTTPS não prova benignidade do conteúdo; arquivos maliciosos podem trafegar por conexões autorizadas e criptografadas. Incorreta. Item 4 deve ser classificado como falso. Resultado sem detecção depende de cobertura, configuração e visibilidade; não prova inexistência de ameaça ou comprometimento.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio resolvido. Item 1 (verdadeiro): Firewall controla fluxos conforme regras e características que consegue observar; sua função não implica analisar todo arquivo transmitido. Item 2 (verdadeiro): Antimalware pode combinar assinaturas e análise comportamental, ampliando cobertura sem garantir detecção de todos os ataques possíveis. Item 3 (falso): Permitir conexão HTTPS não prova benignidade do conteúdo; arquivos maliciosos podem trafegar por conexões autorizadas e criptografadas. Item 4 (falso): Resultado sem detecção depende de cobertura, configuração e visibilidade; não prova inexistência de ameaça ou comprometimento.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-INF-CRMV-RN-2026-038-L06; calibração Q-REAL-INF-CRAPR-2026-16",
+              "dificuldade": "Confundir filtragem de tráfego e detecção de ameaças. Item 1 (verdadeiro): Firewall controla fluxos conforme regras e características que consegue observar; sua função não implica analisar todo arquivo transmitido. Item 2 (verdadeiro): Antimalware pode combinar assinaturas e análise comportamental, ampliando cobertura sem garantir detecção de todos os ataques possíveis. Item 3 (falso): Permitir conexão HTTPS não prova benignidade do conteúdo; arquivos maliciosos podem trafegar por conexões autorizadas e criptografadas. Item 4 (falso): Resultado sem detecção depende de cobertura, configuração e visibilidade; não prova inexistência de ameaça ou comprometimento.",
+              "originalidade": "Cenário inédito de Antivírus, antimalware e firewall: funções, com confundir filtragem de tráfego e detecção de ameaças. Referência do plano usada como calibração metodológica. Triagem global pelo CI.",
+              "curriculo": "INF-19-003; vfseq; Interpretar detalhe relevante de Antivírus, antimalware e firewall: funções; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "Item 1 (verdadeiro): Firewall controla fluxos conforme regras e características que consegue observar; sua função não implica analisar todo arquivo transmitido. Item 2 (verdadeiro): Antimalware pode combinar assinaturas e análise comportamental, ampliando cobertura sem garantir detecção de todos os ataques possíveis. Item 3 (falso): Permitir conexão HTTPS não prova benignidade do conteúdo; arquivos maliciosos podem trafegar por conexões autorizadas e criptografadas. Item 4 (falso): Resultado sem detecção depende de cobertura, configuração e visibilidade; não prova inexistência de ameaça ou comprometimento.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Cenário inédito de Antivírus, antimalware e firewall: funções, com confundir filtragem de tráfego e detecção de ameaças. Referência do plano usada como calibração metodológica.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "fonteConceitual": "INF-19-003; https://www.cartilha.cert.br/docs/notificacoes/; https://www.cartilha.cert.br/docs/ddos/; https://pages.nist.gov/800-63-4/sp800-63b/security/; https://www.cisa.gov/resources-tools/resources/stopransomware-guide; referência metodológica Q-REAL-INF-CRMV-RN-2026-038-L06",
+            "solucaoDesafio": "não; são ações diferentes e podem ser complementares."
+          }
+        },
+        {
+          "planoId": "2F-INF-19-06",
+          "id": "Q-INF-19-004-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Procedência deve ser confirmada por fonte independente. Executar software elevado amplia impacto potencial; instalação deve respeitar autorização, origem e menor privilégio.",
+              "distratores": "Incorreta. Extensão ou comportamento inicial não autentica origem; executar software desconhecido aumenta risco antes da conferência. Incorreta. Texto de hyperlink pode divergir do destino; canal institucional conhecido oferece referência independente da mensagem. Incorreta. Remover controles amplia exposição e não demonstra que o programa pertence ao fornecedor legítimo ou autorizado. Incorreta. Repetir instruções no mesmo canal suspeito não fornece confirmação independente da procedência nem da necessidade.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Procedência deve ser confirmada por fonte independente. Executar software elevado amplia impacto potencial; instalação deve respeitar autorização, origem e menor privilégio.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-INF-PROCON-RJ-2026-019-L06; calibração Q-REAL-INF-GRAN-Q4752625-L08",
+              "dificuldade": "Integrar conceitos em etapas; Verificar origem depois de executar. Procedência deve ser confirmada por fonte independente. Executar software elevado amplia impacto potencial; instalação deve respeitar autorização, origem e menor privilégio.",
+              "originalidade": "Referência metodológica Q-REAL-INF-PROCON-RJ-2026-019-L06: novo cenário sobre Links, anexos, downloads e permissões suspeitas; Verificar origem depois de executar. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-19-004; classica; Integrar Links, anexos, downloads e permissões suspeitas a Phishing, engenharia social e mensagens suspeitas em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Procedência deve ser confirmada por fonte independente. Executar software elevado amplia impacto potencial; instalação deve respeitar autorização, origem e menor privilégio.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-PROCON-RJ-2026-019-L06: novo cenário sobre Links, anexos, downloads e permissões suspeitas; Verificar origem depois de executar. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; confira editor, finalidade e política.",
+            "fonteConceitual": "INF-19-004; https://www.cartilha.cert.br/docs/notificacoes/; https://www.cartilha.cert.br/docs/ddos/; https://pages.nist.gov/800-63-4/sp800-63b/security/; https://www.cisa.gov/resources-tools/resources/stopransomware-guide; referência metodológica Q-REAL-INF-PROCON-RJ-2026-019-L06"
+          }
+        },
+        {
+          "planoId": "2F-INF-19-07",
+          "id": "Q-INF-19-005-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O comportamento é compatível com ransomware. Isolamento limita acesso a recursos compartilhados; resposta coordenada preserva evidências e evita contaminar cópias de recuperação.",
+              "distratores": "Incorreta. Conectividade pode ampliar danos a recursos compartilhados e não é necessária para realizar a comunicação inicial. Incorreta. A estação comprometida pode afetar também a mídia de recuperação; restaure após contenção e validação. Incorreta. Registros e mensagens podem ajudar a equipe a investigar o alcance e não devem ser removidos sem orientação. Incorreta. Pagamento não assegura recuperação, integridade dos dados nem encerramento do comprometimento dos sistemas afetados.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. O comportamento é compatível com ransomware. Isolamento limita acesso a recursos compartilhados; resposta coordenada preserva evidências e evita contaminar cópias de recuperação.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-INF-CRT-RS-2026-036; calibração Q-REAL-INF-CASAN-2026-30",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Confundir contenção e recuperação. O comportamento é compatível com ransomware. Isolamento limita acesso a recursos compartilhados; resposta coordenada preserva evidências e evita contaminar cópias de recuperação.",
+              "originalidade": "Referência metodológica Q-REAL-INF-CRT-RS-2026-036: novo cenário sobre Resposta inicial e comunicação de incidentes; Confundir contenção e recuperação. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-19-005; classica; Resolver situação nova sobre Resposta inicial e comunicação de incidentes articulada a Malware, vírus, worm, trojan e ransomware em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "O comportamento é compatível com ransomware. Isolamento limita acesso a recursos compartilhados; resposta coordenada preserva evidências e evita contaminar cópias de recuperação.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-CRT-RS-2026-036: novo cenário sobre Resposta inicial e comunicação de incidentes; Confundir contenção e recuperação. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não sem autorização da equipe de resposta.",
+            "fonteConceitual": "INF-19-005; https://www.cartilha.cert.br/docs/notificacoes/; https://www.cartilha.cert.br/docs/ddos/; https://pages.nist.gov/800-63-4/sp800-63b/security/; https://www.cisa.gov/resources-tools/resources/stopransomware-guide; referência metodológica Q-REAL-INF-CRT-RS-2026-036"
+          }
+        },
+        {
+          "planoId": "2F-INF-20-01",
+          "id": "Q-INF-20-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Bloqueio protege acesso interativo à sessão autenticada. Atualização corrige vulnerabilidades e menor privilégio limita operações, mas não substituem o bloqueio local.",
+              "distratores": "Incorreta. Correções de software não impedem pessoa presente de utilizar uma sessão interativa que já está autenticada. Incorreta. Conta comum ainda pode ter permissões funcionais para consultar ou alterar dados, acessíveis na sessão aberta. Incorreta. Fechar janela não encerra necessariamente autenticações existentes nem impede acesso a outros aplicativos ou dados disponíveis. Incorreta. Criptografia de repouso não impede automaticamente acesso aos arquivos por meio da sessão autorizada e desbloqueada.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Bloqueio protege acesso interativo à sessão autenticada. Atualização corrige vulnerabilidades e menor privilégio limita operações, mas não substituem o bloqueio local.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-INF-UFRJ-2026-029-L06; calibração Q-REAL-INF-CASAN-2026-30",
+              "dificuldade": "Diferenciar conceitos próximos; Confundir bloqueio de sessão com outros controles. Bloqueio protege acesso interativo à sessão autenticada. Atualização corrige vulnerabilidades e menor privilégio limita operações, mas não substituem o bloqueio local.",
+              "originalidade": "Referência metodológica Q-REAL-INF-UFRJ-2026-029-L06: novo cenário sobre Controles de acesso e bloqueio de sessão; Confundir bloqueio de sessão com outros controles. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-20-001; classica; Contrastar Controles de acesso e bloqueio de sessão com conceito próximo (Atualizações, instalação confiável e permissões); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Bloqueio protege acesso interativo à sessão autenticada. Atualização corrige vulnerabilidades e menor privilégio limita operações, mas não substituem o bloqueio local.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-UFRJ-2026-029-L06: novo cenário sobre Controles de acesso e bloqueio de sessão; Confundir bloqueio de sessão com outros controles. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; sessões remotas exigem controles próprios.",
+            "fonteConceitual": "INF-20-001; https://learn.microsoft.com/pt-br/windows/security/information-protection/bitlocker/bitlocker-overview; https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm; https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte; referência metodológica Q-REAL-INF-UFRJ-2026-029-L06"
+          }
+        },
+        {
+          "planoId": "2F-INF-20-02",
+          "id": "Q-INF-20-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "TLS protege comunicação com serviço autenticado; criptografia de unidade protege dados armazenados contra leitura offline indevida. Cada controle cobre riscos diferentes.",
+              "distratores": "Incorreta. HTTPS protege o transporte, não determina se arquivos baixados estão criptografados na unidade de armazenamento. Incorreta. Criptografar disco não protege automaticamente informações que saem da estação por canal de rede não protegido. Incorreta. Autenticação de sessão e criptografia do armazenamento são controles diferentes que devem ser verificados separadamente. Incorreta. Chave disponível junto aos dados pode permitir acesso offline por quem obtiver o equipamento perdido.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. TLS protege comunicação com serviço autenticado; criptografia de unidade protege dados armazenados contra leitura offline indevida. Cada controle cobre riscos diferentes.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-INF-CASAN-2026-30; calibração Q-REAL-INF-CASAN-2026-30",
+              "dificuldade": "Aplicar em contexto inédito; Confundir trânsito e repouso. TLS protege comunicação com serviço autenticado; criptografia de unidade protege dados armazenados contra leitura offline indevida. Cada controle cobre riscos diferentes.",
+              "originalidade": "Referência metodológica Q-REAL-INF-CASAN-2026-30: novo cenário sobre Criptografia, HTTPS e armazenamento protegido; Confundir trânsito e repouso. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-20-003; classica; Selecionar aplicação válida de Criptografia, HTTPS e armazenamento protegido em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "TLS protege comunicação com serviço autenticado; criptografia de unidade protege dados armazenados contra leitura offline indevida. Cada controle cobre riscos diferentes.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-CASAN-2026-30: novo cenário sobre Criptografia, HTTPS e armazenamento protegido; Confundir trânsito e repouso. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; controle de sessão continua necessário.",
+            "fonteConceitual": "INF-20-003; https://learn.microsoft.com/pt-br/windows/security/information-protection/bitlocker/bitlocker-overview; https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm; https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte; referência metodológica Q-REAL-INF-CASAN-2026-30"
+          }
+        },
+        {
+          "planoId": "2F-INF-20-03",
+          "id": "Q-INF-20-002-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Sandbox isola aplicativos e permissões controlam acesso a recursos. Origem confiável reduz riscos, mas não torna automaticamente necessário todo direito solicitado.",
+              "distratores": "Incorreta. Procedência autorizada não dispensa avaliação de necessidade, escopo e limitação de informações acessíveis ao aplicativo. Incorreta. A câmera normalmente exige autorização pertinente; negar a permissão pode impedir a função de captura de imagens. Incorreta. Remover isolamento enfraquece proteção de recursos e não é necessário para conceder acesso limitado à câmera. Incorreta. Permissões podem permitir leitura de informações ou utilização de sensores, conforme sistema e condições de uso.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Sandbox isola aplicativos e permissões controlam acesso a recursos. Origem confiável reduz riscos, mas não torna automaticamente necessário todo direito solicitado.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-INF-CRMV-RN-2026-035-L07; calibração Q-REAL-INF-CASAN-2026-30",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Confundir procedência confiável com autorização ilimitada. Sandbox isola aplicativos e permissões controlam acesso a recursos. Origem confiável reduz riscos, mas não torna automaticamente necessário todo direito solicitado.",
+              "originalidade": "Referência metodológica Q-REAL-INF-CRMV-RN-2026-035-L07: novo cenário sobre Atualizações, instalação confiável e permissões; Confundir procedência confiável com autorização ilimitada. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-20-002; classica; Examinar limites, requisitos ou caso-limite pertinente a Atualizações, instalação confiável e permissões; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Sandbox isola aplicativos e permissões controlam acesso a recursos. Origem confiável reduz riscos, mas não torna automaticamente necessário todo direito solicitado.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-CRMV-RN-2026-035-L07: novo cenário sobre Atualizações, instalação confiável e permissões; Confundir procedência confiável com autorização ilimitada. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; avalie necessidade e escopo.",
+            "fonteConceitual": "INF-20-002; https://learn.microsoft.com/pt-br/windows/security/information-protection/bitlocker/bitlocker-overview; https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm; https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte; referência metodológica Q-REAL-INF-CRMV-RN-2026-035-L07"
+          }
+        },
+        {
+          "planoId": "2F-INF-20-04",
+          "id": "Q-INF-20-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (falso): Falha antes da próxima cópia pode causar perda próxima de seis horas, superior às quatro horas toleradas. II (verdadeiro): Noventa minutos equivalem a uma hora e meia, abaixo de duas horas; o teste cumpre o objetivo nas condições observadas. III (falso): Cópia gravável pela produção pode ser alterada ou destruída por ransomware; cópias isoladas ou protegidas e testes reduzem esse risco.",
+              "distratores": "Incorreta. I deve ser classificado como falso. Falha antes da próxima cópia pode causar perda próxima de seis horas, superior às quatro horas toleradas. Incorreta. II deve ser classificado como verdadeiro. Noventa minutos equivalem a uma hora e meia, abaixo de duas horas; o teste cumpre o objetivo nas condições observadas. Incorreta. III deve ser classificado como falso. Cópia gravável pela produção pode ser alterada ou destruída por ransomware; cópias isoladas ou protegidas e testes reduzem esse risco. Incorreta. I deve ser classificado como falso. Falha antes da próxima cópia pode causar perda próxima de seis horas, superior às quatro horas toleradas. II deve ser classificado como verdadeiro. Noventa minutos equivalem a uma hora e meia, abaixo de duas horas; o teste cumpre o objetivo nas condições observadas.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio resolvido. I (falso): Falha antes da próxima cópia pode causar perda próxima de seis horas, superior às quatro horas toleradas. II (verdadeiro): Noventa minutos equivalem a uma hora e meia, abaixo de duas horas; o teste cumpre o objetivo nas condições observadas. III (falso): Cópia gravável pela produção pode ser alterada ou destruída por ransomware; cópias isoladas ou protegidas e testes reduzem esse risco.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-INF-UFRJ-2026-029-L06; calibração Q-REAL-INF-CASAN-2026-30",
+              "dificuldade": "Confundir objetivo de ponto de recuperação (RPO) com objetivo de tempo de recuperação (RTO). I (falso): Falha antes da próxima cópia pode causar perda próxima de seis horas, superior às quatro horas toleradas. II (verdadeiro): Noventa minutos equivalem a uma hora e meia, abaixo de duas horas; o teste cumpre o objetivo nas condições observadas. III (falso): Cópia gravável pela produção pode ser alterada ou destruída por ransomware; cópias isoladas ou protegidas e testes reduzem esse risco.",
+              "originalidade": "Cenário inédito de Backup, restauração e continuidade do trabalho, com confundir objetivo de ponto de recuperação (rpo) com objetivo de tempo de recuperação (rto). Referência do plano usada como calibração metodológica. Triagem global pelo CI.",
+              "curriculo": "INF-20-004; afirmacoes; Julgar proposições sobre Backup, restauração e continuidade do trabalho, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (falso): Falha antes da próxima cópia pode causar perda próxima de seis horas, superior às quatro horas toleradas. II (verdadeiro): Noventa minutos equivalem a uma hora e meia, abaixo de duas horas; o teste cumpre o objetivo nas condições observadas. III (falso): Cópia gravável pela produção pode ser alterada ou destruída por ransomware; cópias isoladas ou protegidas e testes reduzem esse risco.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Cenário inédito de Backup, restauração e continuidade do trabalho, com confundir objetivo de ponto de recuperação (rpo) com objetivo de tempo de recuperação (rto). Referência do plano usada como calibração metodológica.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "fonteConceitual": "INF-20-004; https://learn.microsoft.com/pt-br/windows/security/information-protection/bitlocker/bitlocker-overview; https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm; https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte; referência metodológica Q-REAL-INF-UFRJ-2026-029-L06",
+            "solucaoDesafio": "sim, mantidas as premissas."
+          }
+        },
+        {
+          "planoId": "2F-INF-20-05",
+          "id": "Q-INF-20-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Item 1 (verdadeiro): O princípio da necessidade limita o tratamento a dados pertinentes e proporcionais à finalidade, evitando transmissão de informações excessivas. Item 2 (falso): Criptografia é medida de segurança, mas não substitui finalidade legítima, base jurídica ou avaliação da necessidade do compartilhamento. Item 3 (verdadeiro): Restrição de destinatários e proteção do canal são medidas técnicas e administrativas que reduzem exposição a acessos indevidos. Item 4 (falso): Código reversível não assegura anonimização quando a tabela de correspondência permite reidentificação; os dados continuam sujeitos à proteção pertinente.",
+              "distratores": "Incorreta. Item 1 deve ser classificado como verdadeiro. O princípio da necessidade limita o tratamento a dados pertinentes e proporcionais à finalidade, evitando transmissão de informações excessivas. Incorreta. Item 2 deve ser classificado como falso. Criptografia é medida de segurança, mas não substitui finalidade legítima, base jurídica ou avaliação da necessidade do compartilhamento. Incorreta. Item 3 deve ser classificado como verdadeiro. Restrição de destinatários e proteção do canal são medidas técnicas e administrativas que reduzem exposição a acessos indevidos. Incorreta. Item 4 deve ser classificado como falso. Código reversível não assegura anonimização quando a tabela de correspondência permite reidentificação; os dados continuam sujeitos à proteção pertinente.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio resolvido. Item 1 (verdadeiro): O princípio da necessidade limita o tratamento a dados pertinentes e proporcionais à finalidade, evitando transmissão de informações excessivas. Item 2 (falso): Criptografia é medida de segurança, mas não substitui finalidade legítima, base jurídica ou avaliação da necessidade do compartilhamento. Item 3 (verdadeiro): Restrição de destinatários e proteção do canal são medidas técnicas e administrativas que reduzem exposição a acessos indevidos. Item 4 (falso): Código reversível não assegura anonimização quando a tabela de correspondência permite reidentificação; os dados continuam sujeitos à proteção pertinente.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-INF-CASAN-2026-30; calibração Q-REAL-INF-CASAN-2026-30",
+              "dificuldade": "Confundir medida técnica de proteção com legitimidade do tratamento e pseudonimização com anonimização. Item 1 (verdadeiro): O princípio da necessidade limita o tratamento a dados pertinentes e proporcionais à finalidade, evitando transmissão de informações excessivas. Item 2 (falso): Criptografia é medida de segurança, mas não substitui finalidade legítima, base jurídica ou avaliação da necessidade do compartilhamento. Item 3 (verdadeiro): Restrição de destinatários e proteção do canal são medidas técnicas e administrativas que reduzem exposição a acessos indevidos. Item 4 (falso): Código reversível não assegura anonimização quando a tabela de correspondência permite reidentificação; os dados continuam sujeitos à proteção pertinente.",
+              "originalidade": "Cenário inédito de Dados pessoais, compartilhamento e boas práticas, com confundir medida técnica de proteção com legitimidade do tratamento e pseudonimização com anonimização. Referência do plano usada como calibração metodológica. Triagem global pelo CI.",
+              "curriculo": "INF-20-005; vfseq; Interpretar detalhe relevante de Dados pessoais, compartilhamento e boas práticas; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "Item 1 (verdadeiro): O princípio da necessidade limita o tratamento a dados pertinentes e proporcionais à finalidade, evitando transmissão de informações excessivas. Item 2 (falso): Criptografia é medida de segurança, mas não substitui finalidade legítima, base jurídica ou avaliação da necessidade do compartilhamento. Item 3 (verdadeiro): Restrição de destinatários e proteção do canal são medidas técnicas e administrativas que reduzem exposição a acessos indevidos. Item 4 (falso): Código reversível não assegura anonimização quando a tabela de correspondência permite reidentificação; os dados continuam sujeitos à proteção pertinente.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Cenário inédito de Dados pessoais, compartilhamento e boas práticas, com confundir medida técnica de proteção com legitimidade do tratamento e pseudonimização com anonimização. Referência do plano usada como calibração metodológica.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "fonteConceitual": "INF-20-005; https://learn.microsoft.com/pt-br/windows/security/information-protection/bitlocker/bitlocker-overview; https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm; https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte; referência metodológica Q-REAL-INF-CASAN-2026-30",
+            "solucaoDesafio": "não; finalidade, base aplicável e restrição de acesso continuam relevantes."
+          }
+        },
+        {
+          "planoId": "2F-INF-20-06",
+          "id": "Q-INF-20-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Bloqueio ou encerramento adequado protege acesso local; elevação controlada separa manutenção de trabalho diário e preserva menor privilégio e rastreabilidade.",
+              "distratores": "Incorreta. Privilégio permanente amplia impacto de erros e software malicioso sem necessidade para as tarefas cotidianas descritas. Incorreta. Compartilhar credenciais prejudica responsabilização individual e amplia o conjunto de pessoas com acesso administrativo indevido. Incorreta. Contornar processo aprovado compromete procedência e pode introduzir software incompatível ou malicioso na estação de trabalho. Incorreta. Sessão desbloqueada expõe dados e operações da usuária a pessoas que não foram autenticadas individualmente.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Bloqueio ou encerramento adequado protege acesso local; elevação controlada separa manutenção de trabalho diário e preserva menor privilégio e rastreabilidade.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-INF-CASAN-2026-30; calibração Q-REAL-INF-CASAN-2026-30",
+              "dificuldade": "Integrar conceitos em etapas; Confundir elevação pontual com privilégio permanente. Bloqueio ou encerramento adequado protege acesso local; elevação controlada separa manutenção de trabalho diário e preserva menor privilégio e rastreabilidade.",
+              "originalidade": "Referência metodológica Q-REAL-INF-CASAN-2026-30: novo cenário sobre Controles de acesso e bloqueio de sessão; Confundir elevação pontual com privilégio permanente. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-20-001; classica; Integrar Controles de acesso e bloqueio de sessão a Atualizações, instalação confiável e permissões em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Bloqueio ou encerramento adequado protege acesso local; elevação controlada separa manutenção de trabalho diário e preserva menor privilégio e rastreabilidade.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-CASAN-2026-30: novo cenário sobre Controles de acesso e bloqueio de sessão; Confundir elevação pontual com privilégio permanente. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não, salvo nova necessidade formalmente autorizada.",
+            "fonteConceitual": "INF-20-001; https://learn.microsoft.com/pt-br/windows/security/information-protection/bitlocker/bitlocker-overview; https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm; https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte; referência metodológica Q-REAL-INF-CASAN-2026-30"
+          }
+        },
+        {
+          "planoId": "2F-INF-20-07",
+          "id": "Q-INF-20-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Criptografia de unidade e TLS cobrem riscos distintos, mas software com direitos de leitura pode acessar conteúdo após decifragem na sessão. Procedência e permissões são complementares.",
+              "distratores": "Incorreta. BitLocker protege unidade contra leitura offline; não bloqueia automaticamente software executado em uma sessão já autorizada. Incorreta. O navegador interpreta conteúdo recebido; extensões com direitos suficientes podem ter acesso aos dados já decifrados. Incorreta. Remover TLS expõe comunicação sem demonstrar confiabilidade do software nem adequação de suas permissões solicitadas. Incorreta. Trocar chave de disco não restringe permissões de extensão; o risco está no ambiente de execução.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Criptografia de unidade e TLS cobrem riscos distintos, mas software com direitos de leitura pode acessar conteúdo após decifragem na sessão. Procedência e permissões são complementares.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-INF-CASAN-2026-30; calibração Q-REAL-INF-CASAN-2026-30",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Confundir criptografia e isolamento de software autorizado. Criptografia de unidade e TLS cobrem riscos distintos, mas software com direitos de leitura pode acessar conteúdo após decifragem na sessão. Procedência e permissões são complementares.",
+              "originalidade": "Referência metodológica Q-REAL-INF-CASAN-2026-30: novo cenário sobre Criptografia, HTTPS e armazenamento protegido; Confundir criptografia e isolamento de software autorizado. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-20-003; classica; Resolver situação nova sobre Criptografia, HTTPS e armazenamento protegido articulada a Atualizações, instalação confiável e permissões em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Criptografia de unidade e TLS cobrem riscos distintos, mas software com direitos de leitura pode acessar conteúdo após decifragem na sessão. Procedência e permissões são complementares.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-CASAN-2026-30: novo cenário sobre Criptografia, HTTPS e armazenamento protegido; Confundir criptografia e isolamento de software autorizado. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; utilize o menor escopo compatível.",
+            "fonteConceitual": "INF-20-003; https://learn.microsoft.com/pt-br/windows/security/information-protection/bitlocker/bitlocker-overview; https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm; https://www.gov.br/anpd/pt-br/centrais-de-conteudo/materiais-educativos-e-publicacoes/guia-orientativo-sobre-seguranca-da-informacao-para-agentes-de-tratamento-de-pequeno-porte; referência metodológica Q-REAL-INF-CASAN-2026-30"
+          }
+        }
+      ]
     }
   ]
 }
