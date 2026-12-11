@@ -3548,6 +3548,334 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-007",
+      "disciplina": "adm",
+      "modulos": [
+        "ADM-12"
+      ],
+      "arquivos": [
+        "js/data/expansao-2f/dif-007.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-ADM-12-01",
+          "id": "Q-ADM-12-005-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9.5,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 94.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Prazo não vencido; mérito de outro setor; consulta e manifestação possíveis. A acolhe e informa sem privilégio.",
+              "distratores": "Confundir acolhimento com concordância sobre fatos não demonstrados ou prometer resultado fora da competência. Justificativas individuais.",
+              "explicacoes": "Fundamento, cinco comentários, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-12-CRMV-RN-2026-105; Q-REAL-ADM-12-UFAM-2026-031. CRMV-RN-105 define empatia; UFAM-031 relaciona direitos e qualidade. Caso novo distingue experiência, prazo e competência, não a negociação de recursos do DIF-005.",
+              "dificuldade": "Diferenciar conceitos próximos: Prazo não vencido; mérito de outro setor; consulta e manifestação possíveis. A acolhe e informa sem privilégio.",
+              "originalidade": "CRMV-RN-105 define empatia; UFAM-031 relaciona direitos e qualidade. Caso novo distingue experiência, prazo e competência, não a negociação de recursos do DIF-005. Comparação qualitativa com 43 enunciados do módulo e casos anteriores; CI para triagem integral.",
+              "curriculo": "Aula ADM-12-005; formato e foco congelados."
+            },
+            "resolucaoIndependente": "Prazo não vencido; mérito de outro setor; consulta e manifestação possíveis. A acolhe e informa sem privilégio.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "CRMV-RN-105 define empatia; UFAM-031 relaciona direitos e qualidade. Caso novo distingue experiência, prazo e competência, não a negociação de recursos do DIF-005.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; deve reconhecer e encaminhar o atraso sem substituir a análise de mérito.",
+            "fonteConceitual": "js/data/administracao/adm-12-lessons.js, ADM-12-005; referências Q-REAL-ADM-12-CRMV-RN-2026-105; Q-REAL-ADM-12-UFAM-2026-031; consulta oficial 2026-12-11: Lei 13.460/2017, arts. 4º, 5º, I, V e VI, 6º, VI, d; https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+          }
+        },
+        {
+          "planoId": "2F-ADM-12-02",
+          "id": "Q-ADM-12-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 96.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "84/120=70%; 24/120=20%; 12/120=10%. D distingue preferência, suporte e garantia presencial.",
+              "distratores": "Transformar preferência em exclusividade ou contabilizar um contato de apoio como novo pedido resolvido. Justificativas individuais.",
+              "explicacoes": "Fundamento, cinco comentários, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-12-IFPI-2026-040; Q-REAL-ADM-12-UFAM-2026-031. IFPI-040 trata extinção do presencial; o novo caso interpreta três perfis e organiza canais, sem copiar a hipótese de extinção pura.",
+              "dificuldade": "Aplicar em contexto inédito: 84/120=70%; 24/120=20%; 12/120=10%. D distingue preferência, suporte e garantia presencial.",
+              "originalidade": "IFPI-040 trata extinção do presencial; o novo caso interpreta três perfis e organiza canais, sem copiar a hipótese de extinção pura. Comparação qualitativa com 43 enunciados do módulo e casos anteriores; CI para triagem integral.",
+              "curriculo": "Aula ADM-12-003; formato e foco congelados."
+            },
+            "resolucaoIndependente": "84/120=70%; 24/120=20%; 12/120=10%. D distingue preferência, suporte e garantia presencial.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "IFPI-040 trata extinção do presencial; o novo caso interpreta três perfis e organiza canais, sem copiar a hipótese de extinção pura.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; 95% de uso não altera a garantia do art. 14.",
+            "fonteConceitual": "js/data/administracao/adm-12-lessons.js, ADM-12-003; referências Q-REAL-ADM-12-IFPI-2026-040; Q-REAL-ADM-12-UFAM-2026-031; consulta oficial 2026-12-11: Lei 14.129/2021, arts. 2º e 14; https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14129.htm"
+          }
+        },
+        {
+          "planoId": "2F-ADM-12-03",
+          "id": "Q-ADM-12-002-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 97,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Dois elementos, dez dias úteis desde ciência; B preserva ambos e verifica compreensão.",
+              "distratores": "Tratar simplificação textual como autorização para alterar a condição jurídica. Justificativas individuais.",
+              "explicacoes": "Fundamento, cinco comentários, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-12-CRA-PR-2026-050; Q-REAL-ADM-12-UFAM-2026-031. CRA-PR-050 trata inadequação da linguagem; UFSC-044 trata Lei 15.263. O caso confronta duas interpretações e a preservação de conteúdo obrigatório, não feedback de tarefa interna.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Dois elementos, dez dias úteis desde ciência; B preserva ambos e verifica compreensão.",
+              "originalidade": "CRA-PR-050 trata inadequação da linguagem; UFSC-044 trata Lei 15.263. O caso confronta duas interpretações e a preservação de conteúdo obrigatório, não feedback de tarefa interna. Comparação qualitativa com 43 enunciados do módulo e casos anteriores; CI para triagem integral.",
+              "curriculo": "Aula ADM-12-002; formato e foco congelados."
+            },
+            "resolucaoIndependente": "Dois elementos, dez dias úteis desde ciência; B preserva ambos e verifica compreensão.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "CRA-PR-050 trata inadequação da linguagem; UFSC-044 trata Lei 15.263. O caso confronta duas interpretações e a preservação de conteúdo obrigatório, não feedback de tarefa interna.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; a condição cumulativa continua exigindo esclarecimento.",
+            "fonteConceitual": "js/data/administracao/adm-12-lessons.js, ADM-12-002; referências Q-REAL-ADM-12-CRA-PR-2026-050; Q-REAL-ADM-12-UFAM-2026-031; consulta oficial 2026-12-11: Lei 15.263/2025, arts. 4º e 5º, I, II, V, VIII, X, XVI e XVIII; https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15263.htm; Lei 13.460/2017, art. 5º, XIV; https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+          }
+        },
+        {
+          "planoId": "2F-ADM-12-04",
+          "id": "Q-ADM-12-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 97,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I,V; II,F; III,V (III/V); IV,V (§1º excetua VI/VII). E.",
+              "distratores": "Confundir meio idêntico com acesso igualitário ou generalizar a extensão da prioridade sem observar ressalvas. Justificativas individuais.",
+              "explicacoes": "Fundamento, cinco comentários, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-12-UFAM-2026-031. UFAM-031 trata acessibilidade e direitos; o novo caso aplica barreira sonora e exceção legal, sem copiar lista de direitos e indicadores.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I,V; II,F; III,V (III/V); IV,V (§1º excetua VI/VII). E.",
+              "originalidade": "UFAM-031 trata acessibilidade e direitos; o novo caso aplica barreira sonora e exceção legal, sem copiar lista de direitos e indicadores. Comparação qualitativa com 43 enunciados do módulo e casos anteriores; CI para triagem integral.",
+              "curriculo": "Aula ADM-12-004; formato e foco congelados."
+            },
+            "resolucaoIndependente": "I,V; II,F; III,V (III/V); IV,V (§1º excetua VI/VII). E.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "UFAM-031 trata acessibilidade e direitos; o novo caso aplica barreira sonora e exceção legal, sem copiar lista de direitos e indicadores.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; o § 1º ressalva o inciso VI.",
+            "fonteConceitual": "js/data/administracao/adm-12-lessons.js, ADM-12-004; referências Q-REAL-ADM-12-UFAM-2026-031; consulta oficial 2026-12-11: Lei 13.146/2015, art. 9º, II, III, V, VI, VII e § 1º; https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm; Lei 13.460/2017, art. 5º, I e V; https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+          }
+        },
+        {
+          "planoId": "2F-ADM-12-05",
+          "id": "Q-ADM-12-001-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 93.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Conteúdo=3; prontidão=1; dignidade=2; encaminhamento=4. C.",
+              "distratores": "Confundir rapidez de início com conclusão ou cortesia com informação correta. Justificativas individuais.",
+              "explicacoes": "Fundamento, cinco comentários, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-12-UFT-2026-037. UFT-037 diferencia atributos; associação nova utiliza evidências parciais e convenção operacional, em vez de reprodução de afirmações conceituais.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Conteúdo=3; prontidão=1; dignidade=2; encaminhamento=4. C.",
+              "originalidade": "UFT-037 diferencia atributos; associação nova utiliza evidências parciais e convenção operacional, em vez de reprodução de afirmações conceituais. Comparação qualitativa com 43 enunciados do módulo e casos anteriores; CI para triagem integral.",
+              "curriculo": "Aula ADM-12-001; formato e foco congelados."
+            },
+            "resolucaoIndependente": "Conteúdo=3; prontidão=1; dignidade=2; encaminhamento=4. C.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "UFT-037 diferencia atributos; associação nova utiliza evidências parciais e convenção operacional, em vez de reprodução de afirmações conceituais.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; a correção do conteúdo não elimina a avaliação do tempo.",
+            "fonteConceitual": "js/data/administracao/adm-12-lessons.js, ADM-12-001; referências Q-REAL-ADM-12-UFT-2026-037; consulta oficial 2026-12-11: Lei 13.460/2017, arts. 4º, 5º, I e VI, e 6º, VI; https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+          }
+        },
+        {
+          "planoId": "2F-ADM-12-06",
+          "id": "Q-ADM-12-005-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 97,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "26/40=65%; 14/40=35%. B atua sobre execução e roteiro e acompanha recorrência.",
+              "distratores": "Tomar cumprimento de roteiro como garantia de qualidade ou redução de reclamações como prova automática de resolução. Justificativas individuais.",
+              "explicacoes": "Fundamento, cinco comentários, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-12-UFMG-2026-033; Q-REAL-ADM-12-UFAM-2026-031. UFMG-033 trata reclamações e prazos; novo caso separa aplicação e desenho do roteiro com dados, distinto da filtragem hierárquica anterior.",
+              "dificuldade": "Integrar conceitos em etapas: 26/40=65%; 14/40=35%. B atua sobre execução e roteiro e acompanha recorrência.",
+              "originalidade": "UFMG-033 trata reclamações e prazos; novo caso separa aplicação e desenho do roteiro com dados, distinto da filtragem hierárquica anterior. Comparação qualitativa com 43 enunciados do módulo e casos anteriores; CI para triagem integral.",
+              "curriculo": "Aula ADM-12-005; formato e foco congelados."
+            },
+            "resolucaoIndependente": "26/40=65%; 14/40=35%. B atua sobre execução e roteiro e acompanha recorrência.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "UFMG-033 trata reclamações e prazos; novo caso separa aplicação e desenho do roteiro com dados, distinto da filtragem hierárquica anterior.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; verifique qualidade informacional e acesso aos canais.",
+            "fonteConceitual": "js/data/administracao/adm-12-lessons.js, ADM-12-005; referências Q-REAL-ADM-12-UFMG-2026-033; Q-REAL-ADM-12-UFAM-2026-031; consulta oficial 2026-12-11: Lei 13.460/2017, arts. 2º, V, 4º, 5º, I, VI e XIV, e 6º, I; https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm"
+          }
+        },
+        {
+          "planoId": "2F-ADM-12-07",
+          "id": "Q-ADM-12-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 10,
+              "curriculo": 10
+            },
+            "pontuacao": 97.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "200 pedidos; 40 contatos adicionais; 240 registros. D integra trajetória e protege dados; conclusão desconhecida.",
+              "distratores": "Confundir contatos com demandas ou eliminar histórico e alternativas de atendimento para evitar duplicidade. Justificativas individuais.",
+              "explicacoes": "Fundamento, cinco comentários, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-12-IFPI-2026-040; Q-REAL-ADM-12-UFAM-2026-031. IFPI-040 e UFAM-031 tratam acesso e qualidade. Reconstrução de eventos aninhados por protocolo distingue o caso da migração do DIF-002 e do dimensionamento do item 02.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: 200 pedidos; 40 contatos adicionais; 240 registros. D integra trajetória e protege dados; conclusão desconhecida.",
+              "originalidade": "IFPI-040 e UFAM-031 tratam acesso e qualidade. Reconstrução de eventos aninhados por protocolo distingue o caso da migração do DIF-002 e do dimensionamento do item 02. Comparação qualitativa com 43 enunciados do módulo e casos anteriores; CI para triagem integral.",
+              "curriculo": "Aula ADM-12-003; formato e foco congelados."
+            },
+            "resolucaoIndependente": "200 pedidos; 40 contatos adicionais; 240 registros. D integra trajetória e protege dados; conclusão desconhecida.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "IFPI-040 e UFAM-031 tratam acesso e qualidade. Reconstrução de eventos aninhados por protocolo distingue o caso da migração do DIF-002 e do dimensionamento do item 02.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "30/140≈21,43%; essa não é uma taxa de resolução.",
+            "fonteConceitual": "js/data/administracao/adm-12-lessons.js, ADM-12-003; referências Q-REAL-ADM-12-IFPI-2026-040; Q-REAL-ADM-12-UFAM-2026-031; consulta oficial 2026-12-11: Lei 13.460/2017, art. 6º, II e IV; https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13460.htm; Lei 14.129/2021, art. 14; https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14129.htm"
+          }
+        }
+      ]
     }
   ]
 }
