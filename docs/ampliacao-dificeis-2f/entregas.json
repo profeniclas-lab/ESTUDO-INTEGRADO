@@ -12114,6 +12114,1294 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-021",
+      "disciplina": "pt",
+      "modulos": [
+        "POR-11",
+        "POR-12"
+      ],
+      "arquivos": [
+        "disciplinas/pt/js/data/expansao-2f/dif-021.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-POR-11-01",
+          "id": "Q-POR-11-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O relativo representa o objeto solicitado; entregar algo a alguém seleciona destinatário, expresso por nos, enquanto demonstrativos distinguem os mapas.",
+              "distratores": "Classificar todos os pronomes de retomada como relativos ou inferir possuidor pelo gênero de sua. Incorreta. Eu ocupa a posição de sujeito, que tem antecedente nominal e nos representa o destinatário da entrega, não posse. Incorreta. Vocês designa interlocutores mas rege terceira pessoa plural; estes é demonstrativo e funciona como sujeito de mostram. Incorreta. O sujeito de solicitaram é vocês; sua pode remeter à técnica ou a outro possuidor contextual, sem imposição morfológica. Incorreta. Aqueles é demonstrativo; a estimativa já constitui objeto direto e nos representa a comissão destinatária.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-PROCON-RJ-2026-002; Q-REAL-CRA-MG-2026-008. Estratégia: Diferenciar conceitos próximos. O novo texto exige aplicação contextual e comparação de critérios, sem reprodução da prova.",
+              "dificuldade": "Diferenciar conceitos próximos: Classificar todos os pronomes de retomada como relativos ou inferir possuidor pelo gênero de sua. O relativo representa o objeto solicitado; entregar algo a alguém seleciona destinatário, expresso por nos, enquanto demonstrativos distinguem os mapas.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-11-001; classica; Contrastar Pronomes pessoais, possessivos e demonstrativos com conceito próximo (Pronomes relativos e retomada de antecedentes); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "O relativo representa o objeto solicitado; entregar algo a alguém seleciona destinatário, expresso por nos, enquanto demonstrativos distinguem os mapas.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-PROCON-RJ-2026-002; Q-REAL-CRA-MG-2026-008. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; seria sujeito de chegaram.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-11-lessons.js; Q-REAL-PROCON-RJ-2026-002; Q-REAL-CRA-MG-2026-008"
+          }
+        },
+        {
+          "planoId": "2F-POR-11-02",
+          "id": "Q-POR-11-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Possui e deseja concordam na terceira pessoa singular; algum indetermina o documento e qual solicita sua identificação.",
+              "distratores": "Confundir pessoa do discurso com pessoa gramatical ou algum com todos. Incorreta. O tratamento se dirige ao interlocutor, mas exige verbos em terceira pessoa, não formas de segunda pessoa plural. Incorreta. Sua Senhoria refere-se a terceira pessoa mencionada, e todos presume totalidade que o formulário não pode pressupor. Incorreta. Qualquer e deve introduzem escolha irrestrita e obrigação, em vez de verificar existência e solicitar identificação eventual. Incorreta. A flexão plural não concorda com o tratamento singular; a instrução não formula a pergunta identificadora solicitada.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRA-MG-2026-008. Estratégia: Aplicar em contexto inédito. O novo texto exige aplicação contextual e comparação de critérios, sem reprodução da prova.",
+              "dificuldade": "Aplicar em contexto inédito: Confundir pessoa do discurso com pessoa gramatical ou algum com todos. Possui e deseja concordam na terceira pessoa singular; algum indetermina o documento e qual solicita sua identificação.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-11-003; classica; Selecionar aplicação válida de Indefinidos, interrogativos e tratamento em texto original de comunicação institucional ou gênero adequado; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Possui e deseja concordam na terceira pessoa singular; algum indetermina o documento e qual solicita sua identificação.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRA-MG-2026-008. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a concordância exige possuem.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-11-lessons.js; Q-REAL-CRA-MG-2026-008"
+          }
+        },
+        {
+          "planoId": "2F-POR-11-03",
+          "id": "Q-POR-11-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Pela convenção explicitada, esta passaria a indicar ampliação, invertendo a atribuição de urgência originalmente ligada à digitalização.",
+              "distratores": "Aplicar a convenção sem considerar a ordem da enumeração. Incorreta. A substituição nominal não muda a ordem dos referentes retomados, de modo que a relação demonstrativa continua recuperável. Incorreta. O acréscimo posterior não altera a enumeração binária que antecede os demonstrativos nem a relação já estabelecida. Incorreta. A mudança lexical não altera a posição relativa das recomendações nem o referente dos demonstrativos na convenção proposta. Incorreta. Última reforça a associação com digitalizar, já apresentado no segundo lugar da enumeração, mantendo a referência original.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFAM-2026-010; Q-REAL-CRA-MG-2026-008. Estratégia: Analisar condições, limites ou casos-limite. O novo texto exige aplicação contextual e comparação de critérios, sem reprodução da prova.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Aplicar a convenção sem considerar a ordem da enumeração. Pela convenção explicitada, esta passaria a indicar ampliação, invertendo a atribuição de urgência originalmente ligada à digitalização.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-11-004; classica; Examinar limites, requisitos ou caso-limite pertinente a Emprego de este, esse, aquele e variantes; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Pela convenção explicitada, esta passaria a indicar ampliação, invertendo a atribuição de urgência originalmente ligada à digitalização.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFAM-2026-010; Q-REAL-CRA-MG-2026-008. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não necessariamente; nomear cada recomendação reduz ambiguidade.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-11-lessons.js; Q-REAL-UFAM-2026-010; Q-REAL-CRA-MG-2026-008"
+          }
+        },
+        {
+          "planoId": "2F-POR-11-04",
+          "id": "Q-POR-11-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): O feminino singular do possessivo acompanha senha, e não distingue a coordenadora da arquivista como titular. II (F): A proximidade favorece uma leitura, mas ambas são antecedentes femininos singulares compatíveis com a ação. III (V): O pronome oblíquo masculino singular substitui o objeto direto pedido, que já foi introduzido na oração anterior. IV (V): A titularidade da senha e a autoria do pedido são relações distintas; esclarecer uma não implica necessariamente identificar a outra.",
+              "distratores": "Tomar o antecedente mais próximo como obrigatório. Incorreta. I deve ser considerada verdadeira: O feminino singular do possessivo acompanha senha, e não distingue a coordenadora da arquivista como titular. Incorreta. II deve ser considerada falsa: A proximidade favorece uma leitura, mas ambas são antecedentes femininos singulares compatíveis com a ação. Incorreta. III deve ser considerada verdadeira: O pronome oblíquo masculino singular substitui o objeto direto pedido, que já foi introduzido na oração anterior. Incorreta. IV deve ser considerada verdadeira: A titularidade da senha e a autoria do pedido são relações distintas; esclarecer uma não implica necessariamente identificar a outra.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFAM-2026-010. Estratégia: Julgar proposições parcialmente corretas. O novo texto exige aplicação contextual e comparação de critérios, sem reprodução da prova.",
+              "dificuldade": "Julgar proposições parcialmente corretas: Tomar o antecedente mais próximo como obrigatório. I (V): O feminino singular do possessivo acompanha senha, e não distingue a coordenadora da arquivista como titular. II (F): A proximidade favorece uma leitura, mas ambas são antecedentes femininos singulares compatíveis com a ação. III (V): O pronome oblíquo masculino singular substitui o objeto direto pedido, que já foi introduzido na oração anterior. IV (V): A titularidade da senha e a autoria do pedido são relações distintas; esclarecer uma não implica necessariamente identificar a outra.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-11-005; afirmacoes; Julgar proposições sobre Coesão pronominal e ambiguidades de referência, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (V): O feminino singular do possessivo acompanha senha, e não distingue a coordenadora da arquivista como titular. II (F): A proximidade favorece uma leitura, mas ambas são antecedentes femininos singulares compatíveis com a ação. III (V): O pronome oblíquo masculino singular substitui o objeto direto pedido, que já foi introduzido na oração anterior. IV (V): A titularidade da senha e a autoria do pedido são relações distintas; esclarecer uma não implica necessariamente identificar a outra.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFAM-2026-010. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim, se essa informação tiver sido confirmada.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-11-lessons.js; Q-REAL-UFAM-2026-010"
+          }
+        },
+        {
+          "planoId": "2F-POR-11-05",
+          "id": "Q-POR-11-002-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): A preposição pertence à regência do verbo da relativa, embora o antecedente pasta esteja na oração principal. II (V): A relativa estabelece relação locativa; a preposição em introduz o complemento locativo ligado ao verbo guardamos. III (F): Cujo vincula possuidor técnico ao nome possuído parecer, sem artigo subsequente; que o não estabelece a mesma construção. IV (V): A preposição de é exigida pelo verbo precisar nessa acepção, e que recupera o antecedente versão.",
+              "distratores": "Escolher a preposição pela oração principal ou tratar cujo como relativo sem valor de posse. Incorreta. I deve ser considerada verdadeira: A preposição pertence à regência do verbo da relativa, embora o antecedente pasta esteja na oração principal. Incorreta. II deve ser considerada verdadeira: A relativa estabelece relação locativa; a preposição em introduz o complemento locativo ligado ao verbo guardamos. Incorreta. III deve ser considerada falsa: Cujo vincula possuidor técnico ao nome possuído parecer, sem artigo subsequente; que o não estabelece a mesma construção. Incorreta. IV deve ser considerada verdadeira: A preposição de é exigida pelo verbo precisar nessa acepção, e que recupera o antecedente versão.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFAM-2026-010. Estratégia: Interpretar efeitos ou detalhes discretos. O novo texto exige aplicação contextual e comparação de critérios, sem reprodução da prova.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Escolher a preposição pela oração principal ou tratar cujo como relativo sem valor de posse. I (V): A preposição pertence à regência do verbo da relativa, embora o antecedente pasta esteja na oração principal. II (V): A relativa estabelece relação locativa; a preposição em introduz o complemento locativo ligado ao verbo guardamos. III (F): Cujo vincula possuidor técnico ao nome possuído parecer, sem artigo subsequente; que o não estabelece a mesma construção. IV (V): A preposição de é exigida pelo verbo precisar nessa acepção, e que recupera o antecedente versão.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-11-002; vfseq; Interpretar detalhe relevante de Pronomes relativos e retomada de antecedentes; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "I (V): A preposição pertence à regência do verbo da relativa, embora o antecedente pasta esteja na oração principal. II (V): A relativa estabelece relação locativa; a preposição em introduz o complemento locativo ligado ao verbo guardamos. III (F): Cujo vincula possuidor técnico ao nome possuído parecer, sem artigo subsequente; que o não estabelece a mesma construção. IV (V): A preposição de é exigida pelo verbo precisar nessa acepção, e que recupera o antecedente versão.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFAM-2026-010. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; aprovar é transitivo direto nesse emprego.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-11-lessons.js; Q-REAL-UFAM-2026-010"
+          }
+        },
+        {
+          "planoId": "2F-POR-11-06",
+          "id": "Q-POR-11-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O relativo retoma relatórios e exerce função de objeto de produziu; os retoma os mesmos documentos; a expressão nominal elimina a competição de possuidores.",
+              "distratores": "Confundir pronome átono com artigo ou substituir possessivo por forma ainda ambígua. Incorreta. A equipe é sujeito de produziu e os representa o que foi entregue; dela ainda pode retomar diretora ou comissão. Incorreta. Que retoma relatórios e os ligado ao verbo por hífen é pronome oblíquo, não artigo; a posse permanece potencialmente ambígua. Incorreta. Os substitui objeto direto, e nosso remete à primeira pessoa plural sem que o texto identifique o locutor como comissão. Incorreta. Produzir relatórios não exige de; alterar a relativa não esclarece quem deve elaborar o parecer da comissão.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRA-MG-2026-008. Estratégia: Integrar conceitos em etapas. O novo texto exige aplicação contextual e comparação de critérios, sem reprodução da prova.",
+              "dificuldade": "Integrar conceitos em etapas: Confundir pronome átono com artigo ou substituir possessivo por forma ainda ambígua. O relativo retoma relatórios e exerce função de objeto de produziu; os retoma os mesmos documentos; a expressão nominal elimina a competição de possuidores.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-11-001; classica; Integrar Pronomes pessoais, possessivos e demonstrativos a Pronomes relativos e retomada de antecedentes em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "O relativo retoma relatórios e exerce função de objeto de produziu; os retoma os mesmos documentos; a expressão nominal elimina a competição de possuidores.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRA-MG-2026-008. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; alteraria o possuidor confirmado.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-11-lessons.js; Q-REAL-CRA-MG-2026-008"
+          }
+        },
+        {
+          "planoId": "2F-POR-11-07",
+          "id": "Q-POR-11-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Deverá concorda com o tratamento singular; quais introduz interrogativa indireta; de que mantém a regência de precisar de.",
+              "distratores": "Usar cujo como substituto geral de relativo ou confundir quaisquer com quais. Incorreta. Devereis contraria a concordância do tratamento, e a relativa perde a preposição exigida pelo verbo precisar. Incorreta. Sua Senhoria não é o tratamento direto adotado; quaisquer altera o alcance e a preposição a não corresponde à regência. Incorreta. Todos amplia a obrigação para totalidade e a afirmação de conhecimento contradiz a dúvida registrada na mensagem original. Incorreta. Cujo exige nome possuído e não substitui simplesmente de que após verbo que rege de; a pergunta indireta foi suprimida.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRA-MG-2026-008. Estratégia: Resolver situação-problema e justificar escolha. O novo texto exige aplicação contextual e comparação de critérios, sem reprodução da prova.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Usar cujo como substituto geral de relativo ou confundir quaisquer com quais. Deverá concorda com o tratamento singular; quais introduz interrogativa indireta; de que mantém a regência de precisar de.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-11-003; classica; Resolver situação nova sobre Indefinidos, interrogativos e tratamento articulada a Pronomes relativos e retomada de antecedentes em texto original de comunicação institucional ou gênero adequado; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Deverá concorda com o tratamento singular; quais introduz interrogativa indireta; de que mantém a regência de precisar de.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRA-MG-2026-008. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; examinar arquivos é construção transitiva direta.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-11-lessons.js; Q-REAL-CRA-MG-2026-008"
+          }
+        },
+        {
+          "planoId": "2F-POR-12-01",
+          "id": "Q-POR-12-002-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Vir e propuser são formas irregulares do futuro do subjuntivo; suspendeu é perfeito do indicativo, apresentando ação passada concluída.",
+              "distratores": "Confundir infinitivo e futuro do subjuntivo de verbos irregulares. Incorreta. Na condição eventual introduzida por se, ver e propor não são as formas do futuro do subjuntivo desses verbos; suspendia muda o aspecto. Incorreta. Ver é infinitivo nesse contraste; o futuro do subjuntivo de ver é vir, ao passo que propor produz propuser. Incorreta. Propor não é a forma exigida na condição; suspenderá projeta evento futuro, incompatível com ontem neste contexto. Incorreta. Os imperfeitos do subjuntivo favorecem hipótese correlacionada a poderia; suspendesse não afirma o evento ocorrido ontem.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: nenhuma referência direta localizada. Q-REAL-UFMG-2026-011 não localizada na consulta; mantida no plano sem alegar leitura. A questão UFAM-007 consultada fornece parâmetro complementar de análise temporal. Estratégia: Diferenciar conceitos próximos. O novo texto exige aplicação contextual e comparação de critérios, sem reprodução da prova.",
+              "dificuldade": "Diferenciar conceitos próximos: Confundir infinitivo e futuro do subjuntivo de verbos irregulares. Vir e propuser são formas irregulares do futuro do subjuntivo; suspendeu é perfeito do indicativo, apresentando ação passada concluída.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-12-002; classica; Contrastar Formação dos tempos e verbos irregulares com conceito próximo (Tempos, modos e aspectos verbais); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Vir e propuser são formas irregulares do futuro do subjuntivo; suspendeu é perfeito do indicativo, apresentando ação passada concluída.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: UFAM-007 como referência complementar. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Revir, como em 'quando revir o cadastro'.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-12-lessons.js; ; Q-REAL-UFAM-2026-007 (referência complementar examinada)"
+          }
+        },
+        {
+          "planoId": "2F-POR-12-02",
+          "id": "Q-POR-12-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A passiva analítica conserva o mais-que-perfeito composto, explicita o agente e promove válvulas a sujeito paciente; o segundo evento permanece reflexivo.",
+              "distratores": "Trocar agente e paciente ou perder a anterioridade na passiva. Incorreta. O perfeito simples não preserva a anterioridade expressa e depois inverte a relação temporal explicitada no registro. Incorreta. A passivização inverte agente e paciente do primeiro fato e atribui o ferimento a uma equipe não mencionada. Incorreta. A construção altera o paciente de isolamento e substitui o ferimento reflexivo por ação sobre terceiro não identificado. Incorreta. A primeira oração atribui ação às válvulas, e a segunda introduz ordem causal sem base na ocorrência original.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFAM-2026-007. Estratégia: Aplicar em contexto inédito. O novo texto exige aplicação contextual e comparação de critérios, sem reprodução da prova.",
+              "dificuldade": "Aplicar em contexto inédito: Trocar agente e paciente ou perder a anterioridade na passiva. A passiva analítica conserva o mais-que-perfeito composto, explicita o agente e promove válvulas a sujeito paciente; o segundo evento permanece reflexivo.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-12-003; classica; Selecionar aplicação válida de Voz ativa, passiva e reflexiva em texto original de comunicação institucional ou gênero adequado; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "A passiva analítica conserva o mais-que-perfeito composto, explicita o agente e promove válvulas a sujeito paciente; o segundo evento permanece reflexivo.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFAM-2026-007. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; pode ser recíproca, conforme o contexto.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-12-lessons.js; Q-REAL-UFAM-2026-007"
+          }
+        },
+        {
+          "planoId": "2F-POR-12-03",
+          "id": "Q-POR-12-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O auxiliar e gerúndio formam unidade aspectual; o particípio modifica o nome, e o infinitivo introduz circunstância ligada a percebeu.",
+              "distratores": "Contar formas nominais como locuções automaticamente. Incorreta. A mera proximidade não estabelece unidade verbal; formas nominais podem constituir modificadores e orações reduzidas com funções próprias. Incorreta. Seguem exprime deslocamento dos lotes e conferidos os caracteriza; não há estrutura passiva analítica com auxiliar ser. Incorreta. Ao conferir constitui oração reduzida de infinitivo com valor temporal, equivalente a quando conferiu, e mantém conteúdo verbal. Incorreta. Continua modifica o desenvolvimento aspectual de conferir, formando locução e não duas predicações sintaticamente independentes.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFAM-2026-007. Estratégia: Analisar condições, limites ou casos-limite. O novo texto exige aplicação contextual e comparação de critérios, sem reprodução da prova.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Contar formas nominais como locuções automaticamente. O auxiliar e gerúndio formam unidade aspectual; o particípio modifica o nome, e o infinitivo introduz circunstância ligada a percebeu.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-12-004; classica; Examinar limites, requisitos ou caso-limite pertinente a Locuções verbais e formas nominais; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "O auxiliar e gerúndio formam unidade aspectual; o particípio modifica o nome, e o infinitivo introduz circunstância ligada a percebeu.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFAM-2026-007. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; integra locução passiva com foram.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-12-lessons.js; Q-REAL-UFAM-2026-007"
+          }
+        },
+        {
+          "planoId": "2F-POR-12-04",
+          "id": "Q-POR-12-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): O futuro do subjuntivo introduz hipótese prospectiva e o futuro do indicativo apresenta a consequência condicionada. II (V): A combinação do mais-que-perfeito composto do subjuntivo e futuro do pretérito composto marca condição passada não realizada e consequência hipotética. III (F): O mais-que-perfeito composto, reforçado por já, situa o desligamento antes da chegada tomada como referência. IV (V): O imperfeito do subjuntivo articula-se normalmente ao futuro do pretérito quando a construção apresenta hipótese menos assertiva.",
+              "distratores": "Converter condição não realizada em fato ou confundir ordem textual e ordem cronológica. Incorreta. I deve ser considerada verdadeira: O futuro do subjuntivo introduz hipótese prospectiva e o futuro do indicativo apresenta a consequência condicionada. Incorreta. II deve ser considerada verdadeira: A combinação do mais-que-perfeito composto do subjuntivo e futuro do pretérito composto marca condição passada não realizada e consequência hipotética. Incorreta. III deve ser considerada falsa: O mais-que-perfeito composto, reforçado por já, situa o desligamento antes da chegada tomada como referência. Incorreta. IV deve ser considerada verdadeira: O imperfeito do subjuntivo articula-se normalmente ao futuro do pretérito quando a construção apresenta hipótese menos assertiva.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFAM-2026-007. Estratégia: Julgar proposições parcialmente corretas. O novo texto exige aplicação contextual e comparação de critérios, sem reprodução da prova.",
+              "dificuldade": "Julgar proposições parcialmente corretas: Converter condição não realizada em fato ou confundir ordem textual e ordem cronológica. I (V): O futuro do subjuntivo introduz hipótese prospectiva e o futuro do indicativo apresenta a consequência condicionada. II (V): A combinação do mais-que-perfeito composto do subjuntivo e futuro do pretérito composto marca condição passada não realizada e consequência hipotética. III (F): O mais-que-perfeito composto, reforçado por já, situa o desligamento antes da chegada tomada como referência. IV (V): O imperfeito do subjuntivo articula-se normalmente ao futuro do pretérito quando a construção apresenta hipótese menos assertiva.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-12-005; afirmacoes; Julgar proposições sobre Correlação verbal e sentido no texto, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (V): O futuro do subjuntivo introduz hipótese prospectiva e o futuro do indicativo apresenta a consequência condicionada. II (V): A combinação do mais-que-perfeito composto do subjuntivo e futuro do pretérito composto marca condição passada não realizada e consequência hipotética. III (F): O mais-que-perfeito composto, reforçado por já, situa o desligamento antes da chegada tomada como referência. IV (V): O imperfeito do subjuntivo articula-se normalmente ao futuro do pretérito quando a construção apresenta hipótese menos assertiva.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFAM-2026-007. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; é mais-que-perfeito simples.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-12-lessons.js; Q-REAL-UFAM-2026-007"
+          }
+        },
+        {
+          "planoId": "2F-POR-12-05",
+          "id": "Q-POR-12-001-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): O imperfeito configura ação não delimitada no instante de referência; o perfeito situa a ocorrência pontual da sirene. II (F): A forma está no pretérito perfeito do indicativo e apresenta a ocorrência passada narrada, não hábito presente. III (V): O mais-que-perfeito composto situa o registro antes do momento de referência do relato, reforçado por já. IV (F): A forma é presente do subjuntivo, combinada com talvez; amanhã situa a hipótese sem garantir sua concretização.",
+              "distratores": "Confundir futuro semântico com forma de futuro do indicativo. Incorreta. I deve ser considerada verdadeira: O imperfeito configura ação não delimitada no instante de referência; o perfeito situa a ocorrência pontual da sirene. Incorreta. II deve ser considerada falsa: A forma está no pretérito perfeito do indicativo e apresenta a ocorrência passada narrada, não hábito presente. Incorreta. III deve ser considerada verdadeira: O mais-que-perfeito composto situa o registro antes do momento de referência do relato, reforçado por já. Incorreta. IV deve ser considerada falsa: A forma é presente do subjuntivo, combinada com talvez; amanhã situa a hipótese sem garantir sua concretização.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: nenhuma referência direta localizada. Q-REAL-UFMG-2026-011 não localizada na consulta; mantida no plano sem alegar leitura. A questão UFAM-007 consultada fornece parâmetro complementar de análise temporal. Estratégia: Interpretar efeitos ou detalhes discretos. O novo texto exige aplicação contextual e comparação de critérios, sem reprodução da prova.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Confundir futuro semântico com forma de futuro do indicativo. I (V): O imperfeito configura ação não delimitada no instante de referência; o perfeito situa a ocorrência pontual da sirene. II (F): A forma está no pretérito perfeito do indicativo e apresenta a ocorrência passada narrada, não hábito presente. III (V): O mais-que-perfeito composto situa o registro antes do momento de referência do relato, reforçado por já. IV (F): A forma é presente do subjuntivo, combinada com talvez; amanhã situa a hipótese sem garantir sua concretização.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-12-001; vfseq; Interpretar detalhe relevante de Tempos, modos e aspectos verbais; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "I (V): O imperfeito configura ação não delimitada no instante de referência; o perfeito situa a ocorrência pontual da sirene. II (F): A forma está no pretérito perfeito do indicativo e apresenta a ocorrência passada narrada, não hábito presente. III (V): O mais-que-perfeito composto situa o registro antes do momento de referência do relato, reforçado por já. IV (F): A forma é presente do subjuntivo, combinada com talvez; amanhã situa a hipótese sem garantir sua concretização.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: UFAM-007 como referência complementar. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; verificou tende a delimitar o evento como concluído.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-12-lessons.js; ; Q-REAL-UFAM-2026-007 (referência complementar examinada)"
+          }
+        },
+        {
+          "planoId": "2F-POR-12-06",
+          "id": "Q-POR-12-002-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "As formas seguem os paradigmas de ter com prefixos; o passado apresenta ações concluídas e a oração temporal projeta eventos futuros.",
+              "distratores": "Generalizar o infinitivo como futuro do subjuntivo ou ignorar o paradigma da base. Incorreta. Quando com condição futura seleciona aqui futuro do subjuntivo, que diverge dos infinitivos; obteve é perfeito, não imperfeito. Incorreta. A localização futura não impõe indicativo em oração temporal eventual; obtiver e retiver são formas adequadas ao contexto. Incorreta. O imperfeito do subjuntivo favorece outra configuração hipotética, tipicamente correlacionada a registraria, não a sequência prospectiva proposta. Incorreta. Reter segue ter, cujo futuro do subjuntivo é tiver; a forma derivada adequada é retiver, não reter.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: nenhuma referência direta localizada. Q-REAL-UFMG-2026-011 não localizada na consulta; mantida no plano sem alegar leitura. A questão UFAM-007 consultada fornece parâmetro complementar de análise temporal. Estratégia: Integrar conceitos em etapas. O novo texto exige aplicação contextual e comparação de critérios, sem reprodução da prova.",
+              "dificuldade": "Integrar conceitos em etapas: Generalizar o infinitivo como futuro do subjuntivo ou ignorar o paradigma da base. As formas seguem os paradigmas de ter com prefixos; o passado apresenta ações concluídas e a oração temporal projeta eventos futuros.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-12-002; classica; Integrar Formação dos tempos e verbos irregulares a Tempos, modos e aspectos verbais em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "As formas seguem os paradigmas de ter com prefixos; o passado apresenta ações concluídas e a oração temporal projeta eventos futuros.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: UFAM-007 como referência complementar. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não nesse uso; a forma é mantiver.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-12-lessons.js; ; Q-REAL-UFAM-2026-007 (referência complementar examinada)"
+          }
+        },
+        {
+          "planoId": "2F-POR-12-07",
+          "id": "Q-POR-12-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Vinham sendo examinadas conserva desenvolvimento passado; foram descartadas apresenta evento concluído, com laboratório como agente e amostras como pacientes.",
+              "distratores": "Transformar voz sem preservar aspecto, cronologia ou agente. Incorreta. O perfeito do primeiro verbo perde continuidade desde março; o segundo passa a apresentar processo em desenvolvimento em vez de descarte concluído. Incorreta. A passiva foi construída invertendo os papéis semânticos, convertendo comissão e laboratório em pacientes das ações. Incorreta. O futuro do pretérito apresenta ações hipotéticas ou prospectivas em relação ao passado, sem afirmar a execução relatada. Incorreta. A formulação reflexiva sugere ação das próprias amostras e suprime os agentes humanos identificados, alterando os participantes.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFAM-2026-007. Estratégia: Resolver situação-problema e justificar escolha. O novo texto exige aplicação contextual e comparação de critérios, sem reprodução da prova.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Transformar voz sem preservar aspecto, cronologia ou agente. Vinham sendo examinadas conserva desenvolvimento passado; foram descartadas apresenta evento concluído, com laboratório como agente e amostras como pacientes.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-12-003; classica; Resolver situação nova sobre Voz ativa, passiva e reflexiva articulada a Tempos, modos e aspectos verbais em texto original de comunicação institucional ou gênero adequado; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Vinham sendo examinadas conserva desenvolvimento passado; foram descartadas apresenta evento concluído, com laboratório como agente e amostras como pacientes.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFAM-2026-007. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; converteria hipótese em fato concluído.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-12-lessons.js; Q-REAL-UFAM-2026-007"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-022",
+      "disciplina": "pt",
+      "modulos": [
+        "POR-13",
+        "POR-14"
+      ],
+      "arquivos": [
+        "disciplinas/pt/js/data/expansao-2f/dif-022.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-POR-13-01",
+          "id": "Q-POR-13-005-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Ah expressa reação, até assume valores diferentes segundo o contexto e muito modifica a intensidade da expressão adverbial.",
+              "distratores": "Classificar pela grafia isolada e não pelo funcionamento discursivo. Incorreta. Ah exprime reação; nenhum dos até introduz oração subordinada e muito modifica cedo, não o substantivo equipe. Incorreta. A inclusão da supervisora é o foco do primeiro até, enquanto o segundo introduz limite temporal; cedo modifica chegou. Incorreta. O valor de até depende de sua função contextual; muito é invariável quando intensifica outro advérbio, sem concordância nominal. Incorreta. Ah não aponta referente, muito intensifica cedo e a expressão até as 18h estabelece limite temporal, não causa.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFC-2026-010. Estratégia: Diferenciar conceitos próximos. O novo texto exige aplicação contextual e comparação de critérios, sem reprodução da prova.",
+              "dificuldade": "Diferenciar conceitos próximos: Classificar pela grafia isolada e não pelo funcionamento discursivo. Ah expressa reação, até assume valores diferentes segundo o contexto e muito modifica a intensidade da expressão adverbial.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-13-005; classica; Contrastar Interjeições, partículas e classificação contextual com conceito próximo (Advérbios e locuções adverbiais); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Ah expressa reação, até assume valores diferentes segundo o contexto e muito modifica a intensidade da expressão adverbial.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFC-2026-010. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; quantifica o substantivo material, com valor indefinido.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-13-lessons.js; Q-REAL-IFC-2026-010"
+          }
+        },
+        {
+          "planoId": "2F-POR-13-02",
+          "id": "Q-POR-13-001-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Quase incide sobre concluir; só restringe os lotes liberados e certamente modaliza a revisão futura com alto compromisso.",
+              "distratores": "Deslocar só ou quase sem observar a mudança do elemento focalizado. Incorreta. A primeira versão muda o escopo de quase, a segunda restringe o agente em vez do objeto e talvez reduz a certeza. Incorreta. Quase passa a modificar a localização temporal, a restrição dos lotes desaparece e a revisão futura vira evento passado. Incorreta. Dificilmente introduz baixa probabilidade; as negações alteram os fatos e a expectativa que o texto original estabelece. Incorreta. A conclusão é afirmada, também adiciona conjunto em vez de restringir e eventualmente enfraquece ou altera a modalização.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UNIFAE-2026-006; Q-REAL-IFC-2026-010. Estratégia: Aplicar em contexto inédito. O novo texto exige aplicação contextual e comparação de critérios, sem reprodução da prova.",
+              "dificuldade": "Aplicar em contexto inédito: Deslocar só ou quase sem observar a mudança do elemento focalizado. Quase incide sobre concluir; só restringe os lotes liberados e certamente modaliza a revisão futura com alto compromisso.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-13-001; classica; Selecionar aplicação válida de Advérbios e locuções adverbiais em texto original de comunicação institucional ou gênero adequado; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Quase incide sobre concluir; só restringe os lotes liberados e certamente modaliza a revisão futura com alto compromisso.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UNIFAE-2026-006; Q-REAL-IFC-2026-010. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; o primeiro não afirma chegada concluída.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-13-lessons.js; Q-REAL-UNIFAE-2026-006; Q-REAL-IFC-2026-010"
+          }
+        },
+        {
+          "planoId": "2F-POR-13-03",
+          "id": "Q-POR-13-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Contudo mantém a quebra de expectativa e por conseguinte explicita a conclusão que decorre da reorganização dos turnos.",
+              "distratores": "Tomar todos os conectores entre orações independentes como sinônimos. Incorreta. Porque introduz causa ou explicação; atribuir manutenção do atendimento como razão da redução modifica o vínculo discursivo. Incorreta. Entretanto é adversativo e estabeleceria contraste; a independência sintática não garante equivalência entre valores semânticos. Incorreta. Ou introduz alternativa; o texto apresenta redução e manutenção como fatos simultaneamente válidos, não escolhas excludentes. Incorreta. Além disso estabelece adição e não explicita a conclusão causal inferida da reorganização, mesmo que o leitor possa reconstruí-la.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFC-2026-005; Q-REAL-IFC-2026-010. Estratégia: Analisar condições, limites ou casos-limite. O novo texto exige aplicação contextual e comparação de critérios, sem reprodução da prova.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Tomar todos os conectores entre orações independentes como sinônimos. Contudo mantém a quebra de expectativa e por conseguinte explicita a conclusão que decorre da reorganização dos turnos.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-13-003; classica; Examinar limites, requisitos ou caso-limite pertinente a Conjunções coordenativas e valores semânticos; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Contudo mantém a quebra de expectativa e por conseguinte explicita a conclusão que decorre da reorganização dos turnos.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFC-2026-005; Q-REAL-IFC-2026-010. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim, com pontuação adequada.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-13-lessons.js; Q-REAL-IFC-2026-005; Q-REAL-IFC-2026-010"
+          }
+        },
+        {
+          "planoId": "2F-POR-13-04",
+          "id": "Q-POR-13-002-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): A expressão caracteriza o modo de deslocamento, não a origem espacial dos técnicos. II (V): O complemento identifica o lugar ao qual os técnicos se dirigiram, não a finalidade de um objeto. III (F): A preposição introduz o assunto do relatório, sem afirmar uma posição espacial entre entidades. IV (V): A ausência de energia motiva a suspensão do trabalho; nesse contexto, por estabelece relação causal.",
+              "distratores": "Atribuir sempre valor espacial a sobre ou valor de posse a de. Incorreta. I deve ser considerada verdadeira: A expressão caracteriza o modo de deslocamento, não a origem espacial dos técnicos. Incorreta. II deve ser considerada verdadeira: O complemento identifica o lugar ao qual os técnicos se dirigiram, não a finalidade de um objeto. Incorreta. III deve ser considerada falsa: A preposição introduz o assunto do relatório, sem afirmar uma posição espacial entre entidades. Incorreta. IV deve ser considerada verdadeira: A ausência de energia motiva a suspensão do trabalho; nesse contexto, por estabelece relação causal.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFES-2026-004. Estratégia: Julgar proposições parcialmente corretas. O novo texto exige aplicação contextual e comparação de critérios, sem reprodução da prova.",
+              "dificuldade": "Julgar proposições parcialmente corretas: Atribuir sempre valor espacial a sobre ou valor de posse a de. I (V): A expressão caracteriza o modo de deslocamento, não a origem espacial dos técnicos. II (V): O complemento identifica o lugar ao qual os técnicos se dirigiram, não a finalidade de um objeto. III (F): A preposição introduz o assunto do relatório, sem afirmar uma posição espacial entre entidades. IV (V): A ausência de energia motiva a suspensão do trabalho; nesse contexto, por estabelece relação causal.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-13-002; afirmacoes; Julgar proposições sobre Preposições e relações de sentido, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (V): A expressão caracteriza o modo de deslocamento, não a origem espacial dos técnicos. II (V): O complemento identifica o lugar ao qual os técnicos se dirigiram, não a finalidade de um objeto. III (F): A preposição introduz o assunto do relatório, sem afirmar uma posição espacial entre entidades. IV (V): A ausência de energia motiva a suspensão do trabalho; nesse contexto, por estabelece relação causal.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFES-2026-004. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; indica origem do deslocamento.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-13-lessons.js; Q-REAL-IFES-2026-004"
+          }
+        },
+        {
+          "planoId": "2F-POR-13-05",
+          "id": "Q-POR-13-004-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): A conclusão mantém a restrição apesar da possibilidade de conclusão do teste; a expectativa é contrariada. II (F): No contexto futuro eventual, a construção usual com se é 'se a vistoria confirmar'; o conectivo condiciona a forma verbal. III (V): A retomada é o objetivo projetado; a construção final com subjuntivo não afirma realização anterior. IV (V): A falta de energia é apresentada como motivo do adiamento, e não como modo de execução ou comparação.",
+              "distratores": "Substituir conectivo sem reavaliar a correlação verbal. Incorreta. I deve ser considerada verdadeira: A conclusão mantém a restrição apesar da possibilidade de conclusão do teste; a expectativa é contrariada. Incorreta. II deve ser considerada falsa: No contexto futuro eventual, a construção usual com se é 'se a vistoria confirmar'; o conectivo condiciona a forma verbal. Incorreta. III deve ser considerada verdadeira: A retomada é o objetivo projetado; a construção final com subjuntivo não afirma realização anterior. Incorreta. IV deve ser considerada verdadeira: A falta de energia é apresentada como motivo do adiamento, e não como modo de execução ou comparação.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFC-2026-010. Estratégia: Interpretar efeitos ou detalhes discretos. O novo texto exige aplicação contextual e comparação de critérios, sem reprodução da prova.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Substituir conectivo sem reavaliar a correlação verbal. I (V): A conclusão mantém a restrição apesar da possibilidade de conclusão do teste; a expectativa é contrariada. II (F): No contexto futuro eventual, a construção usual com se é 'se a vistoria confirmar'; o conectivo condiciona a forma verbal. III (V): A retomada é o objetivo projetado; a construção final com subjuntivo não afirma realização anterior. IV (V): A falta de energia é apresentada como motivo do adiamento, e não como modo de execução ou comparação.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-13-004; vfseq; Interpretar detalhe relevante de Conjunções subordinativas e relações lógicas; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "I (V): A conclusão mantém a restrição apesar da possibilidade de conclusão do teste; a expectativa é contrariada. II (F): No contexto futuro eventual, a construção usual com se é 'se a vistoria confirmar'; o conectivo condiciona a forma verbal. III (V): A retomada é o objetivo projetado; a construção final com subjuntivo não afirma realização anterior. IV (V): A falta de energia é apresentada como motivo do adiamento, e não como modo de execução ou comparação.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFC-2026-010. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; porque introduziria causa ou explicação.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-13-lessons.js; Q-REAL-IFC-2026-010"
+          }
+        },
+        {
+          "planoId": "2F-POR-13-06",
+          "id": "Q-POR-13-005-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A reação interjetiva, a restrição de participante, a intensidade temporal e a inclusão focalizada são funções distintas no trecho.",
+              "distratores": "Confundir só restritivo com adjetivo sozinho e até inclusivo com limite. Incorreta. Ufa manifesta reação; só antecede o sintagma do lote azul, bem modifica a expressão adverbial e até inclui o gerente. Incorreta. Nesse contexto, só equivale a apenas e restringe o sujeito; bem atua como intensificador, sem função nominal. Incorreta. O gerente é sujeito incluído por partícula focalizadora; ufa não conecta orações, mas constitui manifestação de alívio. Incorreta. Sozinho indicaria ausência de companhia durante a chegada; só o lote azul exclui outros lotes do conjunto dos que chegaram cedo.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-IFC-2026-010. Estratégia: Integrar conceitos em etapas. O novo texto exige aplicação contextual e comparação de critérios, sem reprodução da prova.",
+              "dificuldade": "Integrar conceitos em etapas: Confundir só restritivo com adjetivo sozinho e até inclusivo com limite. A reação interjetiva, a restrição de participante, a intensidade temporal e a inclusão focalizada são funções distintas no trecho.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-13-005; classica; Integrar Interjeições, partículas e classificação contextual a Advérbios e locuções adverbiais em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A reação interjetiva, a restrição de participante, a intensidade temporal e a inclusão focalizada são funções distintas no trecho.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-IFC-2026-010. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; caracteriza os fiscais como desacompanhados e flexiona em número.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-13-lessons.js; Q-REAL-IFC-2026-010"
+          }
+        },
+        {
+          "planoId": "2F-POR-13-07",
+          "id": "Q-POR-13-001-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "De trem mantém meio, até sexta delimita prazo, sem conserva ausência de identificação e somente restringe o intervalo de permanência.",
+              "distratores": "Trocar relação preposicional ou mover apenas para outro constituinte. Incorreta. Do trem sugere origem, na sexta fixa dia, com inverte a condição e apenas passa a restringir o sujeito. Incorreta. Para o trem altera o vínculo de meio para destino, depois de sexta viola prazo e sempre elimina restrição temporal. Incorreta. Pelo depósito não preserva o meio de transporte; facultativa permite identificação e apenas passa a limitar o tipo de ação. Incorreta. Interna muda o objeto da condição de identificação, e azuis introduz categoria inexistente em vez de delimitar o tempo.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UNIFAE-2026-006; Q-REAL-IFC-2026-010. Estratégia: Resolver situação-problema e justificar escolha. O novo texto exige aplicação contextual e comparação de critérios, sem reprodução da prova.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Trocar relação preposicional ou mover apenas para outro constituinte. De trem mantém meio, até sexta delimita prazo, sem conserva ausência de identificação e somente restringe o intervalo de permanência.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-13-001; classica; Resolver situação nova sobre Advérbios e locuções adverbiais articulada a Preposições e relações de sentido em texto original de comunicação institucional ou gênero adequado; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "De trem mantém meio, até sexta delimita prazo, sem conserva ausência de identificação e somente restringe o intervalo de permanência.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UNIFAE-2026-006; Q-REAL-IFC-2026-010. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; na sexta fixa dia, enquanto até sexta permite realização anterior.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-13-lessons.js; Q-REAL-UNIFAE-2026-006; Q-REAL-IFC-2026-010"
+          }
+        },
+        {
+          "planoId": "2F-POR-14-01",
+          "id": "Q-POR-14-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I comunica sem verbo; haver existencial é impessoal; III possui duas predicações; IV é uma locução cujo sujeito nós se recupera pela flexão.",
+              "distratores": "Contar palavras verbais isoladamente ou atribuir sujeito a haver existencial. Incorreta. I não contém verbo; haver existencial não tem sujeito; III apresenta dois verbos independentes e IV tem unidade de predicação. Incorreta. Frase pode ser nominal; II contém uma oração; fiscais e equipe são sujeitos das duas orações de III. Incorreta. Haver existencial é impessoal e estamos identifica primeira pessoa plural, caracterizando sujeito oculto recuperável, não indeterminado. Incorreta. Artigo não constitui núcleo oracional; III tem duas predicações, e estamos verificando forma locução verbal em oração.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFSC-COPERVE-2026-004. Estratégia: Diferenciar conceitos próximos. O novo texto exige aplicação contextual e comparação de critérios, sem reprodução da prova.",
+              "dificuldade": "Diferenciar conceitos próximos: Contar palavras verbais isoladamente ou atribuir sujeito a haver existencial. I comunica sem verbo; haver existencial é impessoal; III possui duas predicações; IV é uma locução cujo sujeito nós se recupera pela flexão.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-14-001; classica; Contrastar Frase, oração, período e predicação com conceito próximo (Tipos de sujeito e oração sem sujeito); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "I comunica sem verbo; haver existencial é impessoal; III possui duas predicações; IV é uma locução cujo sujeito nós se recupera pela flexão.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFSC-COPERVE-2026-004. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Duas, com sujeito recuperável na segunda.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-14-lessons.js; Q-REAL-UFSC-COPERVE-2026-004"
+          }
+        },
+        {
+          "planoId": "2F-POR-14-02",
+          "id": "Q-POR-14-005-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Haver fica singular, chegaram concorda com servidores, precisa-se de tem sujeito indeterminado e arquivam-se concorda com documentos.",
+              "distratores": "Tomar todo termo posterior como sujeito ou todo se como indeterminador. Incorreta. Haver existencial é singular, servidores é sujeito plural, de técnicos não é sujeito e documentos exige plural na passiva. Incorreta. A posição posterior não elimina concordância; chegaram os servidores e arquivam-se os documentos têm sujeitos plurais. Incorreta. Haver existencial não tem sujeito e precisar de com se indeterminador fica singular, mesmo diante de complemento plural. Incorreta. Se pode indeterminar ou apassivar; precisa-se fica singular por regência indireta e arquivam-se concorda com o sujeito paciente.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRMV-RN-2026-010. Estratégia: Aplicar em contexto inédito. O novo texto exige aplicação contextual e comparação de critérios, sem reprodução da prova.",
+              "dificuldade": "Aplicar em contexto inédito: Tomar todo termo posterior como sujeito ou todo se como indeterminador. Haver fica singular, chegaram concorda com servidores, precisa-se de tem sujeito indeterminado e arquivam-se concorda com documentos.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-14-005; classica; Selecionar aplicação válida de Sujeito posposto, indeterminação e impessoalidade em texto original de comunicação institucional ou gênero adequado; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Haver fica singular, chegaram concorda com servidores, precisa-se de tem sujeito indeterminado e arquivam-se concorda com documentos.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRMV-RN-2026-010. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Publicam-se os avisos, com sujeito paciente plural.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-14-lessons.js; Q-REAL-CRMV-RN-2026-010"
+          }
+        },
+        {
+          "planoId": "2F-POR-14-03",
+          "id": "Q-POR-14-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Permanecer liga o sujeito a estado; sair é verbo significativo e pode coexistir com predicativo; rapidamente modifica a ação sem atribuir estado nominal.",
+              "distratores": "Classificar apenas pela presença de adjetivo ou verbo. Incorreta. A presença de adjetivo não elimina a ação de sair em II; rapidamente é advérbio de modo que modifica o verbo. Incorreta. Em I, permanecer funciona como ligação; em II, sair indica ação e tranquilos predica estado, com dois núcleos informativos. Incorreta. Tranquilos concorda com visitantes e caracteriza o sujeito; rapidamente é invariável e expressa modo do deslocamento. Incorreta. Verbos de ligação conectam sujeito a predicativo, e verbos significativos podem coexistir com predicativos no predicado verbo-nominal.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UNIFAE-2026-005. Estratégia: Analisar condições, limites ou casos-limite. O novo texto exige aplicação contextual e comparação de critérios, sem reprodução da prova.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Classificar apenas pela presença de adjetivo ou verbo. Permanecer liga o sujeito a estado; sair é verbo significativo e pode coexistir com predicativo; rapidamente modifica a ação sem atribuir estado nominal.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-14-003; classica; Examinar limites, requisitos ou caso-limite pertinente a Predicado nominal, verbal e verbo-nominal; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Permanecer liga o sujeito a estado; sair é verbo significativo e pode coexistir com predicativo; rapidamente modifica a ação sem atribuir estado nominal.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UNIFAE-2026-005. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; sair indica ação e cansados atribui estado ao sujeito.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-14-lessons.js; Q-REAL-UNIFAE-2026-005"
+          }
+        },
+        {
+          "planoId": "2F-POR-14-04",
+          "id": "Q-POR-14-002-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): Fazer com sentido temporal é impessoal e permanece no singular, ainda que o intervalo expresso esteja no plural. II (V): Há dois núcleos nominais ligados por e; a posição após o verbo não elimina sua função de sujeito. III (F): A desinência de primeira pessoa plural recupera nós; o sujeito é oculto ou desinencial, não indeterminado. IV (V): Sem antecedente recuperável, a forma de terceira pessoa plural funciona como recurso de indeterminação do agente.",
+              "distratores": "Confundir sujeito omitido com indeterminado ou plural temporal com sujeito. Incorreta. I deve ser considerada verdadeira: Fazer com sentido temporal é impessoal e permanece no singular, ainda que o intervalo expresso esteja no plural. Incorreta. II deve ser considerada verdadeira: Há dois núcleos nominais ligados por e; a posição após o verbo não elimina sua função de sujeito. Incorreta. III deve ser considerada falsa: A desinência de primeira pessoa plural recupera nós; o sujeito é oculto ou desinencial, não indeterminado. Incorreta. IV deve ser considerada verdadeira: Sem antecedente recuperável, a forma de terceira pessoa plural funciona como recurso de indeterminação do agente.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRMV-RN-2026-010. Estratégia: Julgar proposições parcialmente corretas. O novo texto exige aplicação contextual e comparação de critérios, sem reprodução da prova.",
+              "dificuldade": "Julgar proposições parcialmente corretas: Confundir sujeito omitido com indeterminado ou plural temporal com sujeito. I (V): Fazer com sentido temporal é impessoal e permanece no singular, ainda que o intervalo expresso esteja no plural. II (V): Há dois núcleos nominais ligados por e; a posição após o verbo não elimina sua função de sujeito. III (F): A desinência de primeira pessoa plural recupera nós; o sujeito é oculto ou desinencial, não indeterminado. IV (V): Sem antecedente recuperável, a forma de terceira pessoa plural funciona como recurso de indeterminação do agente.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-14-002; afirmacoes; Julgar proposições sobre Tipos de sujeito e oração sem sujeito, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (V): Fazer com sentido temporal é impessoal e permanece no singular, ainda que o intervalo expresso esteja no plural. II (V): Há dois núcleos nominais ligados por e; a posição após o verbo não elimina sua função de sujeito. III (F): A desinência de primeira pessoa plural recupera nós; o sujeito é oculto ou desinencial, não indeterminado. IV (V): Sem antecedente recuperável, a forma de terceira pessoa plural funciona como recurso de indeterminação do agente.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRMV-RN-2026-010. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; seria oculto recuperável.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-14-lessons.js; Q-REAL-CRMV-RN-2026-010"
+          }
+        },
+        {
+          "planoId": "2F-POR-14-05",
+          "id": "Q-POR-14-004-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): O verbo julgou atribui ao objeto uma avaliação de incompletude; a qualidade constitui parte do conteúdo do julgamento. II (V): O adjetivo atribui estado aos participantes que chegaram, e sua concordância acompanha o sujeito plural. III (F): O adjetivo integra o sintagma sujeito os relatórios incompletos, restringindo quais relatórios permaneceram; não há objeto direto nessa oração. IV (V): O verbo de ligação apresenta a característica atribuída à análise; conclusiva não modifica um objeto do verbo.",
+              "distratores": "Classificar todo adjetivo posposto ao nome como predicativo. Incorreta. I deve ser considerada verdadeira: O verbo julgou atribui ao objeto uma avaliação de incompletude; a qualidade constitui parte do conteúdo do julgamento. Incorreta. II deve ser considerada verdadeira: O adjetivo atribui estado aos participantes que chegaram, e sua concordância acompanha o sujeito plural. Incorreta. III deve ser considerada falsa: O adjetivo integra o sintagma sujeito os relatórios incompletos, restringindo quais relatórios permaneceram; não há objeto direto nessa oração. Incorreta. IV deve ser considerada verdadeira: O verbo de ligação apresenta a característica atribuída à análise; conclusiva não modifica um objeto do verbo.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-UFSC-COPERVE-2026-004. Estratégia: Interpretar efeitos ou detalhes discretos. O novo texto exige aplicação contextual e comparação de critérios, sem reprodução da prova.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Classificar todo adjetivo posposto ao nome como predicativo. I (V): O verbo julgou atribui ao objeto uma avaliação de incompletude; a qualidade constitui parte do conteúdo do julgamento. II (V): O adjetivo atribui estado aos participantes que chegaram, e sua concordância acompanha o sujeito plural. III (F): O adjetivo integra o sintagma sujeito os relatórios incompletos, restringindo quais relatórios permaneceram; não há objeto direto nessa oração. IV (V): O verbo de ligação apresenta a característica atribuída à análise; conclusiva não modifica um objeto do verbo.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-14-004; vfseq; Interpretar detalhe relevante de Predicativo do sujeito e do objeto; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "I (V): O verbo julgou atribui ao objeto uma avaliação de incompletude; a qualidade constitui parte do conteúdo do julgamento. II (V): O adjetivo atribui estado aos participantes que chegaram, e sua concordância acompanha o sujeito plural. III (F): O adjetivo integra o sintagma sujeito os relatórios incompletos, restringindo quais relatórios permaneceram; não há objeto direto nessa oração. IV (V): O verbo de ligação apresenta a característica atribuída à análise; conclusiva não modifica um objeto do verbo.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-UFSC-COPERVE-2026-004. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "A sala, objeto direto; é predicativo do objeto.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-14-lessons.js; Q-REAL-UFSC-COPERVE-2026-004"
+          }
+        },
+        {
+          "planoId": "2F-POR-14-06",
+          "id": "Q-POR-14-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Há é haver existencial, equipamentos é sujeito de chegaram, devemos testar constitui locução e anoiteça indica fenômeno natural impessoal.",
+              "distratores": "Contar apenas orações com sujeito ou decompor uma locução em duas orações. Incorreta. Urgência não tem verbo; falhas é complemento de haver existencial; devemos testar conta como uma unidade conforme o critério explicitado. Incorreta. O número de orações depende de predicações verbais, não do número de sujeitos; orações impessoais também entram na contagem. Incorreta. Chegar é intransitivo nesse contexto e equipamentos é sujeito posposto; devemos identifica a primeira pessoa plural nós. Incorreta. Há é forma verbal impessoal; antes que introduz oração subordinada temporal com verbo próprio, não auxiliar de testar.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRMV-RN-2026-010. Estratégia: Integrar conceitos em etapas. O novo texto exige aplicação contextual e comparação de critérios, sem reprodução da prova.",
+              "dificuldade": "Integrar conceitos em etapas: Contar apenas orações com sujeito ou decompor uma locução em duas orações. Há é haver existencial, equipamentos é sujeito de chegaram, devemos testar constitui locução e anoiteça indica fenômeno natural impessoal.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-14-001; classica; Integrar Frase, oração, período e predicação a Tipos de sujeito e oração sem sujeito em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Há é haver existencial, equipamentos é sujeito de chegaram, devemos testar constitui locução e anoiteça indica fenômeno natural impessoal.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRMV-RN-2026-010. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Uma; a locução de fenômeno natural é impessoal.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-14-lessons.js; Q-REAL-CRMV-RN-2026-010"
+          }
+        },
+        {
+          "planoId": "2F-POR-14-07",
+          "id": "Q-POR-14-005-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Existir concorda com sujeito posposto, haver existencial é impessoal, precisar de com se indetermina e distribuir admite passiva sintética plural.",
+              "distratores": "Uniformizar concordância pela presença de termo plural depois do verbo. Incorreta. Existir possui sujeito plural e precisar de com se indeterminador permanece singular; dois pontos da concordância ainda estão incorretos. Incorreta. Haver existencial fica singular, e na passiva sintética senhas é sujeito paciente plural, exigindo distribuem-se. Incorreta. A concordância está adequada, mas a revisão altera estruturas existenciais e explicita agentes que o comando exigiu conservar não identificados. Incorreta. A retirada de de altera a regência e converte a construção indeterminada de precisar de em estrutura diferente da solicitada.",
+              "explicacoes": "Fundamento específico, cinco comentários individualizados, exemplo complementar e desafio com solução.",
+              "metodologia": "Referências planejadas consultadas por enunciado, alternativas e gabarito disponíveis: Q-REAL-CRMV-RN-2026-010. Estratégia: Resolver situação-problema e justificar escolha. O novo texto exige aplicação contextual e comparação de critérios, sem reprodução da prova.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Uniformizar concordância pela presença de termo plural depois do verbo. Existir concorda com sujeito posposto, haver existencial é impessoal, precisar de com se indetermina e distribuir admite passiva sintética plural.",
+              "originalidade": "Enunciado contextualizado e opções autorais; triagem textual cumulativa depende do CI.",
+              "curriculo": "POR-14-005; classica; Resolver situação nova sobre Sujeito posposto, indeterminação e impessoalidade articulada a Tipos de sujeito e oração sem sujeito em texto original de comunicação institucional ou gênero adequado; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Existir concorda com sujeito posposto, haver existencial é impessoal, precisar de com se indetermina e distribuir admite passiva sintética plural.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação autoral e comparação editorial com enunciados disponíveis: Q-REAL-CRMV-RN-2026-010. Triagem cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; é núcleo do complemento preposicionado, e o sujeito é indeterminado.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-14-lessons.js; Q-REAL-CRMV-RN-2026-010"
+          }
+        }
+      ]
     }
   ]
 }
