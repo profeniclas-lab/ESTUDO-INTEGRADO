@@ -4520,6 +4520,1350 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-009",
+      "disciplina": "adm",
+      "modulos": [
+        "DA-15",
+        "DA-16"
+      ],
+      "arquivos": [
+        "js/data/expansao-2f/dif-009.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-DA-15-01",
+          "id": "Q-DA-15-005-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A eficácia de M1 demonstra aptidão, mas M2 alcança o mesmo fim com restrição menor; a justificativa precisa indicar fatos e razões.",
+              "distratores": "Adequação pergunta se o meio alcança o objetivo, não se produz algum ônus; M1 é apta segundo os dados.",
+              "explicacoes": "Fundamento específico, comentários de todas as opções e desafio resolvido.",
+              "metodologia": "Referências examinadas: Q-REAL-DA-15-UFSC-2026-028; Q-REAL-DA-15-UFAC-2026-038. Estratégia diferenciacao, com aplicação ao cenário próprio: Uma agência federal avalia três medidas para impedir acesso indevido a um cadastro: M1 bloqueia todos os usuários por 30 dias; M2 bloqueia somente credenciais comprometidas, com eficácia comprovadamente igual; M3 apenas . Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Diferenciar conceitos próximos: A eficácia de M1 demonstra aptidão, mas M2 alcança o mesmo fim com restrição menor; a justificativa precisa indicar fatos e razões.",
+              "originalidade": "Referências examinadas: Q-REAL-DA-15-UFSC-2026-028; Q-REAL-DA-15-UFAC-2026-038. Estratégia diferenciacao, com aplicação ao cenário próprio: Uma agência federal avalia três medidas para impedir acesso indevido a um cadastro: M1 bloqueia todos os usuários por 30 dias; M2 bloqueia somente credenciais comprometidas, com eficácia comprovadamente igual; M3 apenas . Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-15-005; classica; Contrastar Razoabilidade, proporcionalidade e motivação com conceito próximo (Legalidade, impessoalidade e moralidade); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "A eficácia de M1 demonstra aptidão, mas M2 alcança o mesmo fim com restrição menor; a justificativa precisa indicar fatos e razões.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referências examinadas: Q-REAL-DA-15-UFSC-2026-028; Q-REAL-DA-15-UFAC-2026-038. Estratégia diferenciacao, com aplicação ao cenário próprio: Uma agência federal avalia três medidas para impedir acesso indevido a um cadastro: M1 bloqueia todos os usuários por 30 dias; M2 bloqueia somente credenciais comprometidas, com eficácia comprovadamente igual; M3 apenas . Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a comparação de necessidade exige eficácia equivalente, sem afastar a ponderação restante.",
+            "fonteConceitual": "js/data/administracao/da-15-lessons.js; Q-REAL-DA-15-UFSC-2026-028; Q-REAL-DA-15-UFAC-2026-038",
+            "fonteNormativa": "Lei 9.784/1999, arts. 2º e 50 — https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-15-02",
+          "id": "Q-DA-15-006-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Sem má-fé nem impugnação tempestiva, o primeiro está protegido pela decadência; o segundo pode ser revogado por conveniência, nos limites aplicáveis.",
+              "distratores": "Autotutela não é ilimitada: atos favoráveis têm proteção temporal e a inconveniência de ato válido não constitui ilegalidade originária.",
+              "explicacoes": "Fundamento específico, comentários de todas as opções e desafio resolvido.",
+              "metodologia": "Referências examinadas: Q-REAL-DA-15-SEFA-PR-2026-036; Q-REAL-DA-15-UFAC-2026-038. Estratégia aplicacao, com aplicação ao cenário próprio: Em uma autarquia federal, ato favorável a particular foi praticado em 10/1/2019, sem efeitos patrimoniais contínuos. Em 2026, a administração identifica ilegalidade originária; não houve medida anterior de impugnação adm. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Aplicar em contexto inédito: Sem má-fé nem impugnação tempestiva, o primeiro está protegido pela decadência; o segundo pode ser revogado por conveniência, nos limites aplicáveis.",
+              "originalidade": "Referências examinadas: Q-REAL-DA-15-SEFA-PR-2026-036; Q-REAL-DA-15-UFAC-2026-038. Estratégia aplicacao, com aplicação ao cenário próprio: Em uma autarquia federal, ato favorável a particular foi praticado em 10/1/2019, sem efeitos patrimoniais contínuos. Em 2026, a administração identifica ilegalidade originária; não houve medida anterior de impugnação adm. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-15-006; classica; Selecionar aplicação válida de Autotutela, segurança jurídica e continuidade em processo administrativo em órgão público; indicar esfera e norma; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Sem má-fé nem impugnação tempestiva, o primeiro está protegido pela decadência; o segundo pode ser revogado por conveniência, nos limites aplicáveis.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referências examinadas: Q-REAL-DA-15-SEFA-PR-2026-036; Q-REAL-DA-15-UFAC-2026-038. Estratégia aplicacao, com aplicação ao cenário próprio: Em uma autarquia federal, ato favorável a particular foi praticado em 10/1/2019, sem efeitos patrimoniais contínuos. Em 2026, a administração identifica ilegalidade originária; não houve medida anterior de impugnação adm. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a exceção legal afasta a proteção decadencial examinada, devendo-se apurar o caso.",
+            "fonteConceitual": "js/data/administracao/da-15-lessons.js; Q-REAL-DA-15-SEFA-PR-2026-036; Q-REAL-DA-15-UFAC-2026-038",
+            "fonteNormativa": "Lei 9.784/1999, arts. 53 e 54 — https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-15-03",
+          "id": "Q-DA-15-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A autorização normativa delimita a disposição legítima do crédito; a preferência pessoal permanece incompatível com finalidade, impessoalidade e os requisitos do acordo.",
+              "distratores": "Indisponibilidade impede disposição arbitrária, não todo instrumento de negociação autorizado pelo ordenamento para proteger o patrimônio público.",
+              "explicacoes": "Fundamento específico, comentários de todas as opções e desafio resolvido.",
+              "metodologia": "Referências examinadas: Q-REAL-DA-15-UFMG-2026-022; Q-REAL-DA-15-UFAC-2026-038. Estratégia condicoes, com aplicação ao cenário próprio: Uma autoridade federal negocia recuperação de crédito público. A lei hipotética autoriza desconto de até 15% mediante critérios objetivos para acordos que reduzam custo de cobrança. Um devedor atende aos critérios; outro. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: A autorização normativa delimita a disposição legítima do crédito; a preferência pessoal permanece incompatível com finalidade, impessoalidade e os requisitos do acordo.",
+              "originalidade": "Referências examinadas: Q-REAL-DA-15-UFMG-2026-022; Q-REAL-DA-15-UFAC-2026-038. Estratégia condicoes, com aplicação ao cenário próprio: Uma autoridade federal negocia recuperação de crédito público. A lei hipotética autoriza desconto de até 15% mediante critérios objetivos para acordos que reduzam custo de cobrança. Um devedor atende aos critérios; outro. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-15-004; classica; Examinar limites, requisitos ou caso-limite pertinente a Supremacia e indisponibilidade do interesse público; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A autorização normativa delimita a disposição legítima do crédito; a preferência pessoal permanece incompatível com finalidade, impessoalidade e os requisitos do acordo.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referências examinadas: Q-REAL-DA-15-UFMG-2026-022; Q-REAL-DA-15-UFAC-2026-038. Estratégia condicoes, com aplicação ao cenário próprio: Uma autoridade federal negocia recuperação de crédito público. A lei hipotética autoriza desconto de até 15% mediante critérios objetivos para acordos que reduzam custo de cobrança. Um devedor atende aos critérios; outro. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a decisão deve aplicar critérios impessoais e motivação pertinente.",
+            "fonteConceitual": "js/data/administracao/da-15-lessons.js; Q-REAL-DA-15-UFMG-2026-022; Q-REAL-DA-15-UFAC-2026-038",
+            "fonteNormativa": "CF, art. 37, caput; Lei 9.784/1999, art. 2º — https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-15-04",
+          "id": "Q-DA-15-002-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I trata do suporte jurídico, II do favorecimento e IV dos limites da motivação; III confunde probidade administrativa com tipicidade penal.",
+              "distratores": "I é verdadeira, porém III reduz moralidade à inexistência de crime, deixando de considerar probidade e boa-fé administrativa.",
+              "explicacoes": "Fundamento específico, comentários de todas as opções e desafio resolvido.",
+              "metodologia": "Referências examinadas: Q-REAL-DA-15-IFC-2026-033; Q-REAL-DA-15-UFAM-2026-028. Estratégia afirmacoes, com aplicação ao cenário próprio: Um órgão federal distribui bolsas segundo edital. Julgue: I. Aplicar requisito previsto apenas em mensagem informal, sem fundamento normativo, pode violar legalidade. II. Atribuir pontos extras a familiar de dirigente, s. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I trata do suporte jurídico, II do favorecimento e IV dos limites da motivação; III confunde probidade administrativa com tipicidade penal.",
+              "originalidade": "Referências examinadas: Q-REAL-DA-15-IFC-2026-033; Q-REAL-DA-15-UFAM-2026-028. Estratégia afirmacoes, com aplicação ao cenário próprio: Um órgão federal distribui bolsas segundo edital. Julgue: I. Aplicar requisito previsto apenas em mensagem informal, sem fundamento normativo, pode violar legalidade. II. Atribuir pontos extras a familiar de dirigente, s. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-15-002; afirmacoes; Julgar proposições sobre Legalidade, impessoalidade e moralidade, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I trata do suporte jurídico, II do favorecimento e IV dos limites da motivação; III confunde probidade administrativa com tipicidade penal.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referências examinadas: Q-REAL-DA-15-IFC-2026-033; Q-REAL-DA-15-UFAM-2026-028. Estratégia afirmacoes, com aplicação ao cenário próprio: Um órgão federal distribui bolsas segundo edital. Julgue: I. Aplicar requisito previsto apenas em mensagem informal, sem fundamento normativo, pode violar legalidade. II. Atribuir pontos extras a familiar de dirigente, s. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; o edital também deve respeitar a Constituição e o ordenamento.",
+            "fonteConceitual": "js/data/administracao/da-15-lessons.js; Q-REAL-DA-15-IFC-2026-033; Q-REAL-DA-15-UFAM-2026-028",
+            "fonteNormativa": "CF, art. 37, caput; Lei 9.784/1999, art. 2º — https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-15-05",
+          "id": "Q-DA-15-003-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A transparência agregada não substitui acesso parcial ao conteúdo público separável; restrição legal deve alcançar apenas o conteúdo efetivamente protegido.",
+              "distratores": "Considerar a assertiva errada confundiria eficiência operacional com dispensa de transparência; o sigilo de parte do documento não justifica automaticamente negar o restante.",
+              "explicacoes": "Fundamento específico, comentários de todas as opções e desafio resolvido.",
+              "metodologia": "Referências examinadas: Q-REAL-DA-15-CRMV-RN-2026-045; Q-REAL-DA-15-UFAM-2026-028. Estratégia interpretacao, com aplicação ao cenário próprio: Julgue o item: Uma entidade federal publica indicadores agregados de desempenho, mas, ao receber pedido de acesso a um relatório que contém trechos de informação legalmente protegida e trechos públicos separáveis, nega a. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: A transparência agregada não substitui acesso parcial ao conteúdo público separável; restrição legal deve alcançar apenas o conteúdo efetivamente protegido.",
+              "originalidade": "Referências examinadas: Q-REAL-DA-15-CRMV-RN-2026-045; Q-REAL-DA-15-UFAM-2026-028. Estratégia interpretacao, com aplicação ao cenário próprio: Julgue o item: Uma entidade federal publica indicadores agregados de desempenho, mas, ao receber pedido de acesso a um relatório que contém trechos de informação legalmente protegida e trechos públicos separáveis, nega a. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-15-003; ce; Interpretar detalhe relevante de Publicidade e eficiência; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "A transparência agregada não substitui acesso parcial ao conteúdo público separável; restrição legal deve alcançar apenas o conteúdo efetivamente protegido.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referências examinadas: Q-REAL-DA-15-CRMV-RN-2026-045; Q-REAL-DA-15-UFAM-2026-028. Estratégia interpretacao, com aplicação ao cenário próprio: Julgue o item: Uma entidade federal publica indicadores agregados de desempenho, mas, ao receber pedido de acesso a um relatório que contém trechos de informação legalmente protegida e trechos públicos separáveis, nega a. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; aplica-se o regime jurídico da restrição, com fundamentação cabível.",
+            "fonteConceitual": "js/data/administracao/da-15-lessons.js; Q-REAL-DA-15-CRMV-RN-2026-045; Q-REAL-DA-15-UFAM-2026-028",
+            "fonteNormativa": "Lei 12.527/2011, art. 7º, § 2º; CF, art. 37 — https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12527.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-15-06",
+          "id": "Q-DA-15-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Y preserva legalidade e impessoalidade com melhoria de eficiência; a comunicação educativa ou informativa não deve assumir caráter de promoção pessoal.",
+              "distratores": "Economia maior não sana exigência sem suporte jurídico; publicidade institucional não é autorização para promover a imagem particular do governante.",
+              "explicacoes": "Fundamento específico, comentários de todas as opções e desafio resolvido.",
+              "metodologia": "Referências examinadas: Q-REAL-DA-15-UFAC-2026-038. Estratégia integracao, com aplicação ao cenário próprio: Uma prefeitura compara dois programas de atendimento. X reduz custo por pedido em 20%, mas exige documento não previsto na disciplina aplicável. Y reduz custo em 10% e preserva requisitos legais e tratamento uniforme. Em. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Integrar conceitos em etapas: Y preserva legalidade e impessoalidade com melhoria de eficiência; a comunicação educativa ou informativa não deve assumir caráter de promoção pessoal.",
+              "originalidade": "Referências examinadas: Q-REAL-DA-15-UFAC-2026-038. Estratégia integracao, com aplicação ao cenário próprio: Uma prefeitura compara dois programas de atendimento. X reduz custo por pedido em 20%, mas exige documento não previsto na disciplina aplicável. Y reduz custo em 10% e preserva requisitos legais e tratamento uniforme. Em. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-15-001; classica; Integrar Princípios expressos do art. 37 da Constituição a Supremacia e indisponibilidade do interesse público em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Y preserva legalidade e impessoalidade com melhoria de eficiência; a comunicação educativa ou informativa não deve assumir caráter de promoção pessoal.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referências examinadas: Q-REAL-DA-15-UFAC-2026-038. Estratégia integracao, com aplicação ao cenário próprio: Uma prefeitura compara dois programas de atendimento. X reduz custo por pedido em 20%, mas exige documento não previsto na disciplina aplicável. Y reduz custo em 10% e preserva requisitos legais e tratamento uniforme. Em. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; a comparação de eficiência passaria a ocorrer entre alternativas juridicamente admissíveis.",
+            "fonteConceitual": "js/data/administracao/da-15-lessons.js; Q-REAL-DA-15-UFAC-2026-038",
+            "fonteNormativa": "CF, art. 37, caput e § 1º — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-15-07",
+          "id": "Q-DA-15-005-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O ajuste atinge a finalidade com menor custo e restrição; documentar o laudo e a comparação permite verificar proporcionalidade e racionalidade.",
+              "distratores": "A suspensão produz interrupção sem ganho de segurança segundo a hipótese; a intensidade adicional precisa de fundamento que os dados não oferecem.",
+              "explicacoes": "Fundamento específico, comentários de todas as opções e desafio resolvido.",
+              "metodologia": "Referências examinadas: Q-REAL-DA-15-UFSC-2026-028; Q-REAL-DA-15-UFAC-2026-038. Estratégia caso, com aplicação ao cenário próprio: Um órgão federal deve reduzir ruído de equipamentos em área de trabalho. A norma hipotética permite três providências após laudo: ajuste técnico (redução suficiente, custo 2), substituição (redução suficiente, custo 8) o. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: O ajuste atinge a finalidade com menor custo e restrição; documentar o laudo e a comparação permite verificar proporcionalidade e racionalidade.",
+              "originalidade": "Referências examinadas: Q-REAL-DA-15-UFSC-2026-028; Q-REAL-DA-15-UFAC-2026-038. Estratégia caso, com aplicação ao cenário próprio: Um órgão federal deve reduzir ruído de equipamentos em área de trabalho. A norma hipotética permite três providências após laudo: ajuste técnico (redução suficiente, custo 2), substituição (redução suficiente, custo 8) o. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-15-005; classica; Resolver situação nova sobre Razoabilidade, proporcionalidade e motivação articulada a Legalidade, impessoalidade e moralidade em processo administrativo em órgão público; indicar esfera e norma; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "O ajuste atinge a finalidade com menor custo e restrição; documentar o laudo e a comparação permite verificar proporcionalidade e racionalidade.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referências examinadas: Q-REAL-DA-15-UFSC-2026-028; Q-REAL-DA-15-UFAC-2026-038. Estratégia caso, com aplicação ao cenário próprio: Um órgão federal deve reduzir ruído de equipamentos em área de trabalho. A norma hipotética permite três providências após laudo: ajuste técnico (redução suficiente, custo 2), substituição (redução suficiente, custo 8) o. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; primeiro deve atender ao objetivo de proteção.",
+            "fonteConceitual": "js/data/administracao/da-15-lessons.js; Q-REAL-DA-15-UFSC-2026-028; Q-REAL-DA-15-UFAC-2026-038",
+            "fonteNormativa": "Lei 9.784/1999, arts. 2º e 50 — https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-16-01",
+          "id": "Q-DA-16-003-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "X satisfaz a integralidade pública do capital e admite forma societária não anônima; Y reúne sociedade anônima, controle público e participação privada.",
+              "distratores": "Pluralidade de pessoas públicas não equivale a mistura de capital público e privado, de modo que a composição efetiva distingue as categorias.",
+              "explicacoes": "Fundamento específico, comentários de todas as opções e desafio resolvido.",
+              "metodologia": "Referências examinadas: Q-REAL-DA-16-CRA-PR-2026-024; Q-REAL-DA-16-UFAM-2026-037. Estratégia diferenciacao, com aplicação ao cenário próprio: Duas estatais federais tiveram sua criação autorizada por lei e foram regularmente constituídas: X é sociedade limitada com quotas de duas pessoas jurídicas públicas, sem capital privado e com maioria do capital votante . Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Diferenciar conceitos próximos: X satisfaz a integralidade pública do capital e admite forma societária não anônima; Y reúne sociedade anônima, controle público e participação privada.",
+              "originalidade": "Referências examinadas: Q-REAL-DA-16-CRA-PR-2026-024; Q-REAL-DA-16-UFAM-2026-037. Estratégia diferenciacao, com aplicação ao cenário próprio: Duas estatais federais tiveram sua criação autorizada por lei e foram regularmente constituídas: X é sociedade limitada com quotas de duas pessoas jurídicas públicas, sem capital privado e com maioria do capital votante . Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-16-003; classica; Contrastar Empresas públicas e sociedades de economia mista com conceito próximo (Autarquias e fundações públicas); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "X satisfaz a integralidade pública do capital e admite forma societária não anônima; Y reúne sociedade anônima, controle público e participação privada.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referências examinadas: Q-REAL-DA-16-CRA-PR-2026-024; Q-REAL-DA-16-UFAM-2026-037. Estratégia diferenciacao, com aplicação ao cenário próprio: Duas estatais federais tiveram sua criação autorizada por lei e foram regularmente constituídas: X é sociedade limitada com quotas de duas pessoas jurídicas públicas, sem capital privado e com maioria do capital votante . Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; deixaria de satisfazer a exigência de capital exclusivamente público.",
+            "fonteConceitual": "js/data/administracao/da-16-lessons.js; Q-REAL-DA-16-CRA-PR-2026-024; Q-REAL-DA-16-UFAM-2026-037",
+            "fonteNormativa": "Lei 13.303/2016, arts. 3º e 4º — https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-16-02",
+          "id": "Q-DA-16-004-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A contratação instrumental fornece meios à execução direta, enquanto a concessão delega a execução do serviço a particular sem criar entidade administrativa estatal.",
+              "distratores": "Um contratado particular não ingressa na administração indireta pela simples celebração de contrato, inclusive quando executa serviço público delegado.",
+              "explicacoes": "Fundamento específico, comentários de todas as opções e desafio resolvido.",
+              "metodologia": "Referências examinadas: Q-REAL-DA-16-CRMV-RN-2026-044; Q-REAL-DA-16-UFAM-2026-029. Estratégia aplicacao, com aplicação ao cenário próprio: Um município mantém diretamente um serviço por secretaria, contrata empresa para fornecer insumos sem transferir a execução do serviço e, em outro setor, outorga concessão regularmente licitada para executar serviço públ. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Aplicar em contexto inédito: A contratação instrumental fornece meios à execução direta, enquanto a concessão delega a execução do serviço a particular sem criar entidade administrativa estatal.",
+              "originalidade": "Referências examinadas: Q-REAL-DA-16-CRMV-RN-2026-044; Q-REAL-DA-16-UFAM-2026-029. Estratégia aplicacao, com aplicação ao cenário próprio: Um município mantém diretamente um serviço por secretaria, contrata empresa para fornecer insumos sem transferir a execução do serviço e, em outro setor, outorga concessão regularmente licitada para executar serviço públ. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-16-004; classica; Selecionar aplicação válida de Centralização e descentralização em processo administrativo em órgão público; indicar esfera e norma; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "A contratação instrumental fornece meios à execução direta, enquanto a concessão delega a execução do serviço a particular sem criar entidade administrativa estatal.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referências examinadas: Q-REAL-DA-16-CRMV-RN-2026-044; Q-REAL-DA-16-UFAM-2026-029. Estratégia aplicacao, com aplicação ao cenário próprio: Um município mantém diretamente um serviço por secretaria, contrata empresa para fornecer insumos sem transferir a execução do serviço e, em outro setor, outorga concessão regularmente licitada para executar serviço públ. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a execução permanece municipal na hipótese.",
+            "fonteConceitual": "js/data/administracao/da-16-lessons.js; Q-REAL-DA-16-CRMV-RN-2026-044; Q-REAL-DA-16-UFAM-2026-029",
+            "fonteNormativa": "CF, art. 175; Lei 8.987/1995, art. 2º, II — https://www.planalto.gov.br/ccivil_03/leis/l8987compilada.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-16-03",
+          "id": "Q-DA-16-006-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A vinculação finalística não equivale à subordinação hierárquica plena; a substituição de decisão precisa de competência específica, ausente na hipótese.",
+              "distratores": "Hierarquia plena é relação interna à estrutura da pessoa jurídica; a vinculação de entidade distinta não concede poder irrestrito de avocação.",
+              "explicacoes": "Fundamento específico, comentários de todas as opções e desafio resolvido.",
+              "metodologia": "Referências examinadas: Q-REAL-DA-16-UFCA-2026-029; Q-REAL-DA-16-UFAM-2026-029. Estratégia condicoes, com aplicação ao cenário próprio: Uma autarquia federal decide recurso interno de licenciamento em última instância segundo sua lei específica. O ministério supervisor pretende substituir a decisão por discordância de mérito, embora a lei apenas lhe atri. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: A vinculação finalística não equivale à subordinação hierárquica plena; a substituição de decisão precisa de competência específica, ausente na hipótese.",
+              "originalidade": "Referências examinadas: Q-REAL-DA-16-UFCA-2026-029; Q-REAL-DA-16-UFAM-2026-029. Estratégia condicoes, com aplicação ao cenário próprio: Uma autarquia federal decide recurso interno de licenciamento em última instância segundo sua lei específica. O ministério supervisor pretende substituir a decisão por discordância de mérito, embora a lei apenas lhe atri. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-16-006; classica; Examinar limites, requisitos ou caso-limite pertinente a Entidades e vínculos de supervisão; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A vinculação finalística não equivale à subordinação hierárquica plena; a substituição de decisão precisa de competência específica, ausente na hipótese.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referências examinadas: Q-REAL-DA-16-UFCA-2026-029; Q-REAL-DA-16-UFAM-2026-029. Estratégia condicoes, com aplicação ao cenário próprio: Uma autarquia federal decide recurso interno de licenciamento em última instância segundo sua lei específica. O ministério supervisor pretende substituir a decisão por discordância de mérito, embora a lei apenas lhe atri. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; seria necessário examinar os limites da competência recursal expressamente atribuída.",
+            "fonteConceitual": "js/data/administracao/da-16-lessons.js; Q-REAL-DA-16-UFCA-2026-029; Q-REAL-DA-16-UFAM-2026-029",
+            "fonteNormativa": "Decreto-Lei 200/1967, arts. 19, 20 e 26; CF, art. 37 — https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-16-04",
+          "id": "Q-DA-16-001-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I separa orçamento de personalidade, III reconhece atividade administrativa de outros Poderes e IV distingue entidade de unidade interna; II é falsa.",
+              "distratores": "I está correta, mas II confunde capacidade processual excepcional com personalidade jurídica geral, além de omitir duas proposições verdadeiras.",
+              "explicacoes": "Fundamento específico, comentários de todas as opções e desafio resolvido.",
+              "metodologia": "Referências examinadas: Q-REAL-DA-16-UNIFAE-2026-021; Q-REAL-DA-16-UFAM-2026-029. Estratégia afirmacoes, com aplicação ao cenário próprio: Em um município, julgue: I. Uma secretaria com dotação própria continua órgão da pessoa política. II. A capacidade processual excepcional de determinados órgãos para defesa de prerrogativas lhes confere personalidade jur. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I separa orçamento de personalidade, III reconhece atividade administrativa de outros Poderes e IV distingue entidade de unidade interna; II é falsa.",
+              "originalidade": "Referências examinadas: Q-REAL-DA-16-UNIFAE-2026-021; Q-REAL-DA-16-UFAM-2026-029. Estratégia afirmacoes, com aplicação ao cenário próprio: Em um município, julgue: I. Uma secretaria com dotação própria continua órgão da pessoa política. II. A capacidade processual excepcional de determinados órgãos para defesa de prerrogativas lhes confere personalidade jur. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-16-001; afirmacoes; Julgar proposições sobre Administração direta e órgãos públicos, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I separa orçamento de personalidade, III reconhece atividade administrativa de outros Poderes e IV distingue entidade de unidade interna; II é falsa.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referências examinadas: Q-REAL-DA-16-UNIFAE-2026-021; Q-REAL-DA-16-UFAM-2026-029. Estratégia afirmacoes, com aplicação ao cenário próprio: Em um município, julgue: I. Uma secretaria com dotação própria continua órgão da pessoa política. II. A capacidade processual excepcional de determinados órgãos para defesa de prerrogativas lhes confere personalidade jur. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; as diretorias integram a mesma entidade, salvo criação jurídica distinta não informada.",
+            "fonteConceitual": "js/data/administracao/da-16-lessons.js; Q-REAL-DA-16-UNIFAE-2026-021; Q-REAL-DA-16-UFAM-2026-029",
+            "fonteNormativa": "CF, art. 37, caput e XIX; Lei 9.784/1999, art. 1º, § 2º, I e II — https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-16-05",
+          "id": "Q-DA-16-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A afirmação confunde concentração interna e centralização da execução; a atividade continua atribuída à entidade autárquica com personalidade própria.",
+              "distratores": "Confundir o número de centros internos com a identidade jurídica do executor.",
+              "explicacoes": "Fundamento específico, comentários de todas as opções e desafio resolvido.",
+              "metodologia": "Referências examinadas: Q-REAL-DA-16-UFAM-2026-029. Estratégia interpretacao, com aplicação ao cenário próprio: Julgue: Uma autarquia reúne três coordenações regionais em uma única diretoria interna, sem extinguir a autarquia nem transferir a atividade a outra pessoa jurídica. A medida é concentração de competências dentro de uma . Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Distinguir os dois eixos de organização: A afirmação confunde concentração interna e centralização da execução; a atividade continua atribuída à entidade autárquica com personalidade própria.",
+              "originalidade": "Referências examinadas: Q-REAL-DA-16-UFAM-2026-029. Estratégia interpretacao, com aplicação ao cenário próprio: Julgue: Uma autarquia reúne três coordenações regionais em uma única diretoria interna, sem extinguir a autarquia nem transferir a atividade a outra pessoa jurídica. A medida é concentração de competências dentro de uma . Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI. Julgamento reformulado para exigir rejeição da inferência indevida.",
+              "curriculo": "DA-16-005; ce; Interpretar detalhe relevante de Concentração e desconcentração; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "A afirmação confunde concentração interna e centralização da execução; a atividade continua atribuída à entidade autárquica com personalidade própria.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referências examinadas: Q-REAL-DA-16-UFAM-2026-029. Estratégia interpretacao, com aplicação ao cenário próprio: Julgue: Uma autarquia reúne três coordenações regionais em uma única diretoria interna, sem extinguir a autarquia nem transferir a atividade a outra pessoa jurídica. A medida é concentração de competências dentro de uma . Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI. Julgamento reformulado para exigir rejeição da inferência indevida.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; mudaria também o sujeito executor, exigindo análise da recentralização.",
+            "fonteConceitual": "js/data/administracao/da-16-lessons.js; Q-REAL-DA-16-UFAM-2026-029",
+            "fonteNormativa": "Decreto-Lei 200/1967, arts. 4º e 5º; Lei 9.784/1999, art. 1º, § 2º — https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-16-06",
+          "id": "Q-DA-16-002-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A lei específica cria diretamente a autarquia, enquanto autorização para fundação de direito privado exige atos constitutivos e registro pertinente à aquisição de personalidade.",
+              "distratores": "A expressão autorização legislativa não equivale a criação direta; a natureza pública ou privada da entidade determina o modo de constituição aplicável.",
+              "explicacoes": "Fundamento específico, comentários de todas as opções e desafio resolvido.",
+              "metodologia": "Referências examinadas: Q-REAL-DA-16-UFAM-2026-037. Estratégia integracao, com aplicação ao cenário próprio: Uma lei federal específica cria diretamente a autarquia A e autoriza a instituição da fundação pública B, expressamente estruturada como pessoa jurídica de direito privado. Antes do registro dos atos constitutivos de B, . Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Integrar conceitos em etapas: A lei específica cria diretamente a autarquia, enquanto autorização para fundação de direito privado exige atos constitutivos e registro pertinente à aquisição de personalidade.",
+              "originalidade": "Referências examinadas: Q-REAL-DA-16-UFAM-2026-037. Estratégia integracao, com aplicação ao cenário próprio: Uma lei federal específica cria diretamente a autarquia A e autoriza a instituição da fundação pública B, expressamente estruturada como pessoa jurídica de direito privado. Antes do registro dos atos constitutivos de B, . Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-16-002; classica; Integrar Autarquias e fundações públicas a Empresas públicas e sociedades de economia mista em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A lei específica cria diretamente a autarquia, enquanto autorização para fundação de direito privado exige atos constitutivos e registro pertinente à aquisição de personalidade.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referências examinadas: Q-REAL-DA-16-UFAM-2026-037. Estratégia integracao, com aplicação ao cenário próprio: Uma lei federal específica cria diretamente a autarquia A e autoriza a instituição da fundação pública B, expressamente estruturada como pessoa jurídica de direito privado. Antes do registro dos atos constitutivos de B, . Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; deve-se examinar a natureza autárquica e o regime de criação aplicável.",
+            "fonteConceitual": "js/data/administracao/da-16-lessons.js; Q-REAL-DA-16-UFAM-2026-037",
+            "fonteNormativa": "CF, art. 37, XIX; Código Civil, art. 45 — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; Código Civil: https://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-16-07",
+          "id": "Q-DA-16-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A definição legal exige maioria pública das ações votantes, e não mera maioria do capital total; forma anônima e autorização também são requisitos.",
+              "distratores": "A maioria econômica do capital não substitui a maioria de votos expressamente prevista para a configuração legal da sociedade de economia mista.",
+              "explicacoes": "Fundamento específico, comentários de todas as opções e desafio resolvido.",
+              "metodologia": "Referências examinadas: Q-REAL-DA-16-UFAM-2026-029. Estratégia caso, com aplicação ao cenário próprio: Uma estatal constituída como sociedade anônima possui 60% do capital total em ações da União, mas somente 40% das ações com direito a voto, pertencendo a maioria votante a investidores privados. A administração propõe cl. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: A definição legal exige maioria pública das ações votantes, e não mera maioria do capital total; forma anônima e autorização também são requisitos.",
+              "originalidade": "Referências examinadas: Q-REAL-DA-16-UFAM-2026-029. Estratégia caso, com aplicação ao cenário próprio: Uma estatal constituída como sociedade anônima possui 60% do capital total em ações da União, mas somente 40% das ações com direito a voto, pertencendo a maioria votante a investidores privados. A administração propõe cl. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-16-003; classica; Resolver situação nova sobre Empresas públicas e sociedades de economia mista articulada a Autarquias e fundações públicas em processo administrativo em órgão público; indicar esfera e norma; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "A definição legal exige maioria pública das ações votantes, e não mera maioria do capital total; forma anônima e autorização também são requisitos.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referências examinadas: Q-REAL-DA-16-UFAM-2026-029. Estratégia caso, com aplicação ao cenário próprio: Uma estatal constituída como sociedade anônima possui 60% do capital total em ações da União, mas somente 40% das ações com direito a voto, pertencendo a maioria votante a investidores privados. A administração propõe cl. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim, sem prejuízo da verificação dos demais requisitos legais.",
+            "fonteConceitual": "js/data/administracao/da-16-lessons.js; Q-REAL-DA-16-UFAM-2026-029",
+            "fonteNormativa": "Lei 13.303/2016, art. 4º — https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-010",
+      "disciplina": "adm",
+      "modulos": [
+        "DA-17",
+        "DA-18"
+      ],
+      "arquivos": [
+        "js/data/expansao-2f/dif-010.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-DA-17-01",
+          "id": "Q-DA-17-002-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A classificação distingue provimento de cargo, contratação temporária, exercício de função de confiança e emprego celetista, sem usar o concurso como critério exclusivo.",
+              "distratores": "A categoria agente público não se restringe a ocupantes de cargos efetivos; vínculos temporários e contratuais podem ter regimes jurídicos distintos.",
+              "explicacoes": "Fundamento específico, comentários de todas as opções e desafio resolvido.",
+              "metodologia": "Referências examinadas: Q-REAL-DA-17-MANAUS-2025-037; Q-REAL-DA-17-UFSC-2026-050. Estratégia diferenciacao, com aplicação ao cenário próprio: Uma autarquia federal possui Ana, nomeada e empossada em cargo efetivo; Bruno, contratado temporariamente nos termos de lei específica para necessidade excepcional; e Carla, servidora efetiva designada para função de con. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Diferenciar conceitos próximos: A classificação distingue provimento de cargo, contratação temporária, exercício de função de confiança e emprego celetista, sem usar o concurso como critério exclusivo.",
+              "originalidade": "Referências examinadas: Q-REAL-DA-17-MANAUS-2025-037; Q-REAL-DA-17-UFSC-2026-050. Estratégia diferenciacao, com aplicação ao cenário próprio: Uma autarquia federal possui Ana, nomeada e empossada em cargo efetivo; Bruno, contratado temporariamente nos termos de lei específica para necessidade excepcional; e Carla, servidora efetiva designada para função de con. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-17-002; classica; Contrastar Cargo, emprego e função pública com conceito próximo (Conceito e classificação de agentes públicos); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "A classificação distingue provimento de cargo, contratação temporária, exercício de função de confiança e emprego celetista, sem usar o concurso como critério exclusivo.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referências examinadas: Q-REAL-DA-17-MANAUS-2025-037; Q-REAL-DA-17-UFSC-2026-050. Estratégia diferenciacao, com aplicação ao cenário próprio: Uma autarquia federal possui Ana, nomeada e empossada em cargo efetivo; Bruno, contratado temporariamente nos termos de lei específica para necessidade excepcional; e Carla, servidora efetiva designada para função de con. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a dispensa da função não implica por si vacância do cargo.",
+            "fonteConceitual": "js/data/administracao/da-17-lessons.js; Q-REAL-DA-17-MANAUS-2025-037; Q-REAL-DA-17-UFSC-2026-050",
+            "fonteNormativa": "CF, art. 37, II, V e IX; Lei 8.112/1990, art. 3º — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-17-02",
+          "id": "Q-DA-17-005-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A absolvição por ausência de tipicidade penal não equivale à negativa do fato ou da autoria; dano e infração funcional podem subsistir autonomamente.",
+              "distratores": "A Lei 8.112 distingue os fundamentos da absolvição; somente determinadas conclusões penais afastam a responsabilidade administrativa nas condições do art. 126.",
+              "explicacoes": "Fundamento específico, comentários de todas as opções e desafio resolvido.",
+              "metodologia": "Referências examinadas: Q-REAL-DA-17-UFRJ-2026-003; Q-REAL-DA-17-CRA-PR-2026-038. Estratégia aplicacao, com aplicação ao cenário próprio: Servidor federal causa dano ao erário mediante conduta funcional culposa, comprovada em procedimento com defesa. A esfera penal posteriormente o absolve apenas por não constituir o fato infração penal, sem negar existênc. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Aplicar em contexto inédito: A absolvição por ausência de tipicidade penal não equivale à negativa do fato ou da autoria; dano e infração funcional podem subsistir autonomamente.",
+              "originalidade": "Referências examinadas: Q-REAL-DA-17-UFRJ-2026-003; Q-REAL-DA-17-CRA-PR-2026-038. Estratégia aplicacao, com aplicação ao cenário próprio: Servidor federal causa dano ao erário mediante conduta funcional culposa, comprovada em procedimento com defesa. A esfera penal posteriormente o absolve apenas por não constituir o fato infração penal, sem negar existênc. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-17-005; classica; Selecionar aplicação válida de Responsabilidades e acumulação em processo administrativo em órgão público; indicar esfera e norma; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "A absolvição por ausência de tipicidade penal não equivale à negativa do fato ou da autoria; dano e infração funcional podem subsistir autonomamente.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referências examinadas: Q-REAL-DA-17-UFRJ-2026-003; Q-REAL-DA-17-CRA-PR-2026-038. Estratégia aplicacao, com aplicação ao cenário próprio: Servidor federal causa dano ao erário mediante conduta funcional culposa, comprovada em procedimento com defesa. A esfera penal posteriormente o absolve apenas por não constituir o fato infração penal, sem negar existênc. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Afastamento da responsabilidade administrativa pelo fato negado.",
+            "fonteConceitual": "js/data/administracao/da-17-lessons.js; Q-REAL-DA-17-UFRJ-2026-003; Q-REAL-DA-17-CRA-PR-2026-038",
+            "fonteNormativa": "Lei 8.112/1990, arts. 121, 122, 125 e 126 — https://www.planalto.gov.br/ccivil_03/leis/l8112compilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-17-03",
+          "id": "Q-DA-17-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A falta de posse implica tornar sem efeito o provimento; após posse há investidura, e a ausência de exercício no prazo leva à exoneração legal.",
+              "distratores": "Demissão é penalidade disciplinar, não a consequência jurídica automática da falta de posse ou de entrada em exercício descrita nas hipóteses.",
+              "explicacoes": "Fundamento específico, comentários de todas as opções e desafio resolvido.",
+              "metodologia": "Referências examinadas: Q-REAL-DA-17-CEFET-MG-2026-012; Q-REAL-DA-17-UNIFAP-2026-020. Estratégia condicoes, com aplicação ao cenário próprio: Uma servidora federal foi nomeada para cargo efetivo. O primeiro candidato deixa transcorrer o prazo legal de posse sem tomar posse; outra candidata toma posse tempestivamente, mas deixa transcorrer o prazo de exercício . Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: A falta de posse implica tornar sem efeito o provimento; após posse há investidura, e a ausência de exercício no prazo leva à exoneração legal.",
+              "originalidade": "Referências examinadas: Q-REAL-DA-17-CEFET-MG-2026-012; Q-REAL-DA-17-UNIFAP-2026-020. Estratégia condicoes, com aplicação ao cenário próprio: Uma servidora federal foi nomeada para cargo efetivo. O primeiro candidato deixa transcorrer o prazo legal de posse sem tomar posse; outra candidata toma posse tempestivamente, mas deixa transcorrer o prazo de exercício . Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-17-003; classica; Examinar limites, requisitos ou caso-limite pertinente a Ingresso, provimento e vacância; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A falta de posse implica tornar sem efeito o provimento; após posse há investidura, e a ausência de exercício no prazo leva à exoneração legal.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referências examinadas: Q-REAL-DA-17-CEFET-MG-2026-012; Q-REAL-DA-17-UNIFAP-2026-020. Estratégia condicoes, com aplicação ao cenário próprio: Uma servidora federal foi nomeada para cargo efetivo. O primeiro candidato deixa transcorrer o prazo legal de posse sem tomar posse; outra candidata toma posse tempestivamente, mas deixa transcorrer o prazo de exercício . Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; o pressuposto específico não ocorreu.",
+            "fonteConceitual": "js/data/administracao/da-17-lessons.js; Q-REAL-DA-17-CEFET-MG-2026-012; Q-REAL-DA-17-UNIFAP-2026-020",
+            "fonteNormativa": "Lei 8.112/1990, arts. 7º, 13, § 6º, e 15, § 2º — https://www.planalto.gov.br/ccivil_03/leis/l8112compilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-17-04",
+          "id": "Q-DA-17-001-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I reconhece colaboração transitória e III observa requisito constitucional; II e IV excluem indevidamente agentes segundo regime contratual ou remuneração.",
+              "distratores": "I está correta, mas II confunde a categoria ampla de agente público com a condição específica de servidor estatutário efetivo.",
+              "explicacoes": "Fundamento específico, comentários de todas as opções e desafio resolvido.",
+              "metodologia": "Referências examinadas: Q-REAL-DA-17-UNIFAP-2026-020. Estratégia afirmacoes, com aplicação ao cenário próprio: Considere as seguintes proposições sobre agentes públicos: I. Um jurado regularmente convocado exerce função pública transitória sem se tornar servidor efetivo. II. Um empregado concursado de estatal deixa de ser agente . Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I reconhece colaboração transitória e III observa requisito constitucional; II e IV excluem indevidamente agentes segundo regime contratual ou remuneração.",
+              "originalidade": "Referências examinadas: Q-REAL-DA-17-UNIFAP-2026-020. Estratégia afirmacoes, com aplicação ao cenário próprio: Considere as seguintes proposições sobre agentes públicos: I. Um jurado regularmente convocado exerce função pública transitória sem se tornar servidor efetivo. II. Um empregado concursado de estatal deixa de ser agente . Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-17-001; afirmacoes; Julgar proposições sobre Conceito e classificação de agentes públicos, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I reconhece colaboração transitória e III observa requisito constitucional; II e IV excluem indevidamente agentes segundo regime contratual ou remuneração.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referências examinadas: Q-REAL-DA-17-UNIFAP-2026-020. Estratégia afirmacoes, com aplicação ao cenário próprio: Considere as seguintes proposições sobre agentes públicos: I. Um jurado regularmente convocado exerce função pública transitória sem se tornar servidor efetivo. II. Um empregado concursado de estatal deixa de ser agente . Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a colaboração transitória não constitui provimento de cargo efetivo.",
+            "fonteConceitual": "js/data/administracao/da-17-lessons.js; Q-REAL-DA-17-UNIFAP-2026-020",
+            "fonteNormativa": "CF, art. 37, II e V; CPP, arts. 436 e 439 — https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-17-05",
+          "id": "Q-DA-17-006-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A origem dos recursos não altera a pessoa jurídica empregadora nem o regime funcional; o estatuto federal possui âmbito subjetivo próprio.",
+              "distratores": "O julgamento contrário confundiria financiamento intergovernamental com regime de pessoal e aplicaria automaticamente norma federal a vínculo municipal sem fundamento jurídico.",
+              "explicacoes": "Fundamento específico, comentários de todas as opções e desafio resolvido.",
+              "metodologia": "Referências examinadas: Q-REAL-DA-17-CRA-PR-2026-038. Estratégia interpretacao, com aplicação ao cenário próprio: Julgue: Um técnico efetivo de município possui estatuto local que disciplina determinada licença de maneira diferente da Lei 8.112/1990. O fato de o município receber transferências federais para custear a unidade não to. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: A origem dos recursos não altera a pessoa jurídica empregadora nem o regime funcional; o estatuto federal possui âmbito subjetivo próprio.",
+              "originalidade": "Referências examinadas: Q-REAL-DA-17-CRA-PR-2026-038. Estratégia interpretacao, com aplicação ao cenário próprio: Julgue: Um técnico efetivo de município possui estatuto local que disciplina determinada licença de maneira diferente da Lei 8.112/1990. O fato de o município receber transferências federais para custear a unidade não to. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-17-006; ce; Interpretar detalhe relevante de Regimes jurídicos e legislação aplicável; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "A origem dos recursos não altera a pessoa jurídica empregadora nem o regime funcional; o estatuto federal possui âmbito subjetivo próprio.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referências examinadas: Q-REAL-DA-17-CRA-PR-2026-038. Estratégia interpretacao, com aplicação ao cenário próprio: Julgue: Um técnico efetivo de município possui estatuto local que disciplina determinada licença de maneira diferente da Lei 8.112/1990. O fato de o município receber transferências federais para custear a unidade não to. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; o novo vínculo deve ser examinado segundo o regime federal aplicável.",
+            "fonteConceitual": "js/data/administracao/da-17-lessons.js; Q-REAL-DA-17-CRA-PR-2026-038",
+            "fonteNormativa": "Lei 8.112/1990, art. 1º; CF, art. 18 — https://www.planalto.gov.br/ccivil_03/leis/l8112compilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-17-06",
+          "id": "Q-DA-17-004-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A Lei 8.112 impõe obediência a ordens legais, ressalva as manifestamente ilegais e prevê representação contra ilegalidade, omissão ou abuso de poder.",
+              "distratores": "O dever funcional contém ressalva expressa para ordens manifestamente ilegais; protesto posterior não torna legítima a ocultação de registro verdadeiro.",
+              "explicacoes": "Fundamento específico, comentários de todas as opções e desafio resolvido.",
+              "metodologia": "Referências examinadas: Q-REAL-DA-17-UFAC-2026-023. Estratégia integracao, com aplicação ao cenário próprio: Um servidor federal recebe duas ordens: X determina corrigir erro de cadastro segundo procedimento regular; Y exige apagar registro verdadeiro de fiscalização para ocultar irregularidade, sendo manifestamente ilegal. Dep. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Integrar conceitos em etapas: A Lei 8.112 impõe obediência a ordens legais, ressalva as manifestamente ilegais e prevê representação contra ilegalidade, omissão ou abuso de poder.",
+              "originalidade": "Referências examinadas: Q-REAL-DA-17-UFAC-2026-023. Estratégia integracao, com aplicação ao cenário próprio: Um servidor federal recebe duas ordens: X determina corrigir erro de cadastro segundo procedimento regular; Y exige apagar registro verdadeiro de fiscalização para ocultar irregularidade, sendo manifestamente ilegal. Dep. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-17-004; classica; Integrar Direitos, deveres e proibições a Conceito e classificação de agentes públicos em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A Lei 8.112 impõe obediência a ordens legais, ressalva as manifestamente ilegais e prevê representação contra ilegalidade, omissão ou abuso de poder.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referências examinadas: Q-REAL-DA-17-UFAC-2026-023. Estratégia integracao, com aplicação ao cenário próprio: Um servidor federal recebe duas ordens: X determina corrigir erro de cadastro segundo procedimento regular; Y exige apagar registro verdadeiro de fiscalização para ocultar irregularidade, sendo manifestamente ilegal. Dep. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; discordância de mérito não equivale a ilegalidade manifesta.",
+            "fonteConceitual": "js/data/administracao/da-17-lessons.js; Q-REAL-DA-17-UFAC-2026-023",
+            "fonteNormativa": "Lei 8.112/1990, art. 116, IV e XII e parágrafo único — https://www.planalto.gov.br/ccivil_03/leis/l8112compilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-17-07",
+          "id": "Q-DA-17-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A solução distingue atribuições permanentes técnicas, cargos de direção ou assessoramento e funções de confiança reservadas constitucionalmente aos servidores efetivos.",
+              "distratores": "A natureza material das atribuições, não sua denominação, delimita a utilização de cargos em comissão; análise técnica permanente não se torna assessoramento por rótulo.",
+              "explicacoes": "Fundamento específico, comentários de todas as opções e desafio resolvido.",
+              "metodologia": "Referências examinadas: Q-REAL-DA-17-MANAUS-2025-037; Q-REAL-DA-17-CRA-PR-2026-038. Estratégia caso, com aplicação ao cenário próprio: Uma autarquia federal precisa preencher atribuições permanentes de análise técnica e funções temporárias de assessoramento superior. A proposta prevê criar cargos em comissão para todos os analistas permanentes e reserva. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: A solução distingue atribuições permanentes técnicas, cargos de direção ou assessoramento e funções de confiança reservadas constitucionalmente aos servidores efetivos.",
+              "originalidade": "Referências examinadas: Q-REAL-DA-17-MANAUS-2025-037; Q-REAL-DA-17-CRA-PR-2026-038. Estratégia caso, com aplicação ao cenário próprio: Uma autarquia federal precisa preencher atribuições permanentes de análise técnica e funções temporárias de assessoramento superior. A proposta prevê criar cargos em comissão para todos os analistas permanentes e reserva. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-17-002; classica; Resolver situação nova sobre Cargo, emprego e função pública articulada a Conceito e classificação de agentes públicos em processo administrativo em órgão público; indicar esfera e norma; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "A solução distingue atribuições permanentes técnicas, cargos de direção ou assessoramento e funções de confiança reservadas constitucionalmente aos servidores efetivos.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referências examinadas: Q-REAL-DA-17-MANAUS-2025-037; Q-REAL-DA-17-CRA-PR-2026-038. Estratégia caso, com aplicação ao cenário próprio: Uma autarquia federal precisa preencher atribuições permanentes de análise técnica e funções temporárias de assessoramento superior. A proposta prevê criar cargos em comissão para todos os analistas permanentes e reserva. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim, observados os requisitos legais da função.",
+            "fonteConceitual": "js/data/administracao/da-17-lessons.js; Q-REAL-DA-17-MANAUS-2025-037; Q-REAL-DA-17-CRA-PR-2026-038",
+            "fonteNormativa": "CF, art. 37, II e V — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-18-01",
+          "id": "Q-DA-18-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A hierarquia permite coordenação entre órgãos da mesma estrutura; supervisão de pessoa jurídica distinta possui fundamento e limites legais próprios, sem avocação geral.",
+              "distratores": "Pertencer ao mesmo ente federativo não significa integrar a mesma pessoa jurídica; a autarquia mantém personalidade distinta e vínculo de supervisão.",
+              "explicacoes": "Fundamento específico, comentários de todas as opções e desafio resolvido.",
+              "metodologia": "Referências examinadas: Q-REAL-DA-18-FAFIPA-2026-043; Q-REAL-DA-18-CRA-PR-2026-040. Estratégia diferenciacao, com aplicação ao cenário próprio: Um diretor de ministério coordena dois departamentos subordinados. Pode distribuir tarefas internas conforme as competências. Em paralelo, acompanha metas de autarquia vinculada, cuja lei não prevê poder de avocação mini. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Diferenciar conceitos próximos: A hierarquia permite coordenação entre órgãos da mesma estrutura; supervisão de pessoa jurídica distinta possui fundamento e limites legais próprios, sem avocação geral.",
+              "originalidade": "Referências examinadas: Q-REAL-DA-18-FAFIPA-2026-043; Q-REAL-DA-18-CRA-PR-2026-040. Estratégia diferenciacao, com aplicação ao cenário próprio: Um diretor de ministério coordena dois departamentos subordinados. Pode distribuir tarefas internas conforme as competências. Em paralelo, acompanha metas de autarquia vinculada, cuja lei não prevê poder de avocação mini. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-18-001; classica; Contrastar Poder hierárquico com conceito próximo (Poder disciplinar); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "A hierarquia permite coordenação entre órgãos da mesma estrutura; supervisão de pessoa jurídica distinta possui fundamento e limites legais próprios, sem avocação geral.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referências examinadas: Q-REAL-DA-18-FAFIPA-2026-043; Q-REAL-DA-18-CRA-PR-2026-040. Estratégia diferenciacao, com aplicação ao cenário próprio: Um diretor de ministério coordena dois departamentos subordinados. Pode distribuir tarefas internas conforme as competências. Em paralelo, acompanha metas de autarquia vinculada, cuja lei não prevê poder de avocação mini. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; hierarquia também respeita os limites legais de competência.",
+            "fonteConceitual": "js/data/administracao/da-18-lessons.js; Q-REAL-DA-18-FAFIPA-2026-043; Q-REAL-DA-18-CRA-PR-2026-040",
+            "fonteNormativa": "Lei 9.784/1999, arts. 11 a 15; Decreto-Lei 200/1967, art. 26 — https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-18-02",
+          "id": "Q-DA-18-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A competência descrita abrange forma de comprovação dos requisitos existentes, não inovação primária sobre elegibilidade sem suporte no ordenamento jurídico.",
+              "distratores": "Regulamentar execução não significa receber poder legislativo geral; o conteúdo novo ultrapassa a finalidade e os limites da atribuição explicitada.",
+              "explicacoes": "Fundamento específico, comentários de todas as opções e desafio resolvido.",
+              "metodologia": "Referências examinadas: Q-REAL-DA-18-IFC-2026-050; Q-REAL-DA-18-UNIFAE-2026-031. Estratégia aplicacao, com aplicação ao cenário próprio: Lei federal estabelece que determinado certificado exige requisitos A e B, atribuindo à autoridade competência para regulamentar forma de comprovação. Uma portaria define formulários para A e B e acrescenta requisito C d. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Aplicar em contexto inédito: A competência descrita abrange forma de comprovação dos requisitos existentes, não inovação primária sobre elegibilidade sem suporte no ordenamento jurídico.",
+              "originalidade": "Referências examinadas: Q-REAL-DA-18-IFC-2026-050; Q-REAL-DA-18-UNIFAE-2026-031. Estratégia aplicacao, com aplicação ao cenário próprio: Lei federal estabelece que determinado certificado exige requisitos A e B, atribuindo à autoridade competência para regulamentar forma de comprovação. Uma portaria define formulários para A e B e acrescenta requisito C d. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-18-003; classica; Selecionar aplicação válida de Poder regulamentar e normativo em processo administrativo em órgão público; indicar esfera e norma; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "A competência descrita abrange forma de comprovação dos requisitos existentes, não inovação primária sobre elegibilidade sem suporte no ordenamento jurídico.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referências examinadas: Q-REAL-DA-18-IFC-2026-050; Q-REAL-DA-18-UNIFAE-2026-031. Estratégia aplicacao, com aplicação ao cenário próprio: Lei federal estabelece que determinado certificado exige requisitos A e B, atribuindo à autoridade competência para regulamentar forma de comprovação. Uma portaria define formulários para A e B e acrescenta requisito C d. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; concretizar requisito legal é diferente de criá-lo sem suporte.",
+            "fonteConceitual": "js/data/administracao/da-18-lessons.js; Q-REAL-DA-18-IFC-2026-050; Q-REAL-DA-18-UNIFAE-2026-031",
+            "fonteNormativa": "CF, art. 5º, II, art. 37 e art. 84, IV — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-18-03",
+          "id": "Q-DA-18-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A medida sancionatória exige pressuposto legal, finalidade e garantias procedimentais; A tem indício demonstrado e B não apresenta infração na hipótese.",
+              "distratores": "Poder de polícia é juridicamente limitado; interesse coletivo abstrato não substitui o fato legalmente exigido para aplicação da sanção pecuniária.",
+              "explicacoes": "Fundamento específico, comentários de todas as opções e desafio resolvido.",
+              "metodologia": "Referências examinadas: Q-REAL-DA-18-CRA-PR-2026-040. Estratégia condicoes, com aplicação ao cenário próprio: Uma lei municipal hipotética autoriza fiscalização de emissão de partículas por estabelecimentos e multa quando o limite legal é ultrapassado. Medição válida demonstra infração em A; em B não houve excesso e inexiste out. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: A medida sancionatória exige pressuposto legal, finalidade e garantias procedimentais; A tem indício demonstrado e B não apresenta infração na hipótese.",
+              "originalidade": "Referências examinadas: Q-REAL-DA-18-CRA-PR-2026-040. Estratégia condicoes, com aplicação ao cenário próprio: Uma lei municipal hipotética autoriza fiscalização de emissão de partículas por estabelecimentos e multa quando o limite legal é ultrapassado. Medição válida demonstra infração em A; em B não houve excesso e inexiste out. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-18-004; classica; Examinar limites, requisitos ou caso-limite pertinente a Poder de polícia; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A medida sancionatória exige pressuposto legal, finalidade e garantias procedimentais; A tem indício demonstrado e B não apresenta infração na hipótese.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referências examinadas: Q-REAL-DA-18-CRA-PR-2026-040. Estratégia condicoes, com aplicação ao cenário próprio: Uma lei municipal hipotética autoriza fiscalização de emissão de partículas por estabelecimentos e multa quando o limite legal é ultrapassado. Medição válida demonstra infração em A; em B não houve excesso e inexiste out. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; a nova infração deve ser analisada com base nas provas e garantias aplicáveis.",
+            "fonteConceitual": "js/data/administracao/da-18-lessons.js; Q-REAL-DA-18-CRA-PR-2026-040",
+            "fonteNormativa": "CTN, art. 78; CF, art. 5º, LIV e LV — https://planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-18-04",
+          "id": "Q-DA-18-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I e II distinguem os vícios, IV reconhece as dimensões de controle; III confunde publicidade com correção de ilegalidade material.",
+              "distratores": "I é verdadeira, mas III atribui à divulgação efeito saneador que ela não possui, além de omitir o excesso descrito em II.",
+              "explicacoes": "Fundamento específico, comentários de todas as opções e desafio resolvido.",
+              "metodologia": "Referências examinadas: Q-REAL-DA-18-UNIFAE-2026-031. Estratégia afirmacoes, com aplicação ao cenário próprio: Em uma autarquia federal, julgue: I. Autoridade competente para autorizar uso de bem público concede-o exclusivamente para premiar aliado, configurando desvio de finalidade. II. Agente sem competência aplica penalidade r. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I e II distinguem os vícios, IV reconhece as dimensões de controle; III confunde publicidade com correção de ilegalidade material.",
+              "originalidade": "Referências examinadas: Q-REAL-DA-18-UNIFAE-2026-031. Estratégia afirmacoes, com aplicação ao cenário próprio: Em uma autarquia federal, julgue: I. Autoridade competente para autorizar uso de bem público concede-o exclusivamente para premiar aliado, configurando desvio de finalidade. II. Agente sem competência aplica penalidade r. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-18-005; afirmacoes; Julgar proposições sobre Abuso de poder: excesso e desvio de finalidade, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I e II distinguem os vícios, IV reconhece as dimensões de controle; III confunde publicidade com correção de ilegalidade material.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referências examinadas: Q-REAL-DA-18-UNIFAE-2026-031. Estratégia afirmacoes, com aplicação ao cenário próprio: Em uma autarquia federal, julgue: I. Autoridade competente para autorizar uso de bem público concede-o exclusivamente para premiar aliado, configurando desvio de finalidade. II. Agente sem competência aplica penalidade r. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; discricionariedade legítima não equivale a desvio.",
+            "fonteConceitual": "js/data/administracao/da-18-lessons.js; Q-REAL-DA-18-UNIFAE-2026-031",
+            "fonteNormativa": "Lei 9.784/1999, arts. 2º, 11, 53 e 55 — https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-18-05",
+          "id": "Q-DA-18-002-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A proposição acerta ao admitir divergência, mas erra ao dispensar motivação; a autoridade deve demonstrar a contradição com as provas dos autos.",
+              "distratores": "Aceitar uma afirmação composta apenas porque a primeira parte está correta.",
+              "explicacoes": "Fundamento específico, comentários de todas as opções e desafio resolvido.",
+              "metodologia": "Referências examinadas: Q-REAL-DA-18-IFSP-2025-033; Q-REAL-DA-18-UNIFAP-2026-019. Estratégia interpretacao, com aplicação ao cenário próprio: Julgue: No processo disciplinar de servidor federal regido pela Lei 8.112/1990, a comissão conclui pela inexistência de infração. A autoridade julgadora encontra provas dos autos que contradizem expressamente o relatório. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Julgar condição e consequência: A proposição acerta ao admitir divergência, mas erra ao dispensar motivação; a autoridade deve demonstrar a contradição com as provas dos autos.",
+              "originalidade": "Referências examinadas: Q-REAL-DA-18-IFSP-2025-033; Q-REAL-DA-18-UNIFAP-2026-019. Estratégia interpretacao, com aplicação ao cenário próprio: Julgue: No processo disciplinar de servidor federal regido pela Lei 8.112/1990, a comissão conclui pela inexistência de infração. A autoridade julgadora encontra provas dos autos que contradizem expressamente o relatório. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI. Julgamento reformulado para distinguir divergência de dispensa de motivação.",
+              "curriculo": "DA-18-002; ce; Interpretar detalhe relevante de Poder disciplinar; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "A proposição acerta ao admitir divergência, mas erra ao dispensar motivação; a autoridade deve demonstrar a contradição com as provas dos autos.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referências examinadas: Q-REAL-DA-18-IFSP-2025-033; Q-REAL-DA-18-UNIFAP-2026-019. Estratégia interpretacao, com aplicação ao cenário próprio: Julgue: No processo disciplinar de servidor federal regido pela Lei 8.112/1990, a comissão conclui pela inexistência de infração. A autoridade julgadora encontra provas dos autos que contradizem expressamente o relatório. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI. Julgamento reformulado para distinguir divergência de dispensa de motivação.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a hipótese legal exige fundamento nas provas dos autos.",
+            "fonteConceitual": "js/data/administracao/da-18-lessons.js; Q-REAL-DA-18-IFSP-2025-033; Q-REAL-DA-18-UNIFAP-2026-019",
+            "fonteNormativa": "Lei 8.112/1990, art. 168; CF, art. 5º, LV — https://www.planalto.gov.br/ccivil_03/leis/l8112compilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-18-06",
+          "id": "Q-DA-18-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A decisão comum não exclusiva admite delegação nos limites legais, recursos são indelegáveis e avocação é excepcional, temporária e justificada por motivo relevante.",
+              "distratores": "A lei veda delegação de decisões recursais e exige excepcionalidade e temporalidade para avocação, impedindo uso irrestrito dos mecanismos hierárquicos.",
+              "explicacoes": "Fundamento específico, comentários de todas as opções e desafio resolvido.",
+              "metodologia": "Referências examinadas: Q-REAL-DA-18-FAFIPA-2026-043; Q-REAL-DA-18-UNIFAP-2026-019. Estratégia integracao, com aplicação ao cenário próprio: Em um órgão federal, uma autoridade pretende delegar à unidade técnica (1) decisão administrativa não exclusiva sobre pedidos comuns e (2) decisão de recursos administrativos. Depois, deseja avocar temporariamente uma co. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Integrar conceitos em etapas: A decisão comum não exclusiva admite delegação nos limites legais, recursos são indelegáveis e avocação é excepcional, temporária e justificada por motivo relevante.",
+              "originalidade": "Referências examinadas: Q-REAL-DA-18-FAFIPA-2026-043; Q-REAL-DA-18-UNIFAP-2026-019. Estratégia integracao, com aplicação ao cenário próprio: Em um órgão federal, uma autoridade pretende delegar à unidade técnica (1) decisão administrativa não exclusiva sobre pedidos comuns e (2) decisão de recursos administrativos. Depois, deseja avocar temporariamente uma co. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-18-001; classica; Integrar Poder hierárquico a Poder disciplinar em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A decisão comum não exclusiva admite delegação nos limites legais, recursos são indelegáveis e avocação é excepcional, temporária e justificada por motivo relevante.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referências examinadas: Q-REAL-DA-18-FAFIPA-2026-043; Q-REAL-DA-18-UNIFAP-2026-019. Estratégia integracao, com aplicação ao cenário próprio: Em um órgão federal, uma autoridade pretende delegar à unidade técnica (1) decisão administrativa não exclusiva sobre pedidos comuns e (2) decisão de recursos administrativos. Depois, deseja avocar temporariamente uma co. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; matéria de competência exclusiva é indelegável.",
+            "fonteConceitual": "js/data/administracao/da-18-lessons.js; Q-REAL-DA-18-FAFIPA-2026-043; Q-REAL-DA-18-UNIFAP-2026-019",
+            "fonteNormativa": "Lei 9.784/1999, arts. 11 a 15 — https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-DA-18-07",
+          "id": "Q-DA-18-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "X corresponde às condições constitucionais de organização e funcionamento; Y envolve cargos ocupados e não satisfaz a hipótese de extinção por decreto autônomo.",
+              "distratores": "O inciso VI delimita situações específicas, não confere poder geral de reorganizar toda estrutura ou extinguir cargos ocupados independentemente de lei.",
+              "explicacoes": "Fundamento específico, comentários de todas as opções e desafio resolvido.",
+              "metodologia": "Referências examinadas: Q-REAL-DA-18-MANAUS-2025-036; Q-REAL-DA-18-UNIFAE-2026-031. Estratégia caso, com aplicação ao cenário próprio: O Presidente da República pretende editar dois decretos: X reorganiza fluxos internos da administração federal, sem aumentar despesas nem criar ou extinguir órgãos; Y extingue cargos públicos atualmente ocupados. A equip. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: X corresponde às condições constitucionais de organização e funcionamento; Y envolve cargos ocupados e não satisfaz a hipótese de extinção por decreto autônomo.",
+              "originalidade": "Referências examinadas: Q-REAL-DA-18-MANAUS-2025-036; Q-REAL-DA-18-UNIFAE-2026-031. Estratégia caso, com aplicação ao cenário próprio: O Presidente da República pretende editar dois decretos: X reorganiza fluxos internos da administração federal, sem aumentar despesas nem criar ou extinguir órgãos; Y extingue cargos públicos atualmente ocupados. A equip. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+              "curriculo": "DA-18-003; classica; Resolver situação nova sobre Poder regulamentar e normativo articulada a Abuso de poder: excesso e desvio de finalidade em processo administrativo em órgão público; indicar esfera e norma; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "X corresponde às condições constitucionais de organização e funcionamento; Y envolve cargos ocupados e não satisfaz a hipótese de extinção por decreto autônomo.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referências examinadas: Q-REAL-DA-18-MANAUS-2025-036; Q-REAL-DA-18-UNIFAE-2026-031. Estratégia caso, com aplicação ao cenário próprio: O Presidente da República pretende editar dois decretos: X reorganiza fluxos internos da administração federal, sem aumentar despesas nem criar ou extinguir órgãos; Y extingue cargos públicos atualmente ocupados. A equip. Não reproduz enunciado de referência; comparação semântica interna limitada e triagem textual cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim, observadas as condições constitucionais da alínea b.",
+            "fonteConceitual": "js/data/administracao/da-18-lessons.js; Q-REAL-DA-18-MANAUS-2025-036; Q-REAL-DA-18-UNIFAE-2026-031",
+            "fonteNormativa": "CF, art. 84, IV e VI, a e b — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        }
+      ]
     }
   ]
 }
