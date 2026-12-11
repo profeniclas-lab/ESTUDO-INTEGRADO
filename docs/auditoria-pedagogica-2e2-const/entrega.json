@@ -1,0 +1,53 @@
+{
+  "fase": "2E.2",
+  "disciplina": "CONST",
+  "questoesRevisadas": 45,
+  "comentariosRevisados": 213,
+  "questoesReaisSemAlteracao": 189,
+  "questoesAutoraisPreservadas": 620,
+  "questoesAtivas": 854,
+  "questoesReais": 234,
+  "gabaritosAlterados": 0,
+  "idsAlterados": 0,
+  "demaisCamposAlterados": 0,
+  "alertasReaisCONSTAntes": 45,
+  "alertasReaisCONSTDepois": 1,
+  "questoesComComentariosRepetidosAntes": 4,
+  "questoesComComentariosRepetidosDepois": 0,
+  "alertasDeComentariosCONSTDepois": 0,
+  "alertasReaisProjetoDepois": 42,
+  "testeBanco": 90,
+  "testeSimulado": 90,
+  "sha256Original": "5dfd7229d4ac60932b820cf6e1ae432dace4821a822762e6647d192be67c884d",
+  "lotes": [
+    {
+      "lote": 1,
+      "questoes": 9,
+      "comentarios": 45
+    },
+    {
+      "lote": 2,
+      "questoes": 12,
+      "comentarios": 57
+    },
+    {
+      "lote": 3,
+      "questoes": 10,
+      "comentarios": 45
+    },
+    {
+      "lote": 4,
+      "questoes": 14,
+      "comentarios": 66
+    }
+  ],
+  "residual": [
+    {
+      "id": "Q-REAL-CONST-04-L05-CRMV2026-067",
+      "campo": "explanation",
+      "flag": "fundamento_curto",
+      "texto": "Prevenção exige ações para evitar danos decorrentes do tratamento de dados.",
+      "motivo": "Fundamento original mantido por requisito de preservação; definições ampliadas nos comentários."
+    }
+  ]
+}
