@@ -21458,6 +21458,1294 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-036",
+      "disciplina": "inf",
+      "modulos": [
+        "INF-13",
+        "INF-14"
+      ],
+      "arquivos": [
+        "disciplinas/inf/js/data/expansao-2f/dif-036.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-INF-13-01",
+          "id": "Q-INF-13-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Aspas delimitam uma expressão exata e site: restringe a origem. Os operadores são complementares e não impõem formato de arquivo.",
+              "distratores": "Incorreta. Sem aspas e com outra expressão, não se exige a sequência literal pretendida pelo usuário. Incorreta. O filtro PDF restringe indevidamente o formato e não delimita o domínio em que se procura. Incorreta. O operador negativo exclui o termo central da expressão em vez de exigir sua ocorrência literal. Incorreta. A frase está delimitada, mas a origem pesquisada não é a indicada no cenário.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Aspas delimitam uma expressão exata e site: restringe a origem. Os operadores são complementares e não impõem formato de arquivo.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-INF-CRT-RS-2026-037; calibração Q-REAL-INF-UNIFAP-2026-13",
+              "dificuldade": "Diferenciar conceitos próximos; Confundir escopo da pesquisa com correspondência literal. Aspas delimitam uma expressão exata e site: restringe a origem. Os operadores são complementares e não impõem formato de arquivo.",
+              "originalidade": "Referência metodológica Q-REAL-INF-CRT-RS-2026-037: cenário próprio sobre Operadores de busca e expressões exatas; Confundir escopo da pesquisa com correspondência literal. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-13-001; classica; Contrastar Operadores de busca e expressões exatas com conceito próximo (Pesquisa por site, tipo de arquivo e exclusões); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Aspas delimitam uma expressão exata e site: restringe a origem. Os operadores são complementares e não impõem formato de arquivo.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-CRT-RS-2026-037: cenário próprio sobre Operadores de busca e expressões exatas; Confundir escopo da pesquisa com correspondência literal. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "filetype:pdf.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-13-lessons.js; INF-13-001; https://support.google.com/websearch/answer/2466433; https://support.google.com/websearch/answer/142143; referência metodológica Q-REAL-INF-CRT-RS-2026-037"
+          }
+        },
+        {
+          "planoId": "2F-INF-13-02",
+          "id": "Q-INF-13-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A consulta combina domínio, formato, expressão exata e exclusão lexical. O índice não representa necessariamente todos os documentos existentes.",
+              "distratores": "Incorreta. Os termos positivos não estabelecem a exclusão de minuta e acrescentam uma palavra não solicitada. Incorreta. A restrição DOCX seleciona outro formato, apesar de origem e exclusão estarem corretamente expressas. Incorreta. Sem delimitar a frase completa, não se impõe sua ordem e ocorrência exata no resultado. Incorreta. O operador site aponta a domínio diferente do repositório indicado, comprometendo a seleção de origem.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. A consulta combina domínio, formato, expressão exata e exclusão lexical. O índice não representa necessariamente todos os documentos existentes.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-INF-CRT-RS-2026-037; calibração Q-REAL-INF-CASAN-2026-30",
+              "dificuldade": "Aplicar em contexto inédito; Omitir uma condição ao compor operadores. A consulta combina domínio, formato, expressão exata e exclusão lexical. O índice não representa necessariamente todos os documentos existentes.",
+              "originalidade": "Referência metodológica Q-REAL-INF-CRT-RS-2026-037: cenário próprio sobre Pesquisa por site, tipo de arquivo e exclusões; Omitir uma condição ao compor operadores. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-13-002; classica; Selecionar aplicação válida de Pesquisa por site, tipo de arquivo e exclusões em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "A consulta combina domínio, formato, expressão exata e exclusão lexical. O índice não representa necessariamente todos os documentos existentes.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-CRT-RS-2026-037: cenário próprio sobre Pesquisa por site, tipo de arquivo e exclusões; Omitir uma condição ao compor operadores. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; o critério é lexical.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-13-lessons.js; INF-13-002; https://support.google.com/websearch/answer/2466433; https://support.google.com/websearch/answer/142143; referência metodológica Q-REAL-INF-CRT-RS-2026-037"
+          }
+        },
+        {
+          "planoId": "2F-INF-13-03",
+          "id": "Q-INF-13-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Datas detectadas pelo buscador podem representar republicação ou atualização. O critério de primeira publicação exige validar a evidência bibliográfica.",
+              "distratores": "Incorreta. A data indexada pode representar atualização, que não equivale necessariamente à data de primeira edição. Incorreta. Uma atualização posterior não invalida a publicação inicial que ocorreu dentro do intervalo especificado pela pesquisadora. Incorreta. O formato do arquivo não comprova sua data bibliográfica, nem distingue original de cópia republicada. Incorreta. A classificação por relevância não corresponde necessariamente a uma cronologia e não comprova datas individuais.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Datas detectadas pelo buscador podem representar republicação ou atualização. O critério de primeira publicação exige validar a evidência bibliográfica.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-INF-CRT-RS-2026-037; calibração Q-REAL-INF-CRAPR-2026-17",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Equiparar data indexada a data de publicação. Datas detectadas pelo buscador podem representar republicação ou atualização. O critério de primeira publicação exige validar a evidência bibliográfica.",
+              "originalidade": "Referência metodológica Q-REAL-INF-CRT-RS-2026-037: cenário próprio sobre Filtros de resultados e pesquisa acadêmica/institucional; Equiparar data indexada a data de publicação. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-13-003; classica; Examinar limites, requisitos ou caso-limite pertinente a Filtros de resultados e pesquisa acadêmica/institucional; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Datas detectadas pelo buscador podem representar republicação ou atualização. O critério de primeira publicação exige validar a evidência bibliográfica.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-CRT-RS-2026-037: cenário próprio sobre Filtros de resultados e pesquisa acadêmica/institucional; Equiparar data indexada a data de publicação. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-13-lessons.js; INF-13-003; https://support.google.com/websearch/answer/2466433; https://support.google.com/websearch/answer/142143; referência metodológica Q-REAL-INF-CRT-RS-2026-037"
+          }
+        },
+        {
+          "planoId": "2F-INF-13-04",
+          "id": "Q-INF-13-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (verdadeiro): Número e data distinguem atos e permitem conferir sua publicação na fonte competente. II (falso): Portais oficiais também preservam documentos históricos ou revogados; deve-se verificar alterações e vigência aplicável. III (verdadeiro): Registrar origem e versão permite reconstruir o contexto da evidência usada no processo.",
+              "distratores": "Incorreta. I: Número e data distinguem atos e permitem conferir sua publicação na fonte competente. Incorreta. II: Portais oficiais também preservam documentos históricos ou revogados; deve-se verificar alterações e vigência aplicável. Incorreta. III: Registrar origem e versão permite reconstruir o contexto da evidência usada no processo. Incorreta. I: Número e data distinguem atos e permitem conferir sua publicação na fonte competente. II: Portais oficiais também preservam documentos históricos ou revogados; deve-se verificar alterações e vigência aplicável.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. I (verdadeiro): Número e data distinguem atos e permitem conferir sua publicação na fonte competente. II (falso): Portais oficiais também preservam documentos históricos ou revogados; deve-se verificar alterações e vigência aplicável. III (verdadeiro): Registrar origem e versão permite reconstruir o contexto da evidência usada no processo.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-INF-CRT-RS-2026-037; calibração Q-REAL-INF-CRAPR-2026-20",
+              "dificuldade": "Julgar proposições parcialmente corretas; Tomar hospedagem oficial como prova suficiente de vigência. I (verdadeiro): Número e data distinguem atos e permitem conferir sua publicação na fonte competente. II (falso): Portais oficiais também preservam documentos históricos ou revogados; deve-se verificar alterações e vigência aplicável. III (verdadeiro): Registrar origem e versão permite reconstruir o contexto da evidência usada no processo.",
+              "originalidade": "Referência metodológica Q-REAL-INF-CRT-RS-2026-037: cenário próprio sobre Boas práticas de pesquisa em documentos públicos; Tomar hospedagem oficial como prova suficiente de vigência. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-13-005; afirmacoes; Julgar proposições sobre Boas práticas de pesquisa em documentos públicos, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (verdadeiro): Número e data distinguem atos e permitem conferir sua publicação na fonte competente. II (falso): Portais oficiais também preservam documentos históricos ou revogados; deve-se verificar alterações e vigência aplicável. III (verdadeiro): Registrar origem e versão permite reconstruir o contexto da evidência usada no processo.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-CRT-RS-2026-037: cenário próprio sobre Boas práticas de pesquisa em documentos públicos; Tomar hospedagem oficial como prova suficiente de vigência. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "conferir a retificação e a versão aplicável.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-13-lessons.js; INF-13-005; https://support.google.com/websearch/answer/2466433; https://support.google.com/websearch/answer/142143; referência metodológica Q-REAL-INF-CRT-RS-2026-037"
+          }
+        },
+        {
+          "planoId": "2F-INF-13-05",
+          "id": "Q-INF-13-004-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Item 1 (falso): Cópias de uma fonte comum não representam investigações independentes que confirmem separadamente a mesma informação. Item 2 (verdadeiro): Identificação e assinatura são evidências de autoria que devem ser confrontadas com a fonte competente. Item 3 (falso): A captura indica quando a página foi preservada, não necessariamente quando o documento foi emitido. Item 4 (verdadeiro): A fonte primária permite comparar o texto integral com trechos reproduzidos e localizar diferenças.",
+              "distratores": "Incorreta. Item 1: Cópias de uma fonte comum não representam investigações independentes que confirmem separadamente a mesma informação. Incorreta. Item 2: Identificação e assinatura são evidências de autoria que devem ser confrontadas com a fonte competente. Incorreta. Item 3: A captura indica quando a página foi preservada, não necessariamente quando o documento foi emitido. Incorreta. Item 4: A fonte primária permite comparar o texto integral com trechos reproduzidos e localizar diferenças.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Item 1 (falso): Cópias de uma fonte comum não representam investigações independentes que confirmem separadamente a mesma informação. Item 2 (verdadeiro): Identificação e assinatura são evidências de autoria que devem ser confrontadas com a fonte competente. Item 3 (falso): A captura indica quando a página foi preservada, não necessariamente quando o documento foi emitido. Item 4 (verdadeiro): A fonte primária permite comparar o texto integral com trechos reproduzidos e localizar diferenças.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-INF-CRT-RS-2026-037; calibração Q-REAL-INF-CRAPR-2026-20",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Confundir repetição, autoria e independência. Item 1 (falso): Cópias de uma fonte comum não representam investigações independentes que confirmem separadamente a mesma informação. Item 2 (verdadeiro): Identificação e assinatura são evidências de autoria que devem ser confrontadas com a fonte competente. Item 3 (falso): A captura indica quando a página foi preservada, não necessariamente quando o documento foi emitido. Item 4 (verdadeiro): A fonte primária permite comparar o texto integral com trechos reproduzidos e localizar diferenças.",
+              "originalidade": "Referência metodológica Q-REAL-INF-CRT-RS-2026-037: cenário próprio sobre Verificação de autoria, data e credibilidade; Confundir repetição, autoria e independência. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-13-004; vfseq; Interpretar detalhe relevante de Verificação de autoria, data e credibilidade; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "Item 1 (falso): Cópias de uma fonte comum não representam investigações independentes que confirmem separadamente a mesma informação. Item 2 (verdadeiro): Identificação e assinatura são evidências de autoria que devem ser confrontadas com a fonte competente. Item 3 (falso): A captura indica quando a página foi preservada, não necessariamente quando o documento foi emitido. Item 4 (verdadeiro): A fonte primária permite comparar o texto integral com trechos reproduzidos e localizar diferenças.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-CRT-RS-2026-037: cenário próprio sobre Verificação de autoria, data e credibilidade; Confundir repetição, autoria e independência. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; outras evidências oficiais podem confirmar autenticidade.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-13-lessons.js; INF-13-004; https://support.google.com/websearch/answer/2466433; https://support.google.com/websearch/answer/142143; referência metodológica Q-REAL-INF-CRT-RS-2026-037"
+          }
+        },
+        {
+          "planoId": "2F-INF-13-06",
+          "id": "Q-INF-13-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Alterar uma única condição permite investigar sua influência, preservando domínio, frase e exclusão. Ausência de resultados não prova inexistência.",
+              "distratores": "Incorreta. Duas restrições mudam ao mesmo tempo, de modo que não se pode atribuir diferenças exclusivamente ao formato. Incorreta. Uma condição adicional não remove a limitação de formato e pode restringir ainda mais a recuperação. Incorreta. A alteração afeta o conteúdo pesquisado e não isola o efeito de exigir o formato PDF. Incorreta. Arquivos não indexados ou não recuperados pela consulta podem existir; o índice não é necessariamente completo.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Alterar uma única condição permite investigar sua influência, preservando domínio, frase e exclusão. Ausência de resultados não prova inexistência.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-INF-CRT-RS-2026-037; calibração Q-REAL-INF-CASAN-2026-26",
+              "dificuldade": "Integrar conceitos em etapas; Mudar mais de uma variável e atribuir o efeito a apenas uma. Alterar uma única condição permite investigar sua influência, preservando domínio, frase e exclusão. Ausência de resultados não prova inexistência.",
+              "originalidade": "Referência metodológica Q-REAL-INF-CRT-RS-2026-037: cenário próprio sobre Operadores de busca e expressões exatas; Mudar mais de uma variável e atribuir o efeito a apenas uma. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-13-001; classica; Integrar Operadores de busca e expressões exatas a Pesquisa por site, tipo de arquivo e exclusões em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Alterar uma única condição permite investigar sua influência, preservando domínio, frase e exclusão. Ausência de resultados não prova inexistência.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-CRT-RS-2026-037: cenário próprio sobre Operadores de busca e expressões exatas; Mudar mais de uma variável e atribuir o efeito a apenas uma. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; apenas mostra resultado da consulta ampliada.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-13-lessons.js; INF-13-001; https://support.google.com/websearch/answer/2466433; https://support.google.com/websearch/answer/142143; referência metodológica Q-REAL-INF-CRT-RS-2026-037"
+          }
+        },
+        {
+          "planoId": "2F-INF-13-07",
+          "id": "Q-INF-13-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Operadores restringem origem, formato e expressão; o filtro de datas auxilia a busca, mas o gênero e a data exigem conferência documental.",
+              "distratores": "Incorreta. O formato não comprova origem oficial, gênero documental ou a data real da publicação original. Incorreta. O domínio restringe a origem, mas reúne documentos de diferentes gêneros, formatos e datas de publicação. Incorreta. Excluir o termo central pode eliminar documentos relevantes e imagens não são o filtro adequado para PDFs. Incorreta. Datas associadas a resultados podem refletir atualização ou republicação, exigindo conferência na fonte primária.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Operadores restringem origem, formato e expressão; o filtro de datas auxilia a busca, mas o gênero e a data exigem conferência documental.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-INF-CRT-RS-2026-037; calibração Q-REAL-INF-CASAN-2026-30",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Confundir recuperação de informação com comprovação documental. Operadores restringem origem, formato e expressão; o filtro de datas auxilia a busca, mas o gênero e a data exigem conferência documental.",
+              "originalidade": "Referência metodológica Q-REAL-INF-CRT-RS-2026-037: cenário próprio sobre Pesquisa por site, tipo de arquivo e exclusões; Confundir recuperação de informação com comprovação documental. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-13-002; classica; Resolver situação nova sobre Pesquisa por site, tipo de arquivo e exclusões articulada a Filtros de resultados e pesquisa acadêmica/institucional em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Operadores restringem origem, formato e expressão; o filtro de datas auxilia a busca, mas o gênero e a data exigem conferência documental.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-CRT-RS-2026-037: cenário próprio sobre Pesquisa por site, tipo de arquivo e exclusões; Confundir recuperação de informação com comprovação documental. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; o gênero documental não corresponde ao exigido.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-13-lessons.js; INF-13-002; https://support.google.com/websearch/answer/2466433; https://support.google.com/websearch/answer/142143; referência metodológica Q-REAL-INF-CRT-RS-2026-037"
+          }
+        },
+        {
+          "planoId": "2F-INF-14-01",
+          "id": "Q-INF-14-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Cabeçalhos identificam autoria declarada e destino sugerido para resposta; hyperlinks apontam para recursos independentes. Nenhum elemento isolado garante legitimidade.",
+              "distratores": "Incorreta. O campo de resposta não modifica a autoria declarada nem constitui mecanismo de autenticação do remetente. Incorreta. O rótulo apresentado ao leitor pode diferir da URL efetiva que será aberta pelo navegador. Incorreta. O cabeçalho From não impõe coincidência de domínio ao campo Reply-To ou aos links da mensagem. Incorreta. Serviços legítimos podem separar autoria e atendimento; divergência deve ser verificada e não é prova conclusiva.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Cabeçalhos identificam autoria declarada e destino sugerido para resposta; hyperlinks apontam para recursos independentes. Nenhum elemento isolado garante legitimidade.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-INF-FAFIPA-2026-15-L05; calibração Q-REAL-INF-UNIFAP-2026-13",
+              "dificuldade": "Diferenciar conceitos próximos; Confundir autoria declarada, destino de resposta e destino web. Cabeçalhos identificam autoria declarada e destino sugerido para resposta; hyperlinks apontam para recursos independentes. Nenhum elemento isolado garante legitimidade.",
+              "originalidade": "Referência metodológica Q-REAL-INF-FAFIPA-2026-15-L05: cenário próprio sobre Endereços de e-mail, mensagens e cabeçalhos; Confundir autoria declarada, destino de resposta e destino web. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-14-001; classica; Contrastar Endereços de e-mail, mensagens e cabeçalhos com conceito próximo (Anexos, links e formatos de arquivos); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Cabeçalhos identificam autoria declarada e destino sugerido para resposta; hyperlinks apontam para recursos independentes. Nenhum elemento isolado garante legitimidade.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-FAFIPA-2026-15-L05: cenário próprio sobre Endereços de e-mail, mensagens e cabeçalhos; Confundir autoria declarada, destino de resposta e destino web. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; confira destino real e legitimidade.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-14-lessons.js; INF-14-001; https://www.rfc-editor.org/rfc/rfc5322.html; https://support.google.com/mail/answer/7190; https://support.google.com/mail/answer/8253; https://support.google.com/drive/answer/7166529; referência metodológica Q-REAL-INF-FAFIPA-2026-15-L05"
+          }
+        },
+        {
+          "planoId": "2F-INF-14-02",
+          "id": "Q-INF-14-004-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Os três operadores combinam marcador, anexo e remetente. Arquivar remove a mensagem da caixa de entrada, não necessariamente seu marcador.",
+              "distratores": "Incorreta. O filtro in:inbox exclui mensagens arquivadas que não estão mais na caixa de entrada do usuário. Incorreta. O operador to pesquisa destinatário, não o remetente definido como critério de recuperação pelo analista. Incorreta. Restringir a extensão TXT elimina outros anexos e não representa a exigência de qualquer formato. Incorreta. Lixeira reúne mensagens excluídas e não equivale ao conjunto de mensagens arquivadas no Gmail.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Os três operadores combinam marcador, anexo e remetente. Arquivar remove a mensagem da caixa de entrada, não necessariamente seu marcador.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-INF-QC-4459957-L09; calibração Q-REAL-INF-CASAN-2026-30",
+              "dificuldade": "Aplicar em contexto inédito; Confundir arquivo, lixeira e marcadores. Os três operadores combinam marcador, anexo e remetente. Arquivar remove a mensagem da caixa de entrada, não necessariamente seu marcador.",
+              "originalidade": "Referência metodológica Q-REAL-INF-QC-4459957-L09: cenário próprio sobre Organização por pastas, marcadores e busca; Confundir arquivo, lixeira e marcadores. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-14-004; classica; Selecionar aplicação válida de Organização por pastas, marcadores e busca em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Os três operadores combinam marcador, anexo e remetente. Arquivar remove a mensagem da caixa de entrada, não necessariamente seu marcador.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-QC-4459957-L09: cenário próprio sobre Organização por pastas, marcadores e busca; Confundir arquivo, lixeira e marcadores. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "sim, no escopo normal de pesquisa.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-14-lessons.js; INF-14-004; https://www.rfc-editor.org/rfc/rfc5322.html; https://support.google.com/mail/answer/7190; https://support.google.com/mail/answer/8253; https://support.google.com/drive/answer/7166529; referência metodológica Q-REAL-INF-QC-4459957-L09"
+          }
+        },
+        {
+          "planoId": "2F-INF-14-03",
+          "id": "Q-INF-14-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Anexos convencionais transportam cópias, enquanto links referenciam recursos cujo conteúdo e permissões podem mudar após o envio.",
+              "distratores": "Incorreta. A cópia anexada não mantém sincronização automática com alterações posteriores feitas no documento remoto de origem. Incorreta. Um link comum referencia o documento ativo, salvo mecanismos específicos para fixar uma cópia ou versão. Incorreta. O serviço verifica autorizações vigentes; a presença do endereço no e-mail não assegura acesso permanente. Incorreta. PDF é formato de documento; assinaturas digitais e outros controles são necessários para detectar determinadas alterações.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Anexos convencionais transportam cópias, enquanto links referenciam recursos cujo conteúdo e permissões podem mudar após o envio.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-INF-QC-4456479-L09; calibração Q-REAL-INF-CRAPR-2026-17",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Confundir cópia transportada e referência remota. Anexos convencionais transportam cópias, enquanto links referenciam recursos cujo conteúdo e permissões podem mudar após o envio.",
+              "originalidade": "Referência metodológica Q-REAL-INF-QC-4456479-L09: cenário próprio sobre Anexos, links e formatos de arquivos; Confundir cópia transportada e referência remota. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-14-003; classica; Examinar limites, requisitos ou caso-limite pertinente a Anexos, links e formatos de arquivos; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Anexos convencionais transportam cópias, enquanto links referenciam recursos cujo conteúdo e permissões podem mudar após o envio.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-QC-4456479-L09: cenário próprio sobre Anexos, links e formatos de arquivos; Confundir cópia transportada e referência remota. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não automaticamente.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-14-lessons.js; INF-14-003; https://www.rfc-editor.org/rfc/rfc5322.html; https://support.google.com/mail/answer/7190; https://support.google.com/mail/answer/8253; https://support.google.com/drive/answer/7166529; referência metodológica Q-REAL-INF-QC-4456479-L09"
+          }
+        },
+        {
+          "planoId": "2F-INF-14-04",
+          "id": "Q-INF-14-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (verdadeiro): Canal independente permite verificar o pedido sem confiar em contatos informados por possível remetente malicioso. II (falso): Nome de exibição pode ser imitado e não constitui comprovação da identidade de quem enviou. III (verdadeiro): Preservar a mensagem e reportar pelo canal autorizado oferece elementos para análise sem interagir com o link.",
+              "distratores": "Incorreta. I: Canal independente permite verificar o pedido sem confiar em contatos informados por possível remetente malicioso. Incorreta. II: Nome de exibição pode ser imitado e não constitui comprovação da identidade de quem enviou. Incorreta. III: Preservar a mensagem e reportar pelo canal autorizado oferece elementos para análise sem interagir com o link. Incorreta. I: Canal independente permite verificar o pedido sem confiar em contatos informados por possível remetente malicioso. II: Nome de exibição pode ser imitado e não constitui comprovação da identidade de quem enviou.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. I (verdadeiro): Canal independente permite verificar o pedido sem confiar em contatos informados por possível remetente malicioso. II (falso): Nome de exibição pode ser imitado e não constitui comprovação da identidade de quem enviou. III (verdadeiro): Preservar a mensagem e reportar pelo canal autorizado oferece elementos para análise sem interagir com o link.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-INF-QC-4459957-L09; calibração Q-REAL-INF-CRAPR-2026-16",
+              "dificuldade": "Julgar proposições parcialmente corretas; Tratar aparência e urgência como prova de legitimidade. I (verdadeiro): Canal independente permite verificar o pedido sem confiar em contatos informados por possível remetente malicioso. II (falso): Nome de exibição pode ser imitado e não constitui comprovação da identidade de quem enviou. III (verdadeiro): Preservar a mensagem e reportar pelo canal autorizado oferece elementos para análise sem interagir com o link.",
+              "originalidade": "Referência metodológica Q-REAL-INF-QC-4459957-L09: cenário próprio sobre Golpes por e-mail e boas práticas institucionais; Tratar aparência e urgência como prova de legitimidade. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-14-005; afirmacoes; Julgar proposições sobre Golpes por e-mail e boas práticas institucionais, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (verdadeiro): Canal independente permite verificar o pedido sem confiar em contatos informados por possível remetente malicioso. II (falso): Nome de exibição pode ser imitado e não constitui comprovação da identidade de quem enviou. III (verdadeiro): Preservar a mensagem e reportar pelo canal autorizado oferece elementos para análise sem interagir com o link.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-QC-4459957-L09: cenário próprio sobre Golpes por e-mail e boas práticas institucionais; Tratar aparência e urgência como prova de legitimidade. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; protege o transporte, não a intenção.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-14-lessons.js; INF-14-005; https://www.rfc-editor.org/rfc/rfc5322.html; https://support.google.com/mail/answer/7190; https://support.google.com/mail/answer/8253; https://support.google.com/drive/answer/7166529; referência metodológica Q-REAL-INF-QC-4459957-L09"
+          }
+        },
+        {
+          "planoId": "2F-INF-14-05",
+          "id": "Q-INF-14-002-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Item 1 (verdadeiro): Para e Cc compõem os campos visíveis nas cópias descritas pelos requisitos de envio. Item 2 (verdadeiro): Cco permite entregar uma cópia sem revelar o endereço do destinatário oculto aos demais envolvidos. Item 3 (falso): Ocultar o endereço no envio não impede que o destinatário revele voluntariamente sua participação depois. Item 4 (verdadeiro): Na situação descrita, o cabeçalho referente à destinatária oculta não integra as cópias de Ana e Bruno.",
+              "distratores": "Incorreta. Item 1: Para e Cc compõem os campos visíveis nas cópias descritas pelos requisitos de envio. Incorreta. Item 2: Cco permite entregar uma cópia sem revelar o endereço do destinatário oculto aos demais envolvidos. Incorreta. Item 3: Ocultar o endereço no envio não impede que o destinatário revele voluntariamente sua participação depois. Incorreta. Item 4: Na situação descrita, o cabeçalho referente à destinatária oculta não integra as cópias de Ana e Bruno.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Item 1 (verdadeiro): Para e Cc compõem os campos visíveis nas cópias descritas pelos requisitos de envio. Item 2 (verdadeiro): Cco permite entregar uma cópia sem revelar o endereço do destinatário oculto aos demais envolvidos. Item 3 (falso): Ocultar o endereço no envio não impede que o destinatário revele voluntariamente sua participação depois. Item 4 (verdadeiro): Na situação descrita, o cabeçalho referente à destinatária oculta não integra as cópias de Ana e Bruno.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-INF-FAFIPA-2026-15-L05; calibração Q-REAL-INF-CRAPR-2026-16",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Confundir ocultação no envio com sigilo permanente. Item 1 (verdadeiro): Para e Cc compõem os campos visíveis nas cópias descritas pelos requisitos de envio. Item 2 (verdadeiro): Cco permite entregar uma cópia sem revelar o endereço do destinatário oculto aos demais envolvidos. Item 3 (falso): Ocultar o endereço no envio não impede que o destinatário revele voluntariamente sua participação depois. Item 4 (verdadeiro): Na situação descrita, o cabeçalho referente à destinatária oculta não integra as cópias de Ana e Bruno.",
+              "originalidade": "Referência metodológica Q-REAL-INF-FAFIPA-2026-15-L05: cenário próprio sobre Destinatários: Para, Cc e Cco; Confundir ocultação no envio com sigilo permanente. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-14-002; vfseq; Interpretar detalhe relevante de Destinatários: Para, Cc e Cco; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "Item 1 (verdadeiro): Para e Cc compõem os campos visíveis nas cópias descritas pelos requisitos de envio. Item 2 (verdadeiro): Cco permite entregar uma cópia sem revelar o endereço do destinatário oculto aos demais envolvidos. Item 3 (falso): Ocultar o endereço no envio não impede que o destinatário revele voluntariamente sua participação depois. Item 4 (verdadeiro): Na situação descrita, o cabeçalho referente à destinatária oculta não integra as cópias de Ana e Bruno.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-FAFIPA-2026-15-L05: cenário próprio sobre Destinatários: Para, Cc e Cco; Confundir ocultação no envio com sigilo permanente. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "sim, se enviar aos demais.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-14-lessons.js; INF-14-002; https://www.rfc-editor.org/rfc/rfc5322.html; https://support.google.com/mail/answer/7190; https://support.google.com/mail/answer/8253; https://support.google.com/drive/answer/7166529; referência metodológica Q-REAL-INF-FAFIPA-2026-15-L05"
+          }
+        },
+        {
+          "planoId": "2F-INF-14-06",
+          "id": "Q-INF-14-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Reply-To orienta respostas, mas anexo não autentica mudança financeira. A confirmação independente deve anteceder a ação administrativa.",
+              "distratores": "Incorreta. O contato indicado na própria mensagem suspeita não é independente da solicitação que precisa ser validada. Incorreta. A extensão não comprova identidade do emissor, integridade do conteúdo ou autorização para alterar dados bancários. Incorreta. O campo Reply-To existe para indicar um destino de resposta que pode diferir do autor declarado. Incorreta. Uma imagem pode ser reproduzida; sua presença não equivale a autenticação verificada do documento ou pedido.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Reply-To orienta respostas, mas anexo não autentica mudança financeira. A confirmação independente deve anteceder a ação administrativa.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-INF-FAFIPA-2026-15-L05; calibração Q-REAL-INF-CASAN-2026-26",
+              "dificuldade": "Integrar conceitos em etapas; Tomar a resposta ao canal suspeito como confirmação independente. Reply-To orienta respostas, mas anexo não autentica mudança financeira. A confirmação independente deve anteceder a ação administrativa.",
+              "originalidade": "Referência metodológica Q-REAL-INF-FAFIPA-2026-15-L05: cenário próprio sobre Endereços de e-mail, mensagens e cabeçalhos; Tomar a resposta ao canal suspeito como confirmação independente. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-14-001; classica; Integrar Endereços de e-mail, mensagens e cabeçalhos a Anexos, links e formatos de arquivos em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Reply-To orienta respostas, mas anexo não autentica mudança financeira. A confirmação independente deve anteceder a ação administrativa.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-FAFIPA-2026-15-L05: cenário próprio sobre Endereços de e-mail, mensagens e cabeçalhos; Tomar a resposta ao canal suspeito como confirmação independente. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; siga a autorização institucional.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-14-lessons.js; INF-14-001; https://www.rfc-editor.org/rfc/rfc5322.html; https://support.google.com/mail/answer/7190; https://support.google.com/mail/answer/8253; https://support.google.com/drive/answer/7166529; referência metodológica Q-REAL-INF-FAFIPA-2026-15-L05"
+          }
+        },
+        {
+          "planoId": "2F-INF-14-07",
+          "id": "Q-INF-14-004-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Busca por remetente e anexo independe de marcador ou caixa de entrada. Preservação e reporte permitem análise sem abertura de links suspeitos.",
+              "distratores": "Incorreta. O filtro exclui arquivadas e a remoção antecipada pode comprometer a preservação de evidências do incidente. Incorreta. O operador seleciona destinatários, não remetentes; abrir links suspeitos pode expor a estação a riscos. Incorreta. Marcador agrupa por classificação e não restringe automaticamente remetente, presença de anexos ou outras características. Incorreta. Responder ao canal possivelmente malicioso não fornece confirmação independente e pode expor informações adicionais da instituição.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Busca por remetente e anexo independe de marcador ou caixa de entrada. Preservação e reporte permitem análise sem abertura de links suspeitos.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-INF-FAFIPA-2026-15-L05; calibração Q-REAL-INF-CASAN-2026-30",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Confundir classificação de mensagens e investigação segura. Busca por remetente e anexo independe de marcador ou caixa de entrada. Preservação e reporte permitem análise sem abertura de links suspeitos.",
+              "originalidade": "Referência metodológica Q-REAL-INF-FAFIPA-2026-15-L05: cenário próprio sobre Organização por pastas, marcadores e busca; Confundir classificação de mensagens e investigação segura. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-14-004; classica; Resolver situação nova sobre Organização por pastas, marcadores e busca articulada a Golpes por e-mail e boas práticas institucionais em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Busca por remetente e anexo independe de marcador ou caixa de entrada. Preservação e reporte permitem análise sem abertura de links suspeitos.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-FAFIPA-2026-15-L05: cenário próprio sobre Organização por pastas, marcadores e busca; Confundir classificação de mensagens e investigação segura. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "retirar has:attachment e manter o remetente.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-14-lessons.js; INF-14-004; https://www.rfc-editor.org/rfc/rfc5322.html; https://support.google.com/mail/answer/7190; https://support.google.com/mail/answer/8253; https://support.google.com/drive/answer/7166529; referência metodológica Q-REAL-INF-FAFIPA-2026-15-L05"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-037",
+      "disciplina": "inf",
+      "modulos": [
+        "INF-15",
+        "INF-16"
+      ],
+      "arquivos": [
+        "disciplinas/inf/js/data/expansao-2f/dif-037.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-INF-15-01",
+          "id": "Q-INF-15-003-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Sugestões distinguem proposta de incorporação definitiva; comentários registram observações, enquanto edições diretas alteram imediatamente o conteúdo.",
+              "distratores": "Incorreta. Histórico registra estados, mas não transforma edições diretas em propostas pendentes de aceitação pelo responsável. Incorreta. Comentários comunicam observações, mas não executam automaticamente uma substituição no corpo do texto do documento. Incorreta. Exportar produz outra representação do arquivo, sem estabelecer fluxo nativo de aceitação de alterações propostas. Incorreta. O acesso de leitura não concede a capacidade normal de inserir comentários ou sugestões de edição.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Sugestões distinguem proposta de incorporação definitiva; comentários registram observações, enquanto edições diretas alteram imediatamente o conteúdo.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-INF-GRAN-Q4482878-L08; calibração Q-REAL-INF-GRAN-Q4482878-L08",
+              "dificuldade": "Diferenciar conceitos próximos; Confundir comentário, sugestão e edição direta. Sugestões distinguem proposta de incorporação definitiva; comentários registram observações, enquanto edições diretas alteram imediatamente o conteúdo.",
+              "originalidade": "Referência metodológica Q-REAL-INF-GRAN-Q4482878-L08: cenário próprio sobre Comentários, sugestões e edição simultânea; Confundir comentário, sugestão e edição direta. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-15-003; classica; Contrastar Comentários, sugestões e edição simultânea com conceito próximo (Ferramentas do Google Workspace e suas funções); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Sugestões distinguem proposta de incorporação definitiva; comentários registram observações, enquanto edições diretas alteram imediatamente o conteúdo.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-GRAN-Q4482878-L08: cenário próprio sobre Comentários, sugestões e edição simultânea; Confundir comentário, sugestão e edição direta. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-15-lessons.js; INF-15-003; https://support.google.com/docs/answer/6033474; https://support.google.com/docs/answer/190843; https://support.google.com/drive/answer/7166529; https://support.google.com/a/users/answer/7212025; https://support.google.com/docs/answer/2917686; referência metodológica Q-REAL-INF-GRAN-Q4482878-L08"
+          }
+        },
+        {
+          "planoId": "2F-INF-15-02",
+          "id": "Q-INF-15-005-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O histórico permite examinar estados anteriores; restauração integral pode retirar mudanças legítimas recentes. Recuperação seletiva mantém o restante do conteúdo.",
+              "distratores": "Incorreta. A restauração torna um estado anterior vigente, podendo retirar alterações legítimas da versão que estava atual. Incorreta. Um arquivo novo tem identidade própria e não herda automaticamente o histórico de outro arquivo excluído. Incorreta. Nomear uma versão facilita identificá-la, mas não modifica seu conteúdo para coincidir com um estado anterior. Incorreta. Transferência modifica responsabilidades e permissões, não recupera seletivamente conteúdo registrado em versões anteriores do documento.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. O histórico permite examinar estados anteriores; restauração integral pode retirar mudanças legítimas recentes. Recuperação seletiva mantém o restante do conteúdo.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-INF-GRAN-Q4364833-L08; calibração Q-REAL-INF-GRAN-Q4482878-L08",
+              "dificuldade": "Aplicar em contexto inédito; Confundir restauração integral e recuperação seletiva. O histórico permite examinar estados anteriores; restauração integral pode retirar mudanças legítimas recentes. Recuperação seletiva mantém o restante do conteúdo.",
+              "originalidade": "Referência metodológica Q-REAL-INF-GRAN-Q4364833-L08: cenário próprio sobre Versionamento, atividades e resolução de conflitos; Confundir restauração integral e recuperação seletiva. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-15-005; classica; Selecionar aplicação válida de Versionamento, atividades e resolução de conflitos em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "O histórico permite examinar estados anteriores; restauração integral pode retirar mudanças legítimas recentes. Recuperação seletiva mantém o restante do conteúdo.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-GRAN-Q4364833-L08: cenário próprio sobre Versionamento, atividades e resolução de conflitos; Confundir restauração integral e recuperação seletiva. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "sim, após conferência.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-15-lessons.js; INF-15-005; https://support.google.com/docs/answer/6033474; https://support.google.com/docs/answer/190843; https://support.google.com/drive/answer/7166529; https://support.google.com/a/users/answer/7212025; https://support.google.com/docs/answer/2917686; referência metodológica Q-REAL-INF-GRAN-Q4364833-L08"
+          }
+        },
+        {
+          "planoId": "2F-INF-15-03",
+          "id": "Q-INF-15-002-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Compartilhamento restrito verifica a identidade e as permissões associadas ao recurso. Encaminhar a URL não transfere direitos de acesso.",
+              "distratores": "Incorreta. Abrir com papel de leitora não transfere a propriedade do arquivo nem atribui outros privilégios. Incorreta. Direitos estão associados a contas autorizadas; encaminhar a URL não transfere a autorização originalmente concedida. Incorreta. A natureza colaborativa não elimina a necessidade de atribuir papéis adequados aos usuários que acessam. Incorreta. A localização da mensagem não modifica por si só as permissões configuradas para o recurso remoto.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Compartilhamento restrito verifica a identidade e as permissões associadas ao recurso. Encaminhar a URL não transfere direitos de acesso.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-INF-GRAN-Q4341593-L08; calibração Q-REAL-INF-GRAN-Q4482878-L08",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Tratar posse de URL como autorização. Compartilhamento restrito verifica a identidade e as permissões associadas ao recurso. Encaminhar a URL não transfere direitos de acesso.",
+              "originalidade": "Referência metodológica Q-REAL-INF-GRAN-Q4341593-L08: cenário próprio sobre Permissões, compartilhamento e transferência de propriedade; Tratar posse de URL como autorização. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-15-002; classica; Examinar limites, requisitos ou caso-limite pertinente a Permissões, compartilhamento e transferência de propriedade; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Compartilhamento restrito verifica a identidade e as permissões associadas ao recurso. Encaminhar a URL não transfere direitos de acesso.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-GRAN-Q4341593-L08: cenário próprio sobre Permissões, compartilhamento e transferência de propriedade; Tratar posse de URL como autorização. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não, nas permissões descritas.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-15-lessons.js; INF-15-002; https://support.google.com/docs/answer/6033474; https://support.google.com/docs/answer/190843; https://support.google.com/drive/answer/7166529; https://support.google.com/a/users/answer/7212025; https://support.google.com/docs/answer/2917686; referência metodológica Q-REAL-INF-GRAN-Q4341593-L08"
+          }
+        },
+        {
+          "planoId": "2F-INF-15-04",
+          "id": "Q-INF-15-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (verdadeiro): Propriedade coletiva permite a continuidade institucional dos arquivos independentemente da permanência de um colaborador específico. II (falso): A saída de um integrante não implica exclusão automática dos arquivos que pertencem ao drive compartilhado. III (verdadeiro): Papéis ajustam capacidades às atribuições e ajudam a reduzir acessos desnecessários aos recursos comuns da equipe.",
+              "distratores": "Incorreta. I: Propriedade coletiva permite a continuidade institucional dos arquivos independentemente da permanência de um colaborador específico. Incorreta. II: A saída de um integrante não implica exclusão automática dos arquivos que pertencem ao drive compartilhado. Incorreta. III: Papéis ajustam capacidades às atribuições e ajudam a reduzir acessos desnecessários aos recursos comuns da equipe. Incorreta. I: Propriedade coletiva permite a continuidade institucional dos arquivos independentemente da permanência de um colaborador específico. II: A saída de um integrante não implica exclusão automática dos arquivos que pertencem ao drive compartilhado.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. I (verdadeiro): Propriedade coletiva permite a continuidade institucional dos arquivos independentemente da permanência de um colaborador específico. II (falso): A saída de um integrante não implica exclusão automática dos arquivos que pertencem ao drive compartilhado. III (verdadeiro): Papéis ajustam capacidades às atribuições e ajudam a reduzir acessos desnecessários aos recursos comuns da equipe.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-INF-CRMV-RN-2026-032-L07; calibração Q-REAL-INF-GRAN-Q4482878-L08",
+              "dificuldade": "Julgar proposições parcialmente corretas; Confundir armazenamento coletivo e propriedade pessoal. I (verdadeiro): Propriedade coletiva permite a continuidade institucional dos arquivos independentemente da permanência de um colaborador específico. II (falso): A saída de um integrante não implica exclusão automática dos arquivos que pertencem ao drive compartilhado. III (verdadeiro): Papéis ajustam capacidades às atribuições e ajudam a reduzir acessos desnecessários aos recursos comuns da equipe.",
+              "originalidade": "Referência metodológica Q-REAL-INF-CRMV-RN-2026-032-L07: cenário próprio sobre Organização de equipes e arquivos comuns; Confundir armazenamento coletivo e propriedade pessoal. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-15-004; afirmacoes; Julgar proposições sobre Organização de equipes e arquivos comuns, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (verdadeiro): Propriedade coletiva permite a continuidade institucional dos arquivos independentemente da permanência de um colaborador específico. II (falso): A saída de um integrante não implica exclusão automática dos arquivos que pertencem ao drive compartilhado. III (verdadeiro): Papéis ajustam capacidades às atribuições e ajudam a reduzir acessos desnecessários aos recursos comuns da equipe.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-CRMV-RN-2026-032-L07: cenário próprio sobre Organização de equipes e arquivos comuns; Confundir armazenamento coletivo e propriedade pessoal. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "somente se conservar outra autorização válida.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-15-lessons.js; INF-15-004; https://support.google.com/docs/answer/6033474; https://support.google.com/docs/answer/190843; https://support.google.com/drive/answer/7166529; https://support.google.com/a/users/answer/7212025; https://support.google.com/docs/answer/2917686; referência metodológica Q-REAL-INF-CRMV-RN-2026-032-L07"
+          }
+        },
+        {
+          "planoId": "2F-INF-15-05",
+          "id": "Q-INF-15-001-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Item 1 (verdadeiro): Forms coleta respostas e permite escolher uma planilha como destino para análise tabular dos dados. Item 2 (falso): Meet permite reuniões, mas não substitui o mecanismo de versionamento dos documentos discutidos pelos participantes. Item 3 (verdadeiro): Docs realiza edição textual colaborativa e Drive oferece gerenciamento e compartilhamento dos arquivos correspondentes. Item 4 (verdadeiro): Agenda gerencia eventos e horários, enquanto a edição textual de cláusulas cabe ao processador de textos.",
+              "distratores": "Incorreta. Item 1: Forms coleta respostas e permite escolher uma planilha como destino para análise tabular dos dados. Incorreta. Item 2: Meet permite reuniões, mas não substitui o mecanismo de versionamento dos documentos discutidos pelos participantes. Incorreta. Item 3: Docs realiza edição textual colaborativa e Drive oferece gerenciamento e compartilhamento dos arquivos correspondentes. Incorreta. Item 4: Agenda gerencia eventos e horários, enquanto a edição textual de cláusulas cabe ao processador de textos.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Item 1 (verdadeiro): Forms coleta respostas e permite escolher uma planilha como destino para análise tabular dos dados. Item 2 (falso): Meet permite reuniões, mas não substitui o mecanismo de versionamento dos documentos discutidos pelos participantes. Item 3 (verdadeiro): Docs realiza edição textual colaborativa e Drive oferece gerenciamento e compartilhamento dos arquivos correspondentes. Item 4 (verdadeiro): Agenda gerencia eventos e horários, enquanto a edição textual de cláusulas cabe ao processador de textos.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-INF-UNIFAP-2026-12; calibração Q-REAL-INF-GRAN-Q4482878-L08",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Confundir integração de aplicativos com identidade de funções. Item 1 (verdadeiro): Forms coleta respostas e permite escolher uma planilha como destino para análise tabular dos dados. Item 2 (falso): Meet permite reuniões, mas não substitui o mecanismo de versionamento dos documentos discutidos pelos participantes. Item 3 (verdadeiro): Docs realiza edição textual colaborativa e Drive oferece gerenciamento e compartilhamento dos arquivos correspondentes. Item 4 (verdadeiro): Agenda gerencia eventos e horários, enquanto a edição textual de cláusulas cabe ao processador de textos.",
+              "originalidade": "Referência metodológica Q-REAL-INF-UNIFAP-2026-12: cenário próprio sobre Ferramentas do Google Workspace e suas funções; Confundir integração de aplicativos com identidade de funções. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-15-001; vfseq; Interpretar detalhe relevante de Ferramentas do Google Workspace e suas funções; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "Item 1 (verdadeiro): Forms coleta respostas e permite escolher uma planilha como destino para análise tabular dos dados. Item 2 (falso): Meet permite reuniões, mas não substitui o mecanismo de versionamento dos documentos discutidos pelos participantes. Item 3 (verdadeiro): Docs realiza edição textual colaborativa e Drive oferece gerenciamento e compartilhamento dos arquivos correspondentes. Item 4 (verdadeiro): Agenda gerencia eventos e horários, enquanto a edição textual de cláusulas cabe ao processador de textos.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-UNIFAP-2026-12: cenário próprio sobre Ferramentas do Google Workspace e suas funções; Confundir integração de aplicativos com identidade de funções. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; coleta respostas.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-15-lessons.js; INF-15-001; https://support.google.com/docs/answer/6033474; https://support.google.com/docs/answer/190843; https://support.google.com/drive/answer/7166529; https://support.google.com/a/users/answer/7212025; https://support.google.com/docs/answer/2917686; referência metodológica Q-REAL-INF-UNIFAP-2026-12"
+          }
+        },
+        {
+          "planoId": "2F-INF-15-06",
+          "id": "Q-INF-15-003-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Edição simultânea, sugestões e histórico são complementares. Propostas podem ser avaliadas sem substituir o arquivo em que os editores trabalham.",
+              "distratores": "Incorreta. Cópias independentes não garantem integração automática de alterações feitas em diferentes arquivos por distintos colaboradores. Incorreta. Edições diretas alteram o conteúdo imediatamente, sem que necessariamente se convertam em propostas de revisão. Incorreta. Comentários registram discussões e referências, mas não equivalem a estados integrais no histórico do documento. Incorreta. Agendar reunião não garante configuração das permissões do arquivo nem do modo de revisão necessário.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Edição simultânea, sugestões e histórico são complementares. Propostas podem ser avaliadas sem substituir o arquivo em que os editores trabalham.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-INF-GRAN-Q4482878-L08; calibração Q-REAL-INF-GRAN-Q4482878-L08",
+              "dificuldade": "Integrar conceitos em etapas; Confundir compartilhamento, revisão e versionamento. Edição simultânea, sugestões e histórico são complementares. Propostas podem ser avaliadas sem substituir o arquivo em que os editores trabalham.",
+              "originalidade": "Referência metodológica Q-REAL-INF-GRAN-Q4482878-L08: cenário próprio sobre Comentários, sugestões e edição simultânea; Confundir compartilhamento, revisão e versionamento. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-15-003; classica; Integrar Comentários, sugestões e edição simultânea a Ferramentas do Google Workspace e suas funções em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Edição simultânea, sugestões e histórico são complementares. Propostas podem ser avaliadas sem substituir o arquivo em que os editores trabalham.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-GRAN-Q4482878-L08: cenário próprio sobre Comentários, sugestões e edição simultânea; Confundir compartilhamento, revisão e versionamento. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "sim; incorpora a alteração proposta.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-15-lessons.js; INF-15-003; https://support.google.com/docs/answer/6033474; https://support.google.com/docs/answer/190843; https://support.google.com/drive/answer/7166529; https://support.google.com/a/users/answer/7212025; https://support.google.com/docs/answer/2917686; referência metodológica Q-REAL-INF-GRAN-Q4482878-L08"
+          }
+        },
+        {
+          "planoId": "2F-INF-15-07",
+          "id": "Q-INF-15-005-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Controle de acesso regula ações futuras; histórico recupera conteúdo anterior. São mecanismos distintos que devem ser usados conforme cada objetivo.",
+              "distratores": "Incorreta. Restaurar conteúdo não altera automaticamente as permissões de compartilhamento concedidas ao usuário que deixou a equipe. Incorreta. Revogação afeta ações futuras da conta, mas não desfaz automaticamente as mudanças históricas já incorporadas. Incorreta. Transferência contraria a gestão desejada e não é necessária para recuperar conteúdo que permanece no histórico. Incorreta. A exclusão prejudica a recuperação e preservar edição não impede novas alterações do colaborador desligado.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Controle de acesso regula ações futuras; histórico recupera conteúdo anterior. São mecanismos distintos que devem ser usados conforme cada objetivo.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-INF-GRAN-Q4773507-L08; calibração Q-REAL-INF-GRAN-Q4482878-L08",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Tratar histórico como mecanismo de revogação. Controle de acesso regula ações futuras; histórico recupera conteúdo anterior. São mecanismos distintos que devem ser usados conforme cada objetivo.",
+              "originalidade": "Referência metodológica Q-REAL-INF-GRAN-Q4773507-L08: cenário próprio sobre Versionamento, atividades e resolução de conflitos; Tratar histórico como mecanismo de revogação. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-15-005; classica; Resolver situação nova sobre Versionamento, atividades e resolução de conflitos articulada a Permissões, compartilhamento e transferência de propriedade em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Controle de acesso regula ações futuras; histórico recupera conteúdo anterior. São mecanismos distintos que devem ser usados conforme cada objetivo.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-GRAN-Q4773507-L08: cenário próprio sobre Versionamento, atividades e resolução de conflitos; Tratar histórico como mecanismo de revogação. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não necessariamente; revise todas as vias.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-15-lessons.js; INF-15-005; https://support.google.com/docs/answer/6033474; https://support.google.com/docs/answer/190843; https://support.google.com/drive/answer/7166529; https://support.google.com/a/users/answer/7212025; https://support.google.com/docs/answer/2917686; referência metodológica Q-REAL-INF-GRAN-Q4773507-L08"
+          }
+        },
+        {
+          "planoId": "2F-INF-16-01",
+          "id": "Q-INF-16-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "LAN e WAN classificam alcance; WLAN caracteriza rede local sem fio; cliente-servidor descreve papéis de aplicação. As categorias são complementares.",
+              "distratores": "Incorreta. A ausência de cabo caracteriza o meio de acesso e não determina a abrangência geográfica da rede. Incorreta. Um serviço centralizado pode operar inteiramente em rede privada local sem disponibilização na Internet pública. Incorreta. Ethernet descreve tecnologia de enlace; aplicações centralizadas ou distribuídas podem operar sobre a mesma tecnologia. Incorreta. A distinção envolve alcance geográfico; redes locais frequentemente hospedam servidores que oferecem serviços às estações.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. LAN e WAN classificam alcance; WLAN caracteriza rede local sem fio; cliente-servidor descreve papéis de aplicação. As categorias são complementares.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-INF-UFAC-2026-013; calibração Q-REAL-INF-UFAC-2026-013",
+              "dificuldade": "Diferenciar conceitos próximos; Classificar alcance pelo meio ou papel de aplicação. LAN e WAN classificam alcance; WLAN caracteriza rede local sem fio; cliente-servidor descreve papéis de aplicação. As categorias são complementares.",
+              "originalidade": "Referência metodológica Q-REAL-INF-UFAC-2026-013: cenário próprio sobre Redes LAN, WAN, WLAN e internet; Classificar alcance pelo meio ou papel de aplicação. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-16-001; classica; Contrastar Redes LAN, WAN, WLAN e internet com conceito próximo (Modelos cliente-servidor e ponto a ponto); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "LAN e WAN classificam alcance; WLAN caracteriza rede local sem fio; cliente-servidor descreve papéis de aplicação. As categorias são complementares.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-UFAC-2026-013: cenário próprio sobre Redes LAN, WAN, WLAN e internet; Classificar alcance pelo meio ou papel de aplicação. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; o meio não altera alcance.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-16-lessons.js; INF-16-001; https://www-cloud-cdn.cisco.com/site/us/en/learn/topics/networking/what-is-a-lan-local-area-network.html; referência metodológica Q-REAL-INF-UFAC-2026-013"
+          }
+        },
+        {
+          "planoId": "2F-INF-16-02",
+          "id": "Q-INF-16-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Centralizar serviços facilita políticas uniformes e cópias de segurança. Disponibilidade depende das medidas de redundância e recuperação efetivamente implementadas.",
+              "distratores": "Incorreta. Compartilhamento distribuído não fornece automaticamente a gestão uniforme centralizada que a unidade exige para seus documentos. Incorreta. Wi-Fi oferece conectividade e não define por si só contas, políticas de acesso ou backups. Incorreta. Dados centralizados continuam sujeitos a falhas, exclusões e corrupção sem mecanismos adequados de recuperação e proteção. Incorreta. Cópias isoladas não oferecem o serviço centralizado solicitado e podem criar divergências de versão entre estações.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Centralizar serviços facilita políticas uniformes e cópias de segurança. Disponibilidade depende das medidas de redundância e recuperação efetivamente implementadas.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-INF-UFAC-2026-014; calibração Q-REAL-INF-UFAC-2026-013",
+              "dificuldade": "Aplicar em contexto inédito; Confundir centralização com disponibilidade garantida. Centralizar serviços facilita políticas uniformes e cópias de segurança. Disponibilidade depende das medidas de redundância e recuperação efetivamente implementadas.",
+              "originalidade": "Referência metodológica Q-REAL-INF-UFAC-2026-014: cenário próprio sobre Modelos cliente-servidor e ponto a ponto; Confundir centralização com disponibilidade garantida. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-16-002; classica; Selecionar aplicação válida de Modelos cliente-servidor e ponto a ponto em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Centralizar serviços facilita políticas uniformes e cópias de segurança. Disponibilidade depende das medidas de redundância e recuperação efetivamente implementadas.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-UFAC-2026-014: cenário próprio sobre Modelos cliente-servidor e ponto a ponto; Confundir centralização com disponibilidade garantida. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; redundância pode manter serviço.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-16-lessons.js; INF-16-002; https://www-cloud-cdn.cisco.com/site/us/en/learn/topics/networking/what-is-a-lan-local-area-network.html; referência metodológica Q-REAL-INF-UFAC-2026-014"
+          }
+        },
+        {
+          "planoId": "2F-INF-16-03",
+          "id": "Q-INF-16-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "30 MB equivalem a 240 Mbit. A: 240/20 + 0,6 = 12,6 s; B: 240/24 + 3 = 13 s. Maior taxa não garante menor tempo total.",
+              "distratores": "Incorreta. Esses resultados consideram somente a transmissão e omitem os atrasos fixos explicitamente definidos para os enlaces. Incorreta. Os valores usam 30 como quantidade de megabits, sem converter os megabytes em oito vezes mais bits. Incorreta. Os tempos foram atribuídos aos enlaces invertidos, ignorando as respectivas taxas e os atrasos definidos no enunciado. Incorreta. A compensação não é automática; deve-se dividir o volume pela taxa e somar o atraso de cada enlace.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. 30 MB equivalem a 240 Mbit. A: 240/20 + 0,6 = 12,6 s; B: 240/24 + 3 = 13 s. Maior taxa não garante menor tempo total.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-INF-UFAC-2026-013; calibração Q-REAL-INF-UFAC-2026-013",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Comparar somente taxa ou omitir conversão de bytes. 30 MB equivalem a 240 Mbit. A: 240/20 + 0,6 = 12,6 s; B: 240/24 + 3 = 13 s. Maior taxa não garante menor tempo total.",
+              "originalidade": "Referência metodológica Q-REAL-INF-UFAC-2026-013: cenário próprio sobre Taxas de transferência, latência e estabilidade; Comparar somente taxa ou omitir conversão de bytes. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-16-004; classica; Examinar limites, requisitos ou caso-limite pertinente a Taxas de transferência, latência e estabilidade; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "30 MB equivalem a 240 Mbit. A: 240/20 + 0,6 = 12,6 s; B: 240/24 + 3 = 13 s. Maior taxa não garante menor tempo total.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-UFAC-2026-013: cenário próprio sobre Taxas de transferência, latência e estabilidade; Comparar somente taxa ou omitir conversão de bytes. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "B com 23 s, contra 24,6 s de A.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-16-lessons.js; INF-16-004; https://www-cloud-cdn.cisco.com/site/us/en/learn/topics/networking/what-is-a-lan-local-area-network.html; referência metodológica Q-REAL-INF-UFAC-2026-013"
+          }
+        },
+        {
+          "planoId": "2F-INF-16-04",
+          "id": "Q-INF-16-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (verdadeiro): Na estrela, falha de ramal individual não precisa interromper a comunicação entre os demais ramais funcionais. II (falso): Os ramais convergem no switch; falha desse elemento central interrompe a conectividade que depende dele. III (verdadeiro): A impressora é recurso compartilhado e pode atender estações com conectividade e permissões adequadas para utilizá-la.",
+              "distratores": "Incorreta. I: Na estrela, falha de ramal individual não precisa interromper a comunicação entre os demais ramais funcionais. Incorreta. II: Os ramais convergem no switch; falha desse elemento central interrompe a conectividade que depende dele. Incorreta. III: A impressora é recurso compartilhado e pode atender estações com conectividade e permissões adequadas para utilizá-la. Incorreta. I: Na estrela, falha de ramal individual não precisa interromper a comunicação entre os demais ramais funcionais. II: Os ramais convergem no switch; falha desse elemento central interrompe a conectividade que depende dele.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. I (verdadeiro): Na estrela, falha de ramal individual não precisa interromper a comunicação entre os demais ramais funcionais. II (falso): Os ramais convergem no switch; falha desse elemento central interrompe a conectividade que depende dele. III (verdadeiro): A impressora é recurso compartilhado e pode atender estações com conectividade e permissões adequadas para utilizá-la.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-INF-UFAC-2026-013; calibração Q-REAL-INF-UFAC-2026-013",
+              "dificuldade": "Julgar proposições parcialmente corretas; Confundir falha de ramal e falha central. I (verdadeiro): Na estrela, falha de ramal individual não precisa interromper a comunicação entre os demais ramais funcionais. II (falso): Os ramais convergem no switch; falha desse elemento central interrompe a conectividade que depende dele. III (verdadeiro): A impressora é recurso compartilhado e pode atender estações com conectividade e permissões adequadas para utilizá-la.",
+              "originalidade": "Referência metodológica Q-REAL-INF-UFAC-2026-013: cenário próprio sobre Topologias e compartilhamento de recursos; Confundir falha de ramal e falha central. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-16-005; afirmacoes; Julgar proposições sobre Topologias e compartilhamento de recursos, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (verdadeiro): Na estrela, falha de ramal individual não precisa interromper a comunicação entre os demais ramais funcionais. II (falso): Os ramais convergem no switch; falha desse elemento central interrompe a conectividade que depende dele. III (verdadeiro): A impressora é recurso compartilhado e pode atender estações com conectividade e permissões adequadas para utilizá-la.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-UFAC-2026-013: cenário próprio sobre Topologias e compartilhamento de recursos; Confundir falha de ramal e falha central. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; depende da configuração alternativa.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-16-lessons.js; INF-16-005; https://www-cloud-cdn.cisco.com/site/us/en/learn/topics/networking/what-is-a-lan-local-area-network.html; referência metodológica Q-REAL-INF-UFAC-2026-013"
+          }
+        },
+        {
+          "planoId": "2F-INF-16-05",
+          "id": "Q-INF-16-003-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Item 1 (verdadeiro): O enlace sem fio transporta sinais por radiofrequência e dispensa cabo naquele trecho da conexão. Item 2 (falso): O meio cabeado não elimina congestionamento em equipamentos, filas e outros enlaces da rota de comunicação. Item 3 (verdadeiro): Propagação, obstáculos e competição pelo espectro podem modificar a qualidade e desempenho do enlace sem fio. Item 4 (falso): Cabeçalhos, retransmissões e concorrência podem reduzir a vazão útil em relação à taxa física anunciada.",
+              "distratores": "Incorreta. Item 1: O enlace sem fio transporta sinais por radiofrequência e dispensa cabo naquele trecho da conexão. Incorreta. Item 2: O meio cabeado não elimina congestionamento em equipamentos, filas e outros enlaces da rota de comunicação. Incorreta. Item 3: Propagação, obstáculos e competição pelo espectro podem modificar a qualidade e desempenho do enlace sem fio. Incorreta. Item 4: Cabeçalhos, retransmissões e concorrência podem reduzir a vazão útil em relação à taxa física anunciada.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Item 1 (verdadeiro): O enlace sem fio transporta sinais por radiofrequência e dispensa cabo naquele trecho da conexão. Item 2 (falso): O meio cabeado não elimina congestionamento em equipamentos, filas e outros enlaces da rota de comunicação. Item 3 (verdadeiro): Propagação, obstáculos e competição pelo espectro podem modificar a qualidade e desempenho do enlace sem fio. Item 4 (falso): Cabeçalhos, retransmissões e concorrência podem reduzir a vazão útil em relação à taxa física anunciada.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-INF-UFAC-2026-013; calibração Q-REAL-INF-UFAC-2026-013",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Confundir capacidade física e desempenho de ponta a ponta. Item 1 (verdadeiro): O enlace sem fio transporta sinais por radiofrequência e dispensa cabo naquele trecho da conexão. Item 2 (falso): O meio cabeado não elimina congestionamento em equipamentos, filas e outros enlaces da rota de comunicação. Item 3 (verdadeiro): Propagação, obstáculos e competição pelo espectro podem modificar a qualidade e desempenho do enlace sem fio. Item 4 (falso): Cabeçalhos, retransmissões e concorrência podem reduzir a vazão útil em relação à taxa física anunciada.",
+              "originalidade": "Referência metodológica Q-REAL-INF-UFAC-2026-013: cenário próprio sobre Transmissão cabeada e Wi-Fi; Confundir capacidade física e desempenho de ponta a ponta. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-16-003; vfseq; Interpretar detalhe relevante de Transmissão cabeada e Wi-Fi; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "Item 1 (verdadeiro): O enlace sem fio transporta sinais por radiofrequência e dispensa cabo naquele trecho da conexão. Item 2 (falso): O meio cabeado não elimina congestionamento em equipamentos, filas e outros enlaces da rota de comunicação. Item 3 (verdadeiro): Propagação, obstáculos e competição pelo espectro podem modificar a qualidade e desempenho do enlace sem fio. Item 4 (falso): Cabeçalhos, retransmissões e concorrência podem reduzir a vazão útil em relação à taxa física anunciada.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-UFAC-2026-013: cenário próprio sobre Transmissão cabeada e Wi-Fi; Confundir capacidade física e desempenho de ponta a ponta. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "sim, por filas ou congestionamento.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-16-lessons.js; INF-16-003; https://www-cloud-cdn.cisco.com/site/us/en/learn/topics/networking/what-is-a-lan-local-area-network.html; referência metodológica Q-REAL-INF-UFAC-2026-013"
+          }
+        },
+        {
+          "planoId": "2F-INF-16-06",
+          "id": "Q-INF-16-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "LAN e serviços cliente-servidor podem funcionar sem Internet quando todos os recursos necessários são locais e permanecem operacionais.",
+              "distratores": "Incorreta. Wi-Fi é tecnologia de acesso local e pode transportar tráfego interno mesmo durante interrupção do provedor. Incorreta. A arquitetura cliente-servidor independe de conexão pública quando a comunicação necessária ocorre entre dispositivos locais. Incorreta. Ethernet transporta tráfego na rede local sem exigir que os quadros atravessem a Internet pública. Incorreta. Endereços privados podem suportar comunicação local; endereços públicos não são requisito do serviço interno descrito.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. LAN e serviços cliente-servidor podem funcionar sem Internet quando todos os recursos necessários são locais e permanecem operacionais.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-INF-UFAC-2026-014; calibração Q-REAL-INF-UFAC-2026-014",
+              "dificuldade": "Integrar conceitos em etapas; Confundir acesso à LAN com Internet. LAN e serviços cliente-servidor podem funcionar sem Internet quando todos os recursos necessários são locais e permanecem operacionais.",
+              "originalidade": "Referência metodológica Q-REAL-INF-UFAC-2026-014: cenário próprio sobre Redes LAN, WAN, WLAN e internet; Confundir acesso à LAN com Internet. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-16-001; classica; Integrar Redes LAN, WAN, WLAN e internet a Modelos cliente-servidor e ponto a ponto em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "LAN e serviços cliente-servidor podem funcionar sem Internet quando todos os recursos necessários são locais e permanecem operacionais.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-UFAC-2026-014: cenário próprio sobre Redes LAN, WAN, WLAN e internet; Confundir acesso à LAN com Internet. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-16-lessons.js; INF-16-001; https://www-cloud-cdn.cisco.com/site/us/en/learn/topics/networking/what-is-a-lan-local-area-network.html; referência metodológica Q-REAL-INF-UFAC-2026-014"
+          }
+        },
+        {
+          "planoId": "2F-INF-16-07",
+          "id": "Q-INF-16-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Modelo de aplicação e meio de acesso são distintos. Corrigir o enlace não exige criar cópias independentes nem abandonar permissões centrais.",
+              "distratores": "Incorreta. Interferência afeta o meio sem fio e pode prejudicar comunicação entre pares da mesma forma. Incorreta. Arquivos independentes não garantem sincronização, controle uniforme ou resolução automática de conflitos entre diferentes versões. Incorreta. Credenciais regulam autenticação da aplicação e não corrigem problemas de propagação ou interferência no enlace. Incorreta. Clientes podem acessar o mesmo servidor por meios distintos quando há conectividade compatível e autorização.",
+              "explicacoes": "Cinco comentários específicos, fundamento, exemplo e desafio. Modelo de aplicação e meio de acesso são distintos. Corrigir o enlace não exige criar cópias independentes nem abandonar permissões centrais.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-INF-UFAC-2026-013; calibração Q-REAL-INF-UFAC-2026-013",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Tentar resolver falha de enlace alterando arquitetura de aplicação. Modelo de aplicação e meio de acesso são distintos. Corrigir o enlace não exige criar cópias independentes nem abandonar permissões centrais.",
+              "originalidade": "Referência metodológica Q-REAL-INF-UFAC-2026-013: cenário próprio sobre Modelos cliente-servidor e ponto a ponto; Tentar resolver falha de enlace alterando arquitetura de aplicação. Não reproduz a redação da referência. Triagem global no CI.",
+              "curriculo": "INF-16-002; classica; Resolver situação nova sobre Modelos cliente-servidor e ponto a ponto articulada a Transmissão cabeada e Wi-Fi em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Modelo de aplicação e meio de acesso são distintos. Corrigir o enlace não exige criar cópias independentes nem abandonar permissões centrais.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-UFAC-2026-013: cenário próprio sobre Modelos cliente-servidor e ponto a ponto; Tentar resolver falha de enlace alterando arquitetura de aplicação. Não reproduz a redação da referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não, se permissões permanecem válidas.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-16-lessons.js; INF-16-002; https://www-cloud-cdn.cisco.com/site/us/en/learn/topics/networking/what-is-a-lan-local-area-network.html; referência metodológica Q-REAL-INF-UFAC-2026-013"
+          }
+        }
+      ]
     }
   ]
 }
