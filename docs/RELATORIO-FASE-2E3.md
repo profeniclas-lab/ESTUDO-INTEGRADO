@@ -1,0 +1,14 @@
+# Fase 2E.3 — fundamentos gerais residuais das questões reais
+
+Base imutável: 935915f6a0fbbe12c4583abf72fa15bda7a22aef. A revisão se limita aos 11 alertas de fundamento curto remanescentes da Fase 2E.2: nove PT, um INFO e um CONST. Cada fundamento foi ampliado individualmente, com explicação da regra, relação com o enunciado, distinções de conceitos e exemplos pertinentes. A camada complementar é aplicada depois das revisões de alternativas. A fotografia integral anterior consta de expected e PRE_2E3_QUESTIONS; as exportações originais e as camadas 2E.1/2E.2 permanecem intactas. Não se altera nenhum comentário, gabarito, ID, enunciado, alternativa, contexto, nota documental ou outro campo.
+
+## Critérios e ressalvas
+- Português: conjunções causais e adversativas, ortografia lexical, sinonímia contextual, retomada anafórica, divisão silábica, concordância nominal e emprego do hífen. A questão CRT 015 distingue prefixo tônico pró- e forma lexical proativo, preservando a resposta da banca. Referências: [Acordo Ortográfico, Base XVI](https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm) e [Ciberdúvidas, dupla grafia](https://ciberduvidas.iscte-iul.pt/consultorio/perguntas/pro-ativo-e-proativo/32078). A consulta ao artigo lexicográfico não equivale a conferência direta de todos os verbetes no VOLP atual.
+- Informática: associação prompt, viés, alucinação, algoritmo e dataset, com exemplos e distinções; preservado o caráter de resolução técnica independente, sem confirmação oficial de gabarito.
+- Constitucional: prevenção e segurança na LGPD, distinção de qualidade dos dados e exemplo aplicado. Referência: [Lei 13.709/2018, art. 6º](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm).
+- Permanecem todas as ressalvas documentais e de interpretação das etapas anteriores. Não houve nova conferência integral dos cadernos de prova, nem revisão das questões autorais, arquivadas e de estudo nesta entrega.
+
+## Validação e auditoria
+Comparação profunda das 4.560 questões ativas com a versão anterior; identificação exata dos 11 IDs pelo auditor; verificação dos 2.805 comentários das 602 questões editoriais anteriores contra os registros das camadas; proteção contra aplicação órfã ou incompatível; igualdade do acervo de textos-base; testes de acerto e erro em Banco e Simulado (22 em cada), com embaralhamento quando permitido. Auditoria cumulativa em nova pasta, mantendo os relatórios históricos. A triagem lexical é heurística, não certificação de correção semântica. A renderização HTML automatizada não equivale à homologação visual em navegador.
+
+Resultado esperado, sujeito aos testes: zero alertas automáticos nas 1.163 questões reais ativas; 1.569 questões autorais ativas ainda sinalizadas. As coleções arquivadas e de estudo não são incluídas na métrica de questões reais ativas.

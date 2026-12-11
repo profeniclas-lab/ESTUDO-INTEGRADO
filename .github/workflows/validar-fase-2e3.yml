@@ -1,0 +1,57 @@
+name: Validar fundamentos residuais 2E.3
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'js/data/editorial/fundamentos-2e3.js'
+      - 'tools/apply-fase-2e3.mjs'
+      - 'tools/test-fase-2e3.mjs'
+      - '.github/workflows/validar-fase-2e3.yml'
+permissions:
+  contents: write
+concurrency:
+  group: fase-2e3
+  cancel-in-progress: false
+jobs:
+  revisar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preparar referência imutável
+        run: |
+          mkdir baseline-2e3
+          git archive 935915f6a0fbbe12c4583abf72fa15bda7a22aef | tar -x -C baseline-2e3
+      - name: Aplicar camada de fundamentos
+        run: node tools/apply-fase-2e3.mjs
+      - name: Testar integridade, renderização e auditoria
+        shell: bash
+        run: |
+          set -o pipefail
+          node tools/test-fase-2e3.mjs | tee docs/TESTES-FASE-2E3.txt
+          git diff --exit-code 935915f6a0fbbe12c4583abf72fa15bda7a22aef -- js disciplinas ':(exclude)js/data/editorial/fundamentos-2e3.js' ':(exclude)disciplinas/pt/js/data/questions.js' ':(exclude)disciplinas/inf/js/data/questions.js' ':(exclude)disciplinas/const/js/data/questions.js'
+      - name: Publicar versão validada
+        run: |
+          git add disciplinas/{pt,inf,const}/js/data/questions.js docs/auditoria-pedagogica-2e3 docs/TESTES-FASE-2E3.txt
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if ! git diff --cached --quiet; then
+            git commit -m 'Fase 2E.3: ativar 11 fundamentos ampliados e consolidar auditoria real'
+            git push origin HEAD:main
+          fi
+      - name: Gerar pacote completo
+        run: |
+          mkdir entrega-fase-2e3
+          git archive --format=zip --output=entrega-fase-2e3/ESTUDO-INTEGRADO-FASE-2E3.zip HEAD
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ESTUDO-INTEGRADO-FASE-2E3
+          path: entrega-fase-2e3/
+          if-no-files-found: error
