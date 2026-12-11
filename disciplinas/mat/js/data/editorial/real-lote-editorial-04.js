@@ -880,7 +880,7 @@ export const EDITORIAL_04 = {
     },
     "optionComments": [
       "Trinta é o total de veículos restantes após cinco carros saírem, 35−5. A pergunta solicita apenas os carros, não motos e carros juntos.",
-      "Vinte e cinco carros antes da saída exigiriam dez motos e 120 rodas, não 110. O sistema fornece vinte carros antes da missão.",
+      "Vinte e cinco carros restantes implicariam trinta carros antes da saída e cinco motos. Isso totalizaria 30×4+5×2=130 rodas, não 110.",
       "Vinte é o número de carros antes da saída, obtido por (110−2×35)/2=20. É preciso descontar os cinco que saíram.",
       "Se c+m=35 e 4c+2m=110, subtrair 2(c+m) dá 2c=40. Havia vinte carros e, após a saída de cinco, restam quinze.",
       "Dez carros restantes implicariam quinze carros inicialmente. Com vinte motos, haveria 15×4+20×2=100 rodas, não 110."
