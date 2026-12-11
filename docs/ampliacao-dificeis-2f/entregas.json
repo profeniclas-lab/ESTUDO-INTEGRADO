@@ -33700,6 +33700,1294 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-055",
+      "disciplina": "mat",
+      "modulos": [
+        "MAT-01",
+        "MAT-02"
+      ],
+      "arquivos": [
+        "disciplinas/mat/js/data/expansao-2f/dif-055.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-MAT-01-01",
+          "id": "Q-MAT-01-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-01-001-2F-01 — gabarito B; Filtragem: admissíveis nas posições 2 a 6; racionais não inteiros 3 e 6; inteiros 4 e 5. Verificação executada: 2 e 2. Referência Q-REAL-MAT-L07-0020; calibração Q-REAL-MAT-L05-0003.",
+              "distratores": "Incorreta. Omite uma das duas frações e inclui indevidamente um terceiro inteiro, o extremo −2. Correta. As duas frações admissíveis são −7/4 e 1/3; −1 e zero são os dois inteiros. Incorreta. Inclui −√2 como racional, embora a raiz de dois seja irracional; os dois inteiros estão corretos. Incorreta. Inclui o extremo −2 entre os inteiros, embora a desigualdade seja estrita naquele ponto. Incorreta. Inclui simultaneamente um irracional entre as frações e um extremo excluído entre os inteiros.",
+              "explicacoes": "−√4=−2 e √9/2=1,5 estão fora do intervalo aberto. −√2 está dentro, mas é irracional. Os racionais não inteiros são −7/4 e 1/3; os inteiros são −1 e 0. Portanto as contagens são 2 e 2. Exemplo: Em (−1,2), −1/2 e √2 pertencem ao intervalo, mas somente o primeiro é racional. Desafio: Quatro: −2, −1, 0 e 1.",
+              "metodologia": "Diferenciar conceitos próximos; referência real lida Q-REAL-MAT-L07-0020; calibração Q-REAL-MAT-L05-0003; Contrastar Números naturais, inteiros, racionais e reais com conceito próximo (Ordem, comparação e reta numérica); exigir distinção por propriedade e aplicação.",
+              "dificuldade": "Diferenciar conceitos próximos; Confundir pertinência ao intervalo com classificação numérica.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0020 e calibração Q-REAL-MAT-L05-0003; triagem entre os 28 itens: máximo Jaccard 0.1667; triagem global condicionada ao CI.",
+              "curriculo": "MAT-01-001; Números naturais, inteiros, racionais e reais; classica; Contrastar Números naturais, inteiros, racionais e reais com conceito próximo (Ordem, comparação e reta numérica); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "- Q-MAT-01-001-2F-01 — gabarito B; Filtragem: admissíveis nas posições 2 a 6; racionais não inteiros 3 e 6; inteiros 4 e 5. Verificação executada: 2 e 2. Referência Q-REAL-MAT-L07-0020; calibração Q-REAL-MAT-L05-0003.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0020 e Q-REAL-MAT-L05-0003. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-01-001: N ⊂ Z ⊂ Q ⊂ R; irracionais são reais que não pertencem a Q. A definição de N adotada inclui o zero.; Intervalos abertos excluem extremos; raízes quadradas de inteiros não quadrados perfeitos são irracionais.. Referências metodológicas Q-REAL-MAT-L07-0020, calibração Q-REAL-MAT-L05-0003.",
+            "solucaoDesafio": "Quatro: −2, −1, 0 e 1.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-01-02",
+          "id": "Q-MAT-01-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-01-002-2F-02 — gabarito C; Produtos cruzados ou escala de 300: −354<−351<−350<−348. Verificação executada: Q e P. Referência Q-REAL-MAT-L07-0020; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. P está acima de Q e S na reta, e S é a segunda menor medição. Incorreta. S é a segunda menor; R é a maior, não a segunda maior medição requerida. Correta. Q tem o menor numerador no denominador comum; P é imediatamente inferior a R. Incorreta. Q está corretamente identificado como menor, mas S fica abaixo de P e R na ordenação. Incorreta. R está mais próximo de zero e é o maior desvio algébrico, não o mais negativo.",
+              "explicacoes": "Em denominador comum 300, P=−350/300, Q=−354/300, R=−348/300 e S=−351/300. Logo Q<S<P<R. A mais negativa é Q, e a segunda maior é P. O maior módulo entre negativos indica o menor valor algébrico. Exemplo: −0,72<−5/7, pois 18×7>5×25. Desafio: −1,09.",
+              "metodologia": "Aplicar em contexto inédito; referência real lida Q-REAL-MAT-L07-0020; calibração Q-REAL-MAT-L03-0007; Selecionar aplicação válida de Ordem, comparação e reta numérica em dados originais de atendimento, estoque ou planejamento, se pertinente; explicitar dados e critérios de escolha.",
+              "dificuldade": "Aplicar em contexto inédito; Ordenar módulos como se fossem valores com sinal.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0020 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1667; triagem global condicionada ao CI.",
+              "curriculo": "MAT-01-002; Ordem, comparação e reta numérica; classica; Selecionar aplicação válida de Ordem, comparação e reta numérica em dados originais de atendimento, estoque ou planejamento, se pertinente; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "- Q-MAT-01-002-2F-02 — gabarito C; Produtos cruzados ou escala de 300: −354<−351<−350<−348. Verificação executada: Q e P. Referência Q-REAL-MAT-L07-0020; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0020 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-01-002: a > b quando a se encontra à direita de b na reta real; o sinal e a distância ao zero têm papéis distintos.; Frações com denominadores positivos são comparáveis pelos numeradores após redução ao mesmo denominador.. Referências metodológicas Q-REAL-MAT-L07-0020, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "−1,09.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-01-03",
+          "id": "Q-MAT-01-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-01-003-2F-03 — gabarito E; Varredura discreta: somente x de 42 a 59. Verificação executada: 18. Referência Q-REAL-MAT-L07-0020; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. 59−42 fornece 17 intervalos unitários, mas não conta ambos os extremos da lista de inteiros. Incorreta. Contar 19 valores exige incluir 41 ou 60, que produzem saldos proibidos de −13 ou 6. Incorreta. 42 é o menor crédito possível, não a quantidade de créditos distintos que satisfazem o intervalo. Incorreta. 60 produz saldo de 6, acima do máximo permitido; não representa a quantidade de escolhas. Correta. Os valores de 42 a 59 inclusive fornecem dezoito escolhas inteiras distintas e admissíveis.",
+              "explicacoes": "O saldo é −37+18−26+x−9=x−54. Impõe-se −12≤x−54≤5, portanto 42≤x≤59. Todos são créditos não negativos. Existem 59−42+1=18 inteiros, pois os dois extremos são permitidos. Exemplo: Saldo x−8 em [−2,1] permite x=6,7,8,9. Desafio: Quatro: 12, 13, 14 e 15.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real lida Q-REAL-MAT-L07-0020; calibração Q-REAL-MAT-L03-0007; Examinar limites, requisitos ou caso-limite pertinente a Adição e subtração com sinais; verificar qual condição altera a conclusão.",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Contar a extensão em vez dos pontos inteiros.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0020 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1667; triagem global condicionada ao CI.",
+              "curriculo": "MAT-01-003; Adição e subtração com sinais; classica; Examinar limites, requisitos ou caso-limite pertinente a Adição e subtração com sinais; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "- Q-MAT-01-003-2F-03 — gabarito E; Varredura discreta: somente x de 42 a 59. Verificação executada: 18. Referência Q-REAL-MAT-L07-0020; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0020 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-01-003: a − b = a + (−b); na soma de inteiros de sinais opostos, subtraia os módulos e use o sinal do maior módulo.; Somar o mesmo valor aos membros de uma desigualdade preserva a ordem; [a,b] contém b−a+1 inteiros.. Referências metodológicas Q-REAL-MAT-L07-0020, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "Quatro: 12, 13, 14 e 15.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-01-04",
+          "id": "Q-MAT-01-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-01-004-2F-04 — gabarito A; Identidades (−a)/(−b)=a/b e ab/(−a)=−b; contraexemplo −3/2. Verificação executada: I e II, apenas.. Referência Q-REAL-MAT-L07-0020; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Correta. I segue dos sinais opostos e II do cancelamento de fator não nulo; III falha quando b não divide a. Incorreta. I está correta, porém II também vale universalmente porque a não pode ser zero sob as hipóteses. Incorreta. II é válida, mas III é falsa para a=−3 e b=2; I também procede. Incorreta. III confunde quociente racional negativo com inteiro, enquanto as duas primeiras proposições seguem das regras de sinais. Incorreta. A inclusão de III torna o conjunto incorreto, pois o sinal negativo não implica divisibilidade exata.",
+              "explicacoes": "I é verdadeira: −a>0 e −b<0. II é verdadeira: a não é zero, então o cancelamento resulta em −b. III é falsa: a=−3 e b=2 geram −3/2, racional negativo não inteiro. O sinal do quociente é determinado, mas a divisibilidade não. Exemplo: a=−8,b=3: a/b=−8/3 e ab/(−a)=−3. Desafio: Não; −7/2.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real lida Q-REAL-MAT-L07-0020; calibração Q-REAL-MAT-L03-0007; Julgar proposições sobre Multiplicação e divisão e regras de sinais, com combinação de regra, condição e consequência; cada proposição deve ser independente.",
+              "dificuldade": "Julgar proposições parcialmente corretas; Inferir divisibilidade pelo sinal.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0020 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1667; triagem global condicionada ao CI.",
+              "curriculo": "MAT-01-004; Multiplicação e divisão e regras de sinais; afirmacoes; Julgar proposições sobre Multiplicação e divisão e regras de sinais, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "- Q-MAT-01-004-2F-04 — gabarito A; Identidades (−a)/(−b)=a/b e ab/(−a)=−b; contraexemplo −3/2. Verificação executada: I e II, apenas.. Referência Q-REAL-MAT-L07-0020; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0020 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-01-004: Na multiplicação/divisão, sinais iguais produzem positivo e sinais diferentes produzem negativo; a divisão por zero é indefinida.; Quocientes de sinais opostos são negativos; divisão de inteiros pode produzir racional não inteiro.. Referências metodológicas Q-REAL-MAT-L07-0020, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "Não; −7/2.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-01-05",
+          "id": "Q-MAT-01-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-01-005-2F-05 — gabarito C; Recomposição: 9×(9+8)+27=180. Verificação executada: 9. Referência Q-REAL-MAT-L07-0020; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. 13 desconta somente uma correção de quatro unidades após o rateio, omitindo a segunda correção. Incorreta. 17 representa a cota inicial de 153/9, ainda sem aplicar as duas correções individuais negativas. Correta. A cota de 17 sofre redução total de oito unidades, resultando no saldo individual de nove. Incorreta. 5 subtrai doze unidades da cota, o equivalente a três correções, e não duas. Incorreta. 25 soma oito unidades em vez de reconhecer que 7−11 é um valor negativo.",
+              "explicacoes": "As taxas líquidas valem 9 cada. O fundo disponível é 180−3×9=153; dividido por nove, dá 17 por equipe. As duas correções individuais somam 2×(7−11)=−8. O saldo final é 17−8=9; a correção individual ocorre após o rateio. Exemplo: Fundo 80, desconto comum 8, quatro equipes: cota inicial 18. Desafio: 11 unidades.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real lida Q-REAL-MAT-L07-0020; calibração Q-REAL-MAT-L03-0007; Interpretar detalhe relevante de Problemas com operações combinadas; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Ignorar a etapa da correção individual.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0020 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1667; triagem global condicionada ao CI.",
+              "curriculo": "MAT-01-005; Problemas com operações combinadas; classica; Interpretar detalhe relevante de Problemas com operações combinadas; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "- Q-MAT-01-005-2F-05 — gabarito C; Recomposição: 9×(9+8)+27=180. Verificação executada: 9. Referência Q-REAL-MAT-L07-0020; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0020 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-01-005: Prioridade: (1) agrupamentos; (2) potências e raízes, quando presentes; (3) multiplicação/divisão, na ordem; (4) adição/subtração, na ordem.; Parênteses precedem multiplicação e divisão; uma operação por equipe não pode ser rateada novamente.. Referências metodológicas Q-REAL-MAT-L07-0020, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "11 unidades.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-01-06",
+          "id": "Q-MAT-01-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-01-001-2F-06 — gabarito D; Coeficientes de √2: 5−5=0 e 3−2=1; C=−1 e D=−3,5. Verificação executada: D, C, A. Referência Q-REAL-MAT-L07-0020; calibração Q-REAL-MAT-L05-0003.",
+              "distratores": "Incorreta. Os três resultados são racionais, mas a sequência está em ordem decrescente, de zero até −3,5. Incorreta. Inclui B, cujo valor √2 é irracional, além de posicionar um valor positivo antes de negativos. Incorreta. C=−1 é maior que D=−3,5, logo não pode precedê-lo na ordem crescente. Correta. D é o menor racional, C vem em seguida e A é zero; B foi corretamente excluído. Incorreta. A=0 não pode ficar antes de C=−1 em uma lista ordenada do menor para o maior.",
+              "explicacoes": "A=5√2−5√2=0. B=3√2−2√2=√2, irracional. C=2/5−7/5=−1 e D=7/(−2)=−7/2. Eliminado B, a ordem crescente é −3,5<−1<0, isto é, D,C,A. Uma expressão que contém radical pode ter resultado racional. Exemplo: √12−2√3=0, natural na convenção adotada. Desafio: 2√3 é irracional.",
+              "metodologia": "Integrar conceitos em etapas; referência real lida Q-REAL-MAT-L07-0020; calibração Q-REAL-MAT-L05-0003; Integrar Números naturais, inteiros, racionais e reais a Ordem, comparação e reta numérica em duas etapas verificáveis, com resultado intermediário e conclusão.",
+              "dificuldade": "Integrar conceitos em etapas; Excluir toda expressão que contém uma raiz.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0020 e calibração Q-REAL-MAT-L05-0003; triagem entre os 28 itens: máximo Jaccard 0.1667; triagem global condicionada ao CI.",
+              "curriculo": "MAT-01-001; Números naturais, inteiros, racionais e reais; classica; Integrar Números naturais, inteiros, racionais e reais a Ordem, comparação e reta numérica em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "- Q-MAT-01-001-2F-06 — gabarito D; Coeficientes de √2: 5−5=0 e 3−2=1; C=−1 e D=−3,5. Verificação executada: D, C, A. Referência Q-REAL-MAT-L07-0020; calibração Q-REAL-MAT-L05-0003.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0020 e Q-REAL-MAT-L05-0003. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-01-001: N ⊂ Z ⊂ Q ⊂ R; irracionais são reais que não pertencem a Q. A definição de N adotada inclui o zero.; A simplificação de radicais pode produzir cancelamento exato; classifique antes de ordenar.. Referências metodológicas Q-REAL-MAT-L07-0020, calibração Q-REAL-MAT-L05-0003.",
+            "solucaoDesafio": "2√3 é irracional.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-01-07",
+          "id": "Q-MAT-01-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-01-002-2F-07 — gabarito E; Enumeração independente: saldos −3,0,−2,−1; elegíveis −2 e −1. Verificação executada: Posto D. Referência Q-REAL-MAT-L07-0020; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. A termina em −3, abaixo do limite inferior, o que impede sua classificação como elegível. Incorreta. B termina em zero, mas o parêntese à direita exclui esse extremo do intervalo de elegibilidade. Incorreta. C é elegível porque −2 está incluído; sua distância a zero, contudo, supera a de D. Incorreta. Dois postos são elegíveis, C e D, portanto a ausência de candidatos não é verdadeira. Correta. D termina em −1, dentro do intervalo, e sua distância a zero é menor que a de C.",
+              "explicacoes": "A=−8+11−6=−3; B=−2−7+9=0; C=5−11+4=−2; D=−6+4+1=−1. Só C e D pertencem a [−2,0). As distâncias a zero são 2 e 1. Logo D é escolhido; zero é excluído pelo extremo aberto. Exemplo: Entre −4,−1,0 em [−4,0), o mais próximo é −1. Desafio: Zero, extremo incluído.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real lida Q-REAL-MAT-L07-0020; calibração Q-REAL-MAT-L03-0007; Resolver situação nova sobre Ordem, comparação e reta numérica articulada a Adição e subtração com sinais em dados originais de atendimento, estoque ou planejamento, se pertinente; confrontar soluções plausíveis.",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Selecionar zero sem verificar o extremo aberto.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0020 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1667; triagem global condicionada ao CI.",
+              "curriculo": "MAT-01-002; Ordem, comparação e reta numérica; classica; Resolver situação nova sobre Ordem, comparação e reta numérica articulada a Adição e subtração com sinais em dados originais de atendimento, estoque ou planejamento, se pertinente; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "- Q-MAT-01-002-2F-07 — gabarito E; Enumeração independente: saldos −3,0,−2,−1; elegíveis −2 e −1. Verificação executada: Posto D. Referência Q-REAL-MAT-L07-0020; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0020 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-01-002: a > b quando a se encontra à direita de b na reta real; o sinal e a distância ao zero têm papéis distintos.; Intervalos semiabertos incluem apenas um extremo; a distância de x a zero é |x|.. Referências metodológicas Q-REAL-MAT-L07-0020, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "Zero, extremo incluído.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-02-01",
+          "id": "Q-MAT-02-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-02-001-2F-01 — gabarito B; Produtos cruzados: 136−120=16 e 15×17=255. Verificação executada: 16/255. Referência Q-REAL-MAT-L07-0001; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. 2/17 trata a diferença de denominadores como numerador, sem subtrair os valores representados pelas frações. Correta. O denominador comum é 255, os numeradores são 136 e 120 e a diferença é 16/255. Incorreta. 2/15 é a parcela adicionada, mas não quantifica o erro entre os dois resultados finais. Incorreta. 8/15 é o resultado correto da soma, não a diferença em relação ao valor registrado. Incorreta. 1/255 usa o denominador comum, porém o numerador deve refletir 136−120, isto é, dezesseis.",
+              "explicacoes": "A soma correta conserva o denominador comum: 6/15+2/15=8/15. A diferença para 8/17 é (8×17−8×15)/(15×17)=16/255. A fração é irredutível porque 16 e 255 não têm fator primo comum. Exemplo: 1/3+1/3=2/3, não 2/6. Desafio: 1/8.",
+              "metodologia": "Diferenciar conceitos próximos; referência real lida Q-REAL-MAT-L07-0001; calibração Q-REAL-MAT-L03-0007; Contrastar Frações equivalentes e simplificação com conceito próximo (Operações com frações e números mistos); exigir distinção por propriedade e aplicação.",
+              "dificuldade": "Diferenciar conceitos próximos; Alterar o denominador ao somar parcelas de mesma base.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0001 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1667; triagem global condicionada ao CI.",
+              "curriculo": "MAT-02-001; Frações equivalentes e simplificação; classica; Contrastar Frações equivalentes e simplificação com conceito próximo (Operações com frações e números mistos); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "- Q-MAT-02-001-2F-01 — gabarito B; Produtos cruzados: 136−120=16 e 15×17=255. Verificação executada: 16/255. Referência Q-REAL-MAT-L07-0001; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0001 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-02-001: a/b = (a×k)/(b×k), para b ≠ 0 e k ≠ 0. Simplificar é dividir ambos os termos por um divisor comum.; Equivalência exige multiplicar ou dividir ambos os termos pelo mesmo fator não nulo; somar é outra operação.. Referências metodológicas Q-REAL-MAT-L07-0001, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "1/8.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-02-02",
+          "id": "Q-MAT-02-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-02-003-2F-02 — gabarito D; Busca discreta: 4350+75k≤4800; k=6 atende e k=7 viola. Verificação executada: 6. Referência Q-REAL-MAT-L06-0013; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. Cinco doses consomem 375 mL e deixam 75 mL livres, suficientes para mais uma dose completa. Incorreta. Oito doses exigem 600 mL, superando a capacidade restante de 450 mL em 150 mL. Incorreta. Quatro doses usam 300 mL e ainda permitem acrescentar outras duas doses de 75 mL. Correta. Seis doses consomem exatamente 450 mL; acrescentar a sétima ultrapassaria a capacidade máxima do reservatório. Incorreta. Sete doses requerem 525 mL, excedendo o volume disponível em uma dose de 75 mL.",
+              "explicacoes": "Em mililitros, a capacidade é 4800 e as doses são 75 e 125. O volume previsto é 18×75+24×125=4350 mL. Restam 450 mL. Dividindo por 75, obtêm-se seis doses completas, que ocupam precisamente a capacidade restante. Exemplo: 1,2 L comportam oito doses de 0,15 L. Desafio: Sete, sobrando 0,07 L.",
+              "metodologia": "Aplicar em contexto inédito; referência real lida Q-REAL-MAT-L06-0013; calibração Q-REAL-MAT-L03-0007; Selecionar aplicação válida de Decimais finitos e valor posicional em dados originais de atendimento, estoque ou planejamento, se pertinente; explicitar dados e critérios de escolha.",
+              "dificuldade": "Aplicar em contexto inédito; Desalinhar as casas ou arredondar para cima quando há capacidade máxima.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L06-0013 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1667; triagem global condicionada ao CI.",
+              "curriculo": "MAT-02-003; Decimais finitos e valor posicional; classica; Selecionar aplicação válida de Decimais finitos e valor posicional em dados originais de atendimento, estoque ou planejamento, se pertinente; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "- Q-MAT-02-003-2F-02 — gabarito D; Busca discreta: 4350+75k≤4800; k=6 atende e k=7 viola. Verificação executada: 6. Referência Q-REAL-MAT-L06-0013; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L06-0013 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-02-003: A cada casa à direita da vírgula o valor posicional fica dez vezes menor: décimos, centésimos, milésimos.; Decimais finitos podem ser representados em unidades menores inteiras: três casas decimais de litro são mililitros.. Referências metodológicas Q-REAL-MAT-L06-0013, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "Sete, sobrando 0,07 L.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-02-03",
+          "id": "Q-MAT-02-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-02-004-2F-03 — gabarito C; Enumeração: 1/6,1/4,1/3,5/12,1/2; apenas denominadores 4 e 2 terminam. Verificação executada: 1 e 4. Referência Q-REAL-MAT-L07-0019; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. n=0 e n=3 produzem 2/12 e 5/12, conservando o fator 3 no denominador reduzido. Incorreta. n=4 funciona, mas n=2 dá 4/12=1/3, cuja representação é infinita periódica. Correta. n=1 e n=4 dão 3/12 e 6/12, cujos denominadores reduzidos são potências de dois. Incorreta. n=1 produz decimal finito, mas n=2 deixa a fração 1/3, uma dízima periódica. Incorreta. Inclui n=0, que mantém x=1/6; o denominador irredutível ainda possui o fator primo três.",
+              "explicacoes": "10x=1,666… e 100x=16,666…; subtraindo, 90x=15, então x=1/6. Logo y=(n+2)/12. Como 12=2²×3, o decimal será finito se o fator 3 for cancelado, ou seja, se 3 dividir n+2. Apenas n=1 e n=4 produzem 1/4 e 1/2. Exemplo: 3/12=1/4 é finito; 5/12 não é. Desafio: Somente n=2.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real lida Q-REAL-MAT-L07-0019; calibração Q-REAL-MAT-L03-0007; Examinar limites, requisitos ou caso-limite pertinente a Conversão entre fração, decimal e dízima; verificar qual condição altera a conclusão.",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Aplicar o critério antes de reduzir a fração.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0019 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1667; triagem global condicionada ao CI.",
+              "curriculo": "MAT-02-004; Conversão entre fração, decimal e dízima; classica; Examinar limites, requisitos ou caso-limite pertinente a Conversão entre fração, decimal e dízima; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "- Q-MAT-02-004-2F-03 — gabarito C; Enumeração: 1/6,1/4,1/3,5/12,1/2; apenas denominadores 4 e 2 terminam. Verificação executada: 1 e 4. Referência Q-REAL-MAT-L07-0019; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0019 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-02-004: Decimais finitos correspondem a frações com denominador potência de 10; dízimas periódicas também são racionais.; Uma fração irredutível tem decimal finito se e somente se seu denominador contém somente fatores primos 2 e/ou 5.. Referências metodológicas Q-REAL-MAT-L07-0019, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "Somente n=2.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-02-04",
+          "id": "Q-MAT-02-002-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-02-002-2F-04 — gabarito E; Checagem inversa: 3/2+5/6=7/3; 1/2×3/2=3/4; −3/20−2/5≠−5/4. Verificação executada: I e II, apenas.. Referência Q-REAL-MAT-L05-0002; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. II é correta, mas I também é verdadeira porque 14/6−5/6 resulta em 9/6. Incorreta. I procede; III erra o numerador da soma em vinte avos, que é −17, não −3. Incorreta. III é falsa devido à conversão do misto negativo, enquanto I e II são verdadeiras. Incorreta. Inclui III, que apresenta um resultado diferente de −17/20 após redução ao denominador comum vinte. Correta. A conversão de mistos em frações impróprias confirma I e II; a soma com sinal refuta III.",
+              "explicacoes": "I: 7/3−5/6=14/6−5/6=3/2, verdadeira. II: (3/4)×(2/3)=1/2, verdadeira. III: −5/4+2/5=(−25+8)/20=−17/20, falsa. O sinal negativo incide sobre o número misto inteiro, e o divisor fracionário é invertido na multiplicação. Exemplo: −2 1/3+1/3=−2. Desafio: 6.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real lida Q-REAL-MAT-L05-0002; calibração Q-REAL-MAT-L03-0007; Julgar proposições sobre Operações com frações e números mistos, com combinação de regra, condição e consequência; cada proposição deve ser independente.",
+              "dificuldade": "Julgar proposições parcialmente corretas; Negar apenas a parte inteira ou inverter a fração errada.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L05-0002 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1667; triagem global condicionada ao CI.",
+              "curriculo": "MAT-02-002; Operações com frações e números mistos; afirmacoes; Julgar proposições sobre Operações com frações e números mistos, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "- Q-MAT-02-002-2F-04 — gabarito E; Checagem inversa: 3/2+5/6=7/3; 1/2×3/2=3/4; −3/20−2/5≠−5/4. Verificação executada: I e II, apenas.. Referência Q-REAL-MAT-L05-0002; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L05-0002 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-02-002: Adição/subtração exigem denominador comum; multiplicação usa produtos dos termos; divisão multiplica pelo recíproco do divisor.; Converta mistos em frações impróprias; divida por fração não nula multiplicando pelo inverso.. Referências metodológicas Q-REAL-MAT-L05-0002, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "6.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-02-05",
+          "id": "Q-MAT-02-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-02-005-2F-05 — gabarito A; Conservação: saídas líquidas 300+120−60=360; 720−360=360. Verificação executada: 1/2. Referência Q-REAL-MAT-L06-0013; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Correta. O estoque final é 360 unidades, exatamente metade das 720 iniciais, após contabilizar a devolução. Incorreta. 5/12 representa 300 unidades, o saldo anterior à devolução das sessenta unidades ao almoxarifado. Incorreta. 7/12 corresponde ao saldo de 420 unidades imediatamente após a primeira transferência, antes das demais operações. Incorreta. 3/5 corresponderia a 432 unidades, superestimando o saldo final ao não respeitar as bases das etapas. Incorreta. 1/3 equivale a 240 unidades, mas as transferências e a devolução deixam 360 unidades.",
+              "explicacoes": "A primeira saída é 720×5/12=300, deixando 420. A segunda é 420×2/7=120, deixando 300. A devolução é 300/5=60, não uma fração do saldo inicial. O saldo é 360; 360/720=1/2. As três frações têm bases distintas. Exemplo: De 100, retire 1/5 e depois 1/4 do restante: ficam 60. Desafio: 160: 240−80−40+40.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real lida Q-REAL-MAT-L06-0013; calibração Q-REAL-MAT-L03-0007; Interpretar detalhe relevante de Problemas com partilhas e quantidades fracionárias; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Aplicar 2/7 ao total ou devolver uma fração do saldo errado.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L06-0013 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1667; triagem global condicionada ao CI.",
+              "curriculo": "MAT-02-005; Problemas com partilhas e quantidades fracionárias; classica; Interpretar detalhe relevante de Problemas com partilhas e quantidades fracionárias; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "- Q-MAT-02-005-2F-05 — gabarito A; Conservação: saídas líquidas 300+120−60=360; 720−360=360. Verificação executada: 1/2. Referência Q-REAL-MAT-L06-0013; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L06-0013 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-02-005: A fração a/b de um total T é (a/b)×T; o restante é T menos a parte. Frações sucessivas têm bases diferentes.; Em operações sucessivas, identifique o saldo de referência de cada fração.. Referências metodológicas Q-REAL-MAT-L06-0013, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "160: 240−80−40+40.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-02-06",
+          "id": "Q-MAT-02-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-02-001-2F-06 — gabarito D; Conferência em 36 partes: 15+14+4=33, e 4/36=1/9. Verificação executada: 1/9. Referência Q-REAL-MAT-L05-0002; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. 7/36 é o complemento de 29/36 até a unidade inteira, não até a meta estipulada. Incorreta. 1/36 é a diferença entre 5/6 e 29/36, mas a meta é maior, 11/12. Incorreta. 1/12 corresponde ao complemento da meta até a unidade, não à diferença entre execução e meta. Correta. A diferença entre 33/36 e 29/36 é 4/36, que reduz exatamente a 1/9. Incorreta. 2/9 equivale a 8/36, o dobro da diferença necessária, e ultrapassaria a meta estipulada.",
+              "explicacoes": "O denominador comum é 36. As parcelas são 15/36 e 14/36, total 29/36. A meta é 33/36. A diferença é 4/36=1/9 do total. Não se pede o complemento até o trabalho completo, mas até uma meta parcial. Exemplo: Meta 3/4, feito 1/2: faltam 1/4 do total. Desafio: 7/24.",
+              "metodologia": "Integrar conceitos em etapas; referência real lida Q-REAL-MAT-L05-0002; calibração Q-REAL-MAT-L03-0007; Integrar Frações equivalentes e simplificação a Operações com frações e números mistos em duas etapas verificáveis, com resultado intermediário e conclusão.",
+              "dificuldade": "Integrar conceitos em etapas; Confundir complemento até a unidade com diferença até a meta.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L05-0002 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1667; triagem global condicionada ao CI.",
+              "curriculo": "MAT-02-001; Frações equivalentes e simplificação; classica; Integrar Frações equivalentes e simplificação a Operações com frações e números mistos em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "- Q-MAT-02-001-2F-06 — gabarito D; Conferência em 36 partes: 15+14+4=33, e 4/36=1/9. Verificação executada: 1/9. Referência Q-REAL-MAT-L05-0002; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L05-0002 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-02-001: a/b = (a×k)/(b×k), para b ≠ 0 e k ≠ 0. Simplificar é dividir ambos os termos por um divisor comum.; Frações de um mesmo todo sem sobreposição somam-se por denominador comum; a meta pode ser parcial.. Referências metodológicas Q-REAL-MAT-L05-0002, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "7/24.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-02-07",
+          "id": "Q-MAT-02-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-02-003-2F-07 — gabarito B; Conservação: 2100+16×375+16×280+20=12600; 20<280. Verificação executada: 16 frascos; 0,02 L. Referência Q-REAL-MAT-L06-0013; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. Quinze frascos usam 4,2 L e deixam 0,30 L, suficientes para outro frasco completo de 0,28 L. Correta. Dezesseis frascos usam 4,48 L dos 4,5 L disponíveis, restando precisamente dois centésimos de litro. Incorreta. O número de frascos está correto, porém 0,20 L são 200 mL, dez vezes o resíduo efetivo. Incorreta. Dezessete frascos exigem 4,76 L, ultrapassando o volume disponível em vinte e seis centésimos de litro. Incorreta. Ignora a reserva: após os primeiros frascos restariam 6,6 L, permitindo 23 frascos e 0,16 L.",
+              "explicacoes": "A reserva é 12,6/6=2,1 L. Restam 10,5 L; os primeiros 16 frascos usam 16×0,375=6 L, deixando 4,5 L. Em mL, 4500=16×280+20. São 16 frascos completos e sobram 20 mL=0,02 L. A reserva não integra o resíduo. Exemplo: 1030 mL em frascos de 250 mL: quatro, resto 30 mL. Desafio: Cinco frascos e 0,05 L.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real lida Q-REAL-MAT-L06-0013; calibração Q-REAL-MAT-L03-0007; Resolver situação nova sobre Decimais finitos e valor posicional articulada a Operações com frações e números mistos em dados originais de atendimento, estoque ou planejamento, se pertinente; confrontar soluções plausíveis.",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Misturar reserva com resíduo ou deslocar a vírgula.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L06-0013 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1667; triagem global condicionada ao CI.",
+              "curriculo": "MAT-02-003; Decimais finitos e valor posicional; classica; Resolver situação nova sobre Decimais finitos e valor posicional articulada a Operações com frações e números mistos em dados originais de atendimento, estoque ou planejamento, se pertinente; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "- Q-MAT-02-003-2F-07 — gabarito B; Conservação: 2100+16×375+16×280+20=12600; 20<280. Verificação executada: 16 frascos; 0,02 L. Referência Q-REAL-MAT-L06-0013; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L06-0013 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-02-003: A cada casa à direita da vírgula o valor posicional fica dez vezes menor: décimos, centésimos, milésimos.; Em divisão em recipientes completos, o resto é não negativo e menor que a capacidade unitária.. Referências metodológicas Q-REAL-MAT-L06-0013, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "Cinco frascos e 0,05 L.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-056",
+      "disciplina": "mat",
+      "modulos": [
+        "MAT-03",
+        "MAT-04"
+      ],
+      "arquivos": [
+        "disciplinas/mat/js/data/expansao-2f/dif-056.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-MAT-03-01",
+          "id": "Q-MAT-03-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-03-001-2F-01 — gabarito D; Cálculo decimal: (1/8)²×256=4 e 0,002²/0,000001=4. Verificação executada: A é igual a B; 4×10⁻⁵. Referência Q-REAL-MAT-L04-0011; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. A expressão científica está correta, mas B também vale quatro, logo A não supera B. Incorreta. A igualdade está correta, porém o expoente −4 aumenta a quantidade pretendida em dez vezes. Incorreta. A não é menor que B; o coeficiente dois ignora a elevação de dois ao quadrado. Correta. Ambas as expressões valem quatro; o produto por 10⁻⁵ mantém o coeficiente quatro e o expoente −5. Incorreta. Iguala corretamente A e B, mas o expoente seis em vez de menos cinco altera o produto em onze ordens decimais.",
+              "explicacoes": "(2⁻³)²=2⁻⁶, então A=2²=4. Em B, a potência de produto dá 2²×10⁻⁶÷10⁻⁶=4. Logo A=B e o produto por 10⁻⁵ é 4×10⁻⁵, com coeficiente já normalizado. Exemplo: (3⁻²)²×3⁵=3. Desafio: 10⁻²=0,01.",
+              "metodologia": "Diferenciar conceitos próximos; referência real lida Q-REAL-MAT-L04-0011; calibração Q-REAL-MAT-L03-0007; Contrastar Propriedades de potências e expoentes inteiros com conceito próximo (Potências de dez e notação científica); exigir distinção por propriedade e aplicação.",
+              "dificuldade": "Diferenciar conceitos próximos; Somar expoentes na potência de potência.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L04-0011 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1667; triagem global condicionada ao CI.",
+              "curriculo": "MAT-03-001; Propriedades de potências e expoentes inteiros; classica; Contrastar Propriedades de potências e expoentes inteiros com conceito próximo (Potências de dez e notação científica); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "- Q-MAT-03-001-2F-01 — gabarito D; Cálculo decimal: (1/8)²×256=4 e 0,002²/0,000001=4. Verificação executada: A é igual a B; 4×10⁻⁵. Referência Q-REAL-MAT-L04-0011; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L04-0011 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-03-001: Para base a não nula: aᵐ·aⁿ=aᵐ⁺ⁿ, aᵐ/aⁿ=aᵐ⁻ⁿ, (aᵐ)ⁿ=aᵐⁿ, a⁰=1 e a⁻ⁿ=1/aⁿ.; Para bases não nulas, potência de potência multiplica expoentes e divisão de potências de mesma base subtrai expoentes.. Referências metodológicas Q-REAL-MAT-L04-0011, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "10⁻²=0,01.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-03-02",
+          "id": "Q-MAT-03-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-03-003-2F-02 — gabarito A; 3000000000−320000×2500×3=600000000. Verificação executada: 6×10⁸ bytes. Referência Q-REAL-MAT-L04-0011; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Correta. Três cópias consomem 2400000000 bytes, deixando exatamente 600000000 bytes até o limite informado. Incorreta. 2,2×10⁹ bytes seriam o saldo após apenas uma cópia, ignorando as duas cópias adicionais. Incorreta. 6×10⁹ bytes excedem o próprio limite de 3×10⁹, indicando deslocamento incorreto da potência decimal. Incorreta. 1,6×10⁹ bytes é o volume de duas cópias, não a capacidade livre depois de três. Incorreta. 2,4×10⁹ bytes é a ocupação total, que ainda precisa ser subtraída do limite.",
+              "explicacoes": "Uma cópia ocupa (3,2×2,5)×10⁸=8×10⁸ bytes. Três cópias ocupam 24×10⁸=2,4×10⁹ bytes. A diferença para o limite é 3×10⁹−2,4×10⁹=0,6×10⁹=6×10⁸ bytes, em notação científica normalizada. Exemplo: Dois lotes de 4×10⁶ bytes ocupam 8×10⁶ bytes. Desafio: 1,4×10⁷ bytes.",
+              "metodologia": "Aplicar em contexto inédito; referência real lida Q-REAL-MAT-L04-0011; calibração Q-REAL-MAT-L03-0007; Selecionar aplicação válida de Potências de dez e notação científica em dados originais de atendimento, estoque ou planejamento, se pertinente; explicitar dados e critérios de escolha.",
+              "dificuldade": "Aplicar em contexto inédito; Confundir ocupação com capacidade livre.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L04-0011 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1667; triagem global condicionada ao CI.",
+              "curriculo": "MAT-03-003; Potências de dez e notação científica; classica; Selecionar aplicação válida de Potências de dez e notação científica em dados originais de atendimento, estoque ou planejamento, se pertinente; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "- Q-MAT-03-003-2F-02 — gabarito A; 3000000000−320000×2500×3=600000000. Verificação executada: 6×10⁸ bytes. Referência Q-REAL-MAT-L04-0011; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L04-0011 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-03-003: Notação científica: a×10ⁿ, com 1≤|a|<10 e expoente inteiro n. Mover a vírgula muda n na direção oposta.; Multiplicação em notação científica multiplica coeficientes e soma expoentes; subtração exige expoentes iguais.. Referências metodológicas Q-REAL-MAT-L04-0011, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "1,4×10⁷ bytes.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-03-03",
+          "id": "Q-MAT-03-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-03-004-2F-03 — gabarito B; Teste de ramos e domínio: x=3,4,5 dão 0, indefinida, 2. Verificação executada: E=0 se x<4; E=2 se x>4; indefinida em x=4.. Referência Q-REAL-MAT-L04-0011; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. Substitui √u² por u mesmo quando u é negativo, além de ignorar a divisão por zero. Correta. O módulo produz quociente negativo à esquerda de quatro e positivo à direita; quatro fica fora do domínio. Incorreta. Inverte os sinais do quociente: o numerador é não negativo, enquanto o denominador muda de sinal. Incorreta. O termo de expoente zero vale um quando definido, mas o quociente também contribui com mais ou menos um. Incorreta. Inclui x=4 no primeiro caso, embora a expressão original contenha divisão por zero e base zero elevada a zero.",
+              "explicacoes": "Para x≠4, √((x−4)²)=|x−4| e (x−4)⁰=1. Se x<4, o quociente é −1 e E=0; se x>4, é 1 e E=2. Em x=4, o denominador é zero e a expressão original não está definida. A regra do expoente zero exige base não nula. Exemplo: √((−7)²)=7. Desafio: −1.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real lida Q-REAL-MAT-L04-0011; calibração Q-REAL-MAT-L03-0007; Examinar limites, requisitos ou caso-limite pertinente a Operações com expressões de potências e raízes; verificar qual condição altera a conclusão.",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Cancelar raiz e quadrado sem preservar módulo e domínio.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L04-0011 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1667; triagem global condicionada ao CI.",
+              "curriculo": "MAT-03-004; Operações com expressões de potências e raízes; classica; Examinar limites, requisitos ou caso-limite pertinente a Operações com expressões de potências e raízes; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "- Q-MAT-03-004-2F-03 — gabarito B; Teste de ramos e domínio: x=3,4,5 dão 0, indefinida, 2. Verificação executada: E=0 se x<4; E=2 se x>4; indefinida em x=4.. Referência Q-REAL-MAT-L04-0011; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L04-0011 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-03-004: Agrupamentos primeiro, depois potências e raízes; em seguida produtos e divisões da esquerda para a direita; por fim somas e subtrações.; A raiz quadrada principal de u² é |u|; a divisão por zero não está definida.. Referências metodológicas Q-REAL-MAT-L04-0011, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "−1.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-03-04",
+          "id": "Q-MAT-03-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-03-005-2F-04 — gabarito C; Arredondamento de log10 dos três valores: 4, −2 e 6. Verificação executada: I e II, apenas.. Referência Q-REAL-MAT-L04-0011; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. I é verdadeira, mas II também procede porque 3,2 ultrapassa o limiar logarítmico de raiz de dez. Incorreta. II está correta; III erra a ordem da soma, e I deve integrar o conjunto de proposições verdadeiras. Correta. I e II ficam em lados opostos do limiar; a soma em III exige elevar o expoente para seis. Incorreta. I procede, porém III mantém indevidamente a potência dez elevada a cinco após obter coeficiente 9,6. Incorreta. A inclusão de III contradiz a convenção de arredondamento logarítmico explicitada no enunciado da questão.",
+              "explicacoes": "√10≈3,1623. I é verdadeira porque 3,1<√10. II é verdadeira porque 3,2>√10, elevando o expoente de −3 para −2. III é falsa: a soma vale 9,6×10⁵, cujo coeficiente supera √10, logo a ordem é 10⁶. A regra é aplicada após operar. Exemplo: 2×10⁷ tem ordem 10⁷; 4×10⁷ tem ordem 10⁸. Desafio: 10⁻⁴, pois 2,9²<10.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real lida Q-REAL-MAT-L04-0011; calibração Q-REAL-MAT-L03-0007; Julgar proposições sobre Ordens de grandeza e estimativas numéricas, com combinação de regra, condição e consequência; cada proposição deve ser independente.",
+              "dificuldade": "Julgar proposições parcialmente corretas; Aplicar o limiar antes de somar.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L04-0011 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1667; triagem global condicionada ao CI.",
+              "curriculo": "MAT-03-005; Ordens de grandeza e estimativas numéricas; afirmacoes; Julgar proposições sobre Ordens de grandeza e estimativas numéricas, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "- Q-MAT-03-005-2F-04 — gabarito C; Arredondamento de log10 dos três valores: 4, −2 e 6. Verificação executada: I e II, apenas.. Referência Q-REAL-MAT-L04-0011; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L04-0011 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-03-005: Uma estimativa usa arredondamentos controlados e limites conhecidos. Em notação científica, o expoente organiza comparações de escala.; Na escala logarítmica, a fronteira entre potências consecutivas é √10 vezes a menor.. Referências metodológicas Q-REAL-MAT-L04-0011, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "10⁻⁴, pois 2,9²<10.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-03-05",
+          "id": "Q-MAT-03-002-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-03-002-2F-05 — gabarito E; Valor aproximado independente: 8,4853−4,2426−2≈2,2426. Verificação executada: Entre 2 e 3. Referência Q-REAL-MAT-L04-0011; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. Para T estar entre zero e um, 3√2 deveria ficar entre dois e três, contrariando √2>4/3. Incorreta. T supera dois, pois 3√2>4; a alternativa subestima a diferença dos radicais simplificados. Incorreta. T é menor que três porque 3√2<5; elevar 5/3 ao quadrado confirma esse limite. Incorreta. O intervalo exigiria 3√2>6, ou √2>2, o que é falso para a raiz principal de dois. Correta. A diferença de radicais é 3√2, a raiz cúbica contribui com −2, e os limites dão 2<T<3.",
+              "explicacoes": "√72=6√2 e √18=3√2. ∛(−216)=−6; o último termo vale −2. Portanto T=3√2−2. Como 16/9<2<25/9, segue 4/3<√2<5/3. Multiplicando por três e subtraindo dois, 2<T<3. A determinação do intervalo é exata. Exemplo: √48−√12=2√3, entre 3 e 4. Desafio: 3 e 4.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real lida Q-REAL-MAT-L04-0011; calibração Q-REAL-MAT-L03-0007; Interpretar detalhe relevante de Raízes quadradas, cúbicas e simplificações; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Tratar √a−√b como √(a−b).; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L04-0011 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1667; triagem global condicionada ao CI.",
+              "curriculo": "MAT-03-002; Raízes quadradas, cúbicas e simplificações; classica; Interpretar detalhe relevante de Raízes quadradas, cúbicas e simplificações; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "- Q-MAT-03-002-2F-05 — gabarito E; Valor aproximado independente: 8,4853−4,2426−2≈2,2426. Verificação executada: Entre 2 e 3. Referência Q-REAL-MAT-L04-0011; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L04-0011 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-03-002: √x indica a raiz quadrada principal (não negativa) de x≥0; ∛x pode ser negativa; √(a²)=|a| para a real.; Radicais semelhantes combinam-se por coeficientes; raízes ímpares preservam o sinal do radicando.. Referências metodológicas Q-REAL-MAT-L04-0011, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "3 e 4.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-03-06",
+          "id": "Q-MAT-03-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-03-001-2F-06 — gabarito C; 0,005³/0,000025=0,005; vezes 4000000=20000. Verificação executada: 2×10⁴. Referência Q-REAL-MAT-L04-0011; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. 2×10³ perde um fator dez ao normalizar o coeficiente 20, que exige aumentar o expoente. Incorreta. 5×10⁻³ é apenas o resultado intermediário C, antes da multiplicação por quatro milhões. Correta. O valor intermediário 0,005 multiplicado por 4000000 produz 20000, isto é, 2×10⁴ na escrita normalizada. Incorreta. 2×10⁵ excede o resultado em dez vezes, equivalendo a uma normalização adicional que não existe. Incorreta. 2×10⁻⁶ mantém um expoente negativo, embora a multiplicação final por quatro milhões produza um inteiro positivo de cinco algarismos.",
+              "explicacoes": "O cubo vale 125×10⁻⁹. Dividindo por 2,5×10⁻⁵, obtém-se 50×10⁻⁴=5×10⁻³. Depois, 5×4×10⁻³⁺⁶=20×10³=2×10⁴. Ao normalizar o coeficiente 20 para 2, aumenta-se o expoente em uma unidade. Exemplo: (2×10⁻²)²=4×10⁻⁴. Desafio: 10⁻¹=0,1.",
+              "metodologia": "Integrar conceitos em etapas; referência real lida Q-REAL-MAT-L04-0011; calibração Q-REAL-MAT-L03-0007; Integrar Propriedades de potências e expoentes inteiros a Potências de dez e notação científica em duas etapas verificáveis, com resultado intermediário e conclusão.",
+              "dificuldade": "Integrar conceitos em etapas; Elevar só um fator ao cubo.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L04-0011 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1667; triagem global condicionada ao CI.",
+              "curriculo": "MAT-03-001; Propriedades de potências e expoentes inteiros; classica; Integrar Propriedades de potências e expoentes inteiros a Potências de dez e notação científica em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "- Q-MAT-03-001-2F-06 — gabarito C; 0,005³/0,000025=0,005; vezes 4000000=20000. Verificação executada: 2×10⁴. Referência Q-REAL-MAT-L04-0011; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L04-0011 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-03-001: Para base a não nula: aᵐ·aⁿ=aᵐ⁺ⁿ, aᵐ/aⁿ=aᵐ⁻ⁿ, (aᵐ)ⁿ=aᵐⁿ, a⁰=1 e a⁻ⁿ=1/aⁿ.; Potência de produto eleva todos os fatores; divisão de potências de dez subtrai expoentes.. Referências metodológicas Q-REAL-MAT-L04-0011, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "10⁻¹=0,1.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-03-07",
+          "id": "Q-MAT-03-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-03-003-2F-07 — gabarito E; √0,00000144=0,0012; 0,0012×2,5×800=2,4. Verificação executada: 2,4×10⁰. Referência Q-REAL-MAT-L04-0011; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. 2,4×10⁻³ é mil vezes menor que a soma e não incorpora corretamente os oitocentos sensores. Incorreta. 3×10⁻³ representa o limite de um sensor, e não a soma dos limites de todos eles. Incorreta. 2,4×10² corresponde a 240 unidades, cem vezes o valor de 0,003 multiplicado por 800. Incorreta. 2,4×10⁻¹ perde um fator dez ao normalizar o coeficiente 24 sem compensar adequadamente o expoente. Correta. Cada limite é 0,003 unidade; multiplicá-lo por oitocentos produz exatamente 2,4 unidades ao todo.",
+              "explicacoes": "A raiz da variância é √1,44×√10⁻⁶=1,2×10⁻³ unidades. O limite individual é 2,5×1,2×10⁻³=3×10⁻³. A soma de 800 limites vale 24×10⁻¹=2,4×10⁰ unidades. O comando exige soma aritmética, não variância combinada. Exemplo: √(9×10⁻⁸)=3×10⁻⁴. Desafio: 2×10⁻².",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real lida Q-REAL-MAT-L04-0011; calibração Q-REAL-MAT-L03-0007; Resolver situação nova sobre Potências de dez e notação científica articulada a Operações com expressões de potências e raízes em dados originais de atendimento, estoque ou planejamento, se pertinente; confrontar soluções plausíveis.",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Confundir a unidade da variância com a da raiz.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L04-0011 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1667; triagem global condicionada ao CI.",
+              "curriculo": "MAT-03-003; Potências de dez e notação científica; classica; Resolver situação nova sobre Potências de dez e notação científica articulada a Operações com expressões de potências e raízes em dados originais de atendimento, estoque ou planejamento, se pertinente; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "- Q-MAT-03-003-2F-07 — gabarito E; √0,00000144=0,0012; 0,0012×2,5×800=2,4. Verificação executada: 2,4×10⁰. Referência Q-REAL-MAT-L04-0011; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L04-0011 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-03-003: Notação científica: a×10ⁿ, com 1≤|a|<10 e expoente inteiro n. Mover a vírgula muda n na direção oposta.; Para radicandos positivos, √(ab)=√a√b; a raiz de potência de dez de expoente par divide esse expoente por dois.. Referências metodológicas Q-REAL-MAT-L04-0011, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "2×10⁻².",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-04-01",
+          "id": "Q-MAT-04-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-04-001-2F-01 — gabarito B; Enumeração de 408+10a: apenas 408 satisfaz as três condições. Verificação executada: 34. Referência Q-REAL-MAT-L07-0002; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. Trinta e nove caixas correspondem a 468 peças, cujo código é divisível por nove pois os algarismos somam dezoito. Correta. O único código admissível é 408, que satisfaz as três condições e permite 34 caixas de doze peças. Incorreta. Trinta e seis caixas totalizam 432 peças, número que não possui o formato decimal 4a8 exigido. Incorreta. Trinta e duas caixas totalizam 384 peças, abaixo de qualquer código com centena quatro e unidade oito. Incorreta. Trinta e oito caixas totalizam 456 peças, número que não termina em oito, contrariando o código.",
+              "explicacoes": "Divisibilidade por 4 exige final a8 múltiplo de 4, logo a é par. Por 6, exige-se paridade e soma 12+a múltipla de 3. Entre os pares, a=0 ou 6. a=6 gera soma 18 e divisibilidade por 9, proibida. Assim a=0; 408/12=34 caixas. Exemplo: 216 é divisível por 6,4,9; falha na proibição de múltiplos de nove. Desafio: a=3.",
+              "metodologia": "Diferenciar conceitos próximos; referência real lida Q-REAL-MAT-L07-0002; calibração Q-REAL-MAT-L03-0007; Contrastar Critérios de divisibilidade com conceito próximo (Problemas de ciclos, agrupamentos e repartições); exigir distinção por propriedade e aplicação.",
+              "dificuldade": "Diferenciar conceitos próximos; Esquecer a exclusão de múltiplos de nove.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0002 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1667; triagem global condicionada ao CI.",
+              "curriculo": "MAT-04-001; Critérios de divisibilidade; classica; Contrastar Critérios de divisibilidade com conceito próximo (Problemas de ciclos, agrupamentos e repartições); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "- Q-MAT-04-001-2F-01 — gabarito B; Enumeração de 408+10a: apenas 408 satisfaz as três condições. Verificação executada: 34. Referência Q-REAL-MAT-L07-0002; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0002 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-04-001: Critérios: por 2 (último algarismo par), 3/9 (soma dos algarismos múltipla de 3/9), 4 (últimos dois algarismos), 5 (termina em 0 ou 5), 6 (por 2 e 3) e 10 (termina em 0).; Divisibilidade por seis equivale a divisibilidade por dois e três; por quatro depende dos dois últimos algarismos.. Referências metodológicas Q-REAL-MAT-L07-0002, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "a=3.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-04-02",
+          "id": "Q-MAT-04-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-04-002-2F-02 — gabarito D; Divisores válidos de 720: 10,20,40,80,30,60,120,240. Verificação executada: 8. Referência Q-REAL-MAT-L07-0002; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. Seis contariam somente três dos quatro expoentes positivos possíveis de dois combinados com os dois de três. Incorreta. Dez corresponderiam a admitir cinco expoentes de dois, incluindo zero, que gera identificadores ímpares proibidos. Incorreta. Dezesseis permitiriam duas escolhas para o expoente de cinco, incluindo zero, que elimina a divisibilidade exigida. Correta. Quatro escolhas de a, duas de b e uma de c geram oito identificadores distintos pela fatoração única. Incorreta. Doze admitiriam b=2, incluindo divisores múltiplos de nove, expressamente proibidos pela condição do enunciado.",
+              "explicacoes": "Um divisor tem forma 2ᵃ3ᵇ5ᶜ, com 0≤a≤4, 0≤b≤2 e 0≤c≤1. A paridade exige a=1,2,3,4; múltiplo de cinco exige c=1; não múltiplo de nove exige b=0 ou 1. Há 4×2×1=8 escolhas distintas pela fatoração única. Exemplo: Divisores pares de 2³×3: 3×2=6. Desafio: Quatro.",
+              "metodologia": "Aplicar em contexto inédito; referência real lida Q-REAL-MAT-L07-0002; calibração Q-REAL-MAT-L03-0007; Selecionar aplicação válida de Números primos e fatoração em dados originais de atendimento, estoque ou planejamento, se pertinente; explicitar dados e critérios de escolha.",
+              "dificuldade": "Aplicar em contexto inédito; Contar expoente zero de primo obrigatório.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0002 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1667; triagem global condicionada ao CI.",
+              "curriculo": "MAT-04-002; Números primos e fatoração; classica; Selecionar aplicação válida de Números primos e fatoração em dados originais de atendimento, estoque ou planejamento, se pertinente; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "- Q-MAT-04-002-2F-02 — gabarito D; Divisores válidos de 720: 10,20,40,80,30,60,120,240. Verificação executada: 8. Referência Q-REAL-MAT-L07-0002; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0002 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-04-002: Um primo tem exatamente dois divisores positivos distintos: 1 e ele próprio. O número 1 não é primo. A fatoração de um inteiro positivo maior que 1 em primos é única, salvo a ordem.; Divisores correspondem a escolhas independentes de expoentes entre zero e os expoentes da fatoração.. Referências metodológicas Q-REAL-MAT-L07-0002, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "Quatro.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-04-03",
+          "id": "Q-MAT-04-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-04-003-2F-03 — gabarito C; Busca minuto a minuto de 101 a 172: primeiro t com t%18=0 e (t−6)%24=0 é 126. Verificação executada: 126 minutos. Referência Q-REAL-MAT-L07-0002; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. 108 é múltiplo de 18, mas 108−6=102 não é múltiplo de 24, logo B não emite. Incorreta. 120 não é múltiplo de 18 e tampouco satisfaz a fase inicial de seis minutos do sistema B. Correta. 126 é múltiplo de 18 e 126−6=120 é múltiplo de 24; a coincidência anterior foi 54. Incorreta. 144 é múltiplo comum dos períodos, mas não respeita a fase inicial de seis minutos do sistema B. Incorreta. 150 pertence à sequência de B porque 150−6=144, mas não pertence à sequência de A.",
+              "explicacoes": "A exige t múltiplo de 18; B exige t=6+24k, k≥0. A primeira coincidência ocorre em 54, pois 54−6=48 é múltiplo de 24. Coincidências repetem-se a cada MMC(18,24)=72, por 18=2×3² e 24=2³×3. Assim t=54+72j, e o primeiro valor após 100 é 126. Exemplo: Períodos 6 e 8, fase 2 no segundo: coincidem em 18 e depois a cada 24. Desafio: 8 minutos.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real lida Q-REAL-MAT-L07-0002; calibração Q-REAL-MAT-L03-0007; Examinar limites, requisitos ou caso-limite pertinente a Mínimo múltiplo comum (MMC); verificar qual condição altera a conclusão.",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Usar múltiplo comum como se ambos partissem de zero.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0002 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1667; triagem global condicionada ao CI.",
+              "curriculo": "MAT-04-003; Mínimo múltiplo comum (MMC); classica; Examinar limites, requisitos ou caso-limite pertinente a Mínimo múltiplo comum (MMC); verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "- Q-MAT-04-003-2F-03 — gabarito C; Busca minuto a minuto de 101 a 172: primeiro t com t%18=0 e (t−6)%24=0 é 126. Verificação executada: 126 minutos. Referência Q-REAL-MAT-L07-0002; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0002 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-04-003: O MMC(a,b) é o menor inteiro positivo divisível por ambos; obtém-se, na fatoração, escolhendo os maiores expoentes de cada primo.; O MMC determina o intervalo entre coincidências existentes; fases diferentes exigem uma coincidência inicial.. Referências metodológicas Q-REAL-MAT-L07-0002, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "8 minutos.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-04-04",
+          "id": "Q-MAT-04-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-04-004-2F-04 — gabarito A; Euclides: MDC(126,84)=42; MDC(70,42)=14; MDC(154,112)=14. Verificação executada: I e II, apenas.. Referência Q-REAL-MAT-L07-0002; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Correta. I e II decorrem das fatorações; III é falsa, pois os novos estoques têm MDC igual a catorze. Incorreta. I está correta, mas o MDC de 42 com 70 também é 14, tornando II verdadeira. Incorreta. II é válida; III não é, pois 42 não divide 112 nem 154, e I deve ser considerada. Incorreta. I procede, mas III confunde preservação da diferença com preservação do MDC e exclui indevidamente II. Incorreta. A combinação inclui III, contrariada pelo cálculo do MDC de 112 e 154, igual a catorze.",
+              "explicacoes": "84=2²×3×7 e 126=2×3²×7, então MDC=2×3×7=42, confirmando I. Com 70=2×5×7, o MDC é 14, confirmando II. Após somar 28, temos 112=2⁴×7 e 154=2×7×11, com MDC 14. III é falsa: a mesma adição preserva a diferença, não necessariamente o MDC. Exemplo: MDC(12,18)=6; MDC(13,19)=1. Desafio: 12.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real lida Q-REAL-MAT-L07-0002; calibração Q-REAL-MAT-L03-0007; Julgar proposições sobre Máximo divisor comum (MDC), com combinação de regra, condição e consequência; cada proposição deve ser independente.",
+              "dificuldade": "Julgar proposições parcialmente corretas; Supor que adicionar o mesmo valor preserva MDC.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0002 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1667; triagem global condicionada ao CI.",
+              "curriculo": "MAT-04-004; Máximo divisor comum (MDC); afirmacoes; Julgar proposições sobre Máximo divisor comum (MDC), com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "- Q-MAT-04-004-2F-04 — gabarito A; Euclides: MDC(126,84)=42; MDC(70,42)=14; MDC(154,112)=14. Verificação executada: I e II, apenas.. Referência Q-REAL-MAT-L07-0002; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0002 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-04-004: MDC(a,b) é o maior inteiro positivo que divide ambos; na fatoração, selecionam-se os fatores primos comuns com seus menores expoentes.; MDC seleciona fatores comuns com menores expoentes; MDC(a,b,c)=MDC(MDC(a,b),c).. Referências metodológicas Q-REAL-MAT-L07-0002, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "12.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-04-05",
+          "id": "Q-MAT-04-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-04-005-2F-05 — gabarito D; Enumeração dos múltiplos de seis até 42: apenas 6,12,30 dividem todos. Verificação executada: 30. Referência Q-REAL-MAT-L07-0002; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. 42 é múltiplo de seis e respeita o limite, mas não divide os três estoques sem sobras. Incorreta. 36 respeita o limite e a condição de múltiplo de seis, mas não divide 120 nem 300. Incorreta. 60 é o máximo sem a restrição de transporte, mas supera a capacidade máxima de 42 kits. Correta. 30 divide os três estoques, é múltiplo de seis e nenhum divisor admissível maior respeita o limite. Incorreta. 24 é múltiplo de seis e divide 120, porém não divide 180 nem 300 sem sobras.",
+              "explicacoes": "O número k divide 120,180,300, logo divide MDC(120,180,300)=60. Os divisores de 60 múltiplos de seis são 6,12,30,60. Com o limite 42, o máximo é 30. Cada kit contém 4 peças A, 6 B e 10 C, confirmando que não há sobras. Exemplo: Estoques 48 e 72, limite 15 e múltiplo de 4: máximo 12 kits. Desafio: 15 kits.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real lida Q-REAL-MAT-L07-0002; calibração Q-REAL-MAT-L03-0007; Interpretar detalhe relevante de Problemas de ciclos, agrupamentos e repartições; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Selecionar o MDC sem aplicar o limite.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0002 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1667; triagem global condicionada ao CI.",
+              "curriculo": "MAT-04-005; Problemas de ciclos, agrupamentos e repartições; classica; Interpretar detalhe relevante de Problemas de ciclos, agrupamentos e repartições; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "- Q-MAT-04-005-2F-05 — gabarito D; Enumeração dos múltiplos de seis até 42: apenas 6,12,30 dividem todos. Verificação executada: 30. Referência Q-REAL-MAT-L07-0002; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0002 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-04-005: MMC procura o primeiro múltiplo comum positivo, útil para simultaneidade periódica. MDC procura o maior divisor comum, útil para particionar sem sobra com a maior quantidade de grupos.; O número de kits idênticos deve dividir cada estoque; restrições adicionais podem reduzir o máximo.. Referências metodológicas Q-REAL-MAT-L07-0002, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "15 kits.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-04-06",
+          "id": "Q-MAT-04-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-04-001-2F-06 — gabarito B; Enumeração de 2706+10a: só 2736 é divisível por 9 e 4; 114×24=2736. Verificação executada: 114. Referência Q-REAL-MAT-L07-0002; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. 113 embalagens acomodam 2712 unidades, deixando 24 unidades que cabem em uma embalagem adicional completa. Correta. O algarismo recuperado é três, e 114 embalagens de 24 unidades acomodam exatamente as 2736 unidades. Incorreta. 116 embalagens completas exigiriam 2784 unidades, 48 a mais do que a quantidade recuperada da etiqueta. Incorreta. 112 embalagens comportariam 2688 unidades, restando 48 unidades suficientes para mais duas embalagens completas. Incorreta. 115 embalagens completas exigiriam 2760 unidades, excedendo o estoque recuperado em uma embalagem de 24 unidades.",
+              "explicacoes": "A soma dos algarismos é 15+a. Para ser múltiplo de 9 com 0≤a≤9, deve ser 18, logo a=3. O final 36 é divisível por 4. O número é 2736; 2736/24=114. A divisibilidade por 24 requer também divisibilidade por 8, que se verifica por 736/8=92. Exemplo: 432 é divisível por 9,4,24 e gera 18 embalagens. Desafio: a=3: 1332 tem soma 9 e final 32.",
+              "metodologia": "Integrar conceitos em etapas; referência real lida Q-REAL-MAT-L07-0002; calibração Q-REAL-MAT-L03-0007; Integrar Critérios de divisibilidade a Problemas de ciclos, agrupamentos e repartições em duas etapas verificáveis, com resultado intermediário e conclusão.",
+              "dificuldade": "Integrar conceitos em etapas; Supor que divisibilidade por 9 e 4 basta para divisibilidade por 24.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0002 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1667; triagem global condicionada ao CI.",
+              "curriculo": "MAT-04-001; Critérios de divisibilidade; classica; Integrar Critérios de divisibilidade a Problemas de ciclos, agrupamentos e repartições em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "- Q-MAT-04-001-2F-06 — gabarito B; Enumeração de 2706+10a: só 2736 é divisível por 9 e 4; 114×24=2736. Verificação executada: 114. Referência Q-REAL-MAT-L07-0002; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0002 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-04-001: Critérios: por 2 (último algarismo par), 3/9 (soma dos algarismos múltipla de 3/9), 4 (últimos dois algarismos), 5 (termina em 0 ou 5), 6 (por 2 e 3) e 10 (termina em 0).; Critérios de divisibilidade recuperam algarismos; divisibilidade por 24 exige divisibilidade por 3 e 8.. Referências metodológicas Q-REAL-MAT-L07-0002, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "a=3: 1332 tem soma 9 e final 32.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-04-07",
+          "id": "Q-MAT-04-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-04-002-2F-07 — gabarito E; Varredura de 300 a 450 com fatoração restrita, múltiplo de 12 e contagem de divisores seleciona 360. Verificação executada: 24. Referência Q-REAL-MAT-L07-0002; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. Vinte grupos correspondem a N=300=2²×3×5², contrariando o expoente fixo do fator primo cinco. Incorreta. Vinte e oito grupos exigem 420 peças, número que contém o fator primo sete, ausente da fatoração especificada. Incorreta. Trinta grupos representam 450=2×3²×5², que não é múltiplo de doze e tem expoente de cinco diferente. Incorreta. Vinte e dois grupos equivalem a 330 peças, cuja fatoração inclui onze, fator não permitido no enunciado. Correta. N=360=2³×3²×5 tem 4×3×2=24 divisores, é múltiplo de doze e gera 24 grupos de quinze.",
+              "explicacoes": "N é múltiplo de 12=2²×3, logo a≥2 e b≥1. A contagem de divisores dá (a+1)(b+1)×2=24. Os pares de fatores admissíveis de 12 são (3,4),(4,3),(6,2), dando (a,b)=(2,3),(3,2),(5,1). Os valores de N são 540,360,480. Só 360 está no intervalo, produzindo 360/15=24 grupos. Exemplo: 2³×3 tem oito divisores positivos. Desafio: 18.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real lida Q-REAL-MAT-L07-0002; calibração Q-REAL-MAT-L03-0007; Resolver situação nova sobre Números primos e fatoração articulada a Problemas de ciclos, agrupamentos e repartições em dados originais de atendimento, estoque ou planejamento, se pertinente; confrontar soluções plausíveis.",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Confundir a contagem de divisores com a soma de expoentes.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0002 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1667; triagem global condicionada ao CI.",
+              "curriculo": "MAT-04-002; Números primos e fatoração; classica; Resolver situação nova sobre Números primos e fatoração articulada a Problemas de ciclos, agrupamentos e repartições em dados originais de atendimento, estoque ou planejamento, se pertinente; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "- Q-MAT-04-002-2F-07 — gabarito E; Varredura de 300 a 450 com fatoração restrita, múltiplo de 12 e contagem de divisores seleciona 360. Verificação executada: 24. Referência Q-REAL-MAT-L07-0002; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0002 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-04-002: Um primo tem exatamente dois divisores positivos distintos: 1 e ele próprio. O número 1 não é primo. A fatoração de um inteiro positivo maior que 1 em primos é única, salvo a ordem.; A quantidade de divisores positivos é o produto dos expoentes da fatoração acrescidos de um.. Referências metodológicas Q-REAL-MAT-L07-0002, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "18.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        }
+      ]
     }
   ]
 }

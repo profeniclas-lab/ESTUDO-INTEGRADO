@@ -1,3 +1,5 @@
+import {DIF_055_QUESTIONS} from './expansao-2f/dif-055.js';
+import {DIF_056_QUESTIONS} from './expansao-2f/dif-056.js';
 /** Banco MAT/RAC: QUESTIONS é a fotografia original, preservada para auditorias
  * anteriores. O catálogo de prática usa exclusivamente as versões ativas.
  * Cada etapa de revisão substitui somente o ID ativo imediatamente anterior. */
@@ -51,7 +53,13 @@ for(const q of EXPANSION_AUTHORIAL_QUESTIONS){
  if(known.has(q.id)||q.tipo!=='AUTORAL'||q.origem!=='AUTORAL_INEDITA'||!/^G\d+$/.test(q.expansionLot)||!q.id.startsWith('Q-'+q.subtopicId+'-')||!q.desafioResposta?.trim()||!isQuestionContextAvailable(q))throw new Error('Expansão autoral inválida: '+q.id);
  known.add(q.id);
 }
-export const ACTIVE_AUTHORIAL_QUESTIONS=Object.freeze([...BASE_AUTHORIAL_QUESTIONS,...EXPANSION_AUTHORIAL_QUESTIONS]);
+const PRE_2F_ACTIVE_AUTHORIAL_QUESTIONS=Object.freeze([...BASE_AUTHORIAL_QUESTIONS,...EXPANSION_AUTHORIAL_QUESTIONS]);
+const EXPANSION_2F_QUESTIONS=Object.freeze([...DIF_055_QUESTIONS,...DIF_056_QUESTIONS]);
+for(const q of EXPANSION_2F_QUESTIONS){
+ if(known.has(q.id)||q.tipo!=='AUTORAL'||q.origem!=='AUTORAL_INEDITA'||q.difficulty!=='dificil'||!/^Q-(?:MAT|RAC)-\d{2}-\d{3}-2F-0[1-7]$/.test(q.id)||!q.desafioResposta?.trim()||!isQuestionContextAvailable(q))throw new Error('Expansão 2F inválida: '+q.id);
+ known.add(q.id);
+}
+export const ACTIVE_AUTHORIAL_QUESTIONS=Object.freeze([...PRE_2F_ACTIVE_AUTHORIAL_QUESTIONS,...EXPANSION_2F_QUESTIONS]);
 export const ALL_AUTHORIAL_VERSIONS=Object.freeze([...ACTIVE_AUTHORIAL_QUESTIONS,...archived]);
 export const baseAuthorialQuestionsForModule=id=>BASE_AUTHORIAL_QUESTIONS.filter(q=>q.moduleId===id);
 for(const [area,items] of [['MAT',[...MAT_REAL_QUESTIONS,...MAT_REAL_STUDY_ONLY]],['RAC',[...RAC_REAL_QUESTIONS,...RAC_REAL_STUDY_ONLY]]]){
@@ -79,8 +87,8 @@ export const ORIGINAL_ACTIVE_REAL_QUESTIONS=Object.freeze(realActive);
 export const ACTIVE_REAL_QUESTIONS=applyEditorialReal(ORIGINAL_ACTIVE_REAL_QUESTIONS);
 for(const q of ACTIVE_REAL_QUESTIONS)assertRealQuestion(q);
 export const STUDY_ONLY_REAL_QUESTIONS=Object.freeze(neutral);
-export const ACTIVE_QUESTIONS=Object.freeze([...ACTIVE_AUTHORIAL_QUESTIONS,...ACTIVE_REAL_QUESTIONS]);
-export const ORIGINAL_ALL_QUESTION_VERSIONS=Object.freeze([...ACTIVE_AUTHORIAL_QUESTIONS,...ORIGINAL_ACTIVE_REAL_QUESTIONS,...archived]);
+export const ACTIVE_QUESTIONS=Object.freeze([...PRE_2F_ACTIVE_AUTHORIAL_QUESTIONS,...ACTIVE_REAL_QUESTIONS,...EXPANSION_2F_QUESTIONS]);
+export const ORIGINAL_ALL_QUESTION_VERSIONS=Object.freeze([...PRE_2F_ACTIVE_AUTHORIAL_QUESTIONS,...ORIGINAL_ACTIVE_REAL_QUESTIONS,...archived]);
 export const ALL_QUESTION_VERSIONS=Object.freeze([...ACTIVE_QUESTIONS,...archived]);
 export const authorialQuestionsForModule=id=>ACTIVE_AUTHORIAL_QUESTIONS.filter(q=>q.moduleId===id);
 const byId=new Map(ALL_QUESTION_VERSIONS.map(q=>[q.id,q]));
