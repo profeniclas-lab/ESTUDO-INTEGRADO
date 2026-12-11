@@ -25966,6 +25966,1350 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-043",
+      "disciplina": "const",
+      "modulos": [
+        "CONST-01",
+        "CONST-02"
+      ],
+      "arquivos": [
+        "disciplinas/const/js/data/expansao-2f/dif-043.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-CONST-01-01",
+          "id": "Q-CONST-01-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Na classificação doutrinária clássica, Lassalle enfatiza os fatores reais de poder, Schmitt a decisão política fundamental e Kelsen a dimensão normativa. O ADCT integra a ordem constitucional e possui normas de mesma hierarquia formal, ainda que com finalidade transitória.",
+              "distratores": "Incorreta. A primeira enfatiza fatos de poder e a segunda decisão política; o ADCT integra o texto constitucional, não uma lei ordinária. Incorreta. Os sentidos são perspectivas teóricas distintas e o caráter escrito não elimina sua dimensão normativa ou social. Incorreta. O sentido jurídico examina a Constituição como norma superior; efetividade dos fatores sociais corresponde à perspectiva sociológica. Incorreta. Decisão política fundamental caracteriza o sentido político de Schmitt; o ADCT contém normas constitucionais, não apenas orientações.",
+              "explicacoes": "Comentários específicos, fundamento, exemplo e desafio. Na classificação doutrinária clássica, Lassalle enfatiza os fatores reais de poder, Schmitt a decisão política fundamental e Kelsen a dimensão normativa. O ADCT integra a ordem constitucional e possui normas de mesma hierarquia formal, ainda que com finalidade transitória.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-CONST-01-L02-UNIFAP2026-028; calibração Q-REAL-CONST-04-L01-UFT2026-028",
+              "dificuldade": "Diferenciar conceitos próximos; Confundir perspectiva conceitual com hierarquia de parte do texto. Na classificação doutrinária clássica, Lassalle enfatiza os fatores reais de poder, Schmitt a decisão política fundamental e Kelsen a dimensão normativa. O ADCT integra a ordem constitucional e possui normas de mesma hierarquia formal, ainda que com finalidade transitória.",
+              "originalidade": "Referência metodológica Q-REAL-CONST-01-L02-UNIFAP2026-028: caso novo sobre Conceito, objeto e sentidos da Constituição; Confundir perspectiva conceitual com hierarquia de parte do texto. Redação própria, sem copiar a referência. Triagem global no CI.",
+              "curriculo": "CONST-01-001; classica; Contrastar Conceito, objeto e sentidos da Constituição com conceito próximo (Estrutura da CF/1988 e ADCT); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Na classificação doutrinária clássica, Lassalle enfatiza os fatores reais de poder, Schmitt a decisão política fundamental e Kelsen a dimensão normativa. O ADCT integra a ordem constitucional e possui normas de mesma hierarquia formal, ainda que com finalidade transitória.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-CONST-01-L02-UNIFAP2026-028: caso novo sobre Conceito, objeto e sentidos da Constituição; Confundir perspectiva conceitual com hierarquia de parte do texto. Redação própria, sem copiar a referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; o prazo diz respeito à incidência temporal.",
+            "fonteConceitual": "Aula CONST-01-001; CF/1988, corpo permanente e ADCT; distinção doutrinária Lassalle, Schmitt e Kelsen.; referência metodológica Q-REAL-CONST-01-L02-UNIFAP2026-028",
+            "fonteNormativa": "CF/1988, corpo permanente e ADCT; distinção doutrinária Lassalle, Schmitt e Kelsen. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-01-02",
+          "id": "Q-CONST-01-004-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Na ADI 2076, o STF afastou força normativa autônoma e reprodução obrigatória da invocação preambular. Já o ADCT integra a Constituição e vincula os entes nas hipóteses de incidência de suas normas.",
+              "distratores": "Incorreta. O ADCT contém normas constitucionais vinculantes, de modo que uma lei estadual não pode derrogá-las quando aplicáveis. Incorreta. A orientação do STF dispensa reprodução da invocação e a supremacia constitucional impede revogação por lei estadual. Incorreta. A Constituição não exige essa autorização preambular; decreto estadual não é veículo apto a modificar norma constitucional federal. Incorreta. O preâmbulo não funciona como norma hierarquicamente superior; a autonomia estadual é limitada pela Constituição federal.",
+              "explicacoes": "Comentários específicos, fundamento, exemplo e desafio. Na ADI 2076, o STF afastou força normativa autônoma e reprodução obrigatória da invocação preambular. Já o ADCT integra a Constituição e vincula os entes nas hipóteses de incidência de suas normas.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-CONST-01-L09-GRAN-Q4376818; calibração Q-REAL-CONST-12-L05-UFRJ2026-009",
+              "dificuldade": "Aplicar em contexto inédito; Igualar a natureza jurídica do preâmbulo e do ADCT. Na ADI 2076, o STF afastou força normativa autônoma e reprodução obrigatória da invocação preambular. Já o ADCT integra a Constituição e vincula os entes nas hipóteses de incidência de suas normas.",
+              "originalidade": "Referência metodológica Q-REAL-CONST-01-L09-GRAN-Q4376818: caso novo sobre Estrutura da CF/1988 e ADCT; Igualar a natureza jurídica do preâmbulo e do ADCT. Redação própria, sem copiar a referência. Triagem global no CI.",
+              "curriculo": "CONST-01-004; classica; Selecionar aplicação válida de Estrutura da CF/1988 e ADCT em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Na ADI 2076, o STF afastou força normativa autônoma e reprodução obrigatória da invocação preambular. Já o ADCT integra a Constituição e vincula os entes nas hipóteses de incidência de suas normas.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-CONST-01-L09-GRAN-Q4376818: caso novo sobre Estrutura da CF/1988 e ADCT; Igualar a natureza jurídica do preâmbulo e do ADCT. Redação própria, sem copiar a referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não.",
+            "fonteConceitual": "Aula CONST-01-004; CF, preâmbulo, art. 25 e ADCT; STF, ADI 2076.; referência metodológica Q-REAL-CONST-01-L09-GRAN-Q4376818",
+            "fonteNormativa": "CF, preâmbulo, art. 25 e ADCT; STF, ADI 2076. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/constituicao-supremo/artigo.asp?item=2",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-01-03",
+          "id": "Q-CONST-01-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Normas de eficácia limitada dependem de integração para produzir integralmente os efeitos positivos previstos, mas vinculam os poderes públicos e impedem legislação incompatível com seu conteúdo. Ausência de regulamentação não equivale a ausência de juridicidade.",
+              "distratores": "Incorreta. A proposição confunde falta de integração plena com ausência de eficácia jurídica mínima; a vinculação constitucional já limita a legislação ordinária.",
+              "explicacoes": "Comentários específicos, fundamento, exemplo e desafio. Normas de eficácia limitada dependem de integração para produzir integralmente os efeitos positivos previstos, mas vinculam os poderes públicos e impedem legislação incompatível com seu conteúdo. Ausência de regulamentação não equivale a ausência de juridicidade.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-CONST-01-L09-GRAN-Q4376818; calibração Q-REAL-CONST-12-L01-UFT2026-029",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Confundir eficácia limitada e inexistência de efeitos. Normas de eficácia limitada dependem de integração para produzir integralmente os efeitos positivos previstos, mas vinculam os poderes públicos e impedem legislação incompatível com seu conteúdo. Ausência de regulamentação não equivale a ausência de juridicidade.",
+              "originalidade": "Referência metodológica Q-REAL-CONST-01-L09-GRAN-Q4376818: caso novo sobre Aplicabilidade e eficácia das normas constitucionais; Confundir eficácia limitada e inexistência de efeitos. Redação própria, sem copiar a referência. Triagem global no CI.",
+              "curriculo": "CONST-01-005; ce; Examinar limites, requisitos ou caso-limite pertinente a Aplicabilidade e eficácia das normas constitucionais; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Normas de eficácia limitada dependem de integração para produzir integralmente os efeitos positivos previstos, mas vinculam os poderes públicos e impedem legislação incompatível com seu conteúdo. Ausência de regulamentação não equivale a ausência de juridicidade.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-CONST-01-L09-GRAN-Q4376818: caso novo sobre Aplicabilidade e eficácia das normas constitucionais; Confundir eficácia limitada e inexistência de efeitos. Redação própria, sem copiar a referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; a lei deve respeitar o comando constitucional.",
+            "fonteConceitual": "Aula CONST-01-005; CF, supremacia constitucional; art. 5º, § 1º; art. 103, § 2º; art. 5º, LXXI.; referência metodológica Q-REAL-CONST-01-L09-GRAN-Q4376818",
+            "fonteNormativa": "CF, supremacia constitucional; art. 5º, § 1º; art. 103, § 2º; art. 5º, LXXI. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-01-04",
+          "id": "Q-CONST-01-006-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (verdadeira): A unidade impede leitura isolada que desconsidere outros princípios constitucionais relevantes, exigindo compreensão sistemática do conjunto. II (falsa): Interpretação conforme seleciona sentido constitucionalmente admissível entre leituras possíveis; não equivale a substituir livremente o legislador. III (verdadeira): Harmonização busca preservar, na medida possível, os bens constitucionais concorrentes, sem antecipar prevalência absoluta de um deles.",
+              "distratores": "Incorreta. I é verdadeira. A unidade impede leitura isolada que desconsidere outros princípios constitucionais relevantes, exigindo compreensão sistemática do conjunto. Incorreta. II é falsa. Interpretação conforme seleciona sentido constitucionalmente admissível entre leituras possíveis; não equivale a substituir livremente o legislador. Incorreta. III é verdadeira. Harmonização busca preservar, na medida possível, os bens constitucionais concorrentes, sem antecipar prevalência absoluta de um deles. Incorreta. I é verdadeira. A unidade impede leitura isolada que desconsidere outros princípios constitucionais relevantes, exigindo compreensão sistemática do conjunto. II é falsa. Interpretação conforme seleciona sentido constitucionalmente admissível entre leituras possíveis; não equivale a substituir livremente o legislador.",
+              "explicacoes": "Comentários específicos, fundamento, exemplo e desafio. I (verdadeira): A unidade impede leitura isolada que desconsidere outros princípios constitucionais relevantes, exigindo compreensão sistemática do conjunto. II (falsa): Interpretação conforme seleciona sentido constitucionalmente admissível entre leituras possíveis; não equivale a substituir livremente o legislador. III (verdadeira): Harmonização busca preservar, na medida possível, os bens constitucionais concorrentes, sem antecipar prevalência absoluta de um deles.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-CONST-01-L09-GRAN-Q4376818; calibração Q-REAL-CONST-04-L07-Q4387289",
+              "dificuldade": "Julgar proposições parcialmente corretas; Confundir interpretação conforme com reescrita legislativa. I (verdadeira): A unidade impede leitura isolada que desconsidere outros princípios constitucionais relevantes, exigindo compreensão sistemática do conjunto. II (falsa): Interpretação conforme seleciona sentido constitucionalmente admissível entre leituras possíveis; não equivale a substituir livremente o legislador. III (verdadeira): Harmonização busca preservar, na medida possível, os bens constitucionais concorrentes, sem antecipar prevalência absoluta de um deles.",
+              "originalidade": "Referência metodológica Q-REAL-CONST-01-L09-GRAN-Q4376818: caso novo sobre Interpretação constitucional e princípios interpretativos; Confundir interpretação conforme com reescrita legislativa. Redação própria, sem copiar a referência. Triagem global no CI.",
+              "curriculo": "CONST-01-006; afirmacoes; Julgar proposições sobre Interpretação constitucional e princípios interpretativos, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (verdadeira): A unidade impede leitura isolada que desconsidere outros princípios constitucionais relevantes, exigindo compreensão sistemática do conjunto. II (falsa): Interpretação conforme seleciona sentido constitucionalmente admissível entre leituras possíveis; não equivale a substituir livremente o legislador. III (verdadeira): Harmonização busca preservar, na medida possível, os bens constitucionais concorrentes, sem antecipar prevalência absoluta de um deles.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-CONST-01-L09-GRAN-Q4376818: caso novo sobre Interpretação constitucional e princípios interpretativos; Confundir interpretação conforme com reescrita legislativa. Redação própria, sem copiar a referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; busca compatibilização possível.",
+            "fonteConceitual": "Aula CONST-01-006; CF, art. 5º, IV, IX, X e XIV; princípios doutrinários de interpretação constitucional.; referência metodológica Q-REAL-CONST-01-L09-GRAN-Q4376818",
+            "fonteNormativa": "CF, art. 5º, IV, IX, X e XIV; princípios doutrinários de interpretação constitucional. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-01-05",
+          "id": "Q-CONST-01-002-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Rigidez decorre do procedimento agravado de alteração em relação à legislação ordinária (art. 60), e não da frequência de alterações. A CF trata extensamente de organização estatal, direitos e políticas, caracterizando constituição analítica.",
+              "distratores": "Incorreta. A quantidade de emendas não modifica as exigências formais agravadas de iniciativa, deliberação e votação previstas no artigo sessenta. Incorreta. Constituição analítica pode conter princípios e regras detalhadas; a presença de princípios não a torna sintética. Incorreta. Regulamentação infraconstitucional de matérias não significa que parte do texto constitucional possa ser alterada por lei comum. Incorreta. Limites materiais protegem núcleos específicos; outras normas podem ser modificadas pelo procedimento constitucional de reforma.",
+              "explicacoes": "Comentários específicos, fundamento, exemplo e desafio. Rigidez decorre do procedimento agravado de alteração em relação à legislação ordinária (art. 60), e não da frequência de alterações. A CF trata extensamente de organização estatal, direitos e políticas, caracterizando constituição analítica.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-CONST-01-L02-UNIFAP2026-028; calibração Q-REAL-CONST-20-L11-GRAN-Q912099",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Confundir estabilidade empírica com rigidez formal. Rigidez decorre do procedimento agravado de alteração em relação à legislação ordinária (art. 60), e não da frequência de alterações. A CF trata extensamente de organização estatal, direitos e políticas, caracterizando constituição analítica.",
+              "originalidade": "Referência metodológica Q-REAL-CONST-01-L02-UNIFAP2026-028: caso novo sobre Classificações das constituições; Confundir estabilidade empírica com rigidez formal. Redação própria, sem copiar a referência. Triagem global no CI.",
+              "curriculo": "CONST-01-002; classica; Interpretar detalhe relevante de Classificações das constituições; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "Rigidez decorre do procedimento agravado de alteração em relação à legislação ordinária (art. 60), e não da frequência de alterações. A CF trata extensamente de organização estatal, direitos e políticas, caracterizando constituição analítica.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-CONST-01-L02-UNIFAP2026-028: caso novo sobre Classificações das constituições; Confundir estabilidade empírica com rigidez formal. Redação própria, sem copiar a referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não.",
+            "fonteConceitual": "Aula CONST-01-002; CF, art. 60 e estrutura do texto constitucional; classificação doutrinária.; referência metodológica Q-REAL-CONST-01-L02-UNIFAP2026-028",
+            "fonteNormativa": "CF, art. 60 e estrutura do texto constitucional; classificação doutrinária. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-01-06",
+          "id": "Q-CONST-01-003-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Caso 1 → 3 (Interpretação conforme): Selecionar sentido constitucionalmente admissível corresponde à interpretação conforme, respeitados os limites do texto legal. Caso 2 → 2 (Rigidez constitucional): O procedimento agravado diferencia a rigidez da mera superioridade hierárquica das normas constitucionais. Caso 3 → 4 (Concordância prática): A harmonização de bens constitucionais em tensão corresponde à concordância prática, sem hierarquia abstrata automática. Caso 4 → 1 (Supremacia constitucional): A Constituição serve de parâmetro de validade para normas inferiores, expressão de sua supremacia.",
+              "distratores": "Incorreta. No caso 1, a categoria correta é 3 (Interpretação conforme), não 2. Selecionar sentido constitucionalmente admissível corresponde à interpretação conforme, respeitados os limites do texto legal. No caso 2, a categoria correta é 2 (Rigidez constitucional), não 3. O procedimento agravado diferencia a rigidez da mera superioridade hierárquica das normas constitucionais. Incorreta. No caso 2, a categoria correta é 2 (Rigidez constitucional), não 4. O procedimento agravado diferencia a rigidez da mera superioridade hierárquica das normas constitucionais. No caso 3, a categoria correta é 4 (Concordância prática), não 2. A harmonização de bens constitucionais em tensão corresponde à concordância prática, sem hierarquia abstrata automática. Incorreta. No caso 3, a categoria correta é 4 (Concordância prática), não 1. A harmonização de bens constitucionais em tensão corresponde à concordância prática, sem hierarquia abstrata automática. No caso 4, a categoria correta é 1 (Supremacia constitucional), não 4. A Constituição serve de parâmetro de validade para normas inferiores, expressão de sua supremacia. Incorreta. No caso 1, a categoria correta é 3 (Interpretação conforme), não 1. Selecionar sentido constitucionalmente admissível corresponde à interpretação conforme, respeitados os limites do texto legal. No caso 4, a categoria correta é 1 (Supremacia constitucional), não 3. A Constituição serve de parâmetro de validade para normas inferiores, expressão de sua supremacia.",
+              "explicacoes": "Comentários específicos, fundamento, exemplo e desafio. Caso 1 → 3 (Interpretação conforme): Selecionar sentido constitucionalmente admissível corresponde à interpretação conforme, respeitados os limites do texto legal. Caso 2 → 2 (Rigidez constitucional): O procedimento agravado diferencia a rigidez da mera superioridade hierárquica das normas constitucionais. Caso 3 → 4 (Concordância prática): A harmonização de bens constitucionais em tensão corresponde à concordância prática, sem hierarquia abstrata automática. Caso 4 → 1 (Supremacia constitucional): A Constituição serve de parâmetro de validade para normas inferiores, expressão de sua supremacia.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-CONST-01-L09-GRAN-Q4376818; calibração Q-REAL-CONST-07-L09-GRAN-Q4672916",
+              "dificuldade": "Integrar conceitos em etapas; Confundir parâmetro hierárquico, rito de reforma e técnica interpretativa. Caso 1 → 3 (Interpretação conforme): Selecionar sentido constitucionalmente admissível corresponde à interpretação conforme, respeitados os limites do texto legal. Caso 2 → 2 (Rigidez constitucional): O procedimento agravado diferencia a rigidez da mera superioridade hierárquica das normas constitucionais. Caso 3 → 4 (Concordância prática): A harmonização de bens constitucionais em tensão corresponde à concordância prática, sem hierarquia abstrata automática. Caso 4 → 1 (Supremacia constitucional): A Constituição serve de parâmetro de validade para normas inferiores, expressão de sua supremacia.",
+              "originalidade": "Referência metodológica Q-REAL-CONST-01-L09-GRAN-Q4376818: caso novo sobre Supremacia e rigidez constitucional; Confundir parâmetro hierárquico, rito de reforma e técnica interpretativa. Redação própria, sem copiar a referência. Triagem global no CI.",
+              "curriculo": "CONST-01-003; associacao; Integrar Supremacia e rigidez constitucional a Interpretação constitucional e princípios interpretativos em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Caso 1 → 3 (Interpretação conforme): Selecionar sentido constitucionalmente admissível corresponde à interpretação conforme, respeitados os limites do texto legal. Caso 2 → 2 (Rigidez constitucional): O procedimento agravado diferencia a rigidez da mera superioridade hierárquica das normas constitucionais. Caso 3 → 4 (Concordância prática): A harmonização de bens constitucionais em tensão corresponde à concordância prática, sem hierarquia abstrata automática. Caso 4 → 1 (Supremacia constitucional): A Constituição serve de parâmetro de validade para normas inferiores, expressão de sua supremacia.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-CONST-01-L09-GRAN-Q4376818: caso novo sobre Supremacia e rigidez constitucional; Confundir parâmetro hierárquico, rito de reforma e técnica interpretativa. Redação própria, sem copiar a referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "rigidez constitucional.",
+            "fonteConceitual": "Aula CONST-01-003; CF, art. 60; arts. 97 e 102; art. 5º, IX e X.; referência metodológica Q-REAL-CONST-01-L09-GRAN-Q4376818",
+            "fonteNormativa": "CF, art. 60; arts. 97 e 102; art. 5º, IX e X. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-01-07",
+          "id": "Q-CONST-01-001-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O objeto constitucional abrange organização do Estado, direitos e garantias e outros temas escolhidos pelo constituinte. A matéria expressamente disciplinada no art. 12 vincula o legislador; o caráter administrativo do procedimento não autoriza alterar o requisito constitucional.",
+              "distratores": "Incorreta. O texto constitucional dedica dispositivos à nacionalidade, que vinculam a legislação mesmo quando o procedimento de reconhecimento é administrativo. Incorreta. Cronologia não permite a norma inferior afastar comando superior; a supremacia constitucional condiciona a validade da lei. Incorreta. Dispositivo inserido regularmente no texto constitucional possui natureza formal constitucional, independentemente da classificação material adotada. Incorreta. Não há autorização genérica dessa natureza; normas transitórias têm incidência própria e não afastam a repartição constitucional de competências.",
+              "explicacoes": "Comentários específicos, fundamento, exemplo e desafio. O objeto constitucional abrange organização do Estado, direitos e garantias e outros temas escolhidos pelo constituinte. A matéria expressamente disciplinada no art. 12 vincula o legislador; o caráter administrativo do procedimento não autoriza alterar o requisito constitucional.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-CONST-01-L09-GRAN-Q4376818; calibração Q-REAL-CONST-12-L05-UFRJ2026-009",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Reduzir objeto constitucional à estrutura estatal. O objeto constitucional abrange organização do Estado, direitos e garantias e outros temas escolhidos pelo constituinte. A matéria expressamente disciplinada no art. 12 vincula o legislador; o caráter administrativo do procedimento não autoriza alterar o requisito constitucional.",
+              "originalidade": "Referência metodológica Q-REAL-CONST-01-L09-GRAN-Q4376818: caso novo sobre Conceito, objeto e sentidos da Constituição; Reduzir objeto constitucional à estrutura estatal. Redação própria, sem copiar a referência. Triagem global no CI.",
+              "curriculo": "CONST-01-001; classica; Resolver situação nova sobre Conceito, objeto e sentidos da Constituição articulada a Estrutura da CF/1988 e ADCT em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "O objeto constitucional abrange organização do Estado, direitos e garantias e outros temas escolhidos pelo constituinte. A matéria expressamente disciplinada no art. 12 vincula o legislador; o caráter administrativo do procedimento não autoriza alterar o requisito constitucional.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-CONST-01-L09-GRAN-Q4376818: caso novo sobre Conceito, objeto e sentidos da Constituição; Reduzir objeto constitucional à estrutura estatal. Redação própria, sem copiar a referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não.",
+            "fonteConceitual": "Aula CONST-01-001; CF, arts. 12 e 60; supremacia e conceito formal de Constituição.; referência metodológica Q-REAL-CONST-01-L09-GRAN-Q4376818",
+            "fonteNormativa": "CF, arts. 12 e 60; supremacia e conceito formal de Constituição. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-02-01",
+          "id": "Q-CONST-02-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O poder originário cria a ordem constitucional; seu caráter juridicamente inicial é distinção teórica, não autorização ética irrestrita. O reformador deriva da Constituição e se sujeita às limitações de reforma.",
+              "distratores": "Incorreta. A hierarquia do produto não define a natureza do poder; emenda decorre de competência limitada instituída pela Constituição. Incorreta. Na teoria clássica, a validade da nova ordem não depende juridicamente do rito reformador da Constituição que substitui. Incorreta. Eleição dos agentes não elimina limites formais, circunstanciais e materiais que a própria Constituição impõe à reforma. Incorreta. Poder decorrente refere-se à auto-organização constitucional estadual; reforma federal decorre da competência prevista no artigo sessenta.",
+              "explicacoes": "Comentários específicos, fundamento, exemplo e desafio. O poder originário cria a ordem constitucional; seu caráter juridicamente inicial é distinção teórica, não autorização ética irrestrita. O reformador deriva da Constituição e se sujeita às limitações de reforma.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-CONST-02-L09-GRAN-Q4873461; calibração Q-REAL-CONST-02-L09-GRAN-Q4873461",
+              "dificuldade": "Diferenciar conceitos próximos; Confundir origem da competência e hierarquia da norma produzida. O poder originário cria a ordem constitucional; seu caráter juridicamente inicial é distinção teórica, não autorização ética irrestrita. O reformador deriva da Constituição e se sujeita às limitações de reforma.",
+              "originalidade": "Referência metodológica Q-REAL-CONST-02-L09-GRAN-Q4873461: caso novo sobre Poder constituinte originário; Confundir origem da competência e hierarquia da norma produzida. Redação própria, sem copiar a referência. Triagem global no CI.",
+              "curriculo": "CONST-02-001; classica; Contrastar Poder constituinte originário com conceito próximo (Poder constituinte derivado reformador); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "O poder originário cria a ordem constitucional; seu caráter juridicamente inicial é distinção teórica, não autorização ética irrestrita. O reformador deriva da Constituição e se sujeita às limitações de reforma.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-CONST-02-L09-GRAN-Q4873461: caso novo sobre Poder constituinte originário; Confundir origem da competência e hierarquia da norma produzida. Redação própria, sem copiar a referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não.",
+            "fonteConceitual": "Aula CONST-02-001; CF, art. 60; teoria doutrinária do poder constituinte originário e derivado.; referência metodológica Q-REAL-CONST-02-L09-GRAN-Q4873461",
+            "fonteNormativa": "CF, art. 60; teoria doutrinária do poder constituinte originário e derivado. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=60&abrirBase=CF",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-02-02",
+          "id": "Q-CONST-02-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O art. 60, I, exige pelo menos um terço dos membros de uma das Casas. Um terço de 81 é 27. Vinte e seis não alcança o limite; 28 ultrapassa-o. Iniciativa não se confunde com aprovação por três quintos.",
+              "distratores": "Incorreta. Um quarto não é o requisito do artigo sessenta, que estabelece um terço dos membros de uma Casa. Incorreta. Três quintos é quórum de aprovação em cada turno, não o número mínimo de subscritores da proposta. Incorreta. A iniciativa popular de lei ordinária não substitui o requisito de subscrição parlamentar previsto para emenda federal. Incorreta. O artigo sessenta admite iniciativa de um terço dos membros da Câmara ou do Senado, sem cumulação.",
+              "explicacoes": "Comentários específicos, fundamento, exemplo e desafio. O art. 60, I, exige pelo menos um terço dos membros de uma das Casas. Um terço de 81 é 27. Vinte e seis não alcança o limite; 28 ultrapassa-o. Iniciativa não se confunde com aprovação por três quintos.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-CONST-02-L09-GRAN-Q4873461; calibração Q-REAL-CONST-02-L09-GRAN-Q4873461",
+              "dificuldade": "Aplicar em contexto inédito; Confundir iniciativa e aprovação da PEC. O art. 60, I, exige pelo menos um terço dos membros de uma das Casas. Um terço de 81 é 27. Vinte e seis não alcança o limite; 28 ultrapassa-o. Iniciativa não se confunde com aprovação por três quintos.",
+              "originalidade": "Referência metodológica Q-REAL-CONST-02-L09-GRAN-Q4873461: caso novo sobre Poder constituinte derivado reformador; Confundir iniciativa e aprovação da PEC. Redação própria, sem copiar a referência. Triagem global no CI.",
+              "curriculo": "CONST-02-002; classica; Selecionar aplicação válida de Poder constituinte derivado reformador em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "O art. 60, I, exige pelo menos um terço dos membros de uma das Casas. Um terço de 81 é 27. Vinte e seis não alcança o limite; 28 ultrapassa-o. Iniciativa não se confunde com aprovação por três quintos.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-CONST-02-L09-GRAN-Q4873461: caso novo sobre Poder constituinte derivado reformador; Confundir iniciativa e aprovação da PEC. Redação própria, sem copiar a referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "sim, quanto à subscrição mínima.",
+            "fonteConceitual": "Aula CONST-02-002; CF, art. 60, I e § 2º.; referência metodológica Q-REAL-CONST-02-L09-GRAN-Q4873461",
+            "fonteNormativa": "CF, art. 60, I e § 2º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-02-03",
+          "id": "Q-CONST-02-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O art. 25 assegura auto-organização aos Estados mediante constituições e leis próprias, observados os princípios da CF. A autonomia integra a Federação, mas não equivale a soberania nem permite suprimir limites estruturais.",
+              "distratores": "Incorreta. Afastar a separação dos Poderes em nome da autonomia confundiria competência estadual de auto-organização com poder originário juridicamente inicial.",
+              "explicacoes": "Comentários específicos, fundamento, exemplo e desafio. O art. 25 assegura auto-organização aos Estados mediante constituições e leis próprias, observados os princípios da CF. A autonomia integra a Federação, mas não equivale a soberania nem permite suprimir limites estruturais.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-CONST-02-L09-GRAN-Q4873461; calibração Q-REAL-CONST-02-L09-GRAN-Q4873461",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Confundir autonomia estadual e soberania. O art. 25 assegura auto-organização aos Estados mediante constituições e leis próprias, observados os princípios da CF. A autonomia integra a Federação, mas não equivale a soberania nem permite suprimir limites estruturais.",
+              "originalidade": "Referência metodológica Q-REAL-CONST-02-L09-GRAN-Q4873461: caso novo sobre Poder constituinte decorrente; Confundir autonomia estadual e soberania. Redação própria, sem copiar a referência. Triagem global no CI.",
+              "curriculo": "CONST-02-003; ce; Examinar limites, requisitos ou caso-limite pertinente a Poder constituinte decorrente; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "O art. 25 assegura auto-organização aos Estados mediante constituições e leis próprias, observados os princípios da CF. A autonomia integra a Federação, mas não equivale a soberania nem permite suprimir limites estruturais.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-CONST-02-L09-GRAN-Q4873461: caso novo sobre Poder constituinte decorrente; Confundir autonomia estadual e soberania. Redação própria, sem copiar a referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não.",
+            "fonteConceitual": "Aula CONST-02-003; CF, arts. 2º, 18, 25 e 60, § 4º, III.; referência metodológica Q-REAL-CONST-02-L09-GRAN-Q4873461",
+            "fonteNormativa": "CF, arts. 2º, 18, 25 e 60, § 4º, III. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-02-04",
+          "id": "Q-CONST-02-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (falsa): Estado de sítio integra as limitações circunstanciais do art. 60, § 1º; unanimidade não afasta a vedação. II (verdadeira): O art. 60, § 4º, II, protege esses atributos do voto contra propostas tendentes à abolição. III (verdadeira): O art. 60, § 5º, veda reapresentar matéria rejeitada ou prejudicada na mesma sessão legislativa, independentemente do número de apoiadores.",
+              "distratores": "Incorreta. I é falsa. Estado de sítio integra as limitações circunstanciais do art. 60, § 1º; unanimidade não afasta a vedação. Incorreta. II é verdadeira. O art. 60, § 4º, II, protege esses atributos do voto contra propostas tendentes à abolição. Incorreta. III é verdadeira. O art. 60, § 5º, veda reapresentar matéria rejeitada ou prejudicada na mesma sessão legislativa, independentemente do número de apoiadores. Incorreta. I é falsa. Estado de sítio integra as limitações circunstanciais do art. 60, § 1º; unanimidade não afasta a vedação. II é verdadeira. O art. 60, § 4º, II, protege esses atributos do voto contra propostas tendentes à abolição.",
+              "explicacoes": "Comentários específicos, fundamento, exemplo e desafio. I (falsa): Estado de sítio integra as limitações circunstanciais do art. 60, § 1º; unanimidade não afasta a vedação. II (verdadeira): O art. 60, § 4º, II, protege esses atributos do voto contra propostas tendentes à abolição. III (verdadeira): O art. 60, § 5º, veda reapresentar matéria rejeitada ou prejudicada na mesma sessão legislativa, independentemente do número de apoiadores.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-CONST-02-L09-GRAN-Q4873461; calibração Q-REAL-CONST-02-L09-GRAN-Q4873461",
+              "dificuldade": "Julgar proposições parcialmente corretas; Confundir quórum elevado com superação de limites materiais e circunstanciais. I (falsa): Estado de sítio integra as limitações circunstanciais do art. 60, § 1º; unanimidade não afasta a vedação. II (verdadeira): O art. 60, § 4º, II, protege esses atributos do voto contra propostas tendentes à abolição. III (verdadeira): O art. 60, § 5º, veda reapresentar matéria rejeitada ou prejudicada na mesma sessão legislativa, independentemente do número de apoiadores.",
+              "originalidade": "Referência metodológica Q-REAL-CONST-02-L09-GRAN-Q4873461: caso novo sobre Limites formais, circunstanciais e materiais; Confundir quórum elevado com superação de limites materiais e circunstanciais. Redação própria, sem copiar a referência. Triagem global no CI.",
+              "curriculo": "CONST-02-005; afirmacoes; Julgar proposições sobre Limites formais, circunstanciais e materiais, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (falsa): Estado de sítio integra as limitações circunstanciais do art. 60, § 1º; unanimidade não afasta a vedação. II (verdadeira): O art. 60, § 4º, II, protege esses atributos do voto contra propostas tendentes à abolição. III (verdadeira): O art. 60, § 5º, veda reapresentar matéria rejeitada ou prejudicada na mesma sessão legislativa, independentemente do número de apoiadores.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-CONST-02-L09-GRAN-Q4873461: caso novo sobre Limites formais, circunstanciais e materiais; Confundir quórum elevado com superação de limites materiais e circunstanciais. Redação própria, sem copiar a referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não.",
+            "fonteConceitual": "Aula CONST-02-005; CF, art. 60, §§ 1º, 4º e 5º.; referência metodológica Q-REAL-CONST-02-L09-GRAN-Q4873461",
+            "fonteNormativa": "CF, art. 60, §§ 1º, 4º e 5º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=60&abrirBase=CF",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-02-05",
+          "id": "Q-CONST-02-006-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A reforma modifica formalmente a Constituição pelo art. 60. Mutação constitucional descreve mudança interpretativa, sem emenda textual; não é competência ilimitada para substituir o texto ou contornar direitos protegidos.",
+              "distratores": "Incorreta. Promulgação é etapa de emenda formal; evolução interpretativa legítima não pressupõe necessariamente edição de emenda constitucional. Incorreta. Ausência de alteração textual não torna legítima interpretação incompatível com limites constitucionais e proteção de direitos fundamentais. Incorreta. O art. 60 impede propostas tendentes a abolir o núcleo protegido, não toda modificação compatível com sua preservação. Incorreta. Emenda altera formalmente o texto; mutação envolve transformação de sentido sem alteração formal da redação.",
+              "explicacoes": "Comentários específicos, fundamento, exemplo e desafio. A reforma modifica formalmente a Constituição pelo art. 60. Mutação constitucional descreve mudança interpretativa, sem emenda textual; não é competência ilimitada para substituir o texto ou contornar direitos protegidos.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-CONST-02-L02-UNIFAE2026-022; calibração Q-REAL-CONST-02-L09-GRAN-Q4873461",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Confundir alteração textual e mudança interpretativa. A reforma modifica formalmente a Constituição pelo art. 60. Mutação constitucional descreve mudança interpretativa, sem emenda textual; não é competência ilimitada para substituir o texto ou contornar direitos protegidos.",
+              "originalidade": "Referência metodológica Q-REAL-CONST-02-L02-UNIFAE2026-022: caso novo sobre Cláusulas pétreas e mutação constitucional; Confundir alteração textual e mudança interpretativa. Redação própria, sem copiar a referência. Triagem global no CI.",
+              "curriculo": "CONST-02-006; classica; Interpretar detalhe relevante de Cláusulas pétreas e mutação constitucional; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "A reforma modifica formalmente a Constituição pelo art. 60. Mutação constitucional descreve mudança interpretativa, sem emenda textual; não é competência ilimitada para substituir o texto ou contornar direitos protegidos.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-CONST-02-L02-UNIFAE2026-022: caso novo sobre Cláusulas pétreas e mutação constitucional; Confundir alteração textual e mudança interpretativa. Redação própria, sem copiar a referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; não pode contrariar a união indissolúvel.",
+            "fonteConceitual": "Aula CONST-02-006; CF, art. 60, §§ 2º a 4º; conceito doutrinário de mutação constitucional.; referência metodológica Q-REAL-CONST-02-L02-UNIFAE2026-022",
+            "fonteNormativa": "CF, art. 60, §§ 2º a 4º; conceito doutrinário de mutação constitucional. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=60&abrirBase=CF",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-02-06",
+          "id": "Q-CONST-02-004-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Caso 1 → 3 (Limite material): A forma federativa é cláusula pétrea; a proposta tendente a aboli-la encontra limite material expresso. Caso 2 → 1 (Limite de iniciativa): Um terço de 81 corresponde a 27; 25 subscrições não satisfazem o requisito mínimo de iniciativa senatorial. Caso 3 → 4 (Limite circunstancial): A Constituição não pode ser emendada durante intervenção federal, hipótese de limite circunstancial do artigo sessenta. Caso 4 → 2 (Limite de deliberação por quórum): Três quintos de 513 correspondem a 307,8, exigindo pelo menos 308 votos; 307 não satisfaz o quórum.",
+              "distratores": "Incorreta. No caso 1, a categoria correta é 3 (Limite material), não 1. A forma federativa é cláusula pétrea; a proposta tendente a aboli-la encontra limite material expresso. No caso 2, a categoria correta é 1 (Limite de iniciativa), não 3. Um terço de 81 corresponde a 27; 25 subscrições não satisfazem o requisito mínimo de iniciativa senatorial. Incorreta. No caso 2, a categoria correta é 1 (Limite de iniciativa), não 4. Um terço de 81 corresponde a 27; 25 subscrições não satisfazem o requisito mínimo de iniciativa senatorial. No caso 3, a categoria correta é 4 (Limite circunstancial), não 1. A Constituição não pode ser emendada durante intervenção federal, hipótese de limite circunstancial do artigo sessenta. Incorreta. No caso 3, a categoria correta é 4 (Limite circunstancial), não 2. A Constituição não pode ser emendada durante intervenção federal, hipótese de limite circunstancial do artigo sessenta. No caso 4, a categoria correta é 2 (Limite de deliberação por quórum), não 4. Três quintos de 513 correspondem a 307,8, exigindo pelo menos 308 votos; 307 não satisfaz o quórum. Incorreta. No caso 1, a categoria correta é 3 (Limite material), não 2. A forma federativa é cláusula pétrea; a proposta tendente a aboli-la encontra limite material expresso. No caso 4, a categoria correta é 2 (Limite de deliberação por quórum), não 3. Três quintos de 513 correspondem a 307,8, exigindo pelo menos 308 votos; 307 não satisfaz o quórum.",
+              "explicacoes": "Comentários específicos, fundamento, exemplo e desafio. Caso 1 → 3 (Limite material): A forma federativa é cláusula pétrea; a proposta tendente a aboli-la encontra limite material expresso. Caso 2 → 1 (Limite de iniciativa): Um terço de 81 corresponde a 27; 25 subscrições não satisfazem o requisito mínimo de iniciativa senatorial. Caso 3 → 4 (Limite circunstancial): A Constituição não pode ser emendada durante intervenção federal, hipótese de limite circunstancial do artigo sessenta. Caso 4 → 2 (Limite de deliberação por quórum): Três quintos de 513 correspondem a 307,8, exigindo pelo menos 308 votos; 307 não satisfaz o quórum.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-CONST-02-L09-GRAN-Q4873461; calibração Q-REAL-CONST-02-L09-GRAN-Q4873461",
+              "dificuldade": "Integrar conceitos em etapas; Confundir número de subscritores, votos por turno e vedações de conteúdo. Caso 1 → 3 (Limite material): A forma federativa é cláusula pétrea; a proposta tendente a aboli-la encontra limite material expresso. Caso 2 → 1 (Limite de iniciativa): Um terço de 81 corresponde a 27; 25 subscrições não satisfazem o requisito mínimo de iniciativa senatorial. Caso 3 → 4 (Limite circunstancial): A Constituição não pode ser emendada durante intervenção federal, hipótese de limite circunstancial do artigo sessenta. Caso 4 → 2 (Limite de deliberação por quórum): Três quintos de 513 correspondem a 307,8, exigindo pelo menos 308 votos; 307 não satisfaz o quórum.",
+              "originalidade": "Referência metodológica Q-REAL-CONST-02-L09-GRAN-Q4873461: caso novo sobre Procedimento de emenda constitucional; Confundir número de subscritores, votos por turno e vedações de conteúdo. Redação própria, sem copiar a referência. Triagem global no CI.",
+              "curriculo": "CONST-02-004; associacao; Integrar Procedimento de emenda constitucional a Cláusulas pétreas e mutação constitucional em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Caso 1 → 3 (Limite material): A forma federativa é cláusula pétrea; a proposta tendente a aboli-la encontra limite material expresso. Caso 2 → 1 (Limite de iniciativa): Um terço de 81 corresponde a 27; 25 subscrições não satisfazem o requisito mínimo de iniciativa senatorial. Caso 3 → 4 (Limite circunstancial): A Constituição não pode ser emendada durante intervenção federal, hipótese de limite circunstancial do artigo sessenta. Caso 4 → 2 (Limite de deliberação por quórum): Três quintos de 513 correspondem a 307,8, exigindo pelo menos 308 votos; 307 não satisfaz o quórum.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-CONST-02-L09-GRAN-Q4873461: caso novo sobre Procedimento de emenda constitucional; Confundir número de subscritores, votos por turno e vedações de conteúdo. Redação própria, sem copiar a referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não.",
+            "fonteConceitual": "Aula CONST-02-004; CF, art. 60, I, §§ 1º, 2º e 4º, I.; referência metodológica Q-REAL-CONST-02-L09-GRAN-Q4873461",
+            "fonteNormativa": "CF, art. 60, I, §§ 1º, 2º e 4º, I. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=60&abrirBase=CF",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-02-07",
+          "id": "Q-CONST-02-001-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A competência reformadora deriva da Constituição e não se torna originária pelo uso do procedimento de emenda. A proteção do art. 60, § 4º, III, não pode ser esvaziada por reforma instrumental tendente à abolição do núcleo protegido.",
+              "distratores": "Incorreta. O quórum qualificado constitui requisito do poder derivado, e não fonte de competência originária ilimitada. Incorreta. A vedação alcança propostas tendentes à abolição, inclusive estratégias que busquem esvaziar a proteção constitucional. Incorreta. Uma reforma não converte automaticamente o procedimento agravado em legislação ordinária nem elimina limites materiais aplicáveis. Incorreta. A soberania popular é exercida nas formas constitucionais; competência reformadora continua subordinada às regras da Constituição.",
+              "explicacoes": "Comentários específicos, fundamento, exemplo e desafio. A competência reformadora deriva da Constituição e não se torna originária pelo uso do procedimento de emenda. A proteção do art. 60, § 4º, III, não pode ser esvaziada por reforma instrumental tendente à abolição do núcleo protegido.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-CONST-02-L09-GRAN-Q4873461; calibração Q-REAL-CONST-02-L09-GRAN-Q4873461",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Confundir poder originário e tentativa de dupla revisão. A competência reformadora deriva da Constituição e não se torna originária pelo uso do procedimento de emenda. A proteção do art. 60, § 4º, III, não pode ser esvaziada por reforma instrumental tendente à abolição do núcleo protegido.",
+              "originalidade": "Referência metodológica Q-REAL-CONST-02-L09-GRAN-Q4873461: caso novo sobre Poder constituinte originário; Confundir poder originário e tentativa de dupla revisão. Redação própria, sem copiar a referência. Triagem global no CI.",
+              "curriculo": "CONST-02-001; classica; Resolver situação nova sobre Poder constituinte originário articulada a Poder constituinte derivado reformador em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "A competência reformadora deriva da Constituição e não se torna originária pelo uso do procedimento de emenda. A proteção do art. 60, § 4º, III, não pode ser esvaziada por reforma instrumental tendente à abolição do núcleo protegido.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-CONST-02-L09-GRAN-Q4873461: caso novo sobre Poder constituinte originário; Confundir poder originário e tentativa de dupla revisão. Redação própria, sem copiar a referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não.",
+            "fonteConceitual": "Aula CONST-02-001; CF, arts. 1º, parágrafo único, 2º e 60, § 4º, III; STF, ADI 939, controle de emendas.; referência metodológica Q-REAL-CONST-02-L09-GRAN-Q4873461",
+            "fonteNormativa": "CF, arts. 1º, parágrafo único, 2º e 60, § 4º, III; STF, ADI 939, controle de emendas. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=60&abrirBase=CF",
+            "dataNormativa": "2026-12-11"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-044",
+      "disciplina": "const",
+      "modulos": [
+        "CONST-03",
+        "CONST-04"
+      ],
+      "arquivos": [
+        "disciplinas/const/js/data/expansao-2f/dif-044.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-CONST-03-01",
+          "id": "Q-CONST-03-002-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Plebiscito consulta previamente a população, enquanto referendo consulta após ato legislativo ou administrativo. A CF atribui ao Congresso convocar plebiscito e autorizar referendo, sem dissolver a repartição de competências.",
+              "distratores": "Incorreta. Referendo ocorre depois do ato; a antecedência da consulta descrita caracteriza precisamente o mecanismo do plebiscito. Incorreta. Soberania popular opera pelas formas constitucionais e não autoriza suprimir as competências ou a independência do Legislativo. Incorreta. Iniciativa popular apresenta projeto legislativo; a convocação de plebiscito nacional possui procedimento próprio estabelecido pela Constituição e pela lei. Incorreta. A Constituição combina representação eleitoral e participação direta, expressamente incluindo plebiscito, referendo e iniciativa popular.",
+              "explicacoes": "Comentários específicos, fundamento, exemplo e desafio. Plebiscito consulta previamente a população, enquanto referendo consulta após ato legislativo ou administrativo. A CF atribui ao Congresso convocar plebiscito e autorizar referendo, sem dissolver a repartição de competências.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-CONST-03-L04-CRT2026-031; calibração Q-REAL-CONST-03-L10-GRAN-Q4665013",
+              "dificuldade": "Diferenciar conceitos próximos; Confundir consulta direta e transferência geral de competências. Plebiscito consulta previamente a população, enquanto referendo consulta após ato legislativo ou administrativo. A CF atribui ao Congresso convocar plebiscito e autorizar referendo, sem dissolver a repartição de competências.",
+              "originalidade": "Referência metodológica Q-REAL-CONST-03-L04-CRT2026-031: caso novo sobre Soberania popular e democracia; Confundir consulta direta e transferência geral de competências. Redação própria, sem copiar a referência. Triagem global no CI.",
+              "curriculo": "CONST-03-002; classica; Contrastar Soberania popular e democracia com conceito próximo (Separação e harmonia dos Poderes); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Plebiscito consulta previamente a população, enquanto referendo consulta após ato legislativo ou administrativo. A CF atribui ao Congresso convocar plebiscito e autorizar referendo, sem dissolver a repartição de competências.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-CONST-03-L04-CRT2026-031: caso novo sobre Soberania popular e democracia; Confundir consulta direta e transferência geral de competências. Redação própria, sem copiar a referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "sim, na forma constitucional e legal.",
+            "fonteConceitual": "Aula CONST-03-002; CF, arts. 1º, parágrafo único, 2º, 14 e 49, XV; Lei 9.709/1998, arts. 2º e 3º.; referência metodológica Q-REAL-CONST-03-L04-CRT2026-031",
+            "fonteNormativa": "CF, arts. 1º, parágrafo único, 2º, 14 e 49, XV; Lei 9.709/1998, arts. 2º e 3º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9709.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-03-02",
+          "id": "Q-CONST-03-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A separação não significa isolamento absoluto. O art. 66 prevê veto presidencial e apreciação pelo Congresso, com possibilidade de rejeição pela maioria absoluta dos Deputados e Senadores, em sessão conjunta.",
+              "distratores": "Incorreta. O próprio texto constitucional atribui ao Congresso apreciação do veto; esse controle não extingue a autonomia do Executivo. Incorreta. A apreciação do veto é competência parlamentar; controle judicial não substitui ordinariamente essa escolha política constitucionalmente atribuída. Incorreta. A rejeição exige maioria absoluta de Deputados e Senadores em sessão conjunta, e não maioria simples dos presentes. Incorreta. A competência legislativa de apreciar veto decorre diretamente da Constituição, sem depender de renúncia ou autorização presidencial.",
+              "explicacoes": "Comentários específicos, fundamento, exemplo e desafio. A separação não significa isolamento absoluto. O art. 66 prevê veto presidencial e apreciação pelo Congresso, com possibilidade de rejeição pela maioria absoluta dos Deputados e Senadores, em sessão conjunta.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-CONST-03-L10-GRAN-Q4665013; calibração Q-REAL-CONST-03-L10-GRAN-Q4665013",
+              "dificuldade": "Aplicar em contexto inédito; Confundir independência dos Poderes e ausência de controles recíprocos. A separação não significa isolamento absoluto. O art. 66 prevê veto presidencial e apreciação pelo Congresso, com possibilidade de rejeição pela maioria absoluta dos Deputados e Senadores, em sessão conjunta.",
+              "originalidade": "Referência metodológica Q-REAL-CONST-03-L10-GRAN-Q4665013: caso novo sobre Separação e harmonia dos Poderes; Confundir independência dos Poderes e ausência de controles recíprocos. Redação própria, sem copiar a referência. Triagem global no CI.",
+              "curriculo": "CONST-03-003; classica; Selecionar aplicação válida de Separação e harmonia dos Poderes em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "A separação não significa isolamento absoluto. O art. 66 prevê veto presidencial e apreciação pelo Congresso, com possibilidade de rejeição pela maioria absoluta dos Deputados e Senadores, em sessão conjunta.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-CONST-03-L10-GRAN-Q4665013: caso novo sobre Separação e harmonia dos Poderes; Confundir independência dos Poderes e ausência de controles recíprocos. Redação própria, sem copiar a referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não.",
+            "fonteConceitual": "Aula CONST-03-003; CF, arts. 2º e 66, §§ 1º e 4º.; referência metodológica Q-REAL-CONST-03-L10-GRAN-Q4665013",
+            "fonteNormativa": "CF, arts. 2º e 66, §§ 1º e 4º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-03-03",
+          "id": "Q-CONST-03-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O art. 3º, III, estabelece a redução das desigualdades como finalidade constitucional. A execução de políticas para concretizá-la deve respeitar competências, legalidade, igualdade e demais limites do ordenamento; objetivos não anulam garantias.",
+              "distratores": "Incorreta. Interpretar a finalidade constitucional como licença irrestrita contrariaria a unidade da Constituição e os limites impostos ao exercício do poder público.",
+              "explicacoes": "Comentários específicos, fundamento, exemplo e desafio. O art. 3º, III, estabelece a redução das desigualdades como finalidade constitucional. A execução de políticas para concretizá-la deve respeitar competências, legalidade, igualdade e demais limites do ordenamento; objetivos não anulam garantias.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-CONST-03-L10-GRAN-Q4665013; calibração Q-REAL-CONST-03-L10-GRAN-Q4665013",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Confundir finalidade constitucional e competência ilimitada. O art. 3º, III, estabelece a redução das desigualdades como finalidade constitucional. A execução de políticas para concretizá-la deve respeitar competências, legalidade, igualdade e demais limites do ordenamento; objetivos não anulam garantias.",
+              "originalidade": "Referência metodológica Q-REAL-CONST-03-L10-GRAN-Q4665013: caso novo sobre Objetivos fundamentais; Confundir finalidade constitucional e competência ilimitada. Redação própria, sem copiar a referência. Triagem global no CI.",
+              "curriculo": "CONST-03-004; ce; Examinar limites, requisitos ou caso-limite pertinente a Objetivos fundamentais; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "O art. 3º, III, estabelece a redução das desigualdades como finalidade constitucional. A execução de políticas para concretizá-la deve respeitar competências, legalidade, igualdade e demais limites do ordenamento; objetivos não anulam garantias.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-CONST-03-L10-GRAN-Q4665013: caso novo sobre Objetivos fundamentais; Confundir finalidade constitucional e competência ilimitada. Redação própria, sem copiar a referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não.",
+            "fonteConceitual": "Aula CONST-03-004; CF, arts. 3º, III, 5º, 18 e 37, caput.; referência metodológica Q-REAL-CONST-03-L10-GRAN-Q4665013",
+            "fonteNormativa": "CF, arts. 3º, III, 5º, 18 e 37, caput. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-03-04",
+          "id": "Q-CONST-03-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (verdadeira): A concessão de asilo político consta do art. 4º, X, como princípio das relações internacionais. II (verdadeira): O parágrafo único do art. 4º determina buscar integração latino-americana, visando à formação de comunidade de nações. III (falsa): Não intervenção não exclui negociação; defesa da paz e solução pacífica dos conflitos são também princípios expressos do art. 4º.",
+              "distratores": "Incorreta. I é verdadeira. A concessão de asilo político consta do art. 4º, X, como princípio das relações internacionais. Incorreta. II é verdadeira. O parágrafo único do art. 4º determina buscar integração latino-americana, visando à formação de comunidade de nações. Incorreta. III é falsa. Não intervenção não exclui negociação; defesa da paz e solução pacífica dos conflitos são também princípios expressos do art. 4º. Incorreta. I é verdadeira. A concessão de asilo político consta do art. 4º, X, como princípio das relações internacionais. II é verdadeira. O parágrafo único do art. 4º determina buscar integração latino-americana, visando à formação de comunidade de nações.",
+              "explicacoes": "Comentários específicos, fundamento, exemplo e desafio. I (verdadeira): A concessão de asilo político consta do art. 4º, X, como princípio das relações internacionais. II (verdadeira): O parágrafo único do art. 4º determina buscar integração latino-americana, visando à formação de comunidade de nações. III (falsa): Não intervenção não exclui negociação; defesa da paz e solução pacífica dos conflitos são também princípios expressos do art. 4º.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-CONST-03-L10-GRAN-Q4665013; calibração Q-REAL-CONST-03-L10-GRAN-Q4665013",
+              "dificuldade": "Julgar proposições parcialmente corretas; Confundir não intervenção e isolamento diplomático. I (verdadeira): A concessão de asilo político consta do art. 4º, X, como princípio das relações internacionais. II (verdadeira): O parágrafo único do art. 4º determina buscar integração latino-americana, visando à formação de comunidade de nações. III (falsa): Não intervenção não exclui negociação; defesa da paz e solução pacífica dos conflitos são também princípios expressos do art. 4º.",
+              "originalidade": "Referência metodológica Q-REAL-CONST-03-L10-GRAN-Q4665013: caso novo sobre Princípios das relações internacionais; Confundir não intervenção e isolamento diplomático. Redação própria, sem copiar a referência. Triagem global no CI.",
+              "curriculo": "CONST-03-005; afirmacoes; Julgar proposições sobre Princípios das relações internacionais, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (verdadeira): A concessão de asilo político consta do art. 4º, X, como princípio das relações internacionais. II (verdadeira): O parágrafo único do art. 4º determina buscar integração latino-americana, visando à formação de comunidade de nações. III (falsa): Não intervenção não exclui negociação; defesa da paz e solução pacífica dos conflitos são também princípios expressos do art. 4º.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-CONST-03-L10-GRAN-Q4665013: caso novo sobre Princípios das relações internacionais; Confundir não intervenção e isolamento diplomático. Redação própria, sem copiar a referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "sim.",
+            "fonteConceitual": "Aula CONST-03-005; CF, art. 4º, IV, VI, VII, X e parágrafo único.; referência metodológica Q-REAL-CONST-03-L10-GRAN-Q4665013",
+            "fonteNormativa": "CF, art. 4º, IV, VI, VII, X e parágrafo único. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-03-05",
+          "id": "Q-CONST-03-006-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Federação trata da distribuição territorial do poder; república, da forma de governo não hereditária e temporária; parlamentarismo, da relação entre governo e confiança parlamentar. No Brasil, a chefia do Executivo federal cabe ao Presidente.",
+              "distratores": "Incorreta. Autonomia política dos Estados caracteriza federalismo; dependência de confiança parlamentar distingue o sistema do presidencialismo descrito. Incorreta. A ausência de transmissão hereditária e a forma republicana descrita não se confundem com o modelo monárquico tradicional. Incorreta. República é forma de governo e federação é forma de Estado; a alternativa troca os critérios classificatórios. Incorreta. Distribuição territorial de poder não determina relação Executivo-Legislativo; governo dependente de confiança parlamentar caracteriza parlamentarismo.",
+              "explicacoes": "Comentários específicos, fundamento, exemplo e desafio. Federação trata da distribuição territorial do poder; república, da forma de governo não hereditária e temporária; parlamentarismo, da relação entre governo e confiança parlamentar. No Brasil, a chefia do Executivo federal cabe ao Presidente.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-CONST-03-L09-GRAN-Q4607793; calibração Q-REAL-CONST-03-L10-GRAN-Q4665013",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Confundir os três eixos de classificação. Federação trata da distribuição territorial do poder; república, da forma de governo não hereditária e temporária; parlamentarismo, da relação entre governo e confiança parlamentar. No Brasil, a chefia do Executivo federal cabe ao Presidente.",
+              "originalidade": "Referência metodológica Q-REAL-CONST-03-L09-GRAN-Q4607793: caso novo sobre Forma de Estado, forma e sistema de governo; Confundir os três eixos de classificação. Redação própria, sem copiar a referência. Triagem global no CI.",
+              "curriculo": "CONST-03-006; classica; Interpretar detalhe relevante de Forma de Estado, forma e sistema de governo; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "Federação trata da distribuição territorial do poder; república, da forma de governo não hereditária e temporária; parlamentarismo, da relação entre governo e confiança parlamentar. No Brasil, a chefia do Executivo federal cabe ao Presidente.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-CONST-03-L09-GRAN-Q4607793: caso novo sobre Forma de Estado, forma e sistema de governo; Confundir os três eixos de classificação. Redação própria, sem copiar a referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não.",
+            "fonteConceitual": "Aula CONST-03-006; CF, arts. 1º, 18, 76 e 77; ADCT, art. 2º (consulta histórica sobre forma e sistema).; referência metodológica Q-REAL-CONST-03-L09-GRAN-Q4607793",
+            "fonteNormativa": "CF, arts. 1º, 18, 76 e 77; ADCT, art. 2º (consulta histórica sobre forma e sistema). — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-03-06",
+          "id": "Q-CONST-03-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Caso 1 → 4 (Instrumento de soberania popular): Iniciativa popular é forma de exercício direto da soberania popular, prevista no art. 14, III. Caso 2 → 2 (Objetivo fundamental): Erradicar pobreza e marginalização e reduzir desigualdades são objetivos fundamentais do art. 3º, III. Caso 3 → 1 (Fundamento da República): Pluralismo político consta do rol dos fundamentos da República no art. 1º, V. Caso 4 → 3 (Princípio de relações internacionais): A cooperação entre os povos para o progresso da humanidade consta do art. 4º, IX.",
+              "distratores": "Incorreta. No caso 1, a categoria correta é 4 (Instrumento de soberania popular), não 2. Iniciativa popular é forma de exercício direto da soberania popular, prevista no art. 14, III. No caso 2, a categoria correta é 2 (Objetivo fundamental), não 4. Erradicar pobreza e marginalização e reduzir desigualdades são objetivos fundamentais do art. 3º, III. Incorreta. No caso 2, a categoria correta é 2 (Objetivo fundamental), não 1. Erradicar pobreza e marginalização e reduzir desigualdades são objetivos fundamentais do art. 3º, III. No caso 3, a categoria correta é 1 (Fundamento da República), não 2. Pluralismo político consta do rol dos fundamentos da República no art. 1º, V. Incorreta. No caso 3, a categoria correta é 1 (Fundamento da República), não 3. Pluralismo político consta do rol dos fundamentos da República no art. 1º, V. No caso 4, a categoria correta é 3 (Princípio de relações internacionais), não 1. A cooperação entre os povos para o progresso da humanidade consta do art. 4º, IX. Incorreta. No caso 1, a categoria correta é 4 (Instrumento de soberania popular), não 3. Iniciativa popular é forma de exercício direto da soberania popular, prevista no art. 14, III. No caso 4, a categoria correta é 3 (Princípio de relações internacionais), não 4. A cooperação entre os povos para o progresso da humanidade consta do art. 4º, IX.",
+              "explicacoes": "Comentários específicos, fundamento, exemplo e desafio. Caso 1 → 4 (Instrumento de soberania popular): Iniciativa popular é forma de exercício direto da soberania popular, prevista no art. 14, III. Caso 2 → 2 (Objetivo fundamental): Erradicar pobreza e marginalização e reduzir desigualdades são objetivos fundamentais do art. 3º, III. Caso 3 → 1 (Fundamento da República): Pluralismo político consta do rol dos fundamentos da República no art. 1º, V. Caso 4 → 3 (Princípio de relações internacionais): A cooperação entre os povos para o progresso da humanidade consta do art. 4º, IX.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-CONST-03-L10-GRAN-Q4665013; calibração Q-REAL-CONST-03-L10-GRAN-Q4665013",
+              "dificuldade": "Integrar conceitos em etapas; Misturar categorias próximas dos primeiros artigos da Constituição. Caso 1 → 4 (Instrumento de soberania popular): Iniciativa popular é forma de exercício direto da soberania popular, prevista no art. 14, III. Caso 2 → 2 (Objetivo fundamental): Erradicar pobreza e marginalização e reduzir desigualdades são objetivos fundamentais do art. 3º, III. Caso 3 → 1 (Fundamento da República): Pluralismo político consta do rol dos fundamentos da República no art. 1º, V. Caso 4 → 3 (Princípio de relações internacionais): A cooperação entre os povos para o progresso da humanidade consta do art. 4º, IX.",
+              "originalidade": "Referência metodológica Q-REAL-CONST-03-L10-GRAN-Q4665013: caso novo sobre Fundamentos da República; Misturar categorias próximas dos primeiros artigos da Constituição. Redação própria, sem copiar a referência. Triagem global no CI.",
+              "curriculo": "CONST-03-001; associacao; Integrar Fundamentos da República a Soberania popular e democracia em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Caso 1 → 4 (Instrumento de soberania popular): Iniciativa popular é forma de exercício direto da soberania popular, prevista no art. 14, III. Caso 2 → 2 (Objetivo fundamental): Erradicar pobreza e marginalização e reduzir desigualdades são objetivos fundamentais do art. 3º, III. Caso 3 → 1 (Fundamento da República): Pluralismo político consta do rol dos fundamentos da República no art. 1º, V. Caso 4 → 3 (Princípio de relações internacionais): A cooperação entre os povos para o progresso da humanidade consta do art. 4º, IX.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-CONST-03-L10-GRAN-Q4665013: caso novo sobre Fundamentos da República; Misturar categorias próximas dos primeiros artigos da Constituição. Redação própria, sem copiar a referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; é objetivo fundamental.",
+            "fonteConceitual": "Aula CONST-03-001; CF, arts. 1º, V, 3º, III, 4º, IX, 14, III e 61, § 2º.; referência metodológica Q-REAL-CONST-03-L10-GRAN-Q4665013",
+            "fonteNormativa": "CF, arts. 1º, V, 3º, III, 4º, IX, 14, III e 61, § 2º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-03-07",
+          "id": "Q-CONST-03-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O art. 61, § 2º, disciplina a iniciativa popular de lei federal. Ela abre o processo legislativo; não equivale a aprovação popular direta nem elimina as competências de deliberação e sanção ou veto.",
+              "distratores": "Incorreta. A iniciativa dá início ao procedimento legislativo, sem dispensar deliberação e demais etapas constitucionais de formação da lei. Incorreta. O art. 61, § 2º, indica expressamente a Câmara dos Deputados como destinatária da iniciativa popular federal. Incorreta. O art. 14, III, prevê iniciativa popular como forma de exercício da soberania, coexistindo com a representação. Incorreta. A sanção se insere no processo legislativo constitucional e não pode ser imposta diretamente por proponentes particulares.",
+              "explicacoes": "Comentários específicos, fundamento, exemplo e desafio. O art. 61, § 2º, disciplina a iniciativa popular de lei federal. Ela abre o processo legislativo; não equivale a aprovação popular direta nem elimina as competências de deliberação e sanção ou veto.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-CONST-03-L10-GRAN-Q4665013; calibração Q-REAL-CONST-03-L10-GRAN-Q4665013",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Confundir iniciativa popular e aprovação direta da lei. O art. 61, § 2º, disciplina a iniciativa popular de lei federal. Ela abre o processo legislativo; não equivale a aprovação popular direta nem elimina as competências de deliberação e sanção ou veto.",
+              "originalidade": "Referência metodológica Q-REAL-CONST-03-L10-GRAN-Q4665013: caso novo sobre Soberania popular e democracia; Confundir iniciativa popular e aprovação direta da lei. Redação própria, sem copiar a referência. Triagem global no CI.",
+              "curriculo": "CONST-03-002; classica; Resolver situação nova sobre Soberania popular e democracia articulada a Separação e harmonia dos Poderes em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "O art. 61, § 2º, disciplina a iniciativa popular de lei federal. Ela abre o processo legislativo; não equivale a aprovação popular direta nem elimina as competências de deliberação e sanção ou veto.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-CONST-03-L10-GRAN-Q4665013: caso novo sobre Soberania popular e democracia; Confundir iniciativa popular e aprovação direta da lei. Redação própria, sem copiar a referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não.",
+            "fonteConceitual": "Aula CONST-03-002; CF, arts. 1º, parágrafo único, 14, III, 61, § 2º, 65 e 66; Lei 9.709/1998, art. 13.; referência metodológica Q-REAL-CONST-03-L10-GRAN-Q4665013",
+            "fonteNormativa": "CF, arts. 1º, parágrafo único, 14, III, 61, § 2º, 65 e 66; Lei 9.709/1998, art. 13. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9709.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-04-01",
+          "id": "Q-CONST-04-002-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Liberdade de consciência e crença protege escolhas religiosas; a igualdade veda discriminação injustificada. A laicidade do Estado não autoriza hostilidade a religiões minoritárias, sem impedir regras gerais de utilização de bens públicos.",
+              "distratores": "Incorreta. A vedação de estabelecer cultos pelo Estado não autoriza discriminação automática de manifestações religiosas privadas em espaço disponível. Incorreta. Direitos fundamentais convivem com outros direitos e finalidades legítimas; regras neutras de uso podem ser justificadas e proporcionais. Incorreta. Quantidade de adeptos não constitui, por si, fundamento legítimo para discriminar grupos no acesso a espaço público. Incorreta. A Constituição tutela expressão, consciência e crença em dispositivos distintos e complementares, não restringindo a expressão à política.",
+              "explicacoes": "Comentários específicos, fundamento, exemplo e desafio. Liberdade de consciência e crença protege escolhas religiosas; a igualdade veda discriminação injustificada. A laicidade do Estado não autoriza hostilidade a religiões minoritárias, sem impedir regras gerais de utilização de bens públicos.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-CONST-04-L01-UFT2026-028; calibração Q-REAL-CONST-04-L01-UFT2026-028",
+              "dificuldade": "Diferenciar conceitos próximos; Confundir laicidade com exclusão discriminatória. Liberdade de consciência e crença protege escolhas religiosas; a igualdade veda discriminação injustificada. A laicidade do Estado não autoriza hostilidade a religiões minoritárias, sem impedir regras gerais de utilização de bens públicos.",
+              "originalidade": "Referência metodológica Q-REAL-CONST-04-L01-UFT2026-028: caso novo sobre Liberdade de expressão, crença e consciência; Confundir laicidade com exclusão discriminatória. Redação própria, sem copiar a referência. Triagem global no CI.",
+              "curriculo": "CONST-04-002; classica; Contrastar Liberdade de expressão, crença e consciência com conceito próximo (Direitos à vida, igualdade e liberdade); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Liberdade de consciência e crença protege escolhas religiosas; a igualdade veda discriminação injustificada. A laicidade do Estado não autoriza hostilidade a religiões minoritárias, sem impedir regras gerais de utilização de bens públicos.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-CONST-04-L01-UFT2026-028: caso novo sobre Liberdade de expressão, crença e consciência; Confundir laicidade com exclusão discriminatória. Redação própria, sem copiar a referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não.",
+            "fonteConceitual": "Aula CONST-04-002; CF, arts. 5º, caput, IV, VI e IX, e 19, I.; referência metodológica Q-REAL-CONST-04-L01-UFT2026-028",
+            "fonteNormativa": "CF, arts. 5º, caput, IV, VI e IX, e 19, I. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-04-02",
+          "id": "Q-CONST-04-004-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O art. 5º, XVI, dispensa autorização e exige prévio aviso, reunião pacífica, sem armas e respeito a reunião anterior. O STF, Tema 855, reconhece o aviso por informação suficiente para proteção e compatibilização da reunião.",
+              "distratores": "Incorreta. A Constituição distingue aviso de autorização; o poder público não pode transformar comunicação em licença discricionária para reunião. Incorreta. Liberdade de reunião e liberdade de associação são garantias distintas; o art. 5º, XVI, não exige registro associativo. Incorreta. A tese do STF não afasta a exigência constitucional de não frustrar outra reunião previamente convocada no mesmo local. Incorreta. Divergência quanto ao conteúdo não legitima proibição automática de manifestação pacífica que observe as condições constitucionais.",
+              "explicacoes": "Comentários específicos, fundamento, exemplo e desafio. O art. 5º, XVI, dispensa autorização e exige prévio aviso, reunião pacífica, sem armas e respeito a reunião anterior. O STF, Tema 855, reconhece o aviso por informação suficiente para proteção e compatibilização da reunião.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-CONST-04-L07-Q3545062; calibração Q-REAL-CONST-04-L01-UFT2026-028",
+              "dificuldade": "Aplicar em contexto inédito; Confundir aviso prévio, autorização e constituição de associação. O art. 5º, XVI, dispensa autorização e exige prévio aviso, reunião pacífica, sem armas e respeito a reunião anterior. O STF, Tema 855, reconhece o aviso por informação suficiente para proteção e compatibilização da reunião.",
+              "originalidade": "Referência metodológica Q-REAL-CONST-04-L07-Q3545062: caso novo sobre Associação e reunião; Confundir aviso prévio, autorização e constituição de associação. Redação própria, sem copiar a referência. Triagem global no CI.",
+              "curriculo": "CONST-04-004; classica; Selecionar aplicação válida de Associação e reunião em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "O art. 5º, XVI, dispensa autorização e exige prévio aviso, reunião pacífica, sem armas e respeito a reunião anterior. O STF, Tema 855, reconhece o aviso por informação suficiente para proteção e compatibilização da reunião.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-CONST-04-L07-Q3545062: caso novo sobre Associação e reunião; Confundir aviso prévio, autorização e constituição de associação. Redação própria, sem copiar a referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; a garantia exige reunião sem armas.",
+            "fonteConceitual": "Aula CONST-04-004; CF, art. 5º, XVI a XVIII; STF, RE 806339, Tema 855.; referência metodológica Q-REAL-CONST-04-L07-Q3545062",
+            "fonteNormativa": "CF, art. 5º, XVI a XVIII; STF, RE 806339, Tema 855. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=4555912&numeroProcesso=806339&numeroTema=855",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-04-03",
+          "id": "Q-CONST-04-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A propriedade deve cumprir função social, mas a desapropriação-sanção urbana do art. 182, § 4º, exige pressupostos legais e sucessividade: parcelamento ou edificação compulsórios, IPTU progressivo no tempo e, por fim, desapropriação com títulos nas condições constitucionais.",
+              "distratores": "Incorreta. A função social não dispensa o plano diretor, lei específica, requisitos e medidas sucessivas previstos no regime constitucional de sanção urbana.",
+              "explicacoes": "Comentários específicos, fundamento, exemplo e desafio. A propriedade deve cumprir função social, mas a desapropriação-sanção urbana do art. 182, § 4º, exige pressupostos legais e sucessividade: parcelamento ou edificação compulsórios, IPTU progressivo no tempo e, por fim, desapropriação com títulos nas condições constitucionais.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-CONST-04-L01-UFT2026-028; calibração Q-REAL-CONST-04-L01-UFT2026-028",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Confundir função social e desapropriação-sanção imediata. A propriedade deve cumprir função social, mas a desapropriação-sanção urbana do art. 182, § 4º, exige pressupostos legais e sucessividade: parcelamento ou edificação compulsórios, IPTU progressivo no tempo e, por fim, desapropriação com títulos nas condições constitucionais.",
+              "originalidade": "Referência metodológica Q-REAL-CONST-04-L01-UFT2026-028: caso novo sobre Propriedade e função social; Confundir função social e desapropriação-sanção imediata. Redação própria, sem copiar a referência. Triagem global no CI.",
+              "curriculo": "CONST-04-005; ce; Examinar limites, requisitos ou caso-limite pertinente a Propriedade e função social; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A propriedade deve cumprir função social, mas a desapropriação-sanção urbana do art. 182, § 4º, exige pressupostos legais e sucessividade: parcelamento ou edificação compulsórios, IPTU progressivo no tempo e, por fim, desapropriação com títulos nas condições constitucionais.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-CONST-04-L01-UFT2026-028: caso novo sobre Propriedade e função social; Confundir função social e desapropriação-sanção imediata. Redação própria, sem copiar a referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não.",
+            "fonteConceitual": "Aula CONST-04-005; CF, arts. 5º, XXII a XXIV, e 182, §§ 2º a 4º.; referência metodológica Q-REAL-CONST-04-L01-UFT2026-028",
+            "fonteNormativa": "CF, arts. 5º, XXII a XXIV, e 182, §§ 2º a 4º. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-04-04",
+          "id": "Q-CONST-04-009-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (verdadeira): O art. 5º, LXXIX, incluído pela EC 115/2022, constitucionaliza expressamente a proteção de dados pessoais. II (falsa): O art. 5º, XIII, admite qualificações profissionais estabelecidas por lei; aplicação imediata não significa ausência de regulamentação constitucionalmente legítima. III (verdadeira): A Súmula Vinculante 21 veda depósito ou arrolamento prévios como condição para admitir recurso administrativo, em proteção às garantias constitucionais.",
+              "distratores": "Incorreta. I é verdadeira. O art. 5º, LXXIX, incluído pela EC 115/2022, constitucionaliza expressamente a proteção de dados pessoais. Incorreta. II é falsa. O art. 5º, XIII, admite qualificações profissionais estabelecidas por lei; aplicação imediata não significa ausência de regulamentação constitucionalmente legítima. Incorreta. III é verdadeira. A Súmula Vinculante 21 veda depósito ou arrolamento prévios como condição para admitir recurso administrativo, em proteção às garantias constitucionais. Incorreta. I é verdadeira. O art. 5º, LXXIX, incluído pela EC 115/2022, constitucionaliza expressamente a proteção de dados pessoais. II é falsa. O art. 5º, XIII, admite qualificações profissionais estabelecidas por lei; aplicação imediata não significa ausência de regulamentação constitucionalmente legítima.",
+              "explicacoes": "Comentários específicos, fundamento, exemplo e desafio. I (verdadeira): O art. 5º, LXXIX, incluído pela EC 115/2022, constitucionaliza expressamente a proteção de dados pessoais. II (falsa): O art. 5º, XIII, admite qualificações profissionais estabelecidas por lei; aplicação imediata não significa ausência de regulamentação constitucionalmente legítima. III (verdadeira): A Súmula Vinculante 21 veda depósito ou arrolamento prévios como condição para admitir recurso administrativo, em proteção às garantias constitucionais.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-CONST-04-L03-CEFET2026-011; calibração Q-REAL-CONST-04-L07-Q4387289",
+              "dificuldade": "Julgar proposições parcialmente corretas; Confundir eficácia imediata e impossibilidade de disciplina legal. I (verdadeira): O art. 5º, LXXIX, incluído pela EC 115/2022, constitucionaliza expressamente a proteção de dados pessoais. II (falsa): O art. 5º, XIII, admite qualificações profissionais estabelecidas por lei; aplicação imediata não significa ausência de regulamentação constitucionalmente legítima. III (verdadeira): A Súmula Vinculante 21 veda depósito ou arrolamento prévios como condição para admitir recurso administrativo, em proteção às garantias constitucionais.",
+              "originalidade": "Referência metodológica Q-REAL-CONST-04-L03-CEFET2026-011: caso novo sobre Aplicação e limites dos direitos fundamentais; Confundir eficácia imediata e impossibilidade de disciplina legal. Redação própria, sem copiar a referência. Triagem global no CI.",
+              "curriculo": "CONST-04-009; afirmacoes; Julgar proposições sobre Aplicação e limites dos direitos fundamentais, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (verdadeira): O art. 5º, LXXIX, incluído pela EC 115/2022, constitucionaliza expressamente a proteção de dados pessoais. II (falsa): O art. 5º, XIII, admite qualificações profissionais estabelecidas por lei; aplicação imediata não significa ausência de regulamentação constitucionalmente legítima. III (verdadeira): A Súmula Vinculante 21 veda depósito ou arrolamento prévios como condição para admitir recurso administrativo, em proteção às garantias constitucionais.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-CONST-04-L03-CEFET2026-011: caso novo sobre Aplicação e limites dos direitos fundamentais; Confundir eficácia imediata e impossibilidade de disciplina legal. Redação própria, sem copiar a referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não, conforme SV 21.",
+            "fonteConceitual": "Aula CONST-04-009; CF, art. 5º, XIII, LV, LXXIX e § 1º; STF, Súmula Vinculante 21.; referência metodológica Q-REAL-CONST-04-L03-CEFET2026-011",
+            "fonteNormativa": "CF, art. 5º, XIII, LV, LXXIX e § 1º; STF, Súmula Vinculante 21. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=26&sumula=1255",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-04-05",
+          "id": "Q-CONST-04-001-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A igualdade não se limita à identidade formal de tratamento. Medidas voltadas a superar desigualdades reais podem concretizar a igualdade material, desde que observem os requisitos constitucionais e legais aplicáveis, sem imunidade automática a controle.",
+              "distratores": "Incorreta. Igualdade material permite diferenciações justificadas para corrigir desigualdades, como reconhecido pelo STF na ADPF 186. Incorreta. A finalidade igualitária não dispensa análise de adequação, proporcionalidade e critérios legítimos no desenho da política pública. Incorreta. Políticas afirmativas constitucionalmente justificadas concretizam igualdade material, sem necessidade de abolir a garantia de igualdade. Incorreta. O julgamento reconheceu a constitucionalidade da política examinada; não dispensa controle de medidas distintas e suas condições.",
+              "explicacoes": "Comentários específicos, fundamento, exemplo e desafio. A igualdade não se limita à identidade formal de tratamento. Medidas voltadas a superar desigualdades reais podem concretizar a igualdade material, desde que observem os requisitos constitucionais e legais aplicáveis, sem imunidade automática a controle.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-CONST-04-L04-CRT2026-026; calibração Q-REAL-CONST-04-L01-UFT2026-028",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Confundir igualdade formal e material ou generalizar precedente sem limites. A igualdade não se limita à identidade formal de tratamento. Medidas voltadas a superar desigualdades reais podem concretizar a igualdade material, desde que observem os requisitos constitucionais e legais aplicáveis, sem imunidade automática a controle.",
+              "originalidade": "Referência metodológica Q-REAL-CONST-04-L04-CRT2026-026: caso novo sobre Direitos à vida, igualdade e liberdade; Confundir igualdade formal e material ou generalizar precedente sem limites. Redação própria, sem copiar a referência. Triagem global no CI.",
+              "curriculo": "CONST-04-001; classica; Interpretar detalhe relevante de Direitos à vida, igualdade e liberdade; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "A igualdade não se limita à identidade formal de tratamento. Medidas voltadas a superar desigualdades reais podem concretizar a igualdade material, desde que observem os requisitos constitucionais e legais aplicáveis, sem imunidade automática a controle.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-CONST-04-L04-CRT2026-026: caso novo sobre Direitos à vida, igualdade e liberdade; Confundir igualdade formal e material ou generalizar precedente sem limites. Redação própria, sem copiar a referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; deve ser constitucionalmente justificada.",
+            "fonteConceitual": "Aula CONST-04-001; CF, arts. 3º, III e IV, 5º, caput, e 206, I; STF, ADPF 186.; referência metodológica Q-REAL-CONST-04-L04-CRT2026-026",
+            "fonteNormativa": "CF, arts. 3º, III e IV, 5º, caput, e 206, I; STF, ADPF 186. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/peticaoinicial/verPeticaoInicial.asp?base=ADPF&numProcesso=186",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-04-06",
+          "id": "Q-CONST-04-006-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Caso 1 → 4 (Direito de certidão): O art. 5º, XXXIV, b, assegura certidões em repartições públicas para defesa de direitos e esclarecimento de situações pessoais, sem taxas. Caso 2 → 2 (Inafastabilidade da jurisdição): O art. 5º, XXXV, impede excluir da apreciação judicial lesão ou ameaça a direito, não apenas dano consumado. Caso 3 → 3 (Direito de petição): O art. 5º, XXXIV, a, protege petição aos Poderes Públicos em defesa de direitos ou contra ilegalidade ou abuso de poder, sem taxas. Caso 4 → 1 (Legalidade geral): O art. 5º, II, condiciona imposição de obrigação de fazer ou não fazer à existência de fundamento legal.",
+              "distratores": "Incorreta. No caso 1, a categoria correta é 4 (Direito de certidão), não 2. O art. 5º, XXXIV, b, assegura certidões em repartições públicas para defesa de direitos e esclarecimento de situações pessoais, sem taxas. No caso 2, a categoria correta é 2 (Inafastabilidade da jurisdição), não 4. O art. 5º, XXXV, impede excluir da apreciação judicial lesão ou ameaça a direito, não apenas dano consumado. Incorreta. No caso 2, a categoria correta é 2 (Inafastabilidade da jurisdição), não 3. O art. 5º, XXXV, impede excluir da apreciação judicial lesão ou ameaça a direito, não apenas dano consumado. No caso 3, a categoria correta é 3 (Direito de petição), não 2. O art. 5º, XXXIV, a, protege petição aos Poderes Públicos em defesa de direitos ou contra ilegalidade ou abuso de poder, sem taxas. Incorreta. No caso 3, a categoria correta é 3 (Direito de petição), não 1. O art. 5º, XXXIV, a, protege petição aos Poderes Públicos em defesa de direitos ou contra ilegalidade ou abuso de poder, sem taxas. No caso 4, a categoria correta é 1 (Legalidade geral), não 3. O art. 5º, II, condiciona imposição de obrigação de fazer ou não fazer à existência de fundamento legal. Incorreta. No caso 1, a categoria correta é 4 (Direito de certidão), não 1. O art. 5º, XXXIV, b, assegura certidões em repartições públicas para defesa de direitos e esclarecimento de situações pessoais, sem taxas. No caso 4, a categoria correta é 1 (Legalidade geral), não 4. O art. 5º, II, condiciona imposição de obrigação de fazer ou não fazer à existência de fundamento legal.",
+              "explicacoes": "Comentários específicos, fundamento, exemplo e desafio. Caso 1 → 4 (Direito de certidão): O art. 5º, XXXIV, b, assegura certidões em repartições públicas para defesa de direitos e esclarecimento de situações pessoais, sem taxas. Caso 2 → 2 (Inafastabilidade da jurisdição): O art. 5º, XXXV, impede excluir da apreciação judicial lesão ou ameaça a direito, não apenas dano consumado. Caso 3 → 3 (Direito de petição): O art. 5º, XXXIV, a, protege petição aos Poderes Públicos em defesa de direitos ou contra ilegalidade ou abuso de poder, sem taxas. Caso 4 → 1 (Legalidade geral): O art. 5º, II, condiciona imposição de obrigação de fazer ou não fazer à existência de fundamento legal.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-CONST-04-L07-Q4148304; calibração Q-REAL-CONST-04-L07-Q4148304",
+              "dificuldade": "Integrar conceitos em etapas; Confundir finalidade de petição e certidão com garantia de acesso judicial. Caso 1 → 4 (Direito de certidão): O art. 5º, XXXIV, b, assegura certidões em repartições públicas para defesa de direitos e esclarecimento de situações pessoais, sem taxas. Caso 2 → 2 (Inafastabilidade da jurisdição): O art. 5º, XXXV, impede excluir da apreciação judicial lesão ou ameaça a direito, não apenas dano consumado. Caso 3 → 3 (Direito de petição): O art. 5º, XXXIV, a, protege petição aos Poderes Públicos em defesa de direitos ou contra ilegalidade ou abuso de poder, sem taxas. Caso 4 → 1 (Legalidade geral): O art. 5º, II, condiciona imposição de obrigação de fazer ou não fazer à existência de fundamento legal.",
+              "originalidade": "Referência metodológica Q-REAL-CONST-04-L07-Q4148304: caso novo sobre Legalidade, segurança jurídica e acesso à Justiça; Confundir finalidade de petição e certidão com garantia de acesso judicial. Redação própria, sem copiar a referência. Triagem global no CI.",
+              "curriculo": "CONST-04-006; associacao; Integrar Legalidade, segurança jurídica e acesso à Justiça a Direito à informação, petição e certidões em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Caso 1 → 4 (Direito de certidão): O art. 5º, XXXIV, b, assegura certidões em repartições públicas para defesa de direitos e esclarecimento de situações pessoais, sem taxas. Caso 2 → 2 (Inafastabilidade da jurisdição): O art. 5º, XXXV, impede excluir da apreciação judicial lesão ou ameaça a direito, não apenas dano consumado. Caso 3 → 3 (Direito de petição): O art. 5º, XXXIV, a, protege petição aos Poderes Públicos em defesa de direitos ou contra ilegalidade ou abuso de poder, sem taxas. Caso 4 → 1 (Legalidade geral): O art. 5º, II, condiciona imposição de obrigação de fazer ou não fazer à existência de fundamento legal.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-CONST-04-L07-Q4148304: caso novo sobre Legalidade, segurança jurídica e acesso à Justiça; Confundir finalidade de petição e certidão com garantia de acesso judicial. Redação própria, sem copiar a referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "sim.",
+            "fonteConceitual": "Aula CONST-04-006; CF, art. 5º, II, XXXIV e XXXV.; referência metodológica Q-REAL-CONST-04-L07-Q4148304",
+            "fonteNormativa": "CF, art. 5º, II, XXXIV e XXXV. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-04-07",
+          "id": "Q-CONST-04-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O art. 5º, XI, prevê exceções específicas à inviolabilidade do domicílio. No Tema 280, o STF exige razões fundadas de flagrante no interior, justificáveis posteriormente; a prova descoberta não legitima retroativamente uma entrada sem fundamento prévio. O art. 5º, LVI, veda provas ilícitas.",
+              "distratores": "Incorreta. O Tema 280 exige fundamento anterior ao ingresso, justificável depois; a descoberta posterior não substitui a exigência. Incorreta. A Constituição excepciona flagrante, desastre e socorro sem limitar essas hipóteses ao período diurno; mandado judicial possui regra distinta. Incorreta. O controle posterior examina a legalidade das razões existentes antes da medida, não cria retroativamente fundamento que inexistia. Incorreta. A proteção constitucional refere-se ao espaço domiciliar e à esfera privada, não exclusivamente à titularidade registral da propriedade.",
+              "explicacoes": "Comentários específicos, fundamento, exemplo e desafio. O art. 5º, XI, prevê exceções específicas à inviolabilidade do domicílio. No Tema 280, o STF exige razões fundadas de flagrante no interior, justificáveis posteriormente; a prova descoberta não legitima retroativamente uma entrada sem fundamento prévio. O art. 5º, LVI, veda provas ilícitas.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-CONST-04-L07-Q3545062; calibração Q-REAL-CONST-04-L07-Q3545062",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Confundir justificativa posterior e criação posterior da justa causa. O art. 5º, XI, prevê exceções específicas à inviolabilidade do domicílio. No Tema 280, o STF exige razões fundadas de flagrante no interior, justificáveis posteriormente; a prova descoberta não legitima retroativamente uma entrada sem fundamento prévio. O art. 5º, LVI, veda provas ilícitas.",
+              "originalidade": "Referência metodológica Q-REAL-CONST-04-L07-Q3545062: caso novo sobre Privacidade, domicílio e sigilo; Confundir justificativa posterior e criação posterior da justa causa. Redação própria, sem copiar a referência. Triagem global no CI.",
+              "curriculo": "CONST-04-003; classica; Resolver situação nova sobre Privacidade, domicílio e sigilo articulada a Garantias penais e processuais em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "O art. 5º, XI, prevê exceções específicas à inviolabilidade do domicílio. No Tema 280, o STF exige razões fundadas de flagrante no interior, justificáveis posteriormente; a prova descoberta não legitima retroativamente uma entrada sem fundamento prévio. O art. 5º, LVI, veda provas ilícitas.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-CONST-04-L07-Q3545062: caso novo sobre Privacidade, domicílio e sigilo; Confundir justificativa posterior e criação posterior da justa causa. Redação própria, sem copiar a referência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "sim, observadas as condições constitucionais e a tese do STF.",
+            "fonteConceitual": "Aula CONST-04-003; CF, art. 5º, XI e LVI; STF, RE 603616, Tema 280.; referência metodológica Q-REAL-CONST-04-L07-Q3545062",
+            "fonteNormativa": "CF, art. 5º, XI e LVI; STF, RE 603616, Tema 280. — https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=280",
+            "dataNormativa": "2026-12-11"
+          }
+        }
+      ]
     }
   ]
 }
