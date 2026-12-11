@@ -26,3 +26,12 @@ if(!layer.includes('import {EDITORIAL_11}')){
  layer=layer.replace(oldBatches,imports+'\nconst batches=[EDITORIAL_01,EDITORIAL_02,EDITORIAL_03,EDITORIAL_04,EDITORIAL_05,EDITORIAL_06,EDITORIAL_07,EDITORIAL_08,EDITORIAL_09,EDITORIAL_10,EDITORIAL_11];');
  await fs.writeFile(registry,layer);
 }
+
+layer=await fs.readFile(registry,'utf8');
+if(!layer.includes('import {EDITORIAL_14}')){
+ const oldBatches='const batches=[EDITORIAL_01,EDITORIAL_02,EDITORIAL_03,EDITORIAL_04,EDITORIAL_05,EDITORIAL_06,EDITORIAL_07,EDITORIAL_08,EDITORIAL_09,EDITORIAL_10,EDITORIAL_11];';
+ assert.ok(layer.includes(oldBatches));
+ const imports=[12,13,14].map(i=>{const n=String(i).padStart(2,'0');return "import {EDITORIAL_"+n+"} from './adm-lote-editorial-"+n+".js';";}).join('\n');
+ layer=layer.replace(oldBatches,imports+'\nconst batches=[EDITORIAL_01,EDITORIAL_02,EDITORIAL_03,EDITORIAL_04,EDITORIAL_05,EDITORIAL_06,EDITORIAL_07,EDITORIAL_08,EDITORIAL_09,EDITORIAL_10,EDITORIAL_11,EDITORIAL_12,EDITORIAL_13,EDITORIAL_14];');
+ await fs.writeFile(registry,layer);
+}

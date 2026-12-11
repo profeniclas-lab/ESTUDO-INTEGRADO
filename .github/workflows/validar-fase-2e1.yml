@@ -30,7 +30,7 @@ jobs:
           mkdir baseline-2e
           git archive 37ee2d1f1e655ffb03a949d293289821a0b9a0a1 | tar -x -C baseline-2e
           mkdir baseline-2e1
-          git archive ae09287e26cdb2206990bb3fb39d21e8ac8eeb88 | tar -x -C baseline-2e1
+          git archive 290ab57f708d7aa867c8f3a9f2d7ec3db9ca8f7a | tar -x -C baseline-2e1
       - name: Aplicar camada editorial
         run: node tools/apply-fase-2e1.mjs
       - name: Testar integridade, correções e auditoria
@@ -45,15 +45,15 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           if ! git diff --cached --quiet; then
-            git commit -m 'Fase 2E.1: ativar 223 questões revisadas e registrar auditoria cumulativa'
+            git commit -m 'Fase 2E.1: ativar 269 questões revisadas e registrar auditoria cumulativa'
             git push origin HEAD:main
           fi
       - name: Gerar pacote completo
         run: |
           mkdir entrega-fase-2e1
-          git archive --format=zip --output=entrega-fase-2e1/ESTUDO-INTEGRADO-FASE-2E1-LOTES-01-11.zip HEAD
+          git archive --format=zip --output=entrega-fase-2e1/ESTUDO-INTEGRADO-FASE-2E1-LOTES-01-14.zip HEAD
       - uses: actions/upload-artifact@v4
         with:
-          name: ESTUDO-INTEGRADO-FASE-2E1-LOTES-01-11
+          name: ESTUDO-INTEGRADO-FASE-2E1-LOTES-01-14
           path: entrega-fase-2e1/
           if-no-files-found: error

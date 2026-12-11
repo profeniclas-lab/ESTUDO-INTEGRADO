@@ -49,3 +49,24 @@ Os comentários distinguem institutos próximos (suspeição/impedimento, revers
 - [Lei 14.133/2021](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm): prazo de contratação integrada, extinção e linhas de defesa.
 
 A auditoria lexical sinaliza candidatos à revisão, não certifica mérito jurídico ou pedagógico. A comparação e renderização automatizadas não substituem conferência independente dos gabaritos.
+
+## Entrega incremental 12–14 — lote de origem 08
+
+46 questões revisadas integralmente, 198 comentários individuais (16/78, 15/60 e 15/60). Total acumulado: 269 questões e 1.274 comentários, com 97 questões prioritárias restantes, todas do lote de origem 09. Comparação profunda contra Fase 2E e entrega anterior 290ab57f708d7aa867c8f3a9f2d7ec3db9ca8f7a, preservando os 1.076 comentários precedentes, inclusive os demais campos e gabaritos. Testes de apresentação cumulativos no Banco de Questões e na correção dos Simulados.
+
+Foram distinguidos, entre outros conceitos, modalidades de licitação versus procedimentos auxiliares, inexigibilidade versus dispensa, papéis gerenciais, habilidades administrativas, necessidades motivacionais, estilos de liderança, avaliação de desempenho, administração direta/indireta, deveres e proibições funcionais, LAI/LGPD e regras específicas do município de Manaus.
+
+Notas editoriais: na questão IFSP 009 o limite ordinário da dispensa por valor de 2025 (R$ 62.725,59) é histórico, não um limite permanente; inexigibilidade exige comprovação da inviabilidade de competição. Na questão IFSP 038, a alternativa correta trata do art. 130, § 2º, da Lei 8.112, apesar da referência ao art. 127 no enunciado. Na questão Manaus 034, a suspensão excede o limite de 90 dias e a ofensa física em serviço tem tipificação própria; isso não altera o gabarito. Na questão Manaus 037, a classificação de cargos foi explicada conforme o gabarito e a distinção estatutária, sem alterar a redação original. Não houve validação independente de todas as provas e gabaritos oficiais.
+
+Referências consultadas nesta entrega:
+- [Lei 11.091/2005 compilada](https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11091compilado.htm), art. 13 e art. 18.
+- [Lei 8.429/1992 compilada](https://www.planalto.gov.br/ccivil_03/leis/l8429compilada.htm), arts. 9º e 10.
+- [Lei 14.133/2021](https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm), arts. 28, 74, 75, 78 e 81.
+- [Decreto 12.343/2024, valores vigentes em 2025](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/decreto/d12343impressao.htm).
+- [Política de prevenção e enfrentamento ao assédio do IFSP](https://ifsp.edu.br/images/2025/05-maio/Consolidao_Port_Norm_1182025_1272025.pdf).
+- [IN 24/2020 — MGI, gestão estratégica](https://www.gov.br/gestao/pt-br/assuntos/gestao/estrategica).
+- [Lei municipal 1.624/2011](https://sapl.cmm.am.gov.br/media/sapl/public/normajuridica/2011/4969/lei_n_1624_de_30_dez_2011_.pdf), AED.
+- [Estatuto de Manaus, Lei 1.118/1971](https://www.manaus.am.gov.br/semsa/wp-content/uploads/sites/8/2023/01/3-Lei-no-1.118-de-1o-de-Setembro-de-1971-Estatuto-do-servidor.pdf), arts. 46–48, 65, 217, 220, 224 e 226.
+- [Lei Orgânica de Manaus](https://www.cmm.am.gov.br/wp-content/uploads/2023/09/loman_atualizada_ate_emenda_110.pdf).
+
+A auditoria automatizada não certifica semanticamente cada comentário; referências bibliográficas citadas pelas bancas não foram todas consultadas integralmente. Nenhum repositório original foi alterado.
