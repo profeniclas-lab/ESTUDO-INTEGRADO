@@ -9538,6 +9538,1294 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-017",
+      "disciplina": "pt",
+      "modulos": [
+        "POR-03",
+        "POR-04"
+      ],
+      "arquivos": [
+        "disciplinas/pt/js/data/expansao-2f/dif-017.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-POR-03-01",
+          "id": "Q-POR-03-004-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A primeira frase informa a alteração; a segunda orienta a ação. A locução precisa tornar audíveis os referentes antes apoiados na organização visual do painel.",
+              "distratores": "Confundir suporte com tipologia ou retirar informações indispensáveis ao comando. Incorreta. O pretérito cabe ao relato da transferência, mas transformaria a instrução vigente em descrição de ação passada, comprometendo sua utilidade ao passageiro. Incorreta. Passageiros com bilhete digital podem pertencer a linhas diversas; o recorte da linha 8 é indispensável à identificação do grupo. Incorreta. A injunção depende da localização correta; a mudança de plataforma constitui informação necessária para que a ordem possa ser executada. Incorreta. Uma defesa de vantagens seria argumentativa e deslocaria a finalidade imediata, que é orientar quem já possui o bilhete.",
+              "explicacoes": "Fundamento aplicado e comentários separados para as cinco alternativas; exemplo distinto e desafio resolvido.",
+              "metodologia": "Referências planejadas examinadas nos enunciados, alternativas e gabaritos disponíveis: Q-REAL-CEFET-MG-2026-003; Q-REAL-CRT-2026-001. Estratégia: Diferenciar conceitos próximos. O item novo exige aplicar o conceito a um texto autossuficiente; a referência indireta de dificuldade orienta demanda cognitiva, não reprodução temática.",
+              "dificuldade": "Diferenciar conceitos próximos: Confundir suporte com tipologia ou retirar informações indispensáveis ao comando. A primeira frase informa a alteração; a segunda orienta a ação. A locução precisa tornar audíveis os referentes antes apoiados na organização visual do painel.",
+              "originalidade": "Cenário e texto-base novos, não transcrição da questão de referência. Triagem textual cumulativa ainda sujeita ao CI.",
+              "curriculo": "POR-03-004; classica; Contrastar Marcas do interlocutor e adequação ao suporte com conceito próximo (Narração, descrição, exposição, argumentação e injunção); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "A primeira frase informa a alteração; a segunda orienta a ação. A locução precisa tornar audíveis os referentes antes apoiados na organização visual do painel.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Texto-base e opções redigidos para este item; referência(s) metodológica(s) Q-REAL-CEFET-MG-2026-003; Q-REAL-CRT-2026-001. Comparação editorial com os enunciados disponíveis; similaridade cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a informação sobre a plataforma é expositiva e sustenta a instrução.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-03-lessons.js; Q-REAL-CEFET-MG-2026-003; Q-REAL-CRT-2026-001"
+          }
+        },
+        {
+          "planoId": "2F-POR-03-02",
+          "id": "Q-POR-03-001-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A exposição explica o mecanismo, a injunção estabelece o procedimento e a narração pontual ilustra o risco sem substituir a condição operacional.",
+              "distratores": "Identificar o gênero apenas por um episódio ou substituir condição por regra absoluta. Incorreta. O episódio comprova apenas a ocorrência da quebra nas condições narradas; virar imediatamente contraria a condição de firmeza expressa na orientação. Incorreta. Uma descrição da base não explicita o que fazer nem quando virar as peças; perde-se a sequência operacional indispensável. Incorreta. As duas primeiras formulam explicações gerais, e a terceira prescreve ações; tratá-las como eventos realizados altera seu estatuto discursivo. Incorreta. A condição de firmeza serve à integridade da peça, não a preferência estética; a reescrita inventa outro critério de decisão.",
+              "explicacoes": "Fundamento aplicado e comentários separados para as cinco alternativas; exemplo distinto e desafio resolvido.",
+              "metodologia": "Referências planejadas examinadas nos enunciados, alternativas e gabaritos disponíveis: Q-REAL-UFSC-COPERVE-2026-005; Q-REAL-UFSC-COPERVE-2026-009. Estratégia: Aplicar em contexto inédito. O item novo exige aplicar o conceito a um texto autossuficiente; a referência indireta de dificuldade orienta demanda cognitiva, não reprodução temática.",
+              "dificuldade": "Aplicar em contexto inédito: Identificar o gênero apenas por um episódio ou substituir condição por regra absoluta. A exposição explica o mecanismo, a injunção estabelece o procedimento e a narração pontual ilustra o risco sem substituir a condição operacional.",
+              "originalidade": "Cenário e texto-base novos, não transcrição da questão de referência. Triagem textual cumulativa ainda sujeita ao CI.",
+              "curriculo": "POR-03-001; classica; Selecionar aplicação válida de Narração, descrição, exposição, argumentação e injunção em texto original de comunicação institucional ou gênero adequado; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "A exposição explica o mecanismo, a injunção estabelece o procedimento e a narração pontual ilustra o risco sem substituir a condição operacional.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Texto-base e opções redigidos para este item; referência(s) metodológica(s) Q-REAL-UFSC-COPERVE-2026-005; Q-REAL-UFSC-COPERVE-2026-009. Comparação editorial com os enunciados disponíveis; similaridade cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; perderiam uma ilustração, mas permaneceriam o procedimento e a condição.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-03-lessons.js; Q-REAL-UFSC-COPERVE-2026-005; Q-REAL-UFSC-COPERVE-2026-009"
+          }
+        },
+        {
+          "planoId": "2F-POR-03-03",
+          "id": "Q-POR-03-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A pergunta e o pedido em A verificam o contato. Sua citação como objeto de explicação pode integrar uma mensagem cuja função global é informar.",
+              "distratores": "Tomar imperativo como prova automática de função conativa ou repetição como prova de função poética. Incorreta. O imperativo é um recurso formal; o objetivo específico de confirmar a conexão favorece a função fática, ainda que peça resposta. Incorreta. Um vocativo identifica destinatário e não exprime, por si, sentimento do emissor; a informação de horário permanece central. Incorreta. A ausência de imagem não transforma convite em explicação da própria linguagem; o destinatário ainda é convocado a agir. Incorreta. A repetição pode servir à verificação do canal; só a organização expressiva da mensagem como foco justificaria predominância poética.",
+              "explicacoes": "Fundamento aplicado e comentários separados para as cinco alternativas; exemplo distinto e desafio resolvido.",
+              "metodologia": "Referências planejadas examinadas nos enunciados, alternativas e gabaritos disponíveis: Q-REAL-PROCON-RJ-2026-010; Q-REAL-IFC-2026-003. Estratégia: Analisar condições, limites ou casos-limite. O item novo exige aplicar o conceito a um texto autossuficiente; a referência indireta de dificuldade orienta demanda cognitiva, não reprodução temática.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Tomar imperativo como prova automática de função conativa ou repetição como prova de função poética. A pergunta e o pedido em A verificam o contato. Sua citação como objeto de explicação pode integrar uma mensagem cuja função global é informar.",
+              "originalidade": "Cenário e texto-base novos, não transcrição da questão de referência. Triagem textual cumulativa ainda sujeita ao CI.",
+              "curriculo": "POR-03-003; classica; Examinar limites, requisitos ou caso-limite pertinente a Funções da linguagem e propósito comunicativo; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A pergunta e o pedido em A verificam o contato. Sua citação como objeto de explicação pode integrar uma mensagem cuja função global é informar.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Texto-base e opções redigidos para este item; referência(s) metodológica(s) Q-REAL-PROCON-RJ-2026-010; Q-REAL-IFC-2026-003. Comparação editorial com os enunciados disponíveis; similaridade cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Conativa, pois o objetivo é induzir adesão, não testar contato.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-03-lessons.js; Q-REAL-PROCON-RJ-2026-010; Q-REAL-IFC-2026-003"
+          }
+        },
+        {
+          "planoId": "2F-POR-03-04",
+          "id": "Q-POR-03-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): O episódio e o cenário servem de base à crítica sobre a concepção de revitalização. II (F): O pedido final é injuntivo, mas não constitui um conjunto de instruções procedimentais nem apaga o projeto argumentativo da crônica. III (V): O gênero pode combinar experiência situada, interpretação subjetiva e reflexão sobre problema coletivo. IV (V): A justaposição entre limpeza e vazio sustenta a crítica ao resultado que desconsidera permanência e convivência.",
+              "distratores": "Confundir a sequência final com o gênero global. Incorreta. I deve ser considerada verdadeira: O episódio e o cenário servem de base à crítica sobre a concepção de revitalização. Incorreta. II deve ser considerada falsa: O pedido final é injuntivo, mas não constitui um conjunto de instruções procedimentais nem apaga o projeto argumentativo da crônica. Incorreta. III deve ser considerada verdadeira: O gênero pode combinar experiência situada, interpretação subjetiva e reflexão sobre problema coletivo. Incorreta. IV deve ser considerada verdadeira: A justaposição entre limpeza e vazio sustenta a crítica ao resultado que desconsidera permanência e convivência.",
+              "explicacoes": "Fundamento aplicado e comentários separados para as cinco alternativas; exemplo distinto e desafio resolvido.",
+              "metodologia": "Referências planejadas examinadas nos enunciados, alternativas e gabaritos disponíveis: Q-REAL-UFMG-2026-001; Q-REAL-CEFET-MG-2026-004. Estratégia: Julgar proposições parcialmente corretas. O item novo exige aplicar o conceito a um texto autossuficiente; a referência indireta de dificuldade orienta demanda cognitiva, não reprodução temática.",
+              "dificuldade": "Julgar proposições parcialmente corretas: Confundir a sequência final com o gênero global. I (V): O episódio e o cenário servem de base à crítica sobre a concepção de revitalização. II (F): O pedido final é injuntivo, mas não constitui um conjunto de instruções procedimentais nem apaga o projeto argumentativo da crônica. III (V): O gênero pode combinar experiência situada, interpretação subjetiva e reflexão sobre problema coletivo. IV (V): A justaposição entre limpeza e vazio sustenta a crítica ao resultado que desconsidera permanência e convivência.",
+              "originalidade": "Cenário e texto-base novos, não transcrição da questão de referência. Triagem textual cumulativa ainda sujeita ao CI.",
+              "curriculo": "POR-03-005; afirmacoes; Julgar proposições sobre Identificação de gêneros e tipologias híbridas, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (V): O episódio e o cenário servem de base à crítica sobre a concepção de revitalização. II (F): O pedido final é injuntivo, mas não constitui um conjunto de instruções procedimentais nem apaga o projeto argumentativo da crônica. III (V): O gênero pode combinar experiência situada, interpretação subjetiva e reflexão sobre problema coletivo. IV (V): A justaposição entre limpeza e vazio sustenta a crítica ao resultado que desconsidera permanência e convivência.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Texto-base e opções redigidos para este item; referência(s) metodológica(s) Q-REAL-UFMG-2026-001; Q-REAL-CEFET-MG-2026-004. Comparação editorial com os enunciados disponíveis; similaridade cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a crítica à revitalização já aparece no contraste entre eficiência e convivência.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-03-lessons.js; Q-REAL-UFMG-2026-001; Q-REAL-CEFET-MG-2026-004"
+          }
+        },
+        {
+          "planoId": "2F-POR-03-05",
+          "id": "Q-POR-03-002-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): A referência a protocolo, tabela e quantidade de medições favorece rastreabilidade e leitura especializada. II (F): A analogia aproxima um conceito de um repertório comum; a interlocução é compatível com divulgação ao público geral. III (V): Os textos podem tratar do mesmo evento; o modo de apresentar e a finalidade de circulação diferem. IV (F): II não informa o número de medições nem remete ao protocolo, o que reduz os elementos necessários à reprodução.",
+              "distratores": "Confundir acessibilidade com falta de rigor e identidade temática com identidade de gênero. Incorreta. I deve ser considerada verdadeira: A referência a protocolo, tabela e quantidade de medições favorece rastreabilidade e leitura especializada. Incorreta. II deve ser considerada falsa: A analogia aproxima um conceito de um repertório comum; a interlocução é compatível com divulgação ao público geral. Incorreta. III deve ser considerada verdadeira: Os textos podem tratar do mesmo evento; o modo de apresentar e a finalidade de circulação diferem. Incorreta. IV deve ser considerada falsa: II não informa o número de medições nem remete ao protocolo, o que reduz os elementos necessários à reprodução.",
+              "explicacoes": "Fundamento aplicado e comentários separados para as cinco alternativas; exemplo distinto e desafio resolvido.",
+              "metodologia": "Referências planejadas examinadas nos enunciados, alternativas e gabaritos disponíveis: Q-REAL-CRT-2026-003; Q-REAL-CEFET-MG-2026-004. Estratégia: Interpretar efeitos ou detalhes discretos. O item novo exige aplicar o conceito a um texto autossuficiente; a referência indireta de dificuldade orienta demanda cognitiva, não reprodução temática.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Confundir acessibilidade com falta de rigor e identidade temática com identidade de gênero. I (V): A referência a protocolo, tabela e quantidade de medições favorece rastreabilidade e leitura especializada. II (F): A analogia aproxima um conceito de um repertório comum; a interlocução é compatível com divulgação ao público geral. III (V): Os textos podem tratar do mesmo evento; o modo de apresentar e a finalidade de circulação diferem. IV (F): II não informa o número de medições nem remete ao protocolo, o que reduz os elementos necessários à reprodução.",
+              "originalidade": "Cenário e texto-base novos, não transcrição da questão de referência. Triagem textual cumulativa ainda sujeita ao CI.",
+              "curriculo": "POR-03-002; vfseq; Interpretar detalhe relevante de Gêneros jornalísticos, acadêmicos e institucionais; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "I (V): A referência a protocolo, tabela e quantidade de medições favorece rastreabilidade e leitura especializada. II (F): A analogia aproxima um conceito de um repertório comum; a interlocução é compatível com divulgação ao público geral. III (V): Os textos podem tratar do mesmo evento; o modo de apresentar e a finalidade de circulação diferem. IV (F): II não informa o número de medições nem remete ao protocolo, o que reduz os elementos necessários à reprodução.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Texto-base e opções redigidos para este item; referência(s) metodológica(s) Q-REAL-CRT-2026-003; Q-REAL-CEFET-MG-2026-004. Comparação editorial com os enunciados disponíveis; similaridade cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; tabelas também aparecem em reportagens e documentos institucionais.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-03-lessons.js; Q-REAL-CRT-2026-003; Q-REAL-CEFET-MG-2026-004"
+          }
+        },
+        {
+          "planoId": "2F-POR-03-06",
+          "id": "Q-POR-03-004-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O relato é útil ao público externo, mas o formulário é procedimento de trabalhadores; a orientação externa deve corresponder ao papel real do destinatário.",
+              "distratores": "Reproduzir uma ordem interna para o público externo por confundir fidelidade com transcrição. Incorreta. O texto relata ações ordenadas no tempo e inclui comando a um grupo específico; copiar tudo atribui ao morador tarefa interna inadequada. Incorreta. Gêneros institucionais podem combinar relato e orientação. Eliminar o telefone faria o texto descumprir a finalidade prevista de orientar comunicação de falha. Incorreta. O boletim não desenvolve tese justificativa; o elogio inventa avaliação e não transmite o estado operacional que interessa ao usuário. Incorreta. A injunção limita-se ao trecho final e a equipes de turno; estendê-la a moradores cria atribuição que não foi estabelecida.",
+              "explicacoes": "Fundamento aplicado e comentários separados para as cinco alternativas; exemplo distinto e desafio resolvido.",
+              "metodologia": "Referências planejadas examinadas nos enunciados, alternativas e gabaritos disponíveis: Q-REAL-PROCON-RJ-2026-008; Q-REAL-CRT-2026-008. Estratégia: Integrar conceitos em etapas. O item novo exige aplicar o conceito a um texto autossuficiente; a referência indireta de dificuldade orienta demanda cognitiva, não reprodução temática.",
+              "dificuldade": "Integrar conceitos em etapas: Reproduzir uma ordem interna para o público externo por confundir fidelidade com transcrição. O relato é útil ao público externo, mas o formulário é procedimento de trabalhadores; a orientação externa deve corresponder ao papel real do destinatário.",
+              "originalidade": "Cenário e texto-base novos, não transcrição da questão de referência. Triagem textual cumulativa ainda sujeita ao CI.",
+              "curriculo": "POR-03-004; classica; Integrar Marcas do interlocutor e adequação ao suporte a Narração, descrição, exposição, argumentação e injunção em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "O relato é útil ao público externo, mas o formulário é procedimento de trabalhadores; a orientação externa deve corresponder ao papel real do destinatário.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Texto-base e opções redigidos para este item; referência(s) metodológica(s) Q-REAL-PROCON-RJ-2026-008; Q-REAL-CRT-2026-008. Comparação editorial com os enunciados disponíveis; similaridade cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; retomada da pressão não garante estabilidade futura.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-03-lessons.js; Q-REAL-PROCON-RJ-2026-008; Q-REAL-CRT-2026-008"
+          }
+        },
+        {
+          "planoId": "2F-POR-03-07",
+          "id": "Q-POR-03-001-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A notícia pode narrar fatos de interesse coletivo e incorporar orientação acessória; a condição de acesso continua explícita sem desenvolver tutorial.",
+              "distratores": "Impor pureza tipológica a um gênero ou inventar dados para preencher uma composição típica. Incorreta. O portal passaria a instruir leitores a executar manutenção, atividade que não corresponde à finalidade informativa nem ao destinatário indicado. Incorreta. A confirmação sustenta a notícia de retomada; a atribuição de culpa não foi fornecida e introduziria argumento sem base textual. Incorreta. A orientação acessória é compatível com notícia e possui relevância prática; o texto não informa características detalhadas dos suportes. Incorreta. Atas registram atos de reunião e deliberações; o material não informa reunião nem votação e a finalidade de circulação é distinta.",
+              "explicacoes": "Fundamento aplicado e comentários separados para as cinco alternativas; exemplo distinto e desafio resolvido.",
+              "metodologia": "Referências planejadas examinadas nos enunciados, alternativas e gabaritos disponíveis: Q-REAL-UFSC-COPERVE-2026-005; Q-REAL-UFSC-COPERVE-2026-009. Estratégia: Resolver situação-problema e justificar escolha. O item novo exige aplicar o conceito a um texto autossuficiente; a referência indireta de dificuldade orienta demanda cognitiva, não reprodução temática.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Impor pureza tipológica a um gênero ou inventar dados para preencher uma composição típica. A notícia pode narrar fatos de interesse coletivo e incorporar orientação acessória; a condição de acesso continua explícita sem desenvolver tutorial.",
+              "originalidade": "Cenário e texto-base novos, não transcrição da questão de referência. Triagem textual cumulativa ainda sujeita ao CI.",
+              "curriculo": "POR-03-001; classica; Resolver situação nova sobre Narração, descrição, exposição, argumentação e injunção articulada a Gêneros jornalísticos, acadêmicos e institucionais em texto original de comunicação institucional ou gênero adequado; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "A notícia pode narrar fatos de interesse coletivo e incorporar orientação acessória; a condição de acesso continua explícita sem desenvolver tutorial.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Texto-base e opções redigidos para este item; referência(s) metodológica(s) Q-REAL-UFSC-COPERVE-2026-005; Q-REAL-UFSC-COPERVE-2026-009. Comparação editorial com os enunciados disponíveis; similaridade cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; uma condição de acesso não constitui registro de deliberação.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-03-lessons.js; Q-REAL-UFSC-COPERVE-2026-005; Q-REAL-UFSC-COPERVE-2026-009"
+          }
+        },
+        {
+          "planoId": "2F-POR-04-01",
+          "id": "Q-POR-04-004-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A equivalência contextual mantém o referente e a flexão de futuro restaura a correspondência dos verbos coordenados; os prazos não entram em conflito.",
+              "distratores": "Resolver um problema de paralelismo alterando um referente já claro. Incorreta. O enunciado estabelece identidade de referente; repetir o substantivo não corrige a assimetria entre publicará e enviar. Incorreta. O demonstrativo encapsula o conjunto de ações descritas. O passado criaria mudança temporal não autorizada por prazos prospectivos. Incorreta. A coesão lexical não garante coerência, e a coordenação de verbos com flexões incompatíveis continua exigindo ajuste sintático. Incorreta. O conhecimento comum admite que a divulgação ocorra após a inscrição; a sequência de datas é compatível com o procedimento informado.",
+              "explicacoes": "Fundamento aplicado e comentários separados para as cinco alternativas; exemplo distinto e desafio resolvido.",
+              "metodologia": "Referências planejadas examinadas nos enunciados, alternativas e gabaritos disponíveis: Q-REAL-CEFET-MG-2026-002. Estratégia: Diferenciar conceitos próximos. O item novo exige aplicar o conceito a um texto autossuficiente; a referência indireta de dificuldade orienta demanda cognitiva, não reprodução temática.",
+              "dificuldade": "Diferenciar conceitos próximos: Resolver um problema de paralelismo alterando um referente já claro. A equivalência contextual mantém o referente e a flexão de futuro restaura a correspondência dos verbos coordenados; os prazos não entram em conflito.",
+              "originalidade": "Cenário e texto-base novos, não transcrição da questão de referência. Triagem textual cumulativa ainda sujeita ao CI.",
+              "curriculo": "POR-04-004; classica; Contrastar Repetição, substituição, sinonímia e paralelismo com conceito próximo (Coerência e conhecimento de mundo); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "A equivalência contextual mantém o referente e a flexão de futuro restaura a correspondência dos verbos coordenados; os prazos não entram em conflito.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Texto-base e opções redigidos para este item; referência(s) metodológica(s) Q-REAL-CEFET-MG-2026-002. Comparação editorial com os enunciados disponíveis; similaridade cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; o problema está na coordenação verbal.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-04-lessons.js; Q-REAL-CEFET-MG-2026-002"
+          }
+        },
+        {
+          "planoId": "2F-POR-04-02",
+          "id": "Q-POR-04-005-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A causa é associada à interdição de B, não à liberação de A, e o referente de esse bloco é identificado pelo antecedente expresso.",
+              "distratores": "Tratar conectivo como ornamento e resolver ambiguidade inventando causas. Incorreta. A versão acrescenta infiltrações em A e reparos concluídos que não foram informados; clareza não autoriza alterar os dados. Incorreta. A conexão causal errada persiste e o pronome pode contradizer a liberação de A, deixando indefinido o bloco interditado. Incorreta. A concessiva pressupõe reparo já executado, contrariando a informação de que os reparos ainda não começaram. Incorreta. A versão afirma liberação de B e condiciona interdição futura, enquanto o dado confirmado estabelece interdição já vigente até nova vistoria.",
+              "explicacoes": "Fundamento aplicado e comentários separados para as cinco alternativas; exemplo distinto e desafio resolvido.",
+              "metodologia": "Referências planejadas examinadas nos enunciados, alternativas e gabaritos disponíveis: Q-REAL-CEFET-MG-2026-006; Q-REAL-CEFET-MG-2026-002. Estratégia: Aplicar em contexto inédito. O item novo exige aplicar o conceito a um texto autossuficiente; a referência indireta de dificuldade orienta demanda cognitiva, não reprodução temática.",
+              "dificuldade": "Aplicar em contexto inédito: Tratar conectivo como ornamento e resolver ambiguidade inventando causas. A causa é associada à interdição de B, não à liberação de A, e o referente de esse bloco é identificado pelo antecedente expresso.",
+              "originalidade": "Cenário e texto-base novos, não transcrição da questão de referência. Triagem textual cumulativa ainda sujeita ao CI.",
+              "curriculo": "POR-04-005; classica; Selecionar aplicação válida de Rupturas de coesão e revisão de encadeamento em texto original de comunicação institucional ou gênero adequado; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "A causa é associada à interdição de B, não à liberação de A, e o referente de esse bloco é identificado pelo antecedente expresso.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Texto-base e opções redigidos para este item; referência(s) metodológica(s) Q-REAL-CEFET-MG-2026-006; Q-REAL-CEFET-MG-2026-002. Comparação editorial com os enunciados disponíveis; similaridade cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a relação causal entre liberação de A e reparos de B continuaria inadequada.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-04-lessons.js; Q-REAL-CEFET-MG-2026-006; Q-REAL-CEFET-MG-2026-002"
+          }
+        },
+        {
+          "planoId": "2F-POR-04-03",
+          "id": "Q-POR-04-001-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A saída do laboratório ocorreu antes de segunda, enquanto a entrega à escola ocorreu na segunda a partir de outro local; nenhum fato precisa ser negado.",
+              "distratores": "Confundir registro documental com movimentação física ou reduzir indevidamente um quantificador universal. Incorreta. A falta de registro não elimina a saída física, que é justamente o objeto do boletim e contradiz nenhum equipamento. Incorreta. O período depois do expediente ainda pertence à segunda-feira; a informação não resolve a contradição se a saída ocorreu no laboratório. Incorreta. A sequência confirma a saída física na segunda e, portanto, reforça a incompatibilidade com a negação universal inicial. Incorreta. O quantificador nenhum exclui ocorrências dentro do universo indicado; a parceria não cria, por si, exceção semântica.",
+              "explicacoes": "Fundamento aplicado e comentários separados para as cinco alternativas; exemplo distinto e desafio resolvido.",
+              "metodologia": "Referências planejadas examinadas nos enunciados, alternativas e gabaritos disponíveis: Q-REAL-IFES-2026-001; Q-REAL-PROCON-RJ-2026-001. Estratégia: Analisar condições, limites ou casos-limite. O item novo exige aplicar o conceito a um texto autossuficiente; a referência indireta de dificuldade orienta demanda cognitiva, não reprodução temática.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Confundir registro documental com movimentação física ou reduzir indevidamente um quantificador universal. A saída do laboratório ocorreu antes de segunda, enquanto a entrega à escola ocorreu na segunda a partir de outro local; nenhum fato precisa ser negado.",
+              "originalidade": "Cenário e texto-base novos, não transcrição da questão de referência. Triagem textual cumulativa ainda sujeita ao CI.",
+              "curriculo": "POR-04-001; classica; Examinar limites, requisitos ou caso-limite pertinente a Coerência e conhecimento de mundo; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A saída do laboratório ocorreu antes de segunda, enquanto a entrega à escola ocorreu na segunda a partir de outro local; nenhum fato precisa ser negado.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Texto-base e opções redigidos para este item; referência(s) metodológica(s) Q-REAL-IFES-2026-001; Q-REAL-PROCON-RJ-2026-001. Comparação editorial com os enunciados disponíveis; similaridade cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a retirada ocorreu no mesmo dia e local abrangidos pela negação.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-04-lessons.js; Q-REAL-IFES-2026-001; Q-REAL-PROCON-RJ-2026-001"
+          }
+        },
+        {
+          "planoId": "2F-POR-04-04",
+          "id": "Q-POR-04-003-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): A redução de ruído poderia favorecer instalação, mas a conclusão contraria essa expectativa; o valor é concessivo. II (V): O teste incompleto é apresentado como justificativa da decisão, não como sua consequência. III (F): A consequência prevista é apenas análise pelo conselho, não instalação garantida. IV (V): A documentação do resultado é o objetivo do ensaio solicitado, sem afirmação de que já ocorreu.",
+              "distratores": "Transformar uma condição de análise em garantia de decisão final. Incorreta. I deve ser considerada verdadeira: A redução de ruído poderia favorecer instalação, mas a conclusão contraria essa expectativa; o valor é concessivo. Incorreta. II deve ser considerada verdadeira: O teste incompleto é apresentado como justificativa da decisão, não como sua consequência. Incorreta. III deve ser considerada falsa: A consequência prevista é apenas análise pelo conselho, não instalação garantida. Incorreta. IV deve ser considerada verdadeira: A documentação do resultado é o objetivo do ensaio solicitado, sem afirmação de que já ocorreu.",
+              "explicacoes": "Fundamento aplicado e comentários separados para as cinco alternativas; exemplo distinto e desafio resolvido.",
+              "metodologia": "Referências planejadas examinadas nos enunciados, alternativas e gabaritos disponíveis: Q-REAL-PROCON-RJ-2026-001. Estratégia: Julgar proposições parcialmente corretas. O item novo exige aplicar o conceito a um texto autossuficiente; a referência indireta de dificuldade orienta demanda cognitiva, não reprodução temática.",
+              "dificuldade": "Julgar proposições parcialmente corretas: Transformar uma condição de análise em garantia de decisão final. I (V): A redução de ruído poderia favorecer instalação, mas a conclusão contraria essa expectativa; o valor é concessivo. II (V): O teste incompleto é apresentado como justificativa da decisão, não como sua consequência. III (F): A consequência prevista é apenas análise pelo conselho, não instalação garantida. IV (V): A documentação do resultado é o objetivo do ensaio solicitado, sem afirmação de que já ocorreu.",
+              "originalidade": "Cenário e texto-base novos, não transcrição da questão de referência. Triagem textual cumulativa ainda sujeita ao CI.",
+              "curriculo": "POR-04-003; afirmacoes; Julgar proposições sobre Conectores e relações semânticas, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (V): A redução de ruído poderia favorecer instalação, mas a conclusão contraria essa expectativa; o valor é concessivo. II (V): O teste incompleto é apresentado como justificativa da decisão, não como sua consequência. III (F): A consequência prevista é apenas análise pelo conselho, não instalação garantida. IV (V): A documentação do resultado é o objetivo do ensaio solicitado, sem afirmação de que já ocorreu.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Texto-base e opções redigidos para este item; referência(s) metodológica(s) Q-REAL-PROCON-RJ-2026-001. Comparação editorial com os enunciados disponíveis; similaridade cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; atribuiria à redução do ruído uma causa da não instalação, em vez de uma concessão.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-04-lessons.js; Q-REAL-PROCON-RJ-2026-001"
+          }
+        },
+        {
+          "planoId": "2F-POR-04-05",
+          "id": "Q-POR-04-002-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): A identificação do encaminhamento vem depois do demonstrativo, caracterizando a leitura catafórica. II (V): A estrutura coordenada permite recuperar o verbo anterior sem repetir apresentou. III (F): O antecedente imediato é os cinco documentos reunidos pela comissão, abrangendo os dois conjuntos. IV (V): A retomada demonstrativa resume a ação anterior e fornece continuidade entre o procedimento e seu efeito.",
+              "distratores": "Associar o pronome plural a um antecedente distante ignorando a totalização explícita. Incorreta. I deve ser considerada verdadeira: A identificação do encaminhamento vem depois do demonstrativo, caracterizando a leitura catafórica. Incorreta. II deve ser considerada verdadeira: A estrutura coordenada permite recuperar o verbo anterior sem repetir apresentou. Incorreta. III deve ser considerada falsa: O antecedente imediato é os cinco documentos reunidos pela comissão, abrangendo os dois conjuntos. Incorreta. IV deve ser considerada verdadeira: A retomada demonstrativa resume a ação anterior e fornece continuidade entre o procedimento e seu efeito.",
+              "explicacoes": "Fundamento aplicado e comentários separados para as cinco alternativas; exemplo distinto e desafio resolvido.",
+              "metodologia": "Referências planejadas examinadas nos enunciados, alternativas e gabaritos disponíveis: Q-REAL-UFSC-COPERVE-2026-012; Q-REAL-CEFET-MG-2026-006. Estratégia: Interpretar efeitos ou detalhes discretos. O item novo exige aplicar o conceito a um texto autossuficiente; a referência indireta de dificuldade orienta demanda cognitiva, não reprodução temática.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Associar o pronome plural a um antecedente distante ignorando a totalização explícita. I (V): A identificação do encaminhamento vem depois do demonstrativo, caracterizando a leitura catafórica. II (V): A estrutura coordenada permite recuperar o verbo anterior sem repetir apresentou. III (F): O antecedente imediato é os cinco documentos reunidos pela comissão, abrangendo os dois conjuntos. IV (V): A retomada demonstrativa resume a ação anterior e fornece continuidade entre o procedimento e seu efeito.",
+              "originalidade": "Cenário e texto-base novos, não transcrição da questão de referência. Triagem textual cumulativa ainda sujeita ao CI.",
+              "curriculo": "POR-04-002; vfseq; Interpretar detalhe relevante de Referência, anáfora, catáfora e elipse; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "I (V): A identificação do encaminhamento vem depois do demonstrativo, caracterizando a leitura catafórica. II (V): A estrutura coordenada permite recuperar o verbo anterior sem repetir apresentou. III (F): O antecedente imediato é os cinco documentos reunidos pela comissão, abrangendo os dois conjuntos. IV (V): A retomada demonstrativa resume a ação anterior e fornece continuidade entre o procedimento e seu efeito.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Texto-base e opções redigidos para este item; referência(s) metodológica(s) Q-REAL-UFSC-COPERVE-2026-012; Q-REAL-CEFET-MG-2026-006. Comparação editorial com os enunciados disponíveis; similaridade cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não necessariamente; haveria competição entre os conjuntos antes explicitados.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-04-lessons.js; Q-REAL-UFSC-COPERVE-2026-012; Q-REAL-CEFET-MG-2026-006"
+          }
+        },
+        {
+          "planoId": "2F-POR-04-06",
+          "id": "Q-POR-04-004-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O hiperônimo peças engloba os objetos; os particípios coordenados compartilham foram e exprimem ações concluídas, compatíveis com consulta por cópias.",
+              "distratores": "Corrigir a forma sintática à custa de mudar a referência ou o tempo dos fatos. Incorreta. O antecedente engloba os sete itens, e o futuro altera o estado de catalogação já concluída; a solução restringe indevidamente a cadeia. Incorreta. A consulta digital pode recair sobre representações dos originais; não há incompatibilidade entre acesso remoto e conservação física. Incorreta. Peças é substituição por termo mais abrangente, e a série de infinitivos sem verbo finito deixa de afirmar a realização das atividades. Incorreta. Originais abrange as duas classes, e o futuro transforma ações já ocorridas em eventos ainda previstos.",
+              "explicacoes": "Fundamento aplicado e comentários separados para as cinco alternativas; exemplo distinto e desafio resolvido.",
+              "metodologia": "Referências planejadas examinadas nos enunciados, alternativas e gabaritos disponíveis: Q-REAL-CEFET-MG-2026-002. Estratégia: Integrar conceitos em etapas. O item novo exige aplicar o conceito a um texto autossuficiente; a referência indireta de dificuldade orienta demanda cognitiva, não reprodução temática.",
+              "dificuldade": "Integrar conceitos em etapas: Corrigir a forma sintática à custa de mudar a referência ou o tempo dos fatos. O hiperônimo peças engloba os objetos; os particípios coordenados compartilham foram e exprimem ações concluídas, compatíveis com consulta por cópias.",
+              "originalidade": "Cenário e texto-base novos, não transcrição da questão de referência. Triagem textual cumulativa ainda sujeita ao CI.",
+              "curriculo": "POR-04-004; classica; Integrar Repetição, substituição, sinonímia e paralelismo a Coerência e conhecimento de mundo em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "O hiperônimo peças engloba os objetos; os particípios coordenados compartilham foram e exprimem ações concluídas, compatíveis com consulta por cópias.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Texto-base e opções redigidos para este item; referência(s) metodológica(s) Q-REAL-CEFET-MG-2026-002. Comparação editorial com os enunciados disponíveis; similaridade cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; são modalidades distintas de acesso.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-04-lessons.js; Q-REAL-CEFET-MG-2026-002"
+          }
+        },
+        {
+          "planoId": "2F-POR-04-07",
+          "id": "Q-POR-04-005-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O agente da interdição fica explícito, sua causa é mantida e a alternativa entre atendimento presencial no sul e formulário digital permanece válida.",
+              "distratores": "Aproveitar a clareza de uma frase nova para omitir uma condição que o usuário precisa conhecer. Incorreta. A solução preserva contradição entre fechamento e atendimento do sul e cria atribuição ao norte, que teve atendimento suspenso. Incorreta. A versão generaliza a interdição e elimina a opção presencial no sul, contrariando duas condições confirmadas. Incorreta. O fechamento e sua causa estão corretos, mas a exclusividade presencial contradiz a validade do formulário digital. Incorreta. O funcionamento do sul não torna dispensável o reparo do norte, e a versão substitui opções de atualização por espera não prevista.",
+              "explicacoes": "Fundamento aplicado e comentários separados para as cinco alternativas; exemplo distinto e desafio resolvido.",
+              "metodologia": "Referências planejadas examinadas nos enunciados, alternativas e gabaritos disponíveis: Q-REAL-CEFET-MG-2026-002. Estratégia: Resolver situação-problema e justificar escolha. O item novo exige aplicar o conceito a um texto autossuficiente; a referência indireta de dificuldade orienta demanda cognitiva, não reprodução temática.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Aproveitar a clareza de uma frase nova para omitir uma condição que o usuário precisa conhecer. O agente da interdição fica explícito, sua causa é mantida e a alternativa entre atendimento presencial no sul e formulário digital permanece válida.",
+              "originalidade": "Cenário e texto-base novos, não transcrição da questão de referência. Triagem textual cumulativa ainda sujeita ao CI.",
+              "curriculo": "POR-04-005; classica; Resolver situação nova sobre Rupturas de coesão e revisão de encadeamento articulada a Coerência e conhecimento de mundo em texto original de comunicação institucional ou gênero adequado; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "O agente da interdição fica explícito, sua causa é mantida e a alternativa entre atendimento presencial no sul e formulário digital permanece válida.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Texto-base e opções redigidos para este item; referência(s) metodológica(s) Q-REAL-CEFET-MG-2026-002. Comparação editorial com os enunciados disponíveis; similaridade cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; ainda sugeriria que o funcionamento do sul causa o fechamento do norte.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-04-lessons.js; Q-REAL-CEFET-MG-2026-002"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-018",
+      "disciplina": "pt",
+      "modulos": [
+        "POR-05",
+        "POR-06"
+      ],
+      "arquivos": [
+        "disciplinas/pt/js/data/expansao-2f/dif-018.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-POR-05-01",
+          "id": "Q-POR-05-003-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "As duas primeiras formas são semelhantes, não idênticas; braço compartilha relação metafórica. Banco tem sentidos contextualmente distintos e não exige decisão etimológica sem dados.",
+              "distratores": "Forçar classificação etimológica a partir da grafia ou considerar toda acepção não corporal erro. Incorreta. As grafias de despensa e dispensa diferem. Uma extensão funcional pode ligar usos de braço; instituição financeira e assento não têm o mesmo referente. Incorreta. Despensa designa local de provisões e dispensa pode designar liberação; braço da máquina é extensão convencional, não erro necessário. Incorreta. Paronímia exige formas próximas, mas diferentes; banco conserva a mesma forma, ainda que o referente e a acepção variem. Incorreta. Despensa e dispensa são palavras distintas usadas literalmente; banco pode indicar instituição ou assento de modo convencional sem efeito figurativo necessário.",
+              "explicacoes": "Fundamento aplicado e comentários separados para as cinco alternativas; exemplo distinto e desafio resolvido.",
+              "metodologia": "Referências planejadas examinadas nos enunciados, alternativas e gabaritos disponíveis: Q-REAL-CEFET-MG-2026-004. Estratégia: Diferenciar conceitos próximos. O item novo exige aplicar o conceito a um texto autossuficiente; a referência indireta de dificuldade orienta demanda cognitiva, não reprodução temática.",
+              "dificuldade": "Diferenciar conceitos próximos: Forçar classificação etimológica a partir da grafia ou considerar toda acepção não corporal erro. As duas primeiras formas são semelhantes, não idênticas; braço compartilha relação metafórica. Banco tem sentidos contextualmente distintos e não exige decisão etimológica sem dados.",
+              "originalidade": "Cenário e texto-base novos, não transcrição da questão de referência. Triagem textual cumulativa ainda sujeita ao CI.",
+              "curriculo": "POR-05-003; classica; Contrastar Homonímia, paronímia e distinções de sentido com conceito próximo (Denotação, conotação e polissemia); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "As duas primeiras formas são semelhantes, não idênticas; braço compartilha relação metafórica. Banco tem sentidos contextualmente distintos e não exige decisão etimológica sem dados.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Texto-base e opções redigidos para este item; referência(s) metodológica(s) Q-REAL-CEFET-MG-2026-004. Comparação editorial com os enunciados disponíveis; similaridade cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; é uma extensão convencional de sentido, adequada à denominação técnica.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-05-lessons.js; Q-REAL-CEFET-MG-2026-004"
+          }
+        },
+        {
+          "planoId": "2F-POR-05-02",
+          "id": "Q-POR-05-004-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O adjunto instrumental fica associado ao ato de avisar; a técnica permanece destinatária e o bloqueio continua como conteúdo da comunicação.",
+              "distratores": "Eliminar a ambiguidade trocando emissor, destinatário ou objeto do bloqueio. Incorreta. O rádio é atribuído à técnica e a supervisora passa a agente do bloqueio, fatos não estabelecidos pela mensagem original. Incorreta. A reescrita transforma a posse do aparelho e a localização da técnica em conteúdo comunicado, em desacordo com a apuração. Incorreta. O meio fica explícito, porém os papéis de emissor e destinatário são invertidos em relação ao acontecimento confirmado. Incorreta. A construção atribui o bloqueio ao aparelho, e não ao acesso ao corredor; o fato essencial muda de objeto.",
+              "explicacoes": "Fundamento aplicado e comentários separados para as cinco alternativas; exemplo distinto e desafio resolvido.",
+              "metodologia": "Referências planejadas examinadas nos enunciados, alternativas e gabaritos disponíveis: Q-REAL-CRMV-RN-2026-015. Estratégia: Aplicar em contexto inédito. O item novo exige aplicar o conceito a um texto autossuficiente; a referência indireta de dificuldade orienta demanda cognitiva, não reprodução temática.",
+              "dificuldade": "Aplicar em contexto inédito: Eliminar a ambiguidade trocando emissor, destinatário ou objeto do bloqueio. O adjunto instrumental fica associado ao ato de avisar; a técnica permanece destinatária e o bloqueio continua como conteúdo da comunicação.",
+              "originalidade": "Cenário e texto-base novos, não transcrição da questão de referência. Triagem textual cumulativa ainda sujeita ao CI.",
+              "curriculo": "POR-05-004; classica; Selecionar aplicação válida de Ambiguidade lexical e sintática em texto original de comunicação institucional ou gênero adequado; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "O adjunto instrumental fica associado ao ato de avisar; a técnica permanece destinatária e o bloqueio continua como conteúdo da comunicação.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Texto-base e opções redigidos para este item; referência(s) metodológica(s) Q-REAL-CRMV-RN-2026-015. Comparação editorial com os enunciados disponíveis; similaridade cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a expressão ainda admite ligação ao verbo ou ao nome.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-05-lessons.js; Q-REAL-CRMV-RN-2026-015"
+          }
+        },
+        {
+          "planoId": "2F-POR-05-03",
+          "id": "Q-POR-05-002-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A expressão explicita exatamente o intervalo da classificação moderada e a direção negativa. Dezesseis pontos pertencem à categoria acentuada.",
+              "distratores": "Confundir proximidade semântica com equivalência absoluta ou perder a polaridade da mudança. Incorreta. A categoria pequena termina em cinco pontos, e pouco expressiva pode minimizar intensidade; doze pontos pertencem ao intervalo moderado. Incorreta. Variação isolada não indica se houve aumento ou queda, de modo que já perde a direção no caso original. Incorreta. A escala separa moderada de acentuada exatamente em quinze pontos; doze não satisfaz a categoria acentuada. Incorreta. Aumento negativo é formulação equívoca fora de uma definição matemática explícita; além disso, a equivalência de intensidade depende da escala contextual.",
+              "explicacoes": "Fundamento aplicado e comentários separados para as cinco alternativas; exemplo distinto e desafio resolvido.",
+              "metodologia": "Referências planejadas examinadas nos enunciados, alternativas e gabaritos disponíveis: Q-REAL-CRMV-RN-2026-013; Q-REAL-CRMV-RN-2026-015. Estratégia: Analisar condições, limites ou casos-limite. O item novo exige aplicar o conceito a um texto autossuficiente; a referência indireta de dificuldade orienta demanda cognitiva, não reprodução temática.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Confundir proximidade semântica com equivalência absoluta ou perder a polaridade da mudança. A expressão explicita exatamente o intervalo da classificação moderada e a direção negativa. Dezesseis pontos pertencem à categoria acentuada.",
+              "originalidade": "Cenário e texto-base novos, não transcrição da questão de referência. Triagem textual cumulativa ainda sujeita ao CI.",
+              "curriculo": "POR-05-002; classica; Examinar limites, requisitos ou caso-limite pertinente a Sinonímia, antonímia e gradação; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A expressão explicita exatamente o intervalo da classificação moderada e a direção negativa. Dezesseis pontos pertencem à categoria acentuada.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Texto-base e opções redigidos para este item; referência(s) metodológica(s) Q-REAL-CRMV-RN-2026-013; Q-REAL-CRMV-RN-2026-015. Comparação editorial com os enunciados disponíveis; similaridade cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; o limite superior está incluído no intervalo.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-05-lessons.js; Q-REAL-CRMV-RN-2026-013; Q-REAL-CRMV-RN-2026-015"
+          }
+        },
+        {
+          "planoId": "2F-POR-05-04",
+          "id": "Q-POR-05-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): A construção aspectual indica retomada de atividade prévia, sem identificar a causa da interrupção. II (F): O advérbio modaliza a possibilidade; amanhã delimita a hipótese, não assegura sua realização. III (V): O contexto oferece pista de que a avaliação positiva literal contrasta com a experiência narrada. IV (F): Não há gatilho linguístico para essa causa; o painel apenas deixou de informá-la.",
+              "distratores": "Converter hipótese ou avaliação irônica em fato e repetir sem crítica um gabarito documental divergente. Incorreta. I deve ser considerada verdadeira: A construção aspectual indica retomada de atividade prévia, sem identificar a causa da interrupção. Incorreta. II deve ser considerada falsa: O advérbio modaliza a possibilidade; amanhã delimita a hipótese, não assegura sua realização. Incorreta. III deve ser considerada verdadeira: O contexto oferece pista de que a avaliação positiva literal contrasta com a experiência narrada. Incorreta. IV deve ser considerada falsa: Não há gatilho linguístico para essa causa; o painel apenas deixou de informá-la.",
+              "explicacoes": "Fundamento aplicado e comentários separados para as cinco alternativas; exemplo distinto e desafio resolvido.",
+              "metodologia": "Referências planejadas examinadas nos enunciados, alternativas e gabaritos disponíveis: Q-REAL-CRMV-RN-2026-015. Estratégia: Julgar proposições parcialmente corretas. O item novo exige aplicar o conceito a um texto autossuficiente; a referência indireta de dificuldade orienta demanda cognitiva, não reprodução temática.",
+              "dificuldade": "Julgar proposições parcialmente corretas: Converter hipótese ou avaliação irônica em fato e repetir sem crítica um gabarito documental divergente. I (V): A construção aspectual indica retomada de atividade prévia, sem identificar a causa da interrupção. II (F): O advérbio modaliza a possibilidade; amanhã delimita a hipótese, não assegura sua realização. III (V): O contexto oferece pista de que a avaliação positiva literal contrasta com a experiência narrada. IV (F): Não há gatilho linguístico para essa causa; o painel apenas deixou de informá-la.",
+              "originalidade": "Cenário e texto-base novos, não transcrição da questão de referência. Triagem textual cumulativa ainda sujeita ao CI.",
+              "curriculo": "POR-05-005; afirmacoes; Julgar proposições sobre Pressuposição, subentendido e ironia, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (V): A construção aspectual indica retomada de atividade prévia, sem identificar a causa da interrupção. II (F): O advérbio modaliza a possibilidade; amanhã delimita a hipótese, não assegura sua realização. III (V): O contexto oferece pista de que a avaliação positiva literal contrasta com a experiência narrada. IV (F): Não há gatilho linguístico para essa causa; o painel apenas deixou de informá-la.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Texto-base e opções redigidos para este item; referência(s) metodológica(s) Q-REAL-CRMV-RN-2026-015. Comparação editorial com os enunciados disponíveis; similaridade cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; sem outro contraste, a leitura literal ganharia sustentação.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-05-lessons.js; Q-REAL-CRMV-RN-2026-015"
+          }
+        },
+        {
+          "planoId": "2F-POR-05-05",
+          "id": "Q-POR-05-001-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): O contexto de muda e saco de cultivo identifica uma parte física da planta. II (V): A metáfora associa origem do problema à estrutura da qual a planta se sustenta e se desenvolve. III (F): O objeto tratado é o desperdício ligado a pedidos, e a solução mencionada é alteração do procedimento. IV (F): Amenizar sobras atua sobre efeito; cortar pela raiz enfatiza intervenção na causa, com força diferente.",
+              "distratores": "Tomar metáfora lexicalizada como ordem literal ou trocar causa por efeito. Incorreta. I deve ser considerada verdadeira: O contexto de muda e saco de cultivo identifica uma parte física da planta. Incorreta. II deve ser considerada verdadeira: A metáfora associa origem do problema à estrutura da qual a planta se sustenta e se desenvolve. Incorreta. III deve ser considerada falsa: O objeto tratado é o desperdício ligado a pedidos, e a solução mencionada é alteração do procedimento. Incorreta. IV deve ser considerada falsa: Amenizar sobras atua sobre efeito; cortar pela raiz enfatiza intervenção na causa, com força diferente.",
+              "explicacoes": "Fundamento aplicado e comentários separados para as cinco alternativas; exemplo distinto e desafio resolvido.",
+              "metodologia": "Referências planejadas examinadas nos enunciados, alternativas e gabaritos disponíveis: Q-REAL-CEFET-MG-2026-004. Estratégia: Interpretar efeitos ou detalhes discretos. O item novo exige aplicar o conceito a um texto autossuficiente; a referência indireta de dificuldade orienta demanda cognitiva, não reprodução temática.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Tomar metáfora lexicalizada como ordem literal ou trocar causa por efeito. I (V): O contexto de muda e saco de cultivo identifica uma parte física da planta. II (V): A metáfora associa origem do problema à estrutura da qual a planta se sustenta e se desenvolve. III (F): O objeto tratado é o desperdício ligado a pedidos, e a solução mencionada é alteração do procedimento. IV (F): Amenizar sobras atua sobre efeito; cortar pela raiz enfatiza intervenção na causa, com força diferente.",
+              "originalidade": "Cenário e texto-base novos, não transcrição da questão de referência. Triagem textual cumulativa ainda sujeita ao CI.",
+              "curriculo": "POR-05-001; vfseq; Interpretar detalhe relevante de Denotação, conotação e polissemia; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "I (V): O contexto de muda e saco de cultivo identifica uma parte física da planta. II (V): A metáfora associa origem do problema à estrutura da qual a planta se sustenta e se desenvolve. III (F): O objeto tratado é o desperdício ligado a pedidos, e a solução mencionada é alteração do procedimento. IV (F): Amenizar sobras atua sobre efeito; cortar pela raiz enfatiza intervenção na causa, com força diferente.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Texto-base e opções redigidos para este item; referência(s) metodológica(s) Q-REAL-CEFET-MG-2026-004. Comparação editorial com os enunciados disponíveis; similaridade cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; explicita a intervenção causal sem a imagem vegetal.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-05-lessons.js; Q-REAL-CEFET-MG-2026-004"
+          }
+        },
+        {
+          "planoId": "2F-POR-05-06",
+          "id": "Q-POR-05-003-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Os verbos parônimos expressam operações distintas e compatíveis. A ausência de exemplar físico favorece a leitura figurada de paralisação do relatório.",
+              "distratores": "Acertar o sentido figurado, mas inverter palavras formalmente semelhantes. Incorreta. As palavras têm grafias diferentes e não constituem uma única forma polissêmica; a leitura física contradiz a ausência expressa de exemplar. Incorreta. A leitura de engavetado é adequada, mas os significados dos parônimos foram invertidos, alterando as duas decisões do conselho. Incorreta. Confirmar não é invalidar, e corrigir não equivale a reafirmar; paralisação de andamento tampouco implica exclusão de arquivo. Incorreta. As formas diferem em grafia e pronúncia; engavetado admite uso figurado convencional ligado à falta de tramitação.",
+              "explicacoes": "Fundamento aplicado e comentários separados para as cinco alternativas; exemplo distinto e desafio resolvido.",
+              "metodologia": "Referências planejadas examinadas nos enunciados, alternativas e gabaritos disponíveis: Q-REAL-UFMG-2026-010; Q-REAL-CEFET-MG-2026-004. Estratégia: Integrar conceitos em etapas. O item novo exige aplicar o conceito a um texto autossuficiente; a referência indireta de dificuldade orienta demanda cognitiva, não reprodução temática.",
+              "dificuldade": "Integrar conceitos em etapas: Acertar o sentido figurado, mas inverter palavras formalmente semelhantes. Os verbos parônimos expressam operações distintas e compatíveis. A ausência de exemplar físico favorece a leitura figurada de paralisação do relatório.",
+              "originalidade": "Cenário e texto-base novos, não transcrição da questão de referência. Triagem textual cumulativa ainda sujeita ao CI.",
+              "curriculo": "POR-05-003; classica; Integrar Homonímia, paronímia e distinções de sentido a Denotação, conotação e polissemia em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Os verbos parônimos expressam operações distintas e compatíveis. A ausência de exemplar físico favorece a leitura figurada de paralisação do relatório.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Texto-base e opções redigidos para este item; referência(s) metodológica(s) Q-REAL-UFMG-2026-010; Q-REAL-CEFET-MG-2026-004. Comparação editorial com os enunciados disponíveis; similaridade cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; o termo pode indicar paralisação independentemente de gaveta física.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-05-lessons.js; Q-REAL-UFMG-2026-010; Q-REAL-CEFET-MG-2026-004"
+          }
+        },
+        {
+          "planoId": "2F-POR-05-07",
+          "id": "Q-POR-05-004-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A expressão código eletrônico explicita a acepção de chave, o quantificador todos delimita os destinatários e a frase separada vincula temporariedade à autorização.",
+              "distratores": "Eliminar uma das ambiguidades enquanto se altera o alcance da outra. Incorreta. A restrição recai sobre o conjunto de responsáveis e a chave se torna objeto físico, contrariando duas informações esclarecidas. Incorreta. A temporariedade fica ligada ao setor; o texto introduz seleção posterior de destinatários que deveriam receber o código integralmente. Incorreta. A acepção eletrônica é preservada, porém temporários modifica os responsáveis e a permanência contradiz o prazo de autorização. Incorreta. A condição de temporariedade recai sobre autorização de uso, não necessariamente sobre validade técnica do código; a versão acrescenta propriedade não informada.",
+              "explicacoes": "Fundamento aplicado e comentários separados para as cinco alternativas; exemplo distinto e desafio resolvido.",
+              "metodologia": "Referências planejadas examinadas nos enunciados, alternativas e gabaritos disponíveis: Q-REAL-CRMV-RN-2026-015. Estratégia: Resolver situação-problema e justificar escolha. O item novo exige aplicar o conceito a um texto autossuficiente; a referência indireta de dificuldade orienta demanda cognitiva, não reprodução temática.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Eliminar uma das ambiguidades enquanto se altera o alcance da outra. A expressão código eletrônico explicita a acepção de chave, o quantificador todos delimita os destinatários e a frase separada vincula temporariedade à autorização.",
+              "originalidade": "Cenário e texto-base novos, não transcrição da questão de referência. Triagem textual cumulativa ainda sujeita ao CI.",
+              "curriculo": "POR-05-004; classica; Resolver situação nova sobre Ambiguidade lexical e sintática articulada a Denotação, conotação e polissemia em texto original de comunicação institucional ou gênero adequado; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "A expressão código eletrônico explicita a acepção de chave, o quantificador todos delimita os destinatários e a frase separada vincula temporariedade à autorização.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Texto-base e opções redigidos para este item; referência(s) metodológica(s) Q-REAL-CRMV-RN-2026-015. Comparação editorial com os enunciados disponíveis; similaridade cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; ainda resta a ligação estrutural de com acesso temporário.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-05-lessons.js; Q-REAL-CRMV-RN-2026-015"
+          }
+        },
+        {
+          "planoId": "2F-POR-06-01",
+          "id": "Q-POR-06-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Os nomes podem remeter ao mesmo produto no contexto, enquanto a formulação informal decorre de interlocução familiar e suporte distinto.",
+              "distratores": "Deduzir escolaridade ou valor de falante a partir de uma única forma lexical ou coloquial. Incorreta. A comparação ocorre entre regiões e contextos contemporâneos; a informalidade não permite inferir escolaridade ou competência individual. Incorreta. A escolha de vocabulário de circulação mais ampla não garante, sozinha, conformidade gramatical ou neutralidade regional absoluta. Incorreta. A contração pra é marca de informalidade amplamente usada; seu emprego isolado não identifica de modo seguro uma região. Incorreta. O tema comum não determina registro; gênero, interlocutor e finalidade justificam diferentes graus de explicitação e formalidade.",
+              "explicacoes": "Fundamento aplicado e comentários separados para as cinco alternativas; exemplo distinto e desafio resolvido.",
+              "metodologia": "Referências planejadas examinadas nos enunciados, alternativas e gabaritos disponíveis: Q-REAL-CEFET-MG-2026-007; Q-REAL-CRT-2026-001. Estratégia: Diferenciar conceitos próximos. O item novo exige aplicar o conceito a um texto autossuficiente; a referência indireta de dificuldade orienta demanda cognitiva, não reprodução temática.",
+              "dificuldade": "Diferenciar conceitos próximos: Deduzir escolaridade ou valor de falante a partir de uma única forma lexical ou coloquial. Os nomes podem remeter ao mesmo produto no contexto, enquanto a formulação informal decorre de interlocução familiar e suporte distinto.",
+              "originalidade": "Cenário e texto-base novos, não transcrição da questão de referência. Triagem textual cumulativa ainda sujeita ao CI.",
+              "curriculo": "POR-06-001; classica; Contrastar Variedades regionais, sociais e históricas com conceito próximo (Registro formal, informal e situações comunicativas); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Os nomes podem remeter ao mesmo produto no contexto, enquanto a formulação informal decorre de interlocução familiar e suporte distinto.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Texto-base e opções redigidos para este item; referência(s) metodológica(s) Q-REAL-CEFET-MG-2026-007; Q-REAL-CRT-2026-001. Comparação editorial com os enunciados disponíveis; similaridade cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; ela pode ser pertinente à finalidade documental.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-06-lessons.js; Q-REAL-CEFET-MG-2026-007; Q-REAL-CRT-2026-001"
+          }
+        },
+        {
+          "planoId": "2F-POR-06-02",
+          "id": "Q-POR-06-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Norma culta descreve práticas reais de falantes escolarizados; norma-padrão orienta usos codificados, e o gênero permite avaliar adequação sem preconceito.",
+              "distratores": "Confundir descrição de usos com prescrição ou tratar diversidade como incompetência. Incorreta. Escolarização não elimina variação em usos reais; um documento monitorado pode exigir revisão segundo convenções específicas. Incorreta. A gente ocorre em escrita e fala de diferentes registros, e a forma vai apresenta concordância singular com o sujeito; não demonstra desconhecimento. Incorreta. A norma culta inclui usos efetivos de falantes escolarizados e não se reduz à variante de maior monitoramento em cada situação. Incorreta. Combater desqualificação de falantes é compatível com ensinar e aplicar convenções de um documento quando a situação as exige.",
+              "explicacoes": "Fundamento aplicado e comentários separados para as cinco alternativas; exemplo distinto e desafio resolvido.",
+              "metodologia": "Referências planejadas examinadas nos enunciados, alternativas e gabaritos disponíveis: Q-REAL-CEFET-MG-2026-007; Q-REAL-UFSC-COPERVE-2026-009. Estratégia: Aplicar em contexto inédito. O item novo exige aplicar o conceito a um texto autossuficiente; a referência indireta de dificuldade orienta demanda cognitiva, não reprodução temática.",
+              "dificuldade": "Aplicar em contexto inédito: Confundir descrição de usos com prescrição ou tratar diversidade como incompetência. Norma culta descreve práticas reais de falantes escolarizados; norma-padrão orienta usos codificados, e o gênero permite avaliar adequação sem preconceito.",
+              "originalidade": "Cenário e texto-base novos, não transcrição da questão de referência. Triagem textual cumulativa ainda sujeita ao CI.",
+              "curriculo": "POR-06-003; classica; Selecionar aplicação válida de Norma-padrão, norma culta e preconceito linguístico em texto original de comunicação institucional ou gênero adequado; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Norma culta descreve práticas reais de falantes escolarizados; norma-padrão orienta usos codificados, e o gênero permite avaliar adequação sem preconceito.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Texto-base e opções redigidos para este item; referência(s) metodológica(s) Q-REAL-CEFET-MG-2026-007; Q-REAL-UFSC-COPERVE-2026-009. Comparação editorial com os enunciados disponíveis; similaridade cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; a exigência contextual não justifica desvalorizar a pessoa por outros usos.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-06-lessons.js; Q-REAL-CEFET-MG-2026-007; Q-REAL-UFSC-COPERVE-2026-009"
+          }
+        },
+        {
+          "planoId": "2F-POR-06-03",
+          "id": "Q-POR-06-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "As marcas então, olha e né têm função interacional. Sua preservação interessa ao registro da fala; a redação informativa pode retirar essas marcas sem alterar fatos.",
+              "distratores": "Tomar transcrição como relatório ou tratar marcadores de interação como dados descartáveis em todo contexto. Incorreta. Oralidade admite planejamento e marcadores interacionais; impor tecnicidade à transcrição mudaria o objeto documental e poderia inventar informação. Incorreta. A transcrição escrita pode registrar marcas orais deliberadamente, ao passo que um relatório funcional pode optar pela síntese. Incorreta. A sucessão temporal não demonstra diagnóstico elétrico específico; nenhum dos gêneros autoriza inventar a causa. Incorreta. As marcas são dados quando a finalidade é estudar a interação; suprimi-las afeta a evidência mesmo que os eventos permaneçam.",
+              "explicacoes": "Fundamento aplicado e comentários separados para as cinco alternativas; exemplo distinto e desafio resolvido.",
+              "metodologia": "Referências planejadas examinadas nos enunciados, alternativas e gabaritos disponíveis: Q-REAL-CEFET-MG-2026-007; Q-REAL-CRMV-RN-2026-019. Estratégia: Analisar condições, limites ou casos-limite. O item novo exige aplicar o conceito a um texto autossuficiente; a referência indireta de dificuldade orienta demanda cognitiva, não reprodução temática.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Tomar transcrição como relatório ou tratar marcadores de interação como dados descartáveis em todo contexto. As marcas então, olha e né têm função interacional. Sua preservação interessa ao registro da fala; a redação informativa pode retirar essas marcas sem alterar fatos.",
+              "originalidade": "Cenário e texto-base novos, não transcrição da questão de referência. Triagem textual cumulativa ainda sujeita ao CI.",
+              "curriculo": "POR-06-004; classica; Examinar limites, requisitos ou caso-limite pertinente a Oralidade, escrita e marcas de interação; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "As marcas então, olha e né têm função interacional. Sua preservação interessa ao registro da fala; a redação informativa pode retirar essas marcas sem alterar fatos.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Texto-base e opções redigidos para este item; referência(s) metodológica(s) Q-REAL-CEFET-MG-2026-007; Q-REAL-CRMV-RN-2026-019. Comparação editorial com os enunciados disponíveis; similaridade cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a fala só informa que foi ligado novamente.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-06-lessons.js; Q-REAL-CEFET-MG-2026-007; Q-REAL-CRMV-RN-2026-019"
+          }
+        },
+        {
+          "planoId": "2F-POR-06-04",
+          "id": "Q-POR-06-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): O mesmo prazo refere-se à data indicada; sua repetição reduz risco de interpretação inadequada. II (F): A expressão aberta não mantém a data-limite de 12 de maio e altera a condição operacional. III (V): O texto original restringe essa via à dificuldade de acesso; explicitar o vínculo evita generalização. IV (F): Conferência é etapa posterior ao envio; a troca promete confirmação antes de verificar os documentos.",
+              "distratores": "Considerar qualquer versão mais curta equivalente, apesar da perda de condições. Incorreta. I deve ser considerada verdadeira: O mesmo prazo refere-se à data indicada; sua repetição reduz risco de interpretação inadequada. Incorreta. II deve ser considerada falsa: A expressão aberta não mantém a data-limite de 12 de maio e altera a condição operacional. Incorreta. III deve ser considerada verdadeira: O texto original restringe essa via à dificuldade de acesso; explicitar o vínculo evita generalização. Incorreta. IV deve ser considerada falsa: Conferência é etapa posterior ao envio; a troca promete confirmação antes de verificar os documentos.",
+              "explicacoes": "Fundamento aplicado e comentários separados para as cinco alternativas; exemplo distinto e desafio resolvido.",
+              "metodologia": "Referências planejadas examinadas nos enunciados, alternativas e gabaritos disponíveis: Q-REAL-CEFET-MG-2026-007; Q-REAL-CEFET-MG-2026-004. Estratégia: Julgar proposições parcialmente corretas. O item novo exige aplicar o conceito a um texto autossuficiente; a referência indireta de dificuldade orienta demanda cognitiva, não reprodução temática.",
+              "dificuldade": "Julgar proposições parcialmente corretas: Considerar qualquer versão mais curta equivalente, apesar da perda de condições. I (V): O mesmo prazo refere-se à data indicada; sua repetição reduz risco de interpretação inadequada. II (F): A expressão aberta não mantém a data-limite de 12 de maio e altera a condição operacional. III (V): O texto original restringe essa via à dificuldade de acesso; explicitar o vínculo evita generalização. IV (F): Conferência é etapa posterior ao envio; a troca promete confirmação antes de verificar os documentos.",
+              "originalidade": "Cenário e texto-base novos, não transcrição da questão de referência. Triagem textual cumulativa ainda sujeita ao CI.",
+              "curriculo": "POR-06-005; afirmacoes; Julgar proposições sobre Adequação linguística em comunicações administrativas, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (V): O mesmo prazo refere-se à data indicada; sua repetição reduz risco de interpretação inadequada. II (F): A expressão aberta não mantém a data-limite de 12 de maio e altera a condição operacional. III (V): O texto original restringe essa via à dificuldade de acesso; explicitar o vínculo evita generalização. IV (F): Conferência é etapa posterior ao envio; a troca promete confirmação antes de verificar os documentos.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Texto-base e opções redigidos para este item; referência(s) metodológica(s) Q-REAL-CEFET-MG-2026-007; Q-REAL-CEFET-MG-2026-004. Comparação editorial com os enunciados disponíveis; similaridade cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim, se ambos designarem o mesmo procedimento; a troca não altera as datas.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-06-lessons.js; Q-REAL-CEFET-MG-2026-007; Q-REAL-CEFET-MG-2026-004"
+          }
+        },
+        {
+          "planoId": "2F-POR-06-05",
+          "id": "Q-POR-06-002-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (V): A saudação oi, a contração pra e o pedido direto refletem proximidade e um canal conversacional. II (F): Formalidade não exige vocabulário raro; o pedido é explícito e compatível com comunicação institucional. III (V): A primeira pessoa do plural pode representar a instituição, mantendo o pedido de informação ao destinatário. IV (F): O subjuntivo estiver concluída indica condição futura para informar; não afirma conclusão já realizada.",
+              "distratores": "Confundir registro formal com solenidade ou inferir conclusão a partir de oração condicional. Incorreta. I deve ser considerada verdadeira: A saudação oi, a contração pra e o pedido direto refletem proximidade e um canal conversacional. Incorreta. II deve ser considerada falsa: Formalidade não exige vocabulário raro; o pedido é explícito e compatível com comunicação institucional. Incorreta. III deve ser considerada verdadeira: A primeira pessoa do plural pode representar a instituição, mantendo o pedido de informação ao destinatário. Incorreta. IV deve ser considerada falsa: O subjuntivo estiver concluída indica condição futura para informar; não afirma conclusão já realizada.",
+              "explicacoes": "Fundamento aplicado e comentários separados para as cinco alternativas; exemplo distinto e desafio resolvido.",
+              "metodologia": "Referências planejadas examinadas nos enunciados, alternativas e gabaritos disponíveis: Q-REAL-CEFET-MG-2026-007; Q-REAL-CEFET-MG-2026-009. Estratégia: Interpretar efeitos ou detalhes discretos. O item novo exige aplicar o conceito a um texto autossuficiente; a referência indireta de dificuldade orienta demanda cognitiva, não reprodução temática.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Confundir registro formal com solenidade ou inferir conclusão a partir de oração condicional. I (V): A saudação oi, a contração pra e o pedido direto refletem proximidade e um canal conversacional. II (F): Formalidade não exige vocabulário raro; o pedido é explícito e compatível com comunicação institucional. III (V): A primeira pessoa do plural pode representar a instituição, mantendo o pedido de informação ao destinatário. IV (F): O subjuntivo estiver concluída indica condição futura para informar; não afirma conclusão já realizada.",
+              "originalidade": "Cenário e texto-base novos, não transcrição da questão de referência. Triagem textual cumulativa ainda sujeita ao CI.",
+              "curriculo": "POR-06-002; vfseq; Interpretar detalhe relevante de Registro formal, informal e situações comunicativas; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "I (V): A saudação oi, a contração pra e o pedido direto refletem proximidade e um canal conversacional. II (F): Formalidade não exige vocabulário raro; o pedido é explícito e compatível com comunicação institucional. III (V): A primeira pessoa do plural pode representar a instituição, mantendo o pedido de informação ao destinatário. IV (F): O subjuntivo estiver concluída indica condição futura para informar; não afirma conclusão já realizada.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Texto-base e opções redigidos para este item; referência(s) metodológica(s) Q-REAL-CEFET-MG-2026-007; Q-REAL-CEFET-MG-2026-009. Comparação editorial com os enunciados disponíveis; similaridade cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; introduz conclusão e imediatismo que o texto original não afirma.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-06-lessons.js; Q-REAL-CEFET-MG-2026-007; Q-REAL-CEFET-MG-2026-009"
+          }
+        },
+        {
+          "planoId": "2F-POR-06-06",
+          "id": "Q-POR-06-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A comparação envolve épocas e contextos distintos. Manter a fonte preserva o dado histórico, enquanto a paráfrase explicitada facilita a compreensão sem falsificar a carta.",
+              "distratores": "Confundir diacronia com informalidade e normalizar silenciosamente um documento histórico. Incorreta. Não foram indicadas regiões distintas; a substituição apagaria o registro histórico e faria uma formulação atual parecer parte do original. Incorreta. A diferença histórica não demonstra erro no contexto de produção; correção silenciosa altera evidência que a exposição pretende documentar. Incorreta. A identificação contradiz as datas e situações fornecidas; as formas devem ser interpretadas segundo seus contextos de circulação. Incorreta. A atualidade não determina grau de formalidade; a mensagem à associação exemplifica registro mais monitorado na mesma época da conversa familiar.",
+              "explicacoes": "Fundamento aplicado e comentários separados para as cinco alternativas; exemplo distinto e desafio resolvido.",
+              "metodologia": "Referências planejadas examinadas nos enunciados, alternativas e gabaritos disponíveis: Q-REAL-CEFET-MG-2026-007; Q-REAL-CEFET-MG-2026-002. Estratégia: Integrar conceitos em etapas. O item novo exige aplicar o conceito a um texto autossuficiente; a referência indireta de dificuldade orienta demanda cognitiva, não reprodução temática.",
+              "dificuldade": "Integrar conceitos em etapas: Confundir diacronia com informalidade e normalizar silenciosamente um documento histórico. A comparação envolve épocas e contextos distintos. Manter a fonte preserva o dado histórico, enquanto a paráfrase explicitada facilita a compreensão sem falsificar a carta.",
+              "originalidade": "Cenário e texto-base novos, não transcrição da questão de referência. Triagem textual cumulativa ainda sujeita ao CI.",
+              "curriculo": "POR-06-001; classica; Integrar Variedades regionais, sociais e históricas a Registro formal, informal e situações comunicativas em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A comparação envolve épocas e contextos distintos. Manter a fonte preserva o dado histórico, enquanto a paráfrase explicitada facilita a compreensão sem falsificar a carta.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Texto-base e opções redigidos para este item; referência(s) metodológica(s) Q-REAL-CEFET-MG-2026-007; Q-REAL-CEFET-MG-2026-002. Comparação editorial com os enunciados disponíveis; similaridade cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; deve ser identificada como reformulação atual.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-06-lessons.js; Q-REAL-CEFET-MG-2026-007; Q-REAL-CEFET-MG-2026-002"
+          }
+        },
+        {
+          "planoId": "2F-POR-06-07",
+          "id": "Q-POR-06-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O atendimento prioriza compreensão e respeito; o texto institucional usa construção monitorada e mantém documento exigido e limite temporal.",
+              "distratores": "Confundir ensino de norma com condição de acesso a serviço, ou inclusão linguística com supressão de regras. Incorreta. A condição de retirada prevista é identificação, não desempenho linguístico; acrescentar barreira baseada em variante desqualifica indevidamente o usuário. Incorreta. Respeito a variedades não exige imitação da fala; excluir o horário compromete informação essencial à retirada. Incorreta. Uma marca de fala não permite concluir incapacidade; a orientação proposta omite prazo e documento, prejudicando o atendimento. Incorreta. Acolhimento linguístico não autoriza alterar requisitos administrativos; documento e prazo são condições expressamente estabelecidas.",
+              "explicacoes": "Fundamento aplicado e comentários separados para as cinco alternativas; exemplo distinto e desafio resolvido.",
+              "metodologia": "Referências planejadas examinadas nos enunciados, alternativas e gabaritos disponíveis: Q-REAL-CEFET-MG-2026-007; Q-REAL-UFSC-COPERVE-2026-009. Estratégia: Resolver situação-problema e justificar escolha. O item novo exige aplicar o conceito a um texto autossuficiente; a referência indireta de dificuldade orienta demanda cognitiva, não reprodução temática.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Confundir ensino de norma com condição de acesso a serviço, ou inclusão linguística com supressão de regras. O atendimento prioriza compreensão e respeito; o texto institucional usa construção monitorada e mantém documento exigido e limite temporal.",
+              "originalidade": "Cenário e texto-base novos, não transcrição da questão de referência. Triagem textual cumulativa ainda sujeita ao CI.",
+              "curriculo": "POR-06-003; classica; Resolver situação nova sobre Norma-padrão, norma culta e preconceito linguístico articulada a Registro formal, informal e situações comunicativas em texto original de comunicação institucional ou gênero adequado; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "O atendimento prioriza compreensão e respeito; o texto institucional usa construção monitorada e mantém documento exigido e limite temporal.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Texto-base e opções redigidos para este item; referência(s) metodológica(s) Q-REAL-CEFET-MG-2026-007; Q-REAL-UFSC-COPERVE-2026-009. Comparação editorial com os enunciados disponíveis; similaridade cumulativa pendente de CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo, não avaliação humana independente",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim; é situação pedagógica distinta de impor correção pública como condição de atendimento.",
+            "fonteConceitual": "disciplinas/pt/js/data/portugues/por-06-lessons.js; Q-REAL-CEFET-MG-2026-007; Q-REAL-UFSC-COPERVE-2026-009"
+          }
+        }
+      ]
     }
   ]
 }
