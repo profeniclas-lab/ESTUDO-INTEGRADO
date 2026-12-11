@@ -2260,6 +2260,650 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-005",
+      "disciplina": "adm",
+      "modulos": [
+        "ADM-08",
+        "ADM-09"
+      ],
+      "arquivos": [
+        "js/data/expansao-2f/dif-005.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-ADM-08-01",
+          "id": "Q-ADM-08-003-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 96.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Recebimento confirmado, sentidos distintos; B observa fato, escuta, explicita marco e verifica significado. A atribui intenção sem evidência; C mantém a ambiguidade.",
+              "distratores": "Confundir confirmação de recebimento com entendimento, ou escuta ativa com aceitação de qualquer interpretação. Justificativa específica de cada alternativa.",
+              "explicacoes": "Fundamento, cinco comentários individualizados, conceito, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-08-CRMV-RN-2026-104; Q-REAL-ADM-08-IFPI-2026-045. CRMV-RN-104 aborda postura defensiva; IFPI-045 explora abertura comunicativa. A questão nova distingue confirmação eletrônica, significado temporal e feedback de desempenho, não o receio de críticas do DIF-004.",
+              "dificuldade": "Diferenciar conceitos próximos: Recebimento confirmado, sentidos distintos; B observa fato, escuta, explicita marco e verifica significado. A atribui intenção sem evidência; C mantém a ambiguidade.",
+              "originalidade": "CRMV-RN-104 aborda postura defensiva; IFPI-045 explora abertura comunicativa. A questão nova distingue confirmação eletrônica, significado temporal e feedback de desempenho, não o receio de críticas do DIF-004. Revisão qualitativa dos 91 enunciados dos módulos e comparação com casos DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-08-003: Feedback e escuta ativa; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Recebimento confirmado, sentidos distintos; B observa fato, escuta, explicita marco e verifica significado. A atribui intenção sem evidência; C mantém a ambiguidade.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "CRMV-RN-104 aborda postura defensiva; IFPI-045 explora abertura comunicativa. A questão nova distingue confirmação eletrônica, significado temporal e feedback de desempenho, não o receio de críticas do DIF-004.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; a compreensão foi verificada naquele momento, mas a execução requer acompanhamento.",
+            "fonteConceitual": "js/data/administracao/adm-08-lessons.js, ADM-08-003; referências metodológicas Q-REAL-ADM-08-CRMV-RN-2026-104; Q-REAL-ADM-08-IFPI-2026-045. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-08-02",
+          "id": "Q-ADM-08-001-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 10,
+              "curriculo": 10
+            },
+            "pontuacao": 97.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "54/60=90%; 4/20=20%; falha de exibição é hipótese pertinente. D restaura conteúdo e testa compreensão, sem diagnosticar incapacidade.",
+              "distratores": "Deduzir que toda dificuldade de compreensão é semântica ou considerar a mensagem recebida quando parte indispensável está indisponível. Justificativa específica de cada alternativa.",
+              "explicacoes": "Fundamento, cinco comentários individualizados, conceito, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-08-IFC-2026-052; Q-REAL-ADM-08-UFAM-2026-032. IFC-052 distingue canal, ruído e feedback; UFAM-032 explora limites da comunicação. O caso novo mede acesso desigual a conteúdo indispensável, não siglas desconhecidas.",
+              "dificuldade": "Aplicar em contexto inédito: 54/60=90%; 4/20=20%; falha de exibição é hipótese pertinente. D restaura conteúdo e testa compreensão, sem diagnosticar incapacidade.",
+              "originalidade": "IFC-052 distingue canal, ruído e feedback; UFAM-032 explora limites da comunicação. O caso novo mede acesso desigual a conteúdo indispensável, não siglas desconhecidas. Revisão qualitativa dos 91 enunciados dos módulos e comparação com casos DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-08-001: Elementos e barreiras da comunicação; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "54/60=90%; 4/20=20%; falha de exibição é hipótese pertinente. D restaura conteúdo e testa compreensão, sem diagnosticar incapacidade.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "IFC-052 distingue canal, ruído e feedback; UFAM-032 explora limites da comunicação. O caso novo mede acesso desigual a conteúdo indispensável, não siglas desconhecidas.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "90%; a evidência favorece a hipótese de barreira tecnológica, sem provar causalidade isoladamente.",
+            "fonteConceitual": "js/data/administracao/adm-08-lessons.js, ADM-08-001; referências metodológicas Q-REAL-ADM-08-IFC-2026-052; Q-REAL-ADM-08-UFAM-2026-032. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-08-03",
+          "id": "Q-ADM-08-002-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9.5,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 94.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A: espontânea entre pares→informal horizontal; formulário à direção→formal ascendente; decisão oficial→formal descendente. Conversa inicial não autoriza novo prazo.",
+              "distratores": "Classificar pelo assunto, e não pela natureza do canal; confundir posição organizacional com quantidade de conhecimento. Justificativa específica de cada alternativa.",
+              "explicacoes": "Fundamento, cinco comentários individualizados, conceito, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-08-UFAM-2026-032. UFAM-032 diferencia formal/informal e finalidades comunicativas. O caso combina eixos de classificação com situação de decisão ainda pendente, sem reproduzir a circular IFC-051.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: A: espontânea entre pares→informal horizontal; formulário à direção→formal ascendente; decisão oficial→formal descendente. Conversa inicial não autoriza novo prazo.",
+              "originalidade": "UFAM-032 diferencia formal/informal e finalidades comunicativas. O caso combina eixos de classificação com situação de decisão ainda pendente, sem reproduzir a circular IFC-051. Revisão qualitativa dos 91 enunciados dos módulos e comparação com casos DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-08-002: Comunicação formal, informal e fluxos; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "A: espontânea entre pares→informal horizontal; formulário à direção→formal ascendente; decisão oficial→formal descendente. Conversa inicial não autoriza novo prazo.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "UFAM-032 diferencia formal/informal e finalidades comunicativas. O caso combina eixos de classificação com situação de decisão ainda pendente, sem reproduzir a circular IFC-051.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "descendente; a conversa pode ser informal, mesmo envolvendo a chefia.",
+            "fonteConceitual": "js/data/administracao/adm-08-lessons.js, ADM-08-002; referências metodológicas Q-REAL-ADM-08-UFAM-2026-032. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-08-04",
+          "id": "Q-ADM-08-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9.5,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 95.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I,V; II,F; III,V; IV,V. E. Prazos locais não substituem validação de interfaces.",
+              "distratores": "Confundir cumprimento individual com entrega integrada ou supor que colaboração exige ausência de discordância. Justificativa específica de cada alternativa.",
+              "explicacoes": "Fundamento, cinco comentários individualizados, conceito, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-08-IFPI-2026-045. IFPI-045 explora competências, abertura e objetivos compartilhados. A situação nova exige validar compatibilidade entre requisitos distintos, e não simplesmente coordenar volume ou filas do DIF-002.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I,V; II,F; III,V; IV,V. E. Prazos locais não substituem validação de interfaces.",
+              "originalidade": "IFPI-045 explora competências, abertura e objetivos compartilhados. A situação nova exige validar compatibilidade entre requisitos distintos, e não simplesmente coordenar volume ou filas do DIF-002. Revisão qualitativa dos 91 enunciados dos módulos e comparação com casos DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-08-004: Trabalho em equipe e colaboração; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "I,V; II,F; III,V; IV,V. E. Prazos locais não substituem validação de interfaces.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "IFPI-045 explora competências, abertura e objetivos compartilhados. A situação nova exige validar compatibilidade entre requisitos distintos, e não simplesmente coordenar volume ou filas do DIF-002.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; a compatibilidade é requisito próprio que precisa ser verificado.",
+            "fonteConceitual": "js/data/administracao/adm-08-lessons.js, ADM-08-004; referências metodológicas Q-REAL-ADM-08-IFPI-2026-045. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-08-05",
+          "id": "Q-ADM-08-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 96.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Imposição=1; cessão unilateral=4; não enfrentamento=3; concessões mútuas=5; interesses satisfeitos=2. B.",
+              "distratores": "Confundir renúncia de ambas as partes com solução de ganho mútuo ou entender acomodação como simples adiamento. Justificativa específica de cada alternativa.",
+              "explicacoes": "Fundamento, cinco comentários individualizados, conceito, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-08-CRA-MG-2026-033. CRA-MG-033 associa definições das cinco estratégias. O item novo exige distinguir resultados concretos de cinco encaminhamentos sobre o mesmo recurso, não reproduz as definições como enunciados.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Imposição=1; cessão unilateral=4; não enfrentamento=3; concessões mútuas=5; interesses satisfeitos=2. B.",
+              "originalidade": "CRA-MG-033 associa definições das cinco estratégias. O item novo exige distinguir resultados concretos de cinco encaminhamentos sobre o mesmo recurso, não reproduz as definições como enunciados. Revisão qualitativa dos 91 enunciados dos módulos e comparação com casos DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-08-005: Conflitos e negociação; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Imposição=1; cessão unilateral=4; não enfrentamento=3; concessões mútuas=5; interesses satisfeitos=2. B.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "CRA-MG-033 associa definições das cinco estratégias. O item novo exige distinguir resultados concretos de cinco encaminhamentos sobre o mesmo recurso, não reproduz as definições como enunciados.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; as concessões recíprocas sem satisfação das necessidades essenciais caracterizam compromisso.",
+            "fonteConceitual": "js/data/administracao/adm-08-lessons.js, ADM-08-005; referências metodológicas Q-REAL-ADM-08-CRA-MG-2026-033. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-08-06",
+          "id": "Q-ADM-08-003-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 96.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "7/12≈58,3%; 5 erros; escuta identifica significados, revisão e novo teste verificam compreensão. C não se limita a confirmação.",
+              "distratores": "Tratar ausência de perguntas como concordância ou confundir repetir uma resposta fornecida com transferir compreensão a um caso novo. Justificativa específica de cada alternativa.",
+              "explicacoes": "Fundamento, cinco comentários individualizados, conceito, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-08-CRMV-RN-2026-104; Q-REAL-ADM-08-CRA-MG-2026-033. CRMV-RN-104 distingue defesa e transparência; CRA-MG-033 aborda gestão de divergências. Diferente do item 01 (feedback sobre um fato ocorrido), este avalia uma intervenção comunicativa por novo teste em grupo.",
+              "dificuldade": "Integrar conceitos em etapas: 7/12≈58,3%; 5 erros; escuta identifica significados, revisão e novo teste verificam compreensão. C não se limita a confirmação.",
+              "originalidade": "CRMV-RN-104 distingue defesa e transparência; CRA-MG-033 aborda gestão de divergências. Diferente do item 01 (feedback sobre um fato ocorrido), este avalia uma intervenção comunicativa por novo teste em grupo. Revisão qualitativa dos 91 enunciados dos módulos e comparação com casos DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-08-003: Feedback e escuta ativa; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "7/12≈58,3%; 5 erros; escuta identifica significados, revisão e novo teste verificam compreensão. C não se limita a confirmação.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "CRMV-RN-104 distingue defesa e transparência; CRA-MG-033 aborda gestão de divergências. Diferente do item 01 (feedback sobre um fato ocorrido), este avalia uma intervenção comunicativa por novo teste em grupo.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "aproximadamente 83,3%, aumento de 25 pontos percentuais frente a sete de 12; dois ainda precisam de acompanhamento.",
+            "fonteConceitual": "js/data/administracao/adm-08-lessons.js, ADM-08-003; referências metodológicas Q-REAL-ADM-08-CRMV-RN-2026-104; Q-REAL-ADM-08-CRA-MG-2026-033. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-08-07",
+          "id": "Q-ADM-08-001-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 97,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Repasse seletivo omitiu versão 3; alerta informal é útil. D estabelece referência oficial direta e retorno, sem dar autoridade ao rumor.",
+              "distratores": "Confundir a origem de um alerta com autoridade para alterar uma decisão ou aumentar a frequência de mensagens sem corrigir perda de conteúdo. Justificativa específica de cada alternativa.",
+              "explicacoes": "Fundamento, cinco comentários individualizados, conceito, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-08-SEFA-PR-2026-007; Q-REAL-ADM-08-UFAM-2026-032. SEFA-PR-007 explora comunicação dialógica; UFAM-032 distingue comunicação formal e informal. O caso trabalha filtragem em cadeia e controle de versões, não a classificação do item 03.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Repasse seletivo omitiu versão 3; alerta informal é útil. D estabelece referência oficial direta e retorno, sem dar autoridade ao rumor.",
+              "originalidade": "SEFA-PR-007 explora comunicação dialógica; UFAM-032 distingue comunicação formal e informal. O caso trabalha filtragem em cadeia e controle de versões, não a classificação do item 03. Revisão qualitativa dos 91 enunciados dos módulos e comparação com casos DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-08-001: Elementos e barreiras da comunicação; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Repasse seletivo omitiu versão 3; alerta informal é útil. D estabelece referência oficial direta e retorno, sem dar autoridade ao rumor.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "SEFA-PR-007 explora comunicação dialógica; UFAM-032 distingue comunicação formal e informal. O caso trabalha filtragem em cadeia e controle de versões, não a classificação do item 03.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; a integridade da transmissão melhorou, mas o entendimento ainda deve ser verificado.",
+            "fonteConceitual": "js/data/administracao/adm-08-lessons.js, ADM-08-001; referências metodológicas Q-REAL-ADM-08-SEFA-PR-2026-007; Q-REAL-ADM-08-UFAM-2026-032. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-09-01",
+          "id": "Q-ADM-09-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 97,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Modelo e prazo atendidos; utilização não. E atua em processo, preserva requisitos e verifica acessibilidade, sem confundir conformidade e qualidade integral.",
+              "distratores": "Reduzir qualidade à conformidade documental ou presumir que atender necessidades dispensa preservar requisitos. Justificativa específica de cada alternativa.",
+              "explicacoes": "Fundamento, cinco comentários individualizados, conceito, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-09-FAFIPA-2026-034; Q-REAL-ADM-09-IFPI-2026-048. FAFIPA-034 integra foco no cidadão e melhoria contínua; IFPI-048 aborda necessidades e ferramentas. O novo caso identifica requisito de utilização ausente, sem repetir o problema de velocidade dos itens antigos.",
+              "dificuldade": "Diferenciar conceitos próximos: Modelo e prazo atendidos; utilização não. E atua em processo, preserva requisitos e verifica acessibilidade, sem confundir conformidade e qualidade integral.",
+              "originalidade": "FAFIPA-034 integra foco no cidadão e melhoria contínua; IFPI-048 aborda necessidades e ferramentas. O novo caso identifica requisito de utilização ausente, sem repetir o problema de velocidade dos itens antigos. Revisão qualitativa dos 91 enunciados dos módulos e comparação com casos DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-09-001: Conceitos de qualidade e foco no usuário; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Modelo e prazo atendidos; utilização não. E atua em processo, preserva requisitos e verifica acessibilidade, sem confundir conformidade e qualidade integral.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "FAFIPA-034 integra foco no cidadão e melhoria contínua; IFPI-048 aborda necessidades e ferramentas. O novo caso identifica requisito de utilização ausente, sem repetir o problema de velocidade dos itens antigos.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; a disponibilização é uma entrega, e a utilização precisa ser verificada.",
+            "fonteConceitual": "js/data/administracao/adm-09-lessons.js, ADM-09-001; referências metodológicas Q-REAL-ADM-09-FAFIPA-2026-034; Q-REAL-ADM-09-IFPI-2026-048. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-09-02",
+          "id": "Q-ADM-09-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 97,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Tempo 8≤9; erros 4/100=4%>2%. Check identifica resultado misto; Act deve ajustar e reiniciar o ciclo. B.",
+              "distratores": "Padronizar uma iniciativa com base no indicador mais favorável, ignorando um limite de qualidade previsto no próprio plano. Justificativa específica de cada alternativa.",
+              "explicacoes": "Fundamento, cinco comentários individualizados, conceito, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-09-FAFIPA-2026-033; Q-REAL-ADM-09-IFPI-2026-048. FAFIPA-033 distingue etapas do PDCA; IFPI-048 relaciona ferramentas. O caso exige interpretar dois critérios de aceitação conflitantes, não correção de peças faltantes do DIF-004.",
+              "dificuldade": "Aplicar em contexto inédito: Tempo 8≤9; erros 4/100=4%>2%. Check identifica resultado misto; Act deve ajustar e reiniciar o ciclo. B.",
+              "originalidade": "FAFIPA-033 distingue etapas do PDCA; IFPI-048 relaciona ferramentas. O caso exige interpretar dois critérios de aceitação conflitantes, não correção de peças faltantes do DIF-004. Revisão qualitativa dos 91 enunciados dos módulos e comparação com casos DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-09-003: Ciclo PDCA; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Tempo 8≤9; erros 4/100=4%>2%. Check identifica resultado misto; Act deve ajustar e reiniciar o ciclo. B.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "FAFIPA-033 distingue etapas do PDCA; IFPI-048 relaciona ferramentas. O caso exige interpretar dois critérios de aceitação conflitantes, não correção de peças faltantes do DIF-004.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "no máximo dois; quatro excedem o limite.",
+            "fonteConceitual": "js/data/administracao/adm-09-lessons.js, ADM-09-003; referências metodológicas Q-REAL-ADM-09-FAFIPA-2026-033; Q-REAL-ADM-09-IFPI-2026-048. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-09-03",
+          "id": "Q-ADM-09-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 10,
+              "curriculo": 10
+            },
+            "pontuacao": 97.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Plano completo; 30 inclui espera, 18 a exclui. D exige mesma definição antes de inferir variação; 40% nominal não é redução comparável.",
+              "distratores": "Confundir execução integral do plano com efeito demonstrado ou aceitar cálculo correto feito sobre medidas incompatíveis. Justificativa específica de cada alternativa.",
+              "explicacoes": "Fundamento, cinco comentários individualizados, conceito, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-09-UFCA-2026-037; Q-REAL-ADM-09-IFPI-2026-048. UFCA-037 define tempo de ciclo; IFPI-048 distingue instrumentos da qualidade. O novo caso usa mudança do evento inicial do indicador e limite do 5W2H, não exclusão de solicitações pendentes do DIF-002.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Plano completo; 30 inclui espera, 18 a exclui. D exige mesma definição antes de inferir variação; 40% nominal não é redução comparável.",
+              "originalidade": "UFCA-037 define tempo de ciclo; IFPI-048 distingue instrumentos da qualidade. O novo caso usa mudança do evento inicial do indicador e limite do 5W2H, não exclusão de solicitações pendentes do DIF-002. Revisão qualitativa dos 91 enunciados dos módulos e comparação com casos DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-09-005: Ferramentas: 5W2H e indicadores; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Plano completo; 30 inclui espera, 18 a exclui. D exige mesma definição antes de inferir variação; 40% nominal não é redução comparável.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "UFCA-037 define tempo de ciclo; IFPI-048 distingue instrumentos da qualidade. O novo caso usa mudança do evento inicial do indicador e limite do 5W2H, não exclusão de solicitações pendentes do DIF-002.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "30 minutos; não há redução frente à média inicial.",
+            "fonteConceitual": "js/data/administracao/adm-09-lessons.js, ADM-09-005; referências metodológicas Q-REAL-ADM-09-UFCA-2026-037; Q-REAL-ADM-09-IFPI-2026-048. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-09-04",
+          "id": "Q-ADM-09-002-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9.5,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 95.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I,V; II,F; III,V; IV,F. A. Inspeção efetiva não demonstra ausência de perdas internas.",
+              "distratores": "Confundir ausência de defeitos entregues com ausência de falhas internas e responsabilidade coletiva com ausência de responsabilidades definidas. Justificativa específica de cada alternativa.",
+              "explicacoes": "Fundamento, cinco comentários individualizados, conceito, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-09-FAFIPA-2026-032; Q-REAL-ADM-09-IFPI-2026-048. FAFIPA-032 trata de avaliação contínua e padronização; IFPI-048 distingue ferramentas. A questão focaliza perdas internas e responsabilidades compartilhadas, sem repetir a ação corretiva sobre um lote específico.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I,V; II,F; III,V; IV,F. A. Inspeção efetiva não demonstra ausência de perdas internas.",
+              "originalidade": "FAFIPA-032 trata de avaliação contínua e padronização; IFPI-048 distingue ferramentas. A questão focaliza perdas internas e responsabilidades compartilhadas, sem repetir a ação corretiva sobre um lote específico. Revisão qualitativa dos 91 enunciados dos módulos e comparação com casos DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-09-002: Qualidade total e melhoria contínua; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "I,V; II,F; III,V; IV,F. A. Inspeção efetiva não demonstra ausência de perdas internas.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "FAFIPA-032 trata de avaliação contínua e padronização; IFPI-048 distingue ferramentas. A questão focaliza perdas internas e responsabilidades compartilhadas, sem repetir a ação corretiva sobre um lote específico.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "sim; evidências de um método melhor permitem testar, ajustar e atualizar o padrão.",
+            "fonteConceitual": "js/data/administracao/adm-09-lessons.js, ADM-09-002; referências metodológicas Q-REAL-ADM-09-FAFIPA-2026-032; Q-REAL-ADM-09-IFPI-2026-048. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-09-05",
+          "id": "Q-ADM-09-004-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 10,
+              "dificuldade": 9.5,
+              "originalidade": 10,
+              "curriculo": 10
+            },
+            "pontuacao": 98.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Frequências 50/30/15/5; tempos 100/150/150/100. Primeiro Pareto frequência, segundo Ishikawa, terceiro Pareto tempo, quarto Ishikawa. C.",
+              "distratores": "Confundir número de falhas com impacto total, ou tratar uma categoria prioritária como causa-raiz comprovada. Justificativa específica de cada alternativa.",
+              "explicacoes": "Fundamento, cinco comentários individualizados, conceito, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-09-IFPI-2026-048. IFPI-048 associa ferramentas por definição; o item novo calcula duas ordenações com empate e repete Ishikawa, exigindo interpretar o critério de importância.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Frequências 50/30/15/5; tempos 100/150/150/100. Primeiro Pareto frequência, segundo Ishikawa, terceiro Pareto tempo, quarto Ishikawa. C.",
+              "originalidade": "IFPI-048 associa ferramentas por definição; o item novo calcula duas ordenações com empate e repete Ishikawa, exigindo interpretar o critério de importância. Revisão qualitativa dos 91 enunciados dos módulos e comparação com casos DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-09-004: Ferramentas: Ishikawa e Pareto; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Frequências 50/30/15/5; tempos 100/150/150/100. Primeiro Pareto frequência, segundo Ishikawa, terceiro Pareto tempo, quarto Ishikawa. C.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "IFPI-048 associa ferramentas por definição; o item novo calcula duas ordenações com empate e repete Ishikawa, exigindo interpretar o critério de importância.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "(150+150)/500=60%; sua frequência conjunta é 45%, demonstrando diferença entre critérios.",
+            "fonteConceitual": "js/data/administracao/adm-09-lessons.js, ADM-09-004; referências metodológicas Q-REAL-ADM-09-IFPI-2026-048. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-09-06",
+          "id": "Q-ADM-09-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 97,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "190/200=95%; 18/30=60%; 208/230≈90,43%. Padrão por público; E investiga modalidade insuficiente sem abandonar conferência.",
+              "distratores": "Usar resultado agregado para substituir requisito por público ou confundir adaptação às necessidades com abandono de requisitos. Justificativa específica de cada alternativa.",
+              "explicacoes": "Fundamento, cinco comentários individualizados, conceito, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-09-FAFIPA-2026-034; Q-REAL-ADM-09-IFPI-2026-048. FAFIPA-034 integra qualidade, cidadão e eficiência; IFPI-048 destaca necessidades. O foco é adequação de modalidade solicitada por público, não taxa de erro por categoria do DIF-002. A distinção conceitual é qualidade de uso com requisito preservado.",
+              "dificuldade": "Integrar conceitos em etapas: 190/200=95%; 18/30=60%; 208/230≈90,43%. Padrão por público; E investiga modalidade insuficiente sem abandonar conferência.",
+              "originalidade": "FAFIPA-034 integra qualidade, cidadão e eficiência; IFPI-048 destaca necessidades. O foco é adequação de modalidade solicitada por público, não taxa de erro por categoria do DIF-002. A distinção conceitual é qualidade de uso com requisito preservado. Revisão qualitativa dos 91 enunciados dos módulos e comparação com casos DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-09-001: Conceitos de qualidade e foco no usuário; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "190/200=95%; 18/30=60%; 208/230≈90,43%. Padrão por público; E investiga modalidade insuficiente sem abandonar conferência.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "FAFIPA-034 integra qualidade, cidadão e eficiência; IFPI-048 destaca necessidades. O foco é adequação de modalidade solicitada por público, não taxa de erro por categoria do DIF-002. A distinção conceitual é qualidade de uso com requisito preservado.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "27, nove a mais que as 18 observadas.",
+            "fonteConceitual": "js/data/administracao/adm-09-lessons.js, ADM-09-001; referências metodológicas Q-REAL-ADM-09-FAFIPA-2026-034; Q-REAL-ADM-09-IFPI-2026-048. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-09-07",
+          "id": "Q-ADM-09-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 10,
+              "curriculo": 10
+            },
+            "pontuacao": 97.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "X: 6/25=24%, prazo estável; Y: 4/20=20%, prazo +20%. Só X atende ambos. B diferencia decisões e preserva evidência.",
+              "distratores": "Confundir redução relativa com número absoluto, ignorar restrição de prazo e generalizar um piloto favorável a contextos distintos. Justificativa específica de cada alternativa.",
+              "explicacoes": "Fundamento, cinco comentários individualizados, conceito, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-09-UNIFESP-2026-042; Q-REAL-ADM-09-IFPI-2026-048. UNIFESP-042 identifica Do e Check; IFPI-048 distingue ferramentas. O novo caso compara dois pilotos e decide abrangência de padronização, distinto do item 02 sobre uma única intervenção e do DIF-004 sobre causa de falha de versão.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: X: 6/25=24%, prazo estável; Y: 4/20=20%, prazo +20%. Só X atende ambos. B diferencia decisões e preserva evidência.",
+              "originalidade": "UNIFESP-042 identifica Do e Check; IFPI-048 distingue ferramentas. O novo caso compara dois pilotos e decide abrangência de padronização, distinto do item 02 sobre uma única intervenção e do DIF-004 sobre causa de falha de versão. Revisão qualitativa dos 91 enunciados dos módulos e comparação com casos DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-09-003: Ciclo PDCA; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "X: 6/25=24%, prazo estável; Y: 4/20=20%, prazo +20%. Só X atende ambos. B diferencia decisões e preserva evidência.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "UNIFESP-042 identifica Do e Check; IFPI-048 distingue ferramentas. O novo caso compara dois pilotos e decide abrangência de padronização, distinto do item 02 sobre uma única intervenção e do DIF-004 sobre causa de falha de versão.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "sim, redução de 25% e prazo sem aumento nas condições testadas.",
+            "fonteConceitual": "js/data/administracao/adm-09-lessons.js, ADM-09-003; referências metodológicas Q-REAL-ADM-09-UNIFESP-2026-042; Q-REAL-ADM-09-IFPI-2026-048. Sem aplicação normativa específica."
+          }
+        }
+      ]
     }
   ]
 }
