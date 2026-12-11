@@ -1,16 +1,16 @@
 {
   "fase": "2E.1",
-  "escopo": "lotes de origem 03–08; lotes editoriais 01–14",
-  "questoesNestaEntrega": 46,
-  "comentariosNestaEntrega": 198,
-  "questoesRevisadas": 269,
-  "comentariosAdicionados": 1274,
+  "escopo": "lotes de origem 03–09; lotes editoriais 01–19",
+  "questoesNestaEntrega": 97,
+  "comentariosNestaEntrega": 456,
+  "questoesRevisadas": 366,
+  "comentariosAdicionados": 1730,
   "gabaritosAlterados": 0,
   "enunciadosAlterados": 0,
   "alternativasAlteradas": 0,
   "demaisCamposAlterados": 0,
   "questoesAdmSemComentariosAntes": 366,
-  "questoesAdmSemComentariosDepois": 97,
+  "questoesAdmSemComentariosDepois": 0,
   "lotes": [
     {
       "lote": 1,
@@ -63,12 +63,13 @@
     {
       "lote": 9,
       "total": 97,
-      "revisadasNestaFase": 0,
-      "pendentes": 97
+      "revisadasNestaFase": 97,
+      "pendentes": 0
     }
   ],
-  "testeBanco": 269,
-  "testeSimulado": 269,
+  "testeBanco": 366,
+  "testeSimulado": 366,
+  "questoesReaisAdmComComentariosCompletos": 503,
   "questoesOrigem06JaComentadasPreservadas": 45,
   "sha256Original": "bf98d9561a0c5892b9ba5d94248e15c06fab56a0c0296249a6634ca27f38e191"
 }

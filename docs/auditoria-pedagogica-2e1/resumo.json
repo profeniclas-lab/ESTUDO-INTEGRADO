@@ -2,30 +2,26 @@
   "metodo": "Triagem estrutural e lexical; alertas são candidatos à revisão humana, não laudo de qualidade ou correção técnica.",
   "ativas": {
     "total": 4560,
-    "comAlertas": 1902,
-    "alta": 97,
-    "semComentarios": 97,
+    "comAlertas": 1805,
+    "alta": 0,
+    "semComentarios": 0,
     "flags": {
-      "comentario_ausente": 97,
       "comentario_curto": 1605,
       "comentario_repetido_na_questao": 125,
       "formula_generica": 37,
-      "fundamento_curto": 200,
-      "todos_comentarios_ausentes": 97
+      "fundamento_curto": 200
     }
   },
   "reais": {
     "total": 1163,
-    "comAlertas": 333,
-    "alta": 97,
-    "semComentarios": 97,
+    "comAlertas": 236,
+    "alta": 0,
+    "semComentarios": 0,
     "flags": {
-      "comentario_ausente": 97,
       "comentario_curto": 195,
       "comentario_repetido_na_questao": 8,
       "formula_generica": 37,
-      "fundamento_curto": 11,
-      "todos_comentarios_ausentes": 97
+      "fundamento_curto": 11
     }
   },
   "autorais": {
@@ -64,26 +60,21 @@
       "id": "adm",
       "ativas": {
         "total": 1260,
-        "comAlertas": 274,
-        "alta": 97,
-        "semComentarios": 97,
+        "comAlertas": 177,
+        "alta": 0,
+        "semComentarios": 0,
         "flags": {
-          "comentario_ausente": 97,
           "comentario_curto": 49,
           "comentario_repetido_na_questao": 114,
-          "fundamento_curto": 15,
-          "todos_comentarios_ausentes": 97
+          "fundamento_curto": 15
         }
       },
       "reais": {
         "total": 503,
-        "comAlertas": 97,
-        "alta": 97,
-        "semComentarios": 97,
-        "flags": {
-          "comentario_ausente": 97,
-          "todos_comentarios_ausentes": 97
-        }
+        "comAlertas": 0,
+        "alta": 0,
+        "semComentarios": 0,
+        "flags": {}
       }
     },
     {
