@@ -423,7 +423,7 @@ export const DIF_030_QUESTIONS = [
     "topic": "HDD, SSD, armazenamento interno e externo",
     "type": "classica",
     "difficulty": "dificil",
-    "stem": "Uma estação com 8 GB de RAM precisa processar um relatório cujo conjunto de trabalho ativo é de 13 GB. Há paginação intensa em HDD, CPU ociosa e apenas 20 GB de espaço livre; a política exige manter localmente mais 100 GB de arquivos persistentes. Estão disponíveis um SSD interno compatível de 512 GB com espaço livre suficiente e ampliação de RAM para 16 GB. Qual análise atende aos dois objetivos?",
+    "stem": "Uma estação com 8 GB de RAM precisa processar um relatório cuja demanda de memória ativa é estimada em 13 GB. Há paginação intensa em HDD, CPU ociosa e apenas 20 GB de espaço livre; a política exige manter localmente mais 100 GB de arquivos persistentes. Estão disponíveis um SSD interno compatível de 512 GB com espaço livre suficiente e ampliação de RAM para 16 GB. Qual análise atende aos dois objetivos?",
     "options": [
       "Instalar apenas SSD porque 512 GB de armazenamento se tornam automaticamente 512 GB de RAM física.",
       "Ampliar apenas a RAM, pois arquivos persistentes passam a ser guardados nela após desligamento.",
@@ -432,17 +432,17 @@ export const DIF_030_QUESTIONS = [
       "Manter o HDD e ampliar a cache do processador para 100 GB por configuração do sistema, satisfazendo o armazenamento."
     ],
     "answer": 3,
-    "explanation": "RAM mantém conjunto ativo; SSD/HDD guardam dados não voláteis e podem servir à paginação; cache não substitui nenhum desses recursos.\n\nAplicação ao caso: O conjunto ativo excede 8 GB; 16 GB podem reduzir a pressão, sujeita a outras cargas. O espaço livre de 20 GB não acomoda novos 100 GB; o SSD oferece capacidade não volátil e pode também reduzir latência de E/S.",
+    "explanation": "RAM mantém conjunto ativo; SSD/HDD guardam dados não voláteis e podem servir à paginação; cache não substitui nenhum desses recursos.\n\nAplicação ao caso: A demanda ativa estimada excede 8 GB; 16 GB podem reduzir a pressão, sujeita a outras cargas. O espaço livre de 20 GB não acomoda novos 100 GB; o SSD oferece capacidade não volátil e pode também reduzir latência de E/S.",
     "concept": "RAM mantém conjunto ativo; SSD/HDD guardam dados não voláteis e podem servir à paginação; cache não substitui nenhum desses recursos.",
     "trap": "Somar capacidades de memória e armazenamento como se fossem intercambiáveis.",
-    "examTip": "Na resolução, considere a condição decisiva: O conjunto ativo excede 8 GB; 16 GB podem reduzir a pressão, sujeita a outras cargas. O espaço livre de 20 GB não acomoda novos 100 GB; o SSD oferece capacidade não volátil e pode também reduzir latência de E/S.",
+    "examTip": "Na resolução, considere a condição decisiva: A demanda ativa estimada excede 8 GB; 16 GB podem reduzir a pressão, sujeita a outras cargas. O espaço livre de 20 GB não acomoda novos 100 GB; o SSD oferece capacidade não volátil e pode também reduzir latência de E/S.",
     "newExample": "Uma estação com 4 GB de RAM e 1 TB de SSD ainda pode apresentar pressão de memória.",
     "challenge": "Se o conjunto de trabalho cair a 3 GB, a troca de armazenamento deixa de ser necessária para guardar os 100 GB? Solução: Não; o requisito persistente continua separado.",
     "optionComments": [
       "Incorreta. SSD é armazenamento não volátil; memória virtual pode usar disco, mas não converte capacidade em RAM física.",
       "Incorreta. RAM convencional é volátil; não satisfaz guarda persistente dos arquivos após desligamento.",
       "Incorreta. SSD pode reduzir o custo de paginação, mas não aumenta a RAM física, nem assegura eliminação de faltas de página.",
-      "Correta. O conjunto ativo excede 8 GB; 16 GB podem reduzir a pressão, sujeita a outras cargas. O espaço livre de 20 GB não acomoda novos 100 GB; o SSD oferece capacidade não volátil e pode também reduzir latência de E/S.",
+      "Correta. A demanda ativa estimada excede 8 GB; 16 GB podem reduzir a pressão, sujeita a outras cargas. O espaço livre de 20 GB não acomoda novos 100 GB; o SSD oferece capacidade não volátil e pode também reduzir latência de E/S.",
       "Incorreta. Cache de CPU é recurso distinto, pequeno e volátil; configuração de SO não cria armazenamento persistente dessa natureza."
     ],
     "tipo": "AUTORAL",
