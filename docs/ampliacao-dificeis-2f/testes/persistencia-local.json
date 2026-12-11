@@ -1,0 +1,122 @@
+[
+  {
+    "d": "const",
+    "file": "storage-roundtrip-tests",
+    "ok": true,
+    "old": true,
+    "total": 11,
+    "fail": []
+  },
+  {
+    "d": "const",
+    "file": "backup-integrity-tests",
+    "ok": true,
+    "old": true,
+    "total": 21,
+    "fail": []
+  },
+  {
+    "d": "const",
+    "file": "restore-conflict-tests",
+    "ok": true,
+    "old": true,
+    "total": 6,
+    "fail": []
+  },
+  {
+    "d": "mat",
+    "file": "storage-roundtrip-tests",
+    "ok": true,
+    "old": true,
+    "total": 11,
+    "fail": []
+  },
+  {
+    "d": "mat",
+    "file": "backup-integrity-tests",
+    "ok": true,
+    "old": true,
+    "total": 21,
+    "fail": []
+  },
+  {
+    "d": "mat",
+    "file": "restore-conflict-tests",
+    "ok": true,
+    "old": true,
+    "total": 6,
+    "fail": []
+  },
+  {
+    "d": "pt",
+    "file": "storage-roundtrip-tests",
+    "ok": true,
+    "old": true,
+    "total": 11,
+    "fail": []
+  },
+  {
+    "d": "pt",
+    "file": "backup-integrity-tests",
+    "ok": true,
+    "old": true,
+    "total": 21,
+    "fail": []
+  },
+  {
+    "d": "pt",
+    "file": "restore-conflict-tests",
+    "ok": true,
+    "old": true,
+    "total": 6,
+    "fail": []
+  },
+  {
+    "d": "adm",
+    "file": "storage-roundtrip-tests",
+    "ok": true,
+    "old": true,
+    "total": 11,
+    "fail": []
+  },
+  {
+    "d": "adm",
+    "file": "backup-integrity-tests",
+    "ok": true,
+    "old": true,
+    "total": 21,
+    "fail": []
+  },
+  {
+    "d": "adm",
+    "file": "restore-conflict-tests",
+    "ok": true,
+    "old": true,
+    "total": 6,
+    "fail": []
+  },
+  {
+    "d": "inf",
+    "file": "storage-roundtrip-tests",
+    "ok": true,
+    "old": true,
+    "total": 11,
+    "fail": []
+  },
+  {
+    "d": "inf",
+    "file": "backup-integrity-tests",
+    "ok": true,
+    "old": true,
+    "total": 24,
+    "fail": []
+  },
+  {
+    "d": "inf",
+    "file": "restore-conflict-tests",
+    "ok": true,
+    "old": true,
+    "total": 6,
+    "fail": []
+  }
+]

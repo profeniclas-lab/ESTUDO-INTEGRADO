@@ -1,0 +1,307 @@
+{
+  "fase": "2F.B.1",
+  "base": "59afb22f33638c57657252a61f447d8a7617a975",
+  "anterioresComparadas": 4560,
+  "reaisPreservadas": 1163,
+  "autoraisAnteriores": 3397,
+  "arquivadas": 53,
+  "soEstudo": 4,
+  "modulos": 141,
+  "subtopicos": 761,
+  "planejadas": 987,
+  "lotesPrevistos": 73,
+  "lotesIntegrados": 0,
+  "novasIntegradas": 0,
+  "pendentes": 987,
+  "novasBanco": 0,
+  "novasSimulado": 0,
+  "candidatosSimilaridade": 0,
+  "fluxosOK": 45,
+  "fluxosIgnorados": 0,
+  "fluxos": [
+    {
+      "disciplina": "const",
+      "checks": [
+        {
+          "name": "Diagnóstico: registrar e preservar resposta",
+          "status": "OK"
+        },
+        {
+          "name": "Aula: conclusão e autoavaliação persistem",
+          "status": "OK"
+        },
+        {
+          "name": "Exercícios: iniciar, responder e autoavaliar",
+          "status": "OK"
+        },
+        {
+          "name": "Banco de questões: catálogo mantém IDs únicos por módulo",
+          "status": "OK"
+        },
+        {
+          "name": "Simulado: iniciar, responder e registrar resultado",
+          "status": "OK"
+        },
+        {
+          "name": "Revisão: registrar tentativa e agendamento",
+          "status": "OK"
+        },
+        {
+          "name": "Fila de revisões: reconstrução preserva registros",
+          "status": "OK"
+        },
+        {
+          "name": "Serialização: progresso pedagógico permanece íntegro",
+          "status": "OK"
+        },
+        {
+          "name": "Isolamento: estado inicial não foi reutilizado",
+          "status": "OK"
+        }
+      ]
+    },
+    {
+      "disciplina": "mat",
+      "checks": [
+        {
+          "name": "Diagnóstico: registrar e preservar resposta",
+          "status": "OK"
+        },
+        {
+          "name": "Aula: conclusão e autoavaliação persistem",
+          "status": "OK"
+        },
+        {
+          "name": "Exercícios: iniciar, responder e autoavaliar",
+          "status": "OK"
+        },
+        {
+          "name": "Banco de questões: catálogo mantém IDs únicos por módulo",
+          "status": "OK"
+        },
+        {
+          "name": "Simulado: iniciar, responder e registrar resultado",
+          "status": "OK"
+        },
+        {
+          "name": "Revisão: registrar tentativa e agendamento",
+          "status": "OK"
+        },
+        {
+          "name": "Fila de revisões: reconstrução preserva registros",
+          "status": "OK"
+        },
+        {
+          "name": "Serialização: progresso pedagógico permanece íntegro",
+          "status": "OK"
+        },
+        {
+          "name": "Isolamento: estado inicial não foi reutilizado",
+          "status": "OK"
+        }
+      ]
+    },
+    {
+      "disciplina": "pt",
+      "checks": [
+        {
+          "name": "Diagnóstico: registrar e preservar resposta",
+          "status": "OK"
+        },
+        {
+          "name": "Aula: conclusão e autoavaliação persistem",
+          "status": "OK"
+        },
+        {
+          "name": "Exercícios: iniciar, responder e autoavaliar",
+          "status": "OK"
+        },
+        {
+          "name": "Banco de questões: catálogo mantém IDs únicos por módulo",
+          "status": "OK"
+        },
+        {
+          "name": "Simulado: iniciar, responder e registrar resultado",
+          "status": "OK"
+        },
+        {
+          "name": "Revisão: registrar tentativa e agendamento",
+          "status": "OK"
+        },
+        {
+          "name": "Fila de revisões: reconstrução preserva registros",
+          "status": "OK"
+        },
+        {
+          "name": "Serialização: progresso pedagógico permanece íntegro",
+          "status": "OK"
+        },
+        {
+          "name": "Isolamento: estado inicial não foi reutilizado",
+          "status": "OK"
+        }
+      ]
+    },
+    {
+      "disciplina": "adm",
+      "checks": [
+        {
+          "name": "Diagnóstico: registrar e preservar resposta",
+          "status": "OK"
+        },
+        {
+          "name": "Aula: conclusão e autoavaliação persistem",
+          "status": "OK"
+        },
+        {
+          "name": "Exercícios: iniciar, responder e autoavaliar",
+          "status": "OK"
+        },
+        {
+          "name": "Banco de questões: catálogo mantém IDs únicos por módulo",
+          "status": "OK"
+        },
+        {
+          "name": "Simulado: iniciar, responder e registrar resultado",
+          "status": "OK"
+        },
+        {
+          "name": "Revisão: registrar tentativa e agendamento",
+          "status": "OK"
+        },
+        {
+          "name": "Fila de revisões: reconstrução preserva registros",
+          "status": "OK"
+        },
+        {
+          "name": "Serialização: progresso pedagógico permanece íntegro",
+          "status": "OK"
+        },
+        {
+          "name": "Isolamento: estado inicial não foi reutilizado",
+          "status": "OK"
+        }
+      ]
+    },
+    {
+      "disciplina": "inf",
+      "checks": [
+        {
+          "name": "Diagnóstico: registrar e preservar resposta",
+          "status": "OK"
+        },
+        {
+          "name": "Aula: conclusão e autoavaliação persistem",
+          "status": "OK"
+        },
+        {
+          "name": "Exercícios: iniciar, responder e autoavaliar",
+          "status": "OK"
+        },
+        {
+          "name": "Banco de questões: catálogo mantém IDs únicos por módulo",
+          "status": "OK"
+        },
+        {
+          "name": "Simulado: iniciar, responder e registrar resultado",
+          "status": "OK"
+        },
+        {
+          "name": "Revisão: registrar tentativa e agendamento",
+          "status": "OK"
+        },
+        {
+          "name": "Fila de revisões: reconstrução preserva registros",
+          "status": "OK"
+        },
+        {
+          "name": "Serialização: progresso pedagógico permanece íntegro",
+          "status": "OK"
+        },
+        {
+          "name": "Isolamento: estado inicial não foi reutilizado",
+          "status": "OK"
+        }
+      ]
+    }
+  ],
+  "persistenciaOK": 193,
+  "persistencia": [
+    {
+      "disciplina": "const",
+      "arquivo": "storage-roundtrip-tests",
+      "quantidade": 11
+    },
+    {
+      "disciplina": "const",
+      "arquivo": "backup-integrity-tests",
+      "quantidade": 21
+    },
+    {
+      "disciplina": "const",
+      "arquivo": "restore-conflict-tests",
+      "quantidade": 6
+    },
+    {
+      "disciplina": "mat",
+      "arquivo": "storage-roundtrip-tests",
+      "quantidade": 11
+    },
+    {
+      "disciplina": "mat",
+      "arquivo": "backup-integrity-tests",
+      "quantidade": 21
+    },
+    {
+      "disciplina": "mat",
+      "arquivo": "restore-conflict-tests",
+      "quantidade": 6
+    },
+    {
+      "disciplina": "pt",
+      "arquivo": "storage-roundtrip-tests",
+      "quantidade": 11
+    },
+    {
+      "disciplina": "pt",
+      "arquivo": "backup-integrity-tests",
+      "quantidade": 21
+    },
+    {
+      "disciplina": "pt",
+      "arquivo": "restore-conflict-tests",
+      "quantidade": 6
+    },
+    {
+      "disciplina": "adm",
+      "arquivo": "storage-roundtrip-tests",
+      "quantidade": 11
+    },
+    {
+      "disciplina": "adm",
+      "arquivo": "backup-integrity-tests",
+      "quantidade": 21
+    },
+    {
+      "disciplina": "adm",
+      "arquivo": "restore-conflict-tests",
+      "quantidade": 6
+    },
+    {
+      "disciplina": "inf",
+      "arquivo": "storage-roundtrip-tests",
+      "quantidade": 11
+    },
+    {
+      "disciplina": "inf",
+      "arquivo": "backup-integrity-tests",
+      "quantidade": 24
+    },
+    {
+      "disciplina": "inf",
+      "arquivo": "restore-conflict-tests",
+      "quantidade": 6
+    }
+  ],
+  "observacao": "A validação automática não certifica dificuldade, originalidade semântica ou correção pedagógica. Nenhuma questão é produzida em B.1."
+}

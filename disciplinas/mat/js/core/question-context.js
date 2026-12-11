@@ -50,7 +50,7 @@ export function isQuestionContextAvailable(q){
  if(!q||q.materialPendente===true)return false;
  if(q.textoBaseId&&!getTextoBase(q.textoBaseId))return false;
  const shared=q.textoBaseId?getTextoBase(q.textoBaseId):null;
- if(shared&&(q.tipo==='REAL'||q.origem==='REAL'||q.expansionLot)){
+ if(shared&&(q.tipo==='REAL'||q.origem==='REAL'||q.expansionLot||/^Q-(?:MAT|RAC)-\d{2}-\d{3}-2F-0[1-7]$/.test(q.id||''))){
   if(shared.textoIntegralExterno===true||!Array.isArray(shared.blocos)||!shared.blocos.length)return false;
   if(shared.blocos.some(b=>!b||!['imagem','titulo','subtitulo','citacao','nota','tabela','paragrafo'].includes(b.tipo)
    ||(b.tipo==='imagem'&&(!validContextImage(b.src)||typeof b.alt!=='string'||!b.alt.trim()))

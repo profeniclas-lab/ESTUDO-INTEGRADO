@@ -1,0 +1,56 @@
+{
+  "nota": "Modelo vazio. Não constitui auditoria nem registro de entrega. Preencher somente após produção e revisão independente.",
+  "pesos": {
+    "correcao": 20,
+    "distratores": 20,
+    "explicacoes": 15,
+    "metodologia": 15,
+    "dificuldade": 15,
+    "originalidade": 10,
+    "curriculo": 5
+  },
+  "limiar": 90,
+  "auditoria": {
+    "notas": {
+      "correcao": null,
+      "distratores": null,
+      "explicacoes": null,
+      "metodologia": null,
+      "dificuldade": null,
+      "originalidade": null,
+      "curriculo": null
+    },
+    "evidencias": {
+      "correcao": "",
+      "distratores": "",
+      "explicacoes": "",
+      "metodologia": "",
+      "dificuldade": "",
+      "originalidade": "",
+      "curriculo": ""
+    },
+    "impeditivos": {
+      "gabarito": null,
+      "conceito": null,
+      "ambiguidade": null,
+      "dificuldade": null,
+      "duplicidade": null,
+      "norma": null,
+      "comentarios": null,
+      "distratores": null,
+      "curriculo": null,
+      "origem": null
+    },
+    "pontuacao": null,
+    "resolucaoIndependente": "",
+    "respostaIndependente": null,
+    "comparacaoOriginalidade": "",
+    "similaridadesRevisadas": [],
+    "fonteConceitual": "",
+    "fonteNormativa": "",
+    "dataNormativa": "",
+    "solucaoDesafio": "",
+    "revisor": "",
+    "data": ""
+  }
+}

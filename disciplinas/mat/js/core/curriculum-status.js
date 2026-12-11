@@ -6,6 +6,7 @@ import {getLesson} from '../data/lessons.js';
 import {isRealQuestion,realQuestionErrors} from './real-question-contract.js';
 import {isQuestionContextAvailable} from './question-context.js';
 import {questionsForModule} from '../data/questions.js';
+const is2F=q=>/^Q-(?:MAT|RAC)-\d{2}-\d{3}-2F-0[1-7]$/.test(q?.id||'');
 const lessonFields=['objective','concept','explanation','example','examTip','summary','reviewQuestion','reviewAnswer'];
 const ownsCurriculum=m=>/^(?:MAT|RAC)-\d+$/.test(m?.id)&&
   ['MAT','RAC'].includes(m.area)&&Array.isArray(m.subtopics)&&m.subtopics.length>0&&
@@ -32,12 +33,14 @@ export function isPublishedModuleReady(module){
      !['media','dificil'].includes(q.difficulty)||!q.stem?.trim()||!q.explanation?.trim()||
      !['concept','trap','examTip','newExample','challenge'].every(k=>typeof q[k]==='string'&&q[k].trim()))return false;
   if(q.type==='ce' && (q.options.length!==2||q.options[0]!=='Certo'||q.options[1]!=='Errado'))return false;
-  if(q.expansionLot&&(!q.desafioResposta?.trim()||!isQuestionContextAvailable(q)))return false;
+  if((q.expansionLot||is2F(q))&&(!q.desafioResposta?.trim()||!isQuestionContextAvailable(q)))return false;
   ids.add(q.id);
  }
  const author=questions.filter(q=>q.tipo!=='REAL'&&q.origem!=='REAL');
+ const added=author.filter(is2F);
+ if(added.length!==0&&(added.length!==7||added.some(q=>q.difficulty!=='dificil'||q.tipo!=='AUTORAL'||q.origem!=='AUTORAL_INEDITA'||q.expansionLot)))return false;
  return module.subtopics.every(t=>{
-  const q=author.filter(x=>x.subtopicId===t.id&&!x.expansionLot);
+  const q=author.filter(x=>x.subtopicId===t.id&&!x.expansionLot&&!is2F(x));
   const expanded=author.filter(x=>x.subtopicId===t.id&&x.expansionLot);
   if(expanded.length&&(expanded.length!==4||expanded.filter(x=>x.difficulty==='media'&&x.type==='ce').length!==1||expanded.filter(x=>x.difficulty==='dificil').length!==3))return false;
   return q.length===4&&q.filter(x=>x.difficulty==='media').length===2&&

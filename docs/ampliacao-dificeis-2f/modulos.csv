@@ -1,0 +1,142 @@
+﻿disciplina;area;modulo;titulo;reais;autorais;total;novasPrevistas;totalFuturo;lote;subtopicos;cobertosPlanejados;naoCobertosDiretamente;estado
+adm;ADM;ADM-07;Gestão de Pessoas;37;34;71;7;78;DIF-001;6;ADM-07-001|ADM-07-002|ADM-07-003|ADM-07-004|ADM-07-005|ADM-07-006;;Planejado
+adm;ADM;ADM-01;Fundamentos de Administração;15;33;48;7;55;DIF-002;6;ADM-01-001|ADM-01-002|ADM-01-003|ADM-01-004|ADM-01-005|ADM-01-006;;Planejado
+adm;ADM;ADM-02;Processo Administrativo;7;30;37;7;44;DIF-002;6;ADM-02-001|ADM-02-002|ADM-02-003|ADM-02-004|ADM-02-005|ADM-02-006;;Planejado
+adm;ADM;ADM-03;Planejamento;19;29;48;7;55;DIF-003;6;ADM-03-001|ADM-03-002|ADM-03-003|ADM-03-004|ADM-03-005|ADM-03-006;;Planejado
+adm;ADM;ADM-04;Organização;19;28;47;7;54;DIF-003;6;ADM-04-001|ADM-04-002|ADM-04-003|ADM-04-004|ADM-04-005|ADM-04-006;;Planejado
+adm;ADM;ADM-05;Direção, liderança e motivação;25;34;59;7;66;DIF-004;6;ADM-05-001|ADM-05-002|ADM-05-003|ADM-05-004|ADM-05-005|ADM-05-006;;Planejado
+adm;ADM;ADM-06;Controle e avaliação;9;22;31;7;38;DIF-004;5;ADM-06-001|ADM-06-002|ADM-06-003|ADM-06-004|ADM-06-005;;Planejado
+adm;ADM;ADM-08;Comunicação e comportamento organizacional;26;31;57;7;64;DIF-005;5;ADM-08-001|ADM-08-002|ADM-08-003|ADM-08-004|ADM-08-005;;Planejado
+adm;ADM;ADM-09;Gestão da Qualidade;10;24;34;7;41;DIF-005;5;ADM-09-001|ADM-09-002|ADM-09-003|ADM-09-004|ADM-09-005;;Planejado
+adm;ADM;ADM-10;Administração de Materiais e Patrimônio;28;30;58;7;65;DIF-006;6;ADM-10-001|ADM-10-002|ADM-10-003|ADM-10-004|ADM-10-005|ADM-10-006;;Planejado
+adm;ADM;ADM-11;Gestão de Processos;16;25;41;7;48;DIF-006;5;ADM-11-001|ADM-11-002|ADM-11-003|ADM-11-004|ADM-11-005;;Planejado
+adm;ADM;ADM-12;Atendimento ao Público e Relações Interpessoais;20;23;43;7;50;DIF-007;5;ADM-12-001|ADM-12-002|ADM-12-003|ADM-12-004|ADM-12-005;;Planejado
+adm;AP;AP-13;Conceitos Fundamentais de Administração Pública;4;18;22;7;29;DIF-008;4;AP-13-001|AP-13-002|AP-13-003|AP-13-004;;Planejado
+adm;AP;AP-14;Modelos de Administração Pública;18;21;39;7;46;DIF-008;5;AP-14-001|AP-14-002|AP-14-003|AP-14-004|AP-14-005;;Planejado
+adm;DA;DA-15;Princípios da Administração Pública;45;31;76;7;83;DIF-009;6;DA-15-001|DA-15-002|DA-15-003|DA-15-004|DA-15-005|DA-15-006;;Planejado
+adm;DA;DA-16;Organização da Administração Pública;18;35;53;7;60;DIF-009;6;DA-16-001|DA-16-002|DA-16-003|DA-16-004|DA-16-005|DA-16-006;;Planejado
+adm;DA;DA-17;Agentes Públicos;46;46;92;7;99;DIF-010;6;DA-17-001|DA-17-002|DA-17-003|DA-17-004|DA-17-005|DA-17-006;;Planejado
+adm;DA;DA-18;Poderes da Administração Pública;14;27;41;7;48;DIF-010;5;DA-18-001|DA-18-002|DA-18-003|DA-18-004|DA-18-005;;Planejado
+adm;DA;DA-19;Atos Administrativos;13;28;41;7;48;DIF-011;6;DA-19-001|DA-19-002|DA-19-003|DA-19-004|DA-19-005|DA-19-006;;Planejado
+adm;DA;DA-20;Serviços Públicos;4;26;30;7;37;DIF-011;5;DA-20-001|DA-20-002|DA-20-003|DA-20-004|DA-20-005;;Planejado
+adm;DA;DA-21;Licitações e Contratos Administrativos;38;43;81;7;88;DIF-012;6;DA-21-001|DA-21-002|DA-21-003|DA-21-004|DA-21-005|DA-21-006;;Planejado
+adm;DA;DA-22;Responsabilidade Civil do Estado;5;21;26;7;33;DIF-012;5;DA-22-001|DA-22-002|DA-22-003|DA-22-004|DA-22-005;;Planejado
+adm;DA;DA-23;Controle da Administração Pública;17;22;39;7;46;DIF-013;5;DA-23-001|DA-23-002|DA-23-003|DA-23-004|DA-23-005;;Planejado
+adm;DA;DA-24;Improbidade Administrativa;24;26;50;7;57;DIF-013;5;DA-24-001|DA-24-002|DA-24-003|DA-24-004|DA-24-005;;Planejado
+adm;DA;DA-25;Processo Administrativo;26;32;58;7;65;DIF-014;6;DA-25-001|DA-25-002|DA-25-003|DA-25-004|DA-25-005|DA-25-006;;Planejado
+adm;DA;DA-26;Bens Públicos;0;17;17;7;24;DIF-014;4;DA-26-001|DA-26-002|DA-26-003|DA-26-004;;Planejado
+adm;DA;DA-27;Intervenção do Estado na Propriedade;0;21;21;7;28;DIF-015;5;DA-27-001|DA-27-002|DA-27-003|DA-27-004|DA-27-005;;Planejado
+pt;POR;POR-01;Interpretação e compreensão textual;29;20;49;7;56;DIF-016;5;POR-01-001|POR-01-002|POR-01-003|POR-01-004|POR-01-005;;Planejado
+pt;POR;POR-02;Estrutura e organização textual;4;20;24;7;31;DIF-016;5;POR-02-001|POR-02-002|POR-02-003|POR-02-004|POR-02-005;;Planejado
+pt;POR;POR-03;Tipos, gêneros e funções da linguagem;7;20;27;7;34;DIF-017;5;POR-03-001|POR-03-002|POR-03-003|POR-03-004|POR-03-005;;Planejado
+pt;POR;POR-04;Coerência e coesão textual;7;20;27;7;34;DIF-017;5;POR-04-001|POR-04-002|POR-04-003|POR-04-004|POR-04-005;;Planejado
+pt;POR;POR-05;Semântica e significação;7;20;27;7;34;DIF-018;5;POR-05-001|POR-05-002|POR-05-003|POR-05-004|POR-05-005;;Planejado
+pt;POR;POR-06;Variação linguística e adequação;1;20;21;7;28;DIF-018;5;POR-06-001|POR-06-002|POR-06-003|POR-06-004|POR-06-005;;Planejado
+pt;POR;POR-07;Ortografia e emprego de letras;5;20;25;7;32;DIF-019;5;POR-07-001|POR-07-002|POR-07-003|POR-07-004|POR-07-005;;Planejado
+pt;POR;POR-08;Acentuação gráfica e hífen;8;20;28;7;35;DIF-019;5;POR-08-001|POR-08-002|POR-08-003|POR-08-004|POR-08-005;;Planejado
+pt;POR;POR-09;Estrutura e formação de palavras;3;20;23;7;30;DIF-020;5;POR-09-001|POR-09-002|POR-09-003|POR-09-004|POR-09-005;;Planejado
+pt;POR;POR-10;Substantivos, artigos e adjetivos;1;20;21;7;28;DIF-020;5;POR-10-001|POR-10-002|POR-10-003|POR-10-004|POR-10-005;;Planejado
+pt;POR;POR-11;Pronomes e referência;5;20;25;7;32;DIF-021;5;POR-11-001|POR-11-002|POR-11-003|POR-11-004|POR-11-005;;Planejado
+pt;POR;POR-12;Verbos e flexão verbal;6;20;26;7;33;DIF-021;5;POR-12-001|POR-12-002|POR-12-003|POR-12-004|POR-12-005;;Planejado
+pt;POR;POR-13;Advérbios, preposições, conjunções e interjeições;10;20;30;7;37;DIF-022;5;POR-13-001|POR-13-002|POR-13-003|POR-13-004|POR-13-005;;Planejado
+pt;POR;POR-14;Sintaxe da oração e termos essenciais;5;20;25;7;32;DIF-022;5;POR-14-001|POR-14-002|POR-14-003|POR-14-004|POR-14-005;;Planejado
+pt;POR;POR-15;Termos integrantes e acessórios da oração;4;20;24;7;31;DIF-023;5;POR-15-001|POR-15-002|POR-15-003|POR-15-004|POR-15-005;;Planejado
+pt;POR;POR-16;Concordância verbal e nominal;6;20;26;7;33;DIF-023;5;POR-16-001|POR-16-002|POR-16-003|POR-16-004|POR-16-005;;Planejado
+pt;POR;POR-17;Regência verbal e nominal;1;20;21;7;28;DIF-024;5;POR-17-001|POR-17-002|POR-17-003|POR-17-004|POR-17-005;;Planejado
+pt;POR;POR-18;Crase;4;20;24;7;31;DIF-024;5;POR-18-001|POR-18-002|POR-18-003|POR-18-004|POR-18-005;;Planejado
+pt;POR;POR-19;Período composto: coordenação e subordinação;3;20;23;7;30;DIF-025;5;POR-19-001|POR-19-002|POR-19-003|POR-19-004|POR-19-005;;Planejado
+pt;POR;POR-20;Pontuação;10;20;30;7;37;DIF-025;5;POR-20-001|POR-20-002|POR-20-003|POR-20-004|POR-20-005;;Planejado
+pt;POR;POR-21;Colocação pronominal;3;20;23;7;30;DIF-026;5;POR-21-001|POR-21-002|POR-21-003|POR-21-004|POR-21-005;;Planejado
+pt;POR;POR-22;Reescrita, correção e paralelismo;4;20;24;7;31;DIF-026;5;POR-22-001|POR-22-002|POR-22-003|POR-22-004|POR-22-005;;Planejado
+pt;POR;POR-23;Figuras de linguagem e recursos expressivos;6;20;26;7;33;DIF-027;5;POR-23-001|POR-23-002|POR-23-003|POR-23-004|POR-23-005;;Planejado
+pt;POR;POR-24;Produção textual para provas discursivas;0;20;20;7;27;DIF-027;5;POR-24-001|POR-24-002|POR-24-003|POR-24-004|POR-24-005;;Planejado
+pt;RED;RED-01;Fundamentos e qualidade da Redação Oficial;4;24;28;7;35;DIF-028;6;RED-01-001|RED-01-002|RED-01-003|RED-01-004|RED-01-005|RED-01-006;;Planejado
+pt;RED;RED-02;Padrão ofício e expedientes oficiais;10;28;38;7;45;DIF-028;7;RED-02-001|RED-02-002|RED-02-003|RED-02-004|RED-02-005|RED-02-006|RED-02-007;;Planejado
+pt;RED;RED-03;Comunicações institucionais e aplicação prática;1;28;29;7;36;DIF-029;7;RED-03-001|RED-03-002|RED-03-003|RED-03-004|RED-03-005|RED-03-006|RED-03-007;;Planejado
+inf;INFO;INF-01;Fundamentos de informática e representação da informação;1;20;21;7;28;DIF-030;5;INF-01-001|INF-01-002|INF-01-003|INF-01-004|INF-01-005;;Planejado
+inf;INFO;INF-02;Hardware e periféricos de computadores;5;20;25;7;32;DIF-030;5;INF-02-001|INF-02-002|INF-02-003|INF-02-004|INF-02-005;;Planejado
+inf;INFO;INF-03;Windows 11 — ambiente e operações básicas;16;20;36;7;43;DIF-031;5;INF-03-001|INF-03-002|INF-03-003|INF-03-004|INF-03-005;;Planejado
+inf;INFO;INF-04;Windows 11 — Explorador de Arquivos e organização;3;20;23;7;30;DIF-031;5;INF-04-001|INF-04-002|INF-04-003|INF-04-004|INF-04-005;;Planejado
+inf;INFO;INF-05;Armazenamento, backup e serviços em nuvem;6;20;26;7;33;DIF-032;5;INF-05-001|INF-05-002|INF-05-003|INF-05-004|INF-05-005;;Planejado
+inf;INFO;INF-06;Google Documentos — criação e edição;3;20;23;7;30;DIF-032;5;INF-06-001|INF-06-002|INF-06-003|INF-06-004|INF-06-005;;Planejado
+inf;INFO;INF-07;Google Documentos — revisão e colaboração;4;20;24;7;31;DIF-033;5;INF-07-001|INF-07-002|INF-07-003|INF-07-004|INF-07-005;;Planejado
+inf;INFO;INF-08;Google Planilhas — fundamentos;4;20;24;7;31;DIF-033;5;INF-08-001|INF-08-002|INF-08-003|INF-08-004|INF-08-005;;Planejado
+inf;INFO;INF-09;Google Planilhas — fórmulas e funções;3;20;23;7;30;DIF-034;5;INF-09-001|INF-09-002|INF-09-003|INF-09-004|INF-09-005;;Planejado
+inf;INFO;INF-10;Google Planilhas — análise, gráficos e impressão;1;20;21;7;28;DIF-034;5;INF-10-001|INF-10-002|INF-10-003|INF-10-004|INF-10-005;;Planejado
+inf;INFO;INF-11;Internet, web e serviços digitais;4;20;24;7;31;DIF-035;5;INF-11-001|INF-11-002|INF-11-003|INF-11-004|INF-11-005;;Planejado
+inf;INFO;INF-12;Navegadores: Chrome, Edge e Firefox;10;20;30;7;37;DIF-035;5;INF-12-001|INF-12-002|INF-12-003|INF-12-004|INF-12-005;;Planejado
+inf;INFO;INF-13;Pesquisa avançada e avaliação de fontes;1;20;21;7;28;DIF-036;5;INF-13-001|INF-13-002|INF-13-003|INF-13-004|INF-13-005;;Planejado
+inf;INFO;INF-14;Correio eletrônico e comunicação institucional;4;20;24;7;31;DIF-036;5;INF-14-001|INF-14-002|INF-14-003|INF-14-004|INF-14-005;;Planejado
+inf;INFO;INF-15;Google Workspace e trabalho colaborativo;7;20;27;7;34;DIF-037;5;INF-15-001|INF-15-002|INF-15-003|INF-15-004|INF-15-005;;Planejado
+inf;INFO;INF-16;Redes de computadores — fundamentos;2;20;22;7;29;DIF-037;5;INF-16-001|INF-16-002|INF-16-003|INF-16-004|INF-16-005;;Planejado
+inf;INFO;INF-17;Redes — equipamentos, endereçamento e serviços;2;20;22;7;29;DIF-038;5;INF-17-001|INF-17-002|INF-17-003|INF-17-004|INF-17-005;;Planejado
+inf;INFO;INF-18;Segurança da informação — princípios;4;20;24;7;31;DIF-038;5;INF-18-001|INF-18-002|INF-18-003|INF-18-004|INF-18-005;;Planejado
+inf;INFO;INF-19;Ameaças digitais e engenharia social;5;20;25;7;32;DIF-039;5;INF-19-001|INF-19-002|INF-19-003|INF-19-004|INF-19-005;;Planejado
+inf;INFO;INF-20;Higiene digital e proteção de dados;3;20;23;7;30;DIF-039;5;INF-20-001|INF-20-002|INF-20-003|INF-20-004|INF-20-005;;Planejado
+inf;INFO;INF-21;Microsoft Word — edição e formatação;7;20;27;7;34;DIF-040;5;INF-21-001|INF-21-002|INF-21-003|INF-21-004|INF-21-005;;Planejado
+inf;INFO;INF-22;Microsoft Excel — fundamentos e organização;5;20;25;7;32;DIF-040;5;INF-22-001|INF-22-002|INF-22-003|INF-22-004|INF-22-005;;Planejado
+inf;INFO;INF-23;Microsoft Excel — fórmulas e análise;26;20;46;7;53;DIF-041;5;INF-23-001|INF-23-002|INF-23-003|INF-23-004|INF-23-005;;Planejado
+inf;INFO;INF-24;Apresentações e ferramentas de escritório;5;20;25;7;32;DIF-041;5;INF-24-001|INF-24-002|INF-24-003|INF-24-004|INF-24-005;;Planejado
+inf;INFO;INF-25;LibreOffice, Linux e interoperabilidade;6;20;26;7;33;DIF-042;5;INF-25-001|INF-25-002|INF-25-003|INF-25-004|INF-25-005;;Planejado
+inf;INFO;INF-26;Inteligência Artificial e aplicações no serviço público;22;20;42;7;49;DIF-042;5;INF-26-001|INF-26-002|INF-26-003|INF-26-004|INF-26-005;;Planejado
+const;CONST;CONST-01;Teoria da Constituição e classificações;2;24;26;7;33;DIF-043;6;CONST-01-001|CONST-01-002|CONST-01-003|CONST-01-004|CONST-01-005|CONST-01-006;;Planejado
+const;CONST;CONST-02;Poder constituinte e emendas constitucionais;2;24;26;7;33;DIF-043;6;CONST-02-001|CONST-02-002|CONST-02-003|CONST-02-004|CONST-02-005|CONST-02-006;;Planejado
+const;CONST;CONST-03;Princípios fundamentais;4;24;28;7;35;DIF-044;6;CONST-03-001|CONST-03-002|CONST-03-003|CONST-03-004|CONST-03-005|CONST-03-006;;Planejado
+const;CONST;CONST-04;Direitos e deveres individuais e coletivos;39;36;75;7;82;DIF-044;9;CONST-04-001|CONST-04-002|CONST-04-003|CONST-04-004|CONST-04-005|CONST-04-006|CONST-04-009;CONST-04-007|CONST-04-008;Planejado
+const;CONST;CONST-05;Remédios constitucionais;12;28;40;7;47;DIF-045;7;CONST-05-001|CONST-05-002|CONST-05-003|CONST-05-004|CONST-05-005|CONST-05-006|CONST-05-007;;Planejado
+const;CONST;CONST-06;Direitos sociais;12;24;36;7;43;DIF-045;6;CONST-06-001|CONST-06-002|CONST-06-003|CONST-06-004|CONST-06-005|CONST-06-006;;Planejado
+const;CONST;CONST-07;Nacionalidade;16;24;40;7;47;DIF-046;6;CONST-07-001|CONST-07-002|CONST-07-003|CONST-07-004|CONST-07-005|CONST-07-006;;Planejado
+const;CONST;CONST-08;Direitos políticos;1;24;25;7;32;DIF-046;6;CONST-08-001|CONST-08-002|CONST-08-003|CONST-08-004|CONST-08-005|CONST-08-006;;Planejado
+const;CONST;CONST-09;Partidos políticos;0;20;20;7;27;DIF-047;5;CONST-09-001|CONST-09-002|CONST-09-003|CONST-09-004|CONST-09-005;;Planejado
+const;CONST;CONST-10;Organização federativa e competências;2;28;30;7;37;DIF-047;7;CONST-10-001|CONST-10-002|CONST-10-003|CONST-10-004|CONST-10-005|CONST-10-006|CONST-10-007;;Planejado
+const;CONST;CONST-11;União, Estados, DF e Municípios;0;28;28;7;35;DIF-048;7;CONST-11-001|CONST-11-002|CONST-11-003|CONST-11-004|CONST-11-005|CONST-11-006|CONST-11-007;;Planejado
+const;CONST;CONST-12;Administração pública na Constituição;60;36;96;7;103;DIF-048;9;CONST-12-001|CONST-12-002|CONST-12-003|CONST-12-004|CONST-12-005|CONST-12-006|CONST-12-007;CONST-12-008|CONST-12-009;Planejado
+const;CONST;CONST-13;Servidores públicos;10;28;38;7;45;DIF-049;7;CONST-13-001|CONST-13-002|CONST-13-003|CONST-13-004|CONST-13-005|CONST-13-006|CONST-13-007;;Planejado
+const;CONST;CONST-14;Poder Legislativo;5;28;33;7;40;DIF-049;7;CONST-14-001|CONST-14-002|CONST-14-003|CONST-14-004|CONST-14-005|CONST-14-006|CONST-14-007;;Planejado
+const;CONST;CONST-15;Processo legislativo;2;28;30;7;37;DIF-050;7;CONST-15-001|CONST-15-002|CONST-15-003|CONST-15-004|CONST-15-005|CONST-15-006|CONST-15-007;;Planejado
+const;CONST;CONST-16;Fiscalização e Tribunais de Contas;31;28;59;7;66;DIF-050;7;CONST-16-001|CONST-16-002|CONST-16-003|CONST-16-004|CONST-16-005|CONST-16-006|CONST-16-007;;Planejado
+const;CONST;CONST-17;Poder Executivo;0;24;24;7;31;DIF-051;6;CONST-17-001|CONST-17-002|CONST-17-003|CONST-17-004|CONST-17-005|CONST-17-006;;Planejado
+const;CONST;CONST-18;Poder Judiciário;0;28;28;7;35;DIF-051;7;CONST-18-001|CONST-18-002|CONST-18-003|CONST-18-004|CONST-18-005|CONST-18-006|CONST-18-007;;Planejado
+const;CONST;CONST-19;Funções essenciais à Justiça;2;24;26;7;33;DIF-052;6;CONST-19-001|CONST-19-002|CONST-19-003|CONST-19-004|CONST-19-005|CONST-19-006;;Planejado
+const;CONST;CONST-20;Controle de constitucionalidade;16;28;44;7;51;DIF-052;7;CONST-20-001|CONST-20-002|CONST-20-003|CONST-20-004|CONST-20-005|CONST-20-006|CONST-20-007;;Planejado
+const;CONST;CONST-21;Defesa do Estado e segurança pública;1;24;25;7;32;DIF-053;6;CONST-21-001|CONST-21-002|CONST-21-003|CONST-21-004|CONST-21-005|CONST-21-006;;Planejado
+const;CONST;CONST-22;Ordem social e econômica;6;32;38;7;45;DIF-053;8;CONST-22-001|CONST-22-002|CONST-22-003|CONST-22-004|CONST-22-005|CONST-22-007|CONST-22-008;CONST-22-006;Planejado
+const;CONST;CONST-23;Constituição do Rio Grande do Norte;11;28;39;7;46;DIF-054;7;CONST-23-001|CONST-23-002|CONST-23-003|CONST-23-004|CONST-23-005|CONST-23-006|CONST-23-007;;Planejado
+mat;MAT;MAT-01;Conjuntos numéricos e operações fundamentais;1;40;41;7;48;DIF-055;5;MAT-01-001|MAT-01-002|MAT-01-003|MAT-01-004|MAT-01-005;;Planejado
+mat;MAT;MAT-02;Frações, decimais e dízimas;4;20;24;7;31;DIF-055;5;MAT-02-001|MAT-02-002|MAT-02-003|MAT-02-004|MAT-02-005;;Planejado
+mat;MAT;MAT-03;Potenciação, radiciação e notação científica;1;40;41;7;48;DIF-056;5;MAT-03-001|MAT-03-002|MAT-03-003|MAT-03-004|MAT-03-005;;Planejado
+mat;MAT;MAT-04;Divisibilidade, números primos, MMC e MDC;1;40;41;7;48;DIF-056;5;MAT-04-001|MAT-04-002|MAT-04-003|MAT-04-004|MAT-04-005;;Planejado
+mat;MAT;MAT-05;Expressões numéricas e resolução de problemas;2;20;22;7;29;DIF-057;5;MAT-05-001|MAT-05-002|MAT-05-003|MAT-05-004|MAT-05-005;;Planejado
+mat;MAT;MAT-06;Razão, proporção e divisão proporcional;3;20;23;7;30;DIF-057;5;MAT-06-001|MAT-06-002|MAT-06-003|MAT-06-004|MAT-06-005;;Planejado
+mat;MAT;MAT-07;Regra de três, escalas e grandezas;9;20;29;7;36;DIF-058;5;MAT-07-001|MAT-07-002|MAT-07-003|MAT-07-004|MAT-07-005;;Planejado
+mat;MAT;MAT-08;Porcentagem e variação percentual;8;20;28;7;35;DIF-058;5;MAT-08-001|MAT-08-002|MAT-08-003|MAT-08-004|MAT-08-005;;Planejado
+mat;MAT;MAT-09;Juros simples e descontos;3;20;23;7;30;DIF-059;5;MAT-09-001|MAT-09-002|MAT-09-003|MAT-09-004|MAT-09-005;;Planejado
+mat;MAT;MAT-10;Juros compostos e capitalização;2;20;22;7;29;DIF-059;5;MAT-10-001|MAT-10-002|MAT-10-003|MAT-10-004|MAT-10-005;;Planejado
+mat;MAT;MAT-11;Matemática financeira aplicada à gestão;1;40;41;7;48;DIF-060;5;MAT-11-001|MAT-11-002|MAT-11-003|MAT-11-004|MAT-11-005;;Planejado
+mat;MAT;MAT-12;Expressões algébricas e produtos notáveis;0;40;40;7;47;DIF-060;5;MAT-12-001|MAT-12-002|MAT-12-003|MAT-12-004|MAT-12-005;;Planejado
+mat;MAT;MAT-13;Equações e inequações do primeiro grau;2;20;22;7;29;DIF-061;5;MAT-13-001|MAT-13-002|MAT-13-003|MAT-13-004|MAT-13-005;;Planejado
+mat;MAT;MAT-14;Sistemas de equações lineares;3;20;23;7;30;DIF-061;5;MAT-14-001|MAT-14-002|MAT-14-003|MAT-14-004|MAT-14-005;;Planejado
+mat;MAT;MAT-15;Equações e funções quadráticas;3;20;23;7;30;DIF-062;5;MAT-15-001|MAT-15-002|MAT-15-003|MAT-15-004|MAT-15-005;;Planejado
+mat;MAT;MAT-16;Funções, relações e interpretação de gráficos;3;20;23;7;30;DIF-062;5;MAT-16-001|MAT-16-002|MAT-16-003|MAT-16-004|MAT-16-005;;Planejado
+mat;MAT;MAT-17;Sequências numéricas, PA e PG;2;20;22;7;29;DIF-063;5;MAT-17-001|MAT-17-002|MAT-17-003|MAT-17-004|MAT-17-005;;Planejado
+mat;MAT;MAT-18;Grandezas, unidades e conversões;1;40;41;7;48;DIF-063;5;MAT-18-001|MAT-18-002|MAT-18-003|MAT-18-004|MAT-18-005;;Planejado
+mat;MAT;MAT-19;Ângulos, triângulos e relações geométricas;1;40;41;7;48;DIF-064;5;MAT-19-001|MAT-19-002|MAT-19-003|MAT-19-004|MAT-19-005;;Planejado
+mat;MAT;MAT-20;Geometria plana: perímetros e áreas;1;20;21;7;28;DIF-064;5;MAT-20-001|MAT-20-002|MAT-20-003|MAT-20-004|MAT-20-005;;Planejado
+mat;MAT;MAT-21;Geometria espacial: áreas e volumes;3;20;23;7;30;DIF-065;5;MAT-21-001|MAT-21-002|MAT-21-003|MAT-21-004|MAT-21-005;;Planejado
+mat;MAT;MAT-22;Leitura de tabelas, gráficos e indicadores;0;40;40;7;47;DIF-065;5;MAT-22-001|MAT-22-002|MAT-22-003|MAT-22-004|MAT-22-005;;Planejado
+mat;MAT;MAT-23;Estatística descritiva;12;20;32;7;39;DIF-066;5;MAT-23-001|MAT-23-002|MAT-23-003|MAT-23-004|MAT-23-005;;Planejado
+mat;MAT;MAT-24;Contagem, combinatória e probabilidade;7;20;27;7;34;DIF-066;5;MAT-24-001|MAT-24-002|MAT-24-003|MAT-24-004|MAT-24-005;;Planejado
+mat;RAC;RAC-01;Proposições, sentenças e valores lógicos;0;40;40;7;47;DIF-067;5;RAC-01-001|RAC-01-002|RAC-01-003|RAC-01-004|RAC-01-005;;Planejado
+mat;RAC;RAC-02;Conectivos e linguagem simbólica;1;20;21;7;28;DIF-067;5;RAC-02-001|RAC-02-002|RAC-02-003|RAC-02-004|RAC-02-005;;Planejado
+mat;RAC;RAC-03;Tabelas-verdade e proposições compostas;5;20;25;7;32;DIF-068;5;RAC-03-001|RAC-03-002|RAC-03-003|RAC-03-004|RAC-03-005;;Planejado
+mat;RAC;RAC-04;Equivalências lógicas fundamentais;5;20;25;7;32;DIF-068;5;RAC-04-001|RAC-04-002|RAC-04-003|RAC-04-004|RAC-04-005;;Planejado
+mat;RAC;RAC-05;Negações de frases e quantificadores;4;20;24;7;31;DIF-069;5;RAC-05-001|RAC-05-002|RAC-05-003|RAC-05-004|RAC-05-005;;Planejado
+mat;RAC;RAC-06;Argumentação lógica e validade;3;20;23;7;30;DIF-069;5;RAC-06-001|RAC-06-002|RAC-06-003|RAC-06-004|RAC-06-005;;Planejado
+mat;RAC;RAC-07;Conjuntos e diagramas lógicos;7;20;27;7;34;DIF-070;5;RAC-07-001|RAC-07-002|RAC-07-003|RAC-07-004|RAC-07-005;;Planejado
+mat;RAC;RAC-08;Sequências, padrões e regularidades;3;20;23;7;30;DIF-070;5;RAC-08-001|RAC-08-002|RAC-08-003|RAC-08-004|RAC-08-005;;Planejado
+mat;RAC;RAC-09;Ordenação, posições e relações;1;20;21;7;28;DIF-071;5;RAC-09-001|RAC-09-002|RAC-09-003|RAC-09-004|RAC-09-005;;Planejado
+mat;RAC;RAC-10;Associação de informações e dedução;4;20;24;7;31;DIF-071;5;RAC-10-001|RAC-10-002|RAC-10-003|RAC-10-004|RAC-10-005;;Planejado
+mat;RAC;RAC-11;Raciocínio lógico-matemático aplicado;2;20;22;7;29;DIF-072;5;RAC-11-001|RAC-11-002|RAC-11-003|RAC-11-004|RAC-11-005;;Planejado
+mat;RAC;RAC-12;Princípios de contagem e probabilidade lógica;1;20;21;7;28;DIF-072;5;RAC-12-001|RAC-12-002|RAC-12-003|RAC-12-004|RAC-12-005;;Planejado
+mat;RAC;RAC-13;Condicionais e raciocínio por hipóteses;2;20;22;7;29;DIF-073;5;RAC-13-001|RAC-13-002|RAC-13-003|RAC-13-004|RAC-13-005;;Planejado
+mat;RAC;RAC-14;Raciocínio visual, espacial e interpretação;2;20;22;7;29;DIF-073;5;RAC-14-001|RAC-14-002|RAC-14-003|RAC-14-004|RAC-14-005;;Planejado

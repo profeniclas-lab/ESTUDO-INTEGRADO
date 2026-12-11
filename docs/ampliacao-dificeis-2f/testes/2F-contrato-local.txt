@@ -1,0 +1,25 @@
+OK registro vazio permitido
+OK lote sintético completo 7 vagas
+OK coorte anterior preservada com sete inclusões declaradas
+OK patch AUT posterior independente da expansão
+OK assinatura ignora ordem de alternativas e pontuação
+REJEITADO lote parcial
+REJEITADO oitava vaga
+REJEITADO lote fora de ordem
+REJEITADO arquivo de origem declarado como expansão
+REJEITADO ID não planejado
+REJEITADO nota inferior a 90
+REJEITADO impeditivo apesar da nota 100
+REJEITADO pontuação informada incompatível
+REJEITADO critério sem evidência
+REJEITADO inclusão não registrada
+REJEITADO inclusão registrada ausente
+REJEITADO ID repetido
+REJEITADO alteração de ordem histórica
+REJEITADO remoção de questão antiga
+REJEITADO novo item classificado como real
+REJEITADO patch AUT em questão real
+REJEITADO alterar entrega já concluída
+REJEITADO apagar entrega
+OK similaridade textual identifica repetição
+{"positivos":6,"rejeicoesEsperadas":18,"fixture":"sem registros pedagógicos criados"}

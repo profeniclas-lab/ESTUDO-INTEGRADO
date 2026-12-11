@@ -1,0 +1,199 @@
+{
+  "base": "59afb22f33638c57657252a61f447d8a7617a975",
+  "publicado": false,
+  "novasQuestoes": 0,
+  "arquivos": [
+    {
+      "path": ".github/workflows/validar-fase-2e4-1-branch.yml",
+      "status": "modificado",
+      "sha256": "ae351bc158272c9fe72fa0d9ec62d8720fcb3629480d5c0378908b4cd8406207",
+      "bytes": 9742
+    },
+    {
+      "path": "disciplinas/mat/js/core/curriculum-status.js",
+      "status": "modificado",
+      "sha256": "d17486548a9562ac39690b691d3d79448fdba8f3beed146840756b30b9e258ac",
+      "bytes": 3836
+    },
+    {
+      "path": "disciplinas/mat/js/core/question-context.js",
+      "status": "modificado",
+      "sha256": "e9998787c1f36bc6cff8380fa6912940a492286ec7c9d0c8b3571e9c5ef5463d",
+      "bytes": 5167
+    },
+    {
+      "path": "docs/ampliacao-dificeis-2f/DIF-001-PLANEJAMENTO.md",
+      "status": "novo",
+      "sha256": "38a19548de5aefbc27c5434188075dc5c3db400acf4769ff44bd56ef7978692f",
+      "bytes": 8189
+    },
+    {
+      "path": "docs/ampliacao-dificeis-2f/LEIA-ME.md",
+      "status": "novo",
+      "sha256": "93e4d1c75e041ead89527013b43d3116fc4603fa7590bb3baf2d507167769fc5",
+      "bytes": 9813
+    },
+    {
+      "path": "docs/ampliacao-dificeis-2f/diagnostico.json",
+      "status": "novo",
+      "sha256": "9a2d6857d662348cf3797c7ec5543884488415630344c551732606bbd23c474e",
+      "bytes": 6953
+    },
+    {
+      "path": "docs/ampliacao-dificeis-2f/entregas.json",
+      "status": "novo",
+      "sha256": "60072c1c653085b3e16bd3731a0c1ddb959f4c391cf53be32d8cb653f7aad521",
+      "bytes": 72
+    },
+    {
+      "path": "docs/ampliacao-dificeis-2f/fichas-reais-dificeis.json",
+      "status": "novo",
+      "sha256": "3e1ab2f8e20e60cce86705b4b7e0f0c93171e4b9ad239c0aee8322cc0402e926",
+      "bytes": 792239
+    },
+    {
+      "path": "docs/ampliacao-dificeis-2f/lotes.csv",
+      "status": "novo",
+      "sha256": "4ae823b987d6a76fe19cbfc678ddaf9dcc5ca4aa7f5bb6133cfe97fc74de24d1",
+      "bytes": 2554
+    },
+    {
+      "path": "docs/ampliacao-dificeis-2f/matriz-estrategias.csv",
+      "status": "novo",
+      "sha256": "9b3076f2f2a3a0658bb3e10b6e83e6100041b374abb29274526664b92861858b",
+      "bytes": 8397
+    },
+    {
+      "path": "docs/ampliacao-dificeis-2f/matriz-estrategias.json",
+      "status": "novo",
+      "sha256": "0b341309cb6465fff9ac43ffc561a0ed9b787c753171ef6a8bde5c2515b8f49a",
+      "bytes": 16289
+    },
+    {
+      "path": "docs/ampliacao-dificeis-2f/modelo-auditoria.json",
+      "status": "novo",
+      "sha256": "fca7055f669bb22fec5ce9a9a0eee55fcc2f786ebbf8cb46deb7e7784fa4ab74",
+      "bytes": 1332
+    },
+    {
+      "path": "docs/ampliacao-dificeis-2f/modulos.csv",
+      "status": "novo",
+      "sha256": "40abd8f37678fe84715de3a2bfa595221eb406f6d48e161124bcf6841808ed25",
+      "bytes": 21035
+    },
+    {
+      "path": "docs/ampliacao-dificeis-2f/planejamento.csv",
+      "status": "novo",
+      "sha256": "4ff24661751938bd41bb25d6c135a6bf89efb78d0d540688b8862c5bf11e991f",
+      "bytes": 1840965
+    },
+    {
+      "path": "docs/ampliacao-dificeis-2f/planejamento.json",
+      "status": "novo",
+      "sha256": "323a469a1c3cc221a77fe25b5fef9c7334e64d309e6123246fb5b0ba1ad5acd9",
+      "bytes": 2544779
+    },
+    {
+      "path": "docs/ampliacao-dificeis-2f/referencias-dificeis.csv",
+      "status": "novo",
+      "sha256": "8b7b2083cf5f43b4cf794a7a58055abea5672d2ff6b5901f63b9be84732b54cb",
+      "bytes": 99229
+    },
+    {
+      "path": "docs/ampliacao-dificeis-2f/referencias-reais.json",
+      "status": "novo",
+      "sha256": "9b4fa7f9e06ca1432132d84e89807cd37aa10bdf137dc883db78c2200319d0ab",
+      "bytes": 657284
+    },
+    {
+      "path": "docs/ampliacao-dificeis-2f/referencias-todas.csv",
+      "status": "novo",
+      "sha256": "38bb292fe6989818fe4726e98eaf2caee527b1d1ac168a94ce25af7c4762c6ac",
+      "bytes": 383638
+    },
+    {
+      "path": "docs/ampliacao-dificeis-2f/testes/2E4-local.txt",
+      "status": "novo",
+      "sha256": "3e3bc950ec5e49fa4b144d008be3115faf15dac93b5b29b5f7b8dd6ecedf12a3",
+      "bytes": 8777
+    },
+    {
+      "path": "docs/ampliacao-dificeis-2f/testes/2F-B1-local.json",
+      "status": "novo",
+      "sha256": "de8496f895478e7f324bedf0b1746e7a0ac8c8431ea8ec2b477dacbbf9d886da",
+      "bytes": 7889
+    },
+    {
+      "path": "docs/ampliacao-dificeis-2f/testes/2F-contrato-local.txt",
+      "status": "novo",
+      "sha256": "5d581a9d64e89481aa1f36d258889abbc6b1c8afe45c85d9dc89d01f6d745fc9",
+      "bytes": 994
+    },
+    {
+      "path": "docs/ampliacao-dificeis-2f/testes/navegador-bloqueado.txt",
+      "status": "novo",
+      "sha256": "8172378c6f40103549fde711b4ffa9db3fdbf27352bd2945e18729de799a0708",
+      "bytes": 2604
+    },
+    {
+      "path": "docs/ampliacao-dificeis-2f/testes/persistencia-local.json",
+      "status": "novo",
+      "sha256": "92d02e79a68bc131ebe1f5d3f49973a6c831f274ec3b35f6af5d16efe6ad8fe5",
+      "bytes": 1926
+    },
+    {
+      "path": "tools/audit-fase-2f.mjs",
+      "status": "novo",
+      "sha256": "6bfe7c5621685b06ad91f0e0f5a479e4a5ba756612c42d502843b6ecc81e3425",
+      "bytes": 912
+    },
+    {
+      "path": "tools/audit-pedagogical-2e.mjs",
+      "status": "modificado",
+      "sha256": "670441b4699b39065c4f2e449d3c8f6d4d2fb0e90f9f81942f50e0b0b5a50975",
+      "bytes": 7229
+    },
+    {
+      "path": "tools/browser-fase-2f.mjs",
+      "status": "novo",
+      "sha256": "b2d4a2ccd11d8e9c898ee1f402ee977b8ba82a7e95640e08d668952ba8b70562",
+      "bytes": 3914
+    },
+    {
+      "path": "tools/contrato-fase-2f.mjs",
+      "status": "novo",
+      "sha256": "cea4c448a3ab3811bed7e1d80a1e30023d1921fe25998b306fbe9110a68da2ea",
+      "bytes": 9377
+    },
+    {
+      "path": "tools/guard-fase-2e4.mjs",
+      "status": "modificado",
+      "sha256": "1591823cb4067144170a36762e4dd65516c667310293af6020e9297e95d24dfb",
+      "bytes": 1531
+    },
+    {
+      "path": "tools/guard-fase-2f.mjs",
+      "status": "novo",
+      "sha256": "276c28937f7ca714a7c5d8269b13fc055bcaf615b39f6364ce58e88d43ef5b75",
+      "bytes": 3567
+    },
+    {
+      "path": "tools/test-fase-2e4.mjs",
+      "status": "modificado",
+      "sha256": "ddb610d0c22f3f245c5267a7f4257e60f2f54791f503ea70a1159247c130b615",
+      "bytes": 7975
+    },
+    {
+      "path": "tools/test-fase-2f-selftest.mjs",
+      "status": "novo",
+      "sha256": "05836546f745ffa32ad241373d19b7bf30f155c400f5a4036351f48b1db1d9a9",
+      "bytes": 4680
+    },
+    {
+      "path": "tools/test-fase-2f.mjs",
+      "status": "novo",
+      "sha256": "83e93d4cd6d38b498c4d958b34a638b084c86b88cc5a1f9dfcdac833adc73ec3",
+      "bytes": 9861
+    }
+  ]
+}

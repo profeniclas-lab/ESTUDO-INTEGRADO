@@ -25,13 +25,13 @@ export function inspectFeedback(q){
  });return findings;
 }
 const csv=v=>'"'+String(v??'').replaceAll('"','""')+'"';
-export async function runAudit(root=process.cwd(),out=path.join(root,'docs','auditoria-pedagogica-2e')){
+export async function runAudit(root=process.cwd(),out=path.join(root,'docs','auditoria-pedagogica-2e'),{activeFilter=()=>true}={}){
  await fs.mkdir(out,{recursive:true});const rows=[],alerts=[],allIds=new Set(),byModule=new Map();
  for(const [id,rel] of roots){
   const q=await import(pathToFileURL(path.resolve(root,rel,'js/data/questions.js')).href);
   const active=q.ACTIVE_QUESTIONS??q.QUESTIONS,activeIds=new Set(active.map(x=>x.id));
   const archived=(q.ALL_QUESTION_VERSIONS??[]).filter(x=>!activeIds.has(x.id)),study=q.STUDY_ONLY_REAL_QUESTIONS??[];
-  for(const [collection,items] of [['active',active],['archived',archived],['study-only',study]])for(const item of items){
+  for(const [collection,items] of [['active',active.filter(item=>activeFilter(id,item))],['archived',archived],['study-only',study]])for(const item of items){
    const v=describeQuestion(item,{discipline:id,collection});if(allIds.has(v.key))throw Error('ID duplicado '+v.key);allIds.add(v.key);
    const found=inspectFeedback(item),flags=[...new Set(found.map(f=>f.flag))];
    const row={disciplina:id,colecao:collection,id:item.id,modulo:item.moduleId,subtopico:item.subtopicId,origem:v.origin,formato:v.format,versao:v.version,previousId:v.previousId,statusDocumental:v.documentaryStatus,alternativas:item.options.length,comentariosPresentes:item.options.filter((_,i)=>optionComment(item,i)).length,alertas:flags,prioridade:flags.some(f=>['fundamento_ausente','todos_comentarios_ausentes','comentarios_parciais','quantidade_divergente','possivel_circularidade'].includes(f))?'alta':flags.length?'revisar':'sem_alerta_automatico'};

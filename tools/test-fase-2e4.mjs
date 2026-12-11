@@ -3,8 +3,10 @@ import path from 'node:path';
 import assert from 'node:assert/strict';
 import {buildPlan,at,ROOTS,BASE} from './audit-fase-2e4.mjs';
 import {inspectFeedback,runAudit} from './audit-pedagogical-2e.mjs';
+import {load2F,selectOld,key as key2f} from './contrato-fase-2f.mjs';
 import {isRealQuestion,isScorableQuestion} from '../js/core/pedagogical-contract.js';
 const base=path.resolve('baseline-2e4'),root=process.cwd(),out=path.resolve('docs/auditoria-pedagogica-2e4');
+const expansion=await load2F(root),expansionIds=expansion?.accepted??new Map();
 const plan=await buildPlan(base);
 const frozen=JSON.parse(await fs.readFile(path.join(out,'plano.json'),'utf8'));
 assert.equal(frozen.base,BASE);
@@ -41,7 +43,7 @@ assert.throws(()=>compare({id:'x',answer:0},{id:'x',answer:1},null,'alteração 
 let total=0,real=0,changed=0,bankTests=0,simTests=0,commentCount=0;
 for(const [d,dir] of ROOTS){
  const p=dir+'/js/data/questions.js',old=await at(base,p),now=await at(root,p);
- const before=old.ACTIVE_QUESTIONS??old.QUESTIONS,after=now.ACTIVE_QUESTIONS??now.QUESTIONS;
+ const before=old.ACTIVE_QUESTIONS??old.QUESTIONS,active=now.ACTIVE_QUESTIONS??now.QUESTIONS,after=selectOld(before,active,d,expansionIds);
  assert.equal(before.length,after.length);assert.deepEqual(after.map(q=>q.id),before.map(q=>q.id));
  const archive=m=>{const ids=new Set((m.ACTIVE_QUESTIONS??m.QUESTIONS).map(q=>q.id));return (m.ALL_QUESTION_VERSIONS??[]).filter(q=>!ids.has(q.id));};
  assert.deepEqual(archive(now),archive(old));assert.deepEqual(now.STUDY_ONLY_REAL_QUESTIONS,old.STUDY_ONLY_REAL_QUESTIONS);
@@ -60,7 +62,7 @@ for(const [d,dir] of ROOTS){
  // as versões originais e arquivadas são preservadas separadamente.
  if(d==='mat'){
   for(const q of after)assert.deepEqual(now.questionById(q.id),q);
-  assert.deepEqual(now.ACTIVE_AUTHORIAL_QUESTIONS,after.filter(q=>!isRealQuestion(q)));
+  assert.deepEqual(now.ACTIVE_AUTHORIAL_QUESTIONS.filter(q=>ids.has(q.id)),after.filter(q=>!isRealQuestion(q))); 
   assert.deepEqual(now.ALL_QUESTION_VERSIONS.filter(q=>ids.has(q.id)),after);
   assert.deepEqual(now.QUESTIONS,old.QUESTIONS);
  }
@@ -91,7 +93,7 @@ assert.equal(total,4560);assert.equal(real,1163);assert.equal(changed,accepted.s
 const ptFile='disciplinas/pt/js/data/portugues/textos-base.js';
 assert.deepEqual((await at(root,ptFile)).PT_TEXTOS_BASE,(await at(base,ptFile)).PT_TEXTOS_BASE);
 // Preservar os relatórios do plano original; escrever apenas auditoria atual.
-const audit=await runAudit(root,path.join(out,'auditoria-atual'));
+const audit=await runAudit(root,path.join(out,'auditoria-atual'),{activeFilter:(d,q)=>!expansionIds.has(key2f(d,q.id))});
 assert.equal(audit.reais.comAlertas,0);assert.equal(audit.autorais.comAlertas,1569-changed);assert.equal(audit.ativas.total,4560);
 const oldAudit=JSON.parse(await fs.readFile(path.join(base,'docs/auditoria-pedagogica-2e3/resumo.json'),'utf8'));
 for(const k of ['reais','arquivadas','soEstudo'])assert.deepEqual(audit[k],oldAudit[k]);
