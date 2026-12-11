@@ -324,6 +324,167 @@
           "notaEditorial": "Revisão individual; gabarito preservado. CF/1988, texto compilado: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; CF, arts. 136, §§ 3º–7º, 138, 140–141"
         }
       ]
+    },
+    {
+      "lote": "AUT-003",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-21-004-01",
+          "optionComments": [
+            "Correta. Na ADI 6457, o STF afastou a leitura do art. 142 que transformaria as Forças Armadas em árbitro de conflitos entre os Poderes. A garantia das instituições constitucionais deve respeitar a separação dos Poderes.",
+            "Incorreta. Negar a assertiva contraria o julgamento da ADI 6457: as Forças Armadas não podem impor soluções a divergências institucionais nem substituir os mecanismos constitucionais de controle recíproco."
+          ],
+          "explanation": "O art. 142 disciplina as finalidades institucionais das Forças Armadas, sem criar um quarto Poder. No julgamento da ADI 6457, concluído em abril de 2024, o STF rejeitou a tese de poder moderador e esclareceu que a autoridade presidencial sobre a instituição militar é limitada pelas competências constitucionais e pela independência dos demais Poderes.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988, texto compilado: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; CF, arts. 142–143; STF, ADI 6457; STF, ADI 6457: https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=6457"
+        },
+        {
+          "id": "Q-CONST-21-004-02",
+          "optionComments": [
+            "Incorreta. A Marinha integra as Forças Armadas, mas a Polícia Federal e a Polícia Rodoviária Federal são órgãos de segurança pública disciplinados pelo art. 144, e não componentes militares do art. 142.",
+            "Incorreta. O Exército integra as Forças Armadas, mas os corpos de bombeiros militares possuem regime próprio de segurança pública. O TCU auxilia o Congresso no controle externo, conforme o art. 71.",
+            "Incorreta. O Exército é componente militar federal, mas as polícias civis desempenham atribuições de segurança pública. Instituições municipais de segurança também não passam a integrar as Forças Armadas por exercerem atividades de proteção.",
+            "Correta. Marinha, Exército e Aeronáutica são as três instituições enumeradas no art. 142, organizadas com base na hierarquia e na disciplina, sob autoridade suprema do Presidente da República."
+          ],
+          "explanation": "A composição das Forças Armadas é definida pelo art. 142: Marinha, Exército e Aeronáutica. É necessário distinguir a defesa nacional do sistema de segurança pública do art. 144 e do controle externo do art. 71. A condição constitucional de forças auxiliares e reserva do Exército atribuída às polícias militares e aos corpos de bombeiros militares não os converte em componentes das Forças Armadas.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988, texto compilado: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; CF, arts. 142–143; STF, ADI 6457; STF, ADI 6457: https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADI&numeroProcesso=6457"
+        },
+        {
+          "id": "Q-CONST-11-001-01",
+          "optionComments": [
+            "Correta. O art. 20, IX, atribui à União os recursos minerais, inclusive os existentes no subsolo. A localização em terreno particular ou estadual não altera essa titularidade constitucional.",
+            "Incorreta. Negar a titularidade federal confundiria a propriedade do terreno com a dos recursos minerais. O art. 176 estabelece a distinção entre a propriedade do solo e a das jazidas para exploração ou aproveitamento."
+          ],
+          "explanation": "Os recursos minerais constituem bens da União nos termos do art. 20, IX. O art. 176 distingue o domínio mineral da propriedade da superfície e disciplina seu aproveitamento econômico. Assim, o proprietário de um terreno não adquire automaticamente a titularidade da jazida; a exploração sujeita-se ao regime constitucional e legal correspondente, inclusive às regras de participação e compensação aplicáveis.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988, texto compilado: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; CF, arts. 20 e 26"
+        },
+        {
+          "id": "Q-CONST-11-002-01",
+          "optionComments": [
+            "Correta. Pelo art. 25, os Estados exercem sua autonomia política mediante constituições e leis próprias, respeitando os princípios da Constituição Federal. Essa capacidade de auto-organização decorre da estrutura federativa brasileira.",
+            "Incorreta. A assertiva não atribui soberania aos Estados nem permite desrespeito à Constituição Federal. Negá-la eliminaria uma dimensão expressamente reconhecida da autonomia estadual: a elaboração de sua própria constituição."
+          ],
+          "explanation": "O art. 25 reconhece aos Estados autonomia de auto-organização, expressa na elaboração de suas constituições e leis. O poder constituinte decorrente é subordinado à Constituição Federal e deve respeitar as limitações por ela impostas. Autonomia federativa significa capacidade de organização dentro da ordem constitucional, não soberania independente ou liberdade para contrariar princípios federais.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988, texto compilado: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; CF, arts. 25–27"
+        },
+        {
+          "id": "Q-CONST-11-002-02",
+          "optionComments": [
+            "Correta. O art. 25, § 3º, atribui aos Estados a instituição de regiões metropolitanas mediante lei complementar estadual, agrupando Municípios limítrofes para integrar funções públicas de interesse comum.",
+            "Incorreta. Um decreto autônomo é ato do Executivo e não substitui a espécie legislativa que a Constituição exige expressamente para criar uma região metropolitana.",
+            "Incorreta. A lei orgânica organiza cada Município, mas não é o instrumento estadual de instituição de agrupamentos metropolitanos. A competência prevista no art. 25, § 3º, pertence ao Estado.",
+            "Incorreta. Medida provisória federal é instrumento normativo do Executivo federal, sujeito a regime próprio. O agrupamento metropolitano previsto na questão exige lei complementar do Estado, não ato normativo da União."
+          ],
+          "explanation": "O art. 25, § 3º, permite aos Estados instituir regiões metropolitanas, aglomerações urbanas e microrregiões por lei complementar estadual. A finalidade é integrar planejamento, organização e execução de funções públicas de interesse comum entre Municípios limítrofes. A integração regional não elimina a autonomia municipal nem dispensa a forma legislativa constitucionalmente exigida.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988, texto compilado: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; CF, arts. 25–27"
+        },
+        {
+          "id": "Q-CONST-11-002-04",
+          "optionComments": [
+            "Incorreta. Leis orgânicas municipais disciplinam a auto-organização local. Alterá-las simultaneamente não supre a exigência de lei complementar estadual para instituir microrregião de interesse comum, prevista no art. 25, § 3º.",
+            "Incorreta. A competência para criar a microrregião nessa hipótese é estadual. Uma lei ordinária federal não substitui a deliberação do legislador estadual nem atende à exigência de lei complementar.",
+            "Incorreta. Criar microrregião não exige transformar Municípios em Territórios federais. O instituto integra funções públicas entre entes existentes, sem implicar necessariamente alteração territorial ou extinção das unidades municipais.",
+            "Correta. O agrupamento descrito corresponde à hipótese do art. 25, § 3º. O Estado deve substituir o decreto como ato instituidor por lei complementar estadual, preservando a finalidade de integração regional."
+          ],
+          "explanation": "A microrregião do art. 25, § 3º, é instrumento de coordenação de funções públicas compartilhadas, como planejamento regional e serviços de interesse comum. Sua criação depende de lei complementar estadual e pode abranger Municípios limítrofes sem fundi-los. O decreto pode disciplinar aspectos de execução quando autorizado, mas não substitui a lei complementar exigida para instituir o agrupamento.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988, texto compilado: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; CF, arts. 25–27"
+        },
+        {
+          "id": "Q-CONST-11-003-02",
+          "optionComments": [
+            "Incorreta. O intervalo de dez dias coincide com o mínimo constitucional, mas são exigidos dois turnos de votação, e a maioria simples não alcança o quórum de dois terços dos membros da Câmara.",
+            "Correta. O art. 29 exige votação da lei orgânica municipal em dois turnos, separados por pelo menos dez dias, com aprovação de dois terços dos membros da Câmara Municipal.",
+            "Incorreta. Dois turnos estão corretos, mas cinco dias não atendem ao intervalo mínimo de dez. A maioria absoluta também é inferior ao quórum especial de dois terços previsto para a lei orgânica.",
+            "Incorreta. Quinze dias superam o interstício mínimo de dez e dois terços correspondem ao quórum exigido, porém um único turno não satisfaz o procedimento constitucional de votação em dois turnos."
+          ],
+          "explanation": "O art. 29 estabelece procedimento especial para a lei orgânica municipal: dois turnos de votação, intervalo mínimo de dez dias e aprovação por dois terços dos integrantes da Câmara Municipal. A própria Câmara promulga a lei orgânica. Trata-se do instrumento de auto-organização do Município, distinto da constituição estadual e da lei ordinária local.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988, texto compilado: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; CF, arts. 29–31"
+        },
+        {
+          "id": "Q-CONST-11-005-04",
+          "optionComments": [
+            "Incorreta. A autorização de Prefeitos não substitui a consulta à população diretamente interessada. O caso envolve formação de novo Estado e exige o procedimento federativo do art. 18, § 3º.",
+            "Correta. O art. 18, § 3º, condiciona a formação de novo Estado por desmembramento à aprovação popular por plebiscito e à aprovação do Congresso Nacional mediante lei complementar. Leis ordinárias estaduais não atendem a esses requisitos.",
+            "Incorreta. Estudos de viabilidade municipal pertencem ao regime constitucional de reorganização de Municípios. A criação de Estado demanda consulta popular e lei complementar federal, não mero estudo posterior de viabilidade local.",
+            "Incorreta. A autonomia estadual existe dentro dos limites constitucionais. Assembleias Legislativas não podem modificar unilateralmente a organização territorial dos Estados sem cumprir o procedimento participativo e congressual previsto na Constituição."
+          ],
+          "explanation": "A reorganização estadual por incorporação, subdivisão ou desmembramento para formação de novo Estado ou Território Federal segue o art. 18, § 3º. Exige aprovação da população diretamente interessada em plebiscito e aprovação do Congresso Nacional por lei complementar. A aprovação das Assembleias por leis ordinárias não substitui nenhuma dessas condições; o regime municipal do § 4º é distinto.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988, texto compilado: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; CF, art. 18, §§ 2º–4º"
+        },
+        {
+          "id": "Q-CONST-11-006-02",
+          "optionComments": [
+            "Incorreta. A existência de uma lei estadual constitucional não constitui fundamento autônomo de intervenção. A autonomia legislativa do Estado somente pode sofrer a medida excepcional nas hipóteses previstas no art. 34.",
+            "Incorreta. A mudança de partido do governador é circunstância política, não hipótese constitucional de intervenção federal. Divergências partidárias não autorizam a União a restringir discricionariamente a autonomia estadual.",
+            "Correta. O art. 34, III, admite intervenção federal para enfrentar grave comprometimento da ordem pública. A situação deve configurar a hipótese constitucional e a medida observar os limites e procedimentos do art. 36.",
+            "Incorreta. A rejeição de projeto de interesse presidencial pelo Legislativo estadual não é fundamento autônomo de intervenção. A autonomia política estadual não pode ser afastada apenas para satisfazer a preferência legislativa do Executivo federal."
+          ],
+          "explanation": "A regra é a preservação da autonomia dos Estados e do Distrito Federal; o art. 34 enumera hipóteses excepcionais de intervenção da União. O grave comprometimento da ordem pública, previsto no inciso III, é fundamento expresso. A intervenção deve ser temporária, delimitada e obedecer às exigências procedimentais do art. 36, não servir como punição por divergência política.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988, texto compilado: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; CF, arts. 34 e 36"
+        },
+        {
+          "id": "Q-CONST-11-006-04",
+          "optionComments": [
+            "Incorreta. Tribunais de Contas exercem funções de controle externo, mas não substituem a representação interventiva do Procurador-Geral da República nem o julgamento pelo STF exigidos para proteger princípio sensível.",
+            "Incorreta. A solicitação de governador ao Congresso não satisfaz o procedimento do art. 36, III. A violação de princípio constitucional sensível exige representação do PGR e seu provimento pelo Supremo Tribunal Federal.",
+            "Correta. A autonomia municipal é princípio sensível do art. 34, VII, c. Nos termos do art. 36, III, a decretação da intervenção nessa hipótese depende do provimento, pelo STF, de representação do Procurador-Geral da República.",
+            "Incorreta. Prefeito não possui legitimidade para substituir o PGR na representação interventiva prevista no art. 36, III. A requisição associada a outras hipóteses de intervenção não pode ser transposta automaticamente para princípios sensíveis."
+          ],
+          "explanation": "A autonomia municipal está entre os princípios sensíveis protegidos pelo art. 34, VII, c. A intervenção federal para assegurar sua observância depende do provimento pelo STF de representação do PGR (art. 36, III). Se a suspensão do ato impugnado for suficiente para restabelecer a normalidade, o decreto deve limitar-se a essa providência, dispensada a apreciação congressual nos termos do § 3º.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988, texto compilado: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; CF, arts. 34 e 36"
+        },
+        {
+          "id": "Q-CONST-15-001-01",
+          "optionComments": [
+            "Correta. A medida provisória aparece no art. 59, V, entre as espécies normativas do processo legislativo. Sua edição inicial pelo Presidente não a exclui do controle posterior do Congresso.",
+            "Incorreta. A circunstância de a medida provisória ser inicialmente adotada pelo Executivo não a retira do rol constitucional. O art. 62 disciplina sua força de lei e a apreciação parlamentar subsequente."
+          ],
+          "explanation": "O art. 59 enumera emendas constitucionais, leis complementares e ordinárias, leis delegadas, medidas provisórias, decretos legislativos e resoluções. A medida provisória integra expressamente esse rol, embora tenha procedimento próprio no art. 62, condicionado a relevância e urgência, com força de lei inicial e submissão ao Congresso Nacional.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988, texto compilado: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; CF, arts. 59, 60 e 69"
+        },
+        {
+          "id": "Q-CONST-15-002-02",
+          "optionComments": [
+            "Incorreta. Os percentuais nacional de um por cento e local de três décimos por cento estão corretos, mas a distribuição por apenas três Estados não alcança o mínimo constitucional de cinco.",
+            "Correta. O art. 61, § 2º, exige apoio de pelo menos um por cento do eleitorado nacional, distribuído por cinco ou mais Estados, com pelo menos três décimos por cento dos eleitores de cada um.",
+            "Incorreta. Cinco Estados atendem ao requisito territorial, mas cinco por cento nacionais e um por cento local não são os mínimos estabelecidos na Constituição. A alternativa eleva indevidamente os percentuais exigidos.",
+            "Incorreta. A sequência troca as referências numéricas: três décimos por cento é o mínimo estadual, enquanto um por cento corresponde ao mínimo nacional. Cinco Estados é a única condição corretamente indicada."
+          ],
+          "explanation": "A iniciativa popular federal de projeto de lei, apresentada à Câmara dos Deputados, exige simultaneamente os três requisitos numéricos do art. 61, § 2º: um por cento do eleitorado nacional, distribuição por pelo menos cinco Estados e três décimos por cento do eleitorado de cada Estado considerado. Os requisitos não são alternativos, e a concentração de assinaturas não elimina a distribuição territorial mínima.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988, texto compilado: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; CF, arts. 60, 61 e 63"
+        },
+        {
+          "id": "Q-CONST-15-002-04",
+          "optionComments": [
+            "Incorreta. A presença de assinaturas em cinco Estados não é suficiente quando um deles não alcança o percentual local mínimo de três décimos por cento. Distribuição geográfica e representatividade local são condições cumulativas.",
+            "Incorreta. O mínimo nacional exigido é um por cento, e o grupo já atingiu um vírgula dois por cento. A insuficiência descrita decorre do percentual no quinto Estado, não de um suposto mínimo nacional de cinco por cento.",
+            "Correta. O quinto Estado possui apenas dois décimos por cento de assinaturas, abaixo do mínimo local de três décimos exigido pelo art. 61, § 2º. Sem outro Estado que cumpra o requisito, não há cinco Estados qualificados.",
+            "Incorreta. Superar um por cento nacional não supre a deficiência local. Ainda que o total de assinaturas seja suficiente, a proposta deve atingir o percentual mínimo em pelo menos cinco Estados."
+          ],
+          "explanation": "O art. 61, § 2º, impõe condições cumulativas à iniciativa popular federal. No caso, 1,2% supera o mínimo nacional, mas o quinto Estado registra apenas 0,2%, abaixo dos 0,3% exigidos localmente. Mantidos os dados, somente quatro Estados podem satisfazer esse critério. Para atender à Constituição, seria necessário completar o apoio local ou incluir outro Estado com o percentual exigido.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988, texto compilado: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; CF, arts. 60, 61 e 63"
+        },
+        {
+          "id": "Q-CONST-15-004-01",
+          "optionComments": [
+            "Incorreta. A ausência de manifestação presidencial ao fim do prazo não configura veto. Conforme o art. 66, § 3º, o silêncio importa sanção, enquanto o veto exige manifestação expressa e motivada.",
+            "Correta. A assertiva confunde os efeitos jurídicos da inércia presidencial: transcorrido o prazo constitucional sem veto, ocorre sanção tácita. O projeto ainda precisa seguir as etapas de promulgação e publicação."
+          ],
+          "explanation": "O art. 66 distingue sanção expressa ou tácita de veto motivado por inconstitucionalidade ou contrariedade ao interesse público. O Presidente dispõe de quinze dias úteis para vetar o projeto recebido; esgotado esse prazo sem manifestação, o § 3º atribui ao silêncio efeito de sanção. Não existe veto tácito nesse procedimento, e a sanção não dispensa promulgação e publicação.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988, texto compilado: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; CF, art. 66"
+        },
+        {
+          "id": "Q-CONST-15-004-02",
+          "optionComments": [
+            "Incorreta. O prazo presidencial para vetar o projeto é de quinze dias úteis a partir do recebimento, e não dez. Os motivos do veto devem ser comunicados ao Presidente do Senado em quarenta e oito horas, não setenta e duas.",
+            "Incorreta. Quinze dias úteis correspondem ao prazo constitucional de veto, mas a comunicação dos motivos ao Presidente do Senado possui prazo de quarenta e oito horas, e não de vinte e quatro.",
+            "Correta. O art. 66, § 1º, prevê quinze dias úteis para o veto, contados do recebimento do projeto, e quarenta e oito horas para comunicar os motivos ao Presidente do Senado Federal.",
+            "Incorreta. Quarenta e oito horas é o prazo correto para comunicar a motivação, mas trinta dias úteis não corresponde ao prazo presidencial de veto. A alternativa confunde etapas distintas da apreciação legislativa."
+          ],
+          "explanation": "O veto é manifestação presidencial expressa e motivada, por inconstitucionalidade ou interesse público. O art. 66, § 1º, estabelece quinze dias úteis desde o recebimento do projeto para exercer o veto e quarenta e oito horas para comunicar seus motivos ao Presidente do Senado. Esses prazos não se confundem com o período de apreciação parlamentar do veto previsto no § 4º.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988, texto compilado: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; CF, art. 66"
+        }
+      ]
     }
   ]
 }
