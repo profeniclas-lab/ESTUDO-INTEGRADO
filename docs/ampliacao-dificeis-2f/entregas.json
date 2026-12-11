@@ -972,6 +972,650 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-003",
+      "disciplina": "adm",
+      "modulos": [
+        "ADM-03",
+        "ADM-04"
+      ],
+      "arquivos": [
+        "js/data/expansao-2f/dif-003.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-ADM-03-01",
+          "id": "Q-ADM-03-005-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 93.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "B é a única proposta que associa as medidas às dimensões correspondentes e desdobra a estratégia. A, C e E reduzem dimensões a gastos; D rompe alinhamento.",
+              "distratores": "Confundir o custo de uma atividade com a perspectiva do resultado que ela pretende desenvolver, ou separar o plano setorial da estratégia. Alternativas contrastadas individualmente pelo erro de raciocínio ou classificação.",
+              "explicacoes": "Fundamento distingue condições, conceitos e conclusão; cinco comentários específicos, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-03-CRA-PR-2026-044. CRA-PR-044 explora escolhas estratégicas concorrentes; não é questão de BSC. O conteúdo vem das aulas ADM-03-005 e 001; o novo caso vincula dimensões, medidas e nível, distinto de ADM-03-005-02.",
+              "dificuldade": "Diferenciar conceitos próximos: B é a única proposta que associa as medidas às dimensões correspondentes e desdobra a estratégia. A, C e E reduzem dimensões a gastos; D rompe alinhamento.",
+              "originalidade": "CRA-PR-044 explora escolhas estratégicas concorrentes; não é questão de BSC. O conteúdo vem das aulas ADM-03-005 e 001; o novo caso vincula dimensões, medidas e nível, distinto de ADM-03-005-02. Revisão qualitativa dos 95 registros dos dois módulos e comparação com os lotes DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-03-005: Balanced Scorecard e perspectivas; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "B é a única proposta que associa as medidas às dimensões correspondentes e desdobra a estratégia. A, C e E reduzem dimensões a gastos; D rompe alinhamento.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "CRA-PR-044 explora escolhas estratégicas concorrentes; não é questão de BSC. O conteúdo vem das aulas ADM-03-005 e 001; o novo caso vincula dimensões, medidas e nível, distinto de ADM-03-005-02.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; é preciso medir a resolução efetiva das solicitações e verificar as relações propostas.",
+            "fonteConceitual": "js/data/administracao/adm-03-lessons.js, ADM-03-005; referência metodológica Q-REAL-ADM-03-CRA-PR-2026-044. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-03-02",
+          "id": "Q-ADM-03-006-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 95.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "80/800=0,10; 60/400=0,15. C permite estratificação e acompanhamento do efeito, sem confundir execução, taxa e causalidade.",
+              "distratores": "Celebrar redução de contagem quando o denominador cai mais, e tomar uma seta do mapa como causalidade estabelecida. Alternativas contrastadas individualmente pelo erro de raciocínio ou classificação.",
+              "explicacoes": "Fundamento distingue condições, conceitos e conclusão; cinco comentários específicos, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-03-UFAC-2026-057; Q-REAL-ADM-03-CRA-PR-2026-044. UFAC-057 exige parâmetros de acompanhamento; a questão nova usa denominadores variáveis e hipótese do mapa. Diferencia-se de DIF-002 ADM-02-005-2F-07, que julga um padrão por categoria num único mês.",
+              "dificuldade": "Aplicar em contexto inédito: 80/800=0,10; 60/400=0,15. C permite estratificação e acompanhamento do efeito, sem confundir execução, taxa e causalidade.",
+              "originalidade": "UFAC-057 exige parâmetros de acompanhamento; a questão nova usa denominadores variáveis e hipótese do mapa. Diferencia-se de DIF-002 ADM-02-005-2F-07, que julga um padrão por categoria num único mês. Revisão qualitativa dos 95 registros dos dois módulos e comparação com os lotes DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-03-006: Indicadores e mapa estratégico; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "80/800=0,10; 60/400=0,15. C permite estratificação e acompanhamento do efeito, sem confundir execução, taxa e causalidade.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "UFAC-057 exige parâmetros de acompanhamento; a questão nova usa denominadores variáveis e hipótese do mapa. Diferencia-se de DIF-002 ADM-02-005-2F-07, que julga um padrão por categoria num único mês.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; seria 10%, igual à inicial, ainda sem conclusão causal.",
+            "fonteConceitual": "js/data/administracao/adm-03-lessons.js, ADM-03-006; referência metodológica Q-REAL-ADM-03-UFAC-2026-057; Q-REAL-ADM-03-CRA-PR-2026-044. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-03-03",
+          "id": "Q-ADM-03-002-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9.5,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 94.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I=missão, II=visão, III=valores. Percentual e prazo=meta específica. D é a única que distingue contribuição de substituição.",
+              "distratores": "Confundir uma data na visão com meta mensurável, ou uma ação quantificada com propósito institucional. Alternativas contrastadas individualmente pelo erro de raciocínio ou classificação.",
+              "explicacoes": "Fundamento distingue condições, conceitos e conclusão; cinco comentários específicos, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-03-UFRJ-2026-031; Q-REAL-ADM-03-CRA-PR-2026-044. UFRJ-031 identifica missão por sua redação; novo item examina a consequência de substituir uma visão por meta, sem reproduzir a declaração da UFRJ.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: I=missão, II=visão, III=valores. Percentual e prazo=meta específica. D é a única que distingue contribuição de substituição.",
+              "originalidade": "UFRJ-031 identifica missão por sua redação; novo item examina a consequência de substituir uma visão por meta, sem reproduzir a declaração da UFRJ. Revisão qualitativa dos 95 registros dos dois módulos e comparação com os lotes DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-03-002: Missão, visão e valores; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "I=missão, II=visão, III=valores. Percentual e prazo=meta específica. D é a única que distingue contribuição de substituição.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "UFRJ-031 identifica missão por sua redação; novo item examina a consequência de substituir uma visão por meta, sem reproduzir a declaração da UFRJ.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; continua descrevendo futuro desejado, embora um horizonte possa ajudar a orientar o planejamento.",
+            "fonteConceitual": "js/data/administracao/adm-03-lessons.js, ADM-03-002; referência metodológica Q-REAL-ADM-03-UFRJ-2026-031; Q-REAL-ADM-03-CRA-PR-2026-044. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-03-04",
+          "id": "Q-ADM-03-001-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 94.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I,V; II,F; III,V; IV,V. A é a combinação exclusiva.",
+              "distratores": "Transformar impacto institucional de uma rotina em classificação estratégica ou considerar a hierarquia incompatível com revisão de planos. Alternativas contrastadas individualmente pelo erro de raciocínio ou classificação.",
+              "explicacoes": "Fundamento distingue condições, conceitos e conclusão; cinco comentários específicos, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-03-UFCA-2026-030; Q-REAL-ADM-03-CRA-PR-2026-044. UFCA-030 explora hierarquia dos planos; o novo caso usa evidência de piloto e possibilidade de revisão em dois níveis, sem reproduzir a classificação estática.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I,V; II,F; III,V; IV,V. A é a combinação exclusiva.",
+              "originalidade": "UFCA-030 explora hierarquia dos planos; o novo caso usa evidência de piloto e possibilidade de revisão em dois níveis, sem reproduzir a classificação estática. Revisão qualitativa dos 95 registros dos dois módulos e comparação com os lotes DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-03-001: Planejamento estratégico, tático e operacional; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "I,V; II,F; III,V; IV,V. A é a combinação exclusiva.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "UFCA-030 explora hierarquia dos planos; o novo caso usa evidência de piloto e possibilidade de revisão em dois níveis, sem reproduzir a classificação estática.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; identifique se a falha decorre da execução, dos meios táticos ou do próprio objetivo.",
+            "fonteConceitual": "js/data/administracao/adm-03-lessons.js, ADM-03-001; referência metodológica Q-REAL-ADM-03-UFCA-2026-030; Q-REAL-ADM-03-CRA-PR-2026-044. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-03-05",
+          "id": "Q-ADM-03-003-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 93.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Resultado amplo=1; proporção alvo=2; prioridade de caminho=3; detalhamento=4. D.",
+              "distratores": "Classificar toda frase que contém quantidade e prazo como meta de resultado, mesmo quando descreve uma entrega intermediária do plano. Alternativas contrastadas individualmente pelo erro de raciocínio ou classificação.",
+              "explicacoes": "Fundamento distingue condições, conceitos e conclusão; cinco comentários específicos, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-03-CRA-PR-2026-044. CRA-PR-044 distingue estratégias por prioridade; a questão acrescenta a diferença entre meta de resultado e entrega intermediária, inexistente na associação direta ADM-03-003.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Resultado amplo=1; proporção alvo=2; prioridade de caminho=3; detalhamento=4. D.",
+              "originalidade": "CRA-PR-044 distingue estratégias por prioridade; a questão acrescenta a diferença entre meta de resultado e entrega intermediária, inexistente na associação direta ADM-03-003. Revisão qualitativa dos 95 registros dos dois módulos e comparação com os lotes DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-03-003: Objetivos, metas, estratégias e planos; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Resultado amplo=1; proporção alvo=2; prioridade de caminho=3; detalhamento=4. D.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "CRA-PR-044 distingue estratégias por prioridade; a questão acrescenta a diferença entre meta de resultado e entrega intermediária, inexistente na associação direta ADM-03-003.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; a primeira medida verifica uma entrega, a segunda exige observação do resultado.",
+            "fonteConceitual": "js/data/administracao/adm-03-lessons.js, ADM-03-003; referência metodológica Q-REAL-ADM-03-CRA-PR-2026-044. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-03-06",
+          "id": "Q-ADM-03-004-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9.5,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 94.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Força=experiência; fraqueza=capacidade; oportunidade=edital; ameaça=temperatura. E acrescenta contingência e alinhamento ao objetivo.",
+              "distratores": "Confundir efeito interno de uma condição externa com a origem do fator; tratar oportunidade como recurso adquirido. Alternativas contrastadas individualmente pelo erro de raciocínio ou classificação.",
+              "explicacoes": "Fundamento distingue condições, conceitos e conclusão; cinco comentários específicos, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-03-UNIFAP-2026-048; Q-REAL-ADM-03-IFPI-2026-030. UNIFAP-048 diferencia SWOT de outras ferramentas; IFPI-030 classifica fatores. O novo problema exige passar da classificação a plano contingente, com oportunidade ainda incerta.",
+              "dificuldade": "Integrar conceitos em etapas: Força=experiência; fraqueza=capacidade; oportunidade=edital; ameaça=temperatura. E acrescenta contingência e alinhamento ao objetivo.",
+              "originalidade": "UNIFAP-048 diferencia SWOT de outras ferramentas; IFPI-030 classifica fatores. O novo problema exige passar da classificação a plano contingente, com oportunidade ainda incerta. Revisão qualitativa dos 95 registros dos dois módulos e comparação com os lotes DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-03-004: Análise SWOT; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Força=experiência; fraqueza=capacidade; oportunidade=edital; ameaça=temperatura. E acrescenta contingência e alinhamento ao objetivo.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "UNIFAP-048 diferencia SWOT de outras ferramentas; IFPI-030 classifica fatores. O novo problema exige passar da classificação a plano contingente, com oportunidade ainda incerta.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "pode constituir força interna, distinguindo-a da oportunidade externa inicial.",
+            "fonteConceitual": "js/data/administracao/adm-03-lessons.js, ADM-03-004; referência metodológica Q-REAL-ADM-03-UNIFAP-2026-048; Q-REAL-ADM-03-IFPI-2026-030. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-03-07",
+          "id": "Q-ADM-03-005-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9.5,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 95.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "B reúne os dois projetos sob a restrição, mede quatro dimensões e testa a hipótese. Demais opções substituem resultado por insumo ou execução.",
+              "distratores": "Confundir economia de recursos ou execução de curso com impacto no usuário; exigir a mesma direção de mudança de indicadores heterogêneos. Alternativas contrastadas individualmente pelo erro de raciocínio ou classificação.",
+              "explicacoes": "Fundamento distingue condições, conceitos e conclusão; cinco comentários específicos, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-03-IFPI-2026-030; Q-REAL-ADM-03-CRA-PR-2026-044. IFPI-030 e CRA-PR-044 calibram escolha entre fatores e estratégias, não BSC diretamente. O conteúdo é fundamentado na aula e distingue integração de iniciativas da classificação de perspectivas do item 01.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: B reúne os dois projetos sob a restrição, mede quatro dimensões e testa a hipótese. Demais opções substituem resultado por insumo ou execução.",
+              "originalidade": "IFPI-030 e CRA-PR-044 calibram escolha entre fatores e estratégias, não BSC diretamente. O conteúdo é fundamentado na aula e distingue integração de iniciativas da classificação de perspectivas do item 01. Revisão qualitativa dos 95 registros dos dois módulos e comparação com os lotes DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-03-005: Balanced Scorecard e perspectivas; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "B reúne os dois projetos sob a restrição, mede quatro dimensões e testa a hipótese. Demais opções substituem resultado por insumo ou execução.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "IFPI-030 e CRA-PR-044 calibram escolha entre fatores e estratégias, não BSC diretamente. O conteúdo é fundamentado na aula e distingue integração de iniciativas da classificação de perspectivas do item 01.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; o processo melhorou nesse indicador, mas a meta de resultado precisa de diagnóstico adicional.",
+            "fonteConceitual": "js/data/administracao/adm-03-lessons.js, ADM-03-005; referência metodológica Q-REAL-ADM-03-IFPI-2026-030; Q-REAL-ADM-03-CRA-PR-2026-044. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-04-01",
+          "id": "Q-ADM-04-004-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 94.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Antes sede autoriza rotina; depois coordenação local decide dentro de limites. C diferencia autonomia seletiva de agrupamento físico e jurídico.",
+              "distratores": "Confundir dispersão geográfica com autonomia, ou atribuir sentido jurídico automático a uma alteração gerencial interna. Alternativas contrastadas individualmente pelo erro de raciocínio ou classificação.",
+              "explicacoes": "Fundamento distingue condições, conceitos e conclusão; cinco comentários específicos, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-04-IFES-2026-047; Q-REAL-ADM-04-CRA-PR-2026-043. IFES-047 distingue linha de assessoria; CRA-PR-043 explora agrupamento. O caso usa distribuição seletiva de autoridade e não confunde local físico com centro decisório.",
+              "dificuldade": "Diferenciar conceitos próximos: Antes sede autoriza rotina; depois coordenação local decide dentro de limites. C diferencia autonomia seletiva de agrupamento físico e jurídico.",
+              "originalidade": "IFES-047 distingue linha de assessoria; CRA-PR-043 explora agrupamento. O caso usa distribuição seletiva de autoridade e não confunde local físico com centro decisório. Revisão qualitativa dos 95 registros dos dois módulos e comparação com os lotes DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-04-004: Centralização e descentralização; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Antes sede autoriza rotina; depois coordenação local decide dentro de limites. C diferencia autonomia seletiva de agrupamento físico e jurídico.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "IFES-047 distingue linha de assessoria; CRA-PR-043 explora agrupamento. O caso usa distribuição seletiva de autoridade e não confunde local físico com centro decisório.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; haverá distribuição de execução, mas a autoridade continuará concentrada.",
+            "fonteConceitual": "js/data/administracao/adm-04-lessons.js, ADM-04-004; referência metodológica Q-REAL-ADM-04-IFES-2026-047; Q-REAL-ADM-04-CRA-PR-2026-043. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-04-02",
+          "id": "Q-ADM-04-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 96.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Técnico corrige; supervisor aprova até 50; gerência acima de 50. D respeita regras e prestação de contas; acesso não é autoridade.",
+              "distratores": "Equiparar permissão de edição ou acesso privilegiado à atribuição para decidir. Alternativas contrastadas individualmente pelo erro de raciocínio ou classificação.",
+              "explicacoes": "Fundamento distingue condições, conceitos e conclusão; cinco comentários específicos, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-04-CRMV-RN-2026-077; Q-REAL-ADM-04-UFAM-2026-021. CRMV-RN-077 rejeita a eliminação automática da hierarquia por GED; novo caso exige aplicar limites, papéis e registro, não apenas julgar uma generalização.",
+              "dificuldade": "Aplicar em contexto inédito: Técnico corrige; supervisor aprova até 50; gerência acima de 50. D respeita regras e prestação de contas; acesso não é autoridade.",
+              "originalidade": "CRMV-RN-077 rejeita a eliminação automática da hierarquia por GED; novo caso exige aplicar limites, papéis e registro, não apenas julgar uma generalização. Revisão qualitativa dos 95 registros dos dois módulos e comparação com os lotes DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-04-002: Hierarquia, autoridade e responsabilidade; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Técnico corrige; supervisor aprova até 50; gerência acima de 50. D respeita regras e prestação de contas; acesso não é autoridade.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "CRMV-RN-077 rejeita a eliminação automática da hierarquia por GED; novo caso exige aplicar limites, papéis e registro, não apenas julgar uma generalização.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "sim, dentro da atribuição regularmente definida e registrada.",
+            "fonteConceitual": "js/data/administracao/adm-04-lessons.js, ADM-04-002; referência metodológica Q-REAL-ADM-04-CRMV-RN-2026-077; Q-REAL-ADM-04-UFAM-2026-021. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-04-03",
+          "id": "Q-ADM-04-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9.5,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 94.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Chefe→2 líderes; cada líder→6 técnicos. Amplitude da chefe=2. A considera limites e supervisão; E transforma redução em garantia de eficiência.",
+              "distratores": "Contar todos os integrantes como subordinados diretos ou presumir uma amplitude ideal universal. Alternativas contrastadas individualmente pelo erro de raciocínio ou classificação.",
+              "explicacoes": "Fundamento distingue condições, conceitos e conclusão; cinco comentários específicos, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-04-FAFIPA-2026-029; Q-REAL-ADM-04-CRA-PR-2026-043. FAFIPA-029 aborda delegação como desenvolvimento; CRA-PR-043 exige analisar coordenação. Novo item calcula vínculos diretos e avalia trade-off de níveis, não repete delegação do DIF-002.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Chefe→2 líderes; cada líder→6 técnicos. Amplitude da chefe=2. A considera limites e supervisão; E transforma redução em garantia de eficiência.",
+              "originalidade": "FAFIPA-029 aborda delegação como desenvolvimento; CRA-PR-043 exige analisar coordenação. Novo item calcula vínculos diretos e avalia trade-off de níveis, não repete delegação do DIF-002. Revisão qualitativa dos 95 registros dos dois módulos e comparação com os lotes DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-04-003: Delegação e amplitude de controle; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Chefe→2 líderes; cada líder→6 técnicos. Amplitude da chefe=2. A considera limites e supervisão; E transforma redução em garantia de eficiência.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "FAFIPA-029 aborda delegação como desenvolvimento; CRA-PR-043 exige analisar coordenação. Novo item calcula vínculos diretos e avalia trade-off de níveis, não repete delegação do DIF-002.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "quatro subordinados diretos.",
+            "fonteConceitual": "js/data/administracao/adm-04-lessons.js, ADM-04-003; referência metodológica Q-REAL-ADM-04-FAFIPA-2026-029; Q-REAL-ADM-04-CRA-PR-2026-043. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-04-04",
+          "id": "Q-ADM-04-001-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9.5,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 95.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I,V; II,F; III,V; IV,V. B é a combinação completa.",
+              "distratores": "Tomar ganhos locais como garantia de resultado global, ou um problema de interface como prova de que toda especialização é prejudicial. Alternativas contrastadas individualmente pelo erro de raciocínio ou classificação.",
+              "explicacoes": "Fundamento distingue condições, conceitos e conclusão; cinco comentários específicos, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-04-CRMV-RN-2026-078; Q-REAL-ADM-04-UFAM-2026-021. CRMV-RN-078 critica generalização sobre especialização; UFAM-021 integra estrutura e planejamento. O novo caso trata dependência de versões e retrabalho, diferente da fila de protocolo do DIF-002.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I,V; II,F; III,V; IV,V. B é a combinação completa.",
+              "originalidade": "CRMV-RN-078 critica generalização sobre especialização; UFAM-021 integra estrutura e planejamento. O novo caso trata dependência de versões e retrabalho, diferente da fila de protocolo do DIF-002. Revisão qualitativa dos 95 registros dos dois módulos e comparação com os lotes DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-04-001: Estrutura organizacional e divisão do trabalho; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "I,V; II,F; III,V; IV,V. B é a combinação completa.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "CRMV-RN-078 critica generalização sobre especialização; UFAM-021 integra estrutura e planejamento. O novo caso trata dependência de versões e retrabalho, diferente da fila de protocolo do DIF-002.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; é necessário observar a comunicação e os registros de execução.",
+            "fonteConceitual": "js/data/administracao/adm-04-lessons.js, ADM-04-001; referência metodológica Q-REAL-ADM-04-CRMV-RN-2026-078; Q-REAL-ADM-04-UFAM-2026-021. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-04-05",
+          "id": "Q-ADM-04-006-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 93.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Especialidades=1; unidades por serviço=2; dupla autoridade definida=3; desenho de subordinação=4. D.",
+              "distratores": "Confundir uma divisão que possui várias especialidades com matriz; confundir o desenho organizacional com o instrumento que o representa. Alternativas contrastadas individualmente pelo erro de raciocínio ou classificação.",
+              "explicacoes": "Fundamento distingue condições, conceitos e conclusão; cinco comentários específicos, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-04-UNIRIO-2026-047; Q-REAL-ADM-04-UFAM-2026-021. UNIRIO-047 trata de flexibilidade estrutural; UFAM-021 explora matriz e contexto. A associação diferencia estruturas pelos vínculos de autoridade, não usa caso de classificação mecanicista/orgânica como cópia.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: Especialidades=1; unidades por serviço=2; dupla autoridade definida=3; desenho de subordinação=4. D.",
+              "originalidade": "UNIRIO-047 trata de flexibilidade estrutural; UFAM-021 explora matriz e contexto. A associação diferencia estruturas pelos vínculos de autoridade, não usa caso de classificação mecanicista/orgânica como cópia. Revisão qualitativa dos 95 registros dos dois módulos e comparação com os lotes DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-04-006: Estruturas organizacionais e organogramas; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Especialidades=1; unidades por serviço=2; dupla autoridade definida=3; desenho de subordinação=4. D.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "UNIRIO-047 trata de flexibilidade estrutural; UFAM-021 explora matriz e contexto. A associação diferencia estruturas pelos vínculos de autoridade, não usa caso de classificação mecanicista/orgânica como cópia.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; a cooperação interfuncional, sozinha, não estabelece autoridade matricial.",
+            "fonteConceitual": "js/data/administracao/adm-04-lessons.js, ADM-04-006; referência metodológica Q-REAL-ADM-04-UNIRIO-2026-047; Q-REAL-ADM-04-UFAM-2026-021. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-04-06",
+          "id": "Q-ADM-04-005-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 97,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Necessidades por público → clientela; laboratório indivisível e suficiente → compartilhamento funcional; agenda → coordenação. E satisfaz ambas as condições.",
+              "distratores": "Escolher agrupamento por um critério e ignorar o recurso compartilhado; presumir que combinar critérios cria automaticamente estrutura matricial. Alternativas contrastadas individualmente pelo erro de raciocínio ou classificação.",
+              "explicacoes": "Fundamento distingue condições, conceitos e conclusão; cinco comentários específicos, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-04-CRA-PR-2026-043. CRA-PR-043 distingue interdependências de fluxo e escala; o novo caso exige combinar clientela e recurso compartilhado, não apenas nomear um critério de agrupamento.",
+              "dificuldade": "Integrar conceitos em etapas: Necessidades por público → clientela; laboratório indivisível e suficiente → compartilhamento funcional; agenda → coordenação. E satisfaz ambas as condições.",
+              "originalidade": "CRA-PR-043 distingue interdependências de fluxo e escala; o novo caso exige combinar clientela e recurso compartilhado, não apenas nomear um critério de agrupamento. Revisão qualitativa dos 95 registros dos dois módulos e comparação com os lotes DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-04-005: Departamentalização: critérios e tipos; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Necessidades por público → clientela; laboratório indivisível e suficiente → compartilhamento funcional; agenda → coordenação. E satisfaz ambas as condições.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "CRA-PR-043 distingue interdependências de fluxo e escala; o novo caso exige combinar clientela e recurso compartilhado, não apenas nomear um critério de agrupamento.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; seria preciso examinar capacidade, prioridades e alternativas de investimento.",
+            "fonteConceitual": "js/data/administracao/adm-04-lessons.js, ADM-04-005; referência metodológica Q-REAL-ADM-04-CRA-PR-2026-043. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-04-07",
+          "id": "Q-ADM-04-004-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 96.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Rotinas até limite e catálogo → filial; exceções → sede; monitoramento de prazo, conformidade e gastos. B satisfaz todas as restrições.",
+              "distratores": "Confundir distribuição de tarefas com poder decisório ou tratar autonomia como ausência de parâmetros e controle. Alternativas contrastadas individualmente pelo erro de raciocínio ou classificação.",
+              "explicacoes": "Fundamento distingue condições, conceitos e conclusão; cinco comentários específicos, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-04-UFAM-2026-021. UFAM-021 integra desenho, ambiente e objetivos; o novo caso diferencia decisões por risco e incorpora indicadores de controle. Não repete o item 01, que classifica mudança já definida.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Rotinas até limite e catálogo → filial; exceções → sede; monitoramento de prazo, conformidade e gastos. B satisfaz todas as restrições.",
+              "originalidade": "UFAM-021 integra desenho, ambiente e objetivos; o novo caso diferencia decisões por risco e incorpora indicadores de controle. Não repete o item 01, que classifica mudança já definida. Revisão qualitativa dos 95 registros dos dois módulos e comparação com os lotes DIF anteriores em contexto; triagem integral exigida no CI.",
+              "curriculo": "Aula ADM-04-004: Centralização e descentralização; foco e formato conforme planejamento congelado."
+            },
+            "resolucaoIndependente": "Rotinas até limite e catálogo → filial; exceções → sede; monitoramento de prazo, conformidade e gastos. B satisfaz todas as restrições.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "UFAM-021 integra desenho, ambiente e objetivos; o novo caso diferencia decisões por risco e incorpora indicadores de controle. Não repete o item 01, que classifica mudança já definida.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; o gargalo pode continuar na aprovação.",
+            "fonteConceitual": "js/data/administracao/adm-04-lessons.js, ADM-04-004; referência metodológica Q-REAL-ADM-04-UFAM-2026-021. Sem aplicação normativa específica."
+          }
+        }
+      ]
     }
   ]
 }
