@@ -17594,6 +17594,1294 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-030",
+      "disciplina": "inf",
+      "modulos": [
+        "INF-01",
+        "INF-02"
+      ],
+      "arquivos": [
+        "disciplinas/inf/js/data/expansao-2f/dif-030.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-INF-01-01",
+          "id": "Q-INF-01-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Sensor descalibrado produz entrada enviesada; o firmware converte sinais e o aplicativo adiciona contexto. A informação pode ser útil, mas inexata.",
+              "distratores": "Confundir informatização com exatidão metrológica. Incorreta. O sensor é componente físico; interpretar dados não elimina erros sistemáticos da medição. Incorreta. Firmware é software embarcado capaz de executar lógica; um aplicativo também é software, não equipamento físico. Incorreta. O alerta deriva de critérios aplicados às leituras, portanto já incorpora significado operacional. Incorreta. A representação digital não valida a grandeza originalmente capturada.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Processamento, significado e confiabilidade são propriedades distintas.",
+              "metodologia": "Referências consultadas no banco: Q-REAL-INF-CASAN-2026-27; Q-REAL-INF-UNIFAP-2026-13. Em vez do caso de indisponibilidade de aplicativo no tablet da CASAN, a questão exige distinguir etapas de aquisição, conversão e interpretação e identificar viés de medição.",
+              "dificuldade": "Diferenciar conceitos próximos: Sensor descalibrado produz entrada enviesada; o firmware converte sinais e o aplicativo adiciona contexto. A informação pode ser útil, mas inexata. Exige analisar as condições do cenário e distinguir as consequências das alternativas.",
+              "originalidade": "Em vez do caso de indisponibilidade de aplicativo no tablet da CASAN, a questão exige distinguir etapas de aquisição, conversão e interpretação e identificar viés de medição. Triagem textual com os 239 registros dos quatro módulos/coleções reais de Informática e as 28 propostas sem duplicidade exata ou similaridade de trigramas ≥ 0,55; verificação cumulativa de todas as disciplinas pelo CI.",
+              "curriculo": "INF-01-001; classica; Contrastar Informática, dados, informação e processamento com conceito próximo (Hardware, software e firmware: funções e diferenças); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Sensor descalibrado produz entrada enviesada; o firmware converte sinais e o aplicativo adiciona contexto. A informação pode ser útil, mas inexata.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Em vez do caso de indisponibilidade de aplicativo no tablet da CASAN, a questão exige distinguir etapas de aquisição, conversão e interpretação e identificar viés de medição.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a entrada enviesada pode alterar a classificação.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-01-lessons.js; aula INF-01-001; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CASAN-2026-27; Q-REAL-INF-UNIFAP-2026-13"
+          }
+        },
+        {
+          "planoId": "2F-INF-01-02",
+          "id": "Q-INF-01-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A falha identificada é de compatibilidade do firmware, não do hardware nem do aplicativo. O procedimento oficial específico é a intervenção pertinente.",
+              "distratores": "Confundir disponibilizar um arquivo com instalar código embarcado. Incorreta. A CPU da estação não foi apontada como origem da falha e trocar hardware não atualiza o código do leitor. Incorreta. Aplicativo e firmware são camadas diferentes; reinstalar um não garante modificar o outro. Incorreta. Armazenar o arquivo não executa o procedimento de gravação autorizado pelo fabricante. Incorreta. Cabo conduz sinais; comprimento não reprograma instruções do controlador.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Firmware é software de controle associado ao dispositivo físico.",
+              "metodologia": "Referências consultadas no banco: Q-REAL-INF-CASAN-2026-27; Q-REAL-INF-CASAN-2026-30. Não reproduz a falha genérica do aplicativo da CASAN: a incompatibilidade é localizada no firmware e há atualização específica assinada, exigindo distinguir arquivo, instalação e código embarcado.",
+              "dificuldade": "Aplicar em contexto inédito: A falha identificada é de compatibilidade do firmware, não do hardware nem do aplicativo. O procedimento oficial específico é a intervenção pertinente. Exige analisar as condições do cenário e distinguir as consequências das alternativas.",
+              "originalidade": "Não reproduz a falha genérica do aplicativo da CASAN: a incompatibilidade é localizada no firmware e há atualização específica assinada, exigindo distinguir arquivo, instalação e código embarcado. Triagem textual com os 239 registros dos quatro módulos/coleções reais de Informática e as 28 propostas sem duplicidade exata ou similaridade de trigramas ≥ 0,55; verificação cumulativa de todas as disciplinas pelo CI.",
+              "curriculo": "INF-01-002; classica; Selecionar aplicação válida de Hardware, software e firmware: funções e diferenças em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "A falha identificada é de compatibilidade do firmware, não do hardware nem do aplicativo. O procedimento oficial específico é a intervenção pertinente.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Não reproduz a falha genérica do aplicativo da CASAN: a incompatibilidade é localizada no firmware e há atualização específica assinada, exigindo distinguir arquivo, instalação e código embarcado.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a compatibilidade e a autenticidade devem ser verificadas.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-01-lessons.js; aula INF-01-002; Microsoft Learn, requisitos UEFI — https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/uefi-firmware?view=windows-11; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CASAN-2026-27; Q-REAL-INF-CASAN-2026-30"
+          }
+        },
+        {
+          "planoId": "2F-INF-01-03",
+          "id": "Q-INF-01-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "75×2^20×8×1,05/40.000.000=16,515072; arredondamento para 16,52 s.",
+              "distratores": "Aplicar prefixo decimal à grandeza binária ou comparar bytes com bits. Incorreta. O valor usa 75 milhões de bytes e ignora o acréscimo de protocolo. Incorreta. Esse tempo decorre de MiB binários e conversão em bits, mas ignora os 5% adicionais. Incorreta. Trata MiB como MB decimal, embora inclua o acréscimo de 5%. Incorreta. O tempo corresponde aproximadamente a dividir bytes pela taxa em bits, sem multiplicar por oito.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. MiB = 2²⁰ bytes; Mbit/s decimal = 10⁶ bits/s; cada byte contém oito bits.",
+              "metodologia": "Referências consultadas no banco: Q-REAL-INF-CASAN-2026-27; Q-REAL-INF-CRAPR-2026-17. Transforma a distinção de procedimentos da referência indireta de planilhas em cálculo original de overhead, prefixos binários e taxa decimal; números e resultado próprios.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: 75×2^20×8×1,05/40.000.000=16,515072; arredondamento para 16,52 s. Exige analisar as condições do cenário e distinguir as consequências das alternativas.",
+              "originalidade": "Transforma a distinção de procedimentos da referência indireta de planilhas em cálculo original de overhead, prefixos binários e taxa decimal; números e resultado próprios. Triagem textual com os 239 registros dos quatro módulos/coleções reais de Informática e as 28 propostas sem duplicidade exata ou similaridade de trigramas ≥ 0,55; verificação cumulativa de todas as disciplinas pelo CI.",
+              "curriculo": "INF-01-004; classica; Examinar limites, requisitos ou caso-limite pertinente a Bits, bytes, unidades de medida e conversões; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "75×2^20×8×1,05/40.000.000=16,515072; arredondamento para 16,52 s.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Transforma a distinção de procedimentos da referência indireta de planilhas em cálculo original de overhead, prefixos binários e taxa decimal; números e resultado próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "8,257536 s, aproximadamente 8,26 s.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-01-lessons.js; aula INF-01-004; NIST, prefixos binários — https://pml.nist.gov/cuu/Units/binary.html; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CASAN-2026-27; Q-REAL-INF-CRAPR-2026-17"
+          }
+        },
+        {
+          "planoId": "2F-INF-01-04",
+          "id": "Q-INF-01-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I verdadeira (45+30=75), II falsa (90+15=105), III verdadeira (capacidade e taxa são distintas).",
+              "distratores": "Extrapolar o ganho de um componente para o sistema inteiro. Incorreta. I procede, mas II confunde aceleração de uma etapa com aceleração de toda a rotina. Incorreta. III é válida, mas II falha porque os 90 s de leitura continuam inalterados. Incorreta. II não é verdadeira: reduzir apenas a etapa de 30 s produz 105 s, não 60 s. Incorreta. A inclusão de II torna o conjunto incorreto, apesar de I e III válidas.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. O tempo total de etapas sequenciais é a soma de seus tempos; capacidade não é taxa.",
+              "metodologia": "Referências consultadas no banco: Q-REAL-INF-CASAN-2026-27; Q-REAL-INF-CRAPR-2026-16. Em lugar das assertivas de interface do CRA-PR, julga três proposições quantitativas com etapas não sobrepostas, condição de taxa constante e efeito de capacidade.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I verdadeira (45+30=75), II falsa (90+15=105), III verdadeira (capacidade e taxa são distintas). Exige analisar as condições do cenário e distinguir as consequências das alternativas.",
+              "originalidade": "Em lugar das assertivas de interface do CRA-PR, julga três proposições quantitativas com etapas não sobrepostas, condição de taxa constante e efeito de capacidade. Triagem textual com os 239 registros dos quatro módulos/coleções reais de Informática e as 28 propostas sem duplicidade exata ou similaridade de trigramas ≥ 0,55; verificação cumulativa de todas as disciplinas pelo CI.",
+              "curriculo": "INF-01-005; afirmacoes; Julgar proposições sobre Desempenho: capacidade, velocidade e gargalos, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I verdadeira (45+30=75), II falsa (90+15=105), III verdadeira (capacidade e taxa são distintas).",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Em lugar das assertivas de interface do CRA-PR, julga três proposições quantitativas com etapas não sobrepostas, condição de taxa constante e efeito de capacidade.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "30 s, devido ao cálculo remanescente.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-01-lessons.js; aula INF-01-005; Intel, desempenho, RAM e armazenamento — https://www.intel.com/content/www/us/en/tech-tips-and-tricks/computer-running-slow.html; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CASAN-2026-27; Q-REAL-INF-CRAPR-2026-16"
+          }
+        },
+        {
+          "planoId": "2F-INF-01-05",
+          "id": "Q-INF-01-003-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "V F V V: executável e processo distintos; encerrar execução não apaga arquivo; SO gerencia recursos; associação não é execução.",
+              "distratores": "Supor que fechar a execução altera necessariamente o arquivo armazenado. Incorreta. A segunda proposição confunde encerrar uma execução com excluir arquivo; a quarta é verdadeira. Incorreta. A primeira é verdadeira, pois código em disco e instância em execução têm ciclos de vida diferentes. Incorreta. A terceira é verdadeira: escalonamento e gerenciamento de memória são serviços do SO. Incorreta. A primeira e terceira deveriam ser verdadeiras, a segunda falsa; associação não muda essa análise.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Arquivo, programa, processo e sistema operacional representam entidades distintas.",
+              "metodologia": "Referências consultadas no banco: Q-REAL-INF-CASAN-2026-27; Q-REAL-INF-CRAPR-2026-16. Diferentemente do tablet da CASAN e das proposições sobre atalhos do CRA-PR, julga ciclo de vida de duas instâncias e arquivo persistente, sem reutilizar a sequência.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: V F V V: executável e processo distintos; encerrar execução não apaga arquivo; SO gerencia recursos; associação não é execução. Exige analisar as condições do cenário e distinguir as consequências das alternativas.",
+              "originalidade": "Diferentemente do tablet da CASAN e das proposições sobre atalhos do CRA-PR, julga ciclo de vida de duas instâncias e arquivo persistente, sem reutilizar a sequência. Triagem textual com os 239 registros dos quatro módulos/coleções reais de Informática e as 28 propostas sem duplicidade exata ou similaridade de trigramas ≥ 0,55; verificação cumulativa de todas as disciplinas pelo CI.",
+              "curriculo": "INF-01-003; vfseq; Interpretar detalhe relevante de Programas, aplicativos, arquivos e sistemas operacionais; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "V F V V: executável e processo distintos; encerrar execução não apaga arquivo; SO gerencia recursos; associação não é execução.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Diferentemente do tablet da CASAN e das proposições sobre atalhos do CRA-PR, julga ciclo de vida de duas instâncias e arquivo persistente, sem reutilizar a sequência.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; o processo é a instância de software que o manipula.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-01-lessons.js; aula INF-01-003; Microsoft Learn, memória virtual e física — https://learn.microsoft.com/en-us/windows/win32/memory/virtual-address-space-and-physical-storage; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CASAN-2026-27; Q-REAL-INF-CRAPR-2026-16"
+          }
+        },
+        {
+          "planoId": "2F-INF-01-06",
+          "id": "Q-INF-01-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "2600/1000=2,6 e 2400/1000=2,4. Somente 2,6 supera 2,5. A conversão cabe no processamento do aplicativo sob as premissas.",
+              "distratores": "Confundir valores numericamente maiores com grandezas comparáveis. Incorreta. As medições estão na unidade prevista, portanto a discrepância não demonstra falha do sensor. Incorreta. Multiplicar amplia o descompasso; as entradas são explicitamente gramas. Incorreta. Comparação de números sem converter unidades não representa a regra operacional. Incorreta. Substituir medições pelo limite destrói dados necessários e não implementa a regra de decisão.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Dados precisam de unidade e processamento coerente para gerar decisão correta.",
+              "metodologia": "Referências consultadas no banco: Q-REAL-INF-CASAN-2026-27; Q-REAL-INF-CASAN-2026-26. Em vez de identificar causa de falha de um aplicativo móvel, exige converter medições em unidades homogêneas e aplicar uma regra explícita de decisão.",
+              "dificuldade": "Integrar conceitos em etapas: 2600/1000=2,6 e 2400/1000=2,4. Somente 2,6 supera 2,5. A conversão cabe no processamento do aplicativo sob as premissas. Exige analisar as condições do cenário e distinguir as consequências das alternativas.",
+              "originalidade": "Em vez de identificar causa de falha de um aplicativo móvel, exige converter medições em unidades homogêneas e aplicar uma regra explícita de decisão. Triagem textual com os 239 registros dos quatro módulos/coleções reais de Informática e as 28 propostas sem duplicidade exata ou similaridade de trigramas ≥ 0,55; verificação cumulativa de todas as disciplinas pelo CI.",
+              "curriculo": "INF-01-001; classica; Integrar Informática, dados, informação e processamento a Hardware, software e firmware: funções e diferenças em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "2600/1000=2,6 e 2400/1000=2,4. Somente 2,6 supera 2,5. A conversão cabe no processamento do aplicativo sob as premissas.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Em vez de identificar causa de falha de um aplicativo móvel, exige converter medições em unidades homogêneas e aplicar uma regra explícita de decisão.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não, desde que a comparação seja feita na mesma unidade.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-01-lessons.js; aula INF-01-001; NIST, prefixos binários — https://pml.nist.gov/cuu/Units/binary.html; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CASAN-2026-27; Q-REAL-INF-CASAN-2026-26"
+          }
+        },
+        {
+          "planoId": "2F-INF-01-07",
+          "id": "Q-INF-01-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Antes do SO, o firmware controla a seleção de boot. Verificar a configuração alterada é ação reversível; a detecção do SSD não prova integridade total.",
+              "distratores": "Tratar falha anterior ao carregamento como defeito necessariamente de aplicativo ou arquivo. Incorreta. Aplicativos de usuário executam após a inicialização do SO; não determinam diretamente a ordem de boot do firmware. Incorreta. UEFI acessível não demonstra corrupção de arquivos; formatar apaga dados e não aborda a causa indicada. Incorreta. O sistema ainda não carregou; a atualização em sessão não pode ser a primeira ação descrita. Incorreta. Teste de leitura não demonstra falha de RAM; alteração na ordem de boot é evidência a investigar primeiro.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Firmware inicializa a plataforma e seleciona o carregador; sistema operacional e aplicativos atuam em fases distintas.",
+              "metodologia": "Referências consultadas no banco: Q-REAL-INF-CASAN-2026-27; Q-REAL-INF-CASAN-2026-30. Não é o cenário de aplicativo móvel da CASAN: a falha ocorre antes do carregamento do SO e exige distinguir firmware, entrada de boot, arquivos e ações não destrutivas.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Antes do SO, o firmware controla a seleção de boot. Verificar a configuração alterada é ação reversível; a detecção do SSD não prova integridade total. Exige analisar as condições do cenário e distinguir as consequências das alternativas.",
+              "originalidade": "Não é o cenário de aplicativo móvel da CASAN: a falha ocorre antes do carregamento do SO e exige distinguir firmware, entrada de boot, arquivos e ações não destrutivas. Triagem textual com os 239 registros dos quatro módulos/coleções reais de Informática e as 28 propostas sem duplicidade exata ou similaridade de trigramas ≥ 0,55; verificação cumulativa de todas as disciplinas pelo CI.",
+              "curriculo": "INF-01-002; classica; Resolver situação nova sobre Hardware, software e firmware: funções e diferenças articulada a Programas, aplicativos, arquivos e sistemas operacionais em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Antes do SO, o firmware controla a seleção de boot. Verificar a configuração alterada é ação reversível; a detecção do SSD não prova integridade total.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Não é o cenário de aplicativo móvel da CASAN: a falha ocorre antes do carregamento do SO e exige distinguir firmware, entrada de boot, arquivos e ações não destrutivas.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; investigar também carregador, armazenamento e demais dependências.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-01-lessons.js; aula INF-01-002; Microsoft Learn, requisitos UEFI — https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/uefi-firmware?view=windows-11; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CASAN-2026-27; Q-REAL-INF-CASAN-2026-30"
+          }
+        },
+        {
+          "planoId": "2F-INF-02-01",
+          "id": "Q-INF-02-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "32 de 40 segundos pertencem à execução serial de OCR. Otimização da parcela serial é pertinente; núcleos extras não a dividem automaticamente.",
+              "distratores": "Confundir mais núcleos com aceleração automática de algoritmo serial. Incorreta. Núcleos extras só aceleram essa tarefa se houver trabalho paralelizável ou outra condição de ganho não descrita. Incorreta. Monitor é saída; não substitui captura nem executa OCR apenas por resolução maior. Incorreta. Mesmo captura instantânea deixaria 32 s de reconhecimento, sob as condições indicadas. Incorreta. O scanner é periférico de entrada; pode ter controlador próprio, mas não equivale à CPU da estação.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Núcleos executam instruções; periféricos realizam funções de E/S; paralelismo depende da carga.",
+              "metodologia": "Referências consultadas no banco: Q-REAL-INF-UFAC-2026-011. Em lugar da assertiva sobre atualização de DRAM da UFAC, compara função do periférico e CPU em fluxo serial de OCR com medidas de tempo.",
+              "dificuldade": "Diferenciar conceitos próximos: 32 de 40 segundos pertencem à execução serial de OCR. Otimização da parcela serial é pertinente; núcleos extras não a dividem automaticamente. Exige analisar as condições do cenário e distinguir as consequências das alternativas.",
+              "originalidade": "Em lugar da assertiva sobre atualização de DRAM da UFAC, compara função do periférico e CPU em fluxo serial de OCR com medidas de tempo. Triagem textual com os 239 registros dos quatro módulos/coleções reais de Informática e as 28 propostas sem duplicidade exata ou similaridade de trigramas ≥ 0,55; verificação cumulativa de todas as disciplinas pelo CI.",
+              "curriculo": "INF-02-001; classica; Contrastar Processadores, núcleos e execução de instruções com conceito próximo (Periféricos de entrada, saída e dispositivos híbridos); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "32 de 40 segundos pertencem à execução serial de OCR. Otimização da parcela serial é pertinente; núcleos extras não a dividem automaticamente.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Em lugar da assertiva sobre atualização de DRAM da UFAC, compara função do periférico e CPU em fluxo serial de OCR com medidas de tempo.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; depende de paralelização, sobrecarga e outros recursos.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-02-lessons.js; aula INF-02-001; Intel, desempenho, RAM e armazenamento — https://www.intel.com/content/www/us/en/tech-tips-and-tricks/computer-running-slow.html; Referências metodológicas (não fontes teóricas): Q-REAL-INF-UFAC-2026-011"
+          }
+        },
+        {
+          "planoId": "2F-INF-02-02",
+          "id": "Q-INF-02-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "30.000×0,1 ms=3 s; 30.000×8 ms=240 s. Escolher S pelo padrão de acessos aleatórios informado.",
+              "distratores": "Escolher somente pela taxa anunciada ou capacidade. Incorreta. O HDD apresenta explicitamente 8 ms por acesso, e sua mecânica não elimina esse custo. Incorreta. Taxa sequencial não determina tempo de acesso a posições dispersas; as latências foram dadas separadamente. Incorreta. A operação é serial e independente por arquivo, por isso a latência se acumula. Incorreta. Capacidade responde à quantidade armazenável, não ao número de acessos nem ao custo de cada um.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Latência aleatória e taxa sequencial descrevem propriedades diferentes do armazenamento.",
+              "metodologia": "Referências consultadas no banco: Q-REAL-INF-CRAPR-2026-19; Q-REAL-INF-UFAC-2026-011. A referência CRA-PR trata padrão de conexão; o cenário novo contrasta latências aleatórias e taxa sequencial e requer duas estimativas numéricas.",
+              "dificuldade": "Aplicar em contexto inédito: 30.000×0,1 ms=3 s; 30.000×8 ms=240 s. Escolher S pelo padrão de acessos aleatórios informado. Exige analisar as condições do cenário e distinguir as consequências das alternativas.",
+              "originalidade": "A referência CRA-PR trata padrão de conexão; o cenário novo contrasta latências aleatórias e taxa sequencial e requer duas estimativas numéricas. Triagem textual com os 239 registros dos quatro módulos/coleções reais de Informática e as 28 propostas sem duplicidade exata ou similaridade de trigramas ≥ 0,55; verificação cumulativa de todas as disciplinas pelo CI.",
+              "curriculo": "INF-02-003; classica; Selecionar aplicação válida de HDD, SSD, armazenamento interno e externo em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "30.000×0,1 ms=3 s; 30.000×8 ms=240 s. Escolher S pelo padrão de acessos aleatórios informado.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "A referência CRA-PR trata padrão de conexão; o cenário novo contrasta latências aleatórias e taxa sequencial e requer duas estimativas numéricas.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; outras características passam a dominar.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-02-lessons.js; aula INF-02-003; Intel, desempenho, RAM e armazenamento — https://www.intel.com/content/www/us/en/tech-tips-and-tricks/computer-running-slow.html; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CRAPR-2026-19; Q-REAL-INF-UFAC-2026-011"
+          }
+        },
+        {
+          "planoId": "2F-INF-02-03",
+          "id": "Q-INF-02-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Coordenadas do toque entram, confirmação sai; gravação e interpretação são responsabilidade do software.",
+              "distratores": "Classificar pelo aspecto físico em vez das funções efetivamente utilizadas. Incorreta. A presença de pixels não elimina o canal de entrada de toque. Incorreta. O processamento central não retira a função de saída do painel que apresenta a confirmação. Incorreta. Exibição temporária não equivale a armazenamento persistente de arquivos. Incorreta. Detectar coordenadas pode usar controlador, mas não executa necessariamente a lógica de assinatura.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. A classificação de periféricos depende dos fluxos de dados em relação ao sistema.",
+              "metodologia": "Referências consultadas no banco: Q-REAL-INF-UFPR-2026-25; Q-REAL-INF-UFAC-2026-011. A UFPR aborda procedimento de papel preso; aqui a classificação decorre de dois fluxos simultâneos e da distinção entre controlador e aplicativo de assinatura.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Coordenadas do toque entram, confirmação sai; gravação e interpretação são responsabilidade do software. Exige analisar as condições do cenário e distinguir as consequências das alternativas.",
+              "originalidade": "A UFPR aborda procedimento de papel preso; aqui a classificação decorre de dois fluxos simultâneos e da distinção entre controlador e aplicativo de assinatura. Triagem textual com os 239 registros dos quatro módulos/coleções reais de Informática e as 28 propostas sem duplicidade exata ou similaridade de trigramas ≥ 0,55; verificação cumulativa de todas as disciplinas pelo CI.",
+              "curriculo": "INF-02-004; classica; Examinar limites, requisitos ou caso-limite pertinente a Periféricos de entrada, saída e dispositivos híbridos; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Coordenadas do toque entram, confirmação sai; gravação e interpretação são responsabilidade do software.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "A UFPR aborda procedimento de papel preso; aqui a classificação decorre de dois fluxos simultâneos e da distinção entre controlador e aplicativo de assinatura.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Saída, embora o equipamento tenha capacidade híbrida.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-02-lessons.js; aula INF-02-004; Referências metodológicas (não fontes teóricas): Q-REAL-INF-UFPR-2026-25; Q-REAL-INF-UFAC-2026-011"
+          }
+        },
+        {
+          "planoId": "2F-INF-02-04",
+          "id": "Q-INF-02-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I e III são verdadeiras; II falsa por ausência documentada de modo de vídeo na porta USB-C.",
+              "distratores": "Inferir funcionalidades de uma porta exclusivamente pela aparência. Incorreta. I é verdadeira, mas adaptador passivo depende de sinal de vídeo compatível fornecido pela porta. Incorreta. III é válida; II não decorre da geometria USB-C e falta suporte de vídeo. Incorreta. II é falsa, pois não há modo alternativo de vídeo documentado nessa porta. Incorreta. II impede que o conjunto completo seja correto, embora I e III sejam válidas.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. USB-C define conector e não garante todos os protocolos ou capacidades possíveis.",
+              "metodologia": "Referências consultadas no banco: Q-REAL-INF-CRAPR-2026-19; Q-REAL-INF-UFAC-2026-011. A pergunta CRA-PR identifica USB; este item exige distinguir conector, modo alternativo e HDMI com capacidades explicitadas.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I e III são verdadeiras; II falsa por ausência documentada de modo de vídeo na porta USB-C. Exige analisar as condições do cenário e distinguir as consequências das alternativas.",
+              "originalidade": "A pergunta CRA-PR identifica USB; este item exige distinguir conector, modo alternativo e HDMI com capacidades explicitadas. Triagem textual com os 239 registros dos quatro módulos/coleções reais de Informática e as 28 propostas sem duplicidade exata ou similaridade de trigramas ≥ 0,55; verificação cumulativa de todas as disciplinas pelo CI.",
+              "curriculo": "INF-02-005; afirmacoes; Julgar proposições sobre Placa-mãe, interfaces, portas USB, HDMI e conexões, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I e III são verdadeiras; II falsa por ausência documentada de modo de vídeo na porta USB-C.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "A pergunta CRA-PR identifica USB; este item exige distinguir conector, modo alternativo e HDMI com capacidades explicitadas.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; conferir suporte da porta, cabo, adaptador e destino.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-02-lessons.js; aula INF-02-005; USB-IF, USB Type-C Cable and Connector Specification — https://www.usb.org/usb-type-cr-cable-and-connector-specification; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CRAPR-2026-19; Q-REAL-INF-UFAC-2026-011"
+          }
+        },
+        {
+          "planoId": "2F-INF-02-05",
+          "id": "Q-INF-02-002-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "V F V V: DRAM requer refresh; SRAM usual perde estado sem energia; flash é não volátil e pode ser regravável.",
+              "distratores": "Confundir ausência de refresh com ausência de alimentação. Incorreta. SRAM não depende de refresh periódico como DRAM, mas ainda necessita energia; flash não é necessariamente imutável. Incorreta. A primeira é verdadeira: células DRAM perdem carga e requerem renovação. Incorreta. A terceira é verdadeira por definição da flash não volátil especificada. Incorreta. A primeira e terceira são verdadeiras e a segunda é falsa; SRAM não é armazenamento persistente.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Volatilidade, mecanismo de retenção e possibilidade de regravação são propriedades distintas.",
+              "metodologia": "Referências consultadas no banco: Q-REAL-INF-EPTC-2026-31; Q-REAL-INF-UFAC-2026-011. A EPTC pergunta sobre perda em RAM e a UFAC sobre refresh; aqui são quatro afirmações independentes sobre DRAM, SRAM e flash, incluindo regravação e alimentação.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: V F V V: DRAM requer refresh; SRAM usual perde estado sem energia; flash é não volátil e pode ser regravável. Exige analisar as condições do cenário e distinguir as consequências das alternativas.",
+              "originalidade": "A EPTC pergunta sobre perda em RAM e a UFAC sobre refresh; aqui são quatro afirmações independentes sobre DRAM, SRAM e flash, incluindo regravação e alimentação. Triagem textual com os 239 registros dos quatro módulos/coleções reais de Informática e as 28 propostas sem duplicidade exata ou similaridade de trigramas ≥ 0,55; verificação cumulativa de todas as disciplinas pelo CI.",
+              "curriculo": "INF-02-002; vfseq; Interpretar detalhe relevante de Memórias RAM, ROM e cache; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "V F V V: DRAM requer refresh; SRAM usual perde estado sem energia; flash é não volátil e pode ser regravável.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "A EPTC pergunta sobre perda em RAM e a UFAC sobre refresh; aqui são quatro afirmações independentes sobre DRAM, SRAM e flash, incluindo regravação e alimentação.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; ambas são voláteis no contexto.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-02-lessons.js; aula INF-02-002; Referências metodológicas (não fontes teóricas): Q-REAL-INF-EPTC-2026-31; Q-REAL-INF-UFAC-2026-011"
+          }
+        },
+        {
+          "planoId": "2F-INF-02-06",
+          "id": "Q-INF-02-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Paralelismo: 12+24+6+10=52. Entrada mais rápida: 6+48+10=64. O primeiro ganho é maior.",
+              "distratores": "Aplicar aceleração de um recurso ao fluxo completo. Incorreta. A etapa serial não pode ser dividida nas condições dadas. Incorreta. Apenas os 12 s de entrada caem à metade; as demais etapas somam 58 s. Incorreta. O enunciado informa parcela perfeitamente paralelizável, que reduz seu tempo. Incorreta. Os ganhos incidem sobre parcelas distintas: 18 s e 6 s, não são equivalentes.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Separar etapas e parcelas serial/paralela permite calcular o ganho máximo contextual.",
+              "metodologia": "Referências consultadas no banco: Q-REAL-INF-UFAC-2026-011. A UFAC compara componentes em proposições técnicas; o cenário novo calcula e contrapõe duas intervenções com parcela serial, paralela e E/S.",
+              "dificuldade": "Integrar conceitos em etapas: Paralelismo: 12+24+6+10=52. Entrada mais rápida: 6+48+10=64. O primeiro ganho é maior. Exige analisar as condições do cenário e distinguir as consequências das alternativas.",
+              "originalidade": "A UFAC compara componentes em proposições técnicas; o cenário novo calcula e contrapõe duas intervenções com parcela serial, paralela e E/S. Triagem textual com os 239 registros dos quatro módulos/coleções reais de Informática e as 28 propostas sem duplicidade exata ou similaridade de trigramas ≥ 0,55; verificação cumulativa de todas as disciplinas pelo CI.",
+              "curriculo": "INF-02-001; classica; Integrar Processadores, núcleos e execução de instruções a Periféricos de entrada, saída e dispositivos híbridos em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Paralelismo: 12+24+6+10=52. Entrada mais rápida: 6+48+10=64. O primeiro ganho é maior.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "A UFAC compara componentes em proposições técnicas; o cenário novo calcula e contrapõe duas intervenções com parcela serial, paralela e E/S.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "57 s, ainda inferior a 64 s.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-02-lessons.js; aula INF-02-001; Intel, desempenho, RAM e armazenamento — https://www.intel.com/content/www/us/en/tech-tips-and-tricks/computer-running-slow.html; Referências metodológicas (não fontes teóricas): Q-REAL-INF-UFAC-2026-011"
+          }
+        },
+        {
+          "planoId": "2F-INF-02-07",
+          "id": "Q-INF-02-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "13 GB de demanda e 8 GB físicos indicam pressão de memória; 20 GB livres não acomodam 100 GB. Combinar RAM e SSD atende às dimensões distintas.",
+              "distratores": "Somar capacidades de memória e armazenamento como se fossem intercambiáveis. Incorreta. SSD é armazenamento não volátil; memória virtual pode usar disco, mas não converte capacidade em RAM física. Incorreta. RAM convencional é volátil; não satisfaz guarda persistente dos arquivos após desligamento. Incorreta. SSD pode reduzir o custo de paginação, mas não aumenta a RAM física, nem assegura eliminação de faltas de página. Incorreta. Cache de CPU é recurso distinto, pequeno e volátil; configuração de SO não cria armazenamento persistente dessa natureza.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. RAM mantém conjunto ativo; SSD/HDD guardam dados não voláteis e podem servir à paginação; cache não substitui nenhum desses recursos.",
+              "metodologia": "Referências consultadas no banco: Q-REAL-INF-CRAPR-2026-19; Q-REAL-INF-UFAC-2026-011. Não repete identificação de USB ou definição de DRAM: exige satisfazer simultaneamente demanda ativa de memória e espaço persistente, com limitações quantificadas.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: 13 GB de demanda e 8 GB físicos indicam pressão de memória; 20 GB livres não acomodam 100 GB. Combinar RAM e SSD atende às dimensões distintas. Exige analisar as condições do cenário e distinguir as consequências das alternativas.",
+              "originalidade": "Não repete identificação de USB ou definição de DRAM: exige satisfazer simultaneamente demanda ativa de memória e espaço persistente, com limitações quantificadas. Triagem textual com os 239 registros dos quatro módulos/coleções reais de Informática e as 28 propostas sem duplicidade exata ou similaridade de trigramas ≥ 0,55; verificação cumulativa de todas as disciplinas pelo CI.",
+              "curriculo": "INF-02-003; classica; Resolver situação nova sobre HDD, SSD, armazenamento interno e externo articulada a Memórias RAM, ROM e cache em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "13 GB de demanda e 8 GB físicos indicam pressão de memória; 20 GB livres não acomodam 100 GB. Combinar RAM e SSD atende às dimensões distintas.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Não repete identificação de USB ou definição de DRAM: exige satisfazer simultaneamente demanda ativa de memória e espaço persistente, com limitações quantificadas.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; o requisito persistente continua separado.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-02-lessons.js; aula INF-02-003; Microsoft Learn, memória virtual e física — https://learn.microsoft.com/en-us/windows/win32/memory/virtual-address-space-and-physical-storage; Intel, desempenho, RAM e armazenamento — https://www.intel.com/content/www/us/en/tech-tips-and-tricks/computer-running-slow.html; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CRAPR-2026-19; Q-REAL-INF-UFAC-2026-011"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-031",
+      "disciplina": "inf",
+      "modulos": [
+        "INF-03",
+        "INF-04"
+      ],
+      "arquivos": [
+        "disciplinas/inf/js/data/expansao-2f/dif-031.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-INF-03-01",
+          "id": "Q-INF-03-003-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A Lupa é recurso de interação; instalação com elevação requer autorização da TI. Não há motivo para promover a conta.",
+              "distratores": "Confundir mudança visual ou de interação com concessão de direitos. Incorreta. O uso normal da Lupa não requer transformar permanentemente a conta padrão em administradora. Incorreta. Narrador é leitor de tela e não fornece credenciais nem modifica direitos. Incorreta. UAC controla elevação; desativá-lo não é requisito para ampliação e não concede privilégios a uma conta padrão. Incorreta. Áreas de trabalho virtuais organizam janelas na mesma sessão, não alteram o tipo de conta.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Recursos de acessibilidade e privilégios administrativos são independentes.",
+              "metodologia": "Referências consultadas no banco: Q-REAL-INF-FAFIPA-2026-11-L05. A FAFIPA examina comandos do CMD; aqui o problema é separar adaptação visual da autorização administrativa e identificar controles independentes.",
+              "dificuldade": "Diferenciar conceitos próximos: A Lupa é recurso de interação; instalação com elevação requer autorização da TI. Não há motivo para promover a conta. Exige analisar as condições do cenário e distinguir as consequências das alternativas.",
+              "originalidade": "A FAFIPA examina comandos do CMD; aqui o problema é separar adaptação visual da autorização administrativa e identificar controles independentes. Triagem textual com os 239 registros dos quatro módulos/coleções reais de Informática e as 28 propostas sem duplicidade exata ou similaridade de trigramas ≥ 0,55; verificação cumulativa de todas as disciplinas pelo CI.",
+              "curriculo": "INF-03-003; classica; Contrastar Configurações, contas de usuário e acessibilidade com conceito próximo (Área de trabalho, janelas, barra de tarefas e menu Iniciar); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "A Lupa é recurso de interação; instalação com elevação requer autorização da TI. Não há motivo para promover a conta.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "A FAFIPA examina comandos do CMD; aqui o problema é separar adaptação visual da autorização administrativa e identificar controles independentes.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; preferências visuais não concedem autorização.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-03-lessons.js; aula INF-03-003; Microsoft Support, configurações do Windows — https://support.microsoft.com/en-us/windows/experience/exploring-windows-settings; Microsoft Support, UAC — https://support.microsoft.com/en-us/windows/security/user-account-control-settings; Referências metodológicas (não fontes teóricas): Q-REAL-INF-FAFIPA-2026-11-L05"
+          }
+        },
+        {
+          "planoId": "2F-INF-03-02",
+          "id": "Q-INF-03-001-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Snap permite coexistência visual; Win+D mostra e restaura a área de trabalho, sem fechar janelas.",
+              "distratores": "Confundir ocultação temporária, encerramento e fixação. Incorreta. Áreas separadas não atendem à visualização simultânea descrita; Win+L bloqueia a sessão. Incorreta. Alt+F4 fecha a janela ativa, podendo perder estado não salvo; Win+D não reabre programas encerrados. Incorreta. Fixação oferece acesso rápido, não define automaticamente layout de janelas. Incorreta. Win+E abre o Explorador e Ctrl+W fecha janela ou guia conforme aplicativo, sem restaurar o arranjo.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Organização espacial das janelas e acesso à área de trabalho são operações distintas.",
+              "metodologia": "Referências consultadas no banco: Q-REAL-INF-EPTC-2026-38; Q-REAL-INF-FAFIPA-2026-11-L05. A EPTC diferencia área de trabalho e janelas; aqui o objetivo é arranjo simultâneo seguido de ocultação reversível, exigindo combinação de recursos.",
+              "dificuldade": "Aplicar em contexto inédito: Snap permite coexistência visual; Win+D mostra e restaura a área de trabalho, sem fechar janelas. Exige analisar as condições do cenário e distinguir as consequências das alternativas.",
+              "originalidade": "A EPTC diferencia área de trabalho e janelas; aqui o objetivo é arranjo simultâneo seguido de ocultação reversível, exigindo combinação de recursos. Triagem textual com os 239 registros dos quatro módulos/coleções reais de Informática e as 28 propostas sem duplicidade exata ou similaridade de trigramas ≥ 0,55; verificação cumulativa de todas as disciplinas pelo CI.",
+              "curriculo": "INF-03-001; classica; Selecionar aplicação válida de Área de trabalho, janelas, barra de tarefas e menu Iniciar em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Snap permite coexistência visual; Win+D mostra e restaura a área de trabalho, sem fechar janelas.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "A EPTC diferencia área de trabalho e janelas; aqui o objetivo é arranjo simultâneo seguido de ocultação reversível, exigindo combinação de recursos.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; Alt+Tab pode atender à alternância, não à comparação lado a lado.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-03-lessons.js; aula INF-03-001; Microsoft Support, multitarefa — https://support.microsoft.com/pt-br/windows/experience/how-to-multitask-in-windows; Microsoft Support, atalhos do Windows — https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows; Referências metodológicas (não fontes teóricas): Q-REAL-INF-EPTC-2026-38; Q-REAL-INF-FAFIPA-2026-11-L05"
+          }
+        },
+        {
+          "planoId": "2F-INF-03-03",
+          "id": "Q-INF-03-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Sem resposta e disco elevado não provam causa; verificar progresso, preservar exportador e encerrar só a tarefa travada se necessário.",
+              "distratores": "Tomar consumo elevado como prova causal ou confundir finalizar com desinstalar. Incorreta. Uso de disco não identifica por si só a causa; finalizar exportador pode interromper seu trabalho e não garante gravação. Incorreta. Finalizar tarefa encerra execução, não equivale a desinstalar o aplicativo. Incorreta. Reiniciar pode interromper ambos e recuperação automática não é garantia universal. Incorreta. Prioridade altera condições de escalonamento, mas não demonstra causalidade entre processos.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Monitorar, diagnosticar e encerrar processos são operações distintas; encerramento pode afetar dados em memória.",
+              "metodologia": "Referências consultadas no banco: Q-REAL-INF-CRT-RS-2026-038; Q-REAL-INF-FAFIPA-2026-11-L05. O CRT-RS pergunta a ação de finalizar uma tarefa; o novo cenário exige primeiro avaliar salvamento, preservar exportação independente e não inferir causa pelo disco.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: Sem resposta e disco elevado não provam causa; verificar progresso, preservar exportador e encerrar só a tarefa travada se necessário. Exige analisar as condições do cenário e distinguir as consequências das alternativas.",
+              "originalidade": "O CRT-RS pergunta a ação de finalizar uma tarefa; o novo cenário exige primeiro avaliar salvamento, preservar exportação independente e não inferir causa pelo disco. Triagem textual com os 239 registros dos quatro módulos/coleções reais de Informática e as 28 propostas sem duplicidade exata ou similaridade de trigramas ≥ 0,55; verificação cumulativa de todas as disciplinas pelo CI.",
+              "curriculo": "INF-03-004; classica; Examinar limites, requisitos ou caso-limite pertinente a Instalação, aplicativos, processos e Gerenciador de Tarefas; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Sem resposta e disco elevado não provam causa; verificar progresso, preservar exportador e encerrar só a tarefa travada se necessário.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "O CRT-RS pergunta a ação de finalizar uma tarefa; o novo cenário exige primeiro avaliar salvamento, preservar exportação independente e não inferir causa pelo disco.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Salvar e verificar o documento antes de considerar medidas mais intrusivas.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-03-lessons.js; aula INF-03-004; Microsoft Support, atalhos do Windows — https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows; Intel, desempenho, RAM e armazenamento — https://www.intel.com/content/www/us/en/tech-tips-and-tricks/computer-running-slow.html; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CRT-RS-2026-038; Q-REAL-INF-FAFIPA-2026-11-L05"
+          }
+        },
+        {
+          "planoId": "2F-INF-03-04",
+          "id": "Q-INF-03-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I e III verdadeiras; II falsa: descartar aviso não comprova instalação. Consultar estados efetivos.",
+              "distratores": "Confundir ausência de alerta com resolução técnica. Incorreta. I é válida, mas II atribui à dispensa de aviso uma ação de instalação inexistente. Incorreta. III procede; II continua falsa, pois o estado deve ser consultado no Windows Update. Incorreta. II é falsa: fechar uma notificação não modifica necessariamente o estado de instalação. Incorreta. II impede a validade do conjunto, apesar de I e III corretas.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Horário ativo, notificações e estado de atualização ou proteção não são equivalentes.",
+              "metodologia": "Referências consultadas no banco: Q-REAL-INF-FAFIPA-2026-17; Q-REAL-INF-CRAPR-2026-16. A FAFIPA pede comando SFC; este item trata agendamento, estado de instalação e remediação de ameaça mediante três proposições condicionadas.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I e III verdadeiras; II falsa: descartar aviso não comprova instalação. Consultar estados efetivos. Exige analisar as condições do cenário e distinguir as consequências das alternativas.",
+              "originalidade": "A FAFIPA pede comando SFC; este item trata agendamento, estado de instalação e remediação de ameaça mediante três proposições condicionadas. Triagem textual com os 239 registros dos quatro módulos/coleções reais de Informática e as 28 propostas sem duplicidade exata ou similaridade de trigramas ≥ 0,55; verificação cumulativa de todas as disciplinas pelo CI.",
+              "curriculo": "INF-03-005; afirmacoes; Julgar proposições sobre Atualizações, notificações e recursos de segurança do Windows 11, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I e III verdadeiras; II falsa: descartar aviso não comprova instalação. Consultar estados efetivos.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "A FAFIPA pede comando SFC; este item trata agendamento, estado de instalação e remediação de ameaça mediante três proposições condicionadas.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Consultar estado e histórico do Windows Update.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-03-lessons.js; aula INF-03-005; Microsoft Support, horário ativo — https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/keep-your-pc-up-to-date-with-active-hours; Microsoft Support, configurações do Windows — https://support.microsoft.com/en-us/windows/experience/exploring-windows-settings; Referências metodológicas (não fontes teóricas): Q-REAL-INF-FAFIPA-2026-17; Q-REAL-INF-CRAPR-2026-16"
+          }
+        },
+        {
+          "planoId": "2F-INF-03-05",
+          "id": "Q-INF-03-002-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "V V F V: Ctrl+V cola item atual; Win+V seleciona histórico; itens fixados não somem em Limpar tudo; Win+L bloqueia.",
+              "distratores": "Presumir que toda limpeza ou bloqueio elimina todos os dados copiados. Incorreta. A segunda proposição é verdadeira e a terceira falsa: histórico permite seleção e itens fixados são exceção à limpeza geral. Incorreta. A primeira é verdadeira para a operação de colar normalmente suportada pelo aplicativo de destino. Incorreta. A terceira é falsa e a quarta verdadeira; bloqueio de sessão não é limpeza de histórico. Incorreta. A primeira e segunda são verdadeiras, enquanto a terceira ignora os itens fixados.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Histórico da área de transferência difere do conteúdo corrente e pode manter itens fixados.",
+              "metodologia": "Referências consultadas no banco: Q-REAL-INF-CRAPR-2026-16. A referência CRA-PR usa atalhos e Segurança do Windows; a nova sequência testa conteúdo corrente, histórico, item fixado e bloqueio, sem repetir os comandos daquela combinação.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: V V F V: Ctrl+V cola item atual; Win+V seleciona histórico; itens fixados não somem em Limpar tudo; Win+L bloqueia. Exige analisar as condições do cenário e distinguir as consequências das alternativas.",
+              "originalidade": "A referência CRA-PR usa atalhos e Segurança do Windows; a nova sequência testa conteúdo corrente, histórico, item fixado e bloqueio, sem repetir os comandos daquela combinação. Triagem textual com os 239 registros dos quatro módulos/coleções reais de Informática e as 28 propostas sem duplicidade exata ou similaridade de trigramas ≥ 0,55; verificação cumulativa de todas as disciplinas pelo CI.",
+              "curriculo": "INF-03-002; vfseq; Interpretar detalhe relevante de Pesquisa, atalhos, área de transferência e janelas; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "V V F V: Ctrl+V cola item atual; Win+V seleciona histórico; itens fixados não somem em Limpar tudo; Win+L bloqueia.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "A referência CRA-PR usa atalhos e Segurança do Windows; a nova sequência testa conteúdo corrente, histórico, item fixado e bloqueio, sem repetir os comandos daquela combinação.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; remover explicitamente o item fixado e observar políticas de retenção.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-03-lessons.js; aula INF-03-002; Microsoft Support, área de transferência — https://support.microsoft.com/pt-br/windows/apps/using-the-clipboard; Microsoft Support, atalhos do Windows — https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CRAPR-2026-16"
+          }
+        },
+        {
+          "planoId": "2F-INF-03-06",
+          "id": "Q-INF-03-003-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Ajustar tamanho do texto resolve legibilidade e fixar aplicativo garante acesso posterior, inclusive com janela fechada, sem alterar privilégios.",
+              "distratores": "Confundir ajuste visual, fixação e manutenção de uma janela aberta. Incorreta. Minimizar preserva uma janela em execução; não equivale a fixar o aplicativo para uso posterior. Incorreta. Personalização de acessibilidade e fixação ordinária não exigem promoção da conta nas condições dadas. Incorreta. Conta compartilhada viola a individualização, e manter execução em outras sessões não atende à restrição. Incorreta. Resolução não é sinônimo de tamanho de texto; uso recente de aplicativo não implica fixação automática.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Configurações de acessibilidade e fixação na barra de tarefas cumprem objetivos distintos dentro da sessão.",
+              "metodologia": "Referências consultadas no banco: Q-REAL-INF-FAFIPA-2026-11-L05. A FAFIPA trata comandos; o novo cenário integra ajuste do tamanho do texto e fixação de aplicativo na sessão individual, sem promover privilégios.",
+              "dificuldade": "Integrar conceitos em etapas: Ajustar tamanho do texto resolve legibilidade e fixar aplicativo garante acesso posterior, inclusive com janela fechada, sem alterar privilégios. Exige analisar as condições do cenário e distinguir as consequências das alternativas.",
+              "originalidade": "A FAFIPA trata comandos; o novo cenário integra ajuste do tamanho do texto e fixação de aplicativo na sessão individual, sem promover privilégios. Triagem textual com os 239 registros dos quatro módulos/coleções reais de Informática e as 28 propostas sem duplicidade exata ou similaridade de trigramas ≥ 0,55; verificação cumulativa de todas as disciplinas pelo CI.",
+              "curriculo": "INF-03-003; classica; Integrar Configurações, contas de usuário e acessibilidade a Área de trabalho, janelas, barra de tarefas e menu Iniciar em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Ajustar tamanho do texto resolve legibilidade e fixar aplicativo garante acesso posterior, inclusive com janela fechada, sem alterar privilégios.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "A FAFIPA trata comandos; o novo cenário integra ajuste do tamanho do texto e fixação de aplicativo na sessão individual, sem promover privilégios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; remove-se o acesso fixado, não o programa.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-03-lessons.js; aula INF-03-003; Microsoft Support, tamanho do texto — https://support.microsoft.com/en-us/windows/experience/change-the-size-of-text-in-windows; Microsoft Support, barra de tarefas — https://support.microsoft.com/en-us/windows/experience/personalization/customize-the-taskbar-in-windows; Referências metodológicas (não fontes teóricas): Q-REAL-INF-FAFIPA-2026-11-L05"
+          }
+        },
+        {
+          "planoId": "2F-INF-03-07",
+          "id": "Q-INF-03-001-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Win+Tab oferece seleção da área e janela em execução. Bloqueio, abertura por ícone e fechamento não garantem esse resultado.",
+              "distratores": "Confundir área virtual com nova conta, bloqueio ou nova execução. Incorreta. Win+E abre o Explorador de Arquivos e não seleciona a janela de auditoria arbitrária. Incorreta. Bloquear protege a sessão, sem ser comando de seleção de área virtual. Incorreta. Win+D mostra área de trabalho; abrir por ícone pode iniciar outra instância, dependendo do aplicativo. Incorreta. Alt+F4 fecha a janela ativa, não transfere janela a outra área.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Áreas virtuais organizam janelas dentro da mesma sessão; Visão de Tarefas gerencia essa organização.",
+              "metodologia": "Referências consultadas no banco: Q-REAL-INF-CRA-MG-2026-017; Q-REAL-INF-FAFIPA-2026-11-L05. O CRA-MG identifica nome de recurso virtual; aqui é necessário recuperar janela existente na área correta e evitar abertura de nova instância ou bloqueio.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: Win+Tab oferece seleção da área e janela em execução. Bloqueio, abertura por ícone e fechamento não garantem esse resultado. Exige analisar as condições do cenário e distinguir as consequências das alternativas.",
+              "originalidade": "O CRA-MG identifica nome de recurso virtual; aqui é necessário recuperar janela existente na área correta e evitar abertura de nova instância ou bloqueio. Triagem textual com os 239 registros dos quatro módulos/coleções reais de Informática e as 28 propostas sem duplicidade exata ou similaridade de trigramas ≥ 0,55; verificação cumulativa de todas as disciplinas pelo CI.",
+              "curriculo": "INF-03-001; classica; Resolver situação nova sobre Área de trabalho, janelas, barra de tarefas e menu Iniciar articulada a Pesquisa, atalhos, área de transferência e janelas em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Win+Tab oferece seleção da área e janela em execução. Bloqueio, abertura por ícone e fechamento não garantem esse resultado.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "O CRA-MG identifica nome de recurso virtual; aqui é necessário recuperar janela existente na área correta e evitar abertura de nova instância ou bloqueio.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; trata-se de organização da mesma sessão.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-03-lessons.js; aula INF-03-001; Microsoft Support, multitarefa — https://support.microsoft.com/pt-br/windows/experience/how-to-multitask-in-windows; Microsoft Support, atalhos do Windows — https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows; Referências metodológicas (não fontes teóricas): Q-REAL-INF-CRA-MG-2026-017; Q-REAL-INF-FAFIPA-2026-11-L05"
+          }
+        },
+        {
+          "planoId": "2F-INF-04-01",
+          "id": "Q-INF-04-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Os arquivos possuem mesmo nome, mas caminhos diferentes; acessar explicitamente a pasta 2026 seleciona o pretendido.",
+              "distratores": "Usar nome ou extensão como identificador global. Incorreta. O mesmo nome pode ocorrer em pastas distintas e não prova igualdade do conteúdo. Incorreta. Modificar aplicativo padrão não move arquivos nem seleciona uma pasta específica. Incorreta. Um nome sem caminho não identifica inequivocamente a ocorrência quando há homônimos. Incorreta. Renomear pode gerar conflito e altera a organização; não identifica o arquivo originalmente solicitado.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Caminho, nome, extensão, conteúdo e aplicativo associado são atributos distintos.",
+              "metodologia": "Referências consultadas no banco: Q-REAL-INF-UFPR-2026-22; Q-REAL-INF-UNIFAP-2026-13. A UFPR pede passos para copiar pasta; aqui a decisão depende de caminhos completos de documentos homônimos e do papel da associação.",
+              "dificuldade": "Diferenciar conceitos próximos: Os arquivos possuem mesmo nome, mas caminhos diferentes; acessar explicitamente a pasta 2026 seleciona o pretendido. Exige analisar as condições do cenário e distinguir as consequências das alternativas.",
+              "originalidade": "A UFPR pede passos para copiar pasta; aqui a decisão depende de caminhos completos de documentos homônimos e do papel da associação. Triagem textual com os 239 registros dos quatro módulos/coleções reais de Informática e as 28 propostas sem duplicidade exata ou similaridade de trigramas ≥ 0,55; verificação cumulativa de todas as disciplinas pelo CI.",
+              "curriculo": "INF-04-001; classica; Contrastar Explorador de Arquivos: navegação, caminhos e pastas com conceito próximo (Extensões, formatos, propriedades e associações de arquivos); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Os arquivos possuem mesmo nome, mas caminhos diferentes; acessar explicitamente a pasta 2026 seleciona o pretendido.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "A UFPR pede passos para copiar pasta; aqui a decisão depende de caminhos completos de documentos homônimos e do papel da associação.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; tamanho é apenas uma propriedade.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-04-lessons.js; aula INF-04-001; Microsoft Support, Explorador — https://support.microsoft.com/pt-br/windows/experience/fileexplorer/file-explorer-in-windows; Microsoft Support, extensões — https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/common-file-name-extensions-in-windows; Referências metodológicas (não fontes teóricas): Q-REAL-INF-UFPR-2026-22; Q-REAL-INF-UNIFAP-2026-13"
+          }
+        },
+        {
+          "planoId": "2F-INF-04-02",
+          "id": "Q-INF-04-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Exportar produz estrutura PDF real. Renomear, associar, ocultar extensão ou compactar não convertem formato.",
+              "distratores": "Confundir associação, visibilidade e conversão efetiva. Incorreta. Renomear altera o rótulo, não a estrutura interna; um leitor PDF pode rejeitar o arquivo. Incorreta. Associação controla abertura por padrão, sem conversão do conteúdo. Incorreta. Um ZIP agrupa ou compacta dados; renomeá-lo não produz estrutura PDF. Incorreta. A configuração de exibição muda a apresentação do nome, não seus dados nem sua extensão real.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Extensão é um indicador do formato, não um mecanismo de conversão.",
+              "metodologia": "Referências consultadas no banco: Q-REAL-INF-UNIFAP-2026-15-L05; Q-REAL-INF-CASAN-2026-30. A UNIFAP trata operações de pastas; a situação nova exige converter formato via exportação, distinguindo extensão, associação e compactação.",
+              "dificuldade": "Aplicar em contexto inédito: Exportar produz estrutura PDF real. Renomear, associar, ocultar extensão ou compactar não convertem formato. Exige analisar as condições do cenário e distinguir as consequências das alternativas.",
+              "originalidade": "A UNIFAP trata operações de pastas; a situação nova exige converter formato via exportação, distinguindo extensão, associação e compactação. Triagem textual com os 239 registros dos quatro módulos/coleções reais de Informática e as 28 propostas sem duplicidade exata ou similaridade de trigramas ≥ 0,55; verificação cumulativa de todas as disciplinas pelo CI.",
+              "curriculo": "INF-04-003; classica; Selecionar aplicação válida de Extensões, formatos, propriedades e associações de arquivos em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Exportar produz estrutura PDF real. Renomear, associar, ocultar extensão ou compactar não convertem formato.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "A UNIFAP trata operações de pastas; a situação nova exige converter formato via exportação, distinguindo extensão, associação e compactação.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; verificar a paginação e o conteúdo exportado.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-04-lessons.js; aula INF-04-003; Microsoft Support, extensões — https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/common-file-name-extensions-in-windows; Microsoft Support, aplicativos padrão — https://support.microsoft.com/en-au/windows/apps/change-default-apps-in-windows; Referências metodológicas (não fontes teóricas): Q-REAL-INF-UNIFAP-2026-15-L05; Q-REAL-INF-CASAN-2026-30"
+          }
+        },
+        {
+          "planoId": "2F-INF-04-03",
+          "id": "Q-INF-04-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "5+3=8 resultados de 18+12=30 itens; 22 não correspondem. Ordenação não move nem exclui.",
+              "distratores": "Inferir exclusão ou movimentação a partir de lista filtrada. Incorreta. Ordenar rearranja a lista exibida sem executar movimentação ou exclusão. Incorreta. O enunciado inclui subpastas; excluir seus resultados contraria o escopo definido. Incorreta. Filtrar ou pesquisar não apaga arquivos que não aparecem na lista. Incorreta. Extensão em comum indica tipo presumido, não conteúdo textual idêntico.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Pesquisa tem escopo e critério; ordenação muda apresentação, não armazenamento.",
+              "metodologia": "Referências consultadas no banco: Q-REAL-INF-UNIFAP-2026-15; Q-REAL-INF-CRAPR-2026-17. A UNIFAP examina criação e movimentação; aqui interpreta resultado de consulta em árvore, escopo, contagem e ordenação sem exclusão.",
+              "dificuldade": "Analisar condições, limites ou casos-limite: 5+3=8 resultados de 18+12=30 itens; 22 não correspondem. Ordenação não move nem exclui. Exige analisar as condições do cenário e distinguir as consequências das alternativas.",
+              "originalidade": "A UNIFAP examina criação e movimentação; aqui interpreta resultado de consulta em árvore, escopo, contagem e ordenação sem exclusão. Triagem textual com os 239 registros dos quatro módulos/coleções reais de Informática e as 28 propostas sem duplicidade exata ou similaridade de trigramas ≥ 0,55; verificação cumulativa de todas as disciplinas pelo CI.",
+              "curriculo": "INF-04-004; classica; Examinar limites, requisitos ou caso-limite pertinente a Pesquisa, classificação, visualização e organização; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "5+3=8 resultados de 18+12=30 itens; 22 não correspondem. Ordenação não move nem exclui.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "A UNIFAP examina criação e movimentação; aqui interpreta resultado de consulta em árvore, escopo, contagem e ordenação sem exclusão.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Cinco, pelas premissas.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-04-lessons.js; aula INF-04-004; Microsoft Support, Explorador — https://support.microsoft.com/pt-br/windows/experience/fileexplorer/file-explorer-in-windows; Referências metodológicas (não fontes teóricas): Q-REAL-INF-UNIFAP-2026-15; Q-REAL-INF-CRAPR-2026-17"
+          }
+        },
+        {
+          "planoId": "2F-INF-04-04",
+          "id": "Q-INF-04-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I e III verdadeiras; II falsa: Lixeira não seleciona versão existente em ZIP.",
+              "distratores": "Tratar Lixeira como sistema de versionamento ou atalho como cópia integral. Incorreta. I procede, mas Lixeira restaura o item excluído, não seleciona automaticamente conteúdo de ZIP independente. Incorreta. III é válida; II é falsa pois o ZIP não determina a versão do arquivo na Lixeira. Incorreta. II é falsa: a versão restaurada é a excluída, não necessariamente a arquivada separadamente. Incorreta. II invalida o conjunto apesar de I e III corretas.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Atalho, arquivo excluído e cópia compactada representam objetos distintos.",
+              "metodologia": "Referências consultadas no banco: Q-REAL-INF-UFPR-2026-22; Q-REAL-INF-CRAPR-2026-16. A UFPR pede copiar pasta; o item novo julga atalho, restauração e extração de arquivo histórico independente.",
+              "dificuldade": "Julgar proposições parcialmente corretas: I e III verdadeiras; II falsa: Lixeira não seleciona versão existente em ZIP. Exige analisar as condições do cenário e distinguir as consequências das alternativas.",
+              "originalidade": "A UFPR pede copiar pasta; o item novo julga atalho, restauração e extração de arquivo histórico independente. Triagem textual com os 239 registros dos quatro módulos/coleções reais de Informática e as 28 propostas sem duplicidade exata ou similaridade de trigramas ≥ 0,55; verificação cumulativa de todas as disciplinas pelo CI.",
+              "curriculo": "INF-04-005; afirmacoes; Julgar proposições sobre Lixeira, atalhos, compactação e restauração de arquivos, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I e III verdadeiras; II falsa: Lixeira não seleciona versão existente em ZIP.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "A UFPR pede copiar pasta; o item novo julga atalho, restauração e extração de arquivo histórico independente.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; apenas restabelece a referência.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-04-lessons.js; aula INF-04-005; Microsoft Support, compactação — https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/zip-and-unzip-files; Microsoft Support, recuperação de arquivos — https://support.microsoft.com/pt-br/windows/experience/backup-recovery/windows-file-recovery; Referências metodológicas (não fontes teóricas): Q-REAL-INF-UFPR-2026-22; Q-REAL-INF-CRAPR-2026-16"
+          }
+        },
+        {
+          "planoId": "2F-INF-04-05",
+          "id": "Q-INF-04-002-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "V F V V: cópia mantém Origem, movimentação remove a cópia de Revisao, Entrega passa a contê-la, renomeação é independente.",
+              "distratores": "Acompanhar somente o nome, sem distinguir qual cópia foi movimentada. Incorreta. A segunda é falsa porque o recorte move a cópia; a quarta é verdadeira porque os arquivos são independentes. Incorreta. A primeira é verdadeira: copiar não remove a origem e a movimentação posterior incidiu sobre Revisao. Incorreta. A terceira é verdadeira após a colagem concluída em Entrega. Incorreta. A primeira e terceira são verdadeiras, a segunda falsa; os locais devem ser rastreados operação por operação.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Copiar cria outro arquivo; mover altera o local do objeto selecionado; renomear afeta o objeto escolhido.",
+              "metodologia": "Referências consultadas no banco: Q-REAL-INF-UNIFAP-2026-15; Q-REAL-INF-QC-4397404-L09. A UNIFAP aborda afirmações gerais sobre copiar e mover; aqui rastreia dois arquivos homônimos após operações consecutivas em três locais.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos: V F V V: cópia mantém Origem, movimentação remove a cópia de Revisao, Entrega passa a contê-la, renomeação é independente. Exige analisar as condições do cenário e distinguir as consequências das alternativas.",
+              "originalidade": "A UNIFAP aborda afirmações gerais sobre copiar e mover; aqui rastreia dois arquivos homônimos após operações consecutivas em três locais. Triagem textual com os 239 registros dos quatro módulos/coleções reais de Informática e as 28 propostas sem duplicidade exata ou similaridade de trigramas ≥ 0,55; verificação cumulativa de todas as disciplinas pelo CI.",
+              "curriculo": "INF-04-002; vfseq; Interpretar detalhe relevante de Criar, renomear, selecionar, copiar, mover e excluir; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "V F V V: cópia mantém Origem, movimentação remove a cópia de Revisao, Entrega passa a contê-la, renomeação é independente.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "A UNIFAP aborda afirmações gerais sobre copiar e mover; aqui rastreia dois arquivos homônimos após operações consecutivas em três locais.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não, considerando arquivos locais independentes.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-04-lessons.js; aula INF-04-002; Microsoft Support, atalhos do Windows — https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows; Microsoft Support, Explorador — https://support.microsoft.com/pt-br/windows/experience/fileexplorer/file-explorer-in-windows; Referências metodológicas (não fontes teóricas): Q-REAL-INF-UNIFAP-2026-15; Q-REAL-INF-QC-4397404-L09"
+          }
+        },
+        {
+          "planoId": "2F-INF-04-06",
+          "id": "Q-INF-04-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Selecionar caminho correto e usar Abrir com só uma vez preserva CSV e aplicativo padrão.",
+              "distratores": "Usar mudança global de associação quando se exige ação pontual. Incorreta. Aplicativo padrão é associado ao tipo ou extensão, não automaticamente ao diretório específico. Incorreta. Alterar extensão não converte o conteúdo CSV em estrutura XLSX. Incorreta. Criar outra planilha e excluir o CSV viola preservação do objeto solicitado. Incorreta. Fixar aplicativo cria acesso rápido, não associa um arquivo específico ao programa.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Caminho identifica o arquivo; abertura pontual com outro aplicativo não equivale à alteração de associação padrão ou conversão.",
+              "metodologia": "Referências consultadas no banco: Q-REAL-INF-UFPR-2026-22; Q-REAL-INF-CASAN-2026-26. A UFPR pede cópia de pasta; este cenário exige selecionar arquivo por caminho e abertura pontual sem alterar associação global ou formato.",
+              "dificuldade": "Integrar conceitos em etapas: Selecionar caminho correto e usar Abrir com só uma vez preserva CSV e aplicativo padrão. Exige analisar as condições do cenário e distinguir as consequências das alternativas.",
+              "originalidade": "A UFPR pede cópia de pasta; este cenário exige selecionar arquivo por caminho e abertura pontual sem alterar associação global ou formato. Triagem textual com os 239 registros dos quatro módulos/coleções reais de Informática e as 28 propostas sem duplicidade exata ou similaridade de trigramas ≥ 0,55; verificação cumulativa de todas as disciplinas pelo CI.",
+              "curriculo": "INF-04-001; classica; Integrar Explorador de Arquivos: navegação, caminhos e pastas a Extensões, formatos, propriedades e associações de arquivos em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Selecionar caminho correto e usar Abrir com só uma vez preserva CSV e aplicativo padrão.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "A UFPR pede cópia de pasta; este cenário exige selecionar arquivo por caminho e abertura pontual sem alterar associação global ou formato.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a associação padrão pode ser alterada.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-04-lessons.js; aula INF-04-001; Microsoft Support, aplicativos padrão — https://support.microsoft.com/en-au/windows/apps/change-default-apps-in-windows; Microsoft Support, Explorador — https://support.microsoft.com/pt-br/windows/experience/fileexplorer/file-explorer-in-windows; Referências metodológicas (não fontes teóricas): Q-REAL-INF-UFPR-2026-22; Q-REAL-INF-CASAN-2026-26"
+          }
+        },
+        {
+          "planoId": "2F-INF-04-07",
+          "id": "Q-INF-04-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O sufixo final .lnk identifica atalho, não PDF. ZIP não autentica. Validar origem e conteúdo e não executar referência desconhecida.",
+              "distratores": "Confiar em extensão intermediária ou assumir que ZIP é selo de segurança. Incorreta. O atalho aponta a um alvo e pode disparar ação diferente de abrir PDF; o nome intermediário não comprova seu conteúdo. Incorreta. Renomear não converte a estrutura de atalho em documento PDF. Incorreta. Compactação não valida origem nem garante ausência de conteúdo malicioso. Incorreta. Excluir o contêiner não elimina automaticamente arquivos já extraídos; Lixeira não é mecanismo de análise de segurança.",
+              "explicacoes": "Fundamento e aplicação específicos; cinco comentários individualizados, exemplo complementar e desafio resolvido. Nome completo, formato real, procedência e conteúdo de arquivo compactado precisam ser avaliados separadamente.",
+              "metodologia": "Referências consultadas no banco: Q-REAL-INF-UNIFAP-2026-15-L05; Q-REAL-INF-CASAN-2026-30. A UNIFAP examina operações genéricas do Explorador; este caso distingue sufixo final, atalho e ZIP, exigindo validação de origem antes de abrir.",
+              "dificuldade": "Resolver situação-problema e justificar escolha: O sufixo final .lnk identifica atalho, não PDF. ZIP não autentica. Validar origem e conteúdo e não executar referência desconhecida. Exige analisar as condições do cenário e distinguir as consequências das alternativas.",
+              "originalidade": "A UNIFAP examina operações genéricas do Explorador; este caso distingue sufixo final, atalho e ZIP, exigindo validação de origem antes de abrir. Triagem textual com os 239 registros dos quatro módulos/coleções reais de Informática e as 28 propostas sem duplicidade exata ou similaridade de trigramas ≥ 0,55; verificação cumulativa de todas as disciplinas pelo CI.",
+              "curriculo": "INF-04-003; classica; Resolver situação nova sobre Extensões, formatos, propriedades e associações de arquivos articulada a Lixeira, atalhos, compactação e restauração de arquivos em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "O sufixo final .lnk identifica atalho, não PDF. ZIP não autentica. Validar origem e conteúdo e não executar referência desconhecida.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "A UNIFAP examina operações genéricas do Explorador; este caso distingue sufixo final, atalho e ZIP, exigindo validação de origem antes de abrir.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; resolução no mesmo processo editorial, sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; validar procedência e seguir controles de segurança.",
+            "fonteConceitual": "disciplinas/inf/js/data/informatica/inf-04-lessons.js; aula INF-04-003; Microsoft Support, extensões — https://support.microsoft.com/en-us/windows/experience/storage-filemanagement/common-file-name-extensions-in-windows; Microsoft Support, compactação — https://support.microsoft.com/pt-br/windows/experience/storage-filemanagement/zip-and-unzip-files; Referências metodológicas (não fontes teóricas): Q-REAL-INF-UNIFAP-2026-15-L05; Q-REAL-INF-CASAN-2026-30"
+          }
+        }
+      ]
     }
   ]
 }
