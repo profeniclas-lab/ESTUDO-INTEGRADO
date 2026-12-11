@@ -328,6 +328,650 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-002",
+      "disciplina": "adm",
+      "modulos": [
+        "ADM-01",
+        "ADM-02"
+      ],
+      "arquivos": [
+        "js/data/expansao-2f/dif-002.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-ADM-01-01",
+          "id": "Q-ADM-01-002-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 93.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Os dados de localização estão ausentes; o sistema funciona. A coordenação planeja e a equipe confere. C distingue recurso de nível; A e E erram a causa e B e D confundem níveis.",
+              "distratores": "Confundir o suporte do dado com a informação necessária ou classificar toda atividade que afeta uma meta como estratégica. As cinco opções recebem justificativa distinta sobre o mecanismo do erro.",
+              "explicacoes": "Resolução com regra, condições e conclusão; cinco comentários, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-01-UFAC-2026-056. UFAC-056 contrasta conceitos por associação a exemplos; a nova questão exige identificar o gargalo informacional e ligar níveis a decisões, em vez da classificação isolada de recursos dos itens ADM-01-002.",
+              "dificuldade": "Exige diferenciar conceitos próximos; Os dados de localização estão ausentes; o sistema funciona. A coordenação planeja e a equipe confere. C distingue recurso de nível; A e E erram a causa e B e D confundem níveis.",
+              "originalidade": "UFAC-056 contrasta conceitos por associação a exemplos; a nova questão exige identificar o gargalo informacional e ligar níveis a decisões, em vez da classificação isolada de recursos dos itens ADM-01-002. Comparação qualitativa com os 85 registros dos dois módulos; triagem textual integral exigida no CI.",
+              "curriculo": "Aula ADM-01-002: Recursos organizacionais. Formato e foco do planejamento congelado."
+            },
+            "resolucaoIndependente": "Os dados de localização estão ausentes; o sistema funciona. A coordenação planeja e a equipe confere. C distingue recurso de nível; A e E erram a causa e B e D confundem níveis.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "UFAC-056 contrasta conceitos por associação a exemplos; a nova questão exige identificar o gargalo informacional e ligar níveis a decisões, em vez da classificação isolada de recursos dos itens ADM-01-002.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "o tecnológico, sem presumir que a única saída seja comprar equipamento.",
+            "fonteConceitual": "js/data/administracao/adm-01-lessons.js, ADM-01-002; referências reais Q-REAL-ADM-01-UFAC-2026-056. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-01-02",
+          "id": "Q-ADM-01-005-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 93.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A ordenação de pedidos executa política (operacional); o plano de unidade é tático; os objetivos gerais são estratégicos. B corresponde à sequência.",
+              "distratores": "Usar a hierarquia do decisor ou o tempo de duração como critério absoluto. As cinco opções recebem justificativa distinta sobre o mecanismo do erro.",
+              "explicacoes": "Resolução com regra, condições e conclusão; cinco comentários, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-01-UNIRIO-2026-046; Q-REAL-ADM-01-UFAC-2026-052. UNIRIO-046 identifica o nível de padronização documental; o caso novo dissocia propositalmente cargo e alcance das três decisões, sem repetir o exemplo de chefia que converte objetivos.",
+              "dificuldade": "Exige aplicar em contexto inédito; A ordenação de pedidos executa política (operacional); o plano de unidade é tático; os objetivos gerais são estratégicos. B corresponde à sequência.",
+              "originalidade": "UNIRIO-046 identifica o nível de padronização documental; o caso novo dissocia propositalmente cargo e alcance das três decisões, sem repetir o exemplo de chefia que converte objetivos. Comparação qualitativa com os 85 registros dos dois módulos; triagem textual integral exigida no CI.",
+              "curriculo": "Aula ADM-01-005: Níveis organizacionais. Formato e foco do planejamento congelado."
+            },
+            "resolucaoIndependente": "A ordenação de pedidos executa política (operacional); o plano de unidade é tático; os objetivos gerais são estratégicos. B corresponde à sequência.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "UNIRIO-046 identifica o nível de padronização documental; o caso novo dissocia propositalmente cargo e alcance das três decisões, sem repetir o exemplo de chefia que converte objetivos.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "estratégico pelo alcance, embora formulada por uma chefia setorial.",
+            "fonteConceitual": "js/data/administracao/adm-01-lessons.js, ADM-01-005; referências reais Q-REAL-ADM-01-UNIRIO-2026-046; Q-REAL-ADM-01-UFAC-2026-052. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-01-03",
+          "id": "Q-ADM-01-006-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 93.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Negociar exige humana; prever efeitos sistêmicos, conceitual; método, técnica. D conserva as três; C erra ao excluir visão conceitual do operacional.",
+              "distratores": "Transformar uma tendência de importância relativa em regra de exclusão e confundir relações entre pessoas com relações entre partes do sistema. As cinco opções recebem justificativa distinta sobre o mecanismo do erro.",
+              "explicacoes": "Resolução com regra, condições e conclusão; cinco comentários, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-01-IFPB-2025-034; Q-REAL-ADM-01-UFAC-2026-052. IFPB-034 utiliza classificação de três habilidades; o novo item examina a premissa de exclusividade por nível e as condições de uma intervenção intersetorial.",
+              "dificuldade": "Exige analisar condições, limites ou casos-limite; Negociar exige humana; prever efeitos sistêmicos, conceitual; método, técnica. D conserva as três; C erra ao excluir visão conceitual do operacional.",
+              "originalidade": "IFPB-034 utiliza classificação de três habilidades; o novo item examina a premissa de exclusividade por nível e as condições de uma intervenção intersetorial. Comparação qualitativa com os 85 registros dos dois módulos; triagem textual integral exigida no CI.",
+              "curriculo": "Aula ADM-01-006: Habilidades do administrador. Formato e foco do planejamento congelado."
+            },
+            "resolucaoIndependente": "Negociar exige humana; prever efeitos sistêmicos, conceitual; método, técnica. D conserva as três; C erra ao excluir visão conceitual do operacional.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "IFPB-034 utiliza classificação de três habilidades; o novo item examina a premissa de exclusividade por nível e as condições de uma intervenção intersetorial.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "técnica, sem afirmar que as outras sejam dispensáveis em toda supervisão.",
+            "fonteConceitual": "js/data/administracao/adm-01-lessons.js, ADM-01-006; referências reais Q-REAL-ADM-01-IFPB-2025-034; Q-REAL-ADM-01-UFAC-2026-052. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-01-04",
+          "id": "Q-ADM-01-001-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 93.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I verdadeira, II falsa, III verdadeira, IV falsa. A combina I e III; as demais incluem ao menos uma afirmação falsa ou omitem I.",
+              "distratores": "Tomar uma característica comum a organizações como autorização para ignorar as diferenças entre suas finalidades e restrições. As cinco opções recebem justificativa distinta sobre o mecanismo do erro.",
+              "explicacoes": "Resolução com regra, condições e conclusão; cinco comentários, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-01-IFES-2026-040; Q-REAL-ADM-01-UFAC-2026-052. IFES-040 diferencia fundamentos de racionalização e padronização; aqui a relação entre técnica e gestão integrada é testada sem exigir teorias fora do subtópico.",
+              "dificuldade": "Exige julgar proposições parcialmente corretas; I verdadeira, II falsa, III verdadeira, IV falsa. A combina I e III; as demais incluem ao menos uma afirmação falsa ou omitem I.",
+              "originalidade": "IFES-040 diferencia fundamentos de racionalização e padronização; aqui a relação entre técnica e gestão integrada é testada sem exigir teorias fora do subtópico. Comparação qualitativa com os 85 registros dos dois módulos; triagem textual integral exigida no CI.",
+              "curriculo": "Aula ADM-01-001: Conceito de Administração e organizações. Formato e foco do planejamento congelado."
+            },
+            "resolucaoIndependente": "I verdadeira, II falsa, III verdadeira, IV falsa. A combina I e III; as demais incluem ao menos uma afirmação falsa ou omitem I.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "IFES-040 diferencia fundamentos de racionalização e padronização; aqui a relação entre técnica e gestão integrada é testada sem exigir teorias fora do subtópico.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não, pois o uso dos meios e a sustentabilidade das operações também precisam de gestão.",
+            "fonteConceitual": "js/data/administracao/adm-01-lessons.js, ADM-01-001; referências reais Q-REAL-ADM-01-IFES-2026-040; Q-REAL-ADM-01-UFAC-2026-052. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-01-05",
+          "id": "Q-ADM-01-004-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 93.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Comparar padrão=4; definir objetivo e estratégia=1; atribuir meios=2; orientar cooperação=3. E é a sequência.",
+              "distratores": "Confundir a origem da decisão, que foi o controle, com a função predominante das providências que dela decorrem. As cinco opções recebem justificativa distinta sobre o mecanismo do erro.",
+              "explicacoes": "Resolução com regra, condições e conclusão; cinco comentários, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-01-FAFIPA-2026-023; Q-REAL-ADM-01-UFAC-2026-052. FAFIPA-023 diferencia planejamento de controle e execução; a associação exige distinguir funções dentro de um ciclo provocado pelo mesmo desvio, não repetir a associação de verbos isolados.",
+              "dificuldade": "Exige interpretar efeitos ou detalhes discretos; Comparar padrão=4; definir objetivo e estratégia=1; atribuir meios=2; orientar cooperação=3. E é a sequência.",
+              "originalidade": "FAFIPA-023 diferencia planejamento de controle e execução; a associação exige distinguir funções dentro de um ciclo provocado pelo mesmo desvio, não repetir a associação de verbos isolados. Comparação qualitativa com os 85 registros dos dois módulos; triagem textual integral exigida no CI.",
+              "curriculo": "Aula ADM-01-004: Funções administrativas (PODC). Formato e foco do planejamento congelado."
+            },
+            "resolucaoIndependente": "Comparar padrão=4; definir objetivo e estratégia=1; atribuir meios=2; orientar cooperação=3. E é a sequência.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "FAFIPA-023 diferencia planejamento de controle e execução; a associação exige distinguir funções dentro de um ciclo provocado pelo mesmo desvio, não repetir a associação de verbos isolados.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não. A informação vem do controle, mas a definição do objetivo futuro expressa planejamento.",
+            "fonteConceitual": "js/data/administracao/adm-01-lessons.js, ADM-01-004; referências reais Q-REAL-ADM-01-FAFIPA-2026-023; Q-REAL-ADM-01-UFAC-2026-052. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-01-06",
+          "id": "Q-ADM-01-003-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 93.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A e B atingem 360; produtividade A=2 e B=2,4; conclusão de procedimentos 60%→72% (+12 p.p.). B é a única leitura sem extrapolação causal.",
+              "distratores": "Comparar volumes absolutos quando o denominador mudou e confundir cumprimento da meta com impacto ou prova causal. As cinco opções recebem justificativa distinta sobre o mecanismo do erro.",
+              "explicacoes": "Resolução com regra, condições e conclusão; cinco comentários, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-01-MANAUS-2025-051; Q-REAL-ADM-01-UFAC-2026-052. MANAUS-051 associa três dimensões de desempenho; UFAC-052 exige compatibilizar recursos e qualidade. O novo problema calcula razões e distingue proporções de resultados sem confundir impacto e causalidade.",
+              "dificuldade": "Exige integrar conceitos em etapas; A e B atingem 360; produtividade A=2 e B=2,4; conclusão de procedimentos 60%→72% (+12 p.p.). B é a única leitura sem extrapolação causal.",
+              "originalidade": "MANAUS-051 associa três dimensões de desempenho; UFAC-052 exige compatibilizar recursos e qualidade. O novo problema calcula razões e distingue proporções de resultados sem confundir impacto e causalidade. Comparação qualitativa com os 85 registros dos dois módulos; triagem textual integral exigida no CI.",
+              "curriculo": "Aula ADM-01-003: Eficiência, eficácia, efetividade e produtividade. Formato e foco do planejamento congelado."
+            },
+            "resolucaoIndependente": "A e B atingem 360; produtividade A=2 e B=2,4; conclusão de procedimentos 60%→72% (+12 p.p.). B é a única leitura sem extrapolação causal.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "MANAUS-051 associa três dimensões de desempenho; UFAC-052 exige compatibilizar recursos e qualidade. O novo problema calcula razões e distingue proporções de resultados sem confundir impacto e causalidade.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; sua produtividade seria três por hora, mas a eficácia quanto à meta de 360 seria insuficiente.",
+            "fonteConceitual": "js/data/administracao/adm-01-lessons.js, ADM-01-003; referências reais Q-REAL-ADM-01-MANAUS-2025-051; Q-REAL-ADM-01-UFAC-2026-052. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-01-07",
+          "id": "Q-ADM-01-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 93.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Fluxo atual 80h; importação 64h>48h, custo 400≤600. Nenhuma opção viabiliza a meta sem mudar restrições; E encaminha decisão à direção, sem suprimir conferência.",
+              "distratores": "Aceitar uma economia de tempo como prova de viabilidade sem comparar a carga restante com a capacidade disponível. As cinco opções recebem justificativa distinta sobre o mecanismo do erro.",
+              "explicacoes": "Resolução com regra, condições e conclusão; cinco comentários, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-01-UFAC-2026-052. UFAC-052 explora integração de racionalidade dos meios e qualidade; o problema novo tem restrições simultâneas e cálculo de capacidade, não mero caso de adquirir equipamentos.",
+              "dificuldade": "Exige resolver situação-problema e justificar escolha; Fluxo atual 80h; importação 64h>48h, custo 400≤600. Nenhuma opção viabiliza a meta sem mudar restrições; E encaminha decisão à direção, sem suprimir conferência.",
+              "originalidade": "UFAC-052 explora integração de racionalidade dos meios e qualidade; o problema novo tem restrições simultâneas e cálculo de capacidade, não mero caso de adquirir equipamentos. Comparação qualitativa com os 85 registros dos dois módulos; triagem textual integral exigida no CI.",
+              "curriculo": "Aula ADM-01-002: Recursos organizacionais. Formato e foco do planejamento congelado."
+            },
+            "resolucaoIndependente": "Fluxo atual 80h; importação 64h>48h, custo 400≤600. Nenhuma opção viabiliza a meta sem mudar restrições; E encaminha decisão à direção, sem suprimir conferência.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "UFAC-052 explora integração de racionalidade dos meios e qualidade; o problema novo tem restrições simultâneas e cálculo de capacidade, não mero caso de adquirir equipamentos.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "2.880/16=180 bens; ainda faltam 60.",
+            "fonteConceitual": "js/data/administracao/adm-01-lessons.js, ADM-01-002; referências reais Q-REAL-ADM-01-UFAC-2026-052. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-02-01",
+          "id": "Q-ADM-02-005-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 93.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Painel não representa a população de prazo vencido. C corrige medição, investiga e alimenta planejamento; nenhuma das demais resolve a exclusão de casos.",
+              "distratores": "Tomar um painel favorável como evidência completa quando o denominador exclui casos problemáticos. As cinco opções recebem justificativa distinta sobre o mecanismo do erro.",
+              "explicacoes": "Resolução com regra, condições e conclusão; cinco comentários, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-02-UFAC-2026-042. UFAC-042 apresenta falhas concomitantes de funções; a questão nova isola um erro de denominador e separa retroalimentação de redefinição de meta.",
+              "dificuldade": "Exige diferenciar conceitos próximos; Painel não representa a população de prazo vencido. C corrige medição, investiga e alimenta planejamento; nenhuma das demais resolve a exclusão de casos.",
+              "originalidade": "UFAC-042 apresenta falhas concomitantes de funções; a questão nova isola um erro de denominador e separa retroalimentação de redefinição de meta. Comparação qualitativa com os 85 registros dos dois módulos; triagem textual integral exigida no CI.",
+              "curriculo": "Aula ADM-02-005: Controle e retroalimentação. Formato e foco do planejamento congelado."
+            },
+            "resolucaoIndependente": "Painel não representa a população de prazo vencido. C corrige medição, investiga e alimenta planejamento; nenhuma das demais resolve a exclusão de casos.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "UFAC-042 apresenta falhas concomitantes de funções; a questão nova isola um erro de denominador e separa retroalimentação de redefinição de meta.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "96%, porque as quatro pendências vencidas integram o universo.",
+            "fonteConceitual": "js/data/administracao/adm-02-lessons.js, ADM-02-005; referências reais Q-REAL-ADM-02-UFAC-2026-042. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-02-02",
+          "id": "Q-ADM-02-006-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 93.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Após migração: 50 presencial+50 digital=100; mais 20 presencial=120; 5 em espera. A atende as restrições e mantém acompanhamento.",
+              "distratores": "Contar transferências de canal como novos atendimentos ou confundir utilização plena de uma capacidade parcial com alcance da meta global. As cinco opções recebem justificativa distinta sobre o mecanismo do erro.",
+              "explicacoes": "Resolução com regra, condições e conclusão; cinco comentários, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-02-UFAC-2026-042. UFAC-042 integra metas, recursos e organização; a nova aplicação exige balanço de capacidade e acesso, sem repetir o caso genérico de vacinação.",
+              "dificuldade": "Exige aplicar em contexto inédito; Após migração: 50 presencial+50 digital=100; mais 20 presencial=120; 5 em espera. A atende as restrições e mantém acompanhamento.",
+              "originalidade": "UFAC-042 integra metas, recursos e organização; a nova aplicação exige balanço de capacidade e acesso, sem repetir o caso genérico de vacinação. Comparação qualitativa com os 85 registros dos dois módulos; triagem textual integral exigida no CI.",
+              "curriculo": "Aula ADM-02-006: Aplicações na Administração Pública. Formato e foco do planejamento congelado."
+            },
+            "resolucaoIndependente": "Após migração: 50 presencial+50 digital=100; mais 20 presencial=120; 5 em espera. A atende as restrições e mantém acompanhamento.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "UFAC-042 integra metas, recursos e organização; a nova aplicação exige balanço de capacidade e acesso, sem repetir o caso genérico de vacinação.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não, o total seria 115; o plano precisaria de ajuste adicional.",
+            "fonteConceitual": "js/data/administracao/adm-02-lessons.js, ADM-02-006; referências reais Q-REAL-ADM-02-UFAC-2026-042. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-02-03",
+          "id": "Q-ADM-02-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 93.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A lacuna é decisão de devolução. D define responsável, autoridade operacional e passagem registrada, preservando supervisão. E não provê autoridade/meios.",
+              "distratores": "Confundir atribuição nominal de responsabilidade com capacidade real de decidir e imaginar que delegação encerra a supervisão. As cinco opções recebem justificativa distinta sobre o mecanismo do erro.",
+              "explicacoes": "Resolução com regra, condições e conclusão; cinco comentários, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-02-UNIRIO-2026-066; Q-REAL-ADM-02-UFAC-2026-042. UNIRIO-066 diferencia organizar de controle ou arrumação; UFAC-042 integra organização ao ciclo. O novo caso examina interface, delegação e autoridade, além da simples divisão de tarefas.",
+              "dificuldade": "Exige analisar condições, limites ou casos-limite; A lacuna é decisão de devolução. D define responsável, autoridade operacional e passagem registrada, preservando supervisão. E não provê autoridade/meios.",
+              "originalidade": "UNIRIO-066 diferencia organizar de controle ou arrumação; UFAC-042 integra organização ao ciclo. O novo caso examina interface, delegação e autoridade, além da simples divisão de tarefas. Comparação qualitativa com os 85 registros dos dois módulos; triagem textual integral exigida no CI.",
+              "curriculo": "Aula ADM-02-003: Organização e distribuição do trabalho. Formato e foco do planejamento congelado."
+            },
+            "resolucaoIndependente": "A lacuna é decisão de devolução. D define responsável, autoridade operacional e passagem registrada, preservando supervisão. E não provê autoridade/meios.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "UNIRIO-066 diferencia organizar de controle ou arrumação; UFAC-042 integra organização ao ciclo. O novo caso examina interface, delegação e autoridade, além da simples divisão de tarefas.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; precisa de acesso apropriado e meios para cumprir a responsabilidade.",
+            "fonteConceitual": "js/data/administracao/adm-02-lessons.js, ADM-02-003; referências reais Q-REAL-ADM-02-UNIRIO-2026-066; Q-REAL-ADM-02-UFAC-2026-042. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-02-04",
+          "id": "Q-ADM-02-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 93.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I,V; II,F; III,V; IV,V. C contém todas e somente as verdadeiras.",
+              "distratores": "Tratar desempenho isolado ou boa comunicação como garantia de coordenação ou suficiência de recursos. As cinco opções recebem justificativa distinta sobre o mecanismo do erro.",
+              "explicacoes": "Resolução com regra, condições e conclusão; cinco comentários, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-02-FAFIPA-2026-024; Q-REAL-ADM-02-UFAC-2026-042. FAFIPA-024 diferencia funções e mobilização de pessoas; o caso acrescenta desempenho local versus resultado global e limites da intervenção comunicacional.",
+              "dificuldade": "Exige julgar proposições parcialmente corretas; I,V; II,F; III,V; IV,V. C contém todas e somente as verdadeiras.",
+              "originalidade": "FAFIPA-024 diferencia funções e mobilização de pessoas; o caso acrescenta desempenho local versus resultado global e limites da intervenção comunicacional. Comparação qualitativa com os 85 registros dos dois módulos; triagem textual integral exigida no CI.",
+              "curriculo": "Aula ADM-02-004: Direção e coordenação. Formato e foco do planejamento congelado."
+            },
+            "resolucaoIndependente": "I,V; II,F; III,V; IV,V. C contém todas e somente as verdadeiras.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "FAFIPA-024 diferencia funções e mobilização de pessoas; o caso acrescenta desempenho local versus resultado global e limites da intervenção comunicacional.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; a comunicação pode ter sido efetiva, enquanto a restrição material requer intervenção específica.",
+            "fonteConceitual": "js/data/administracao/adm-02-lessons.js, ADM-02-004; referências reais Q-REAL-ADM-02-FAFIPA-2026-024; Q-REAL-ADM-02-UFAC-2026-042. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-02-05",
+          "id": "Q-ADM-02-002-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 93.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Fim=1; parâmetro=2; regra conhecida=3; situação nova sem regra=4. E.",
+              "distratores": "Confundir um critério de comparação com o próprio objetivo e supor que qualquer decisão operacional já esteja prevista em regra. As cinco opções recebem justificativa distinta sobre o mecanismo do erro.",
+              "explicacoes": "Resolução com regra, condições e conclusão; cinco comentários, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-02-SEFA-PR-2026-001; Q-REAL-ADM-02-UFAC-2026-042. SEFA-PR-001 explora limites do planejamento; a associação amplia a distinção para objetivos, critérios e decisões estruturadas/não estruturadas em contexto novo.",
+              "dificuldade": "Exige interpretar efeitos ou detalhes discretos; Fim=1; parâmetro=2; regra conhecida=3; situação nova sem regra=4. E.",
+              "originalidade": "SEFA-PR-001 explora limites do planejamento; a associação amplia a distinção para objetivos, critérios e decisões estruturadas/não estruturadas em contexto novo. Comparação qualitativa com os 85 registros dos dois módulos; triagem textual integral exigida no CI.",
+              "curriculo": "Aula ADM-02-002: Planejamento e tomada de decisões. Formato e foco do planejamento congelado."
+            },
+            "resolucaoIndependente": "Fim=1; parâmetro=2; regra conhecida=3; situação nova sem regra=4. E.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "SEFA-PR-001 explora limites do planejamento; a associação amplia a distinção para objetivos, critérios e decisões estruturadas/não estruturadas em contexto novo.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; a aplicação da regra prevista seria estruturada.",
+            "fonteConceitual": "js/data/administracao/adm-02-lessons.js, ADM-02-002; referências reais Q-REAL-ADM-02-SEFA-PR-2026-001; Q-REAL-ADM-02-UFAC-2026-042. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-02-06",
+          "id": "Q-ADM-02-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 93.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Inicial min(120,80)=80; expansão isolada min(140,80)=80; redistribuição min(100,100)=100. A acrescenta direção e controle, sem presumir resultado.",
+              "distratores": "Somar capacidades de etapas que processam os mesmos itens ou confundir capacidade potencial com resultado alcançado. As cinco opções recebem justificativa distinta sobre o mecanismo do erro.",
+              "explicacoes": "Resolução com regra, condições e conclusão; cinco comentários, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-02-UFAC-2026-042. UFAC-042 integra falhas das funções; o novo caso exige cálculo de gargalo e decisão de realocação, distinto do item original de classificação direta de PODC.",
+              "dificuldade": "Exige integrar conceitos em etapas; Inicial min(120,80)=80; expansão isolada min(140,80)=80; redistribuição min(100,100)=100. A acrescenta direção e controle, sem presumir resultado.",
+              "originalidade": "UFAC-042 integra falhas das funções; o novo caso exige cálculo de gargalo e decisão de realocação, distinto do item original de classificação direta de PODC. Comparação qualitativa com os 85 registros dos dois módulos; triagem textual integral exigida no CI.",
+              "curriculo": "Aula ADM-02-001: Visão integrada do processo administrativo. Formato e foco do planejamento congelado."
+            },
+            "resolucaoIndependente": "Inicial min(120,80)=80; expansão isolada min(140,80)=80; redistribuição min(100,100)=100. A acrescenta direção e controle, sem presumir resultado.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "UFAC-042 integra falhas das funções; o novo caso exige cálculo de gargalo e decisão de realocação, distinto do item original de classificação direta de PODC.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "95, pois cada item passa pelas duas etapas.",
+            "fonteConceitual": "js/data/administracao/adm-02-lessons.js, ADM-02-001; referências reais Q-REAL-ADM-02-UFAC-2026-042. Sem aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-02-07",
+          "id": "Q-ADM-02-005-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 93.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A=2%, B=10%, agregado=3,33%. O padrão é por tipo; B excede e A não. B indica ação diferenciada e acompanhamento.",
+              "distratores": "Usar contagens absolutas ou média agregada quando o padrão exige taxas por categoria; alterar a meta apenas para fazê-la coincidir com o resultado. As cinco opções recebem justificativa distinta sobre o mecanismo do erro.",
+              "explicacoes": "Resolução com regra, condições e conclusão; cinco comentários, exemplo e desafio resolvido.",
+              "metodologia": "Referências lidas: Q-REAL-ADM-02-UFAC-2026-042. UFAC-042 aborda monitoramento insuficiente; a nova questão usa padrão por categoria, proporções amostrais e retroalimentação, não a simples leitura de uma meta global.",
+              "dificuldade": "Exige resolver situação-problema e justificar escolha; A=2%, B=10%, agregado=3,33%. O padrão é por tipo; B excede e A não. B indica ação diferenciada e acompanhamento.",
+              "originalidade": "UFAC-042 aborda monitoramento insuficiente; a nova questão usa padrão por categoria, proporções amostrais e retroalimentação, não a simples leitura de uma meta global. Comparação qualitativa com os 85 registros dos dois módulos; triagem textual integral exigida no CI.",
+              "curriculo": "Aula ADM-02-005: Controle e retroalimentação. Formato e foco do planejamento congelado."
+            },
+            "resolucaoIndependente": "A=2%, B=10%, agregado=3,33%. O padrão é por tipo; B excede e A não. B indica ação diferenciada e acompanhamento.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "UFAC-042 aborda monitoramento insuficiente; a nova questão usa padrão por categoria, proporções amostrais e retroalimentação, não a simples leitura de uma meta global.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não, a taxa seria 5%; ainda caberia investigar causas e medir novamente.",
+            "fonteConceitual": "js/data/administracao/adm-02-lessons.js, ADM-02-005; referências reais Q-REAL-ADM-02-UFAC-2026-042. Sem aplicação normativa específica."
+          }
+        }
+      ]
     }
   ]
 }
