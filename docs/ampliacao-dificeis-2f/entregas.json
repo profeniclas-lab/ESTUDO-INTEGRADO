@@ -27310,6 +27310,1350 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-045",
+      "disciplina": "const",
+      "modulos": [
+        "CONST-05",
+        "CONST-06"
+      ],
+      "arquivos": [
+        "disciplinas/const/js/data/expansao-2f/dif-045.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-CONST-05-01",
+          "id": "Q-CONST-05-004-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O mandado de injunção pressupõe omissão normativa total ou parcial que impeça exercício de direito ou prerrogativa constitucional qualificada. O mandado de segurança protege direito líquido e certo contra ilegalidade ou abuso de poder, quando não couber HC ou HD.",
+              "distratores": "Incorreta. No primeiro caso, o obstáculo é omissão normativa que inviabiliza a prerrogativa constitucional, não ato concreto contrário a direito já exercitável. Incorreta. A segunda situação não apresenta lacuna regulamentadora: a norma existe e a ilegalidade reside em sua aplicação administrativa. Incorreta. A ação popular combate atos lesivos a bens coletivos protegidos; a certidão funcional descrita não corresponde necessariamente a dados pessoais em banco público. Incorreta. O habeas data tutela conhecimento, correção ou anotação de dados pessoais em registros abrangidos pela lei, não omissões normativas em geral.",
+              "explicacoes": "O mandado de injunção pressupõe omissão normativa total ou parcial que impeça exercício de direito ou prerrogativa constitucional qualificada. O mandado de segurança protege direito líquido e certo contra ilegalidade ou abuso de poder, quando não couber HC ou HD. Uma regulamentação existente, aplicada de modo ilegal, pode ensejar segurança. A injunção exige necessariamente omissão total? Não; a omissão parcial também pode impedir o exercício.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-CONST-05-L07-Q3991134; calibração Q-REAL-CONST-05-L07-Q3464807",
+              "dificuldade": "Contrastar Mandado de injunção com conceito próximo (Mandado de segurança individual); exigir distinção por propriedade e aplicação. Confundir omissão normativa com ilegalidade na aplicação de norma vigente.",
+              "originalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-05-L07-Q3991134; comparação global a cargo do CI.",
+              "curriculo": "CONST-05-004; classica; Contrastar Mandado de injunção com conceito próximo (Mandado de segurança individual); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "O mandado de injunção pressupõe omissão normativa total ou parcial que impeça exercício de direito ou prerrogativa constitucional qualificada. O mandado de segurança protege direito líquido e certo contra ilegalidade ou abuso de poder, quando não couber HC ou HD.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-05-L07-Q3991134; comparação global a cargo do CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não; a omissão parcial também pode impedir o exercício.",
+            "fonteConceitual": "Aula CONST-05-004; CF, art. 5º, LXIX e LXXI; Lei 13.300/2016, arts. 2º e 8º; Lei 12.016/2009, art. 1º. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13300.htm ; https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm; referência metodológica Q-REAL-CONST-05-L07-Q3991134",
+            "fonteNormativa": "CF, art. 5º, LXIX e LXXI; Lei 13.300/2016, arts. 2º e 8º; Lei 12.016/2009, art. 1º. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13300.htm ; https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-05-02",
+          "id": "Q-CONST-05-006-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A ação popular permite ao cidadão questionar ato lesivo inclusive ao patrimônio histórico e cultural; a comprovação da cidadania segue a lei. A pessoa jurídica não se torna cidadã por sua finalidade estatutária.",
+              "distratores": "Incorreta. Finalidade associativa não confere cidadania eleitoral à pessoa jurídica para ação popular; outros instrumentos coletivos possuem regras próprias. Incorreta. O objeto é a tutela de bens coletivos constitucionalmente protegidos, não a reparação de prejuízo patrimonial pessoal. Incorreta. O cidadão possui legitimidade própria; o Ministério Público desempenha atribuições processuais, mas não autoriza previamente o ajuizamento. Incorreta. A Constituição isenta o autor popular de custas e sucumbência, ressalvada a má-fé comprovada.",
+              "explicacoes": "A ação popular permite ao cidadão questionar ato lesivo inclusive ao patrimônio histórico e cultural; a comprovação da cidadania segue a lei. A pessoa jurídica não se torna cidadã por sua finalidade estatutária. Um eleitor pode questionar ato lesivo a bem cultural municipal. É indispensável demonstrar dano econômico pessoal? Não.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-CONST-05-L07-Q3464807; calibração Q-REAL-CONST-05-L07-Q3464807",
+              "dificuldade": "Selecionar aplicação válida de Ação popular em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha. Confundir legitimação da ação popular com a de outros processos coletivos.",
+              "originalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-05-L07-Q3464807; comparação global a cargo do CI.",
+              "curriculo": "CONST-05-006; classica; Selecionar aplicação válida de Ação popular em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "A ação popular permite ao cidadão questionar ato lesivo inclusive ao patrimônio histórico e cultural; a comprovação da cidadania segue a lei. A pessoa jurídica não se torna cidadã por sua finalidade estatutária.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-05-L07-Q3464807; comparação global a cargo do CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-05-006; CF, art. 5º, LXXIII; Lei 4.717/1965, art. 1º, § 3º. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l4717.htm; referência metodológica Q-REAL-CONST-05-L07-Q3464807",
+            "fonteNormativa": "CF, art. 5º, LXXIII; Lei 4.717/1965, art. 1º, § 3º. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l4717.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-05-03",
+          "id": "Q-CONST-05-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Na segurança coletiva, entidade legitimada atua em substituição processual, sem exigir autorização individual. A pretensão pode abranger apenas parcela dos integrantes, desde que pertinente às finalidades estatutárias.",
+              "distratores": "Incorreta. A exigência de autorizações individuais confunde representação associativa ordinária com substituição processual no mandado de segurança coletivo.",
+              "explicacoes": "Na segurança coletiva, entidade legitimada atua em substituição processual, sem exigir autorização individual. A pretensão pode abranger apenas parcela dos integrantes, desde que pertinente às finalidades estatutárias. Uma entidade de classe pode impetrar segurança para parcela da categoria. A ausência de procuração individual impede por si só a impetração? Não.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-CONST-05-L07-Q3991134; calibração Q-REAL-CONST-05-L07-Q3464807",
+              "dificuldade": "Examinar limites, requisitos ou caso-limite pertinente a Mandado de segurança coletivo; verificar qual condição altera a conclusão. Transportar requisito da representação do art. 5º, XXI, para segurança coletiva.",
+              "originalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-05-L07-Q3991134; comparação global a cargo do CI.",
+              "curriculo": "CONST-05-003; ce; Examinar limites, requisitos ou caso-limite pertinente a Mandado de segurança coletivo; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Na segurança coletiva, entidade legitimada atua em substituição processual, sem exigir autorização individual. A pretensão pode abranger apenas parcela dos integrantes, desde que pertinente às finalidades estatutárias.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-05-L07-Q3991134; comparação global a cargo do CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-05-003; CF, art. 5º, LXX; Lei 12.016/2009, art. 21; STF, Súmula 629. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm ; https://jurisprudencia.stf.jus.br/pages/search/seq-sumula629/false; referência metodológica Q-REAL-CONST-05-L07-Q3991134",
+            "fonteNormativa": "CF, art. 5º, LXX; Lei 12.016/2009, art. 21; STF, Súmula 629. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm ; https://jurisprudencia.stf.jus.br/pages/search/seq-sumula629/false",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-05-04",
+          "id": "Q-CONST-05-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I é verdadeira: acesso a informações próprias em registro público ou de caráter público, com resistência administrativa demonstrada. II é falsa: o objeto não é informação pessoal alheia. III é verdadeira: a lei prevê anotação nas condições descritas.",
+              "distratores": "Incorreta. I está correta, mas III também encontra previsão legal específica no art. 7º, III, da Lei 9.507. Incorreta. II amplia indevidamente o objeto do remédio, que protege informações relativas à pessoa do impetrante; I e III são verdadeiras. Incorreta. Embora III seja correta, II confunde acesso a dados próprios com obtenção de dados de terceiros; I não pode ser excluída. Incorreta. A inclusão de II torna a combinação incorreta porque o habeas data não é ação genérica de acesso a dados de terceiros.",
+              "explicacoes": "I é verdadeira: acesso a informações próprias em registro público ou de caráter público, com resistência administrativa demonstrada. II é falsa: o objeto não é informação pessoal alheia. III é verdadeira: a lei prevê anotação nas condições descritas. Dado próprio verdadeiro, mas justificável, pode receber anotação nos termos legais. O habeas data judicial é gratuito? Sim.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-CONST-05-L07-Q3855822; calibração Q-REAL-CONST-05-L07-Q3855822",
+              "dificuldade": "Julgar proposições sobre Habeas data, com combinação de regra, condição e consequência; cada proposição deve ser independente. Reduzir o habeas data a retificação ou convertê-lo em acesso genérico a informações.",
+              "originalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-05-L07-Q3855822; comparação global a cargo do CI.",
+              "curriculo": "CONST-05-005; afirmacoes; Julgar proposições sobre Habeas data, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I é verdadeira: acesso a informações próprias em registro público ou de caráter público, com resistência administrativa demonstrada. II é falsa: o objeto não é informação pessoal alheia. III é verdadeira: a lei prevê anotação nas condições descritas.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-05-L07-Q3855822; comparação global a cargo do CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim.",
+            "fonteConceitual": "Aula CONST-05-005; CF, art. 5º, LXXII e LXXVII; Lei 9.507/1997, arts. 7º e 8º. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9507.htm; referência metodológica Q-REAL-CONST-05-L07-Q3855822",
+            "fonteNormativa": "CF, art. 5º, LXXII e LXXVII; Lei 9.507/1997, arts. 7º e 8º. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9507.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-05-05",
+          "id": "Q-CONST-05-001-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O habeas corpus protege a locomoção contra ilegalidade ou abuso de poder, inclusive preventivamente. Medida apenas pecuniária, sem ameaça à liberdade física, não satisfaz seu pressuposto material.",
+              "distratores": "Incorreta. A natureza estatal da medida não basta: o remédio exige ameaça ou coação à liberdade de locomoção. Incorreta. O habeas corpus preventivo tutela ameaça concreta, não apenas prisão ou restrição já efetivada. Incorreta. O montante de sanção exclusivamente patrimonial não demonstra restrição à liberdade física. Incorreta. A espera pela consumação contraria a função preventiva do habeas corpus diante de ameaça concreta.",
+              "explicacoes": "O habeas corpus protege a locomoção contra ilegalidade ou abuso de poder, inclusive preventivamente. Medida apenas pecuniária, sem ameaça à liberdade física, não satisfaz seu pressuposto material. Ordem concreta de prisão ilegal pode justificar salvo-conduto. O HC pode proteger contra ameaça ainda não consumada? Sim.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-CONST-05-L07-Q3964959; calibração Q-REAL-CONST-05-L07-Q3964959",
+              "dificuldade": "Interpretar detalhe relevante de Habeas corpus; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença. Equiparar qualquer ilegalidade sancionatória a ameaça à locomoção.",
+              "originalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-05-L07-Q3964959; comparação global a cargo do CI.",
+              "curriculo": "CONST-05-001; classica; Interpretar detalhe relevante de Habeas corpus; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "O habeas corpus protege a locomoção contra ilegalidade ou abuso de poder, inclusive preventivamente. Medida apenas pecuniária, sem ameaça à liberdade física, não satisfaz seu pressuposto material.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-05-L07-Q3964959; comparação global a cargo do CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim.",
+            "fonteConceitual": "Aula CONST-05-001; CF, art. 5º, LXVIII e LXXVII. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-05-L07-Q3964959",
+            "fonteNormativa": "CF, art. 5º, LXVIII e LXXVII. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-05-06",
+          "id": "Q-CONST-05-007-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Primeiro identifique o objeto de tutela: direito líquido e certo, informação pessoal ou prerrogativa impedida por omissão. Depois selecione o instrumento específico, respeitando a residualidade da segurança.",
+              "distratores": "Incorreta. O primeiro caso não envolve dados pessoais; o segundo tem remédio específico, afastando a segurança residual. Incorreta. A licença possui regulamentação, afastando injunção; a terceira hipótese envolve precisamente omissão normativa constitucional. Incorreta. A correção cadastral não depende de norma regulamentadora ausente; a terceira situação não versa sobre dado pessoal. Incorreta. As três associações invertem os objetos constitucionais: ato concreto, dado próprio e omissão normativa.",
+              "explicacoes": "Primeiro identifique o objeto de tutela: direito líquido e certo, informação pessoal ou prerrogativa impedida por omissão. Depois selecione o instrumento específico, respeitando a residualidade da segurança. Recusa de retificação de dado próprio em cadastro público aponta para habeas data. A existência de HD cabível afasta segurança para o mesmo objeto? Sim.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-CONST-05-L07-Q3709546; calibração Q-REAL-CONST-05-L07-Q3709546",
+              "dificuldade": "Integrar Cabimento comparado dos remédios constitucionais a Mandado de segurança individual em duas etapas verificáveis, com resultado intermediário e conclusão. Escolher segurança para objeto protegido por remédio específico.",
+              "originalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-05-L07-Q3709546; comparação global a cargo do CI.",
+              "curriculo": "CONST-05-007; associacao; Integrar Cabimento comparado dos remédios constitucionais a Mandado de segurança individual em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Primeiro identifique o objeto de tutela: direito líquido e certo, informação pessoal ou prerrogativa impedida por omissão. Depois selecione o instrumento específico, respeitando a residualidade da segurança.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-05-L07-Q3709546; comparação global a cargo do CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim.",
+            "fonteConceitual": "Aula CONST-05-007; CF, art. 5º, LXIX, LXXI e LXXII; Leis 12.016/2009, 13.300/2016 e 9.507/1997. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm ; https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13300.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9507.htm; referência metodológica Q-REAL-CONST-05-L07-Q3709546",
+            "fonteNormativa": "CF, art. 5º, LXIX, LXXI e LXXII; Leis 12.016/2009, 13.300/2016 e 9.507/1997. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm ; https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13300.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9507.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-05-07",
+          "id": "Q-CONST-05-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A Lei 12.016 estabelece 120 dias desde ciência do ato impugnado. Na situação descrita, não existe novo ato ou fato apto a alterar a contagem; a legitimidade coletiva não funciona como mecanismo de reabertura automática do prazo.",
+              "distratores": "Incorreta. A ciência do ato impugnado, não a organização posterior de provas, determina o termo inicial na hipótese. Incorreta. A decadência específica da segurança não se confunde com prescrição de pretensões patrimoniais em ação própria. Incorreta. A liquidez e certeza são requisitos materiais/probatórios, não exceção à decadência prevista no art. 23. Incorreta. Mera notificação ou repetição da pretensão, sem novo ato impugnável, não reinicia automaticamente o prazo.",
+              "explicacoes": "A Lei 12.016 estabelece 120 dias desde ciência do ato impugnado. Na situação descrita, não existe novo ato ou fato apto a alterar a contagem; a legitimidade coletiva não funciona como mecanismo de reabertura automática do prazo. Após decadência do MS, avalia-se eventual ação própria, sem presumir sua procedência. O direito material desaparece necessariamente com a decadência do MS? Não.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-CONST-05-L07-Q3464807; calibração Q-REAL-CONST-05-L07-Q3464807",
+              "dificuldade": "Resolver situação nova sobre Mandado de segurança individual articulada a Mandado de segurança coletivo em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis. Confundir decadência da segurança com prazo de ação ordinária.",
+              "originalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-05-L07-Q3464807; comparação global a cargo do CI.",
+              "curriculo": "CONST-05-002; classica; Resolver situação nova sobre Mandado de segurança individual articulada a Mandado de segurança coletivo em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "A Lei 12.016 estabelece 120 dias desde ciência do ato impugnado. Na situação descrita, não existe novo ato ou fato apto a alterar a contagem; a legitimidade coletiva não funciona como mecanismo de reabertura automática do prazo.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-05-L07-Q3464807; comparação global a cargo do CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-05-002; CF, art. 5º, LXIX e LXX; Lei 12.016/2009, arts. 21 e 23. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm; referência metodológica Q-REAL-CONST-05-L07-Q3464807",
+            "fonteNormativa": "CF, art. 5º, LXIX e LXX; Lei 12.016/2009, arts. 21 e 23. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-06-01",
+          "id": "Q-CONST-06-003-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A LC 150 define o vínculo doméstico pela presença cumulativa dos elementos descritos e frequência superior a dois dias semanais. A proteção constitucional inclui jornada e FGTS, este concretizado pela legislação.",
+              "distratores": "Incorreta. O art. 7º, parágrafo único, estende direitos aos domésticos, e a LC 150 disciplina sua concretização. Incorreta. O limite de 200 se refere à representação prevista no art. 11, não à duração do trabalho. Incorreta. Com pessoalidade, onerosidade, subordinação e finalidade não lucrativa residencial, frequência superior a dois dias caracteriza emprego doméstico. Incorreta. A legislação complementar tornou obrigatório o regime de FGTS doméstico nas condições legais.",
+              "explicacoes": "A LC 150 define o vínculo doméstico pela presença cumulativa dos elementos descritos e frequência superior a dois dias semanais. A proteção constitucional inclui jornada e FGTS, este concretizado pela legislação. Cuidador residencial subordinado contratado quatro dias por semana pode ser empregado doméstico. Dois dias por semana satisfazem o critério temporal da LC 150? Não.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-CONST-06-L04-CRT2026-033; calibração Q-REAL-CONST-06-L10-GRAN-Q4542631",
+              "dificuldade": "Contrastar Direitos de trabalhadores domésticos com conceito próximo (Catálogo de direitos sociais); exigir distinção por propriedade e aplicação. Confundir finalidade não lucrativa com ausência de relação de emprego.",
+              "originalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-06-L04-CRT2026-033; comparação global a cargo do CI.",
+              "curriculo": "CONST-06-003; classica; Contrastar Direitos de trabalhadores domésticos com conceito próximo (Catálogo de direitos sociais); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "A LC 150 define o vínculo doméstico pela presença cumulativa dos elementos descritos e frequência superior a dois dias semanais. A proteção constitucional inclui jornada e FGTS, este concretizado pela legislação.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-06-L04-CRT2026-033; comparação global a cargo do CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-06-003; CF, art. 7º, XIII, XVI e parágrafo único; LC 150/2015, arts. 1º, 2º e 21. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp150.htm; referência metodológica Q-REAL-CONST-06-L04-CRT2026-033",
+            "fonteNormativa": "CF, art. 7º, XIII, XVI e parágrafo único; LC 150/2015, arts. 1º, 2º e 21. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp150.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-06-02",
+          "id": "Q-CONST-06-005-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O direito de greve não é absoluto. Em atividade essencial de abastecimento de água, a legislação combina a liberdade coletiva com aviso reforçado e continuidade indispensável à proteção da comunidade.",
+              "distratores": "Incorreta. A Constituição assegura greve e determina disciplina especial para serviços essenciais; não institui proibição geral para empregados privados. Incorreta. O direito pertence aos trabalhadores, não depende de anuência patronal, embora a lei estabeleça pressupostos de exercício. Incorreta. O art. 13 da Lei 7.783 exige aviso prévio de pelo menos 72 horas em atividade essencial. Incorreta. O art. 11 da lei impõe garantia dos serviços indispensáveis às necessidades inadiáveis da comunidade.",
+              "explicacoes": "O direito de greve não é absoluto. Em atividade essencial de abastecimento de água, a legislação combina a liberdade coletiva com aviso reforçado e continuidade indispensável à proteção da comunidade. Distribuição de energia também integra o regime de serviços essenciais. O aviso especial é de pelo menos 72 horas? Sim.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-CONST-06-L10-GRAN-Q4431010; calibração Q-REAL-CONST-06-L10-GRAN-Q4542631",
+              "dificuldade": "Selecionar aplicação válida de Direito de greve em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha. Confundir atividade essencial com proibição absoluta ou exercício irrestrito da greve.",
+              "originalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-06-L10-GRAN-Q4431010; comparação global a cargo do CI.",
+              "curriculo": "CONST-06-005; classica; Selecionar aplicação válida de Direito de greve em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "O direito de greve não é absoluto. Em atividade essencial de abastecimento de água, a legislação combina a liberdade coletiva com aviso reforçado e continuidade indispensável à proteção da comunidade.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-06-L10-GRAN-Q4431010; comparação global a cargo do CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim.",
+            "fonteConceitual": "Aula CONST-06-005; CF, art. 9º; Lei 7.783/1989, arts. 10, I, 11 e 13. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l7783.htm; referência metodológica Q-REAL-CONST-06-L10-GRAN-Q4431010",
+            "fonteNormativa": "CF, art. 9º; Lei 7.783/1989, arts. 10, I, 11 e 13. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l7783.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-06-03",
+          "id": "Q-CONST-06-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Liberdade sindical e unicidade convivem no texto constitucional. Registro e controle de unicidade não equivalem a autorização política discricionária para fundar sindicato.",
+              "distratores": "Incorreta. A autonomia sindical impede interferência estatal indevida, mas não revoga a limitação expressa da unicidade por categoria e base territorial.",
+              "explicacoes": "Liberdade sindical e unicidade convivem no texto constitucional. Registro e controle de unicidade não equivalem a autorização política discricionária para fundar sindicato. Categorias distintas podem ter sindicatos diferentes na mesma cidade. A base territorial sindical pode ser inferior à área de um município? Não.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-CONST-06-L04-CRT2026-033; calibração Q-REAL-CONST-06-L10-GRAN-Q4542631",
+              "dificuldade": "Examinar limites, requisitos ou caso-limite pertinente a Liberdade sindical; verificar qual condição altera a conclusão. Confundir autonomia sindical com pluralidade irrestrita na mesma base.",
+              "originalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-06-L04-CRT2026-033; comparação global a cargo do CI.",
+              "curriculo": "CONST-06-004; ce; Examinar limites, requisitos ou caso-limite pertinente a Liberdade sindical; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Liberdade sindical e unicidade convivem no texto constitucional. Registro e controle de unicidade não equivalem a autorização política discricionária para fundar sindicato.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-06-L04-CRT2026-033; comparação global a cargo do CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-06-004; CF, art. 8º, I e II. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-06-L04-CRT2026-033",
+            "fonteNormativa": "CF, art. 8º, I e II. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-06-04",
+          "id": "Q-CONST-06-001-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I verdadeira: a inclusão do transporte não define gratuidade geral. II verdadeira: a renda básica familiar depende do programa e requisitos legalmente definidos, observada a legislação fiscal e orçamentária. III falsa: assistência aos desamparados não depende de vínculo laboral.",
+              "distratores": "Incorreta. II é verdadeira, mas I também: transporte integra o rol constitucional sem definir gratuidade universal. Incorreta. III é falsa: assistência aos desamparados integra o art. 6º independentemente de contrato de trabalho. Incorreta. III impõe condição contratual inexistente; II é verdadeira porque o dispositivo remete requisitos à lei e observa regras fiscais. Incorreta. A inclusão de III é incompatível com a natureza constitucional da assistência aos desamparados.",
+              "explicacoes": "I verdadeira: a inclusão do transporte não define gratuidade geral. II verdadeira: a renda básica familiar depende do programa e requisitos legalmente definidos, observada a legislação fiscal e orçamentária. III falsa: assistência aos desamparados não depende de vínculo laboral. Política de mobilidade pode prever benefícios específicos segundo a lei. A renda básica familiar constitucional dispensa requisitos legais? Não.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-CONST-06-L10-GRAN-Q4647370; calibração Q-REAL-CONST-06-L10-GRAN-Q4542631",
+              "dificuldade": "Julgar proposições sobre Catálogo de direitos sociais, com combinação de regra, condição e consequência; cada proposição deve ser independente. Confundir reconhecimento constitucional de direito social com prestação uniforme e incondicionada.",
+              "originalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-06-L10-GRAN-Q4647370; comparação global a cargo do CI.",
+              "curriculo": "CONST-06-001; afirmacoes; Julgar proposições sobre Catálogo de direitos sociais, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I verdadeira: a inclusão do transporte não define gratuidade geral. II verdadeira: a renda básica familiar depende do programa e requisitos legalmente definidos, observada a legislação fiscal e orçamentária. III falsa: assistência aos desamparados não depende de vínculo laboral.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-06-L10-GRAN-Q4647370; comparação global a cargo do CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-06-001; CF, art. 6º, caput e parágrafo único. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-06-L10-GRAN-Q4647370",
+            "fonteNormativa": "CF, art. 6º, caput e parágrafo único. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-06-05",
+          "id": "Q-CONST-06-002-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A CF uniformiza o prazo prescricional trabalhista urbano e rural: cinco anos quanto aos créditos, limitado a dois anos após a extinção contratual. Na hipótese, a ação é tempestiva, mas não recupera indistintamente parcelas desde 2019.",
+              "distratores": "Incorreta. O biênio preserva o acesso à ação, mas não elimina o limite quinquenal das pretensões de crédito. Incorreta. A Constituição estabelece prazo de dois anos após extinção, tanto para trabalhadores urbanos quanto rurais. Incorreta. A prescrição quinquenal alcança parcelas antigas, não necessariamente todos os créditos se respeitado o biênio. Incorreta. O marco do quinquênio não é a admissão, mas a data do ajuizamento, observadas as regras aplicáveis.",
+              "explicacoes": "A CF uniformiza o prazo prescricional trabalhista urbano e rural: cinco anos quanto aos créditos, limitado a dois anos após a extinção contratual. Na hipótese, a ação é tempestiva, mas não recupera indistintamente parcelas desde 2019. A ação ajuizada um ano após a dispensa pode ter parcelas antigas prescritas. O respeito ao biênio afasta o quinquênio? Não.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-CONST-06-L02-UNIFAP2026-030; calibração Q-REAL-CONST-06-L10-GRAN-Q4542631",
+              "dificuldade": "Interpretar detalhe relevante de Direitos dos trabalhadores urbanos e rurais; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença. Confundir biênio para ajuizar e quinquênio dos créditos.",
+              "originalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-06-L02-UNIFAP2026-030; comparação global a cargo do CI.",
+              "curriculo": "CONST-06-002; classica; Interpretar detalhe relevante de Direitos dos trabalhadores urbanos e rurais; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "A CF uniformiza o prazo prescricional trabalhista urbano e rural: cinco anos quanto aos créditos, limitado a dois anos após a extinção contratual. Na hipótese, a ação é tempestiva, mas não recupera indistintamente parcelas desde 2019.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-06-L02-UNIFAP2026-030; comparação global a cargo do CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-06-002; CF, art. 7º, XXIX. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-06-L02-UNIFAP2026-030",
+            "fonteNormativa": "CF, art. 7º, XXIX. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-06-06",
+          "id": "Q-CONST-06-006-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "É necessário distinguir três esferas: diálogo direto na empresa com mais de 200 empregados, atuação sindical na negociação coletiva e participação institucional em colegiados públicos com interesses pertinentes.",
+              "distratores": "Incorreta. A eleição interna não substitui a participação sindical obrigatória em negociação coletiva; o art. 11 não regula essa negociação. Incorreta. A primeira hipótese é relação interna de empresa; a terceira é participação em órgão público, não entendimento direto empresarial. Incorreta. O art. 10 não disciplina negociação coletiva privada; o art. 8º, VI, não é a regra específica de colegiados públicos. Incorreta. As hipóteses correspondem a representação interna, negociação sindical e colegiados públicos, nessa ordem.",
+              "explicacoes": "É necessário distinguir três esferas: diálogo direto na empresa com mais de 200 empregados, atuação sindical na negociação coletiva e participação institucional em colegiados públicos com interesses pertinentes. Uma empresa com 201 empregados satisfaz o limiar do art. 11. Exatamente 200 empregados satisfazem a expressão mais de duzentos? Não.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-CONST-06-L10-GRAN-Q4542631; calibração Q-REAL-CONST-06-L10-GRAN-Q4542631",
+              "dificuldade": "Integrar Representação dos trabalhadores a Direitos dos trabalhadores urbanos e rurais em duas etapas verificáveis, com resultado intermediário e conclusão. Tratar representação interna e representação sindical como mecanismos intercambiáveis.",
+              "originalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-06-L10-GRAN-Q4542631; comparação global a cargo do CI.",
+              "curriculo": "CONST-06-006; associacao; Integrar Representação dos trabalhadores a Direitos dos trabalhadores urbanos e rurais em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "É necessário distinguir três esferas: diálogo direto na empresa com mais de 200 empregados, atuação sindical na negociação coletiva e participação institucional em colegiados públicos com interesses pertinentes.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-06-L10-GRAN-Q4542631; comparação global a cargo do CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-06-006; CF, arts. 8º, VI, 10 e 11. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-06-L10-GRAN-Q4542631",
+            "fonteNormativa": "CF, arts. 8º, VI, 10 e 11. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-06-07",
+          "id": "Q-CONST-06-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O direito social ao amparo não deve ser confundido com concessão automática de benefício específico. O seguro-desemprego doméstico tem base constitucional e disciplina complementar, devendo ser examinados os requisitos individuais.",
+              "distratores": "Incorreta. A proteção social abrange assistência aos desamparados e o art. 7º prevê seguro-desemprego involuntário. Incorreta. O benefício pressupõe as condições legais aplicáveis; a previsão constitucional não elimina requisitos. Incorreta. Finalidade não lucrativa é elemento do vínculo doméstico e não exclui os direitos legalmente assegurados. Incorreta. O empregador doméstico é pessoa ou família; exigir pessoa jurídica contrariaria a própria definição do regime.",
+              "explicacoes": "O direito social ao amparo não deve ser confundido com concessão automática de benefício específico. O seguro-desemprego doméstico tem base constitucional e disciplina complementar, devendo ser examinados os requisitos individuais. Doméstico dispensado sem justa causa pode requerer benefício se preencher requisitos. Dispensa voluntária equivale à dispensa sem justa causa para esse benefício? Não.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-CONST-06-L04-CRT2026-033; calibração Q-REAL-CONST-06-L10-GRAN-Q4542631",
+              "dificuldade": "Resolver situação nova sobre Direitos de trabalhadores domésticos articulada a Catálogo de direitos sociais em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis. Confundir previsão constitucional com concessão automática ou exclusão da categoria.",
+              "originalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-06-L04-CRT2026-033; comparação global a cargo do CI.",
+              "curriculo": "CONST-06-003; classica; Resolver situação nova sobre Direitos de trabalhadores domésticos articulada a Catálogo de direitos sociais em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "O direito social ao amparo não deve ser confundido com concessão automática de benefício específico. O seguro-desemprego doméstico tem base constitucional e disciplina complementar, devendo ser examinados os requisitos individuais.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-06-L04-CRT2026-033; comparação global a cargo do CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-06-003; CF, arts. 6º e 7º, II e parágrafo único; LC 150/2015, arts. 26 e 28. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp150.htm; referência metodológica Q-REAL-CONST-06-L04-CRT2026-033",
+            "fonteNormativa": "CF, arts. 6º e 7º, II e parágrafo único; LC 150/2015, arts. 26 e 28. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp150.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-046",
+      "disciplina": "const",
+      "modulos": [
+        "CONST-07",
+        "CONST-08"
+      ],
+      "arquivos": [
+        "disciplinas/const/js/data/expansao-2f/dif-046.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-CONST-07-01",
+          "id": "Q-CONST-07-002-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Nacionalidade originária decorre das hipóteses de nascimento constitucionalmente descritas. A naturalização extraordinária é modalidade derivada e depende de requerimento, residência qualificada e ausência de condenação penal.",
+              "distratores": "Incorreta. A primeira possui hipótese constitucional de nacionalidade originária pelo serviço à República. Incorreta. Residência prolongada não constitui hipótese de nacionalidade originária; pode fundamentar naturalização. Incorreta. Essa via de opção pertence a outra hipótese constitucional, não à alínea b. Incorreta. A Constituição exige mais de quinze anos e requerimento, não aquisição automática.",
+              "explicacoes": "Nacionalidade originária decorre das hipóteses de nascimento constitucionalmente descritas. A naturalização extraordinária é modalidade derivada e depende de requerimento, residência qualificada e ausência de condenação penal. Filho nascido no exterior de pai a serviço da República é nato. Quinze anos exatos atendem à expressão mais de quinze? Não.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-CONST-07-L09-GRAN-Q4539653; calibração Q-REAL-CONST-07-L09-GRAN-Q4539653",
+              "dificuldade": "Contrastar Nacionalidade derivada com conceito próximo (Nacionalidade originária); exigir distinção por propriedade e aplicação. Misturar serviço oficial no exterior com opção e naturalização por residência.",
+              "originalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-07-L09-GRAN-Q4539653; comparação global a cargo do CI.",
+              "curriculo": "CONST-07-002; classica; Contrastar Nacionalidade derivada com conceito próximo (Nacionalidade originária); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Nacionalidade originária decorre das hipóteses de nascimento constitucionalmente descritas. A naturalização extraordinária é modalidade derivada e depende de requerimento, residência qualificada e ausência de condenação penal.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-07-L09-GRAN-Q4539653; comparação global a cargo do CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-07-002; CF, art. 12, I, b, e II, b. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-07-L09-GRAN-Q4539653",
+            "fonteNormativa": "CF, art. 12, I, b, e II, b. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-07-02",
+          "id": "Q-CONST-07-006-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O português é o idioma oficial da República; bandeira, hino, armas e selo são símbolos nacionais. Estados, DF e municípios podem possuir símbolos próprios, sem que isso altere as características nacionais.",
+              "distratores": "Incorreta. O art. 13, § 2º, admite símbolos próprios também ao Distrito Federal e aos municípios. Incorreta. A definição do idioma oficial nacional é constitucional e não pode ser alterada por ato municipal. Incorreta. Não existe essa condição no art. 13; símbolos próprios coexistem com os nacionais. Incorreta. A faculdade decorre diretamente do § 2º, não exigindo emenda federal individual para cada município.",
+              "explicacoes": "O português é o idioma oficial da República; bandeira, hino, armas e selo são símbolos nacionais. Estados, DF e municípios podem possuir símbolos próprios, sem que isso altere as características nacionais. Município pode instituir hino próprio. O DF também pode ter símbolos próprios? Sim.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-CONST-07-L09-GRAN-Q4473393; calibração Q-REAL-CONST-07-L09-GRAN-Q4583144",
+              "dificuldade": "Selecionar aplicação válida de Idioma e símbolos nacionais em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha. Confundir unidade dos símbolos nacionais com exclusividade simbólica.",
+              "originalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-07-L09-GRAN-Q4473393; comparação global a cargo do CI.",
+              "curriculo": "CONST-07-006; classica; Selecionar aplicação válida de Idioma e símbolos nacionais em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "O português é o idioma oficial da República; bandeira, hino, armas e selo são símbolos nacionais. Estados, DF e municípios podem possuir símbolos próprios, sem que isso altere as características nacionais.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-07-L09-GRAN-Q4473393; comparação global a cargo do CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim.",
+            "fonteConceitual": "Aula CONST-07-006; CF, art. 13, caput e §§ 1º e 2º. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-07-L09-GRAN-Q4473393",
+            "fonteNormativa": "CF, art. 13, caput e §§ 1º e 2º. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-07-03",
+          "id": "Q-CONST-07-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A distinção entre brasileiros natos e naturalizados somente cabe nas hipóteses constitucionais. A reserva de Ministro do STF não se estende a todos os tribunais superiores.",
+              "distratores": "Incorreta. Estender a reserva do STF ao STJ criaria distinção de nacionalidade não prevista constitucionalmente; ignorar a reserva do STF também contrariaria o art. 12.",
+              "explicacoes": "A distinção entre brasileiros natos e naturalizados somente cabe nas hipóteses constitucionais. A reserva de Ministro do STF não se estende a todos os tribunais superiores. Naturalizado pode exercer cargo não reservado, se cumprir os demais requisitos. Ministro do STF deve ser brasileiro nato? Sim.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-CONST-07-L04-CRT2026-034; calibração Q-REAL-CONST-07-L09-GRAN-Q4915581",
+              "dificuldade": "Examinar limites, requisitos ou caso-limite pertinente a Cargos privativos de brasileiros natos; verificar qual condição altera a conclusão. Generalizar reserva de cargos do STF para os demais tribunais.",
+              "originalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-07-L04-CRT2026-034; comparação global a cargo do CI.",
+              "curriculo": "CONST-07-004; ce; Examinar limites, requisitos ou caso-limite pertinente a Cargos privativos de brasileiros natos; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A distinção entre brasileiros natos e naturalizados somente cabe nas hipóteses constitucionais. A reserva de Ministro do STF não se estende a todos os tribunais superiores.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-07-L04-CRT2026-034; comparação global a cargo do CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim.",
+            "fonteConceitual": "Aula CONST-07-004; CF, arts. 12, §§ 2º e 3º, IV, e 104, parágrafo único. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-07-L04-CRT2026-034",
+            "fonteNormativa": "CF, arts. 12, §§ 2º e 3º, IV, e 104, parágrafo único. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-07-04",
+          "id": "Q-CONST-07-003-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I e II são verdadeiras: o regime de extradição diferencia natos e naturalizados nas hipóteses constitucionalmente delimitadas. III é falsa: a legislação não pode criar diferenças autônomas de tratamento por origem da nacionalidade.",
+              "distratores": "Incorreta. I é correta, mas II descreve as exceções expressas para naturalizados. Incorreta. II é correta, mas I também: a Constituição impede extradição do nato. Incorreta. III é falsa porque conveniência gerencial não autoriza distinção não constitucionalmente prevista; I é verdadeira. Incorreta. A reserva genérica por lei ordinária contraria o art. 12, § 2º.",
+              "explicacoes": "I e II são verdadeiras: o regime de extradição diferencia natos e naturalizados nas hipóteses constitucionalmente delimitadas. III é falsa: a legislação não pode criar diferenças autônomas de tratamento por origem da nacionalidade. Naturalizado não é extraditável por todo crime posterior à naturalização. Crime comum anterior à naturalização pode ensejar extradição? Sim, observados os requisitos.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-CONST-07-L09-GRAN-Q4915581; calibração Q-REAL-CONST-07-L09-GRAN-Q4915581",
+              "dificuldade": "Julgar proposições sobre Distinções entre natos e naturalizados, com combinação de regra, condição e consequência; cada proposição deve ser independente. Tomar igualdade entre brasileiros como absoluta ou permitir exceções legais livres.",
+              "originalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-07-L09-GRAN-Q4915581; comparação global a cargo do CI.",
+              "curriculo": "CONST-07-003; afirmacoes; Julgar proposições sobre Distinções entre natos e naturalizados, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I e II são verdadeiras: o regime de extradição diferencia natos e naturalizados nas hipóteses constitucionalmente delimitadas. III é falsa: a legislação não pode criar diferenças autônomas de tratamento por origem da nacionalidade.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-07-L09-GRAN-Q4915581; comparação global a cargo do CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim, observados os requisitos.",
+            "fonteConceitual": "Aula CONST-07-003; CF, arts. 5º, LI, e 12, § 2º. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-07-L09-GRAN-Q4915581",
+            "fonteNormativa": "CF, arts. 5º, LI, e 12, § 2º. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-07-05",
+          "id": "Q-CONST-07-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Desde a EC 131/2023, a mera aquisição de nacionalidade estrangeira não é causa autônoma de perda brasileira. A perda por pedido expresso tem ressalva de apatridia; a renúncia não impede reaquisição originária segundo a lei.",
+              "distratores": "Incorreta. A EC 131 retirou a aquisição de outra nacionalidade como causa autônoma de perda. Incorreta. A Constituição admite pedido expresso de perda, ressalvadas situações que acarretem apatridia. Incorreta. O art. 12, § 4º, II, exclui situações que conduzam à apatridia. Incorreta. O § 5º prevê possibilidade de reaquisição da nacionalidade originária nos termos da lei.",
+              "explicacoes": "Desde a EC 131/2023, a mera aquisição de nacionalidade estrangeira não é causa autônoma de perda brasileira. A perda por pedido expresso tem ressalva de apatridia; a renúncia não impede reaquisição originária segundo a lei. Nato com dupla nacionalidade pode conservar a brasileira sem pedido de perda. Aquisição voluntária de outra nacionalidade, por si só, produz perda hoje? Não.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-CONST-07-L09-GRAN-Q4594234; calibração Q-REAL-CONST-07-L09-GRAN-Q4594234",
+              "dificuldade": "Interpretar detalhe relevante de Perda e reaquisição da nacionalidade; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença. Aplicar redação anterior da Constituição a fatos posteriores à EC 131.",
+              "originalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-07-L09-GRAN-Q4594234; comparação global a cargo do CI.",
+              "curriculo": "CONST-07-005; classica; Interpretar detalhe relevante de Perda e reaquisição da nacionalidade; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "Desde a EC 131/2023, a mera aquisição de nacionalidade estrangeira não é causa autônoma de perda brasileira. A perda por pedido expresso tem ressalva de apatridia; a renúncia não impede reaquisição originária segundo a lei.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-07-L09-GRAN-Q4594234; comparação global a cargo do CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-07-005; CF, art. 12, §§ 4º e 5º; EC 131/2023. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc131.htm; referência metodológica Q-REAL-CONST-07-L09-GRAN-Q4594234",
+            "fonteNormativa": "CF, art. 12, §§ 4º e 5º; EC 131/2023. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc131.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-07-06",
+          "id": "Q-CONST-07-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Classifique primeiro se há hipótese constitucional de nascimento; em seguida verifique os elementos de cada alínea. Registro competente permite nacionalidade originária na hipótese de filiação; residência prolongada e requerimento fundamentam naturalização extraordinária.",
+              "distratores": "Incorreta. O primeiro não depende de filiação brasileira; o segundo nasceu fora do território e utiliza a via do registro. Incorreta. Registro consular competente é via originária, enquanto residência prolongada do estrangeiro é naturalização. Incorreta. O nascimento no território, sem a exceção de serviço estrangeiro, é originário; residência longa não equivale a nascimento no Brasil. Incorreta. As três hipóteses confundem origem territorial, origem por filiação e aquisição derivada.",
+              "explicacoes": "Classifique primeiro se há hipótese constitucional de nascimento; em seguida verifique os elementos de cada alínea. Registro competente permite nacionalidade originária na hipótese de filiação; residência prolongada e requerimento fundamentam naturalização extraordinária. Filha de brasileira nascida fora e registrada em repartição competente pode ser nata. A via de registro exige também opção após a maioridade? Não.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-CONST-07-L09-GRAN-Q4626302; calibração Q-REAL-CONST-07-L09-GRAN-Q4539653",
+              "dificuldade": "Integrar Nacionalidade originária a Nacionalidade derivada em duas etapas verificáveis, com resultado intermediário e conclusão. Tratar registro consular como naturalização ou residência longa como nascimento.",
+              "originalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-07-L09-GRAN-Q4626302; comparação global a cargo do CI.",
+              "curriculo": "CONST-07-001; associacao; Integrar Nacionalidade originária a Nacionalidade derivada em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Classifique primeiro se há hipótese constitucional de nascimento; em seguida verifique os elementos de cada alínea. Registro competente permite nacionalidade originária na hipótese de filiação; residência prolongada e requerimento fundamentam naturalização extraordinária.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-07-L09-GRAN-Q4626302; comparação global a cargo do CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-07-001; CF, art. 12, I, a e c, e II, b. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-07-L09-GRAN-Q4626302",
+            "fonteNormativa": "CF, art. 12, I, a e c, e II, b. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-07-07",
+          "id": "Q-CONST-07-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A CF reduz requisitos para naturalização de originários de países de língua portuguesa, sem transformar naturalização em nacionalidade nata. O registro brasileiro competente é via alternativa originária para filhos de brasileiro nascidos no exterior.",
+              "distratores": "Incorreta. A ligação linguística não gera nacionalidade originária; a segunda pessoa possui fundamento específico de nascimento e registro. Incorreta. O prazo pertence à naturalização extraordinária; o primeiro caso possui regime constitucional próprio e o segundo é originário. Incorreta. Naturalização sempre constitui aquisição derivada; o registro previsto no inciso I é hipótese originária. Incorreta. Registro e residência com opção são vias alternativas da alínea c, não requisitos cumulativos.",
+              "explicacoes": "A CF reduz requisitos para naturalização de originários de países de língua portuguesa, sem transformar naturalização em nacionalidade nata. O registro brasileiro competente é via alternativa originária para filhos de brasileiro nascidos no exterior. Pessoa lusófona pode requerer naturalização conforme o regime constitucional e legal. O registro competente da alínea c exige cumulativamente residência e opção? Não.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-CONST-07-L09-GRAN-Q4927188; calibração Q-REAL-CONST-07-L09-GRAN-Q4539653",
+              "dificuldade": "Resolver situação nova sobre Nacionalidade derivada articulada a Nacionalidade originária em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis. Confundir naturalização favorecida com origem e tornar alternativas cumulativas.",
+              "originalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-07-L09-GRAN-Q4927188; comparação global a cargo do CI.",
+              "curriculo": "CONST-07-002; classica; Resolver situação nova sobre Nacionalidade derivada articulada a Nacionalidade originária em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "A CF reduz requisitos para naturalização de originários de países de língua portuguesa, sem transformar naturalização em nacionalidade nata. O registro brasileiro competente é via alternativa originária para filhos de brasileiro nascidos no exterior.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-07-L09-GRAN-Q4927188; comparação global a cargo do CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-07-002; CF, art. 12, I, c, e II, a. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-07-L09-GRAN-Q4927188",
+            "fonteNormativa": "CF, art. 12, I, c, e II, a. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-08-01",
+          "id": "Q-CONST-08-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Sufrágio e voto são exercidos segundo condições constitucionais; consultas diretas não afastam as regras de alistamento. Faculdade de voto não equivale a impedimento de participação.",
+              "distratores": "Incorreta. O caráter direto da consulta não elimina regimes constitucionais de faculdade e inalistabilidade. Incorreta. A idade de 17 admite alistamento facultativo; residência não elimina a vedação aplicável ao estrangeiro. Incorreta. Analfabetismo gera faculdade de alistamento e voto, não vedação; conscrição tem restrição expressa. Incorreta. O instrumento de participação direta não cria exceção constitucional à inalistabilidade do estrangeiro.",
+              "explicacoes": "Sufrágio e voto são exercidos segundo condições constitucionais; consultas diretas não afastam as regras de alistamento. Faculdade de voto não equivale a impedimento de participação. Eleitor analfabeto pode votar em consulta popular. O analfabeto alistado é elegível? Não.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-CONST-08-L09-GRAN-Q4347407; calibração Q-REAL-CONST-08-L09-GRAN-Q4347407",
+              "dificuldade": "Contrastar Sufrágio, voto e alistamento com conceito próximo (Plebiscito, referendo e iniciativa popular); exigir distinção por propriedade e aplicação. Confundir voto facultativo e inalistabilidade.",
+              "originalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-08-L09-GRAN-Q4347407; comparação global a cargo do CI.",
+              "curriculo": "CONST-08-001; classica; Contrastar Sufrágio, voto e alistamento com conceito próximo (Plebiscito, referendo e iniciativa popular); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Sufrágio e voto são exercidos segundo condições constitucionais; consultas diretas não afastam as regras de alistamento. Faculdade de voto não equivale a impedimento de participação.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-08-L09-GRAN-Q4347407; comparação global a cargo do CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-08-001; CF, art. 14, caput e §§ 1º e 2º; Lei 9.709/1998, art. 1º. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9709.htm; referência metodológica Q-REAL-CONST-08-L09-GRAN-Q4347407",
+            "fonteNormativa": "CF, art. 14, caput e §§ 1º e 2º; Lei 9.709/1998, art. 1º. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9709.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-08-02",
+          "id": "Q-CONST-08-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O art. 61, § 2º, exige um por cento do eleitorado nacional, distribuição por pelo menos cinco estados e não menos de três décimos por cento dos eleitores de cada um deles. A iniciativa dá ingresso ao processo legislativo, não aprovação automática.",
+              "distratores": "Incorreta. A Constituição exige cumulativamente distribuição em pelo menos cinco estados e percentual mínimo em cada um. Incorreta. O mínimo territorial de cinco estados não é compensado pelo excesso de assinaturas. Incorreta. Ela permite apresentação de projeto à Câmara dos Deputados, sem suprimir o processo legislativo. Incorreta. Referendo é consulta posterior a ato; não substitui os requisitos da iniciativa popular.",
+              "explicacoes": "O art. 61, § 2º, exige um por cento do eleitorado nacional, distribuição por pelo menos cinco estados e não menos de três décimos por cento dos eleitores de cada um deles. A iniciativa dá ingresso ao processo legislativo, não aprovação automática. Cinco estados com percentuais suficientes ainda precisam satisfazer o total nacional. Percentual nacional de 1,2% compensa apenas quatro estados? Não.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-CONST-08-L09-GRAN-Q4347407; calibração Q-REAL-CONST-08-L09-GRAN-Q4347407",
+              "dificuldade": "Selecionar aplicação válida de Plebiscito, referendo e iniciativa popular em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha. Confundir limiar nacional com distribuição mínima e apresentação com aprovação.",
+              "originalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-08-L09-GRAN-Q4347407; comparação global a cargo do CI.",
+              "curriculo": "CONST-08-002; classica; Selecionar aplicação válida de Plebiscito, referendo e iniciativa popular em situação institucional compatível com a CF; delimitar hipótese e esfera; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "O art. 61, § 2º, exige um por cento do eleitorado nacional, distribuição por pelo menos cinco estados e não menos de três décimos por cento dos eleitores de cada um deles. A iniciativa dá ingresso ao processo legislativo, não aprovação automática.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-08-L09-GRAN-Q4347407; comparação global a cargo do CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-08-002; CF, arts. 14, III, e 61, § 2º; Lei 9.709/1998, art. 13. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9709.htm; referência metodológica Q-REAL-CONST-08-L09-GRAN-Q4347407",
+            "fonteNormativa": "CF, arts. 14, III, e 61, § 2º; Lei 9.709/1998, art. 13. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9709.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-08-03",
+          "id": "Q-CONST-08-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "As condições de elegibilidade são cumulativas e incluem idades mínimas diferenciadas por cargo. Senado, Presidência e Vice-Presidência exigem 35 anos, ao passo que Governador e Vice exigem 30.",
+              "distratores": "Incorreta. A idade mínima de 30 anos é própria de Governador e Vice-Governador; não se aplica ao Senado.",
+              "explicacoes": "As condições de elegibilidade são cumulativas e incluem idades mínimas diferenciadas por cargo. Senado, Presidência e Vice-Presidência exigem 35 anos, ao passo que Governador e Vice exigem 30. Pessoa de 30 anos pode preencher requisito etário para Governador, mas não para Senador. A idade mínima para Senador é 35 anos? Sim.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-CONST-08-L09-GRAN-Q4347407; calibração Q-REAL-CONST-08-L09-GRAN-Q4347407",
+              "dificuldade": "Examinar limites, requisitos ou caso-limite pertinente a Condições de elegibilidade; verificar qual condição altera a conclusão. Transportar a idade mínima de Governador para Senador.",
+              "originalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-08-L09-GRAN-Q4347407; comparação global a cargo do CI.",
+              "curriculo": "CONST-08-003; ce; Examinar limites, requisitos ou caso-limite pertinente a Condições de elegibilidade; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "As condições de elegibilidade são cumulativas e incluem idades mínimas diferenciadas por cargo. Senado, Presidência e Vice-Presidência exigem 35 anos, ao passo que Governador e Vice exigem 30.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-08-L09-GRAN-Q4347407; comparação global a cargo do CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Sim.",
+            "fonteConceitual": "Aula CONST-08-003; CF, art. 14, § 3º, VI, a e b. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-08-L09-GRAN-Q4347407",
+            "fonteNormativa": "CF, art. 14, § 3º, VI, a e b. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-08-04",
+          "id": "Q-CONST-08-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A CF proíbe cassação e admite perda ou suspensão apenas nas hipóteses constitucionalmente estabelecidas. Condenação criminal definitiva produz suspensão enquanto durarem seus efeitos; simples investigação não preenche tal requisito.",
+              "distratores": "Incorreta. A vedação de cassação é correta, mas II também corresponde à hipótese expressa de condenação definitiva. Incorreta. II é verdadeira, mas a vedação de cassação consta do caput do art. 15. Incorreta. III não consta do rol constitucional; investigação não equivale a condenação definitiva. Incorreta. A inclusão de III introduz hipótese autônoma não prevista no art. 15.",
+              "explicacoes": "A CF proíbe cassação e admite perda ou suspensão apenas nas hipóteses constitucionalmente estabelecidas. Condenação criminal definitiva produz suspensão enquanto durarem seus efeitos; simples investigação não preenche tal requisito. Condenação ainda sujeita a recurso não satisfaz, por si, o inciso III. O art. 15 permite cassação discricionária? Não.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-CONST-08-L09-GRAN-Q4347407; calibração Q-REAL-CONST-08-L09-GRAN-Q4347407",
+              "dificuldade": "Julgar proposições sobre Perda e suspensão dos direitos políticos, com combinação de regra, condição e consequência; cada proposição deve ser independente. Confundir investigação ou acusação com condenação transitada em julgado.",
+              "originalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-08-L09-GRAN-Q4347407; comparação global a cargo do CI.",
+              "curriculo": "CONST-08-005; afirmacoes; Julgar proposições sobre Perda e suspensão dos direitos políticos, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "A CF proíbe cassação e admite perda ou suspensão apenas nas hipóteses constitucionalmente estabelecidas. Condenação criminal definitiva produz suspensão enquanto durarem seus efeitos; simples investigação não preenche tal requisito.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-08-L09-GRAN-Q4347407; comparação global a cargo do CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-08-005; CF, art. 15, caput e III. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-08-L09-GRAN-Q4347407",
+            "fonteNormativa": "CF, art. 15, caput e III. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-08-05",
+          "id": "Q-CONST-08-006-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A anterioridade protege a igualdade e a segurança jurídica da disputa: lei que altera o processo eleitoral vigora desde a publicação, mas não rege eleição ocorrida até um ano de sua vigência. O STF aplicou essa distinção no Tema 387.",
+              "distratores": "Incorreta. A anterioridade não impede existência nem entrada em vigor da norma; limita sua aplicação eleitoral. Incorreta. O parâmetro constitucional é um ano desde a vigência, não a data de convenções partidárias. Incorreta. O quórum legislativo não afasta a garantia temporal do art. 16. Incorreta. A regra pode ser válida e vigente, mas inaplicável à eleição ocorrida dentro do período de proteção.",
+              "explicacoes": "A anterioridade protege a igualdade e a segurança jurídica da disputa: lei que altera o processo eleitoral vigora desde a publicação, mas não rege eleição ocorrida até um ano de sua vigência. O STF aplicou essa distinção no Tema 387. Mudança relevante publicada seis meses antes do pleito fica afastada desse pleito. A anterioridade impede a publicação de lei eleitoral? Não.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-CONST-08-L09-GRAN-Q4347407; calibração Q-REAL-CONST-08-L09-GRAN-Q4347407",
+              "dificuldade": "Interpretar detalhe relevante de Anterioridade eleitoral; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença. Confundir vigência da lei com eficácia eleitoral imediata.",
+              "originalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-08-L09-GRAN-Q4347407; comparação global a cargo do CI.",
+              "curriculo": "CONST-08-006; classica; Interpretar detalhe relevante de Anterioridade eleitoral; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "A anterioridade protege a igualdade e a segurança jurídica da disputa: lei que altera o processo eleitoral vigora desde a publicação, mas não rege eleição ocorrida até um ano de sua vigência. O STF aplicou essa distinção no Tema 387.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-08-L09-GRAN-Q4347407; comparação global a cargo do CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-08-006; CF, art. 16; STF, RE 633.703, Tema 387. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=4003780&numeroProcesso=633703&numeroTema=387; referência metodológica Q-REAL-CONST-08-L09-GRAN-Q4347407",
+            "fonteNormativa": "CF, art. 16; STF, RE 633.703, Tema 387. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=4003780&numeroProcesso=633703&numeroTema=387",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-08-06",
+          "id": "Q-CONST-08-004-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A elegibilidade não se confunde com capacidade de votar. Analfabetos são inelegíveis; chefes do Executivo podem ter apenas uma reeleição consecutiva; para vereador a idade mínima é 18 anos.",
+              "distratores": "Incorreta. O alistamento não afasta inelegibilidade do analfabeto, e não há analfabetismo no terceiro caso. Incorreta. O segundo caso esbarra no limite de reeleição, enquanto a terceira pessoa não ocupa mandato consecutivo descrito. Incorreta. A primeira situação não envolve reeleição; a segunda não apresenta analfabetismo. Incorreta. A primeira pessoa é inelegível; a segunda esbarra na reeleição; a terceira satisfaz a idade e não enfrenta essas vedações.",
+              "explicacoes": "A elegibilidade não se confunde com capacidade de votar. Analfabetos são inelegíveis; chefes do Executivo podem ter apenas uma reeleição consecutiva; para vereador a idade mínima é 18 anos. Eleitor analfabeto participa do voto facultativo, mas não pode ser candidato. Prefeito pode obter terceiro mandato consecutivo no mesmo município? Não.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-CONST-08-L09-GRAN-Q4347407; calibração Q-REAL-CONST-08-L09-GRAN-Q4347407",
+              "dificuldade": "Integrar Inelegibilidades constitucionais a Sufrágio, voto e alistamento em duas etapas verificáveis, com resultado intermediário e conclusão. Confundir direito de votar, idade mínima e limites à reeleição.",
+              "originalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-08-L09-GRAN-Q4347407; comparação global a cargo do CI.",
+              "curriculo": "CONST-08-004; associacao; Integrar Inelegibilidades constitucionais a Sufrágio, voto e alistamento em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A elegibilidade não se confunde com capacidade de votar. Analfabetos são inelegíveis; chefes do Executivo podem ter apenas uma reeleição consecutiva; para vereador a idade mínima é 18 anos.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-08-L09-GRAN-Q4347407; comparação global a cargo do CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-08-004; CF, art. 14, §§ 3º, VI, d, 4º e 5º. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; referência metodológica Q-REAL-CONST-08-L09-GRAN-Q4347407",
+            "fonteNormativa": "CF, art. 14, §§ 3º, VI, d, 4º e 5º. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-CONST-08-07",
+          "id": "Q-CONST-08-001-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A participação direta por referendo integra o exercício da soberania popular. O voto de maiores de 70 anos é facultativo; para eleitor alfabetizado de 29 anos, a regra constitucional é obrigatoriedade, sem exceção derivada apenas do tipo de consulta.",
+              "distratores": "Incorreta. O caráter direto do mecanismo não altera a classificação constitucional por idade. Incorreta. A Constituição mantém a faculdade para maiores de setenta anos, inclusive quando alistados. Incorreta. Idade superior a 70 gera faculdade, não impedimento de alistamento ou voto. Incorreta. Referendo e iniciativa popular são instrumentos distintos; não existe tal condição geral para o eleitor votar.",
+              "explicacoes": "A participação direta por referendo integra o exercício da soberania popular. O voto de maiores de 70 anos é facultativo; para eleitor alfabetizado de 29 anos, a regra constitucional é obrigatoriedade, sem exceção derivada apenas do tipo de consulta. Eleitor de 75 anos mantém a faculdade de votar mesmo já alistado. Voto facultativo implica proibição de participação? Não.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-CONST-08-L09-GRAN-Q4347407; calibração Q-REAL-CONST-08-L09-GRAN-Q4347407",
+              "dificuldade": "Resolver situação nova sobre Sufrágio, voto e alistamento articulada a Plebiscito, referendo e iniciativa popular em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis. Confundir consulta popular com voto facultativo universal.",
+              "originalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-08-L09-GRAN-Q4347407; comparação global a cargo do CI.",
+              "curriculo": "CONST-08-001; classica; Resolver situação nova sobre Sufrágio, voto e alistamento articulada a Plebiscito, referendo e iniciativa popular em situação institucional compatível com a CF; delimitar hipótese e esfera; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "A participação direta por referendo integra o exercício da soberania popular. O voto de maiores de 70 anos é facultativo; para eleitor alfabetizado de 29 anos, a regra constitucional é obrigatoriedade, sem exceção derivada apenas do tipo de consulta.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Redação própria e cenário distinto da referência Q-REAL-CONST-08-L09-GRAN-Q4347407; comparação global a cargo do CI.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Não.",
+            "fonteConceitual": "Aula CONST-08-001; CF, art. 14, caput, II e § 1º; Lei 9.709/1998, art. 1º. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9709.htm; referência metodológica Q-REAL-CONST-08-L09-GRAN-Q4347407",
+            "fonteNormativa": "CF, art. 14, caput, II e § 1º; Lei 9.709/1998, art. 1º. — https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; https://www.planalto.gov.br/ccivil_03/leis/l9709.htm",
+            "dataNormativa": "2026-12-11"
+          }
+        }
+      ]
     }
   ]
 }
