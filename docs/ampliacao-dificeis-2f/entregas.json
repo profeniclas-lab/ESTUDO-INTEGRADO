@@ -1,4 +1,333 @@
 {
   "base": "59afb22f33638c57657252a61f447d8a7617a975",
-  "lotes": []
+  "lotes": [
+    {
+      "lote": "DIF-001",
+      "disciplina": "adm",
+      "modulos": [
+        "ADM-07"
+      ],
+      "arquivos": [
+        "js/data/expansao-2f/dif-001.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-ADM-07-01",
+          "id": "Q-ADM-07-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 10,
+              "curriculo": 10
+            },
+            "pontuacao": 97.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A mudança no perfil dos processos impede imputação direta da queda à equipe. A opção que estratifica demanda, diagnostica competências e acompanha qualidade é C; as demais tratam ranking, volume, estoque ou participação como substitutos indevidos do resultado.",
+              "distratores": "Cada opção representa decisão ou combinação plausível; O índice agregado piorou ao mesmo tempo que a complexidade aumentou. A armadilha é tomar a coincidência como prova de incompetência e escolher indicadores de atividade que não medem a meta.",
+              "explicacoes": "Comentário específico das cinco alternativas; resolução, conceito, exemplo e desafio com solução presentes.",
+              "metodologia": "Referências efetivamente lidas: Q-REAL-ADM-07-SEFA-PR-2026-014; Q-REAL-ADM-07-UFAC-2026-054. O item usa variação de composição da demanda e comparação estratificada, não a pergunta de definição estratégica SEFA-PR-014 nem o caso anterior de falhas recorrentes; requer identificar confusão entre indicador agregado e desempenho.",
+              "dificuldade": "Exige distinguir condições e consequências, não mero reconhecimento de definição. A mudança no perfil dos processos impede imputação direta da queda à equipe. A opção que estratifica demanda, diagnostica competências e acompanha qualidade é C; as demais tratam ranking, volume, estoque ou participação como substitutos indevidos do resultado.",
+              "originalidade": "O item usa variação de composição da demanda e comparação estratificada, não a pergunta de definição estratégica SEFA-PR-014 nem o caso anterior de falhas recorrentes; requer identificar confusão entre indicador agregado e desempenho. Triagem textual local: 4.617 registros históricos/ativos/estudo e sete propostas; sem duplicidade exata ou candidato Jaccard >= 0,55.",
+              "curriculo": "Aula ADM-07-001: Gestão de pessoas e seus processos; vinculação ao foco do planejamento DIF-001."
+            },
+            "resolucaoIndependente": "A mudança no perfil dos processos impede imputação direta da queda à equipe. A opção que estratifica demanda, diagnostica competências e acompanha qualidade é C; as demais tratam ranking, volume, estoque ou participação como substitutos indevidos do resultado.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "O item usa variação de composição da demanda e comparação estratificada, não a pergunta de definição estratégica SEFA-PR-014 nem o caso anterior de falhas recorrentes; requer identificar confusão entre indicador agregado e desempenho.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não. A composição, dificuldade e condições de processamento podem diferir; compare categorias equivalentes e complemente com evidências de qualidade.",
+            "fonteConceitual": "js/data/administracao/adm-07-lessons.js, ADM-07-001; questões reais do banco Q-REAL-ADM-07-SEFA-PR-2026-014; Q-REAL-ADM-07-UFAC-2026-054. Sem questão de aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-07-02",
+          "id": "Q-ADM-07-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 10,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 10,
+              "curriculo": 10
+            },
+            "pontuacao": 98.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Ana é excluída pelo requisito; Bruno=23 e Carla=24. Carla tem maior nota ponderada entre habilitados. A opção A aplica ambas as regras e situa integração depois da seleção; D acerta a pessoa mas erra o fundamento e a inferência.",
+              "distratores": "Cada opção representa decisão ou combinação plausível; Escolher uma nota isolada, ignorar requisito eliminatório ou usar integração para alterar a classificação. Mesmo uma alternativa que indica a pessoa correta pode apresentar justificativa inadequada.",
+              "explicacoes": "Comentário específico das cinco alternativas; resolução, conceito, exemplo e desafio com solução presentes.",
+              "metodologia": "Referências efetivamente lidas: Q-REAL-ADM-07-SEFA-PR-2026-015. A referência Cebraspe aborda técnicas e objetividade em termos conceituais; o novo cenário integra um requisito eliminatório, pontuação ponderada e distinção entre seleção e integração, sem adaptar o problema de provimento externo.",
+              "dificuldade": "Exige distinguir condições e consequências, não mero reconhecimento de definição. Ana é excluída pelo requisito; Bruno=23 e Carla=24. Carla tem maior nota ponderada entre habilitados. A opção A aplica ambas as regras e situa integração depois da seleção; D acerta a pessoa mas erra o fundamento e a inferência.",
+              "originalidade": "A referência Cebraspe aborda técnicas e objetividade em termos conceituais; o novo cenário integra um requisito eliminatório, pontuação ponderada e distinção entre seleção e integração, sem adaptar o problema de provimento externo. Triagem textual local: 4.617 registros históricos/ativos/estudo e sete propostas; sem duplicidade exata ou candidato Jaccard >= 0,55.",
+              "curriculo": "Aula ADM-07-002: Recrutamento, seleção e integração; vinculação ao foco do planejamento DIF-001."
+            },
+            "resolucaoIndependente": "Ana é excluída pelo requisito; Bruno=23 e Carla=24. Carla tem maior nota ponderada entre habilitados. A opção A aplica ambas as regras e situa integração depois da seleção; D acerta a pessoa mas erra o fundamento e a inferência.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "A referência Cebraspe aborda técnicas e objetividade em termos conceituais; o novo cenário integra um requisito eliminatório, pontuação ponderada e distinção entre seleção e integração, sem adaptar o problema de provimento externo.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "somente Bruno, pois Ana e Carla não atingiriam o mínimo exigido.",
+            "fonteConceitual": "js/data/administracao/adm-07-lessons.js, ADM-07-002; questões reais do banco Q-REAL-ADM-07-SEFA-PR-2026-015. Sem questão de aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-07-03",
+          "id": "Q-ADM-07-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 10,
+              "dificuldade": 9.5,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 97.75,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Os resultados simulados são iguais, mas a aplicação real difere e há uma barreira concreta de validação. D modifica a condição, utiliza denominador adequado e registra fatores concorrentes; A e E confundem níveis, B e C presumem déficit individual.",
+              "distratores": "Cada opção representa decisão ou combinação plausível; Confundir teste em ambiente simulado, satisfação, aplicação real e resultado institucional. O mesmo desempenho no teste não garante a mesma transferência.",
+              "explicacoes": "Comentário específico das cinco alternativas; resolução, conceito, exemplo e desafio com solução presentes.",
+              "metodologia": "Referências efetivamente lidas: Q-REAL-ADM-07-UFAC-2026-055; Q-REAL-ADM-07-PROCON-RJ-2026-055. Diferente da autoral ADM-07-003-02 sobre falta de acesso, o caso compara dois grupos, distingue reação/aprendizagem/transferência, usa recebimentos elegíveis e exige avaliação antes-depois sem inferência causal automática. A referência PROCON-RJ pergunta condições do nível 3, não este desenho de avaliação.",
+              "dificuldade": "Exige distinguir condições e consequências, não mero reconhecimento de definição. Os resultados simulados são iguais, mas a aplicação real difere e há uma barreira concreta de validação. D modifica a condição, utiliza denominador adequado e registra fatores concorrentes; A e E confundem níveis, B e C presumem déficit individual.",
+              "originalidade": "Diferente da autoral ADM-07-003-02 sobre falta de acesso, o caso compara dois grupos, distingue reação/aprendizagem/transferência, usa recebimentos elegíveis e exige avaliação antes-depois sem inferência causal automática. A referência PROCON-RJ pergunta condições do nível 3, não este desenho de avaliação. Triagem textual local: 4.617 registros históricos/ativos/estudo e sete propostas; sem duplicidade exata ou candidato Jaccard >= 0,55.",
+              "curriculo": "Aula ADM-07-003: Treinamento, desenvolvimento e aprendizagem; vinculação ao foco do planejamento DIF-001."
+            },
+            "resolucaoIndependente": "Os resultados simulados são iguais, mas a aplicação real difere e há uma barreira concreta de validação. D modifica a condição, utiliza denominador adequado e registra fatores concorrentes; A e E confundem níveis, B e C presumem déficit individual.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Diferente da autoral ADM-07-003-02 sobre falta de acesso, o caso compara dois grupos, distingue reação/aprendizagem/transferência, usa recebimentos elegíveis e exige avaliação antes-depois sem inferência causal automática. A referência PROCON-RJ pergunta condições do nível 3, não este desenho de avaliação.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "há evidência de aprendizagem; a transferência para o trabalho precisa ser examinada juntamente com condições de aplicação.",
+            "fonteConceitual": "js/data/administracao/adm-07-lessons.js, ADM-07-003; questões reais do banco Q-REAL-ADM-07-UFAC-2026-055; Q-REAL-ADM-07-PROCON-RJ-2026-055. Sem questão de aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-07-04",
+          "id": "Q-ADM-07-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 97,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I, III e IV são compatíveis com avaliação orientada por evidências. II é falsa porque média não elimina diferenças de critérios ou viés. A combinação exclusiva é B.",
+              "distratores": "Cada opção representa decisão ou combinação plausível; Confundir maior quantidade de avaliações com maior precisão garantida. Uma média pode ocultar discordâncias relevantes entre pessoas que observaram situações diferentes.",
+              "explicacoes": "Comentário específico das cinco alternativas; resolução, conceito, exemplo e desafio com solução presentes.",
+              "metodologia": "Referências efetivamente lidas: Q-REAL-ADM-07-CRMV-RN-2026-074; Q-REAL-ADM-07-UFAC-2026-055. Expande o certo/errado CRMV-RN-074 sobre ausência de vieses para um cenário de fontes que observam dimensões diferentes, com julgamento de quatro proposições e distinção entre evidência e diagnóstico; não reproduz o enunciado nem a estrutura de uma questão anterior.",
+              "dificuldade": "Exige distinguir condições e consequências, não mero reconhecimento de definição. I, III e IV são compatíveis com avaliação orientada por evidências. II é falsa porque média não elimina diferenças de critérios ou viés. A combinação exclusiva é B.",
+              "originalidade": "Expande o certo/errado CRMV-RN-074 sobre ausência de vieses para um cenário de fontes que observam dimensões diferentes, com julgamento de quatro proposições e distinção entre evidência e diagnóstico; não reproduz o enunciado nem a estrutura de uma questão anterior. Triagem textual local: 4.617 registros históricos/ativos/estudo e sete propostas; sem duplicidade exata ou candidato Jaccard >= 0,55.",
+              "curriculo": "Aula ADM-07-004: Avaliação de desempenho e competências; vinculação ao foco do planejamento DIF-001."
+            },
+            "resolucaoIndependente": "I, III e IV são compatíveis com avaliação orientada por evidências. II é falsa porque média não elimina diferenças de critérios ou viés. A combinação exclusiva é B.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Expande o certo/errado CRMV-RN-074 sobre ausência de vieses para um cenário de fontes que observam dimensões diferentes, com julgamento de quatro proposições e distinção entre evidência e diagnóstico; não reproduz o enunciado nem a estrutura de uma questão anterior.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; é preciso verificar critérios, situações observadas e eventuais vieses antes de interpretar a nota agregada.",
+            "fonteConceitual": "js/data/administracao/adm-07-lessons.js, ADM-07-004; questões reais do banco Q-REAL-ADM-07-CRMV-RN-2026-074; Q-REAL-ADM-07-UFAC-2026-055. Sem questão de aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-07-05",
+          "id": "Q-ADM-07-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 10,
+              "curriculo": 10
+            },
+            "pontuacao": 97.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O percentual é de respondentes e a amostra mudou; práticas reiteradas não se confundem com clima. E é a única que reconhece ambos os limites sem afirmar causalidade, estabilidade ou transformação cultural.",
+              "distratores": "Cada opção representa decisão ou combinação plausível; O indicador sobe e a alternativa transforma a diferença agregada em prova de mudança cultural. Outro erro é concluir que a permanência de uma prática impede qualquer melhora de clima.",
+              "explicacoes": "Comentário específico das cinco alternativas; resolução, conceito, exemplo e desafio com solução presentes.",
+              "metodologia": "Referências efetivamente lidas: Q-REAL-ADM-07-UFAM-2026-023. A autoral ADM-07-005-02 explora apenas melhora do clima após liderança; este item exige interpretar dois levantamentos com composição desigual e evidência comportamental divergente. UFAM-023 fundamenta análise de percepções e relações, sem fornecer o cenário.",
+              "dificuldade": "Exige distinguir condições e consequências, não mero reconhecimento de definição. O percentual é de respondentes e a amostra mudou; práticas reiteradas não se confundem com clima. E é a única que reconhece ambos os limites sem afirmar causalidade, estabilidade ou transformação cultural.",
+              "originalidade": "A autoral ADM-07-005-02 explora apenas melhora do clima após liderança; este item exige interpretar dois levantamentos com composição desigual e evidência comportamental divergente. UFAM-023 fundamenta análise de percepções e relações, sem fornecer o cenário. Triagem textual local: 4.617 registros históricos/ativos/estudo e sete propostas; sem duplicidade exata ou candidato Jaccard >= 0,55.",
+              "curriculo": "Aula ADM-07-005: Cultura e clima organizacional; vinculação ao foco do planejamento DIF-001."
+            },
+            "resolucaoIndependente": "O percentual é de respondentes e a amostra mudou; práticas reiteradas não se confundem com clima. E é a única que reconhece ambos os limites sem afirmar causalidade, estabilidade ou transformação cultural.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "A autoral ADM-07-005-02 explora apenas melhora do clima após liderança; este item exige interpretar dois levantamentos com composição desigual e evidência comportamental divergente. UFAM-023 fundamenta análise de percepções e relações, sem fornecer o cenário.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não. Ela oferece evidência de percepção; a cultura deve ser examinada também por práticas, valores e padrões persistentes, considerando a participação dos grupos.",
+            "fonteConceitual": "js/data/administracao/adm-07-lessons.js, ADM-07-005; questões reais do banco Q-REAL-ADM-07-UFAM-2026-023. Sem questão de aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-07-06",
+          "id": "Q-ADM-07-006-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 9.5,
+              "dificuldade": 9.5,
+              "originalidade": 9.5,
+              "curriculo": 10
+            },
+            "pontuacao": 97,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I é falsa pelo horário excludente; II é verdadeira pelo diagnóstico organizacional; III é falsa porque adesão não mede controle; IV é verdadeira por considerar acesso e evidência de participação. C é a combinação.",
+              "distratores": "Cada opção representa decisão ou combinação plausível; Usar ações visíveis e convites uniformes como evidência de prevenção ou inclusão. Uma atividade individual pode ser útil, mas não substitui medidas sobre a causa organizacional.",
+              "explicacoes": "Comentário específico das cinco alternativas; resolução, conceito, exemplo e desafio com solução presentes.",
+              "metodologia": "Referências efetivamente lidas: Q-REAL-ADM-07-UFAC-2026-054. O caso combina impedimento de turno, equidade de participação e indicadores de controle de sobrecarga, diferente de UFAC-054 sobre diversidade e das autorais sobre ações recreativas ou ajuste de carga isolado.",
+              "dificuldade": "Exige distinguir condições e consequências, não mero reconhecimento de definição. I é falsa pelo horário excludente; II é verdadeira pelo diagnóstico organizacional; III é falsa porque adesão não mede controle; IV é verdadeira por considerar acesso e evidência de participação. C é a combinação.",
+              "originalidade": "O caso combina impedimento de turno, equidade de participação e indicadores de controle de sobrecarga, diferente de UFAC-054 sobre diversidade e das autorais sobre ações recreativas ou ajuste de carga isolado. Triagem textual local: 4.617 registros históricos/ativos/estudo e sete propostas; sem duplicidade exata ou candidato Jaccard >= 0,55.",
+              "curriculo": "Aula ADM-07-006: Qualidade de vida e relações no trabalho; vinculação ao foco do planejamento DIF-001."
+            },
+            "resolucaoIndependente": "I é falsa pelo horário excludente; II é verdadeira pelo diagnóstico organizacional; III é falsa porque adesão não mede controle; IV é verdadeira por considerar acesso e evidência de participação. C é a combinação.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "O caso combina impedimento de turno, equidade de participação e indicadores de controle de sobrecarga, diferente de UFAC-054 sobre diversidade e das autorais sobre ações recreativas ou ajuste de carga isolado.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não. A adesão melhorou, mas o indicador relacionado à causa organizacional ainda precisa ser acompanhado e corrigido.",
+            "fonteConceitual": "js/data/administracao/adm-07-lessons.js, ADM-07-006; questões reais do banco Q-REAL-ADM-07-UFAC-2026-054. Sem questão de aplicação normativa específica."
+          }
+        },
+        {
+          "planoId": "2F-ADM-07-07",
+          "id": "Q-ADM-07-004-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 10,
+              "metodologia": 10,
+              "dificuldade": 9.5,
+              "originalidade": 10,
+              "curriculo": 10
+            },
+            "pontuacao": 98.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "P não domina a tarefa mesmo com condições adequadas; Q domina mas não recebe dados; R domina e recebe dados porém não tem tempo protegido. A alinha três causas a três intervenções e mede qualidade e prazo. As demais deslocam causas ou indicadores.",
+              "distratores": "Cada opção representa decisão ou combinação plausível; Prescrever treinamento para toda diferença entre desempenho esperado e observado. Um indicador de atividade educativa, como presença em cursos, não demonstra que problemas de informação ou carga foram resolvidos.",
+              "explicacoes": "Comentário específico das cinco alternativas; resolução, conceito, exemplo e desafio com solução presentes.",
+              "metodologia": "Referências efetivamente lidas: Q-REAL-ADM-07-IFPI-2026-050; Q-REAL-ADM-07-UFAC-2026-055. IFPI-050 trata de alternativas para suprir lacunas de competências; UFAC-055 integra avaliação e capacitação em sistema. O novo caso diferencia simultaneamente três causas com evidência controlada, prescreve intervenções distintas e exige indicadores comparáveis, sem replicar o cenário de treinamento do item 3.",
+              "dificuldade": "Exige distinguir condições e consequências, não mero reconhecimento de definição. P não domina a tarefa mesmo com condições adequadas; Q domina mas não recebe dados; R domina e recebe dados porém não tem tempo protegido. A alinha três causas a três intervenções e mede qualidade e prazo. As demais deslocam causas ou indicadores.",
+              "originalidade": "IFPI-050 trata de alternativas para suprir lacunas de competências; UFAC-055 integra avaliação e capacitação em sistema. O novo caso diferencia simultaneamente três causas com evidência controlada, prescreve intervenções distintas e exige indicadores comparáveis, sem replicar o cenário de treinamento do item 3. Triagem textual local: 4.617 registros históricos/ativos/estudo e sete propostas; sem duplicidade exata ou candidato Jaccard >= 0,55.",
+              "curriculo": "Aula ADM-07-004: Avaliação de desempenho e competências; vinculação ao foco do planejamento DIF-001."
+            },
+            "resolucaoIndependente": "P não domina a tarefa mesmo com condições adequadas; Q domina mas não recebe dados; R domina e recebe dados porém não tem tempo protegido. A alinha três causas a três intervenções e mede qualidade e prazo. As demais deslocam causas ou indicadores.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "IFPI-050 trata de alternativas para suprir lacunas de competências; UFAC-055 integra avaliação e capacitação em sistema. O novo caso diferencia simultaneamente três causas com evidência controlada, prescreve intervenções distintas e exige indicadores comparáveis, sem replicar o cenário de treinamento do item 3.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; não é avaliação independente humana",
+            "data": "2026-12-11",
+            "solucaoDesafio": "investigar a informação de entrada e condições de execução; a melhora no exercício não garante transferência nem elimina outra causa de desempenho.",
+            "fonteConceitual": "js/data/administracao/adm-07-lessons.js, ADM-07-004; questões reais do banco Q-REAL-ADM-07-IFPI-2026-050; Q-REAL-ADM-07-UFAC-2026-055. Sem questão de aplicação normativa específica."
+          }
+        }
+      ]
+    }
+  ]
 }

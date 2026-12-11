@@ -1,3 +1,4 @@
+import { DIF_001_QUESTIONS } from './expansao-2f/dif-001.js';
 import { applyEditorialADM } from './editorial/adm-editorial.js';
 // Questões autorais preservadas e lotes reais adicionados separadamente.
 import { ADM_01_QUESTIONS } from "./administracao/adm-01-questions.js";
@@ -74,5 +75,5 @@ export const ORIGINAL_QUESTIONS = [
   ...REAL_LOTE_08,
   ...REAL_LOTE_09,
 ];
-export const QUESTIONS = applyEditorialADM(ORIGINAL_QUESTIONS);
+export const QUESTIONS = [...applyEditorialADM(ORIGINAL_QUESTIONS), ...DIF_001_QUESTIONS];
 export const questionsForModule = id => QUESTIONS.filter(q=>q.moduleId===id);
