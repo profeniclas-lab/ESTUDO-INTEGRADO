@@ -24034,6 +24034,1938 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-040",
+      "disciplina": "inf",
+      "modulos": [
+        "INF-21",
+        "INF-22"
+      ],
+      "arquivos": [
+        "disciplinas/inf/js/data/expansao-2f/dif-040.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-INF-21-01",
+          "id": "Q-INF-21-004-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O cabeçalho repetido pertence à tabela, não ao cabeçalho da seção. A repetição é visual nas páginas que resultam da quebra automática, sem duplicar linhas de dados.",
+              "distratores": "Incorreta. O cabeçalho de página é independente da tabela e pode aparecer também nas páginas sem esses registros. Incorreta. A duplicação cria linhas reais adicionais e pode ficar desalinhada após alterações de conteúdo ou paginação. Incorreta. Numeração organiza itens de lista, mas não estabelece repetição automática de títulos de colunas entre páginas. Incorreta. A repetição documentada funciona nas quebras automáticas da tabela, não nas quebras manuais inseridas dentro dela.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. O cabeçalho repetido pertence à tabela, não ao cabeçalho da seção. A repetição é visual nas páginas que resultam da quebra automática, sem duplicar linhas de dados.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-INF-UFPR-2026-23; calibração Q-REAL-INF-UFPR-2026-23",
+              "dificuldade": "Diferenciar conceitos próximos; Confundir cabeçalho de tabela com cabeçalho de página. O cabeçalho repetido pertence à tabela, não ao cabeçalho da seção. A repetição é visual nas páginas que resultam da quebra automática, sem duplicar linhas de dados.",
+              "originalidade": "Referência metodológica Q-REAL-INF-UFPR-2026-23: novo cenário sobre Tabelas, listas e inserção de objetos; Confundir cabeçalho de tabela com cabeçalho de página. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-21-004; classica; Contrastar Tabelas, listas e inserção de objetos com conceito próximo (Interface, criação e edição de documentos); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "O cabeçalho repetido pertence à tabela, não ao cabeçalho da seção. A repetição é visual nas páginas que resultam da quebra automática, sem duplicar linhas de dados.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-UFPR-2026-23: novo cenário sobre Tabelas, listas e inserção de objetos; Confundir cabeçalho de tabela com cabeçalho de página. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não, com repetição automática.",
+            "fonteConceitual": "INF-21-004; https://support.microsoft.com/pt-br/word/repeat-table-header-on-subsequent-pages; https://support.microsoft.com/en-us/word/use-section-breaks-to-change-the-layout-or-formatting-in-one-section-of-your-word-document; https://support.microsoft.com/pt-br/accessibility/word/make-your-word-documents-accessible-to-people-with-disabilities; referência metodológica Q-REAL-INF-UFPR-2026-23"
+          }
+        },
+        {
+          "planoId": "2F-INF-21-02",
+          "id": "Q-INF-21-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Espaçamento antes/depois e entrelinhas são propriedades de parágrafo; podem ser alteradas sem trocar fonte, recuo ou inserir parágrafos vazios.",
+              "distratores": "Incorreta. Tamanho de fonte e caracteres de espaço não representam espaçamento de parágrafo e modificam a apresentação pretendida. Incorreta. Isso cria parágrafos vazios e não configura as medidas exatas de espaçamento posterior e entrelinhas. Incorreta. Recuo desloca o texto horizontalmente e zoom muda a visualização, sem definir distância vertical entre linhas. Incorreta. Espaçamento de caracteres atua na fonte e alinhamento atua na disposição horizontal, não nos dois parâmetros verticais.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. Espaçamento antes/depois e entrelinhas são propriedades de parágrafo; podem ser alteradas sem trocar fonte, recuo ou inserir parágrafos vazios.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-INF-EPTC-2026-32; calibração Q-REAL-INF-UFPR-2026-23",
+              "dificuldade": "Aplicar em contexto inédito; Confundir aparência visual com propriedade estrutural. Espaçamento antes/depois e entrelinhas são propriedades de parágrafo; podem ser alteradas sem trocar fonte, recuo ou inserir parágrafos vazios.",
+              "originalidade": "Referência metodológica Q-REAL-INF-EPTC-2026-32: novo cenário sobre Formatação de fontes e parágrafos; Confundir aparência visual com propriedade estrutural. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-21-002; classica; Selecionar aplicação válida de Formatação de fontes e parágrafos em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Espaçamento antes/depois e entrelinhas são propriedades de parágrafo; podem ser alteradas sem trocar fonte, recuo ou inserir parágrafos vazios.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-EPTC-2026-32: novo cenário sobre Formatação de fontes e parágrafos; Confundir aparência visual com propriedade estrutural. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; zoom apenas altera visualização.",
+            "fonteConceitual": "INF-21-002; https://support.microsoft.com/pt-br/word/repeat-table-header-on-subsequent-pages; https://support.microsoft.com/en-us/word/use-section-breaks-to-change-the-layout-or-formatting-in-one-section-of-your-word-document; https://support.microsoft.com/pt-br/accessibility/word/make-your-word-documents-accessible-to-people-with-disabilities; referência metodológica Q-REAL-INF-EPTC-2026-32"
+          }
+        },
+        {
+          "planoId": "2F-INF-21-03",
+          "id": "Q-INF-21-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A aparência manual não atribui necessariamente níveis de estrutura. Estilos de título reconhecidos pelo sumário permitem incluir e atualizar entradas.",
+              "distratores": "Incorreta. Negrito não atribui nível estrutural e atualizar apenas números não acrescenta títulos que não foram reconhecidos. Incorreta. Rodapés são áreas de seção; transferir títulos para elas não cria a hierarquia de conteúdo requerida. Incorreta. Texto manual deixa de acompanhar automaticamente títulos e páginas quando o documento é alterado posteriormente. Incorreta. Marcadores organizam listas, mas não definem automaticamente os níveis usados no sumário configurado por estilos.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. A aparência manual não atribui necessariamente níveis de estrutura. Estilos de título reconhecidos pelo sumário permitem incluir e atualizar entradas.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-INF-CRA-MG-2026-019; calibração Q-REAL-INF-UFPR-2026-23",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Confundir formatação direta e estrutura lógica. A aparência manual não atribui necessariamente níveis de estrutura. Estilos de título reconhecidos pelo sumário permitem incluir e atualizar entradas.",
+              "originalidade": "Referência metodológica Q-REAL-INF-CRA-MG-2026-019: novo cenário sobre Estilos, títulos, cabeçalhos e rodapés; Confundir formatação direta e estrutura lógica. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-21-003; classica; Examinar limites, requisitos ou caso-limite pertinente a Estilos, títulos, cabeçalhos e rodapés; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A aparência manual não atribui necessariamente níveis de estrutura. Estilos de título reconhecidos pelo sumário permitem incluir e atualizar entradas.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-CRA-MG-2026-019: novo cenário sobre Estilos, títulos, cabeçalhos e rodapés; Confundir formatação direta e estrutura lógica. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; atualize o sumário inteiro.",
+            "fonteConceitual": "INF-21-003; https://support.microsoft.com/pt-br/word/repeat-table-header-on-subsequent-pages; https://support.microsoft.com/en-us/word/use-section-breaks-to-change-the-layout-or-formatting-in-one-section-of-your-word-document; https://support.microsoft.com/pt-br/accessibility/word/make-your-word-documents-accessible-to-people-with-disabilities; referência metodológica Q-REAL-INF-CRA-MG-2026-019"
+          }
+        },
+        {
+          "planoId": "2F-INF-21-04",
+          "id": "Q-INF-21-001-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (verdadeiro): Coautoria usa documento compartilhado e permite alterações simultâneas em condições de compatibilidade e autorização. II (verdadeiro): Comentários registram observações associadas ao conteúdo, sem equivaler obrigatoriamente a edição do corpo do documento. III (falso): Salvamento automático reduz riscos, mas falhas de sincronização e outras condições impedem uma garantia absoluta.",
+              "distratores": "Incorreta. I deve ser classificado como verdadeiro. Coautoria usa documento compartilhado e permite alterações simultâneas em condições de compatibilidade e autorização. Incorreta. II deve ser classificado como verdadeiro. Comentários registram observações associadas ao conteúdo, sem equivaler obrigatoriamente a edição do corpo do documento. Incorreta. III deve ser classificado como falso. Salvamento automático reduz riscos, mas falhas de sincronização e outras condições impedem uma garantia absoluta. Incorreta. I deve ser classificado como verdadeiro. Coautoria usa documento compartilhado e permite alterações simultâneas em condições de compatibilidade e autorização. II deve ser classificado como verdadeiro. Comentários registram observações associadas ao conteúdo, sem equivaler obrigatoriamente a edição do corpo do documento.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. I (verdadeiro): Coautoria usa documento compartilhado e permite alterações simultâneas em condições de compatibilidade e autorização. II (verdadeiro): Comentários registram observações associadas ao conteúdo, sem equivaler obrigatoriamente a edição do corpo do documento. III (falso): Salvamento automático reduz riscos, mas falhas de sincronização e outras condições impedem uma garantia absoluta.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-INF-CASAN-2026-28; calibração Q-REAL-INF-UFPR-2026-23",
+              "dificuldade": "Julgar proposições parcialmente corretas; Confundir colaboração e garantia de recuperação. I (verdadeiro): Coautoria usa documento compartilhado e permite alterações simultâneas em condições de compatibilidade e autorização. II (verdadeiro): Comentários registram observações associadas ao conteúdo, sem equivaler obrigatoriamente a edição do corpo do documento. III (falso): Salvamento automático reduz riscos, mas falhas de sincronização e outras condições impedem uma garantia absoluta.",
+              "originalidade": "Referência metodológica Q-REAL-INF-CASAN-2026-28: novo cenário sobre Interface, criação e edição de documentos; Confundir colaboração e garantia de recuperação. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-21-001; afirmacoes; Julgar proposições sobre Interface, criação e edição de documentos, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (verdadeiro): Coautoria usa documento compartilhado e permite alterações simultâneas em condições de compatibilidade e autorização. II (verdadeiro): Comentários registram observações associadas ao conteúdo, sem equivaler obrigatoriamente a edição do corpo do documento. III (falso): Salvamento automático reduz riscos, mas falhas de sincronização e outras condições impedem uma garantia absoluta.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-CASAN-2026-28: novo cenário sobre Interface, criação e edição de documentos; Confundir colaboração e garantia de recuperação. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não sem permissão de edição.",
+            "fonteConceitual": "INF-21-001; https://support.microsoft.com/pt-br/word/repeat-table-header-on-subsequent-pages; https://support.microsoft.com/en-us/word/use-section-breaks-to-change-the-layout-or-formatting-in-one-section-of-your-word-document; https://support.microsoft.com/pt-br/accessibility/word/make-your-word-documents-accessible-to-people-with-disabilities; referência metodológica Q-REAL-INF-CASAN-2026-28"
+          }
+        },
+        {
+          "planoId": "2F-INF-21-05",
+          "id": "Q-INF-21-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Item 1 (verdadeiro): Orientação é uma configuração de página que pode ser aplicada a seções diferentes do documento. Item 2 (falso): Quebra de página muda posição do conteúdo, mas não cria necessariamente uma seção com configurações independentes. Item 3 (falso): Exportação busca preservar apresentação visual, mas pode haver problemas de paginação ou fontes que exigem conferência. Item 4 (verdadeiro): A inspeção visual permite identificar problemas de layout antes de imprimir ou divulgar a versão final.",
+              "distratores": "Incorreta. Item 1 deve ser classificado como verdadeiro. Orientação é uma configuração de página que pode ser aplicada a seções diferentes do documento. Incorreta. Item 2 deve ser classificado como falso. Quebra de página muda posição do conteúdo, mas não cria necessariamente uma seção com configurações independentes. Incorreta. Item 3 deve ser classificado como falso. Exportação busca preservar apresentação visual, mas pode haver problemas de paginação ou fontes que exigem conferência. Incorreta. Item 4 deve ser classificado como verdadeiro. A inspeção visual permite identificar problemas de layout antes de imprimir ou divulgar a versão final.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. Item 1 (verdadeiro): Orientação é uma configuração de página que pode ser aplicada a seções diferentes do documento. Item 2 (falso): Quebra de página muda posição do conteúdo, mas não cria necessariamente uma seção com configurações independentes. Item 3 (falso): Exportação busca preservar apresentação visual, mas pode haver problemas de paginação ou fontes que exigem conferência. Item 4 (verdadeiro): A inspeção visual permite identificar problemas de layout antes de imprimir ou divulgar a versão final.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-INF-UNIFAE-2026-19-L05; calibração Q-REAL-INF-UFPR-2026-23",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Confundir quebra de página e seção. Item 1 (verdadeiro): Orientação é uma configuração de página que pode ser aplicada a seções diferentes do documento. Item 2 (falso): Quebra de página muda posição do conteúdo, mas não cria necessariamente uma seção com configurações independentes. Item 3 (falso): Exportação busca preservar apresentação visual, mas pode haver problemas de paginação ou fontes que exigem conferência. Item 4 (verdadeiro): A inspeção visual permite identificar problemas de layout antes de imprimir ou divulgar a versão final.",
+              "originalidade": "Referência metodológica Q-REAL-INF-UNIFAE-2026-19-L05: novo cenário sobre Configuração de páginas, impressão e PDF; Confundir quebra de página e seção. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-21-005; vfseq; Interpretar detalhe relevante de Configuração de páginas, impressão e PDF; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "Item 1 (verdadeiro): Orientação é uma configuração de página que pode ser aplicada a seções diferentes do documento. Item 2 (falso): Quebra de página muda posição do conteúdo, mas não cria necessariamente uma seção com configurações independentes. Item 3 (falso): Exportação busca preservar apresentação visual, mas pode haver problemas de paginação ou fontes que exigem conferência. Item 4 (verdadeiro): A inspeção visual permite identificar problemas de layout antes de imprimir ou divulgar a versão final.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-UNIFAE-2026-19-L05: novo cenário sobre Configuração de páginas, impressão e PDF; Confundir quebra de página e seção. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não, quando a configuração é aplicada só à seção correta.",
+            "fonteConceitual": "INF-21-005; https://support.microsoft.com/pt-br/word/repeat-table-header-on-subsequent-pages; https://support.microsoft.com/en-us/word/use-section-breaks-to-change-the-layout-or-formatting-in-one-section-of-your-word-document; https://support.microsoft.com/pt-br/accessibility/word/make-your-word-documents-accessible-to-people-with-disabilities; referência metodológica Q-REAL-INF-UNIFAE-2026-19-L05"
+          }
+        },
+        {
+          "planoId": "2F-INF-21-06",
+          "id": "Q-INF-21-004-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Listas multinível representam hierarquia e calculam a numeração conforme a posição. Inserir itens na estrutura permite atualizar a sequência sem digitar números fixos.",
+              "distratores": "Incorreta. Números digitados são caracteres comuns e não acompanham automaticamente a inserção de itens na sequência. Incorreta. Caixas de texto independentes não estabelecem uma lista hierárquica que renumere seus itens automaticamente. Incorreta. A tabela organiza células, mas valores digitados não constituem por si só uma lista de vários níveis. Incorreta. Cabeçalhos de seção não substituem os mecanismos de numeração de itens dentro do corpo do documento.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. Listas multinível representam hierarquia e calculam a numeração conforme a posição. Inserir itens na estrutura permite atualizar a sequência sem digitar números fixos.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-INF-UNIFAE-2026-19-L05; calibração Q-REAL-INF-UNIFAE-2026-19-L05",
+              "dificuldade": "Integrar conceitos em etapas; Confundir números visíveis e numeração automática. Listas multinível representam hierarquia e calculam a numeração conforme a posição. Inserir itens na estrutura permite atualizar a sequência sem digitar números fixos.",
+              "originalidade": "Referência metodológica Q-REAL-INF-UNIFAE-2026-19-L05: novo cenário sobre Tabelas, listas e inserção de objetos; Confundir números visíveis e numeração automática. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-21-004; classica; Integrar Tabelas, listas e inserção de objetos a Interface, criação e edição de documentos em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Listas multinível representam hierarquia e calculam a numeração conforme a posição. Inserir itens na estrutura permite atualizar a sequência sem digitar números fixos.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-UNIFAE-2026-19-L05: novo cenário sobre Tabelas, listas e inserção de objetos; Confundir números visíveis e numeração automática. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "seu nível de lista.",
+            "fonteConceitual": "INF-21-004; https://support.microsoft.com/pt-br/word/repeat-table-header-on-subsequent-pages; https://support.microsoft.com/en-us/word/use-section-breaks-to-change-the-layout-or-formatting-in-one-section-of-your-word-document; https://support.microsoft.com/pt-br/accessibility/word/make-your-word-documents-accessible-to-people-with-disabilities; referência metodológica Q-REAL-INF-UNIFAE-2026-19-L05"
+          }
+        },
+        {
+          "planoId": "2F-INF-21-07",
+          "id": "Q-INF-21-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Estilos centralizam propriedades reutilizáveis. Alterar sua definição afeta parágrafos associados, embora formatação direta possa prevalecer em casos específicos.",
+              "distratores": "Incorreta. O pincel replica formatação nas seleções escolhidas, mas não modifica necessariamente a definição compartilhada do estilo. Incorreta. A ação modifica também textos que não pertencem à categoria dos avisos, contrariando a preservação dos outros estilos. Incorreta. Zoom não altera propriedades de fonte ou espaçamento do documento salvo ou destinado à impressão. Incorreta. Tema pode afetar fontes e cores, mas não substitui a configuração específica de espaçamento do estilo.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. Estilos centralizam propriedades reutilizáveis. Alterar sua definição afeta parágrafos associados, embora formatação direta possa prevalecer em casos específicos.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-INF-EPTC-2026-32; calibração Q-REAL-INF-UFPR-2026-23",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Confundir cópia de aparência com atualização de estilo. Estilos centralizam propriedades reutilizáveis. Alterar sua definição afeta parágrafos associados, embora formatação direta possa prevalecer em casos específicos.",
+              "originalidade": "Referência metodológica Q-REAL-INF-EPTC-2026-32: novo cenário sobre Formatação de fontes e parágrafos; Confundir cópia de aparência com atualização de estilo. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-21-002; classica; Resolver situação nova sobre Formatação de fontes e parágrafos articulada a Interface, criação e edição de documentos em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Estilos centralizam propriedades reutilizáveis. Alterar sua definição afeta parágrafos associados, embora formatação direta possa prevalecer em casos específicos.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-EPTC-2026-32: novo cenário sobre Formatação de fontes e parágrafos; Confundir cópia de aparência com atualização de estilo. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; confira e remova a exceção se necessário.",
+            "fonteConceitual": "INF-21-002; https://support.microsoft.com/pt-br/word/repeat-table-header-on-subsequent-pages; https://support.microsoft.com/en-us/word/use-section-breaks-to-change-the-layout-or-formatting-in-one-section-of-your-word-document; https://support.microsoft.com/pt-br/accessibility/word/make-your-word-documents-accessible-to-people-with-disabilities; referência metodológica Q-REAL-INF-EPTC-2026-32"
+          }
+        },
+        {
+          "planoId": "2F-INF-22-01",
+          "id": "Q-INF-22-005-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Área de impressão delimita a saída, não apaga células fora dela. A prévia confirma o intervalo e a paginação antes da exportação.",
+              "distratores": "Incorreta. Excluir altera a base original e pode romper dependências de fórmulas que utilizam as células removidas. Incorreta. Congelar painéis fixa elementos na navegação, não determina o intervalo destinado à impressão ou ao PDF. Incorreta. Zoom e tamanho da janela não estabelecem por si só o conteúdo que será exportado ou impresso. Incorreta. CSV não representa configuração de impressão nem mantém recursos de pasta de trabalho ou layout de páginas.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. Área de impressão delimita a saída, não apaga células fora dela. A prévia confirma o intervalo e a paginação antes da exportação.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-INF-QC-4462360-L09; calibração Q-REAL-INF-UNIFAP-2026-13",
+              "dificuldade": "Diferenciar conceitos próximos; Confundir escopo de saída com conteúdo armazenado. Área de impressão delimita a saída, não apaga células fora dela. A prévia confirma o intervalo e a paginação antes da exportação.",
+              "originalidade": "Referência metodológica Q-REAL-INF-QC-4462360-L09: novo cenário sobre Impressão, exportação e conferência; Confundir escopo de saída com conteúdo armazenado. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-22-005; classica; Contrastar Impressão, exportação e conferência com conceito próximo (Pasta de trabalho, planilhas, células e intervalos); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Área de impressão delimita a saída, não apaga células fora dela. A prévia confirma o intervalo e a paginação antes da exportação.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-QC-4462360-L09: novo cenário sobre Impressão, exportação e conferência; Confundir escopo de saída com conteúdo armazenado. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não.",
+            "fonteConceitual": "INF-22-005; https://support.microsoft.com/pt-br/excel/switch-between-relative-absolute-and-mixed-references; https://support.microsoft.com/en-us/excel/functions/subtotal-function; https://support.microsoft.com/en-us/excel/quick-start-format-numbers-in-a-worksheet; https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel; referência metodológica Q-REAL-INF-QC-4462360-L09"
+          }
+        },
+        {
+          "planoId": "2F-INF-22-02",
+          "id": "Q-INF-22-001-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O prefixo Janeiro! identifica a planilha de origem e B2:B4 inclui três células contíguas: 11 + 17 + 22 = 50.",
+              "distratores": "Incorreta. Sem qualificador, as referências apontam à planilha corrente Fevereiro e não aos valores informados em Janeiro. Incorreta. Essa fórmula inclui somente as extremidades, omitindo B3 cujo valor é dezessete; a soma é trinta e três. Incorreta. A função calcula a média aritmética dos três valores, não o total solicitado para o relatório. Incorreta. A coluna D não é o intervalo informado e seus valores não foram fornecidos para determinar resultado.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. O prefixo Janeiro! identifica a planilha de origem e B2:B4 inclui três células contíguas: 11 + 17 + 22 = 50.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-INF-QC-4462359-L09; calibração Q-REAL-INF-CRAPR-2026-17",
+              "dificuldade": "Aplicar em contexto inédito; Confundir aba ativa, intervalo e argumentos separados. O prefixo Janeiro! identifica a planilha de origem e B2:B4 inclui três células contíguas: 11 + 17 + 22 = 50.",
+              "originalidade": "Referência metodológica Q-REAL-INF-QC-4462359-L09: novo cenário sobre Pasta de trabalho, planilhas, células e intervalos; Confundir aba ativa, intervalo e argumentos separados. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-22-001; classica; Selecionar aplicação válida de Pasta de trabalho, planilhas, células e intervalos em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "O prefixo Janeiro! identifica a planilha de origem e B2:B4 inclui três células contíguas: 11 + 17 + 22 = 50.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-QC-4462359-L09: novo cenário sobre Pasta de trabalho, planilhas, células e intervalos; Confundir aba ativa, intervalo e argumentos separados. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "60.",
+            "fonteConceitual": "INF-22-001; https://support.microsoft.com/pt-br/excel/switch-between-relative-absolute-and-mixed-references; https://support.microsoft.com/en-us/excel/functions/subtotal-function; https://support.microsoft.com/en-us/excel/quick-start-format-numbers-in-a-worksheet; https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel; referência metodológica Q-REAL-INF-QC-4462359-L09"
+          }
+        },
+        {
+          "planoId": "2F-INF-22-03",
+          "id": "Q-INF-22-002-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A coluna B absoluta não muda e a linha 4 relativa passa a 7. C avança duas colunas para E, enquanto a linha 2 absoluta permanece.",
+              "distratores": "Incorreta. Essa expressão perde os marcadores de fixação e altera a linha dois que deveria permanecer absoluta. Incorreta. As duas referências são mistas, de modo que suas coordenadas relativas devem acompanhar o deslocamento da cópia. Incorreta. O cifrão antes de B fixa a coluna, de modo que ela não pode se tornar D pela cópia. Incorreta. A referência original C desloca duas posições até E, não necessariamente até a coluna F da fórmula.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. A coluna B absoluta não muda e a linha 4 relativa passa a 7. C avança duas colunas para E, enquanto a linha 2 absoluta permanece.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-INF-QC-4462360-L09; calibração Q-REAL-INF-GRAN-Q4369697-L08",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Confundir coordenada da fórmula e deslocamento das referências. A coluna B absoluta não muda e a linha 4 relativa passa a 7. C avança duas colunas para E, enquanto a linha 2 absoluta permanece.",
+              "originalidade": "Referência metodológica Q-REAL-INF-QC-4462360-L09: novo cenário sobre Referências, preenchimento e edição; Confundir coordenada da fórmula e deslocamento das referências. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-22-002; classica; Examinar limites, requisitos ou caso-limite pertinente a Referências, preenchimento e edição; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "A coluna B absoluta não muda e a linha 4 relativa passa a 7. C avança duas colunas para E, enquanto a linha 2 absoluta permanece.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-QC-4462360-L09: novo cenário sobre Referências, preenchimento e edição; Confundir coordenada da fórmula e deslocamento das referências. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "=$B5*C$2.",
+            "fonteConceitual": "INF-22-002; https://support.microsoft.com/pt-br/excel/switch-between-relative-absolute-and-mixed-references; https://support.microsoft.com/en-us/excel/functions/subtotal-function; https://support.microsoft.com/en-us/excel/quick-start-format-numbers-in-a-worksheet; https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel; referência metodológica Q-REAL-INF-QC-4462360-L09"
+          }
+        },
+        {
+          "planoId": "2F-INF-22-04",
+          "id": "Q-INF-22-003-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (verdadeiro): Formatação numérica altera a representação e não os valores armazenados, sob a configuração explicitada. II (falso): A soma é 1,234 + 0,126 = 1,36; a soma exibida dos arredondamentos também é 1,36, não 1,35. III (verdadeiro): Formato percentual representa o número em centésimos na exibição, preservando a fração armazenada para cálculos.",
+              "distratores": "Incorreta. I deve ser classificado como verdadeiro. Formatação numérica altera a representação e não os valores armazenados, sob a configuração explicitada. Incorreta. II deve ser classificado como falso. A soma é 1,234 + 0,126 = 1,36; a soma exibida dos arredondamentos também é 1,36, não 1,35. Incorreta. III deve ser classificado como verdadeiro. Formato percentual representa o número em centésimos na exibição, preservando a fração armazenada para cálculos. Incorreta. I deve ser classificado como verdadeiro. Formatação numérica altera a representação e não os valores armazenados, sob a configuração explicitada. II deve ser classificado como falso. A soma é 1,234 + 0,126 = 1,36; a soma exibida dos arredondamentos também é 1,36, não 1,35.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. I (verdadeiro): Formatação numérica altera a representação e não os valores armazenados, sob a configuração explicitada. II (falso): A soma é 1,234 + 0,126 = 1,36; a soma exibida dos arredondamentos também é 1,36, não 1,35. III (verdadeiro): Formato percentual representa o número em centésimos na exibição, preservando a fração armazenada para cálculos.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-INF-QC-4459666-L09; calibração Q-REAL-INF-CRAPR-2026-20",
+              "dificuldade": "Julgar proposições parcialmente corretas; Confundir arredondamento de exibição e alteração de valor. I (verdadeiro): Formatação numérica altera a representação e não os valores armazenados, sob a configuração explicitada. II (falso): A soma é 1,234 + 0,126 = 1,36; a soma exibida dos arredondamentos também é 1,36, não 1,35. III (verdadeiro): Formato percentual representa o número em centésimos na exibição, preservando a fração armazenada para cálculos.",
+              "originalidade": "Referência metodológica Q-REAL-INF-QC-4459666-L09: novo cenário sobre Tipos de dados e formatações numéricas; Confundir arredondamento de exibição e alteração de valor. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-22-003; afirmacoes; Julgar proposições sobre Tipos de dados e formatações numéricas, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (verdadeiro): Formatação numérica altera a representação e não os valores armazenados, sob a configuração explicitada. II (falso): A soma é 1,234 + 0,126 = 1,36; a soma exibida dos arredondamentos também é 1,36, não 1,35. III (verdadeiro): Formato percentual representa o número em centésimos na exibição, preservando a fração armazenada para cálculos.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-QC-4459666-L09: novo cenário sobre Tipos de dados e formatações numéricas; Confundir arredondamento de exibição e alteração de valor. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "ARRED, com o número de casas apropriado.",
+            "fonteConceitual": "INF-22-003; https://support.microsoft.com/pt-br/excel/switch-between-relative-absolute-and-mixed-references; https://support.microsoft.com/en-us/excel/functions/subtotal-function; https://support.microsoft.com/en-us/excel/quick-start-format-numbers-in-a-worksheet; https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel; referência metodológica Q-REAL-INF-QC-4459666-L09"
+          }
+        },
+        {
+          "planoId": "2F-INF-22-05",
+          "id": "Q-INF-22-004-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Item 1 (verdadeiro): Código 9 ignora linhas excluídas por filtro e inclui ocultação manual: 10 + 30 + 40 = 80. Item 2 (verdadeiro): Código 109 exclui linhas filtradas e ocultadas manualmente: permanecem 10 + 40 = 50. Item 3 (falso): SOMA inclui valores do intervalo independentemente da visibilidade das linhas, totalizando 100 neste cenário. Item 4 (falso): Ordenar uma única coluna isoladamente pode desassociar valores de identificadores; o conjunto de registros deve ser preservado.",
+              "distratores": "Incorreta. Item 1 deve ser classificado como verdadeiro. Código 9 ignora linhas excluídas por filtro e inclui ocultação manual: 10 + 30 + 40 = 80. Incorreta. Item 2 deve ser classificado como verdadeiro. Código 109 exclui linhas filtradas e ocultadas manualmente: permanecem 10 + 40 = 50. Incorreta. Item 3 deve ser classificado como falso. SOMA inclui valores do intervalo independentemente da visibilidade das linhas, totalizando 100 neste cenário. Incorreta. Item 4 deve ser classificado como falso. Ordenar uma única coluna isoladamente pode desassociar valores de identificadores; o conjunto de registros deve ser preservado.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. Item 1 (verdadeiro): Código 9 ignora linhas excluídas por filtro e inclui ocultação manual: 10 + 30 + 40 = 80. Item 2 (verdadeiro): Código 109 exclui linhas filtradas e ocultadas manualmente: permanecem 10 + 40 = 50. Item 3 (falso): SOMA inclui valores do intervalo independentemente da visibilidade das linhas, totalizando 100 neste cenário. Item 4 (falso): Ordenar uma única coluna isoladamente pode desassociar valores de identificadores; o conjunto de registros deve ser preservado.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-INF-QC-4453943-L09; calibração Q-REAL-INF-CRAPR-2026-16",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Confundir filtro, ocultação manual e exclusão de dados. Item 1 (verdadeiro): Código 9 ignora linhas excluídas por filtro e inclui ocultação manual: 10 + 30 + 40 = 80. Item 2 (verdadeiro): Código 109 exclui linhas filtradas e ocultadas manualmente: permanecem 10 + 40 = 50. Item 3 (falso): SOMA inclui valores do intervalo independentemente da visibilidade das linhas, totalizando 100 neste cenário. Item 4 (falso): Ordenar uma única coluna isoladamente pode desassociar valores de identificadores; o conjunto de registros deve ser preservado.",
+              "originalidade": "Referência metodológica Q-REAL-INF-QC-4453943-L09: novo cenário sobre Classificação, filtros e tabelas; Confundir filtro, ocultação manual e exclusão de dados. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-22-004; vfseq; Interpretar detalhe relevante de Classificação, filtros e tabelas; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "Item 1 (verdadeiro): Código 9 ignora linhas excluídas por filtro e inclui ocultação manual: 10 + 30 + 40 = 80. Item 2 (verdadeiro): Código 109 exclui linhas filtradas e ocultadas manualmente: permanecem 10 + 40 = 50. Item 3 (falso): SOMA inclui valores do intervalo independentemente da visibilidade das linhas, totalizando 100 neste cenário. Item 4 (falso): Ordenar uma única coluna isoladamente pode desassociar valores de identificadores; o conjunto de registros deve ser preservado.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-QC-4453943-L09: novo cenário sobre Classificação, filtros e tabelas; Confundir filtro, ocultação manual e exclusão de dados. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "100.",
+            "fonteConceitual": "INF-22-004; https://support.microsoft.com/pt-br/excel/switch-between-relative-absolute-and-mixed-references; https://support.microsoft.com/en-us/excel/functions/subtotal-function; https://support.microsoft.com/en-us/excel/quick-start-format-numbers-in-a-worksheet; https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel; referência metodológica Q-REAL-INF-QC-4453943-L09"
+          }
+        },
+        {
+          "planoId": "2F-INF-22-06",
+          "id": "Q-INF-22-005-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Escala de impressão controla paginação visual. Selecionar a planilha correta limita a saída, e altura automática evita forçar todas as linhas numa única página.",
+              "distratores": "Incorreta. Isso inclui Base, que não deve ser enviada, e não estabelece necessariamente a largura de uma página. Incorreta. Excluir dados modifica a planilha e pode comprometer cálculos em vez de ajustar somente a apresentação. Incorreta. Forçar altura única pode tornar o conteúdo ilegível, embora o requisito aceite várias páginas na dimensão vertical. Incorreta. Congelamento não delimita as planilhas exportadas nem ajusta a largura de impressão do conteúdo.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. Escala de impressão controla paginação visual. Selecionar a planilha correta limita a saída, e altura automática evita forçar todas as linhas numa única página.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-INF-UFT-2026-020; calibração Q-REAL-INF-CASAN-2026-26",
+              "dificuldade": "Integrar conceitos em etapas; Confundir escala horizontal e vertical e escopo da exportação. Escala de impressão controla paginação visual. Selecionar a planilha correta limita a saída, e altura automática evita forçar todas as linhas numa única página.",
+              "originalidade": "Referência metodológica Q-REAL-INF-UFT-2026-020: novo cenário sobre Impressão, exportação e conferência; Confundir escala horizontal e vertical e escopo da exportação. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-22-005; classica; Integrar Impressão, exportação e conferência a Pasta de trabalho, planilhas, células e intervalos em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Escala de impressão controla paginação visual. Selecionar a planilha correta limita a saída, e altura automática evita forçar todas as linhas numa única página.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-UFT-2026-020: novo cenário sobre Impressão, exportação e conferência; Confundir escala horizontal e vertical e escopo da exportação. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não, apenas a apresentação de saída.",
+            "fonteConceitual": "INF-22-005; https://support.microsoft.com/pt-br/excel/switch-between-relative-absolute-and-mixed-references; https://support.microsoft.com/en-us/excel/functions/subtotal-function; https://support.microsoft.com/en-us/excel/quick-start-format-numbers-in-a-worksheet; https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel; referência metodológica Q-REAL-INF-UFT-2026-020"
+          }
+        },
+        {
+          "planoId": "2F-INF-22-07",
+          "id": "Q-INF-22-001-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Identificadores podem ter zeros significativos à esquerda e não precisam de aritmética. Valores numéricos separados permitem calcular 71 + 104 = 175.",
+              "distratores": "Incorreta. Formato personalizado pode mostrar zeros, mas o valor subjacente continua numérico e outros formatos podem perder essa representação. Incorreta. Textos em referências podem ser ignorados por funções de soma, comprometendo a agregação de valores pretendida. Incorreta. Misturar identificador e medida dificulta agregação e intercâmbio tabular, exigindo separação posterior dos campos. Incorreta. Percentual altera representação de números e não preserva o significado dos códigos nem seus zeros iniciais.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. Identificadores podem ter zeros significativos à esquerda e não precisam de aritmética. Valores numéricos separados permitem calcular 71 + 104 = 175.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-INF-QC-4462359-L09; calibração Q-REAL-INF-CRAPR-2026-17",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Confundir identificador textual e quantidade. Identificadores podem ter zeros significativos à esquerda e não precisam de aritmética. Valores numéricos separados permitem calcular 71 + 104 = 175.",
+              "originalidade": "Referência metodológica Q-REAL-INF-QC-4462359-L09: novo cenário sobre Pasta de trabalho, planilhas, células e intervalos; Confundir identificador textual e quantidade. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-22-001; classica; Resolver situação nova sobre Pasta de trabalho, planilhas, células e intervalos articulada a Tipos de dados e formatações numéricas em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Identificadores podem ter zeros significativos à esquerda e não precisam de aritmética. Valores numéricos separados permitem calcular 71 + 104 = 175.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-QC-4462359-L09: novo cenário sobre Pasta de trabalho, planilhas, células e intervalos; Confundir identificador textual e quantidade. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; a regra do sistema define a identidade.",
+            "fonteConceitual": "INF-22-001; https://support.microsoft.com/pt-br/excel/switch-between-relative-absolute-and-mixed-references; https://support.microsoft.com/en-us/excel/functions/subtotal-function; https://support.microsoft.com/en-us/excel/quick-start-format-numbers-in-a-worksheet; https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel; referência metodológica Q-REAL-INF-QC-4462359-L09"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-041",
+      "disciplina": "inf",
+      "modulos": [
+        "INF-23",
+        "INF-24"
+      ],
+      "arquivos": [
+        "disciplinas/inf/js/data/expansao-2f/dif-041.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-INF-23-01",
+          "id": "Q-INF-23-003-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Nota satisfaz o limite, frequência não. E exige ambas as condições verdadeiras, portanto SE escolhe Revisar. A soma ou média não substitui condições independentes.",
+              "distratores": "Incorreta. OU aceita uma condição verdadeira, mas a regra exige as duas condições simultaneamente para aprovação. Incorreta. A média é 79,5 e aprovaria indevidamente mesmo que uma das duas exigências individuais seja descumprida. Incorreta. A soma é 159, mas total agregado não garante que cada critério mínimo individual foi satisfeito. Incorreta. A condição é falsa e os resultados verdadeiro e falso foram invertidos em relação à regra.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. Nota satisfaz o limite, frequência não. E exige ambas as condições verdadeiras, portanto SE escolhe Revisar. A soma ou média não substitui condições independentes.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-INF-UNIFAP-2026-13; calibração Q-REAL-INF-UNIFAP-2026-13",
+              "dificuldade": "Diferenciar conceitos próximos; Substituir conjunção por agregação ou disjunção. Nota satisfaz o limite, frequência não. E exige ambas as condições verdadeiras, portanto SE escolhe Revisar. A soma ou média não substitui condições independentes.",
+              "originalidade": "Referência metodológica Q-REAL-INF-UNIFAP-2026-13: novo cenário sobre SE, E, OU e tratamento de condições; Substituir conjunção por agregação ou disjunção. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-23-003; classica; Contrastar SE, E, OU e tratamento de condições com conceito próximo (SOMA, MÉDIA, CONT.SE e SOMASE); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Nota satisfaz o limite, frequência não. E exige ambas as condições verdadeiras, portanto SE escolhe Revisar. A soma ou média não substitui condições independentes.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-UNIFAP-2026-13: novo cenário sobre SE, E, OU e tratamento de condições; Substituir conjunção por agregação ou disjunção. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Apto.",
+            "fonteConceitual": "INF-23-003; https://support.microsoft.com/en-us/excel/functions/sumifs-function; https://support.microsoft.com/en-us/excel/functions/iferror-function; https://support.microsoft.com/en-us/excel/more-on-data-validation; https://support.microsoft.com/pt-br/excel/switch-between-relative-absolute-and-mixed-references; referência metodológica Q-REAL-INF-UNIFAP-2026-13"
+          }
+        },
+        {
+          "planoId": "2F-INF-23-02",
+          "id": "Q-INF-23-005-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Divisão por zero gera #DIV/0!. Testar explicitamente o denominador permite sinalizar ausência de base sem transformar um erro em um resultado numérico aparentemente válido.",
+              "distratores": "Incorreta. A função esconderia o erro como zero, tornando indistinguíveis divisão inválida e resultado matemático zero verdadeiro. Incorreta. A largura pode resolver certos problemas de exibição, mas não torna a divisão por zero matematicamente válida. Incorreta. Multiplicar não calcula a razão exigida e pode fornecer resultado aparentemente válido para um indicador diferente. Incorreta. Formato textual não corrige o denominador nem produz a razão definida para os valores do relatório.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. Divisão por zero gera #DIV/0!. Testar explicitamente o denominador permite sinalizar ausência de base sem transformar um erro em um resultado numérico aparentemente válido.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-INF-UFT-2026-019; calibração Q-REAL-INF-UFT-2026-019",
+              "dificuldade": "Aplicar em contexto inédito; Ocultar erro sem diagnosticar a causa. Divisão por zero gera #DIV/0!. Testar explicitamente o denominador permite sinalizar ausência de base sem transformar um erro em um resultado numérico aparentemente válido.",
+              "originalidade": "Referência metodológica Q-REAL-INF-UFT-2026-019: novo cenário sobre Mensagens de erro e auditoria básica de fórmulas; Ocultar erro sem diagnosticar a causa. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-23-005; classica; Selecionar aplicação válida de Mensagens de erro e auditoria básica de fórmulas em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Divisão por zero gera #DIV/0!. Testar explicitamente o denominador permite sinalizar ausência de base sem transformar um erro em um resultado numérico aparentemente válido.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-UFT-2026-019: novo cenário sobre Mensagens de erro e auditoria básica de fórmulas; Ocultar erro sem diagnosticar a causa. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "0.",
+            "fonteConceitual": "INF-23-005; https://support.microsoft.com/en-us/excel/functions/sumifs-function; https://support.microsoft.com/en-us/excel/functions/iferror-function; https://support.microsoft.com/en-us/excel/more-on-data-validation; https://support.microsoft.com/pt-br/excel/switch-between-relative-absolute-and-mixed-references; referência metodológica Q-REAL-INF-UFT-2026-019"
+          }
+        },
+        {
+          "planoId": "2F-INF-23-03",
+          "id": "Q-INF-23-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Validação pode restringir entrada direta; formatação condicional muda aparência, e certos métodos de colagem podem contornar validação, exigindo conferência adicional.",
+              "distratores": "Incorreta. O destaque visual não impede digitação de valores fora do intervalo nem substitui uma regra de validação. Incorreta. Gráficos representam valores recebidos e não constituem mecanismo geral de validação de dados da fonte. Incorreta. Certos métodos de preenchimento e colagem podem inserir dados inválidos; a validação não é garantia universal. Incorreta. O formato altera a representação, mas pode exibir valores negativos ou superiores a cem por cento.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. Validação pode restringir entrada direta; formatação condicional muda aparência, e certos métodos de colagem podem contornar validação, exigindo conferência adicional.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-INF-QC-4450504-L09; calibração Q-REAL-INF-UFT-2026-019",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Confundir restrição de entrada, destaque e representação gráfica. Validação pode restringir entrada direta; formatação condicional muda aparência, e certos métodos de colagem podem contornar validação, exigindo conferência adicional.",
+              "originalidade": "Referência metodológica Q-REAL-INF-QC-4450504-L09: novo cenário sobre Gráficos, formatação condicional e validação; Confundir restrição de entrada, destaque e representação gráfica. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-23-004; classica; Examinar limites, requisitos ou caso-limite pertinente a Gráficos, formatação condicional e validação; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Validação pode restringir entrada direta; formatação condicional muda aparência, e certos métodos de colagem podem contornar validação, exigindo conferência adicional.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-QC-4450504-L09: novo cenário sobre Gráficos, formatação condicional e validação; Confundir restrição de entrada, destaque e representação gráfica. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; audite os dados.",
+            "fonteConceitual": "INF-23-004; https://support.microsoft.com/en-us/excel/functions/sumifs-function; https://support.microsoft.com/en-us/excel/functions/iferror-function; https://support.microsoft.com/en-us/excel/more-on-data-validation; https://support.microsoft.com/pt-br/excel/switch-between-relative-absolute-and-mixed-references; referência metodológica Q-REAL-INF-QC-4450504-L09"
+          }
+        },
+        {
+          "planoId": "2F-INF-23-04",
+          "id": "Q-INF-23-001-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (verdadeiro): Multiplicação precede adição: 8 + 3 × 2 = 14; o cifrão não muda a ordem de cálculo. II (falso): A coluna B permanece fixa e a linha de C$2 continua dois; a cópia correta para F3 é =$B3+D$2*E3. III (verdadeiro): A cópia vertical altera as linhas relativas de B e D; C$2 conserva a linha absoluta.",
+              "distratores": "Incorreta. I deve ser classificado como verdadeiro. Multiplicação precede adição: 8 + 3 × 2 = 14; o cifrão não muda a ordem de cálculo. Incorreta. II deve ser classificado como falso. A coluna B permanece fixa e a linha de C$2 continua dois; a cópia correta para F3 é =$B3+D$2*E3. Incorreta. III deve ser classificado como verdadeiro. A cópia vertical altera as linhas relativas de B e D; C$2 conserva a linha absoluta. Incorreta. I deve ser classificado como verdadeiro. Multiplicação precede adição: 8 + 3 × 2 = 14; o cifrão não muda a ordem de cálculo. II deve ser classificado como falso. A coluna B permanece fixa e a linha de C$2 continua dois; a cópia correta para F3 é =$B3+D$2*E3.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. I (verdadeiro): Multiplicação precede adição: 8 + 3 × 2 = 14; o cifrão não muda a ordem de cálculo. II (falso): A coluna B permanece fixa e a linha de C$2 continua dois; a cópia correta para F3 é =$B3+D$2*E3. III (verdadeiro): A cópia vertical altera as linhas relativas de B e D; C$2 conserva a linha absoluta.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-INF-QC-4456471-L09; calibração Q-REAL-INF-UFT-2026-019",
+              "dificuldade": "Julgar proposições parcialmente corretas; Confundir precedência e fixação das coordenadas. I (verdadeiro): Multiplicação precede adição: 8 + 3 × 2 = 14; o cifrão não muda a ordem de cálculo. II (falso): A coluna B permanece fixa e a linha de C$2 continua dois; a cópia correta para F3 é =$B3+D$2*E3. III (verdadeiro): A cópia vertical altera as linhas relativas de B e D; C$2 conserva a linha absoluta.",
+              "originalidade": "Referência metodológica Q-REAL-INF-QC-4456471-L09: novo cenário sobre Operadores e referências absolutas/mistas; Confundir precedência e fixação das coordenadas. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-23-001; afirmacoes; Julgar proposições sobre Operadores e referências absolutas/mistas, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (verdadeiro): Multiplicação precede adição: 8 + 3 × 2 = 14; o cifrão não muda a ordem de cálculo. II (falso): A coluna B permanece fixa e a linha de C$2 continua dois; a cópia correta para F3 é =$B3+D$2*E3. III (verdadeiro): A cópia vertical altera as linhas relativas de B e D; C$2 conserva a linha absoluta.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-QC-4456471-L09: novo cenário sobre Operadores e referências absolutas/mistas; Confundir precedência e fixação das coordenadas. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "=$B2+D$2*E2.",
+            "fonteConceitual": "INF-23-001; https://support.microsoft.com/en-us/excel/functions/sumifs-function; https://support.microsoft.com/en-us/excel/functions/iferror-function; https://support.microsoft.com/en-us/excel/more-on-data-validation; https://support.microsoft.com/pt-br/excel/switch-between-relative-absolute-and-mixed-references; referência metodológica Q-REAL-INF-QC-4456471-L09"
+          }
+        },
+        {
+          "planoId": "2F-INF-23-05",
+          "id": "Q-INF-23-002-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Item 1 (verdadeiro): A soma inclui os quatro números, inclusive zero, e ignora a célula vazia: 12 + 0 + 18 + 30 = 60. Item 2 (verdadeiro): A média divide por quatro valores numéricos, contando o zero e ignorando a célula vazia: 60/4 = 15. Item 3 (falso): Somente dezoito e trinta satisfazem o critério de maior ou igual a dezoito; o resultado é dois. Item 4 (falso): O critério estritamente maior que doze inclui dezoito e trinta, cuja soma é quarenta e oito.",
+              "distratores": "Incorreta. Item 1 deve ser classificado como verdadeiro. A soma inclui os quatro números, inclusive zero, e ignora a célula vazia: 12 + 0 + 18 + 30 = 60. Incorreta. Item 2 deve ser classificado como verdadeiro. A média divide por quatro valores numéricos, contando o zero e ignorando a célula vazia: 60/4 = 15. Incorreta. Item 3 deve ser classificado como falso. Somente dezoito e trinta satisfazem o critério de maior ou igual a dezoito; o resultado é dois. Incorreta. Item 4 deve ser classificado como falso. O critério estritamente maior que doze inclui dezoito e trinta, cuja soma é quarenta e oito.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. Item 1 (verdadeiro): A soma inclui os quatro números, inclusive zero, e ignora a célula vazia: 12 + 0 + 18 + 30 = 60. Item 2 (verdadeiro): A média divide por quatro valores numéricos, contando o zero e ignorando a célula vazia: 60/4 = 15. Item 3 (falso): Somente dezoito e trinta satisfazem o critério de maior ou igual a dezoito; o resultado é dois. Item 4 (falso): O critério estritamente maior que doze inclui dezoito e trinta, cuja soma é quarenta e oito.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-INF-CRA-MG-2026-018; calibração Q-REAL-INF-UNIFAP-2026-13",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Confundir vazio e zero e limites estritos e inclusivos. Item 1 (verdadeiro): A soma inclui os quatro números, inclusive zero, e ignora a célula vazia: 12 + 0 + 18 + 30 = 60. Item 2 (verdadeiro): A média divide por quatro valores numéricos, contando o zero e ignorando a célula vazia: 60/4 = 15. Item 3 (falso): Somente dezoito e trinta satisfazem o critério de maior ou igual a dezoito; o resultado é dois. Item 4 (falso): O critério estritamente maior que doze inclui dezoito e trinta, cuja soma é quarenta e oito.",
+              "originalidade": "Referência metodológica Q-REAL-INF-CRA-MG-2026-018: novo cenário sobre SOMA, MÉDIA, CONT.SE e SOMASE; Confundir vazio e zero e limites estritos e inclusivos. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-23-002; vfseq; Interpretar detalhe relevante de SOMA, MÉDIA, CONT.SE e SOMASE; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "Item 1 (verdadeiro): A soma inclui os quatro números, inclusive zero, e ignora a célula vazia: 12 + 0 + 18 + 30 = 60. Item 2 (verdadeiro): A média divide por quatro valores numéricos, contando o zero e ignorando a célula vazia: 60/4 = 15. Item 3 (falso): Somente dezoito e trinta satisfazem o critério de maior ou igual a dezoito; o resultado é dois. Item 4 (falso): O critério estritamente maior que doze inclui dezoito e trinta, cuja soma é quarenta e oito.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-CRA-MG-2026-018: novo cenário sobre SOMA, MÉDIA, CONT.SE e SOMASE; Confundir vazio e zero e limites estritos e inclusivos. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "60.",
+            "fonteConceitual": "INF-23-002; https://support.microsoft.com/en-us/excel/functions/sumifs-function; https://support.microsoft.com/en-us/excel/functions/iferror-function; https://support.microsoft.com/en-us/excel/more-on-data-validation; https://support.microsoft.com/pt-br/excel/switch-between-relative-absolute-and-mixed-references; referência metodológica Q-REAL-INF-CRA-MG-2026-018"
+          }
+        },
+        {
+          "planoId": "2F-INF-23-06",
+          "id": "Q-INF-23-003-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "SOMASE inclui 40 + 25 + 15 = 80; CONT.SE conta três registros Norte. Ambos os limites são satisfeitos e SE retorna Liberar.",
+              "distratores": "Incorreta. Cento e setenta soma todas as regiões, incluindo Sul indevidamente; a condição exige total apenas de Norte. Incorreta. O total é correto, mas três ocorrências satisfazem o critério maior ou igual a três, portanto libera. Incorreta. Sessenta e cinco omite a última ocorrência Norte com valor quinze, que pertence ao intervalo indicado. Incorreta. Três é quantidade de ocorrências calculada por CONT.SE, não o valor retornado por SOMASE em D2.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. SOMASE inclui 40 + 25 + 15 = 80; CONT.SE conta três registros Norte. Ambos os limites são satisfeitos e SE retorna Liberar.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-INF-QC-4452620-L09; calibração Q-REAL-INF-UNIFAP-2026-13",
+              "dificuldade": "Integrar conceitos em etapas; Confundir agregação condicionada com contagem e teste lógico. SOMASE inclui 40 + 25 + 15 = 80; CONT.SE conta três registros Norte. Ambos os limites são satisfeitos e SE retorna Liberar.",
+              "originalidade": "Referência metodológica Q-REAL-INF-QC-4452620-L09: novo cenário sobre SE, E, OU e tratamento de condições; Confundir agregação condicionada com contagem e teste lógico. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-23-003; classica; Integrar SE, E, OU e tratamento de condições a SOMA, MÉDIA, CONT.SE e SOMASE em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "SOMASE inclui 40 + 25 + 15 = 80; CONT.SE conta três registros Norte. Ambos os limites são satisfeitos e SE retorna Liberar.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-QC-4452620-L09: novo cenário sobre SE, E, OU e tratamento de condições; Confundir agregação condicionada com contagem e teste lógico. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "Revisar.",
+            "fonteConceitual": "INF-23-003; https://support.microsoft.com/en-us/excel/functions/sumifs-function; https://support.microsoft.com/en-us/excel/functions/iferror-function; https://support.microsoft.com/en-us/excel/more-on-data-validation; https://support.microsoft.com/pt-br/excel/switch-between-relative-absolute-and-mixed-references; referência metodológica Q-REAL-INF-QC-4452620-L09"
+          }
+        },
+        {
+          "planoId": "2F-INF-23-07",
+          "id": "Q-INF-23-005-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "O teste identifica denominador zero antes da divisão. Para B2=0 retorna Pendente; para B2=3 calcula 9/3=3. Outros erros não são automaticamente ocultados.",
+              "distratores": "Incorreta. Zero não equivale a Pendente e o tratamento genérico pode mascarar outras causas de erro de fórmula. Incorreta. Quando o denominador é zero a divisão gera erro; quando é três retorna texto, contrariando ambos os testes. Incorreta. O numerador é nove e a divisão por zero permanece possível, pois a condição examina a célula errada. Incorreta. A condição inicial funciona, mas no teste com três o resultado seria 3/9, não três.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. O teste identifica denominador zero antes da divisão. Para B2=0 retorna Pendente; para B2=3 calcula 9/3=3. Outros erros não são automaticamente ocultados.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-INF-UFT-2026-019; calibração Q-REAL-INF-UFT-2026-019",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Confundir controle da condição e ordem da divisão. O teste identifica denominador zero antes da divisão. Para B2=0 retorna Pendente; para B2=3 calcula 9/3=3. Outros erros não são automaticamente ocultados.",
+              "originalidade": "Referência metodológica Q-REAL-INF-UFT-2026-019: novo cenário sobre Mensagens de erro e auditoria básica de fórmulas; Confundir controle da condição e ordem da divisão. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-23-005; classica; Resolver situação nova sobre Mensagens de erro e auditoria básica de fórmulas articulada a SE, E, OU e tratamento de condições em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "O teste identifica denominador zero antes da divisão. Para B2=0 retorna Pendente; para B2=3 calcula 9/3=3. Outros erros não são automaticamente ocultados.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-UFT-2026-019: novo cenário sobre Mensagens de erro e auditoria básica de fórmulas; Confundir controle da condição e ordem da divisão. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "1,5.",
+            "fonteConceitual": "INF-23-005; https://support.microsoft.com/en-us/excel/functions/sumifs-function; https://support.microsoft.com/en-us/excel/functions/iferror-function; https://support.microsoft.com/en-us/excel/more-on-data-validation; https://support.microsoft.com/pt-br/excel/switch-between-relative-absolute-and-mixed-references; referência metodológica Q-REAL-INF-UFT-2026-019"
+          }
+        },
+        {
+          "planoId": "2F-INF-24-01",
+          "id": "Q-INF-24-002-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Gráfico editável mantém estrutura de dados e representação; imagem raster contém pixels. A conversão entre aplicativos pode alterar recursos, exigindo verificação.",
+              "distratores": "Incorreta. Uma captura guarda representação visual e não contém necessariamente a estrutura de dados necessária à edição do gráfico. Incorreta. Uma imagem de fundo não estabelece vínculo de dados e não se atualiza automaticamente com valores externos. Incorreta. PDF é destinado à distribuição visual e não preserva necessariamente os objetos editáveis e dados do gráfico. Incorreta. Texto pode informar números, mas não atende ao requisito de gráfico editável com estrutura de dados.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. Gráfico editável mantém estrutura de dados e representação; imagem raster contém pixels. A conversão entre aplicativos pode alterar recursos, exigindo verificação.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-INF-GRAN-Q4277773-L08; calibração Q-REAL-INF-GRAN-Q4277773-L08",
+              "dificuldade": "Diferenciar conceitos próximos; Confundir representação visual com estrutura editável. Gráfico editável mantém estrutura de dados e representação; imagem raster contém pixels. A conversão entre aplicativos pode alterar recursos, exigindo verificação.",
+              "originalidade": "Referência metodológica Q-REAL-INF-GRAN-Q4277773-L08: novo cenário sobre Inserção de tabelas, imagens e gráficos; Confundir representação visual com estrutura editável. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-24-002; classica; Contrastar Inserção de tabelas, imagens e gráficos com conceito próximo (LibreOffice Impress e compatibilidade de arquivos); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Gráfico editável mantém estrutura de dados e representação; imagem raster contém pixels. A conversão entre aplicativos pode alterar recursos, exigindo verificação.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-GRAN-Q4277773-L08: novo cenário sobre Inserção de tabelas, imagens e gráficos; Confundir representação visual com estrutura editável. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "sim, após conferir o resultado.",
+            "fonteConceitual": "INF-24-002; https://support.microsoft.com/en-us/powerpoint/training/what-is-a-slide-master-in-powerpoint; https://support.microsoft.com/en-us/powerpoint/the-difference-between-animations-and-transitions; https://support.microsoft.com/en-us/powerpoint/use-powerpoint-to-save-or-open-a-presentation-in-the-opendocument-presentation-odp-format; https://support.microsoft.com/en-us/powerpoint/training/save-powerpoint-presentations-as-pdf-files; referência metodológica Q-REAL-INF-GRAN-Q4277773-L08"
+          }
+        },
+        {
+          "planoId": "2F-INF-24-02",
+          "id": "Q-INF-24-004-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "ODP é formato nativo do Impress; PPTX é formato de intercâmbio compatível em muitos recursos, mas conversões podem alterar fontes, objetos ou animações.",
+              "distratores": "Incorreta. Trocar extensão não converte a estrutura interna do arquivo e pode dificultar a identificação correta do formato. Incorreta. PDF não é uma apresentação PPTX e renomear não restaura objetos nem efeitos editáveis de origem. Incorreta. Conversão pode modificar recursos; perder a versão original impede comparação e dificulta recuperação de elementos afetados. Incorreta. Writer é processador de textos e não é a ferramenta adequada para preservar a estrutura de apresentação.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. ODP é formato nativo do Impress; PPTX é formato de intercâmbio compatível em muitos recursos, mas conversões podem alterar fontes, objetos ou animações.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-INF-UFAC-2026-012; calibração Q-REAL-INF-GRAN-Q4277773-L08",
+              "dificuldade": "Aplicar em contexto inédito; Confundir abertura compatível e fidelidade total de conversão. ODP é formato nativo do Impress; PPTX é formato de intercâmbio compatível em muitos recursos, mas conversões podem alterar fontes, objetos ou animações.",
+              "originalidade": "Referência metodológica Q-REAL-INF-UFAC-2026-012: novo cenário sobre LibreOffice Impress e compatibilidade de arquivos; Confundir abertura compatível e fidelidade total de conversão. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-24-004; classica; Selecionar aplicação válida de LibreOffice Impress e compatibilidade de arquivos em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "ODP é formato nativo do Impress; PPTX é formato de intercâmbio compatível em muitos recursos, mas conversões podem alterar fontes, objetos ou animações.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-UFAC-2026-012: novo cenário sobre LibreOffice Impress e compatibilidade de arquivos; Confundir abertura compatível e fidelidade total de conversão. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; registre a limitação e confira o possível.",
+            "fonteConceitual": "INF-24-004; https://support.microsoft.com/en-us/powerpoint/training/what-is-a-slide-master-in-powerpoint; https://support.microsoft.com/en-us/powerpoint/the-difference-between-animations-and-transitions; https://support.microsoft.com/en-us/powerpoint/use-powerpoint-to-save-or-open-a-presentation-in-the-opendocument-presentation-odp-format; https://support.microsoft.com/en-us/powerpoint/training/save-powerpoint-presentations-as-pdf-files; referência metodológica Q-REAL-INF-UFAC-2026-012"
+          }
+        },
+        {
+          "planoId": "2F-INF-24-03",
+          "id": "Q-INF-24-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "PDF estático não reproduz necessariamente a sequência animada. Texto alternativo, estrutura e ordem de leitura são complementares e o resultado exportado precisa ser verificado.",
+              "distratores": "Incorreta. Exportação convencional preserva sobretudo aparência estática e não garante reprodução de efeitos ou mídia temporal. Incorreta. Imagens sem alternativas textuais podem ocultar informações de leitores de tela e prejudicar busca e navegação. Incorreta. Contraste ajuda leitura visual, mas não substitui descrição de gráficos, estrutura e sequência de leitura adequada. Incorreta. Títulos estruturados ajudam orientação e identificação dos slides; removê-los pode dificultar navegação por tecnologias assistivas.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. PDF estático não reproduz necessariamente a sequência animada. Texto alternativo, estrutura e ordem de leitura são complementares e o resultado exportado precisa ser verificado.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-INF-GRAN-Q4277773-L08; calibração Q-REAL-INF-GRAN-Q4277773-L08",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Confundir fidelidade visual e acessibilidade. PDF estático não reproduz necessariamente a sequência animada. Texto alternativo, estrutura e ordem de leitura são complementares e o resultado exportado precisa ser verificado.",
+              "originalidade": "Referência metodológica Q-REAL-INF-GRAN-Q4277773-L08: novo cenário sobre Compartilhamento, exportação e acessibilidade básica; Confundir fidelidade visual e acessibilidade. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-24-005; classica; Examinar limites, requisitos ou caso-limite pertinente a Compartilhamento, exportação e acessibilidade básica; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "PDF estático não reproduz necessariamente a sequência animada. Texto alternativo, estrutura e ordem de leitura são complementares e o resultado exportado precisa ser verificado.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-GRAN-Q4277773-L08: novo cenário sobre Compartilhamento, exportação e acessibilidade básica; Confundir fidelidade visual e acessibilidade. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "sim; acessibilidade do original não garante a do resultado.",
+            "fonteConceitual": "INF-24-005; https://support.microsoft.com/en-us/powerpoint/training/what-is-a-slide-master-in-powerpoint; https://support.microsoft.com/en-us/powerpoint/the-difference-between-animations-and-transitions; https://support.microsoft.com/en-us/powerpoint/use-powerpoint-to-save-or-open-a-presentation-in-the-opendocument-presentation-odp-format; https://support.microsoft.com/en-us/powerpoint/training/save-powerpoint-presentations-as-pdf-files; referência metodológica Q-REAL-INF-GRAN-Q4277773-L08"
+          }
+        },
+        {
+          "planoId": "2F-INF-24-04",
+          "id": "Q-INF-24-003-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (verdadeiro): Transição é efeito associado à passagem entre slides, com parâmetros próprios de duração e avanço. II (verdadeiro): Animação atua sobre objetos do slide e pode ser organizada com opções de sequência e início. III (falso): Aplicar transição global não define automaticamente as animações individuais dos objetos, que são recursos distintos.",
+              "distratores": "Incorreta. I deve ser classificado como verdadeiro. Transição é efeito associado à passagem entre slides, com parâmetros próprios de duração e avanço. Incorreta. II deve ser classificado como verdadeiro. Animação atua sobre objetos do slide e pode ser organizada com opções de sequência e início. Incorreta. III deve ser classificado como falso. Aplicar transição global não define automaticamente as animações individuais dos objetos, que são recursos distintos. Incorreta. I deve ser classificado como verdadeiro. Transição é efeito associado à passagem entre slides, com parâmetros próprios de duração e avanço. II deve ser classificado como verdadeiro. Animação atua sobre objetos do slide e pode ser organizada com opções de sequência e início.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. I (verdadeiro): Transição é efeito associado à passagem entre slides, com parâmetros próprios de duração e avanço. II (verdadeiro): Animação atua sobre objetos do slide e pode ser organizada com opções de sequência e início. III (falso): Aplicar transição global não define automaticamente as animações individuais dos objetos, que são recursos distintos.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-INF-GRAN-Q4277773-L08; calibração Q-REAL-INF-GRAN-Q4277773-L08",
+              "dificuldade": "Julgar proposições parcialmente corretas; Confundir escopo da transição e da animação. I (verdadeiro): Transição é efeito associado à passagem entre slides, com parâmetros próprios de duração e avanço. II (verdadeiro): Animação atua sobre objetos do slide e pode ser organizada com opções de sequência e início. III (falso): Aplicar transição global não define automaticamente as animações individuais dos objetos, que são recursos distintos.",
+              "originalidade": "Referência metodológica Q-REAL-INF-GRAN-Q4277773-L08: novo cenário sobre Transições, animações e apresentação; Confundir escopo da transição e da animação. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-24-003; afirmacoes; Julgar proposições sobre Transições, animações e apresentação, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (verdadeiro): Transição é efeito associado à passagem entre slides, com parâmetros próprios de duração e avanço. II (verdadeiro): Animação atua sobre objetos do slide e pode ser organizada com opções de sequência e início. III (falso): Aplicar transição global não define automaticamente as animações individuais dos objetos, que são recursos distintos.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-GRAN-Q4277773-L08: novo cenário sobre Transições, animações e apresentação; Confundir escopo da transição e da animação. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não necessariamente.",
+            "fonteConceitual": "INF-24-003; https://support.microsoft.com/en-us/powerpoint/training/what-is-a-slide-master-in-powerpoint; https://support.microsoft.com/en-us/powerpoint/the-difference-between-animations-and-transitions; https://support.microsoft.com/en-us/powerpoint/use-powerpoint-to-save-or-open-a-presentation-in-the-opendocument-presentation-odp-format; https://support.microsoft.com/en-us/powerpoint/training/save-powerpoint-presentations-as-pdf-files; referência metodológica Q-REAL-INF-GRAN-Q4277773-L08"
+          }
+        },
+        {
+          "planoId": "2F-INF-24-05",
+          "id": "Q-INF-24-001-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Item 1 (verdadeiro): Layout determina disposição de espaços reservados e oferece estruturas adequadas a distintos tipos de conteúdo. Item 2 (falso): O mesmo tema pode oferecer múltiplos layouts; cada slide pode utilizar aquele adequado à sua finalidade. Item 3 (falso): Formatação direta e layouts existentes podem exigir reaplicação ou ajuste; mudar mestre não garante eliminar todas as exceções. Item 4 (verdadeiro): Temas oferecem identidade visual e layouts associados permitem variações de disposição dentro dessa identidade.",
+              "distratores": "Incorreta. Item 1 deve ser classificado como verdadeiro. Layout determina disposição de espaços reservados e oferece estruturas adequadas a distintos tipos de conteúdo. Incorreta. Item 2 deve ser classificado como falso. O mesmo tema pode oferecer múltiplos layouts; cada slide pode utilizar aquele adequado à sua finalidade. Incorreta. Item 3 deve ser classificado como falso. Formatação direta e layouts existentes podem exigir reaplicação ou ajuste; mudar mestre não garante eliminar todas as exceções. Incorreta. Item 4 deve ser classificado como verdadeiro. Temas oferecem identidade visual e layouts associados permitem variações de disposição dentro dessa identidade.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. Item 1 (verdadeiro): Layout determina disposição de espaços reservados e oferece estruturas adequadas a distintos tipos de conteúdo. Item 2 (falso): O mesmo tema pode oferecer múltiplos layouts; cada slide pode utilizar aquele adequado à sua finalidade. Item 3 (falso): Formatação direta e layouts existentes podem exigir reaplicação ou ajuste; mudar mestre não garante eliminar todas as exceções. Item 4 (verdadeiro): Temas oferecem identidade visual e layouts associados permitem variações de disposição dentro dessa identidade.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-INF-GRAN-Q4634435-L08; calibração Q-REAL-INF-UFAC-2026-012",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Confundir tema, mestre, layout e exceções locais. Item 1 (verdadeiro): Layout determina disposição de espaços reservados e oferece estruturas adequadas a distintos tipos de conteúdo. Item 2 (falso): O mesmo tema pode oferecer múltiplos layouts; cada slide pode utilizar aquele adequado à sua finalidade. Item 3 (falso): Formatação direta e layouts existentes podem exigir reaplicação ou ajuste; mudar mestre não garante eliminar todas as exceções. Item 4 (verdadeiro): Temas oferecem identidade visual e layouts associados permitem variações de disposição dentro dessa identidade.",
+              "originalidade": "Referência metodológica Q-REAL-INF-GRAN-Q4634435-L08: novo cenário sobre Microsoft PowerPoint: slides, layouts e temas; Confundir tema, mestre, layout e exceções locais. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-24-001; vfseq; Interpretar detalhe relevante de Microsoft PowerPoint: slides, layouts e temas; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "Item 1 (verdadeiro): Layout determina disposição de espaços reservados e oferece estruturas adequadas a distintos tipos de conteúdo. Item 2 (falso): O mesmo tema pode oferecer múltiplos layouts; cada slide pode utilizar aquele adequado à sua finalidade. Item 3 (falso): Formatação direta e layouts existentes podem exigir reaplicação ou ajuste; mudar mestre não garante eliminar todas as exceções. Item 4 (verdadeiro): Temas oferecem identidade visual e layouts associados permitem variações de disposição dentro dessa identidade.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-GRAN-Q4634435-L08: novo cenário sobre Microsoft PowerPoint: slides, layouts e temas; Confundir tema, mestre, layout e exceções locais. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "reaplicar o layout e conferir exceções.",
+            "fonteConceitual": "INF-24-001; https://support.microsoft.com/en-us/powerpoint/training/what-is-a-slide-master-in-powerpoint; https://support.microsoft.com/en-us/powerpoint/the-difference-between-animations-and-transitions; https://support.microsoft.com/en-us/powerpoint/use-powerpoint-to-save-or-open-a-presentation-in-the-opendocument-presentation-odp-format; https://support.microsoft.com/en-us/powerpoint/training/save-powerpoint-presentations-as-pdf-files; referência metodológica Q-REAL-INF-GRAN-Q4634435-L08"
+          }
+        },
+        {
+          "planoId": "2F-INF-24-06",
+          "id": "Q-INF-24-002-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Objetos estruturados preservam a possibilidade de alteração no formato de origem; o intercâmbio PPTX exige testar se estruturas e representação sobreviveram.",
+              "distratores": "Incorreta. Mesmo dentro de PPTX, a captura é uma imagem e não mantém células ou dados do gráfico editáveis. Incorreta. Notas e PDF não substituem a tabela e o gráfico editáveis solicitados pelo destinatário da apresentação. Incorreta. O vínculo pode deixar de funcionar quando o arquivo de origem é removido ou não está disponível no destinatário. Incorreta. A extensão não altera a estrutura de armazenamento e pode impedir a abertura correta pelo outro aplicativo.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. Objetos estruturados preservam a possibilidade de alteração no formato de origem; o intercâmbio PPTX exige testar se estruturas e representação sobreviveram.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-INF-GRAN-Q4277773-L08; calibração Q-REAL-INF-GRAN-Q4277773-L08",
+              "dificuldade": "Integrar conceitos em etapas; Confundir formato de entrega com natureza dos objetos. Objetos estruturados preservam a possibilidade de alteração no formato de origem; o intercâmbio PPTX exige testar se estruturas e representação sobreviveram.",
+              "originalidade": "Referência metodológica Q-REAL-INF-GRAN-Q4277773-L08: novo cenário sobre Inserção de tabelas, imagens e gráficos; Confundir formato de entrega com natureza dos objetos. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-24-002; classica; Integrar Inserção de tabelas, imagens e gráficos a LibreOffice Impress e compatibilidade de arquivos em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "Objetos estruturados preservam a possibilidade de alteração no formato de origem; o intercâmbio PPTX exige testar se estruturas e representação sobreviveram.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-GRAN-Q4277773-L08: novo cenário sobre Inserção de tabelas, imagens e gráficos; Confundir formato de entrega com natureza dos objetos. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não.",
+            "fonteConceitual": "INF-24-002; https://support.microsoft.com/en-us/powerpoint/training/what-is-a-slide-master-in-powerpoint; https://support.microsoft.com/en-us/powerpoint/the-difference-between-animations-and-transitions; https://support.microsoft.com/en-us/powerpoint/use-powerpoint-to-save-or-open-a-presentation-in-the-opendocument-presentation-odp-format; https://support.microsoft.com/en-us/powerpoint/training/save-powerpoint-presentations-as-pdf-files; referência metodológica Q-REAL-INF-GRAN-Q4277773-L08"
+          }
+        },
+        {
+          "planoId": "2F-INF-24-07",
+          "id": "Q-INF-24-004-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Vínculos externos dependem de acesso ao recurso e fontes ausentes podem alterar layout. Incorporar ou transportar dependências e conferir conversão reduz falhas.",
+              "distratores": "Incorreta. Caminho local pode não existir no destino; a extensão PPTX não garante transporte de todos os recursos vinculados. Incorreta. O PDF pode preservar a visualização, mas não garante a manutenção das séries de dados e objetos editáveis. Incorreta. Renomear um arquivo de planilha não converte sua estrutura em slides nem cria os objetos de apresentação. Incorreta. Excluir a fonte pode impedir atualização futura e comprometer a disponibilidade dos dados para edição.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. Vínculos externos dependem de acesso ao recurso e fontes ausentes podem alterar layout. Incorporar ou transportar dependências e conferir conversão reduz falhas.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-INF-GRAN-Q4277773-L08; calibração Q-REAL-INF-GRAN-Q4277773-L08",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Ignorar dependências externas na interoperabilidade. Vínculos externos dependem de acesso ao recurso e fontes ausentes podem alterar layout. Incorporar ou transportar dependências e conferir conversão reduz falhas.",
+              "originalidade": "Referência metodológica Q-REAL-INF-GRAN-Q4277773-L08: novo cenário sobre LibreOffice Impress e compatibilidade de arquivos; Ignorar dependências externas na interoperabilidade. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-24-004; classica; Resolver situação nova sobre LibreOffice Impress e compatibilidade de arquivos articulada a Inserção de tabelas, imagens e gráficos em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Vínculos externos dependem de acesso ao recurso e fontes ausentes podem alterar layout. Incorporar ou transportar dependências e conferir conversão reduz falhas.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-GRAN-Q4277773-L08: novo cenário sobre LibreOffice Impress e compatibilidade de arquivos; Ignorar dependências externas na interoperabilidade. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "sim; compatibilidade dos objetos continua relevante.",
+            "fonteConceitual": "INF-24-004; https://support.microsoft.com/en-us/powerpoint/training/what-is-a-slide-master-in-powerpoint; https://support.microsoft.com/en-us/powerpoint/the-difference-between-animations-and-transitions; https://support.microsoft.com/en-us/powerpoint/use-powerpoint-to-save-or-open-a-presentation-in-the-opendocument-presentation-odp-format; https://support.microsoft.com/en-us/powerpoint/training/save-powerpoint-presentations-as-pdf-files; referência metodológica Q-REAL-INF-GRAN-Q4277773-L08"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-042",
+      "disciplina": "inf",
+      "modulos": [
+        "INF-25",
+        "INF-26"
+      ],
+      "arquivos": [
+        "disciplinas/inf/js/data/expansao-2f/dif-042.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-INF-25-01",
+          "id": "Q-INF-25-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Writer organiza texto com estilos e estrutura documental; Calc organiza células e fórmulas. Formatos ODF nativos preservam recursos próprios de cada aplicativo.",
+              "distratores": "Incorreta. Parágrafos de texto não oferecem a mesma estrutura de referências, preenchimento e recálculo de uma planilha. Incorreta. Zoom controla visualização e não oferece o mecanismo de sumário de documento textual baseado em estilos. Incorreta. PDF distribui aparência visual, mas não garante manutenção de fórmulas e estrutura editável de planilhas. Incorreta. CSV não conserva estilos de documento textual e imagem não conserva fórmulas nem referências para recálculo.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. Writer organiza texto com estilos e estrutura documental; Calc organiza células e fórmulas. Formatos ODF nativos preservam recursos próprios de cada aplicativo.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-INF-CEFET-MG-2026-022; calibração Q-REAL-INF-CEFET-MG-2026-022",
+              "dificuldade": "Diferenciar conceitos próximos; Confundir ferramentas com estruturas de conteúdo. Writer organiza texto com estilos e estrutura documental; Calc organiza células e fórmulas. Formatos ODF nativos preservam recursos próprios de cada aplicativo.",
+              "originalidade": "Referência metodológica Q-REAL-INF-CEFET-MG-2026-022: novo cenário sobre LibreOffice Writer: edição, estilos e formatos; Confundir ferramentas com estruturas de conteúdo. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-25-001; classica; Contrastar LibreOffice Writer: edição, estilos e formatos com conceito próximo (LibreOffice Calc: células, referências e funções); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Writer organiza texto com estilos e estrutura documental; Calc organiza células e fórmulas. Formatos ODF nativos preservam recursos próprios de cada aplicativo.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-CEFET-MG-2026-022: novo cenário sobre LibreOffice Writer: edição, estilos e formatos; Confundir ferramentas com estruturas de conteúdo. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "sim, se futuras edições forem necessárias.",
+            "fonteConceitual": "INF-25-001; https://help.libreoffice.org/latest/en-US/text/scalc/guide/relativ_absolut_ref.html; https://help.libreoffice.org/latest/en-US/text/shared/guide/ms_user.html; https://www.gnu.org/software/coreutils/manual/html_node/File-permissions.html; referência metodológica Q-REAL-INF-CEFET-MG-2026-022"
+          }
+        },
+        {
+          "planoId": "2F-INF-25-02",
+          "id": "Q-INF-25-005-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Cada formato representa uma classe de documento; filtros de importação e exportação permitem intercâmbio, mas não asseguram fidelidade absoluta de todos os recursos.",
+              "distratores": "Incorreta. Writer não substitui Calc para fórmulas de planilha, e PDF não atende à devolução editável solicitada. Incorreta. Extensão é identificação do formato; mudar nome não transforma a estrutura interna em um formato ODF. Incorreta. Conversões podem mudar fórmulas, fontes ou outros recursos, e sobrescrever originais reduz capacidade de comparação. Incorreta. CSV representa dados tabulares simples e não conserva estrutura textual, estilos ou múltiplas planilhas completas.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. Cada formato representa uma classe de documento; filtros de importação e exportação permitem intercâmbio, mas não asseguram fidelidade absoluta de todos os recursos.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-INF-UFRJ-2026-025-L06; calibração Q-REAL-INF-UFRJ-2026-025-L06",
+              "dificuldade": "Aplicar em contexto inédito; Confundir interoperabilidade com equivalência perfeita. Cada formato representa uma classe de documento; filtros de importação e exportação permitem intercâmbio, mas não asseguram fidelidade absoluta de todos os recursos.",
+              "originalidade": "Referência metodológica Q-REAL-INF-UFRJ-2026-025-L06: novo cenário sobre Interoperabilidade e escolha da ferramenta adequada; Confundir interoperabilidade com equivalência perfeita. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-25-005; classica; Selecionar aplicação válida de Interoperabilidade e escolha da ferramenta adequada em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "Cada formato representa uma classe de documento; filtros de importação e exportação permitem intercâmbio, mas não asseguram fidelidade absoluta de todos os recursos.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-UFRJ-2026-025-L06: novo cenário sobre Interoperabilidade e escolha da ferramenta adequada; Confundir interoperabilidade com equivalência perfeita. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "investigar e corrigir antes de entregar.",
+            "fonteConceitual": "INF-25-005; https://help.libreoffice.org/latest/en-US/text/scalc/guide/relativ_absolut_ref.html; https://help.libreoffice.org/latest/en-US/text/shared/guide/ms_user.html; https://www.gnu.org/software/coreutils/manual/html_node/File-permissions.html; referência metodológica Q-REAL-INF-UFRJ-2026-025-L06"
+          }
+        },
+        {
+          "planoId": "2F-INF-25-03",
+          "id": "Q-INF-25-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "ODT mantém estrutura de edição; PDF procura preservar aparência para leitura, mas não garante edição equivalente, fontes perfeitas ou impossibilidade de alterações.",
+              "distratores": "Incorreta. PDF não garante recuperação equivalente de estilos, campos e notas do original editável após futuras revisões. Incorreta. Renomear extensão não gera um documento PDF e não assegura compatibilidade com leitores desse formato. Incorreta. DOCX é formato de documento editável e não corresponde ao formato de distribuição estática solicitado. Incorreta. PDF pode ser alterado; comprovar integridade requer mecanismos específicos como assinatura digital verificada, quando aplicável.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. ODT mantém estrutura de edição; PDF procura preservar aparência para leitura, mas não garante edição equivalente, fontes perfeitas ou impossibilidade de alterações.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-INF-CEFET-MG-2026-024; calibração Q-REAL-INF-UFRJ-2026-025-L06",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Confundir publicação estática e arquivo de autoria. ODT mantém estrutura de edição; PDF procura preservar aparência para leitura, mas não garante edição equivalente, fontes perfeitas ou impossibilidade de alterações.",
+              "originalidade": "Referência metodológica Q-REAL-INF-CEFET-MG-2026-024: novo cenário sobre Compatibilidade ODF, DOCX, XLSX e PDF; Confundir publicação estática e arquivo de autoria. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-25-003; classica; Examinar limites, requisitos ou caso-limite pertinente a Compatibilidade ODF, DOCX, XLSX e PDF; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "ODT mantém estrutura de edição; PDF procura preservar aparência para leitura, mas não garante edição equivalente, fontes perfeitas ou impossibilidade de alterações.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-CEFET-MG-2026-024: novo cenário sobre Compatibilidade ODF, DOCX, XLSX e PDF; Confundir publicação estática e arquivo de autoria. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não.",
+            "fonteConceitual": "INF-25-003; https://help.libreoffice.org/latest/en-US/text/scalc/guide/relativ_absolut_ref.html; https://help.libreoffice.org/latest/en-US/text/shared/guide/ms_user.html; https://www.gnu.org/software/coreutils/manual/html_node/File-permissions.html; referência metodológica Q-REAL-INF-CEFET-MG-2026-024"
+          }
+        },
+        {
+          "planoId": "2F-INF-25-04",
+          "id": "Q-INF-25-002-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (verdadeiro): A fórmula multiplica seis pelo valor quatro da célula B2, obtendo vinte e quatro. II (falso): A referência $B$2 fixa coluna e linha durante cópia, portanto permanece B2 no novo endereço. III (verdadeiro): A referência A2 é relativa e avança uma coluna até B2, enquanto a referência absoluta permanece.",
+              "distratores": "Incorreta. I deve ser classificado como verdadeiro. A fórmula multiplica seis pelo valor quatro da célula B2, obtendo vinte e quatro. Incorreta. II deve ser classificado como falso. A referência $B$2 fixa coluna e linha durante cópia, portanto permanece B2 no novo endereço. Incorreta. III deve ser classificado como verdadeiro. A referência A2 é relativa e avança uma coluna até B2, enquanto a referência absoluta permanece. Incorreta. I deve ser classificado como verdadeiro. A fórmula multiplica seis pelo valor quatro da célula B2, obtendo vinte e quatro. II deve ser classificado como falso. A referência $B$2 fixa coluna e linha durante cópia, portanto permanece B2 no novo endereço.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. I (verdadeiro): A fórmula multiplica seis pelo valor quatro da célula B2, obtendo vinte e quatro. II (falso): A referência $B$2 fixa coluna e linha durante cópia, portanto permanece B2 no novo endereço. III (verdadeiro): A referência A2 é relativa e avança uma coluna até B2, enquanto a referência absoluta permanece.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-INF-CEFET-MG-2026-022; calibração Q-REAL-INF-CEFET-MG-2026-022",
+              "dificuldade": "Julgar proposições parcialmente corretas; Confundir referência absoluta e relativa durante cópia. I (verdadeiro): A fórmula multiplica seis pelo valor quatro da célula B2, obtendo vinte e quatro. II (falso): A referência $B$2 fixa coluna e linha durante cópia, portanto permanece B2 no novo endereço. III (verdadeiro): A referência A2 é relativa e avança uma coluna até B2, enquanto a referência absoluta permanece.",
+              "originalidade": "Referência metodológica Q-REAL-INF-CEFET-MG-2026-022: novo cenário sobre LibreOffice Calc: células, referências e funções; Confundir referência absoluta e relativa durante cópia. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-25-002; afirmacoes; Julgar proposições sobre LibreOffice Calc: células, referências e funções, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (verdadeiro): A fórmula multiplica seis pelo valor quatro da célula B2, obtendo vinte e quatro. II (falso): A referência $B$2 fixa coluna e linha durante cópia, portanto permanece B2 no novo endereço. III (verdadeiro): A referência A2 é relativa e avança uma coluna até B2, enquanto a referência absoluta permanece.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-CEFET-MG-2026-022: novo cenário sobre LibreOffice Calc: células, referências e funções; Confundir referência absoluta e relativa durante cópia. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "16.",
+            "fonteConceitual": "INF-25-002; https://help.libreoffice.org/latest/en-US/text/scalc/guide/relativ_absolut_ref.html; https://help.libreoffice.org/latest/en-US/text/shared/guide/ms_user.html; https://www.gnu.org/software/coreutils/manual/html_node/File-permissions.html; referência metodológica Q-REAL-INF-CEFET-MG-2026-022"
+          }
+        },
+        {
+          "planoId": "2F-INF-25-05",
+          "id": "Q-INF-25-004-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Item 1 (verdadeiro): Em diretório, execução representa busca e travessia de componentes do caminho, não execução de programa. Item 2 (falso): Leitura e escrita são bits distintos; possuir leitura não autoriza necessariamente modificar conteúdo do arquivo. Item 3 (falso): Listar nomes não equivale a atravessar o diretório; acesso a arquivos depende também de x e das demais permissões. Item 4 (verdadeiro): A listagem longa do ls inclui informações de modo, proprietário e grupo, além de outros atributos.",
+              "distratores": "Incorreta. Item 1 deve ser classificado como verdadeiro. Em diretório, execução representa busca e travessia de componentes do caminho, não execução de programa. Incorreta. Item 2 deve ser classificado como falso. Leitura e escrita são bits distintos; possuir leitura não autoriza necessariamente modificar conteúdo do arquivo. Incorreta. Item 3 deve ser classificado como falso. Listar nomes não equivale a atravessar o diretório; acesso a arquivos depende também de x e das demais permissões. Incorreta. Item 4 deve ser classificado como verdadeiro. A listagem longa do ls inclui informações de modo, proprietário e grupo, além de outros atributos.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. Item 1 (verdadeiro): Em diretório, execução representa busca e travessia de componentes do caminho, não execução de programa. Item 2 (falso): Leitura e escrita são bits distintos; possuir leitura não autoriza necessariamente modificar conteúdo do arquivo. Item 3 (falso): Listar nomes não equivale a atravessar o diretório; acesso a arquivos depende também de x e das demais permissões. Item 4 (verdadeiro): A listagem longa do ls inclui informações de modo, proprietário e grupo, além de outros atributos.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-INF-UFRJ-2026-025-L06; calibração Q-REAL-INF-UFRJ-2026-025-L06",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Confundir permissões de arquivo e diretório. Item 1 (verdadeiro): Em diretório, execução representa busca e travessia de componentes do caminho, não execução de programa. Item 2 (falso): Leitura e escrita são bits distintos; possuir leitura não autoriza necessariamente modificar conteúdo do arquivo. Item 3 (falso): Listar nomes não equivale a atravessar o diretório; acesso a arquivos depende também de x e das demais permissões. Item 4 (verdadeiro): A listagem longa do ls inclui informações de modo, proprietário e grupo, além de outros atributos.",
+              "originalidade": "Referência metodológica Q-REAL-INF-UFRJ-2026-025-L06: novo cenário sobre Linux: arquivos, diretórios, permissões e interface; Confundir permissões de arquivo e diretório. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-25-004; vfseq; Interpretar detalhe relevante de Linux: arquivos, diretórios, permissões e interface; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "Item 1 (verdadeiro): Em diretório, execução representa busca e travessia de componentes do caminho, não execução de programa. Item 2 (falso): Leitura e escrita são bits distintos; possuir leitura não autoriza necessariamente modificar conteúdo do arquivo. Item 3 (falso): Listar nomes não equivale a atravessar o diretório; acesso a arquivos depende também de x e das demais permissões. Item 4 (verdadeiro): A listagem longa do ls inclui informações de modo, proprietário e grupo, além de outros atributos.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-UFRJ-2026-025-L06: novo cenário sobre Linux: arquivos, diretórios, permissões e interface; Confundir permissões de arquivo e diretório. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não, nas premissas.",
+            "fonteConceitual": "INF-25-004; https://help.libreoffice.org/latest/en-US/text/scalc/guide/relativ_absolut_ref.html; https://help.libreoffice.org/latest/en-US/text/shared/guide/ms_user.html; https://www.gnu.org/software/coreutils/manual/html_node/File-permissions.html; referência metodológica Q-REAL-INF-UFRJ-2026-025-L06"
+          }
+        },
+        {
+          "planoId": "2F-INF-25-06",
+          "id": "Q-INF-25-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "SOMA calcula 28+17+35+20=100. Transferência estática registra o resultado do fechamento; estilos Writer organizam a estrutura do parecer.",
+              "distratores": "Incorreta. Vínculos podem atualizar o conteúdo quando a fonte muda, contrariando a necessidade de fixar o fechamento. Incorreta. O total correto é cem; estilo organiza apresentação e não corrige um valor matemático errado. Incorreta. Uma imagem não conserva fórmulas recalculáveis; o cálculo deve ser feito e verificado na base numérica. Incorreta. CSV não conserva estilos de títulos ou estrutura de sumário do processador de texto Writer.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. SOMA calcula 28+17+35+20=100. Transferência estática registra o resultado do fechamento; estilos Writer organizam a estrutura do parecer.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-INF-UFRJ-2026-025-L06; calibração Q-REAL-INF-UFRJ-2026-025-L06",
+              "dificuldade": "Integrar conceitos em etapas; Confundir vínculo dinâmico e registro estático aprovado. SOMA calcula 28+17+35+20=100. Transferência estática registra o resultado do fechamento; estilos Writer organizam a estrutura do parecer.",
+              "originalidade": "Referência metodológica Q-REAL-INF-UFRJ-2026-025-L06: novo cenário sobre LibreOffice Writer: edição, estilos e formatos; Confundir vínculo dinâmico e registro estático aprovado. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-25-001; classica; Integrar LibreOffice Writer: edição, estilos e formatos a LibreOffice Calc: células, referências e funções em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "SOMA calcula 28+17+35+20=100. Transferência estática registra o resultado do fechamento; estilos Writer organizam a estrutura do parecer.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-UFRJ-2026-025-L06: novo cenário sobre LibreOffice Writer: edição, estilos e formatos; Confundir vínculo dinâmico e registro estático aprovado. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não automaticamente; siga o procedimento de revisão.",
+            "fonteConceitual": "INF-25-001; https://help.libreoffice.org/latest/en-US/text/scalc/guide/relativ_absolut_ref.html; https://help.libreoffice.org/latest/en-US/text/shared/guide/ms_user.html; https://www.gnu.org/software/coreutils/manual/html_node/File-permissions.html; referência metodológica Q-REAL-INF-UFRJ-2026-025-L06"
+          }
+        },
+        {
+          "planoId": "2F-INF-25-07",
+          "id": "Q-INF-25-005-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "As referências relativas produzem 36, 40 e 30; a soma é 106. A exportação precisa preservar fórmulas e valores, com verificação após conversão.",
+              "distratores": "Incorreta. O produto das somas é 10×35=350 e inclui combinações cruzadas não correspondentes a cada registro. Incorreta. Referências absolutas fixam ambos os valores em 3 e 12, repetindo 36 três vezes incorretamente. Incorreta. Média de quantidades somada a preços mistura grandezas e não calcula o produto associado a cada item. Incorreta. CSV não preserva a estrutura completa de uma pasta de trabalho e renomear não converte o formato.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. As referências relativas produzem 36, 40 e 30; a soma é 106. A exportação precisa preservar fórmulas e valores, com verificação após conversão.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-INF-UFRJ-2026-025-L06; calibração Q-REAL-INF-UFRJ-2026-025-L06",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Confundir soma de produtos e produto de somas. As referências relativas produzem 36, 40 e 30; a soma é 106. A exportação precisa preservar fórmulas e valores, com verificação após conversão.",
+              "originalidade": "Referência metodológica Q-REAL-INF-UFRJ-2026-025-L06: novo cenário sobre Interoperabilidade e escolha da ferramenta adequada; Confundir soma de produtos e produto de somas. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-25-005; classica; Resolver situação nova sobre Interoperabilidade e escolha da ferramenta adequada articulada a LibreOffice Calc: células, referências e funções em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "As referências relativas produzem 36, 40 e 30; a soma é 106. A exportação precisa preservar fórmulas e valores, com verificação após conversão.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-UFRJ-2026-025-L06: novo cenário sobre Interoperabilidade e escolha da ferramenta adequada; Confundir soma de produtos e produto de somas. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "116.",
+            "fonteConceitual": "INF-25-005; https://help.libreoffice.org/latest/en-US/text/scalc/guide/relativ_absolut_ref.html; https://help.libreoffice.org/latest/en-US/text/shared/guide/ms_user.html; https://www.gnu.org/software/coreutils/manual/html_node/File-permissions.html; referência metodológica Q-REAL-INF-UFRJ-2026-025-L06"
+          }
+        },
+        {
+          "planoId": "2F-INF-26-01",
+          "id": "Q-INF-26-005-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Capacidade de resumir não constitui base para tratar dados protegidos. A finalidade, regras do órgão, segurança e revisão humana condicionam o uso responsável.",
+              "distratores": "Incorreta. Benefício operacional não elimina requisitos de finalidade, segurança e autorização para tratamento de informações protegidas. Incorreta. Conta pessoal pode ampliar exposição e contornar controles definidos para o tratamento de informações institucionais. Incorreta. Outros atributos podem identificar titulares; remover nomes não garante anonimização efetiva dos registros utilizados. Incorreta. Treinamento não garante correção factual, legal ou adequação ao caso; responsabilidade pela validação permanece humana.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. Capacidade de resumir não constitui base para tratar dados protegidos. A finalidade, regras do órgão, segurança e revisão humana condicionam o uso responsável.",
+              "metodologia": "Diferenciar conceitos próximos; referência real Q-REAL-INF-QC-4423244-L09; calibração Q-REAL-INF-QC-4423244-L09",
+              "dificuldade": "Diferenciar conceitos próximos; Confundir capacidade de processamento e legitimidade de uso. Capacidade de resumir não constitui base para tratar dados protegidos. A finalidade, regras do órgão, segurança e revisão humana condicionam o uso responsável.",
+              "originalidade": "Referência metodológica Q-REAL-INF-QC-4423244-L09: novo cenário sobre Ética, privacidade e uso responsável no serviço público; Confundir capacidade de processamento e legitimidade de uso. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-26-005; classica; Contrastar Ética, privacidade e uso responsável no serviço público com conceito próximo (Fundamentos de IA e aplicações administrativas); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "Capacidade de resumir não constitui base para tratar dados protegidos. A finalidade, regras do órgão, segurança e revisão humana condicionam o uso responsável.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-QC-4423244-L09: novo cenário sobre Ética, privacidade e uso responsável no serviço público; Confundir capacidade de processamento e legitimidade de uso. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; confira escopo e autorização.",
+            "fonteConceitual": "INF-26-005; https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial/publicacoes/guia-ia-generativa; https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial/publicacoes/guia-unificado-de-inteligencia-artificial-para-o-setor-publico; https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence; referência metodológica Q-REAL-INF-QC-4423244-L09"
+          }
+        },
+        {
+          "planoId": "2F-INF-26-02",
+          "id": "Q-INF-26-001-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "IA pode inferir categorias a partir de padrões, mas desempenho depende dos dados e do contexto. Revisão e avaliação de erros preservam controle do processo.",
+              "distratores": "Incorreta. Uma categoria fixa não considera características individuais do texto nem demonstra capacidade de classificação contextual. Incorreta. Predições podem errar ou sofrer vieses, por isso o procedimento descrito exige validação e correção humana. Incorreta. Avaliação apenas no treinamento pode ocultar sobreajuste e não estima adequadamente generalização para exemplos novos. Incorreta. Sem critérios de saída e validação, respostas livres podem não corresponder às categorias e regras operacionais necessárias.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. IA pode inferir categorias a partir de padrões, mas desempenho depende dos dados e do contexto. Revisão e avaliação de erros preservam controle do processo.",
+              "metodologia": "Aplicar em contexto inédito; referência real Q-REAL-INF-QC-4309819-L09; calibração Q-REAL-INF-QC-4309819-L09",
+              "dificuldade": "Aplicar em contexto inédito; Confundir capacidade inferencial e certeza decisória. IA pode inferir categorias a partir de padrões, mas desempenho depende dos dados e do contexto. Revisão e avaliação de erros preservam controle do processo.",
+              "originalidade": "Referência metodológica Q-REAL-INF-QC-4309819-L09: novo cenário sobre Fundamentos de IA e aplicações administrativas; Confundir capacidade inferencial e certeza decisória. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-26-001; classica; Selecionar aplicação válida de Fundamentos de IA e aplicações administrativas em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "IA pode inferir categorias a partir de padrões, mas desempenho depende dos dados e do contexto. Revisão e avaliação de erros preservam controle do processo.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-QC-4309819-L09: novo cenário sobre Fundamentos de IA e aplicações administrativas; Confundir capacidade inferencial e certeza decisória. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; reavalie e ajuste o sistema.",
+            "fonteConceitual": "INF-26-001; https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial/publicacoes/guia-ia-generativa; https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial/publicacoes/guia-unificado-de-inteligencia-artificial-para-o-setor-publico; https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence; referência metodológica Q-REAL-INF-QC-4309819-L09"
+          }
+        },
+        {
+          "planoId": "2F-INF-26-03",
+          "id": "Q-INF-26-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Alucinação ou confabulação pode produzir afirmações plausíveis falsas; viés pode resultar em diferenças injustificadas. Verificação de fontes e avaliação de equidade tratam riscos diferentes.",
+              "distratores": "Incorreta. Detalhes formais podem ser gerados incorretamente; número e data exigem confronto com fonte oficial competente. Incorreta. Tratamentos diferenciados podem refletir vieses ou critérios relevantes; é necessário examinar contexto, dados e consequências. Incorreta. Autoconfirmação pode repetir o mesmo erro e não constitui verificação documental independente da afirmação gerada. Incorreta. A aparência da interface não corrige a fundamentação inexistente nem avalia diferenças sistemáticas nos resultados.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. Alucinação ou confabulação pode produzir afirmações plausíveis falsas; viés pode resultar em diferenças injustificadas. Verificação de fontes e avaliação de equidade tratam riscos diferentes.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real Q-REAL-INF-QC-4297003-L09; calibração Q-REAL-INF-QC-4297003-L09",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Confundir fluência com confiabilidade e erro factual com viés. Alucinação ou confabulação pode produzir afirmações plausíveis falsas; viés pode resultar em diferenças injustificadas. Verificação de fontes e avaliação de equidade tratam riscos diferentes.",
+              "originalidade": "Referência metodológica Q-REAL-INF-QC-4297003-L09: novo cenário sobre Confiabilidade, vieses, alucinações e desinformação; Confundir fluência com confiabilidade e erro factual com viés. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-26-004; classica; Examinar limites, requisitos ou caso-limite pertinente a Confiabilidade, vieses, alucinações e desinformação; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "Alucinação ou confabulação pode produzir afirmações plausíveis falsas; viés pode resultar em diferenças injustificadas. Verificação de fontes e avaliação de equidade tratam riscos diferentes.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-QC-4297003-L09: novo cenário sobre Confiabilidade, vieses, alucinações e desinformação; Confundir fluência com confiabilidade e erro factual com viés. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; são verificações diferentes.",
+            "fonteConceitual": "INF-26-004; https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial/publicacoes/guia-ia-generativa; https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial/publicacoes/guia-unificado-de-inteligencia-artificial-para-o-setor-publico; https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence; referência metodológica Q-REAL-INF-QC-4297003-L09"
+          }
+        },
+        {
+          "planoId": "2F-INF-26-04",
+          "id": "Q-INF-26-002-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I (verdadeiro): Exemplos com rótulos conhecidos permitem ajustar modelos supervisionados para prever categorias em novas entradas. II (falso): Necessidades de dados e computação variam conforme tarefa, arquitetura e técnicas usadas; não existe garantia universal. III (verdadeiro): Um conjunto de avaliação separado ajuda a estimar desempenho fora dos exemplos usados no ajuste, reduzindo avaliação otimista.",
+              "distratores": "Incorreta. I deve ser classificado como verdadeiro. Exemplos com rótulos conhecidos permitem ajustar modelos supervisionados para prever categorias em novas entradas. Incorreta. II deve ser classificado como falso. Necessidades de dados e computação variam conforme tarefa, arquitetura e técnicas usadas; não existe garantia universal. Incorreta. III deve ser classificado como verdadeiro. Um conjunto de avaliação separado ajuda a estimar desempenho fora dos exemplos usados no ajuste, reduzindo avaliação otimista. Incorreta. I deve ser classificado como verdadeiro. Exemplos com rótulos conhecidos permitem ajustar modelos supervisionados para prever categorias em novas entradas. II deve ser classificado como falso. Necessidades de dados e computação variam conforme tarefa, arquitetura e técnicas usadas; não existe garantia universal.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. I (verdadeiro): Exemplos com rótulos conhecidos permitem ajustar modelos supervisionados para prever categorias em novas entradas. II (falso): Necessidades de dados e computação variam conforme tarefa, arquitetura e técnicas usadas; não existe garantia universal. III (verdadeiro): Um conjunto de avaliação separado ajuda a estimar desempenho fora dos exemplos usados no ajuste, reduzindo avaliação otimista.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real Q-REAL-INF-CRMV-RN-2026-040-L07; calibração Q-REAL-INF-CRMV-RN-2026-040-L07",
+              "dificuldade": "Julgar proposições parcialmente corretas; Confundir capacidade de ajuste com garantia de generalização. I (verdadeiro): Exemplos com rótulos conhecidos permitem ajustar modelos supervisionados para prever categorias em novas entradas. II (falso): Necessidades de dados e computação variam conforme tarefa, arquitetura e técnicas usadas; não existe garantia universal. III (verdadeiro): Um conjunto de avaliação separado ajuda a estimar desempenho fora dos exemplos usados no ajuste, reduzindo avaliação otimista.",
+              "originalidade": "Referência metodológica Q-REAL-INF-CRMV-RN-2026-040-L07: novo cenário sobre Aprendizado de máquina, redes neurais e deep learning; Confundir capacidade de ajuste com garantia de generalização. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-26-002; afirmacoes; Julgar proposições sobre Aprendizado de máquina, redes neurais e deep learning, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "I (verdadeiro): Exemplos com rótulos conhecidos permitem ajustar modelos supervisionados para prever categorias em novas entradas. II (falso): Necessidades de dados e computação variam conforme tarefa, arquitetura e técnicas usadas; não existe garantia universal. III (verdadeiro): Um conjunto de avaliação separado ajuda a estimar desempenho fora dos exemplos usados no ajuste, reduzindo avaliação otimista.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-CRMV-RN-2026-040-L07: novo cenário sobre Aprendizado de máquina, redes neurais e deep learning; Confundir capacidade de ajuste com garantia de generalização. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; valide no contexto de aplicação.",
+            "fonteConceitual": "INF-26-002; https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial/publicacoes/guia-ia-generativa; https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial/publicacoes/guia-unificado-de-inteligencia-artificial-para-o-setor-publico; https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence; referência metodológica Q-REAL-INF-CRMV-RN-2026-040-L07"
+          }
+        },
+        {
+          "planoId": "2F-INF-26-05",
+          "id": "Q-INF-26-003-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Item 1 (verdadeiro): Instruções claras delimitam objetivo e formato e podem reduzir ambiguidades, sem garantir resultado perfeito. Item 2 (verdadeiro): Contexto documental oferece evidência ao modelo, mas a síntese ainda pode conter omissões ou interpretações incorretas. Item 3 (falso): Uma instrução não elimina limitações do modelo nem constitui garantia técnica de veracidade de citações geradas. Item 4 (falso): A consulta externa depende da configuração e ferramentas disponíveis; geração de linguagem não implica pesquisa automática na internet.",
+              "distratores": "Incorreta. Item 1 deve ser classificado como verdadeiro. Instruções claras delimitam objetivo e formato e podem reduzir ambiguidades, sem garantir resultado perfeito. Incorreta. Item 2 deve ser classificado como verdadeiro. Contexto documental oferece evidência ao modelo, mas a síntese ainda pode conter omissões ou interpretações incorretas. Incorreta. Item 3 deve ser classificado como falso. Uma instrução não elimina limitações do modelo nem constitui garantia técnica de veracidade de citações geradas. Incorreta. Item 4 deve ser classificado como falso. A consulta externa depende da configuração e ferramentas disponíveis; geração de linguagem não implica pesquisa automática na internet.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. Item 1 (verdadeiro): Instruções claras delimitam objetivo e formato e podem reduzir ambiguidades, sem garantir resultado perfeito. Item 2 (verdadeiro): Contexto documental oferece evidência ao modelo, mas a síntese ainda pode conter omissões ou interpretações incorretas. Item 3 (falso): Uma instrução não elimina limitações do modelo nem constitui garantia técnica de veracidade de citações geradas. Item 4 (falso): A consulta externa depende da configuração e ferramentas disponíveis; geração de linguagem não implica pesquisa automática na internet.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real Q-REAL-INF-QC-4397404-L09; calibração Q-REAL-INF-QC-4397404-L09",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Confundir instrução de prompt e garantia factual. Item 1 (verdadeiro): Instruções claras delimitam objetivo e formato e podem reduzir ambiguidades, sem garantir resultado perfeito. Item 2 (verdadeiro): Contexto documental oferece evidência ao modelo, mas a síntese ainda pode conter omissões ou interpretações incorretas. Item 3 (falso): Uma instrução não elimina limitações do modelo nem constitui garantia técnica de veracidade de citações geradas. Item 4 (falso): A consulta externa depende da configuração e ferramentas disponíveis; geração de linguagem não implica pesquisa automática na internet.",
+              "originalidade": "Referência metodológica Q-REAL-INF-QC-4397404-L09: novo cenário sobre IA generativa, modelos de linguagem e prompts; Confundir instrução de prompt e garantia factual. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-26-003; vfseq; Interpretar detalhe relevante de IA generativa, modelos de linguagem e prompts; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "Item 1 (verdadeiro): Instruções claras delimitam objetivo e formato e podem reduzir ambiguidades, sem garantir resultado perfeito. Item 2 (verdadeiro): Contexto documental oferece evidência ao modelo, mas a síntese ainda pode conter omissões ou interpretações incorretas. Item 3 (falso): Uma instrução não elimina limitações do modelo nem constitui garantia técnica de veracidade de citações geradas. Item 4 (falso): A consulta externa depende da configuração e ferramentas disponíveis; geração de linguagem não implica pesquisa automática na internet.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-QC-4397404-L09: novo cenário sobre IA generativa, modelos de linguagem e prompts; Confundir instrução de prompt e garantia factual. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; confira conteúdo e fontes.",
+            "fonteConceitual": "INF-26-003; https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial/publicacoes/guia-ia-generativa; https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial/publicacoes/guia-unificado-de-inteligencia-artificial-para-o-setor-publico; https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence; referência metodológica Q-REAL-INF-QC-4397404-L09"
+          }
+        },
+        {
+          "planoId": "2F-INF-26-06",
+          "id": "Q-INF-26-005-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A escolha do caso de uso, proteção da informação e validação humana são etapas complementares. Quando direitos ou acesso a serviços podem ser afetados, é necessária avaliação institucional adequada.",
+              "distratores": "Incorreta. Homologação pode ser limitada a certos usos e classes de dados; não constitui autorização irrestrita. Incorreta. Automação não garante ausência de viés nem elimina responsabilidade e controles necessários à decisão institucional. Incorreta. Registro da ferramenta auxilia rastreabilidade, mas não valida fatos, normas, conteúdo ou adequação da resposta. Incorreta. Finalidade educacional não elimina proteção dos dados identificáveis e os requisitos de legitimidade e segurança aplicáveis.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. A escolha do caso de uso, proteção da informação e validação humana são etapas complementares. Quando direitos ou acesso a serviços podem ser afetados, é necessária avaliação institucional adequada.",
+              "metodologia": "Integrar conceitos em etapas; referência real Q-REAL-INF-QC-4423866-L09; calibração Q-REAL-INF-QC-4423244-L09",
+              "dificuldade": "Integrar conceitos em etapas; Confundir homologação e autorização de qualquer uso. A escolha do caso de uso, proteção da informação e validação humana são etapas complementares. Quando direitos ou acesso a serviços podem ser afetados, é necessária avaliação institucional adequada.",
+              "originalidade": "Referência metodológica Q-REAL-INF-QC-4423866-L09: novo cenário sobre Ética, privacidade e uso responsável no serviço público; Confundir homologação e autorização de qualquer uso. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-26-005; classica; Integrar Ética, privacidade e uso responsável no serviço público a Fundamentos de IA e aplicações administrativas em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "A escolha do caso de uso, proteção da informação e validação humana são etapas complementares. Quando direitos ou acesso a serviços podem ser afetados, é necessária avaliação institucional adequada.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-QC-4423866-L09: novo cenário sobre Ética, privacidade e uso responsável no serviço público; Confundir homologação e autorização de qualquer uso. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "não; consulte governança e controles institucionais aplicáveis.",
+            "fonteConceitual": "INF-26-005; https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial/publicacoes/guia-ia-generativa; https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial/publicacoes/guia-unificado-de-inteligencia-artificial-para-o-setor-publico; https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence; referência metodológica Q-REAL-INF-QC-4423866-L09"
+          }
+        },
+        {
+          "planoId": "2F-INF-26-07",
+          "id": "Q-INF-26-001-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 9.5,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Modelos podem extrair e estruturar texto, porém podem inventar dados ausentes. Critérios claros, validação contra fontes e revisão de exceções reduzem erros administrativos.",
+              "distratores": "Incorreta. Forçar preenchimento pode induzir criação de valores sem evidência, produzindo uma base aparentemente completa mas incorreta. Incorreta. Fluência não mede fidelidade dos campos extraídos; resultados estruturados precisam ser confrontados com os documentos originais. Incorreta. A autocertificação não fornece evidência independente de correção e pode repetir os mesmos erros de extração. Incorreta. Contagem correta de linhas não confirma correspondência de datas, unidades e assuntos aos respectivos documentos.",
+              "explicacoes": "Fundamento, cinco comentários específicos, exemplo e desafio. Modelos podem extrair e estruturar texto, porém podem inventar dados ausentes. Critérios claros, validação contra fontes e revisão de exceções reduzem erros administrativos.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real Q-REAL-INF-QC-4338961-L09; calibração Q-REAL-INF-QC-4309819-L09",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Confundir completude aparente com fidelidade à fonte. Modelos podem extrair e estruturar texto, porém podem inventar dados ausentes. Critérios claros, validação contra fontes e revisão de exceções reduzem erros administrativos.",
+              "originalidade": "Referência metodológica Q-REAL-INF-QC-4338961-L09: novo cenário sobre Fundamentos de IA e aplicações administrativas; Confundir completude aparente com fidelidade à fonte. Redação e dados próprios. Triagem global no CI.",
+              "curriculo": "INF-26-001; classica; Resolver situação nova sobre Fundamentos de IA e aplicações administrativas articulada a IA generativa, modelos de linguagem e prompts em estação de trabalho administrativo; indicar ambiente e versão quando relevantes; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "Modelos podem extrair e estruturar texto, porém podem inventar dados ausentes. Critérios claros, validação contra fontes e revisão de exceções reduzem erros administrativos.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referência metodológica Q-REAL-INF-QC-4338961-L09: novo cenário sobre Fundamentos de IA e aplicações administrativas; Confundir completude aparente com fidelidade à fonte. Redação e dados próprios.",
+            "similaridadesRevisadas": [],
+            "revisor": "Revisão editorial interna por ChatGPT; sem avaliação humana independente ou calibração psicométrica",
+            "data": "2026-12-11",
+            "solucaoDesafio": "marcar ausência e corrigir com fonte válida.",
+            "fonteConceitual": "INF-26-001; https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial/publicacoes/guia-ia-generativa; https://www.gov.br/governodigital/pt-br/infraestrutura-nacional-de-dados/inteligencia-artificial/publicacoes/guia-unificado-de-inteligencia-artificial-para-o-setor-publico; https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence; referência metodológica Q-REAL-INF-QC-4338961-L09"
+          }
+        }
+      ]
     }
   ]
 }
