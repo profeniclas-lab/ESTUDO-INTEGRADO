@@ -1,7 +1,7 @@
-name: Fase 2E.4 - validacao cumulativa e historicos
+name: Fases 2E.4 e 2F - validacao cumulativa e historicos
 on:
   push:
-    branches: [fase-2e4-1-validacao, main]
+    branches: [fase-2e4-1-validacao, fase-2f-validacao, main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -21,22 +21,51 @@ jobs:
         run: |
           mkdir baseline-2e4
           git archive 2ad3561cc005870d47c843e8e84baa0df1d08630 | tar -x -C baseline-2e4
+          mkdir baseline-2f
+          git archive 59afb22f33638c57657252a61f447d8a7617a975 | tar -x -C baseline-2f
       - name: Proteger dados e entregas
         env:
-          PREVIOUS_SHA: ${{ github.event.before || '8cd7ac0984a0bd39c488ac666114c0068257f2c0' }}
-        run: node tools/guard-fase-2e4.mjs
+          PREVIOUS_SHA: ${{ github.event.before }}
+        run: |
+          if [ -z "$PREVIOUS_SHA" ]; then export PREVIOUS_SHA=$(git rev-parse HEAD^); fi
+          # A main recebeu somente o workflow antes da instalação da infraestrutura.
+          # Aceitar esse checkpoint excepcional apenas se a diferença for exatamente esse arquivo.
+          if [ "$PREVIOUS_SHA" = "c1c81df399ca15dc05c3855975656f8aa7132028" ]; then
+            test "$(git diff --name-only 59afb22f33638c57657252a61f447d8a7617a975 "$PREVIOUS_SHA")" = ".github/workflows/validar-fase-2e4-1-branch.yml"
+            export PREVIOUS_SHA=59afb22f33638c57657252a61f447d8a7617a975
+          fi
+          node tools/guard-fase-2e4.mjs
+          node tools/guard-fase-2f.mjs
+          # Também validar a primeira instalação inteira contra a base congelada.
+          if node -e "process.exit(require('./docs/ampliacao-dificeis-2f/entregas.json').lotes.length === 0 ? 0 : 1)"; then
+            PREVIOUS_SHA=59afb22f33638c57657252a61f447d8a7617a975 node tools/guard-fase-2e4.mjs
+            PREVIOUS_SHA=59afb22f33638c57657252a61f447d8a7617a975 node tools/guard-fase-2f.mjs
+          fi
       - name: Conferir plano congelado e testar
         shell: bash
         run: |
           set -o pipefail
           node tools/test-fase-2e4.mjs | tee docs/TESTES-FASE-2E4.txt
+          node tools/test-fase-2f-selftest.mjs | tee docs/TESTES-FASE-2F-SELF.txt
+          node tools/test-fase-2f.mjs | tee docs/TESTES-FASE-2F.txt
+      - name: Navegador no banco ativo atual
+        shell: bash
+        run: |
+          set -o pipefail
+          mkdir preview-fase-2f
+          git archive HEAD | tar -x -C preview-fase-2f
+          npm install --no-save --no-package-lock playwright@1.56.1
+          google-chrome --version
+          node tools/browser-fase-2f.mjs | tee docs/TESTES-FASE-2F-BROWSER.txt
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: AUDITORIA-2E4-VALIDACAO
+          name: AUDITORIA-2E4-2F-VALIDACAO
           path: |
             docs/auditoria-pedagogica-2e4/
             docs/TESTES-FASE-2E4.txt
+            docs/ampliacao-dificeis-2f/
+            docs/TESTES-FASE-2F*.txt
           if-no-files-found: error
   historico-2e:
     runs-on: ubuntu-24.04
@@ -211,9 +240,9 @@ jobs:
         with:
           persist-credentials: false
       - name: Gerar ZIP do código validado
-        run: git archive --format=zip --prefix=ESTUDO-INTEGRADO/ --output=ESTUDO-INTEGRADO-2E4.zip HEAD
+        run: git archive --format=zip --prefix=ESTUDO-INTEGRADO/ --output=ESTUDO-INTEGRADO-2E4-2F.zip HEAD
       - uses: actions/upload-artifact@v4
         with:
-          name: ESTUDO-INTEGRADO-2E4
-          path: ESTUDO-INTEGRADO-2E4.zip
+          name: ESTUDO-INTEGRADO-2E4-2F
+          path: ESTUDO-INTEGRADO-2E4-2F.zip
           if-no-files-found: error
