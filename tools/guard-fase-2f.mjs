@@ -9,7 +9,7 @@ const infra=new Map([
  ['disciplinas/mat/js/core/curriculum-status.js','d17486548a9562ac39690b691d3d79448fdba8f3beed146840756b30b9e258ac'],
  ['disciplinas/mat/js/core/question-context.js','e9998787c1f36bc6cff8380fa6912940a492286ec7c9d0c8b3571e9c5ef5463d']
 ]);
-const git=(...args)=>execFileSync('git',args,{encoding:'utf8',stdio:['ignore','pipe','pipe']});
+const git=(...args)=>execFileSync('git',args,{encoding:'utf8',maxBuffer:32*1024*1024,stdio:['ignore','pipe','pipe']});
 const changes=(a,b)=>git('diff','--name-only',a,b,'--','js','disciplinas','assets','css','index.html','style.css').trim().split('\n').filter(Boolean);
 const sha=process.env.PREVIOUS_SHA;
 assert.ok(sha&&/^[a-f0-9]{40}$/.test(sha)&&!/^0+$/.test(sha),'Checkpoint anterior obrigatório');
