@@ -1,4 +1,4 @@
-import {withProgressWriteLock} from '../../../js/integrado/progress-write-lock.js';
+import {withProgressWriteLock,beginProgressWriteUI} from '../../../js/integrado/progress-write-lock.js';
 import {installDisciplineShell} from "../../../js/core/discipline-router.js";
 import { loadState, saveState } from "./core/storage.js";
 import { isSaveBlocked, reportSaveFailure } from "./core/save-failure-ui.js";
@@ -106,9 +106,10 @@ let progressWritePending=false;
   if (journeyActivity) recordJourneyEvent(state, journeyActivity);
   refreshUnifiedReviewQueue(state);
   progressWritePending=true;
+  const restoreControls=beginProgressWriteUI(document);
   let result;
   try{result=await withProgressWriteLock(()=>saveState(state));}
-  finally{progressWritePending=false;}
+  finally{progressWritePending=false;restoreControls();}
   if (!result.ok) { reportSaveFailure(result,state); return; }
   renderCurrentPage();
 }

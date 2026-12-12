@@ -61,6 +61,8 @@ jobs:
           git archive HEAD | tar -x -C preview-fase-2f
           npm install --no-save --no-package-lock playwright@1.56.1
           google-chrome --version
+          mkdir preview-fase-2f/repro-160
+          git archive 5ce6a0a87d43fcd82af9a46139a10ea317719320 | tar -x -C preview-fase-2f/repro-160
           node tools/browser-fase-2f.mjs | tee docs/TESTES-FASE-2F-BROWSER.txt
       - name: Validar scroll independente e cabeçalho em cinco disciplinas
         shell: bash
