@@ -47,10 +47,10 @@ export const DIF_067_QUESTIONS = [
     "stem": "Em um registro, p significa 'o lote foi pesado', q 'o selo foi fotografado' e r 'o arquivo foi copiado'. As três são atômicas no modelo. Qual descrição da sentença 'o lote foi pesado, mas o selo não foi fotografado, ou o arquivo foi copiado', entendida expressamente como a disjunção entre o trecho anterior a 'ou' e o posterior, é correta?",
     "options": [
       "Simples: um único registro implica um único átomo.",
-      "Composta: p e ( grupo não q ou r fim ); três átomos distintos.",
-      "Composta: ( grupo p ou não q fim ) e r; três átomos distintos.",
-      "Composta: p e q e r; três átomos distintos.",
-      "Composta: ( grupo p e não q fim ) ou r; três átomos distintos."
+      "Composta: p ∧ (¬q ∨ r); conjunção principal; três átomos distintos.",
+      "Composta: (p ∨ ¬q) ∧ r; r obrigatório; três átomos distintos.",
+      "Composta: p ∧ q ∧ r; conjunção tripla positiva; três átomos distintos.",
+      "Composta: (p ∧ ¬q) ∨ r; disjunção principal; três átomos distintos."
     ],
     "answer": 4,
     "explanation": "O trecho adversativo é p∧¬q. Como o enunciado fixa o escopo do ou, a composição completa é (p∧¬q)∨r. Existem três átomos distintos; a negação não cria um átomo adicional. Por exemplo, p=F, q=V, r=V torna a fórmula verdadeira.",
@@ -145,11 +145,11 @@ export const DIF_067_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "Uma norma fictícia informa: 'A remessa será liberada se estiver lacrada ou identificada, mas, em qualquer hipótese de liberação por essa regra, deverá estar registrada'. O texto esclarece que registro junto a pelo menos uma das outras condições é suficiente e que as três condições são as únicas relevantes. Seja L lacrada, I identificada, R registrada e S liberada. Qual reescrita elimina a ambiguidade sem modificar a regra?",
     "options": [
-      "S se e somente se ( grupo R e ( grupo L ou I fim ) fim )",
-      "S se e somente se ( grupo ( grupo R e L fim ) ou I fim )",
-      "S se e somente se ( grupo R ou ( grupo L e I fim ) fim )",
-      "S se e somente se ( grupo R e L e I fim )",
-      "S se e somente se ( grupo R e não ( grupo L ou I fim ) fim )"
+      "S ↔ (R ∧ (L ∨ I)); registro obrigatório, com lacre ou identificação.",
+      "S ↔ ((R ∧ L) ∨ I); identificação dispensa registro.",
+      "S ↔ (R ∨ (L ∧ I)); registro por si só basta.",
+      "S ↔ (R ∧ L ∧ I); três condições obrigatórias.",
+      "S ↔ (R ∧ ¬(L ∨ I)); registro sem lacre nem identificação."
     ],
     "answer": 0,
     "explanation": "Registro e pelo menos uma das condições alternativas são conjuntamente necessários e suficientes. A expressão interna é R∧(L∨I), e a equivalência com S formaliza as duas direções. As quatro combinações possíveis de L e I são FF, FV, VF e VV; apenas FF é rejeitada quando R=V.",
@@ -215,11 +215,11 @@ export const DIF_067_QUESTIONS = [
     "difficulty": "dificil",
     "stem": "Sejam átomos a: 'a luz acendeu', b: 'a sirene tocou' e c: 'o painel registrou falha'. Um técnico diz 'não ocorreu simultaneamente luz acesa e sirene tocando; entretanto, o painel registrou falha'. Qual alternativa classifica e representa corretamente a declaração, usando negação, conjunção e os átomos definidos?",
     "options": [
-      "Simples: não a e b e c.",
-      "Composta: não a e não b e c.",
-      "Composta: não ( grupo ( grupo a e b fim ) e c fim ).",
-      "Composta: ( grupo a e b fim ) e não c.",
-      "Composta: não ( grupo a e b fim ) e c."
+      "Simples: ¬a ∧ b ∧ c; nega somente a.",
+      "Composta: ¬a ∧ ¬b ∧ c; nega ambos os eventos separadamente.",
+      "Composta: ¬((a ∧ b) ∧ c); nega a simultaneidade dos três eventos.",
+      "Composta: (a ∧ b) ∧ ¬c; afirma os dois eventos e nega o registro.",
+      "Composta: ¬(a ∧ b) ∧ c; nega a simultaneidade dos dois eventos e afirma o registro."
     ],
     "answer": 4,
     "explanation": "A expressão 'não ocorreu simultaneamente' nega a conjunção a∧b. O segmento posterior afirma c, de modo que a fórmula é ¬(a∧b)∧c. Quando a=V, b=F, c=V, ela é verdadeira, sem exigir que a também seja falsa.",
