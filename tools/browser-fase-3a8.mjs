@@ -1,0 +1,38 @@
+import assert from 'node:assert/strict';
+import {chromium} from 'playwright';
+import http from 'node:http';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+const root=path.resolve('preview-fase-2f'),out=path.resolve('docs/fase-3a/gerado');await fs.mkdir(out,{recursive:true});
+const server=http.createServer(async(req,res)=>{try{let p=path.resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname));if(p!==root&&!p.startsWith(root+path.sep))throw Error('path');if((await fs.stat(p)).isDirectory())p=path.join(p,'index.html');const data=await fs.readFile(p);res.setHeader('Content-Type',({'.html':'text/html','.js':'text/javascript','.css':'text/css','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.webp':'image/webp','.gif':'image/gif','.svg':'image/svg+xml'})[path.extname(p)]||'application/octet-stream');res.end(data);}catch{res.statusCode=404;res.end()}});
+await new Promise(r=>server.listen(0,'127.0.0.1',r));const url='http://127.0.0.1:'+server.address().port+'/';let browser;
+try{
+ browser=await chromium.launch({headless:true,channel:'chrome'});const ctx=await browser.newContext({viewport:{width:1100,height:700}}),page=await ctx.newPage(),other=await ctx.newPage(),errors=[];
+ for(const p of [page,other])p.on('pageerror',e=>errors.push(e.message));
+ const keys=['estudoIntegrado.v1.state','estudoIntegrado.pt.v1.state','estudoIntegrado.inf.v1.state','estudoIntegrado.const.v1.state','estudoIntegrado.mat.v1.state'],data=()=>page.evaluate(keys=>keys.map(k=>localStorage.getItem(k)),keys);
+ await page.goto(url+'?context=all&route=dashboard');await page.getByRole('link',{name:'Abrir Simulados Gerais',exact:true}).click();await page.waitForURL('**/simulados-gerais.html');await page.locator('#sg-config').waitFor({state:'visible'});
+ const before=await data();
+ await page.locator('#sg-profile').selectOption('COMPERVE-UFRN-2025-AA');assert.equal(await page.locator('#sg-slots input:checked').count(),34);assert.equal(await page.locator('#sg-slots input:disabled').count(),11);
+ await page.locator('#sg-mode').selectOption('fiel');await page.locator('#sg-check').click();await page.waitForFunction(()=>document.querySelector('#sg-status').textContent.includes('Modo fiel bloqueado'));assert.equal(await page.locator('#sg-start').isDisabled(),true);
+ await page.locator('#sg-mode').selectOption('adaptado');await page.locator('#sg-duration').fill('30');await page.locator('#sg-check').click();await page.locator('#sg-accept-label').waitFor({state:'visible'});assert.equal(await page.locator('#sg-start').isDisabled(),true);await page.locator('#sg-accept').check();assert.equal(await page.locator('#sg-start').isEnabled(),true);
+ await page.locator('#sg-duration').fill('31');assert.equal(await page.locator('#sg-start').isDisabled(),true);await page.locator('#sg-duration').fill('30');await page.locator('#sg-check').click();await page.locator('#sg-accept-label').waitFor({state:'visible'});await page.locator('#sg-accept').check();await page.locator('#sg-start').click();await page.locator('#sg-exam').waitFor({state:'visible'});assert.equal(await page.locator('#sg-nav button').count(),34);assert.equal(await page.locator('input[name=sg-answer]').count(),4);
+ const state=p=>p.evaluate(()=>{const k=Object.keys(localStorage).find(x=>x.startsWith('estudoIntegrado.ui.generalSimulation.session.v1.'));return JSON.parse(localStorage.getItem(k));});
+ const selection=p=>p.evaluate(()=>{const k=Object.keys(localStorage).find(x=>x.startsWith('estudoIntegrado.ui.generalSimulation.selection.v1.'));return localStorage.getItem(k);});
+ const first=await state(page),original=await selection(page);
+ const waitRev=(p,rev)=>p.waitForFunction(rev=>{const k=Object.keys(localStorage).find(x=>x.startsWith('estudoIntegrado.ui.generalSimulation.session.v1.'));return JSON.parse(localStorage.getItem(k)).revision>=rev;},rev);
+ await page.locator('input[name=sg-answer]').nth(0).check();await waitRev(page,1);await page.waitForFunction(()=>document.querySelector('#sg-status').textContent==='Alteração salva.');
+ await page.locator('input[name=sg-answer]').nth(1).check();await waitRev(page,2);await page.waitForFunction(()=>document.querySelector('#sg-status').textContent==='Alteração salva.');
+ await page.locator('#sg-mark').click();await waitRev(page,3);await page.waitForFunction(()=>document.querySelector('#sg-mark').textContent==='Remover marcação');
+ await page.locator('#sg-next').click();await waitRev(page,4);await page.waitForFunction(()=>document.querySelector('#sg-question').textContent.startsWith('Questão 2'));
+ await page.locator('#sg-essay-text').fill('Texto de treino salvo.');await waitRev(page,5);await page.waitForFunction(()=>document.querySelector('#sg-status').textContent==='Alteração salva.');
+ await page.reload();await page.getByRole('button',{name:'Abrir simulado',exact:true}).click();await page.locator('#sg-exam').waitFor({state:'visible'});
+ const resumed=await state(page);assert.equal(resumed.deadline,first.deadline);assert.equal(resumed.cursor,1);assert.equal(resumed.essay,'Texto de treino salvo.');assert.equal(Object.values(resumed.answers)[0],1);assert.equal(resumed.marked.length,1);assert.equal(await selection(page),original);
+ await other.goto(url+'simulados-gerais.html');await other.getByRole('button',{name:'Abrir simulado',exact:true}).click();await other.locator('#sg-exam').waitFor({state:'visible'});
+ await other.locator('#sg-prev').click();await page.waitForFunction(()=>document.querySelector('#sg-question').textContent.startsWith('Questão 1'));
+ assert.equal(await page.locator('input[name=sg-answer]').nth(1).isChecked(),true);
+ await page.locator('#sg-deliver').click();await page.locator('#sg-confirm').waitFor({state:'visible'});await page.locator('#sg-confirm-no').click();assert.equal((await state(page)).status,'em_andamento');
+ await page.screenshot({path:path.join(out,'simulado-geral-desktop.png'),fullPage:true});await page.setViewportSize({width:320,height:700});await page.locator('[data-theme-toggle]').click();assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'overflow mobile');await page.screenshot({path:path.join(out,'simulado-geral-mobile.png'),fullPage:true});
+ await page.evaluate(deadline=>{Date.now=()=>deadline+1000;},first.deadline);await page.locator('#sg-finished').waitFor({state:'visible'});assert.equal((await state(page)).finishReason,'prazo');assert.equal((await state(page)).finishedAt,first.deadline);assert.equal(await page.locator('input[name=sg-answer]').nth(0).isDisabled(),true);assert.equal(await selection(page),original);assert.deepEqual(await data(),before);assert.deepEqual(errors,[]);
+ console.log('3A.8 Chrome: perfil, bloqueio fiel, aceite, geração, respostas, marcação, redação, retomada, abas, prazo, 320px e preservação OK.');
+ await fs.writeFile(path.join(out,'resultado-simulados-gerais.json'),JSON.stringify({profile:'COMPERVE',questions:34,resume:'OK',deadline:'OK',crossTab:'OK',essay:'OK',preservation:'OK'},null,2));await ctx.close();
+}finally{await browser?.close();await new Promise(r=>server.close(r))}
