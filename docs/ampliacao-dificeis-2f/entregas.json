@@ -37564,6 +37564,1294 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-061",
+      "disciplina": "mat",
+      "modulos": [
+        "MAT-13",
+        "MAT-14"
+      ],
+      "arquivos": [
+        "disciplinas/mat/js/data/expansao-2f/dif-061.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-MAT-13-01",
+          "id": "Q-MAT-13-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Substituição de 29/4 produz 7,125 nos dois membros.",
+              "distratores": "Incorreta. Arredondar 29/4 para sete não preserva a igualdade, como se verifica substituindo sete na expressão original. | Incorreta. O termo −1 também precisa ser multiplicado por quatro; omiti-lo altera o conjunto de soluções. | Correta. Multiplicar por quatro gera 6x−15=2x+14; portanto x=29/4, incompatível com uma quantidade inteira. | Incorreta. Multiplicar x+9 por dois é necessário ao eliminar o denominador dois; a transformação perde esse fator. | Incorreta. Somar quinze a catorze produz vinte e nove, não vinte e três; a equação proposta não é equivalente.",
+              "explicacoes": "Multiplicando integralmente por quatro, 6x−15=2(x+9)−4=2x+14; logo 4x=29, x=29/4. Há solução real única, mas nenhuma inteira. A condição física deve ser aplicada depois da álgebra. Desafio: 8.",
+              "metodologia": "Referências consultadas Q-REAL-MAT-L05-0003; calibração Q-REAL-MAT-L05-0003. Contexto novo; estratégia congelada diferenciacao.",
+              "dificuldade": "Demanda editorial Diferenciar conceitos próximos; Eliminar denominadores de apenas parte da expressão. Separe equivalência algébrica e admissibilidade física. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.2667; triagem cumulativa no CI.",
+              "curriculo": "MAT-13-001 — Princípio da igualdade e operações equivalentes; Operações reversíveis preservam soluções reais; o domínio contextual pode restringi-las."
+            },
+            "resolucaoIndependente": "Substituição de 29/4 produz 7,125 nos dois membros.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L05-0003, calibração Q-REAL-MAT-L05-0003; comparação cumulativa pendente no CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-13-001: Equações equivalentes possuem as mesmas soluções; adicionar ou subtrair uma expressão igual nos dois lados conserva a igualdade; multiplicar ou dividir por constante não nula também.. Operações reversíveis preservam soluções reais; o domínio contextual pode restringi-las.",
+            "solucaoDesafio": "8.",
+            "revisor": "Revisão editorial interna por ChatGPT e checagens aritméticas executadas; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-13-02",
+          "id": "Q-MAT-13-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "47,5−22−6,5=19.",
+              "distratores": "Incorreta. Com 45 horas iniciais, a segunda deixa 24 e a terça deixa 18, abaixo de 19. | Incorreta. Com 42,5 horas, a primeira retirada deixa 22,5 e a segunda deixa apenas 17 horas. | Incorreta. Com 50 horas, a primeira retirada deixa 27 e a segunda deixa 20 horas, ultrapassando o resultado. | Incorreta. Com 52,5 horas iniciais, as retiradas sucessivas deixam 21 horas, duas a mais do que informado. | Correta. O saldo intermediário é 25,5; a retirada seguinte é 6,5, deixando precisamente dezenove horas.",
+              "explicacoes": "Se x é o saldo inicial, s=3x/5−3 após segunda. Após terça fica s−(s/3−2)=2s/3+2=2x/5. Igualando a 19, x=47,5. A segunda usa 22 e a terça 6,5 horas. Desafio: 24.",
+              "metodologia": "Referências consultadas Q-REAL-MAT-L05-0003; calibração Q-REAL-MAT-L05-0003. Contexto novo; estratégia congelada aplicacao.",
+              "dificuldade": "Demanda editorial Aplicar em contexto inédito; Aplicar as duas frações ao saldo inicial. Nomeie o saldo intermediário. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.2667; triagem cumulativa no CI.",
+              "curriculo": "MAT-13-002 — Equações lineares e resolução passo a passo; Frações sucessivas incidem sobre bases distintas; retirar uma expressão negativa muda o sinal."
+            },
+            "resolucaoIndependente": "47,5−22−6,5=19.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L05-0003, calibração Q-REAL-MAT-L05-0003; comparação cumulativa pendente no CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-13-002: Equação de primeiro grau reduz-se a ax+b=cx+d; se a≠c, x=(d−b)/(a−c).. Frações sucessivas incidem sobre bases distintas; retirar uma expressão negativa muda o sinal.",
+            "solucaoDesafio": "24.",
+            "revisor": "Revisão editorial interna por ChatGPT e checagens aritméticas executadas; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-13-03",
+          "id": "Q-MAT-13-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Enumeração de x=0 a 5 para k=2,0,3.",
+              "distratores": "Incorreta. A identidade 0=0 não é contradição; todo inteiro do intervalo indicado é solução quando k=2. | Correta. Quando k=2 resulta uma identidade satisfeita pelos seis inteiros; nos demais casos a única solução é três. | Incorreta. Dividir por k−2 sem analisar k=2 elimina indevidamente cinco soluções nesse caso particular de degeneração. | Incorreta. Quando k é diferente de dois, a divisão é válida e fornece três, pertencente ao domínio. | Incorreta. A identidade admite infinitos reais, mas o intervalo de inteiros definido contém somente seis elementos.",
+              "explicacoes": "Fatorando, (k−2)(x−3)=0. Para k=2 qualquer real resolve, mas o domínio limita a seis inteiros. Para k≠2, o primeiro fator não é nulo e x=3 é a única solução. Desafio: 3 e 1.",
+              "metodologia": "Referências consultadas Q-REAL-MAT-L05-0003; calibração Q-REAL-MAT-L05-0003. Contexto novo; estratégia congelada condicoes.",
+              "dificuldade": "Demanda editorial Analisar condições, limites ou casos-limite; Cancelar fator que pode ser zero. Separe casos antes de dividir por parâmetros. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.2667; triagem cumulativa no CI.",
+              "curriculo": "MAT-13-005 — Verificação e interpretação das soluções; Equação linear degenerada pode ser identidade ou contradição; o domínio determina a contagem."
+            },
+            "resolucaoIndependente": "Enumeração de x=0 a 5 para k=2,0,3.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L05-0003, calibração Q-REAL-MAT-L05-0003; comparação cumulativa pendente no CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-13-005: Solução algébrica deve satisfazer a igualdade original e o domínio definido pelo enunciado.. Equação linear degenerada pode ser identidade ou contradição; o domínio determina a contagem.",
+            "solucaoDesafio": "3 e 1.",
+            "revisor": "Revisão editorial interna por ChatGPT e checagens aritméticas executadas; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-13-04",
+          "id": "Q-MAT-13-003-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "46×35+38×20=2370; 5×15=75.",
+              "distratores": "Incorreta. A primeira afirmação é verdadeira, mas a segunda também: os 38 ingressos sociais rendem 760 reais. | Incorreta. A segunda é verdadeira; a terceira exagera a perda por ignorar a receita dos sociais substitutos. | Incorreta. A terceira é falsa: a diferença entre os preços é quinze reais, não trinta e cinco. | Correta. O excesso sobre 84×20 é 690, correspondendo a 46 integrais; os 38 sociais rendem 760. A troca perde 75. | Incorreta. As duas primeiras procedem, porém a terceira desconta o preço integral sem adicionar o social correspondente.",
+              "explicacoes": "Se x é a quantidade integral, 35x+20(84−x)=2370, logo 15x=690 e x=46. Os 38 sociais rendem 760. Cada troca perde 15 reais, cinco trocas perdem 75, não 175. I e II verdadeiras. Desafio: 9.",
+              "metodologia": "Referências consultadas Q-REAL-MAT-L07-0006; calibração Q-REAL-MAT-L05-0003. Contexto novo; estratégia congelada afirmacoes.",
+              "dificuldade": "Demanda editorial Julgar proposições parcialmente corretas; Confundir perda líquida por troca com valor bruto retirado. Comece pela receita se todos fossem do tipo mais barato. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.2667; triagem cumulativa no CI.",
+              "curriculo": "MAT-13-003 — Problemas de idades, preços e quantidades; Receita é preço unitário vezes quantidade; substituições preservam o total de unidades."
+            },
+            "resolucaoIndependente": "46×35+38×20=2370; 5×15=75.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L07-0006, calibração Q-REAL-MAT-L05-0003; comparação cumulativa pendente no CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-13-003: Modelagem algébrica: escolha uma incógnita, expresse as demais quantidades em função dela e escreva uma igualdade a partir do enunciado.. Receita é preço unitário vezes quantidade; substituições preservam o total de unidades.",
+            "solucaoDesafio": "9.",
+            "revisor": "Revisão editorial interna por ChatGPT e checagens aritméticas executadas; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-13-05",
+          "id": "Q-MAT-13-004-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "119+7×8=175; 119+8×8=183.",
+              "distratores": "Correta. O limiar é 180; sete pacotes chegam a 175, oito chegam a 183 e custam 24 horas. | Incorreta. Sete pacotes acrescentam 56 relatórios, chegando a 175, que fica abaixo do limite de 180. | Incorreta. A divisão contínua produz tempo fracionário, mas o envio somente admite pacotes inteiros de oito relatórios. | Incorreta. Nove pacotes chegam a 191 e cumprem a exigência, porém existe uma solução admissível com oito pacotes. | Incorreta. Seis pacotes acrescentam apenas 48 unidades, elevando o total para 167 relatórios sem alcançar o bônus.",
+              "explicacoes": "Com n inteiro não negativo, 119+8n>0,72×250=180. Logo n>61/8=7,625; o menor inteiro é oito, e 8×3=24 horas. Verifique o limite estrito e a indivisibilidade. Desafio: 6.",
+              "metodologia": "Referências consultadas Q-REAL-MAT-L05-0003; calibração Q-REAL-MAT-L05-0003. Contexto novo; estratégia congelada interpretacao.",
+              "dificuldade": "Demanda editorial Interpretar efeitos ou detalhes discretos; Arredondar para baixo ou permitir pacote fracionário. Teste a solução mínima e seu predecessor. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.2667; triagem cumulativa no CI.",
+              "curriculo": "MAT-13-004 — Inequações de primeiro grau; Inequação estrita com variável inteira exige o primeiro inteiro estritamente acima do limite."
+            },
+            "resolucaoIndependente": "119+7×8=175; 119+8×8=183.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L05-0003, calibração Q-REAL-MAT-L05-0003; comparação cumulativa pendente no CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-13-004: Somar ou subtrair mesmo número conserva a ordem; multiplicar ou dividir por número negativo inverte <, >, ≤ ou ≥.. Inequação estrita com variável inteira exige o primeiro inteiro estritamente acima do limite.",
+            "solucaoDesafio": "6.",
+            "revisor": "Revisão editorial interna por ChatGPT e checagens aritméticas executadas; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-13-06",
+          "id": "Q-MAT-13-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "x=33/7: ambos os membros valem 20/7.",
+              "distratores": "Incorreta. O valor 66/7 é o dobro de x, mas a transformação ainda exige subtrair uma unidade. | Incorreta. A transformação y exige dobrar o numerador 33 e subtrair sete no numerador, obtendo 59 e não 41. | Correta. Eliminando denominadores resulta 36−4x=3x+3; x=33/7, portanto y=66/7−1=59/7 exatamente. | Incorreta. A solução de x é positiva e maior que um; dobrá-la e subtrair um ainda produz valor positivo. | Incorreta. A fração 33/7 é a solução intermediária x, não o valor de y pedido na questão.",
+              "explicacoes": "Multiplicando por 6, 30−2(2x−3)=3(x+1), ou 36−4x=3x+3. Assim x=33/7 e y=66/7−1=59/7. A substituição confirma a igualdade. Desafio: 8.",
+              "metodologia": "Referências consultadas Q-REAL-MAT-L05-0003; calibração Q-REAL-MAT-L05-0003. Contexto novo; estratégia congelada integracao.",
+              "dificuldade": "Demanda editorial Integrar conceitos em etapas; Trocar sinal do termo −3 nos parênteses. Multiplique todos os termos pelo MMC. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.2667; triagem cumulativa no CI.",
+              "curriculo": "MAT-13-001 — Princípio da igualdade e operações equivalentes; Distribuir sinais ao eliminar denominadores e conservar frações até a transformação final."
+            },
+            "resolucaoIndependente": "x=33/7: ambos os membros valem 20/7.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L05-0003, calibração Q-REAL-MAT-L05-0003; comparação cumulativa pendente no CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-13-001: Equações equivalentes possuem as mesmas soluções; adicionar ou subtrair uma expressão igual nos dois lados conserva a igualdade; multiplicar ou dividir por constante não nula também.. Distribuir sinais ao eliminar denominadores e conservar frações até a transformação final.",
+            "solucaoDesafio": "8.",
+            "revisor": "Revisão editorial interna por ChatGPT e checagens aritméticas executadas; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-13-07",
+          "id": "Q-MAT-13-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "220×18−240×7−450=1830.",
+              "distratores": "Incorreta. Com 25 rejeitadas, as 215 aprovadas geram 3870 e o resultado líquido fica em 1740. | Incorreta. Com 45 rejeitadas, a receita das 195 aprovadas é 3510 e o resultado fica em 1380. | Incorreta. Com 55 rejeitadas, a receita seria 3330, insuficiente para alcançar o resultado líquido informado de 1830. | Incorreta. O número 220 representa peças aprovadas, que geram receita; as rejeitadas correspondem ao complemento de 240. | Correta. A receita deve ser 3960, pois cobre 1680 de custo, 450 de taxa e 1830 de resultado; são 220 aprovadas.",
+              "explicacoes": "Se r é o número rejeitado, 18(240−r)−7×240−450=1830. Assim 4320−18r−1680−450=1830, logo 18r=360 e r=20. A receita das aprovadas é 3960. Desafio: 10.",
+              "metodologia": "Referências consultadas Q-REAL-MAT-L05-0003; calibração Q-REAL-MAT-L05-0003. Contexto novo; estratégia congelada caso.",
+              "dificuldade": "Demanda editorial Resolver situação-problema e justificar escolha; Aplicar custo apenas às vendidas. Explicite a base de cada parcela monetária. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.2667; triagem cumulativa no CI.",
+              "curriculo": "MAT-13-002 — Equações lineares e resolução passo a passo; Custos incidem sobre toda a produção, enquanto receita incide apenas sobre aprovadas."
+            },
+            "resolucaoIndependente": "220×18−240×7−450=1830.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L05-0003, calibração Q-REAL-MAT-L05-0003; comparação cumulativa pendente no CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-13-002: Equação de primeiro grau reduz-se a ax+b=cx+d; se a≠c, x=(d−b)/(a−c).. Custos incidem sobre toda a produção, enquanto receita incide apenas sobre aprovadas.",
+            "solucaoDesafio": "10.",
+            "revisor": "Revisão editorial interna por ChatGPT e checagens aritméticas executadas; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-14-01",
+          "id": "Q-MAT-14-002-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "3×6−2×2=14; 5×6+2=32.",
+              "distratores": "Incorreta. O segundo também é válido, pois dividir por três, que é não nulo, mantém a equivalência. | Correta. Isolar qualquer incógnita por coeficiente não nulo preserva as soluções; ambos encontram x=6, y=2, diferença quatro. | Incorreta. A diferença invertida y−x vale menos quatro; o comando pede x menos y, que é positivo. | Incorreta. Uma fração não torna a substituição inválida; ela apenas exige cuidado ao eliminar o denominador correspondente. | Incorreta. O número dois é o valor de y, enquanto a diferença entre seis e dois vale quatro.",
+              "explicacoes": "Primeira substituição: 3x−2(32−5x)=14, portanto 13x=78 e x=6. Segunda: 5(14+2y)/3+y=32, portanto 13y=26 e y=2. Ambas preservam a solução; x−y=4. Desafio: x=3, y=1.",
+              "metodologia": "Referências consultadas Q-REAL-MAT-L06-0009; calibração Q-REAL-MAT-L03-0007. Contexto novo; estratégia congelada diferenciacao.",
+              "dificuldade": "Demanda editorial Diferenciar conceitos próximos; Confundir fração com transformação inválida. Valide o par nas duas equações. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.2667; triagem cumulativa no CI.",
+              "curriculo": "MAT-14-002 — Método da substituição; A substituição troca incógnita por expressão equivalente, preservando o conjunto-solução."
+            },
+            "resolucaoIndependente": "3×6−2×2=14; 5×6+2=32.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L06-0009, calibração Q-REAL-MAT-L03-0007; comparação cumulativa pendente no CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-14-002: Substituição: isole x ou y em uma equação e substitua a expressão obtida na outra; encontre uma incógnita e depois a segunda.. A substituição troca incógnita por expressão equivalente, preservando o conjunto-solução.",
+            "solucaoDesafio": "x=3, y=1.",
+            "revisor": "Revisão editorial interna por ChatGPT e checagens aritméticas executadas; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-14-02",
+          "id": "Q-MAT-14-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "42+60=102; 70+30=100; 98+45=143.",
+              "distratores": "Incorreta. O valor 138 não resulta de 98 folhas dos sete kits A somadas a 45 dos B. | Incorreta. O valor 145 excede em duas folhas a soma exata 98+45 obtida dos consumos unitários. | Incorreta. O valor 151 excede em oito folhas a soma ponderada de sete kits A e três B. | Correta. A eliminação fornece A=14 e B=15; sete vezes quatorze mais três vezes quinze totalizam 143 folhas. | Incorreta. O valor 128 equivale a 98+30, isto é, sete kits A e apenas dois kits B.",
+              "explicacoes": "Se a e b são folhas por kit, 3a+4b=102 e 5a+2b=100. Dobrando a segunda e subtraindo a primeira: 7a=98, a=14. Logo b=15. A nova combinação requer 7×14+3×15=143. Desafio: a=5, b=6.",
+              "metodologia": "Referências consultadas Q-REAL-MAT-L04-0001; calibração Q-REAL-MAT-L03-0007. Contexto novo; estratégia congelada aplicacao.",
+              "dificuldade": "Demanda editorial Aplicar em contexto inédito; Confundir consumo por kit com quantidade de kits. Substitua e confira ambas as medições. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.2667; triagem cumulativa no CI.",
+              "curriculo": "MAT-14-003 — Método da adição ou eliminação; Na eliminação, iguale coeficientes por multiplicações não nulas e cancele uma incógnita."
+            },
+            "resolucaoIndependente": "42+60=102; 70+30=100; 98+45=143.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L04-0001, calibração Q-REAL-MAT-L03-0007; comparação cumulativa pendente no CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-14-003: Método da adição: somar múltiplos não nulos das equações para cancelar o coeficiente de x ou y.. Na eliminação, iguale coeficientes por multiplicações não nulas e cancele uma incógnita.",
+            "solucaoDesafio": "a=5, b=6.",
+            "revisor": "Revisão editorial interna por ChatGPT e checagens aritméticas executadas; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-14-03",
+          "id": "Q-MAT-14-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Determinante zero para k=2; resíduos 0 ou 1 para m=10 ou 11.",
+              "distratores": "Correta. Subtrair duas vezes a primeira deixa (k−2)x=m−10, distinguindo identidade, contradição e solução única conforme os parâmetros. | Incorreta. Para k=2 e m diferente de dez, os lados esquerdos são proporcionais mas os termos independentes não. | Incorreta. A identidade 0=0 permite infinitas soluções da primeira equação; igualar zero a uma constante não nula é impossível. | Incorreta. Quando k é diferente de dois, existe solução para qualquer valor real de m, não somente dez. | Incorreta. Se m=10 mas k é diferente de dois, a eliminação fixa x=0 e y=5/2, uma solução única.",
+              "explicacoes": "Subtraindo o dobro da primeira equação da segunda: (k−2)x=m−10. Se k≠2, x=(m−10)/(k−2), y=(5−x)/2 são únicos. Se k=2, o sistema é dependente para m=10 e inconsistente caso contrário. Desafio: Possível e indeterminado.",
+              "metodologia": "Referências consultadas Q-REAL-MAT-L07-0014; calibração Q-REAL-MAT-L03-0007. Contexto novo; estratégia congelada condicoes.",
+              "dificuldade": "Demanda editorial Analisar condições, limites ou casos-limite; Classificar todo sistema de determinante nulo como indeterminado. Elimine a variável antes de analisar parâmetros. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.2667; triagem cumulativa no CI.",
+              "curriculo": "MAT-14-004 — Classificação e consistência de sistemas; Determinante 4−2k não nulo implica unicidade; determinante nulo exige testar compatibilidade."
+            },
+            "resolucaoIndependente": "Determinante zero para k=2; resíduos 0 ou 1 para m=10 ou 11.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L07-0014, calibração Q-REAL-MAT-L03-0007; comparação cumulativa pendente no CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-14-004: SPD: um par solução; SPI: infinitos pares; SI: nenhum par. Retas concorrentes, coincidentes ou paralelas distintas, respectivamente.. Determinante 4−2k não nulo implica unicidade; determinante nulo exige testar compatibilidade.",
+            "solucaoDesafio": "Possível e indeterminado.",
+            "revisor": "Revisão editorial interna por ChatGPT e checagens aritméticas executadas; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-14-04",
+          "id": "Q-MAT-14-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "20×0,12+30×0,32=12; 25×0,12+25×0,32=11.",
+              "distratores": "Incorreta. A segunda é verdadeira, mas a primeira também decorre da diferença entre concentração desejada e a mais diluída. | Incorreta. A primeira é verdadeira, porém a terceira ignora a perda de um litro de soluto nessa troca. | Correta. As equações de volume e soluto dão 20 L a 12% e 30 L a 32%, com 12 L de soluto; a troca reduz a concentração. | Incorreta. A segunda é verdadeira, mas a terceira é falsa e a primeira também deveria ser incluída. | Incorreta. As três não são verdadeiras, porque a substituição diminui o soluto para 11 L e a concentração para 22%.",
+              "explicacoes": "Com x,y volumes a 12% e 32%, x+y=50 e 0,12x+0,32y=12. Subtraindo 0,12 vezes a primeira: 0,20y=6, y=30, x=20. A troca perde 5×0,20=1 L, reduzindo a concentração a 22%. I e II verdadeiras. Desafio: 5 L.",
+              "metodologia": "Referências consultadas Q-REAL-MAT-L07-0014; calibração Q-REAL-MAT-L03-0007. Contexto novo; estratégia congelada afirmacoes.",
+              "dificuldade": "Demanda editorial Julgar proposições parcialmente corretas; Usar média aritmética sem ponderar volumes. Escreva separadamente volume e soluto. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.2667; triagem cumulativa no CI.",
+              "curriculo": "MAT-14-005 — Problemas de misturas, preços e quantidades; Conservação de volume e soluto gera sistema linear com concentrações na mesma base."
+            },
+            "resolucaoIndependente": "20×0,12+30×0,32=12; 25×0,12+25×0,32=11.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L07-0014, calibração Q-REAL-MAT-L03-0007; comparação cumulativa pendente no CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-14-005: Cada compra ou mistura produz uma equação linear do tipo ax+by=c; duas relações independentes podem determinar os valores unitários.. Conservação de volume e soluto gera sistema linear com concentrações na mesma base.",
+            "solucaoDesafio": "5 L.",
+            "revisor": "Revisão editorial interna por ChatGPT e checagens aritméticas executadas; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-14-05",
+          "id": "Q-MAT-14-001-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "17×80+20×45=2260; 20×80+17×45=2365.",
+              "distratores": "Incorreta. Dezessete é a quantidade inicial de avançadas, mas as três conversões aumentam esse número para vinte. | Incorreta. O valor 2500 cobra três licenças avançadas inteiras; o enunciado prevê apenas a diferença de preço. | Incorreta. Vinte e três supõe seis conversões, enquanto somente três básicas foram convertidas após a compra inicial. | Incorreta. A quantidade final é vinte, mas o custo acumulado precisa incluir os 105 reais adicionais da conversão. | Correta. O excesso sobre 37 básicas é 595, igual a 17 diferenças de 35; três conversões elevam quantidade e custo.",
+              "explicacoes": "Se a é a quantidade avançada inicial, 80a+45(37−a)=2260; 35a=595 e a=17. Depois a=20 e o custo sobe 3×35=105, chegando a 2365. O total de licenças permanece 37. Desafio: 10.",
+              "metodologia": "Referências consultadas Q-REAL-MAT-L04-0001; calibração Q-REAL-MAT-L03-0007. Contexto novo; estratégia congelada interpretacao.",
+              "dificuldade": "Demanda editorial Interpretar efeitos ou detalhes discretos; Parar na solução inicial ou cobrar preço integral pela conversão. Separe custo adicional e inicial. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.2667; triagem cumulativa no CI.",
+              "curriculo": "MAT-14-001 — Modelagem de sistemas 2 × 2; Modelar dois tipos por soma de quantidades e valores; alterações posteriores modificam parcelas específicas."
+            },
+            "resolucaoIndependente": "17×80+20×45=2260; 20×80+17×45=2365.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L04-0001, calibração Q-REAL-MAT-L03-0007; comparação cumulativa pendente no CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-14-001: Sistema 2 × 2 reúne duas equações, como ax+by=c e dx+ey=f, que devem ser satisfeitas simultaneamente pelo par (x,y).. Modelar dois tipos por soma de quantidades e valores; alterações posteriores modificam parcelas específicas.",
+            "solucaoDesafio": "10.",
+            "revisor": "Revisão editorial interna por ChatGPT e checagens aritméticas executadas; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-14-06",
+          "id": "Q-MAT-14-002-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "87+93=180; 3×72=2×108.",
+              "distratores": "Incorreta. O valor positivo seis corresponde à diferença segundo menos primeiro, invertendo a ordem explicitamente solicitada pelo comando. | Correta. Após transferência os volumes são 72 e 108; inicialmente eram 87 e 93, dando diferença negativa de seis. | Incorreta. A diferença negativa de 36 litros é a diferença após a transferência, não a diferença inicial pedida. | Incorreta. O valor positivo 36 corresponde à diferença entre volumes finais em ordem inversa à solicitada pelo problema. | Incorreta. Trinta litros é a mudança na diferença provocada pela transferência, e não o valor inicial da diferença.",
+              "explicacoes": "De x+y=180, y=180−x. A condição final é x−15=(2/3)(y+15), então 3x−45=2(195−x), 5x=435, x=87 e y=93. Diferença inicial −6 L. Os volumes finais verificam a proporção. Desafio: 35 e 25.",
+              "metodologia": "Referências consultadas Q-REAL-MAT-L04-0001; calibração Q-REAL-MAT-L03-0007. Contexto novo; estratégia congelada integracao.",
+              "dificuldade": "Demanda editorial Integrar conceitos em etapas; Aplicar a proporção aos volumes iniciais. Distingua variáveis antes e depois da transferência. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.2667; triagem cumulativa no CI.",
+              "curriculo": "MAT-14-002 — Método da substituição; Transferência interna conserva o total e altera quantidades em sentidos opostos."
+            },
+            "resolucaoIndependente": "87+93=180; 3×72=2×108.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L04-0001, calibração Q-REAL-MAT-L03-0007; comparação cumulativa pendente no CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-14-002: Substituição: isole x ou y em uma equação e substitua a expressão obtida na outra; encontre uma incógnita e depois a segunda.. Transferência interna conserva o total e altera quantidades em sentidos opostos.",
+            "solucaoDesafio": "35 e 25.",
+            "revisor": "Revisão editorial interna por ChatGPT e checagens aritméticas executadas; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-14-07",
+          "id": "Q-MAT-14-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "5×8+3×14=82; 5×8+4×14=96.",
+              "distratores": "Incorreta. Quatro Q consumiriam 56 kg; somados aos 40 kg dos cinco P, exigiriam 96 kg. | Incorreta. Cinco Q consumiriam 70 kg e cinco P mais 40 kg, ultrapassando o estoque disponível de 90. | Incorreta. Seis Q consumiriam 84 kg sozinhos, além dos quarenta quilogramas destinados aos cinco lotes do tipo P. | Correta. A eliminação determina P=8 e Q=14; após cinco P restam 50 kg, permitindo três Q completos. | Incorreta. Sete Q exigiriam 98 kg, quantidade superior ao estoque mesmo antes de produzir os cinco lotes P.",
+              "explicacoes": "4p+3q=74 e 6p+5q=118. Multiplicando a primeira por 3 e a segunda por 2: 12p+9q=222 e 12p+10q=236. Logo q=14,p=8. Cinco P consomem 40; 50/14 permite três Q, sobrando 8 kg. Desafio: 2.",
+              "metodologia": "Referências consultadas Q-REAL-MAT-L04-0001; calibração Q-REAL-MAT-L03-0007. Contexto novo; estratégia congelada caso.",
+              "dificuldade": "Demanda editorial Resolver situação-problema e justificar escolha; Arredondar capacidade para cima. Teste o maior inteiro e o próximo. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.2667; triagem cumulativa no CI.",
+              "curriculo": "MAT-14-003 — Método da adição ou eliminação; Eliminação seguida de capacidade discreta exige piso da divisão."
+            },
+            "resolucaoIndependente": "5×8+3×14=82; 5×8+4×14=96.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L04-0001, calibração Q-REAL-MAT-L03-0007; comparação cumulativa pendente no CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-14-003: Método da adição: somar múltiplos não nulos das equações para cancelar o coeficiente de x ou y.. Eliminação seguida de capacidade discreta exige piso da divisão.",
+            "solucaoDesafio": "2.",
+            "revisor": "Revisão editorial interna por ChatGPT e checagens aritméticas executadas; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-062",
+      "disciplina": "mat",
+      "modulos": [
+        "MAT-15",
+        "MAT-16"
+      ],
+      "arquivos": [
+        "disciplinas/mat/js/data/expansao-2f/dif-062.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-MAT-15-01",
+          "id": "Q-MAT-15-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "x=2 zera a linear; discriminantes negativos nos demais casos.",
+              "distratores": "Incorreta. Quando o coeficiente de x² se anula, a equação deixa de ser quadrática, e o discriminante para a=3 é negativo. | Incorreta. A equação linear tem raiz dois, e a quadrática com a=3 apresenta discriminante negativo, não raiz dupla. | Correta. Para a=2 o termo quadrático desaparece, restando −4x+8=0; os discriminantes seguintes são −16 e −48. | Incorreta. A classificação das quadráticas está correta, mas a raiz linear é positiva porque 4x=8 após transposição. | Incorreta. A equação linear não é identidade, pois o coeficiente de x permanece não nulo; as quadráticas têm discriminantes negativos.",
+              "explicacoes": "Para a=2, −4x+8=0 implica x=2. Para a=3, Δ=16−32=−16; para a=4, Δ=16−64=−48. As duas últimas são quadráticas sem raízes reais. Desafio: Linear; x=1/3.",
+              "metodologia": "Referências consultadas Q-REAL-MAT-L06-0007; calibração Q-REAL-MAT-L03-0007. Contexto novo; estratégia congelada diferenciacao.",
+              "dificuldade": "Demanda editorial Diferenciar conceitos próximos; Aplicar fórmula quadrática com coeficiente líder zero. Examine o grau efetivo antes de calcular Δ. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.2667; triagem cumulativa no CI.",
+              "curriculo": "MAT-15-001 — Equações completas e incompletas do segundo grau; Equação quadrática exige coeficiente líder não nulo; discriminante classifica raízes nesse caso."
+            },
+            "resolucaoIndependente": "x=2 zera a linear; discriminantes negativos nos demais casos.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L06-0007, calibração Q-REAL-MAT-L03-0007; comparação cumulativa pendente no CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-15-001: Uma equação do segundo grau admite reescrita ax²+bx+c=0, com a≠0. O termo quadrático é indispensável; b e c podem ser zero.. Equação quadrática exige coeficiente líder não nulo; discriminante classifica raízes nesse caso.",
+            "solucaoDesafio": "Linear; x=1/3.",
+            "revisor": "Revisão editorial interna por ChatGPT e checagens aritméticas executadas; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-15-02",
+          "id": "Q-MAT-15-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Enumeração de n=0 a 30 e sinal negativo além de 15.",
+              "distratores": "Correta. As raízes são oito e quinze; a parábola abre para baixo, portanto somente inteiros entre elas produzem saldo positivo. | Incorreta. Os extremos oito e quinze produzem saldo exatamente zero, excluído pela exigência de saldo estritamente positivo. | Incorreta. Os números nove e quatorze também ficam entre as raízes e geram saldo positivo, não podendo ser omitidos. | Incorreta. Oito e quinze são os pontos de equilíbrio, em que o saldo é zero e não positivo. | Incorreta. Acima de quinze, os fatores têm sinais que tornam o saldo negativo; quinze produz exatamente zero.",
+              "explicacoes": "S(n)=−(n−8)(n−15). As raízes são 8 e 15 e a concavidade é negativa. Para 8<n<15 os fatores têm sinais opostos e o saldo é positivo; os inteiros são 9 a 14. Desafio: 4, 5 e 6.",
+              "metodologia": "Referências consultadas Q-REAL-MAT-L06-0014; calibração Q-REAL-MAT-L03-0007. Contexto novo; estratégia congelada aplicacao.",
+              "dificuldade": "Demanda editorial Aplicar em contexto inédito; Incluir raízes em desigualdade estrita. Teste um ponto interno e outro externo. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.2667; triagem cumulativa no CI.",
+              "curriculo": "MAT-15-002 — Fatoração, raízes e discriminante; Fatoração e sinal do coeficiente líder determinam o sinal do trinômio."
+            },
+            "resolucaoIndependente": "Enumeração de n=0 a 30 e sinal negativo além de 15.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L06-0014, calibração Q-REAL-MAT-L03-0007; comparação cumulativa pendente no CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-15-002: Um produto de fatores é zero quando ao menos um fator é zero; o discriminante é Δ=b²−4ac.. Fatoração e sinal do coeficiente líder determinam o sinal do trinômio.",
+            "solucaoDesafio": "4, 5 e 6.",
+            "revisor": "Revisão editorial interna por ChatGPT e checagens aritméticas executadas; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-15-03",
+          "id": "Q-MAT-15-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "12×7=84; 2×(12+7)=38.",
+              "distratores": "Incorreta. A raiz negativa fornece dimensões negativas, incompatíveis com medidas físicas, mesmo que o produto seja positivo. | Incorreta. O perímetro de 42 não decorre das dimensões de sete e doze metros que produzem área 84. | Incorreta. O perímetro de 34 subestima a soma dos lados; largura sete e comprimento doze exigem 38. | Incorreta. Dezenove é a soma de uma largura e um comprimento, isto é, apenas metade do perímetro retangular. | Correta. A equação x²+3x−88=0 tem raízes oito e menos onze; dimensões sete e doze dão perímetro 38.",
+              "explicacoes": "(x+4)(x−1)=84 implica x²+3x−88=0. Δ=361=19². x=(−3±19)/2, resultando 8 ou −11. Como x>1, apenas 8 é admissível. Dimensões 12 e 7; perímetro 38. Desafio: 20 m.",
+              "metodologia": "Referências consultadas Q-REAL-MAT-L07-0017; calibração Q-REAL-MAT-L03-0007. Contexto novo; estratégia congelada condicoes.",
+              "dificuldade": "Demanda editorial Analisar condições, limites ou casos-limite; Aceitar raiz negativa por satisfazer o produto. Determine x>1 antes da fórmula. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.2667; triagem cumulativa no CI.",
+              "curriculo": "MAT-15-003 — Fórmula de resolução e verificação; Raízes devem ser verificadas no domínio da grandeza; perímetro é o dobro da soma dos lados."
+            },
+            "resolucaoIndependente": "12×7=84; 2×(12+7)=38.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L07-0017, calibração Q-REAL-MAT-L03-0007; comparação cumulativa pendente no CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-15-003: Para ax²+bx+c=0, a≠0, calcula-se Δ=b²−4ac; com Δ≥0, x=(−b±√Δ)/(2a).. Raízes devem ser verificadas no domínio da grandeza; perímetro é o dobro da soma dos lados.",
+            "solucaoDesafio": "20 m.",
+            "revisor": "Revisão editorial interna por ChatGPT e checagens aritméticas executadas; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-15-04",
+          "id": "Q-MAT-15-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Raízes 3 e 4; P(0)=24 e expressão reduzida vale 12.",
+              "distratores": "Incorreta. A primeira é verdadeira, porém a segunda também é verdadeira porque 24 dividido por 2 resulta em doze. | Correta. As relações de Viète fornecem soma sete e produto doze; a outra expressão vale metade de P, não o dobro. | Incorreta. A segunda é verdadeira, mas a terceira confunde divisão por dois com multiplicação; a primeira também procede. | Incorreta. A terceira é falsa quanto aos valores das expressões, embora as equações realmente compartilhem as mesmas raízes. | Incorreta. A terceira contém uma afirmação falsa sobre escala, impedindo que as três proposições sejam simultaneamente verdadeiras.",
+              "explicacoes": "Para ax²+bx+c, soma=−b/a=7 e produto=c/a=12. P(x)=2(x−3)(x−4). Dividir por 2 mantém os zeros, mas a nova expressão é P(x)/2, não 2P(x). I e II verdadeiras. Desafio: 5 e 6.",
+              "metodologia": "Referências consultadas Q-REAL-MAT-L06-0007; calibração Q-REAL-MAT-L03-0007. Contexto novo; estratégia congelada afirmacoes.",
+              "dificuldade": "Demanda editorial Julgar proposições parcialmente corretas; Confundir equivalência das equações com identidade de expressões. Compare coeficientes e teste ponto que não é raiz. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.2667; triagem cumulativa no CI.",
+              "curriculo": "MAT-15-004 — Relação entre raízes e coeficientes; Multiplicar polinômio por constante não nula preserva raízes, mas altera valores fora dos zeros."
+            },
+            "resolucaoIndependente": "Raízes 3 e 4; P(0)=24 e expressão reduzida vale 12.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L06-0007, calibração Q-REAL-MAT-L03-0007; comparação cumulativa pendente no CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-15-004: Em ax²+bx+c=0, a≠0, a soma das raízes é −b/a e o produto é c/a, contando multiplicidades.. Multiplicar polinômio por constante não nula preserva raízes, mas altera valores fora dos zeros.",
+            "solucaoDesafio": "5 e 6.",
+            "revisor": "Revisão editorial interna por ChatGPT e checagens aritméticas executadas; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-15-05",
+          "id": "Q-MAT-15-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Enumeração w=1 a 13: máximo em 7.",
+              "distratores": "Incorreta. Seis é vizinho do vértice, mas a área em seis é 116, menor que 350/3 em sete. | Incorreta. Oito está mais distante do vértice do que sete, gerando área total de 112 metros quadrados. | Incorreta. Nove gera h=17/3 e área 102, inferior à área obtida com largura de sete metros. | Correta. A restrição é 4w+3h=53, e a área tem vértice em w=53/8=6,625; sete é o inteiro mais próximo. | Incorreta. Treze deixa somente um metro para três comprimentos de cerca, produzindo área muito inferior ao máximo.",
+              "explicacoes": "Há quatro segmentos w e três h contando a divisória: 4w+3h=53. A=2wh=2w(53−4w)/3. O vértice é 53/8=6,625; vizinhos 6 e 7 dão 116 e 350/3≈116,67. Como a concavidade é negativa, sete maximiza no domínio inteiro. Desafio: 6 m.",
+              "metodologia": "Referências consultadas Q-REAL-MAT-L06-0007; calibração Q-REAL-MAT-L03-0007. Contexto novo; estratégia congelada interpretacao.",
+              "dificuldade": "Demanda editorial Interpretar efeitos ou detalhes discretos; Omitir a divisória ou arredondar sem conferir áreas. Monte a restrição geométrica antes de maximizar. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.2667; triagem cumulativa no CI.",
+              "curriculo": "MAT-15-005 — Problemas simples com máximos, mínimos e áreas; Vértice determina máximo contínuo; para domínio inteiro, compare vizinhos admissíveis."
+            },
+            "resolucaoIndependente": "Enumeração w=1 a 13: máximo em 7.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L06-0007, calibração Q-REAL-MAT-L03-0007; comparação cumulativa pendente no CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-15-005: Para f(x)=ax²+bx+c, a≠0, o vértice tem xᵥ=−b/(2a), yᵥ=f(xᵥ); se a<0 há máximo, se a>0 há mínimo.. Vértice determina máximo contínuo; para domínio inteiro, compare vizinhos admissíveis.",
+            "solucaoDesafio": "6 m.",
+            "revisor": "Revisão editorial interna por ChatGPT e checagens aritméticas executadas; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-15-06",
+          "id": "Q-MAT-15-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "(7−4)²=3×(7−4); 49−16=33.",
+              "distratores": "Correta. Fatorando resulta (x−4)(x−7)=0; a condição elimina quatro, restando sete e y=49−16=33. | Incorreta. O valor zero resulta de x=4, raiz algébrica excluída pela condição estrita x maior que quatro. | Incorreta. Nove é o quadrado de x−4 para x=7, mas y é definido como x² menos dezesseis. | Incorreta. Quarenta e nove é x² quando x=7; o cálculo ainda exige descontar dezesseis, como indicado no comando. | Incorreta. O valor negativo decorre da ordem invertida da diferença; x²−16 para x=7 é positivo.",
+              "explicacoes": "Fatorar a igualdade fornece (x−4)[(x−4)−3]=0, ou (x−4)(x−7)=0. A condição x>4 descarta x=4. Então x=7 e y=49−16=33. A igualdade original verifica 9=9. Desafio: 24.",
+              "metodologia": "Referências consultadas Q-REAL-MAT-L06-0007; calibração Q-REAL-MAT-L03-0007. Contexto novo; estratégia congelada integracao.",
+              "dificuldade": "Demanda editorial Integrar conceitos em etapas; Cancelar x−4 antes de considerar sua nulidade. Liste raízes antes de aplicar restrições. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.2667; triagem cumulativa no CI.",
+              "curriculo": "MAT-15-001 — Equações completas e incompletas do segundo grau; Produto nulo resolve equações com fator comum sem dividir por expressão que pode valer zero."
+            },
+            "resolucaoIndependente": "(7−4)²=3×(7−4); 49−16=33.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L06-0007, calibração Q-REAL-MAT-L03-0007; comparação cumulativa pendente no CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-15-001: Uma equação do segundo grau admite reescrita ax²+bx+c=0, com a≠0. O termo quadrático é indispensável; b e c podem ser zero.. Produto nulo resolve equações com fator comum sem dividir por expressão que pode valer zero.",
+            "solucaoDesafio": "24.",
+            "revisor": "Revisão editorial interna por ChatGPT e checagens aritméticas executadas; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-15-07",
+          "id": "Q-MAT-15-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "R(6)=R(12)=0; R(9)=−9.",
+              "distratores": "Incorreta. Com c=81 a raiz é dupla em nove, portanto a distância entre os pontos de equilíbrio seria zero. | Incorreta. Com c=63 o discriminante é 72, produzindo distância maior que seis e mínimo de menos dezoito. | Correta. As raízes são simétricas em torno de nove e distam três desse centro, isto é, seis e doze; c=72 e mínimo −9. | Incorreta. O valor de c está correto, porém o vértice tem ordenada 72−81=−9, e não positiva. | Incorreta. Com c=90 o mínimo é positivo e não há raízes reais; a condição exige dois pontos reais.",
+              "explicacoes": "R(q)=(q−9)²+c−81. As raízes são 9±√(81−c). A distância 2√(81−c)=6 implica 81−c=9, c=72. No vértice q=9, R=−9. Raízes 6 e 12 satisfazem o polinômio. Desafio: 21.",
+              "metodologia": "Referências consultadas Q-REAL-MAT-L06-0014; calibração Q-REAL-MAT-L03-0007. Contexto novo; estratégia congelada caso.",
+              "dificuldade": "Demanda editorial Resolver situação-problema e justificar escolha; Confundir distância total com distância ao vértice. Complete quadrados quando há informação de simetria. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.2667; triagem cumulativa no CI.",
+              "curriculo": "MAT-15-002 — Fatoração, raízes e discriminante; A diferença de raízes de quadrática mônica é √Δ; forma canônica explicita vértice e simetria."
+            },
+            "resolucaoIndependente": "R(6)=R(12)=0; R(9)=−9.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L06-0014, calibração Q-REAL-MAT-L03-0007; comparação cumulativa pendente no CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-15-002: Um produto de fatores é zero quando ao menos um fator é zero; o discriminante é Δ=b²−4ac.. A diferença de raízes de quadrática mônica é √Δ; forma canônica explicita vértice e simetria.",
+            "solucaoDesafio": "21.",
+            "revisor": "Revisão editorial interna por ChatGPT e checagens aritméticas executadas; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-16-01",
+          "id": "Q-MAT-16-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Enumeração dos sete valores; dois iguais a 19.",
+              "distratores": "Incorreta. O intervalo entre onze e vinte contém inteiros que não são obtidos no domínio discreto especificado. | Incorreta. A imagem está correta, mas a simetria em torno de três produz dois argumentos distintos com valor dezenove. | Incorreta. O conjunto listado é o domínio dos tamanhos dos lotes, e não o conjunto das pontuações produzidas. | Incorreta. O contradomínio contém todos os inteiros, mas a imagem efetiva é um subconjunto finito de quatro valores. | Correta. A avaliação dos sete lotes dá 11,16,19,20,19,16,11; o valor dezenove ocorre em n=2 e n=4.",
+              "explicacoes": "Como o domínio é discreto, f(0),...,f(6) são 11,16,19,20,19,16,11. A imagem reúne valores distintos. A equação f(n)=19 equivale a (n−3)²=1, de onde n=2 ou 4. Desafio: {0,1,4}.",
+              "metodologia": "Referências consultadas Q-REAL-MAT-L03-0004; calibração Q-REAL-MAT-L03-0007. Contexto novo; estratégia congelada diferenciacao.",
+              "dificuldade": "Demanda editorial Diferenciar conceitos próximos; Tratar domínio discreto como intervalo contínuo. Liste valores e resolva a pré-imagem solicitada. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.2667; triagem cumulativa no CI.",
+              "curriculo": "MAT-16-001 — Conceito de função, domínio e imagem; Domínio contém entradas, contradomínio contém saídas possíveis declaradas e imagem contém saídas efetivas."
+            },
+            "resolucaoIndependente": "Enumeração dos sete valores; dois iguais a 19.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L03-0004, calibração Q-REAL-MAT-L03-0007; comparação cumulativa pendente no CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-16-001: Função é uma correspondência que atribui a cada entrada do domínio exatamente uma saída no contradomínio; a imagem reúne as saídas efetivas.. Domínio contém entradas, contradomínio contém saídas possíveis declaradas e imagem contém saídas efetivas.",
+            "solucaoDesafio": "{0,1,4}.",
+            "revisor": "Revisão editorial interna por ChatGPT e checagens aritméticas executadas; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-16-02",
+          "id": "Q-MAT-16-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "V(8)=90; V(9,8)=0; diferença 1,8.",
+              "distratores": "Incorreta. Três horas é o tempo para descer de 240 litros a noventa litros, antes do intervalo pedido. | Correta. A taxa é −50 L/h; descer de noventa a zero leva 90/50=1,8 horas, intervalo pedido. | Incorreta. Quatro vírgula oito horas é a duração total entre a segunda medição e o esvaziamento, não apenas abaixo de noventa. | Incorreta. Seis vírgula seis resulta de somar intervalos que não correspondem à duração de saldo positivo abaixo do limite. | Incorreta. Zero vírgula seis não permite a redução de noventa litros à taxa constante de cinquenta litros por hora.",
+              "explicacoes": "A inclinação é (240−390)/(5−2)=−50 L/h. Após t=5, V=240−50(t−5). V=90 em t=8 e V=0 em t=9,8. O intervalo aberto (8;9,8) tem duração de 1,8 h. Desafio: 2 horas.",
+              "metodologia": "Referências consultadas Q-REAL-MAT-L06-0006; calibração Q-REAL-MAT-L03-0007. Contexto novo; estratégia congelada aplicacao.",
+              "dificuldade": "Demanda editorial Aplicar em contexto inédito; Confundir instante absoluto com duração. Calcule instantes-limite e subtraia. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.2667; triagem cumulativa no CI.",
+              "curriculo": "MAT-16-003 — Gráficos, zeros e taxa de variação; Taxa de variação afim é diferença de saídas pela diferença de entradas; raiz indica esvaziamento."
+            },
+            "resolucaoIndependente": "V(8)=90; V(9,8)=0; diferença 1,8.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L06-0006, calibração Q-REAL-MAT-L03-0007; comparação cumulativa pendente no CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-16-003: Em uma reta não vertical, a taxa de variação é Δy/Δx=(y₂−y₁)/(x₂−x₁), com x₂≠x₁.. Taxa de variação afim é diferença de saídas pela diferença de entradas; raiz indica esvaziamento.",
+            "solucaoDesafio": "2 horas.",
+            "revisor": "Revisão editorial interna por ChatGPT e checagens aritméticas executadas; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-16-03",
+          "id": "Q-MAT-16-002-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "k=5 dá empate em 30 e diferença −4 em 31; k=159/31 dá empate em 31.",
+              "distratores": "Incorreta. A desigualdade em trinta admite igualdade, enquanto a condição em trinta e um é estrita, invertendo a inclusão dos extremos. | Incorreta. Se k é menor que cinco, A já é mais barato para trinta unidades, contrariando a primeira comparação. | Incorreta. Nesse intervalo A não é estritamente mais barato em trinta e uma unidades, pois a diferença deixa de ser negativa. | Correta. Em trinta unidades a diferença A−B é 30k−150≥0; em trinta e uma unidades é 31k−159<0. | Incorreta. O valor cinco funciona, mas também funcionam valores ligeiramente superiores até o limite estrito de 159/31.",
+              "explicacoes": "A−B=120+(k−9)n. Em n=30, 120+30(k−9)≥0, k≥5. Em n=31, 120+31(k−9)<0, k<159/31. A interseção é [5,159/31). Desafio: 2.",
+              "metodologia": "Referências consultadas Q-REAL-MAT-L06-0006; calibração Q-REAL-MAT-L03-0007. Contexto novo; estratégia congelada condicoes.",
+              "dificuldade": "Demanda editorial Analisar condições, limites ou casos-limite; Trocar desigualdade estrita por não estrita. Subtraia funções e imponha cada condição. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.2667; triagem cumulativa no CI.",
+              "curriculo": "MAT-16-002 — Função afim e coeficientes; Comparação afim em dois pontos produz desigualdades simultâneas sobre coeficiente desconhecido."
+            },
+            "resolucaoIndependente": "k=5 dá empate em 30 e diferença −4 em 31; k=159/31 dá empate em 31.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L06-0006, calibração Q-REAL-MAT-L03-0007; comparação cumulativa pendente no CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-16-002: Função afim: f(x)=ax+b. O número a é a inclinação (taxa de variação por unidade de x), e b é f(0).. Comparação afim em dois pontos produz desigualdades simultâneas sobre coeficiente desconhecido.",
+            "solucaoDesafio": "2.",
+            "revisor": "Revisão editorial interna por ChatGPT e checagens aritméticas executadas; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-16-04",
+          "id": "Q-MAT-16-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "h(1)=h(7)=0; h(4)=18; taxas 6 e −6.",
+              "distratores": "Correta. O vértice é (4,18), os zeros são um e sete, e as taxas médias são seis e menos seis. | Incorreta. A primeira é verdadeira, porém a condição de altura não negativa também delimita o intervalo entre as duas raízes. | Incorreta. A segunda é verdadeira, mas a terceira ignora que subida e descida possuem taxas médias de sinais opostos. | Incorreta. A terceira é falsa: embora os intervalos tenham comprimentos iguais, as variações de altura possuem sinais diferentes. | Incorreta. A simetria do gráfico iguala os módulos das taxas médias nos dois trechos, mas não seus valores algébricos.",
+              "explicacoes": "A forma canônica mostra concavidade para baixo e vértice (4,18). h≥0 equivale a (t−4)²≤9, ou 1≤t≤7. As taxas médias são (18−0)/3=6 e (0−18)/3=−6. I e II verdadeiras. Desafio: 2 e 8.",
+              "metodologia": "Referências consultadas Q-REAL-MAT-L03-0004; calibração Q-REAL-MAT-L03-0007. Contexto novo; estratégia congelada afirmacoes.",
+              "dificuldade": "Demanda editorial Julgar proposições parcialmente corretas; Confundir módulo da taxa média com taxa assinada. Leia vértice, zeros e sentido de variação separadamente. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.2667; triagem cumulativa no CI.",
+              "curriculo": "MAT-16-004 — Introdução ao gráfico de função quadrática; Vértice maximiza parábola côncava para baixo; simetria não implica igualdade de inclinações assinadas."
+            },
+            "resolucaoIndependente": "h(1)=h(7)=0; h(4)=18; taxas 6 e −6.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L03-0004, calibração Q-REAL-MAT-L03-0007; comparação cumulativa pendente no CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-16-004: O gráfico de f(x)=ax²+bx+c, a≠0, é uma parábola; o sinal de a define a concavidade, e o eixo de simetria é x=−b/(2a).. Vértice maximiza parábola côncava para baixo; simetria não implica igualdade de inclinações assinadas.",
+            "solucaoDesafio": "2 e 8.",
+            "revisor": "Revisão editorial interna por ChatGPT e checagens aritméticas executadas; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-16-05",
+          "id": "Q-MAT-16-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Comparação cruzada: 330×40<276×50.",
+              "distratores": "Incorreta. C atende às duas restrições, mas seu custo por unidade excede o custo de D em trinta centavos. | Incorreta. E produz o suficiente, porém seu custo total de 402 ultrapassa o teto de 350 reais. | Correta. C e D são os únicos modos viáveis; D tem custo médio 330/50=6,60, menor que 276/40=6,90. | Incorreta. B apresenta custo de 228 dentro do orçamento, mas produz somente trinta unidades, abaixo da meta mínima. | Incorreta. O modo D é a escolha adequada, mas dividir 330 por cinquenta resulta em 6,60, não seis.",
+              "explicacoes": "Filtrando produção ≥35 e custo ≤350, restam C e D. Custos unitários: 276/40=6,90 e 330/50=6,60. E excede o orçamento, A e B não cumprem a produção; D minimiza custo médio. Desafio: Segundo, R$ 4,50.",
+              "metodologia": "Referências consultadas Q-REAL-MAT-L06-0020; calibração Q-REAL-MAT-L03-0007. Contexto novo; estratégia congelada interpretacao.",
+              "dificuldade": "Demanda editorial Interpretar efeitos ou detalhes discretos; Minimizar custo total em vez de unitário. Filtre restrições antes de comparar objetivo. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.2667; triagem cumulativa no CI.",
+              "curriculo": "MAT-16-005 — Interpretação de funções em tabelas e situações reais; Função em domínio discreto só é avaliada nos pontos disponíveis; custo médio é custo total dividido pela produção."
+            },
+            "resolucaoIndependente": "Comparação cruzada: 330×40<276×50.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L06-0020, calibração Q-REAL-MAT-L03-0007; comparação cumulativa pendente no CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-16-005: Uma tabela pode sugerir relação afim quando as diferenças de saída são proporcionais às diferenças de entrada.. Função em domínio discreto só é avaliada nos pontos disponíveis; custo médio é custo total dividido pela produção.",
+            "solucaoDesafio": "Segundo, R$ 4,50.",
+            "revisor": "Revisão editorial interna por ChatGPT e checagens aritméticas executadas; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-16-06",
+          "id": "Q-MAT-16-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Enumeração de x=0 a 9 exclui apenas 7.",
+              "distratores": "Incorreta. Dez conta todos os valores permitidos pela raiz, mas inclui x=7, onde o segundo indicador não existe. | Incorreta. Oito exclui um valor adicional sem justificativa; x=9 é permitido, pois f=0 e o denominador vale −2. | Incorreta. Sete subestima a quantidade, pois a única exclusão dentro do domínio da raiz corresponde ao denominador nulo. | Incorreta. Seis confunde a condição do denominador com positividade estrita; denominadores negativos também são permitidos na expressão. | Correta. A raiz exige 0≤x≤9, dez inteiros; o denominador zera somente em x=7, que precisa ser excluído.",
+              "explicacoes": "Para f, 18−2x≥0 dá x=0,...,9. Para g, f(x)≠2. A igualdade √(18−2x)=2 implica 18−2x=4, x=7. Exclui-se somente esse elemento: nove valores admissíveis. Desafio: 8.",
+              "metodologia": "Referências consultadas Q-REAL-MAT-L03-0004; calibração Q-REAL-MAT-L03-0007. Contexto novo; estratégia congelada integracao.",
+              "dificuldade": "Demanda editorial Integrar conceitos em etapas; Exigir radicando estritamente positivo ou excluir denominadores negativos. Interseccione as condições antes de contar. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.2667; triagem cumulativa no CI.",
+              "curriculo": "MAT-16-001 — Conceito de função, domínio e imagem; Domínio composto combina restrições da raiz e não nulidade do denominador."
+            },
+            "resolucaoIndependente": "Enumeração de x=0 a 9 exclui apenas 7.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L03-0004, calibração Q-REAL-MAT-L03-0007; comparação cumulativa pendente no CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-16-001: Função é uma correspondência que atribui a cada entrada do domínio exatamente uma saída no contradomínio; a imagem reúne as saídas efetivas.. Domínio composto combina restrições da raiz e não nulidade do denominador.",
+            "solucaoDesafio": "8.",
+            "revisor": "Revisão editorial interna por ChatGPT e checagens aritméticas executadas; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-16-07",
+          "id": "Q-MAT-16-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 92.5,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "1800−300×3=900; 600+150×(6−4)=900.",
+              "distratores": "Incorreta. Uma unidade corresponde apenas ao trecho descendente de t=3 a t=4, ignorando o período de recuperação. | Correta. O primeiro trecho cruza 900 em t=3 e o segundo em t=6; o intervalo abaixo do limite dura três unidades. | Incorreta. Duas unidades correspondem apenas à subida de t=4 a t=6, sem incluir a descida abaixo de novecentos. | Incorreta. Quatro unidades não respeitam os instantes de cruzamento, que delimitam somente o intervalo de três unidades. | Incorreta. Cinco unidades incluem períodos nos quais o saldo já é superior ao limite de novecentos reais.",
+              "explicacoes": "No primeiro trecho S=1800−300t, com S=900 em t=3. No segundo S=600+150(t−4), com S=900 em t=6. O saldo é menor que 900 para 3<t<6, duração 3. A inclinação muda em t=4. Desafio: 6 horas.",
+              "metodologia": "Referências consultadas Q-REAL-MAT-L03-0004; calibração Q-REAL-MAT-L03-0007. Contexto novo; estratégia congelada caso.",
+              "dificuldade": "Demanda editorial Resolver situação-problema e justificar escolha; Usar taxa média global ou considerar só um lado da recuperação. Calcule cruzamentos separadamente. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.2667; triagem cumulativa no CI.",
+              "curriculo": "MAT-16-003 — Gráficos, zeros e taxa de variação; Funções afins por trechos têm taxas específicas; interseções delimitam duração abaixo de limiar."
+            },
+            "resolucaoIndependente": "1800−300×3=900; 600+150×(6−4)=900.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L03-0004, calibração Q-REAL-MAT-L03-0007; comparação cumulativa pendente no CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-16-003: Em uma reta não vertical, a taxa de variação é Δy/Δx=(y₂−y₁)/(x₂−x₁), com x₂≠x₁.. Funções afins por trechos têm taxas específicas; interseções delimitam duração abaixo de limiar.",
+            "solucaoDesafio": "6 horas.",
+            "revisor": "Revisão editorial interna por ChatGPT e checagens aritméticas executadas; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        }
+      ]
     }
   ]
 }
