@@ -28,3 +28,5 @@ CI 159: a comparação do planejamento 3A apontava para base anterior à sua cri
 
 ## Correção do CI 160
 O código anterior deixava os controles habilitados durante o save assíncrono, mas interceptava os eventos em captura; selectOption podia alterar visualmente o seletor e perder o change antes de navegar. A correção reflete a espera no estado nativo disabled, aria-busy e aviso de status, restaura os controles previamente habilitados ao terminar e mantém o guard e o lock. O novo teste força a contenção no commit reprovado 5ce6a0a87d43fcd82af9a46139a10ea317719320 e testa a mesma troca de contexto nas cinco disciplinas corrigidas. O teste histórico browser-fase-2f.mjs permanece byte a byte idêntico e seu timeout não foi alterado. A comprovação dinâmica depende do resultado do CI.
+
+CI 161: o contrato estático exige importação explícita isolada de withProgressWriteLock. Mantida a importação original e adicionada a importação separada do helper de UI; nenhum teste ou critério alterado. Reexecutar a suíte.

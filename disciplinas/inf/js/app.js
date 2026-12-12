@@ -1,4 +1,5 @@
-import {withProgressWriteLock,beginProgressWriteUI} from '../../../js/integrado/progress-write-lock.js';
+import {withProgressWriteLock} from '../../../js/integrado/progress-write-lock.js';
+import {beginProgressWriteUI} from '../../../js/integrado/progress-write-lock.js';
 import {installDisciplineShell} from "../../../js/core/discipline-router.js";
 import "./data/questions-f23-lote02.js"; // INFO-ESTUDO: entrada legada inativa para questões administrativas.
 import { loadState, saveState } from "./core/storage.js";

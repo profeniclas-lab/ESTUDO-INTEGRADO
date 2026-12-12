@@ -1,4 +1,5 @@
-import {withProgressWriteLock,beginProgressWriteUI} from './integrado/progress-write-lock.js';
+import {withProgressWriteLock} from './integrado/progress-write-lock.js';
+import {beginProgressWriteUI} from './integrado/progress-write-lock.js';
 import {navigateDiscipline,applyIncomingRoute} from "./core/discipline-router.js";
 import { loadState, saveState } from "./core/storage.js";
 import { readContext, saveContext, contextAllowsStudy } from "./core/study-context.js";

@@ -1,4 +1,5 @@
-import {withProgressWriteLock,beginProgressWriteUI} from '../../../js/integrado/progress-write-lock.js';
+import {withProgressWriteLock} from '../../../js/integrado/progress-write-lock.js';
+import {beginProgressWriteUI} from '../../../js/integrado/progress-write-lock.js';
 import {installDisciplineShell} from "../../../js/core/discipline-router.js";
 import { loadState, saveState } from "./core/storage.js";
 import { isSaveBlocked, reportSaveFailure } from "./core/save-failure-ui.js";
