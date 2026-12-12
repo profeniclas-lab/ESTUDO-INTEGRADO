@@ -51,3 +51,9 @@
   .app-header .menu-toggle { flex-shrink: 0; padding-inline: 6px; }
   .global-xp-slot { padding: 5px 6px; font-size: 11px; gap: 3px; }
 }
+
+/* 3A.3: saldo dinâmico, inclusive em tela estreita e valores grandes. */
+.global-xp-slot { max-width: 55%; min-width: 0; }
+.global-xp-text { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.global-xp-slot[data-xp-status="partial"] .global-xp-value,
+.global-xp-slot[data-xp-status="unavailable"] .global-xp-value { color: #fff; }

@@ -48,11 +48,11 @@ jobs:
           node tools/test-fase-2e4.mjs | tee docs/TESTES-FASE-2E4.txt
           node tools/test-fase-2f-selftest.mjs | tee docs/TESTES-FASE-2F-SELF.txt
           node tools/test-fase-2f.mjs | tee docs/TESTES-FASE-2F.txt
-      - name: Verificar escopo exato 3A.1 e 3A.2
+      - name: Verificar escopo e agregação 3A.3
         shell: bash
         run: |
           set -o pipefail
-          node tools/test-fase-3a.mjs | tee docs/fase-3a/TESTES-ESCOPO.txt
+          node tools/test-fase-3a3.mjs | tee docs/fase-3a/TESTES-3A3-ESCOPO-E-UNIDADE.txt
       - name: Navegador no banco ativo atual
         shell: bash
         run: |
@@ -66,7 +66,8 @@ jobs:
         shell: bash
         run: |
           set -o pipefail
-          node tools/browser-fase-3a.mjs | tee docs/fase-3a/TESTES-BROWSER.txt
+          node tools/browser-fase-3a3.mjs | tee docs/fase-3a/TESTES-BROWSER.txt
+          node tools/browser-xp-fase-3a3.mjs | tee docs/fase-3a/TESTES-3A3-BROWSER-XP.txt
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -243,8 +244,27 @@ jobs:
           set -o pipefail
           node tools/test-fase-2e3.mjs | tee docs/TESTES-FASE-2E3.txt
           git diff --exit-code 935915f6a0fbbe12c4583abf72fa15bda7a22aef -- js disciplinas ':(exclude)js/data/editorial/fundamentos-2e3.js' ':(exclude)disciplinas/pt/js/data/questions.js' ':(exclude)disciplinas/inf/js/data/questions.js' ':(exclude)disciplinas/const/js/data/questions.js'
+  historico-3a2:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: c4091c65986cf474722d04d3dbc4cfb5093d5f9a
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Executar testes originais 3A.1 e 3A.2 sem alterações
+        run: |
+          node tools/test-fase-3a.mjs
+          mkdir preview-fase-2f
+          git archive HEAD | tar -x -C preview-fase-2f
+          npm install --no-save --no-package-lock playwright@1.56.1
+          node tools/browser-fase-3a.mjs
   pacote:
-    needs: [cumulativo, historico-2e, historico-2e1, historico-2e2-const, historico-2e2-info, historico-2e2-mat, historico-2e2-pt, historico-2e3]
+    needs: [cumulativo, historico-2e, historico-2e1, historico-2e2-const, historico-2e2-info, historico-2e2-mat, historico-2e2-pt, historico-2e3, historico-3a2]
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4

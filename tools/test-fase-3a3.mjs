@@ -1,0 +1,64 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {execFileSync} from 'node:child_process';
+import {createGlobalProgressReader,PROGRESS_SOURCES,inspectJourneyEvents} from '../js/integrado/global-progress.js';
+import {recordJourneyEvent,journeySummary} from '../js/core/study-journey.js';
+import {verifyShell3A,SHELL_3A,isAuthorizedShell3A} from './guard-fase-3a.mjs';
+const BASE='c4091c65986cf474722d04d3dbc4cfb5093d5f9a';
+const git=(...args)=>execFileSync('git',args,{encoding:'utf8'}).trim();
+git('merge-base','--is-ancestor',BASE,'HEAD');verifyShell3A();
+const expectedPaths=[...Object.keys(SHELL_3A),'tools/guard-fase-3a.mjs','tools/test-fase-3a3.mjs','tools/browser-fase-3a3.mjs','tools/browser-xp-fase-3a3.mjs','.github/workflows/validar-fase-2e4-1-branch.yml','docs/fase-3a/AUDITORIA-3A3.md'];
+const diff=git('diff','--name-only',BASE,'HEAD').split('\n').filter(Boolean);
+assert.deepEqual(diff.sort(),expectedPaths.sort());
+for(const row of git('diff','--name-status',BASE,'HEAD').split('\n'))assert.match(row,/^[AM]\t/);
+for(const p of ['tools/test-fase-3a.mjs','tools/browser-fase-3a.mjs','tools/guard-fase-2e4.mjs','tools/guard-fase-2f.mjs','docs/fase-3a/PLANEJAMENTO.md','docs/auditoria-pedagogica-2e4/entregas.json','docs/ampliacao-dificeis-2f/entregas.json'])assert.equal(git('rev-parse',BASE+':'+p),git('rev-parse','HEAD:'+p),p);
+assert.equal(isAuthorizedShell3A('js/data/questions.js'),false);
+for(const p of Object.keys(SHELL_3A).filter(p=>p.endsWith('.html'))){
+ const before=git('show',BASE+':'+p),after=fs.readFileSync(p,'utf8'),nav=s=>[...s.matchAll(/data-nav="([^"]+)"/g)].map(m=>m[1]),scripts=s=>[...s.matchAll(/<script\b[^>]*>[\s\S]*?<\/script>/g)].map(m=>m[0]);
+ assert.equal(nav(after).length,11);assert.deepEqual(nav(after),nav(before));
+ assert.match(after,/data-theme-toggle[\s\S]*?<\/button>\s*<span class="global-xp-slot"/);
+ assert.match(after,/role="status" aria-live="polite" aria-atomic="true"/);
+ assert.doesNotMatch(after,/id="appVersionBadge"|>Fase 2D</);
+ const a=scripts(after);assert.match(a.at(-1),/js\/integrado\/global-xp-header\.js/);assert.deepEqual(a.slice(0,-1),scripts(before));
+}
+const keys=PROGRESS_SOURCES.map(s=>s.key),store=new Map(),touched=new Set();
+const storage={getItem(k){touched.add(k);assert.ok(keys.includes(k));return store.get(k)??null;},setItem(){assert.fail('write')},removeItem(){assert.fail('remove')},clear(){assert.fail('clear')}};
+const reader=createGlobalProgressReader(),date=new Date('2026-12-12T12:00:00Z'),day2=new Date('2026-12-13T12:00:00Z');
+const states=[],roots=['../js','../disciplinas/pt/js','../disciplinas/inf/js','../disciplinas/const/js','../disciplinas/mat/js'];
+let check=0;
+const eq=(a,b,msg)=>{assert.deepEqual(a,b,msg);check++;};
+const read=()=>reader(storage);
+let s=await read();eq(s.totalXP,0);eq(s.availableCount,5);eq(s.status,'complete');
+for(let i=0;i<roots.length;i++){
+ const {createInitialState}=await import(roots[i]+'/core/state.js');
+ const {STORAGE_KEY}=await import(roots[i]+'/core/storage.js');eq(STORAGE_KEY,keys[i]);
+ const state=createInitialState();states.push(state);
+ // Mesmo ID de simulado em instalações diferentes é uma atividade distinta.
+ assert.ok(recordJourneyEvent(state,{type:'simulado',itemId:'SIM-123'},date));
+ eq(journeySummary(state,date).totalXP,30);
+ store.set(keys[i],JSON.stringify(state));
+}
+const before=[...store];s=await read();eq(s.totalXP,150);eq(s.events.length,5);eq(new Set(s.events.map(e=>e.globalId)).size,5);eq(s.activityDays.length,1);eq([...store],before);
+s.disciplines[0].state.progress.journey.events[0].xp=999;eq((await read()).totalXP,150,'cache não exposta');
+const {QUESTIONS}=await import('../js/data/questions.js');const q=QUESTIONS[0].id;
+assert.ok(recordJourneyEvent(states[0],{type:'question',itemId:q},date));assert.ok(!recordJourneyEvent(states[0],{type:'question',itemId:q},date));
+assert.ok(recordJourneyEvent(states[0],{type:'question',itemId:q},day2));store.set(keys[0],JSON.stringify(states[0]));
+eq((await read()).totalXP,160);eq((await read()).activityDays.length,2);
+const dup=structuredClone(states[0]);dup.progress.journey.events.push({...dup.progress.journey.events[0]});
+store.set(keys[0],JSON.stringify(dup));s=await read();eq(s.totalXP,160);eq(s.duplicates,1);
+const corrupt=structuredClone(dup);corrupt.progress.journey.events[0].xp=999;
+store.set(keys[0],JSON.stringify(corrupt));s=await read();eq(s.status,'partial');eq(s.totalXP,null);eq(s.knownXP,120);eq(s.unavailable[0].code,'journey-event');
+const conflicting=structuredClone(dup);conflicting.progress.journey.events.at(-1).day='2026-12-13';
+eq(inspectJourneyEvents(conflicting,'adm').code,'journey-conflict');
+store.set(keys[0],JSON.stringify(states[0]));store.set(keys[1],'INVALID');s=await read();eq(s.status,'partial');eq(s.knownXP,130);eq(s.unavailable[0].code,'invalid-json');
+store.set(keys[1],JSON.stringify(states[2]));eq((await read()).unavailable[0].code,'schema');
+store.set(keys[1],JSON.stringify({...states[1],progress:{}}));eq((await read()).unavailable[0].code,'structure');
+const invalidJourney=structuredClone(states[1]);invalidJourney.progress.journey=null;store.set(keys[1],JSON.stringify(invalidJourney));eq((await read()).unavailable[0].code,'journey-structure');
+const noJourney=structuredClone(states[1]);delete noJourney.progress.journey;store.set(keys[1],JSON.stringify(noJourney));s=await read();eq(s.status,'complete');eq(s.totalXP,130);
+store.delete(keys[1]);eq((await read()).totalXP,130);
+s=await reader({getItem(){throw Error('blocked')}});eq(s.status,'unavailable');eq(s.totalXP,null);eq(s.knownXP,null);
+store.set(keys[1],JSON.stringify(states[1]));eq((await read()).totalXP,160);
+let count=0;const unstable={getItem(k){if(k!==keys[0])return null;return JSON.stringify({...states[0],metadata:{counter:++count}});}};
+s=await reader(unstable);eq(s.status,'unavailable');eq(s.retry,true);
+eq((await read()).totalXP,160);eq(touched.size,5);
+console.log(JSON.stringify({fase:'3A.3',base:BASE,assertions:check,disciplinas:5,paths:diff,unidade:'OK',write:'nenhuma escrita do agregador',historico:'testes 3A.1/2 preservados'},null,2));

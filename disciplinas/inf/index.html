@@ -41,7 +41,7 @@
         <span class="theme-switch-icon" aria-hidden="true">☾</span>
         <span class="theme-switch-text">Modo escuro</span>
       </button>
-      <span class="global-xp-slot" id="globalXpSlot" title="XP geral ainda não consolidado" aria-label="XP geral ainda não consolidado"><span aria-hidden="true">⚡</span><span>XP geral <span class="global-xp-value">—</span></span></span>
+      <span class="global-xp-slot" id="globalXpSlot" role="status" aria-live="polite" aria-atomic="true" title="Consultando o XP salvo"><span aria-hidden="true">⚡</span><span class="global-xp-text"><span class="global-xp-label">XP geral</span> <span class="global-xp-value">—</span></span></span>
     </header>
     <nav class="sidebar" id="sidebar" aria-label="Navegação principal">
 <div id="study-context-control" class="study-context-control"></div>
@@ -67,5 +67,6 @@
   </div>
   <script type="module" src="js/start-f25-lote04.js"></script>
   <script defer src="js/core/theme-toggle.js"></script>
+  <script type="module" src="../../js/integrado/global-xp-header.js"></script>
 </body>
 </html>
