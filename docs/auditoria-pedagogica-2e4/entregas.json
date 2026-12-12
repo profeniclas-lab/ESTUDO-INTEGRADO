@@ -1297,6 +1297,278 @@
           "notaEditorial": "Revisão de tonicidade e acentuação; Acordo Ortográfico, Bases VIII, IX e XI, Decreto 6.583/2008 (https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm). Gabarito preservado."
         }
       ]
+    },
+    {
+      "lote": "AUT-010",
+      "disciplina": "pt",
+      "registros": [
+        {
+          "id": "Q-POR-08-003-02",
+          "optionComments": [
+            "Incorreta. Ontem exige o pretérito perfeito pôde, não pode; hoje, no contraste proposto, pede o presente pode. O infinitivo que significa colocar é pôr, não a preposição por.",
+            "Correta. Pôde marca a terceira pessoa do singular do pretérito perfeito; pode indica presente. Pôr é o infinitivo verbal exigido depois de precisa.",
+            "Incorreta. Pôde serve para o primeiro espaço, mas não para o presente contrastado no segundo. Por sem circunflexo é preposição, inadequada como verbo no terceiro.",
+            "Incorreta. Pode e pôr são adequados aos dois últimos espaços. O primeiro exige pôde, pois ontem situa a impossibilidade no passado."
+          ],
+          "explanation": "O Acordo Ortográfico conserva o circunflexo diferencial em pôde/pode e pôr/por. No contexto, ontem e hoje distinguem pretérito perfeito e presente do indicativo; a necessidade de colocar o cartão exige o infinitivo pôr. A sequência é pôde, pode, pôr.",
+          "notaEditorial": "Revisão conforme Acordo Ortográfico, Bases VIII e IX, Decreto 6.583/2008 (https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm), consultado em 12/12/2026; gabarito preservado."
+        },
+        {
+          "id": "Q-POR-08-004-02",
+          "optionComments": [
+            "Incorreta. Joia é paroxítona com ditongo aberto sem acento, e herói é oxítona com ditongo aberto acentuado. A opção inverte essas duas associações, embora acerte voo e leem.",
+            "Incorreta. Joia e herói foram classificados corretamente, mas voo tem sequência oo, ao passo que leem tem ee. Os dois hiatos foram trocados.",
+            "Correta. Joia exemplifica ditongo aberto em paroxítona; voo apresenta oo; leem apresenta ee; herói apresenta ditongo aberto tônico em oxítona, com acento.",
+            "Incorreta. Joia não contém oo e voo não contém ditongo aberto em paroxítona. As duas últimas associações estão corretas."
+          ],
+          "explanation": "As Bases VIII e IX distinguem a acentuação de ditongos abertos tônicos em oxítonas, como herói, da supressão em paroxítonas, como joia. Também se retirou o circunflexo de voo e das formas verbais como leem. Assim, a correspondência é 1–2–3–4.",
+          "notaEditorial": "Revisão conforme Acordo Ortográfico, Bases VIII e IX, Decreto 6.583/2008 (https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm), consultado em 12/12/2026; gabarito preservado."
+        },
+        {
+          "id": "Q-POR-08-004-04",
+          "optionComments": [
+            "Incorreta como resposta ao NÃO. Assembleia e estreia são paroxítonas com ditongo aberto ei que, pelas regras atuais, não recebe acento gráfico.",
+            "Incorreta como resposta ao NÃO. Enjoo e voo apresentam a sequência oo sem o circunflexo que existia na grafia antiga; as duas formas são atuais.",
+            "Incorreta como resposta ao NÃO. Creem e leem são formas verbais paroxítonas com ee, escritas sem circunflexo pelas regras vigentes.",
+            "Correta como resposta ao NÃO. Ideia, sem acento, é a grafia atual; “Idéia” pertence à ortografia anterior. Herói permanece acentuado, mas a presença da grafia antiga torna o par inadequado."
+          ],
+          "explanation": "O comando solicita o par que não contém exclusivamente grafias atuais. As regras eliminaram acentos em ditongos abertos de paroxítonas (ideia, assembleia, estreia), em oo e em formas verbais com ee. Herói conserva acento por ser oxítona; apenas a alternativa D contém uma grafia superada.",
+          "notaEditorial": "Revisão conforme Acordo Ortográfico, Bases VIII e IX, Decreto 6.583/2008 (https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm), consultado em 12/12/2026; gabarito preservado."
+        },
+        {
+          "id": "Q-POR-09-002-02",
+          "optionComments": [
+            "Incorreta. Desleal resulta do acréscimo de des- antes de leal, e lealdade do acréscimo de -dade depois da base. A opção troca prefixação e sufixação, embora acerte entardecer.",
+            "Correta. Desleal recebe prefixo; lealdade recebe sufixo nominal; entardecer é o exemplo escolar de acréscimo simultâneo de en- e -ecer à base tarde.",
+            "Incorreta. Desleal está bem classificada, mas lealdade não exige prefixo simultâneo. Entardecer não é mera sufixação no recorte proposto.",
+            "Incorreta. Desleal não exige dois afixos simultâneos, e entardecer não é simples prefixação. Só lealdade está corretamente classificada."
+          ],
+          "explanation": "Na análise sincrônica escolar, derivação prefixal acrescenta afixo à esquerda da base; sufixal, à direita. Parassíntese envolve a formação conjunta por prefixo e sufixo, sem etapas intermediárias usuais com o mesmo valor. Desleal, lealdade e entardecer exemplificam respectivamente esses três processos.",
+          "notaEditorial": "Revisão individualizada de análise gramatical, semântica ou discursiva conforme o enunciado; gabarito preservado."
+        },
+        {
+          "id": "Q-POR-09-002-03",
+          "optionComments": [
+            "Correta. Desleal apresenta des- e lealdade apresenta -dade. Deslealdade pode ser analisada pela adição sucessiva desses afixos, pois existem desleal e lealdade.",
+            "Incorreta. A classificação de desleal está correta, mas lealdade é efetivamente sufixal. A coexistência de dois afixos em deslealdade não implica parassíntese.",
+            "Incorreta. Lealdade está corretamente classificada, porém desleal é prefixal. A terceira proposição também é falsa por tornar obrigatória uma análise parassintética.",
+            "Incorreta. I e II são verdadeiras; III é falsa. As formas intermediárias desleal e lealdade evidenciam que a presença simultânea de prefixo e sufixo no resultado não prova parassíntese."
+          ],
+          "explanation": "A distinção entre derivação prefixal e sufixal combinadas e parassíntese depende da estrutura da formação, não apenas da contagem de afixos. Desleal e lealdade são palavras independentes que permitem etapas sucessivas até deslealdade. Logo, I e II são verdadeiras e III é falsa.",
+          "notaEditorial": "Revisão individualizada de análise gramatical, semântica ou discursiva conforme o enunciado; gabarito preservado."
+        },
+        {
+          "id": "Q-POR-09-003-04",
+          "optionComments": [
+            "Incorreta. Guarda-chuva mantém as bases, mas aguardente é tradicionalmente analisada como aglutinação. A ausência de hífen em passatempo não o torna derivado.",
+            "Incorreta. II e III estão bem julgadas, mas I é verdadeira: guarda e chuva preservam suas formas na composição guarda-chuva.",
+            "Incorreta. I e II são verdadeiras; III confunde um sinal gráfico com processo morfológico. Passatempo combina passa e tempo por justaposição.",
+            "Correta. Guarda-chuva exemplifica composição sem perda das bases, aguardente apresenta fusão de água e ardente com alteração formal, e passatempo é composto por justaposição sem hífen."
+          ],
+          "explanation": "A composição reúne bases lexicais. Na justaposição, preservam-se essencialmente as formas dos elementos; na aglutinação, há fusão com alteração formal, como água + ardente. O hífen é questão ortográfica e não critério suficiente de classificação morfológica. A sequência é V–V–F.",
+          "notaEditorial": "Revisão individualizada de análise gramatical, semântica ou discursiva conforme o enunciado; gabarito preservado."
+        },
+        {
+          "id": "Q-POR-09-004-02",
+          "optionComments": [
+            "Incorreta. Moto é redução de motocicleta, não conjunto de iniciais. IFRN reúne iniciais institucionais, não abreviação de uma única palavra. As duas últimas associações estão corretas.",
+            "Incorreta. Moto e IFRN estão corretamente associados; software é palavra de origem inglesa, não imitação sonora, enquanto tique-taque reproduz convencionalmente um som.",
+            "Correta. Moto reduz motocicleta, IFRN é sigla, software exemplifica empréstimo lexical de outra língua e tique-taque é onomatopeia.",
+            "Incorreta. Moto resulta de redução vocabular e software é empréstimo lexical, não redução de palavra portuguesa. IFRN e tique-taque estão corretamente classificados."
+          ],
+          "explanation": "A redução vocabular encurta uma palavra existente; a sigla emprega iniciais de uma denominação; o estrangeirismo provém de outra língua; a onomatopeia representa um som por convenção linguística. Os exemplos correspondem, na ordem, a 1–2–3–4.",
+          "notaEditorial": "Revisão individualizada de análise gramatical, semântica ou discursiva conforme o enunciado; gabarito preservado."
+        },
+        {
+          "id": "Q-POR-09-004-04",
+          "optionComments": [
+            "Incorreta como resposta à associação INCORRETA. UFRN reúne iniciais de Universidade Federal do Rio Grande do Norte e exemplifica sigla, não fusão de bases.",
+            "Incorreta como resposta à associação INCORRETA. Foto é forma reduzida de fotografia, com supressão de parte do vocábulo e preservação do sentido usual.",
+            "Incorreta como resposta à associação INCORRETA. Tique-taque imita convencionalmente um ruído repetitivo; sua classificação como onomatopeia é pertinente.",
+            "Correta como resposta à associação INCORRETA. IFRN representa iniciais de Instituto Federal do Rio Grande do Norte; não resulta de fusão de duas bases com alteração fonética."
+          ],
+          "explanation": "O comando pede a correspondência inadequada. Sigla, redução vocabular e onomatopeia são processos distintos, corretamente exemplificados nas três primeiras opções. IFRN é uma sigla institucional, enquanto aglutinação pressupõe composição de bases com alteração formal; por isso D é a resposta.",
+          "notaEditorial": "Revisão individualizada de análise gramatical, semântica ou discursiva conforme o enunciado; gabarito preservado."
+        },
+        {
+          "id": "Q-POR-14-002-04",
+          "optionComments": [
+            "Correta como resposta ao EXCETO. Haver com sentido de existir é impessoal, sem sujeito. O substantivo oportunidades não determina o plural do verbo; a norma-padrão exige houve oportunidades.",
+            "Incorreta como resposta ao EXCETO. Fazer indicando tempo transcorrido é impessoal, de modo que faz permanece no singular em faz dois anos.",
+            "Incorreta como resposta ao EXCETO. Existir é pessoal e oportunidades exerce função de sujeito, justificando a flexão plural existem.",
+            "Incorreta como resposta ao EXCETO. Avisos é sujeito posposto de chegaram. A posição posterior ao verbo não impede a concordância no plural."
+          ],
+          "explanation": "Haver existencial e fazer temporal são impessoais e ficam na terceira pessoa do singular. Existir e chegar, nas construções dadas, possuem sujeito e concordam com ele, inclusive quando posposto. A análise equivocada é a de haver, cuja forma correta é houve oportunidades.",
+          "notaEditorial": "Revisão individualizada de análise gramatical, semântica ou discursiva conforme o enunciado; gabarito preservado."
+        },
+        {
+          "id": "Q-POR-14-003-01",
+          "optionComments": [
+            "Correta. Voltou indica o acontecimento de retornar; satisfeita caracteriza a comissão no momento do retorno. A construção tem núcleo verbal significativo e predicativo do sujeito.",
+            "Incorreta. Satisfeita não é complemento que recebe a ação de voltar: atribui estado ao sujeito comissão. A presença desse predicativo impede classificar o predicado como exclusivamente verbal."
+          ],
+          "explanation": "O predicado verbo-nominal combina um verbo significativo e um núcleo nominal predicativo. Em A comissão voltou satisfeita, pode-se recuperar a ideia de que a comissão voltou e estava satisfeita. O adjetivo concorda com o sujeito e exprime seu estado associado ao retorno.",
+          "notaEditorial": "Revisão individualizada de análise gramatical, semântica ou discursiva conforme o enunciado; gabarito preservado."
+        },
+        {
+          "id": "Q-POR-14-004-02",
+          "optionComments": [
+            "Correta. Preocupados caracteriza os estudantes, sujeito de saíram, durante a saída. A concordância masculina plural reforça o vínculo com o sujeito.",
+            "Incorreta. Sair é intransitivo nesse emprego; preocupados não designa entidade sobre a qual recaia a ação, mas estado dos estudantes.",
+            "Incorreta. Não existe objeto na oração ao qual se atribua a característica. O adjetivo se refere diretamente ao sujeito os estudantes.",
+            "Incorreta. Um adjunto de lugar indicaria onde, de onde ou para onde ocorreu a saída. Preocupados informa estado dos estudantes, não circunstância espacial."
+          ],
+          "explanation": "Predicativo do sujeito atribui propriedade ou estado ao sujeito por meio da predicação. Em Os estudantes saíram preocupados, sair exprime a ação e preocupados caracteriza quem saiu. Não há objeto nem indicação de lugar, e o predicado é verbo-nominal.",
+          "notaEditorial": "Revisão individualizada de análise gramatical, semântica ou discursiva conforme o enunciado; gabarito preservado."
+        },
+        {
+          "id": "Q-POR-14-004-04",
+          "optionComments": [
+            "Incorreta como resposta à classificação INCORRETA. O resultado é objeto direto de considerou; satisfatório atribui a esse objeto a avaliação feita pela banca.",
+            "Incorreta como resposta à classificação INCORRETA. Permaneceram funciona como verbo de ligação e atentos indica estado dos candidatos, sujeito da oração.",
+            "Correta como resposta à classificação INCORRETA. Alegres caracteriza os participantes, sujeito de chegaram. Não há objeto que possa receber predicação; trata-se de predicativo do sujeito.",
+            "Incorreta como resposta à classificação INCORRETA. O texto é objeto direto de achou no sentido de considerar, e inadequado expressa a avaliação atribuída a esse objeto."
+          ],
+          "explanation": "O predicativo pode referir-se ao sujeito ou ao objeto. Considerar e achar, nos exemplos, admitem objeto direto acompanhado de avaliação. Permanecer liga o sujeito ao estado, e chegar é significativo com predicativo do sujeito. A classificação inadequada é a de alegres como predicativo do objeto.",
+          "notaEditorial": "Revisão individualizada de análise gramatical, semântica ou discursiva conforme o enunciado; gabarito preservado."
+        },
+        {
+          "id": "Q-POR-07-003-04",
+          "optionComments": [
+            "Incorreta. I e III são verdadeiras, mas II emprega haver temporal para projetar um prazo futuro. A construção padrão é daqui a três semanas.",
+            "Incorreta. Há três semanas exprime tempo passado, portanto I é verdadeira; daqui a introduz o intervalo futuro, tornando II falsa; mas é adversativa, logo III é verdadeira.",
+            "Correta. Há indica tempo decorrido no passado; a preposição a, em daqui a, indica intervalo futuro; mas estabelece oposição entre mudança do edital e permanência do prazo.",
+            "Incorreta. I e II estão corretamente julgadas, mas III é verdadeira: mas contrapõe o fato de o edital mudar ao de o prazo permanecer."
+          ],
+          "explanation": "Haver impessoal indica tempo transcorrido, enquanto a construção daqui a projeta uma distância temporal futura. Mas é conjunção coordenativa adversativa, introduzindo contraste entre proposições. A sequência V–F–V resulta dessas distinções, não de mera semelhança sonora entre há e a.",
+          "notaEditorial": "Revisão individualizada de análise gramatical, semântica ou discursiva conforme o enunciado; gabarito preservado."
+        },
+        {
+          "id": "Q-POR-07-005-04",
+          "optionComments": [
+            "Incorreta como resposta ao EXCETO. Comprimento significa dimensão linear ou extensão, adequando-se à medida de dois metros da mesa.",
+            "Incorreta como resposta ao EXCETO. Cumprimento, derivado de cumprir, indica execução ou observância de uma obrigação; o emprego corresponde ao contexto.",
+            "Incorreta como resposta ao EXCETO. Ratificar significa confirmar ou validar decisão anterior, precisamente o ato indicado pela frase.",
+            "Correta como resposta ao EXCETO. Retificar significa corrigir ou modificar para eliminar erro; confirmar sem alteração uma informação correta corresponde a ratificar."
+          ],
+          "explanation": "Parônimos apresentam proximidade formal, mas significados distintos. Comprimento relaciona-se a extensão; cumprimento, a cumprir ou saudar. Ratificar significa confirmar, e retificar significa corrigir. A última frase combina retificar com confirmação sem mudança, produzindo inadequação semântica.",
+          "notaEditorial": "Revisão individualizada de análise gramatical, semântica ou discursiva conforme o enunciado; gabarito preservado."
+        },
+        {
+          "id": "Q-POR-13-001-02",
+          "optionComments": [
+            "Correta. Cedo modifica o acontecimento expresso por chegaram, indicando quando ocorreu a chegada. É advérbio de tempo.",
+            "Incorreta. Cedo não indica número de arquivos, mas circunstância temporal da ação. Quantidade seria expressa por elementos como muitos ou dois.",
+            "Incorreta. Cedo é invariável nesse emprego e não atribui qualidade ao substantivo arquivos. Um adjetivo como novos poderia concordar com esse nome.",
+            "Incorreta. Cedo não introduz oração subordinada nem conecta orações. É um advérbio que situa temporalmente o verbo."
+          ],
+          "explanation": "Advérbios podem modificar verbos, adjetivos ou outros advérbios e expressar circunstâncias. Em Os arquivos chegaram cedo, o termo incide sobre chegaram e responde a quando?, exercendo função sintática de adjunto adverbial de tempo. Não modifica o grupo nominal.",
+          "notaEditorial": "Revisão individualizada de análise gramatical, semântica ou discursiva conforme o enunciado; gabarito preservado."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-011",
+      "disciplina": "pt",
+      "registros": [
+        {
+          "id": "Q-POR-13-004-04",
+          "optionComments": [
+            "Incorreta como resposta ao EXCETO. Quando introduz oração temporal que situa o momento em que se deve responder, associado ao recebimento do aviso.",
+            "Correta como resposta ao EXCETO. Se introduz uma condição para a entrada: chegar cedo. A ocorrência dessa condição não é afirmada como fato comprovado.",
+            "Incorreta como resposta ao EXCETO. Mesmo que introduz concessão, isto é, circunstância potencialmente contrária que não impede a orientação de comparecer.",
+            "Incorreta como resposta ao EXCETO. A correlação tão... que apresenta uma intensidade cujo resultado é dormir, estabelecendo relação consecutiva."
+          ],
+          "explanation": "Orações adverbiais distinguem relações semânticas: quando delimita tempo; se apresenta condição; mesmo que indica concessão; tão... que exprime consequência. Uma condição hipotética não afirma que sua causa já ocorreu. Por isso, a classificação de se como causa comprovada é inadequada.",
+          "notaEditorial": "Revisão individualizada de análise gramatical, semântica ou discursiva conforme o enunciado; gabarito preservado."
+        },
+        {
+          "id": "Q-POR-05-003-02",
+          "optionComments": [
+            "Incorreta. Sessão designa corretamente a reunião, mas ratificação significa confirmação, não correção do erro indicado na primeira lacuna.",
+            "Incorreta. Ratificação não corrige um erro; seção significa divisão ou parte de uma organização, não reunião deliberativa do colegiado.",
+            "Incorreta. Retificação é adequada à correção, mas cessão indica ato de ceder ou transferir algo, não a reunião marcada.",
+            "Correta. Retificação corresponde à correção do erro documental, enquanto sessão designa reunião formal do colegiado, como exige o contexto."
+          ],
+          "explanation": "Ratificação e retificação são parônimos com sentidos de confirmar e corrigir. Sessão, seção e cessão distinguem reunião ou período de atividade, divisão e ato de ceder. A combinação retificação/sessão atende aos dois contextos semânticos.",
+          "notaEditorial": "Revisão individualizada de análise gramatical, semântica ou discursiva conforme o enunciado; gabarito preservado."
+        },
+        {
+          "id": "Q-POR-06-003-04",
+          "optionComments": [
+            "Incorreta como resposta à proposição INCORRETA. Desqualificar pessoas por traços de sua fala pode caracterizar preconceito linguístico, ao converter diferenças de uso em julgamento social.",
+            "Incorreta como resposta à proposição INCORRETA. O domínio da norma-padrão amplia o repertório para situações em que essa convenção é exigida, sem tornar outras variedades inferiores.",
+            "Correta como resposta à proposição INCORRETA. Uma variedade não padronizada não demonstra incapacidade de leitura ou compreensão. A competência interpretativa exige avaliação própria, não inferência a partir da fala.",
+            "Incorreta como resposta à proposição INCORRETA. A variação linguística acompanha fatores regionais, sociais, históricos e situacionais; é característica normal das línguas naturais."
+          ],
+          "explanation": "A sociolinguística reconhece diversidade sistemática de usos e distingue adequação a contextos de julgamento da capacidade intelectual. Aprender a norma-padrão amplia possibilidades comunicativas, mas a variedade empregada não prova incapacidade de interpretar. A proposição C estabelece inferência indevida.",
+          "notaEditorial": "Revisão individualizada de análise gramatical, semântica ou discursiva conforme o enunciado; gabarito preservado."
+        },
+        {
+          "id": "Q-POR-10-003-01",
+          "optionComments": [
+            "Correta. Excelentes atribui qualidade avaliativa a resultados e concorda com esse substantivo em número. Integra o grupo nominal como adjetivo.",
+            "Incorreta. Excelentes não indica modo como a proposta apresentou os resultados; caracteriza os próprios resultados. Um advérbio como excelentemente teria outra função."
+          ],
+          "explanation": "O adjetivo modifica um substantivo, atribuindo-lhe propriedade e geralmente concordando em gênero e número. Excelente admite a mesma forma nos dois gêneros e flexiona no plural excelentes. No exemplo, qualifica resultados e funciona como adjunto adnominal.",
+          "notaEditorial": "Revisão individualizada de análise gramatical, semântica ou discursiva conforme o enunciado; gabarito preservado."
+        },
+        {
+          "id": "Q-POR-11-004-02",
+          "optionComments": [
+            "Incorreta. Isto retoma a situação de o relatório ter atrasado, já enunciada. O emprego é anafórico no contexto, independentemente da preferência normativa entre isto e isso.",
+            "Correta. Isto anuncia a orientação ainda não apresentada, especificada depois dos dois-pontos: a numeração dos anexos. Trata-se de referência catafórica.",
+            "Incorreta. Isso recupera o fato anterior de o formulário ter chegado. A informação antecede o pronome, em vez de ser anunciada por ele.",
+            "Incorreta. Aquilo remete à mudança mencionada ou a um referente contextual anterior; a frase não fornece uma explicação posterior que especifique o demonstrativo."
+          ],
+          "explanation": "Anáfora recupera informação anterior; catáfora antecipa um referente ou conteúdo que será especificado posteriormente. Em Considere isto: os anexos deverão ser numerados, o demonstrativo aponta para a oração seguinte. Os dois-pontos ajudam a explicitar a relação.",
+          "notaEditorial": "Revisão individualizada de análise gramatical, semântica ou discursiva conforme o enunciado; gabarito preservado."
+        },
+        {
+          "id": "Q-POR-12-005-02",
+          "optionComments": [
+            "Incorreta. Chegou está no pretérito perfeito do indicativo, e protocolamos pode ter leitura presente ou passada. A condição é formulada a respeito de uma possível ocorrência passada, sem a correlação modal pedida.",
+            "Incorreta. Chegar é futuro do subjuntivo e protocolaremos é futuro do presente. A construção apresenta condição futura aberta, não a hipótese modalmente distanciada solicitada.",
+            "Correta. Chegasse é pretérito imperfeito do subjuntivo e protocolaríamos é futuro do pretérito do indicativo. A correlação apresenta uma consequência dependente de hipótese não afirmada como fato.",
+            "Incorreta. Quando introduz relação temporal, e chega e protocolamos estão no presente do indicativo, com leitura habitual ou geral. Não há a correlação hipotética distanciada solicitada."
+          ],
+          "explanation": "A correlação entre pretérito imperfeito do subjuntivo e futuro do pretérito é típica de hipóteses modalmente distanciadas: se chegasse, protocolaríamos. Não significa necessariamente impossibilidade. A condição futura aberta usa frequentemente futuro do subjuntivo e futuro do presente.",
+          "notaEditorial": "Revisão individualizada de análise gramatical, semântica ou discursiva conforme o enunciado; gabarito preservado."
+        },
+        {
+          "id": "Q-POR-15-004-02",
+          "optionComments": [
+            "Incorreta. Duas é numeral cardinal que quantifica respostas e integra o sujeito. Não indica circunstância da chegada.",
+            "Correta. Cedo modifica chegaram e situa temporalmente o acontecimento. Por isso exerce função de adjunto adverbial de tempo.",
+            "Incorreta. Detalhadas caracteriza o substantivo respostas dentro do sujeito, funcionando como adjunto adnominal, não como modificador temporal do verbo.",
+            "Incorreta. As é artigo definido que determina respostas e integra seu grupo nominal. Não exprime circunstância do predicado."
+          ],
+          "explanation": "Adjuntos adnominais acompanham o núcleo nominal e o determinam ou caracterizam; adjuntos adverbiais acrescentam circunstâncias ao predicado. Em As duas respostas detalhadas chegaram cedo, artigo, numeral e adjetivo integram o sujeito, enquanto cedo exprime tempo da chegada.",
+          "notaEditorial": "Revisão individualizada de análise gramatical, semântica ou discursiva conforme o enunciado; gabarito preservado."
+        },
+        {
+          "id": "Q-POR-22-002-02",
+          "optionComments": [
+            "Incorreta. A primeira frase é passiva analítica, pois os editais recebem a ação e foram publicados contém auxiliar ser e particípio. A segunda é ativa, e apenas a terceira está corretamente classificada.",
+            "Incorreta. A primeira é passiva analítica, mas a segunda tem sujeito agente a instituição e é ativa. A terceira contém se apassivador, não voz ativa.",
+            "Correta. Foram publicados é construção passiva analítica com sujeito paciente; publicou tem sujeito agente e voz ativa; publicaram-se apresenta se apassivador e concordância com os editais.",
+            "Incorreta. A primeira emprega auxiliar e particípio, não se apassivador. A segunda é corretamente ativa, mas a terceira é passiva sintética, não analítica."
+          ],
+          "explanation": "Na voz ativa, o sujeito exerce a ação; na passiva, é paciente. A passiva analítica forma-se aqui com ser e particípio e agente expresso. A sintética emprega verbo transitivo direto e se apassivador, concordando com o sujeito paciente plural os editais. A ordem é 2–1–3.",
+          "notaEditorial": "Revisão individualizada de análise gramatical, semântica ou discursiva conforme o enunciado; gabarito preservado."
+        },
+        {
+          "id": "Q-POR-23-002-02",
+          "optionComments": [
+            "Incorreta. I é válida, mas II também permite leitura paradoxal pela tensão entre alegria e dor; III admite atenuação eufemística para a morte no contexto indicado.",
+            "Incorreta. I e II estão corretamente classificadas, mas III também pode ser eufemismo: a expressão evita nomear diretamente o falecimento.",
+            "Incorreta. II e III são plausíveis no contexto, mas I também exemplifica antítese, ao aproximar comemorar e lamentar como ações de sentido oposto.",
+            "Correta. I contrapõe ações por antítese; II aproxima ideias aparentemente incompatíveis em construção paradoxal; III pode suavizar a referência à morte por eufemismo."
+          ],
+          "explanation": "Antítese aproxima ideias contrastantes; paradoxo associa sentidos aparentemente contraditórios em uma formulação interpretável; eufemismo atenua uma expressão considerada dolorosa ou desagradável. As classificações II e III dependem da leitura contextual, expressamente admitida no enunciado. As três proposições são válidas.",
+          "notaEditorial": "Revisão individualizada de análise gramatical, semântica ou discursiva conforme o enunciado; gabarito preservado."
+        }
+      ]
     }
   ]
 }
