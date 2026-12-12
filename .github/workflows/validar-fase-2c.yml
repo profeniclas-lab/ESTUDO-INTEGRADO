@@ -2,7 +2,7 @@ name: Validar Fase 2C
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, fase-3a-validacao]
     paths:
       - 'index.html'
       - 'js/app.js'
@@ -19,7 +19,12 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
+      # Testes históricos 2C exigem o catálogo de 27 módulos e uma disciplina.
+      # O catálogo integrado atual é verificado pelo workflow cumulativo 2E.4/2F/3A.
       - uses: actions/checkout@v4
+        with:
+          ref: 4c2c64b95d165e5ffd2ef549596850c7956c8050
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: '22'

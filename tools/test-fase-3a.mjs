@@ -19,7 +19,9 @@ for(const p of htmls){
  const scripts=s=>[...s.matchAll(/<script\b[^>]*>[\s\S]*?<\/script>/g)].map(m=>m[0]);
  assert.deepEqual(scripts(after),scripts(before),p);
 }
-const allowed=new Set([...Object.keys(SHELL_3A),'tools/guard-fase-3a.mjs','tools/guard-fase-2e4.mjs','tools/guard-fase-2f.mjs','tools/test-fase-3a.mjs','tools/browser-fase-3a.mjs','.github/workflows/validar-fase-2e4-1-branch.yml','docs/fase-3a/PLANEJAMENTO.md','docs/fase-3a/AUDITORIA-3A1-3A2.md']);
+const allowed=new Set([...Object.keys(SHELL_3A),'tools/guard-fase-3a.mjs','tools/guard-fase-2e4.mjs','tools/guard-fase-2f.mjs','tools/test-fase-3a.mjs','tools/browser-fase-3a.mjs','.github/workflows/validar-fase-2e4-1-branch.yml','.github/workflows/validar-fase-2c.yml','docs/fase-3a/PLANEJAMENTO.md','docs/fase-3a/AUDITORIA-3A1-3A2.md']);
+assert.match(fs.readFileSync('.github/workflows/validar-fase-2c.yml','utf8'),/ref: 4c2c64b95d165e5ffd2ef549596850c7956c8050/);
+for(const p of ['tests/fase-2c.test.mjs','tests/fase-2c-browser.mjs'])assert.equal(git('rev-parse',BASE_3A+':'+p),git('rev-parse','HEAD:'+p),p);
 const diff=git('diff','--name-only',BASE_3A,'HEAD').split('\n').filter(Boolean);
 const status=git('diff','--name-status',BASE_3A,'HEAD').split('\n').filter(Boolean);
 for(const row of status)assert.match(row,/^[AM]\t/,'Exclusão/renomeação não autorizada: '+row);
