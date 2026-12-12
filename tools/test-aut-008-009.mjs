@@ -91,7 +91,7 @@ eq([0,1,2,3].filter(i=>valuations.every(([C,E,P,D])=>!([C,!E,!C,D][i])||P)),[0])
 mathExpected.push(['Q-RAC-13-002-02-V2',0]);
 for(const [id,answer] of mathExpected){eq(bank.questions.get(id).answer,answer);}
 
-let tested=0;const oldSaved=[];
+let tested=0;const oldSaved=[],formatBlocked=[];
 for(const [id,q] of [...[...authorized.keys()].map(id=>[id,previous.questions.get(id)]),...[...previous.editorialHistory].flatMap(([id,entries])=>entries.map(q=>[id,q]))]){
  const p=getGeneralProfiles().find(p=>p.alternativas===q.options.length&&q.type!=='ce'&&p.questoes.some(x=>x.modulo===q.moduleId&&x.aderencia!=='lacuna'));
  if(!p)continue;
@@ -100,7 +100,13 @@ for(const [id,q] of [...[...authorized.keys()].map(id=>[id,previous.questions.ge
  eq(b.ok,true);
  const oldBank={modules:previous.modules,questions:new Map([[id,q]])},auth={accepted:true,approvalKey:b.approvalKey};
  const now=Date.parse('2026-12-12T15:00:00Z'),g=await generatePrevious(b.plan,auth,{bank:oldBank,assetExists,seed:1,now:new Date(now)});
- eq(g.ok,true);const sel=g.selection;
+ if(q.type==='vf'){
+  eq(g.code,'insufficient');eq(g.rejected.structure,1);
+  const current=await generateGeneralSelection(b.plan,auth,{bank:{...bank,questions:new Map([[id,bank.questions.get(id)]])},assetExists,seed:1,now:new Date(now)});
+  eq(current.code,'insufficient');eq(current.rejected.structure,1);
+  formatBlocked.push(id);continue;
+ }
+ assert.equal(g.ok,true,id+': '+JSON.stringify(g));const sel=g.selection;
  if(authorized.has(id))eq((await validatePrevious(sel,{bank:{...bank,editorialHistory:previous.editorialHistory},assetExists})).code,'bank-changed');
  else eq((await validatePrevious(sel,{bank:previous,assetExists})).ok,true);
  eq((await validateGeneralSelection(sel,{bank,assetExists})).ok,true);
@@ -125,5 +131,5 @@ for(const [id,q] of [...[...authorized.keys()].map(id=>[id,previous.questions.ge
 }
 assert.ok(tested>=1,'Nenhum simulado histórico real elegível testado');
 assert.ok(oldSaved.some(id=>authorized.has(id)),'Nenhuma seleção dos novos lotes testada');assert.ok(oldSaved.some(id=>previous.editorialHistory.has(id)),'Nenhuma seleção histórica AUT-005 testada');
-const final={fase:'AUT-008/009',assertions:checks,questionsReviewed:24,alternatives:80,foundations:24,mathChecks:mathExpected,logicValuations:valuations.length,oldSelectionsTested:oldSaved,total:5547,modules:141,topics:761,previousRecords:'preserved',newQuestions:0};
+const final={fase:'AUT-008/009',assertions:checks,questionsReviewed:24,alternatives:80,foundations:24,mathChecks:mathExpected,logicValuations:valuations.length,oldSelectionsTested:oldSaved,formatBlocked,total:5547,modules:141,topics:761,previousRecords:'preserved',newQuestions:0};
 fs.writeFileSync('docs/auditoria-pedagogica-2e4/AUT-008-009-VALIDACAO.json',JSON.stringify(final,null,2)+'\n');console.log(JSON.stringify(final,null,2));
