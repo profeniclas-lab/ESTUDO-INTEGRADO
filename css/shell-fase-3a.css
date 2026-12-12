@@ -57,3 +57,8 @@
 .global-xp-text { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 .global-xp-slot[data-xp-status="partial"] .global-xp-value,
 .global-xp-slot[data-xp-status="unavailable"] .global-xp-value { color: #fff; }
+
+/* 3A.4: link de acesso à jornada geral. */
+a.global-xp-slot {text-decoration:none}
+a.global-xp-slot:hover {background:rgba(255,255,255,.22)}
+a.global-xp-slot:focus-visible {outline:2px solid #f7d38b;outline-offset:3px}

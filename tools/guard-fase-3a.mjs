@@ -4,15 +4,21 @@ import {execFileSync} from 'node:child_process';
 // Se o shell evoluir, versionar uma autorização específica e testes adicionais.
 export const BASE_3A = '668e0f6eb49acc918510a50d324bf1a28b33ff92';
 // Autorização adicional explícita da entrega 3A.3 (checkpoint c4091c65986cf474722d04d3dbc4cfb5093d5f9a).
+// 3A.4: autorização exata adicional, checkpoint ebf5416cd911562bf79bfa86e682c34e58ec2f30.
 export const SHELL_3A = Object.freeze({
-  "index.html": "860438c7ada65d88b427053ea61026332434d6be",
-  "disciplinas/pt/index.html": "2505f1963eb02b59aa583033b2ed78eaa4b38988",
-  "disciplinas/inf/index.html": "8d72b47dc6ed99152288a54a411d53b960e5762b",
-  "disciplinas/const/index.html": "b07b5732913246d889a3e5f188197efbcbd25489",
-  "disciplinas/mat/index.html": "c2ac10d6d58128e29cfa14d5cc5e4fa9b4dca1fa",
-  "css/shell-fase-3a.css": "56b55f98b858a3017d791a8e3c38c723e55456cf",
+  "index.html": "81a1cc4d5391e0ffc5b9684161ef31a4cadd8623",
+  "disciplinas/pt/index.html": "d3c1fc196fd4ec7560d12b91167201a5286b1d0c",
+  "disciplinas/inf/index.html": "4495e15b412dc5e6a021786e853d5ce1d968da97",
+  "disciplinas/const/index.html": "b8e4123d5b0f42be599bd75b343e2516424f171f",
+  "disciplinas/mat/index.html": "6244c5d6398a494ec63e8e2c8fd70e3dfd2a6396",
+  "css/shell-fase-3a.css": "dcb71a9cbb0b742db68d9fcc0aff087bbefda681",
   "js/integrado/global-progress.js": "afcd8931d5d151ecdf43dd315ebd52f448f90f5c",
-  "js/integrado/global-xp-header.js": "8a002d2a780b64b14a21d9423d7e1f0232be0727"
+  "js/integrado/global-xp-header.js": "80f4d877410904237ff4d463da47f45f9dfa3de0",
+  "js/features/study-context-ui.js": "0536038ad03abde3a351698d368f7a8794bdd692",
+  "jornada-geral.html": "30c9231031dcf20bea80bce0099292b095786ac1",
+  "css/jornada-geral.css": "58b6b67a8dabb1c3930bd6dcb69223099aea337e",
+  "js/integrado/global-journey.js": "68d669f37400af694ce13e954850c0d478a90935",
+  "js/integrado/global-journey-page.js": "e7286ab75cee79f37092f44a9747481000b6e5fe"
 });
 export function isAuthorizedShell3A(path) {
   if (!Object.hasOwn(SHELL_3A,path)) return false;

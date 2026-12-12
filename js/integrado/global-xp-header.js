@@ -14,10 +14,10 @@ function display(s){
  const signature=[s.status,text,number,title].join('|');
  if(signature===lastSignature)return;
  lastSignature=signature;
- slot.dataset.xpStatus=s.status;slot.title=title;
+ slot.dataset.xpStatus=s.status;slot.title=title+(slot.tagName==='A'?' · Abrir Minha Jornada Geral':'');
  label.textContent=text;value.textContent=number;
  // O texto visível indica parcialidade; o nome acessível informa a cobertura.
- slot.setAttribute('aria-label',title);
+ slot.setAttribute('aria-label',slot.title);
 }
 async function refresh(){
  if(!slot||!value||!label)return;
