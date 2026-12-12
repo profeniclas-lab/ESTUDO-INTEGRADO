@@ -41428,6 +41428,1294 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-067",
+      "disciplina": "mat",
+      "modulos": [
+        "RAC-01",
+        "RAC-02"
+      ],
+      "arquivos": [
+        "disciplinas/mat/js/data/expansao-2f/dif-067.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-RAC-01-01",
+          "id": "Q-RAC-01-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "x=3 testemunha 2; x=−3 refuta 4; 7 mod 2=1. Classificação linguística revisada.",
+              "distratores": "Incorreta. A expressão 1 mantém x livre e não tem valor lógico único; a expressão 5 também é fechada e falsa. | Incorreta. A expressão 4 possui quantificador universal e é fechada, mesmo sendo refutada pelo inteiro negativo −3. | Correta. Os quantificadores fecham 2 e 4; 5 é declarativa. O inteiro −3 refuta 4 e sete não é par. | Incorreta. A sentença 1 depende da atribuição de x, enquanto 3 é uma instrução, não uma afirmação verdadeira ou falsa. | Incorreta. A expressão 3 é imperativa e não possui valor lógico; a universal 4 é falsa por contraexemplo.",
+              "explicacoes": "Uma proposição fechada declara algo com valor verdadeiro ou falso. Em 1, x permanece livre; 3 é uma ordem. Em 2, x está ligado por existência: 3 é testemunha. Em 4, o universal é falso porque −3 satisfaz a hipótese e não é positivo. A afirmação 5 é falsa, mas continua proposição. Desafio: Falso: −2 é contraexemplo.",
+              "metodologia": "Referências consultadas Q-REAL-RAC-L06-0001; calibração Q-REAL-RAC-L04-0002; estratégia diferenciacao; Diferenciar conceitos próximos.",
+              "dificuldade": "Demanda editorial Diferenciar conceitos próximos; Confundir ordem ou expressão aberta com afirmação falsa. Primeiro classifique a forma linguística, depois procure testemunhas ou contraexemplos. Sem calibração psicométrica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre 28 propostas 0.3250; triagem cumulativa no CI.",
+              "curriculo": "RAC-01-001 — Sentenças abertas, fechadas e não proposições; Variável livre torna a sentença aberta; quantificação sobre domínio especificado pode fechá-la. Falsidade não elimina a natureza proposicional."
+            },
+            "resolucaoIndependente": "x=3 testemunha 2; x=−3 refuta 4; 7 mod 2=1. Classificação linguística revisada.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Triagem lexical interna; referências Q-REAL-RAC-L06-0001, calibração Q-REAL-RAC-L04-0002; comparação cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-01-001: Proposição é uma sentença declarativa com valor lógico determinado (V ou F); sentença aberta depende de uma variável sem valor especificado.. Variável livre torna a sentença aberta; quantificação sobre domínio especificado pode fechá-la. Falsidade não elimina a natureza proposicional.",
+            "solucaoDesafio": "Falso: −2 é contraexemplo.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração computacional das valorações ou domínio finito quando aplicável; sem revisão humana externa ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-01-02",
+          "id": "Q-RAC-01-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Tabela da fórmula: VFVVVFVF; demais fórmulas têm colunas diferentes.",
+              "distratores": "Incorreta. Um único registro pode reunir diversas afirmações independentes; a unidade textual não define a atomicidade lógica. | Incorreta. Essa fórmula exige p mesmo quando r é verdadeiro, contrariando o escopo externo da disjunção estipulado. | Incorreta. A fórmula exige r e aceita p ou não q, invertendo as funções dos conectivos internos e externos. | Incorreta. A conjunção tripla exige q verdadeiro, embora o enunciado negue expressamente a fotografia do selo. | Correta. A adversativa funciona como conjunção e a negação incide em q; a disjunção externa permite r isoladamente.",
+              "explicacoes": "O trecho adversativo é p∧¬q. Como o enunciado fixa o escopo do ou, a composição completa é (p∧¬q)∨r. Existem três átomos distintos; a negação não cria um átomo adicional. Por exemplo, p=F, q=V, r=V torna a fórmula verdadeira. Desafio: Dois: p e q.",
+              "metodologia": "Referências consultadas Q-REAL-RAC-L01-0001; calibração Q-REAL-RAC-L04-0002; estratégia aplicacao; Aplicar em contexto inédito.",
+              "dificuldade": "Demanda editorial Aplicar em contexto inédito; Contar verbos ou frases em vez dos átomos e ignorar escopo. Marque o conectivo principal antes de formalizar. Sem calibração psicométrica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre 28 propostas 0.3250; triagem cumulativa no CI.",
+              "curriculo": "RAC-01-002 — Proposições simples e compostas; Atomicidade depende do vocabulário formal adotado; mas tem força veritativa de e em lógica clássica."
+            },
+            "resolucaoIndependente": "Tabela da fórmula: VFVVVFVF; demais fórmulas têm colunas diferentes.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Triagem lexical interna; referências Q-REAL-RAC-L01-0001, calibração Q-REAL-RAC-L04-0002; comparação cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-01-002: Proposição simples não é formada pela ligação lógica de outras proposições; composta usa conectivos entre proposições.. Atomicidade depende do vocabulário formal adotado; mas tem força veritativa de e em lógica clássica.",
+            "solucaoDesafio": "Dois: p e q.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração computacional das valorações ou domínio finito quando aplicável; sem revisão humana externa ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-01-03",
+          "id": "Q-RAC-01-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Valorações admissíveis: [[true,false],[false,true]]",
+              "distratores": "Correta. As hipóteses deixam apenas os casos VF e FV; em ambos a negação de q coincide com p. | Incorreta. Negar o item exigiria uma valoração admissível com p diferente de não q, mas nenhuma das duas possibilidades permite isso.",
+              "explicacoes": "Se p∨q é verdadeira, ao menos uma é V. A falsidade de p∧q impede VV. Restam p,q=V,F ou F,V. No primeiro, ¬q=V; no segundo, ¬q=F. Assim p↔¬q é verdadeira nos dois casos, sem que p e ¬p possam ser simultaneamente verdadeiras. Desafio: Verdadeiro.",
+              "metodologia": "Referências consultadas Q-REAL-RAC-L01-0009; calibração Q-REAL-RAC-L04-0002; estratégia condicoes; Analisar condições, limites ou casos-limite.",
+              "dificuldade": "Demanda editorial Analisar condições, limites ou casos-limite; Confundir a falsidade da conjunção com a falsidade de ambos os átomos. Filtre as valorações pelas duas premissas. Sem calibração psicométrica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre 28 propostas 0.3250; triagem cumulativa no CI.",
+              "curriculo": "RAC-01-003 — Valores lógicos e princípio da não contradição; Bivalência e não contradição impõem valores opostos a uma proposição e à sua negação; disjunção exclusiva seleciona valores diferentes."
+            },
+            "resolucaoIndependente": "Valorações admissíveis: [[true,false],[false,true]]",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Triagem lexical interna; referências Q-REAL-RAC-L01-0009, calibração Q-REAL-RAC-L04-0002; comparação cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-01-003: Na lógica clássica, p assume V ou F; p ∧ ¬p é sempre F e p ∨ ¬p é sempre V.. Bivalência e não contradição impõem valores opostos a uma proposição e à sua negação; disjunção exclusiva seleciona valores diferentes.",
+            "solucaoDesafio": "Verdadeiro.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração computacional das valorações ou domínio finito quando aplicável; sem revisão humana externa ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-01-04",
+          "id": "Q-RAC-01-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "II: FFFV; III: r→q diverge de q→r em valores opostos.",
+              "distratores": "Incorreta. A primeira está correta, mas a segunda também, pois nem uma nem outra equivale à falsidade da disjunção. | Incorreta. A segunda procede; a terceira troca antecedente e consequente, além de deixar de incluir a primeira correta. | Incorreta. A terceira é falsa: a assinatura é a consequência da condição expressa pelo acesso concedido, isto é, r→q. | Correta. Somente se indica condição necessária e nem...nem nega ambas; na terceira frase o acesso é antecedente. | Incorreta. As duas primeiras formalizações são válidas, mas a terceira representa a recíproca do enunciado natural proposto.",
+              "explicacoes": "I: r somente se p exige r→p. II: ¬p∧¬q equivale a ¬(p∨q), por De Morgan. III: q se r significa r→q, não q→r. Quando r=V e q=F, a fórmula proposta na III é verdadeira, mas a frase corretamente formalizada é falsa. Desafio: q→p.",
+              "metodologia": "Referências consultadas Q-REAL-RAC-L01-0005; calibração Q-REAL-RAC-L01-0004; estratégia afirmacoes; Julgar proposições parcialmente corretas.",
+              "dificuldade": "Demanda editorial Julgar proposições parcialmente corretas; Inverter a direção da implicação ao ler a ordem das palavras. Reescreva cada condicional na forma se antecedente, então consequente. Sem calibração psicométrica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre 28 propostas 0.3250; triagem cumulativa no CI.",
+              "curriculo": "RAC-01-004 — Representação simbólica de proposições; Se introduz condição suficiente; somente se introduz condição necessária; escopo da negação depende dos parênteses."
+            },
+            "resolucaoIndependente": "II: FFFV; III: r→q diverge de q→r em valores opostos.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Triagem lexical interna; referências Q-REAL-RAC-L01-0005, calibração Q-REAL-RAC-L01-0004; comparação cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-01-004: Letras p,q,r identificam declarações; ¬ nega, ∧ conjuga, ∨ disjunge, → condiciona e ↔ indica bicondicional.. Se introduz condição suficiente; somente se introduz condição necessária; escopo da negação depende dos parênteses.",
+            "solucaoDesafio": "q→p.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração computacional das valorações ou domínio finito quando aplicável; sem revisão humana externa ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-01-05",
+          "id": "Q-RAC-01-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Coluna interna VVVFFFFF; quatro alternativas divergentes.",
+              "distratores": "Correta. O registro é necessário em qualquer liberação; lacre ou identificação, inclusive ambos, satisfazem a condição adicional. | Incorreta. Nessa expressão, identificação verdadeira dispensa registro, contrariando o requisito que vale em todas as hipóteses. | Incorreta. A disjunção externa deixa o registro sozinho bastar, apesar de a regra exigir também lacre ou identificação. | Incorreta. A conjunção tripla exige simultaneamente lacre e identificação, embora a norma aceite apenas uma dessas duas condições. | Incorreta. A negação da disjunção exige ausência simultânea de lacre e identificação, justamente o oposto da condição exigida.",
+              "explicacoes": "Registro e pelo menos uma das condições alternativas são conjuntamente necessários e suficientes. A expressão interna é R∧(L∨I), e a equivalência com S formaliza as duas direções. As quatro combinações possíveis de L e I são FF, FV, VF e VV; apenas FF é rejeitada quando R=V. Desafio: V.",
+              "metodologia": "Referências consultadas Q-REAL-RAC-L01-0007; calibração Q-REAL-RAC-L01-0004; estratégia interpretacao; Interpretar efeitos ou detalhes discretos.",
+              "dificuldade": "Demanda editorial Interpretar efeitos ou detalhes discretos; Ler a segunda condição como exceção à obrigatoriedade de registro. Teste registro falso e identificação verdadeira. Sem calibração psicométrica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre 28 propostas 0.3250; triagem cumulativa no CI.",
+              "curriculo": "RAC-01-005 — Leitura de enunciados sem ambiguidades; Escopo de ou inclusivo e de e deve ser definido explicitamente; bicondicional expressa necessidade e suficiência simultâneas."
+            },
+            "resolucaoIndependente": "Coluna interna VVVFFFFF; quatro alternativas divergentes.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Triagem lexical interna; referências Q-REAL-RAC-L01-0007, calibração Q-REAL-RAC-L01-0004; comparação cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-01-005: Linguagem natural pode ser vaga; a formalização exige declarar proposições, conectivo, escopo e sentido de “ou”.. Escopo de ou inclusivo e de e deve ser definido explicitamente; bicondicional expressa necessidade e suficiência simultâneas.",
+            "solucaoDesafio": "V.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração computacional das valorações ou domínio finito quando aplicável; sem revisão humana externa ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-01-06",
+          "id": "Q-RAC-01-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Enumeração FVFF",
+              "distratores": "Incorreta. Uma expressão aberta não recebe falsidade global sem fixação de n; B falha, por exemplo, quando n=0. | Incorreta. A não está fechada por quantificador, e a existência de n=1 demonstra que C não é falsa. | Correta. A tem variável livre; somente n=1 satisfaz a condição, refutando B e confirmando C; D é pergunta. | Incorreta. C é verdadeira porque há testemunha no domínio; uma pergunta não afirma algo avaliável em V ou F. | Incorreta. D solicita uma informação em vez de declarar uma propriedade; B é falsa porque nem todos os elementos satisfazem A.",
+              "explicacoes": "Para n=0,1,2,3, os valores n+2 são 2,3,4,5. Só 3 é múltiplo de 3, quando n=1. Portanto a sentença aberta admite valores diferentes; o universal é falso e o existencial é verdadeiro. A interrogativa D não possui valor lógico. Desafio: Sim; não.",
+              "metodologia": "Referências consultadas Q-REAL-RAC-L04-0006; calibração Q-REAL-RAC-L04-0002; estratégia integracao; Integrar conceitos em etapas.",
+              "dificuldade": "Demanda editorial Integrar conceitos em etapas; Confundir existência de contraexemplo com inexistência de testemunha. Enumere domínios finitos para verificar ambos os quantificadores. Sem calibração psicométrica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre 28 propostas 0.3250; triagem cumulativa no CI.",
+              "curriculo": "RAC-01-001 — Sentenças abertas, fechadas e não proposições; Quantificadores avaliam uma propriedade em um domínio; universal exige todos, existencial exige pelo menos um."
+            },
+            "resolucaoIndependente": "Enumeração FVFF",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Triagem lexical interna; referências Q-REAL-RAC-L04-0006, calibração Q-REAL-RAC-L04-0002; comparação cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-01-001: Proposição é uma sentença declarativa com valor lógico determinado (V ou F); sentença aberta depende de uma variável sem valor especificado.. Quantificadores avaliam uma propriedade em um domínio; universal exige todos, existencial exige pelo menos um.",
+            "solucaoDesafio": "Sim; não.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração computacional das valorações ou domínio finito quando aplicável; sem revisão humana externa ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-01-07",
+          "id": "Q-RAC-01-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Coluna FFVFVFVF; demais opções divergem.",
+              "distratores": "Incorreta. A fórmula possui três átomos e conectivos, portanto não é simples; além disso, afirma b necessariamente. | Incorreta. Essa fórmula proíbe luz e sirene individualmente, enquanto a frase proíbe apenas a ocorrência simultânea das duas. | Incorreta. A negação externa admite c falso, embora o enunciado declare explicitamente que o painel registrou falha. | Incorreta. A expressão afirma a ocorrência simultânea e nega o registro, invertendo ambas as informações declaradas no enunciado. | Correta. A negação abrange o evento simultâneo, e entretanto acrescenta c por conjunção; a declaração é composta.",
+              "explicacoes": "A expressão 'não ocorreu simultaneamente' nega a conjunção a∧b. O segmento posterior afirma c, de modo que a fórmula é ¬(a∧b)∧c. Quando a=V, b=F, c=V, ela é verdadeira, sem exigir que a também seja falsa. Desafio: V.",
+              "metodologia": "Referências consultadas Q-REAL-RAC-L01-0003; calibração Q-REAL-RAC-L04-0002; estratégia caso; Resolver situação-problema e justificar escolha.",
+              "dificuldade": "Demanda editorial Resolver situação-problema e justificar escolha; Distribuir a negação como se negar simultaneidade exigisse negar cada evento. Agrupe o evento negado antes de acrescentar outras condições. Sem calibração psicométrica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre 28 propostas 0.3250; triagem cumulativa no CI.",
+              "curriculo": "RAC-01-002 — Proposições simples e compostas; Negação de composto preserva os átomos originais; o escopo da negação determina quais combinações são admitidas."
+            },
+            "resolucaoIndependente": "Coluna FFVFVFVF; demais opções divergem.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Triagem lexical interna; referências Q-REAL-RAC-L01-0003, calibração Q-REAL-RAC-L04-0002; comparação cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-01-002: Proposição simples não é formada pela ligação lógica de outras proposições; composta usa conectivos entre proposições.. Negação de composto preserva os átomos originais; o escopo da negação determina quais combinações são admitidas.",
+            "solucaoDesafio": "V.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração computacional das valorações ou domínio finito quando aplicável; sem revisão humana externa ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-02-01",
+          "id": "Q-RAC-02-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Negação: VVFVVVVV",
+              "distratores": "Incorreta. Essa conjunção exige que os três requisitos falhem simultaneamente; basta apenas uma falha para negar a regra. | Correta. Qualquer requisito violado basta para falsificar a conjunção: falta de documento, duplicidade ou prazo não vigente. | Incorreta. Essa disjunção é verdadeira inclusive quando todos os requisitos originais são atendidos, não sendo a negação. | Incorreta. O termo central deveria ser q, pois negar a exigência de ausência de duplicidade significa afirmar duplicidade. | Incorreta. A expressão exige r verdadeiro, mas a regra também falha quando o prazo não está vigente.",
+              "explicacoes": "Negue toda a regra: ¬(p∧¬q∧r)=¬p∨¬¬q∨¬r=¬p∨q∨¬r. A regra é verdadeira somente em p=V,q=F,r=V; sua negação é falsa exatamente nessa valoração e verdadeira nas sete demais. Desafio: p∨¬q.",
+              "metodologia": "Referências consultadas Q-REAL-RAC-L01-0006; calibração Q-REAL-RAC-L04-0002; estratégia diferenciacao; Diferenciar conceitos próximos.",
+              "dificuldade": "Demanda editorial Diferenciar conceitos próximos; Negar apenas parte dos requisitos ou preservar o conectivo e. Procure a única valoração em que a conjunção original é verdadeira. Sem calibração psicométrica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre 28 propostas 0.3250; triagem cumulativa no CI.",
+              "curriculo": "RAC-02-001 — Negação e conjunção; De Morgan transforma negação de conjunção em disjunção de negações; dupla negação restaura o átomo."
+            },
+            "resolucaoIndependente": "Negação: VVFVVVVV",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Triagem lexical interna; referências Q-REAL-RAC-L01-0006, calibração Q-REAL-RAC-L04-0002; comparação cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-02-001: ¬p troca V↔F. p∧q só é V quando p=V e q=V. Pela lei de De Morgan, ¬(p∧q)=¬p∨¬q.. De Morgan transforma negação de conjunção em disjunção de negações; dupla negação restaura o átomo.",
+            "solucaoDesafio": "p∨¬q.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração computacional das valorações ou domínio finito quando aplicável; sem revisão humana externa ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-02-02",
+          "id": "Q-RAC-02-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Coluna VFVVVVVF; V=6.",
+              "distratores": "Incorreta. A expressão está correta, porém contar somente as quatro valorações com r verdadeiro omite outras duas admissíveis. | Incorreta. A disjunção inclusiva dos certificados aceita os dois simultaneamente mesmo com r falso, aumentando a contagem para sete. | Incorreta. A conjunção com r torna a autorização obrigatória e admite somente dois casos, não cinco como indicado. | Correta. Com r verdadeiro há quatro casos aceitos; com r falso há dois casos de certificados diferentes, total seis. | Incorreta. Sete seria a contagem da união inclusiva dos três átomos, mas os dois certificados juntos sem autorização são proibidos.",
+              "explicacoes": "A regra é (p⊕q)∨r, em que ⊕ é ou exclusivo. Se r=V, a disjunção é V em quatro combinações de p,q. Se r=F, somente VF e FV são aceitas. Logo 6 de 8 valorações satisfazem a expressão. A disjunção inclusiva p∨q aceitaria também VV. Desafio: Duas.",
+              "metodologia": "Referências consultadas Q-REAL-RAC-L01-0006; calibração Q-REAL-RAC-L04-0002; estratégia aplicacao; Aplicar em contexto inédito.",
+              "dificuldade": "Demanda editorial Aplicar em contexto inédito; Aplicar exclusividade também à autorização ou trocar os dois tipos de ou. Separe os casos pelo valor da condição especial. Sem calibração psicométrica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre 28 propostas 0.3250; triagem cumulativa no CI.",
+              "curriculo": "RAC-02-002 — Disjunção inclusiva e exclusiva; Ou exclusivo é verdadeiro para valores distintos; ou inclusivo é verdadeiro quando pelo menos um membro é verdadeiro."
+            },
+            "resolucaoIndependente": "Coluna VFVVVVVF; V=6.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Triagem lexical interna; referências Q-REAL-RAC-L01-0006, calibração Q-REAL-RAC-L04-0002; comparação cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-02-002: p∨q (inclusiva) é F somente com (F,F); p⊕q (exclusiva) é V quando os valores são diferentes.. Ou exclusivo é verdadeiro para valores distintos; ou inclusivo é verdadeiro quando pelo menos um membro é verdadeiro.",
+            "solucaoDesafio": "Duas.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração computacional das valorações ou domínio finito quando aplicável; sem revisão humana externa ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-02-03",
+          "id": "Q-RAC-02-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Valoração admissível [[false,false,true]]",
+              "distratores": "Correta. Com q falsa, q∧r é falsa; a implicação só pode permanecer verdadeira quando seu antecedente p é falso. | Incorreta. A hipótese de p verdadeiro tornaria o consequente falso e a condicional falsa, contrariando diretamente o valor informado.",
+              "explicacoes": "Como q=F, r=V, a conjunção q∧r=F. A tabela da implicação tem V→F=F e F→F=V. Para a regra ser verdadeira, p deve ser F. A conclusão depende dos valores lógicos e não de relações causais externas. Desafio: Não, pode ser V ou F.",
+              "metodologia": "Referências consultadas Q-REAL-RAC-L01-0006; calibração Q-REAL-RAC-L01-0004; estratégia condicoes; Analisar condições, limites ou casos-limite.",
+              "dificuldade": "Demanda editorial Analisar condições, limites ou casos-limite; Supor que antecedente falso torna a condicional falsa ou exigir causalidade. Substitua primeiro os valores do consequente composto. Sem calibração psicométrica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre 28 propostas 0.3250; triagem cumulativa no CI.",
+              "curriculo": "RAC-02-003 — Condicional: se... então; Na implicação material, antecedente verdadeiro e consequente falso constituem o único caso de falsidade."
+            },
+            "resolucaoIndependente": "Valoração admissível [[false,false,true]]",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Triagem lexical interna; referências Q-REAL-RAC-L01-0006, calibração Q-REAL-RAC-L01-0004; comparação cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-02-003: A condicional p→q equivale a ¬p∨q. Única linha falsa: p=V e q=F.. Na implicação material, antecedente verdadeiro e consequente falso constituem o único caso de falsidade.",
+            "solucaoDesafio": "Não, pode ser V ou F.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração computacional das valorações ou domínio finito quando aplicável; sem revisão humana externa ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-02-04",
+          "id": "Q-RAC-02-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Colunas VVVFFFFV e VVVFFFFV",
+              "distratores": "Incorreta. A primeira é verdadeira, porém a segunda falha quando p é falso, q é verdadeiro e s verdadeiro. | Incorreta. A segunda não procede, pois q pode tornar a disjunção verdadeira mesmo quando s difere de p. | Correta. A bicondicional compara s com a disjunção, não com p isolado; as duas implicações representam as duas direções. | Incorreta. A terceira é verdadeira, mas a primeira também, porque ambos os membros da bicondicional são falsos nesse caso. | Incorreta. A segunda é refutada pela valoração p=F,q=V,s=V, que torna a regra verdadeira apesar dos valores distintos.",
+              "explicacoes": "I é verdadeira porque F↔F=V. II é falsa: s=V,p=F,q=V fornece V↔V=V. III é verdadeira, porque A↔B exige simultaneamente A→B e B→A. A coluna de B coincide com a conjunção das implicações em todas as oito valorações. Desafio: F.",
+              "metodologia": "Referências consultadas Q-REAL-RAC-L01-0006; calibração Q-REAL-RAC-L04-0002; estratégia afirmacoes; Julgar proposições parcialmente corretas.",
+              "dificuldade": "Demanda editorial Julgar proposições parcialmente corretas; Comparar s apenas com um átomo do consequente composto. Avalie o membro inteiro antes de comparar valores. Sem calibração psicométrica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre 28 propostas 0.3250; triagem cumulativa no CI.",
+              "curriculo": "RAC-02-004 — Bicondicional: se e somente se; Bicondicional é verdadeira quando os membros têm o mesmo valor; equivalência com implicações recíprocas vale para membros compostos."
+            },
+            "resolucaoIndependente": "Colunas VVVFFFFV e VVVFFFFV",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Triagem lexical interna; referências Q-REAL-RAC-L01-0006, calibração Q-REAL-RAC-L04-0002; comparação cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-02-004: p↔q equivale a (p→q)∧(q→p) e é V quando p e q têm valores iguais.. Bicondicional é verdadeira quando os membros têm o mesmo valor; equivalência com implicações recíprocas vale para membros compostos.",
+            "solucaoDesafio": "F.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração computacional das valorações ou domínio finito quando aplicável; sem revisão humana externa ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-02-05",
+          "id": "Q-RAC-02-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Coluna VVFFFVFV; alternativas divergentes.",
+              "distratores": "Incorreta. A primeira implicação tornaria o protocolo suficiente para análise, informação que não foi estabelecida no texto. | Incorreta. A disjunção permitiria que uma condição fosse violada desde que a outra fosse verdadeira, contrariando a conjunção textual. | Incorreta. A segunda implicação afirma que toda análise tem prioridade, invertendo a condição expressa pela segunda oração. | Incorreta. A bicondicional adiciona a suficiência do protocolo para análise, embora apenas sua necessidade tenha sido estabelecida. | Correta. Protocolo é necessário para análise; prioridade é suficiente para análise. As duas condições são afirmadas conjuntamente.",
+              "explicacoes": "Análise somente se protocolo: a→p. Se prioridade, então análise: u→a. O conectivo principal é a conjunção. Por exemplo, a=F,p=V,u=F satisfaz a regra, mas não p→a; logo a recíproca e a bicondicional são restrições adicionais. Desafio: Não, u→a é falsa.",
+              "metodologia": "Referências consultadas Q-REAL-RAC-L01-0006; calibração Q-REAL-RAC-L04-0002; estratégia interpretacao; Interpretar efeitos ou detalhes discretos.",
+              "dificuldade": "Demanda editorial Interpretar efeitos ou detalhes discretos; Confundir somente se com se ou acrescentar recíprocas. Separe as orações e localize antecedentes e consequentes. Sem calibração psicométrica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre 28 propostas 0.3250; triagem cumulativa no CI.",
+              "curriculo": "RAC-02-005 — Tradução entre linguagem natural e símbolos; Condição necessária ocupa o consequente; suficiente ocupa o antecedente. Conjunção de regras exige ambas."
+            },
+            "resolucaoIndependente": "Coluna VVFFFVFV; alternativas divergentes.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Triagem lexical interna; referências Q-REAL-RAC-L01-0006, calibração Q-REAL-RAC-L04-0002; comparação cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-02-005: “A se B” representa B→A; “A somente se B” representa A→B; “A se e somente se B” representa A↔B.. Condição necessária ocupa o consequente; suficiente ocupa o antecedente. Conjunção de regras exige ambas.",
+            "solucaoDesafio": "Não, u→a é falsa.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração computacional das valorações ou domínio finito quando aplicável; sem revisão humana externa ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-02-06",
+          "id": "Q-RAC-02-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Coluna FFVFVVVV",
+              "distratores": "Incorreta. A fórmula exige p falso mesmo quando q é falso e r verdadeiro, situação que já satisfaz a expressão original. | Correta. Distribuindo p obtém-se p∧(q∨¬r); a negação desse produto é ¬p∨(¬q∧r) pelas duas leis de De Morgan. | Incorreta. A presença de p positivo torna a alternativa verdadeira quando p=q=V, embora a negação original seja falsa. | Incorreta. O segundo membro mantém a polaridade de q e r ao negar a disjunção, em vez de inverter ambas. | Incorreta. A disjunção tripla troca a conjunção entre não q e r por ou, aceitando casos que deveriam ser rejeitados.",
+              "explicacoes": "Fatore p: (p∧q)∨(p∧¬r)=p∧(q∨¬r). Negue: ¬p∨¬(q∨¬r)=¬p∨(¬q∧r). Se p=F, a condição é sempre V; se p=V, exige q=F e r=V. A verificação cobre todas as oito valorações. Desafio: Tautologia.",
+              "metodologia": "Referências consultadas Q-REAL-RAC-L01-0006; calibração Q-REAL-RAC-L04-0002; estratégia integracao; Integrar conceitos em etapas.",
+              "dificuldade": "Demanda editorial Integrar conceitos em etapas; Manter ou dentro da negação de uma disjunção ou esquecer a dupla negação. Fatore antes de negar quando há fator comum. Sem calibração psicométrica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre 28 propostas 0.3250; triagem cumulativa no CI.",
+              "curriculo": "RAC-02-001 — Negação e conjunção; Distributividade, dupla negação e De Morgan permitem simplificar sem mudar a função de verdade."
+            },
+            "resolucaoIndependente": "Coluna FFVFVVVV",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Triagem lexical interna; referências Q-REAL-RAC-L01-0006, calibração Q-REAL-RAC-L04-0002; comparação cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-02-001: ¬p troca V↔F. p∧q só é V quando p=V e q=V. Pela lei de De Morgan, ¬(p∧q)=¬p∨¬q.. Distributividade, dupla negação e De Morgan permitem simplificar sem mudar a função de verdade.",
+            "solucaoDesafio": "Tautologia.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração computacional das valorações ou domínio finito quando aplicável; sem revisão humana externa ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-02-07",
+          "id": "Q-RAC-02-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Coluna FVVVVVFF",
+              "distratores": "Incorreta. A alternativa bloqueia todos os acionamentos durante inspeção, inclusive quando apenas um sensor está ativo, o que é permitido. | Incorreta. A conjunção com não i bloqueia qualquer sensor durante inspeção, embora a restrição valha apenas para dois ativos. | Incorreta. A disjunção com i aciona o alarme durante inspeção mesmo com os dois sensores inativos, contrariando o requisito inicial. | Correta. A fórmula exige algum sensor ativo e exclui somente a combinação em que inspeção e ambos os sensores são verdadeiros. | Incorreta. Com i falso, essa expressão aciona mesmo quando p e q são falsos, dispensando qualquer sensor ativo.",
+              "explicacoes": "Sem inspeção, p∨q basta. Com inspeção, aceitam-se somente p⊕q. Unificando, (p∨q)∧¬(i∧p∧q). O caso p=q=V,i=V é excluído; quando ambos são F o alarme não aciona em nenhum modo. Desafio: Sim.",
+              "metodologia": "Referências consultadas Q-REAL-RAC-L01-0006; calibração Q-REAL-RAC-L04-0002; estratégia caso; Resolver situação-problema e justificar escolha.",
+              "dificuldade": "Demanda editorial Resolver situação-problema e justificar escolha; Confundir bloqueio de combinação específica com bloqueio total durante inspeção. Teste os quatro casos de sensores para cada modo. Sem calibração psicométrica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre 28 propostas 0.3250; triagem cumulativa no CI.",
+              "curriculo": "RAC-02-002 — Disjunção inclusiva e exclusiva; Restrições condicionais podem ser representadas negando a configuração proibida e mantendo a condição de entrada."
+            },
+            "resolucaoIndependente": "Coluna FVVVVVFF",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Triagem lexical interna; referências Q-REAL-RAC-L01-0006, calibração Q-REAL-RAC-L04-0002; comparação cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-02-002: p∨q (inclusiva) é F somente com (F,F); p⊕q (exclusiva) é V quando os valores são diferentes.. Restrições condicionais podem ser representadas negando a configuração proibida e mantendo a condição de entrada.",
+            "solucaoDesafio": "Sim.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração computacional das valorações ou domínio finito quando aplicável; sem revisão humana externa ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-068",
+      "disciplina": "mat",
+      "modulos": [
+        "RAC-03",
+        "RAC-04"
+      ],
+      "arquivos": [
+        "disciplinas/mat/js/data/expansao-2f/dif-068.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-RAC-03-01",
+          "id": "Q-RAC-03-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Enumeração: VVFV",
+              "distratores": "Incorreta. Essa coluna representa apenas a bicondicional; omite a linha V,F que é recuperada pela conjunção p∧¬q. | Incorreta. Essa coluna torna verdadeira a linha F,V, embora a recíproca seja falsa e p∧¬q também seja falsa. | Correta. As implicações recíprocas formam igualdade de valores, e a disjunção adicional torna verdadeira também a linha V,F. | Incorreta. A linha V,V torna ambas as implicações verdadeiras, portanto a primeira posição não pode ser falsa. | Incorreta. Essa coluna é a de p→q, mas a fórmula dada é falsa em F,V e verdadeira em V,F.",
+              "explicacoes": "Na ordem VV,VF,FV,FF: p→q tem coluna V,F,V,V; q→p tem V,V,F,V. A conjunção tem V,F,F,V. p∧¬q tem F,V,F,F. A disjunção dessas colunas produz V,V,F,V, equivalente a q→p. Desafio: F,F,V,F.",
+              "metodologia": "Referências consultadas Q-REAL-RAC-L02-0006; calibração Q-REAL-RAC-L01-0004; estratégia diferenciacao; Diferenciar conceitos próximos.",
+              "dificuldade": "Demanda editorial Diferenciar conceitos próximos; Trocar as linhas VF e FV ou esquecer a última disjunção. Anote os resultados intermediários e combine linha por linha. Sem calibração psicométrica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre 28 propostas 0.3250; triagem cumulativa no CI.",
+              "curriculo": "RAC-03-001 — Construção de tabelas para duas proposições; Colunas intermediárias devem ser calculadas na mesma ordem; disjunção é verdadeira quando pelo menos um termo é verdadeiro."
+            },
+            "resolucaoIndependente": "Enumeração: VVFV",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Triagem lexical interna; referências Q-REAL-RAC-L02-0006, calibração Q-REAL-RAC-L01-0004; comparação cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-03-001: Para n proposições independentes existem 2^n atribuições de V/F; duas variáveis geram quatro linhas.. Colunas intermediárias devem ser calculadas na mesma ordem; disjunção é verdadeira quando pelo menos um termo é verdadeiro.",
+            "solucaoDesafio": "F,F,V,F.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração computacional das valorações ou domínio finito quando aplicável; sem revisão humana externa ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-03-02",
+          "id": "Q-RAC-03-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Enumeração [[false,true,true],[false,false,true]]",
+              "distratores": "Correta. A negação da última implicação fixa r=V,p=F; as duas implicações restantes são verdadeiras para qualquer q. | Incorreta. A valoração F,V,V também satisfaz as três condições, pois ambas as implicações da primeira parte são verdadeiras. | Incorreta. A valoração V,V,V torna r→p verdadeira e sua negação falsa, portanto não pertence ao conjunto procurado. | Incorreta. Nessas valorações r é falso e p é verdadeiro; r→p é verdadeira, não satisfazendo sua negação. | Incorreta. Com p falso, ainda é necessário r verdadeiro para falsificar r→p; dois dos quatro casos não servem.",
+              "explicacoes": "¬(r→p)=r∧¬p. Assim r=V,p=F. Com p falso, p→q é V para ambos os q; com r verdadeiro, q→r também é V. As únicas linhas são F,F,V e F,V,V, dentre as oito possíveis. Desafio: Duas, uma para cada r.",
+              "metodologia": "Referências consultadas Q-REAL-RAC-L02-0006; calibração Q-REAL-RAC-L01-0004; estratégia aplicacao; Aplicar em contexto inédito.",
+              "dificuldade": "Demanda editorial Aplicar em contexto inédito; Tratar três implicações como uma cadeia automaticamente verdadeira. Comece pelo termo que impõe mais restrições. Sem calibração psicométrica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre 28 propostas 0.3250; triagem cumulativa no CI.",
+              "curriculo": "RAC-03-002 — Tabelas com três ou mais proposições; Negação da condicional fixa antecedente verdadeiro e consequente falso; a tabela pode ser reduzida por restrições necessárias."
+            },
+            "resolucaoIndependente": "Enumeração [[false,true,true],[false,false,true]]",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Triagem lexical interna; referências Q-REAL-RAC-L02-0006, calibração Q-REAL-RAC-L01-0004; comparação cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-03-002: Se n proposições distintas forem independentes, a tabela-verdade completa contém 2^n linhas.. Negação da condicional fixa antecedente verdadeiro e consequente falso; a tabela pode ser reduzida por restrições necessárias.",
+            "solucaoDesafio": "Duas, uma para cada r.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração computacional das valorações ou domínio finito quando aplicável; sem revisão humana externa ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-03-03",
+          "id": "Q-RAC-03-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Colunas VFVVVVVVVFVFVFVF versus VFVVFFFFVVVVVVVV",
+              "distratores": "Incorreta. A precedência não coloca a implicação dentro da conjunção; por exemplo, p falso e s falso distinguem as expressões. | Correta. A primeira expressão é (¬p∨(q∧r))→s, que diverge da segunda em valorações com p falso e s falso.",
+              "explicacoes": "Com a precedência estipulada, a fórmula original é (¬p∨(q∧r))→s. A proposta possui disjunção principal. Tomando p=F,q=F,r=F,s=F, a primeira é V→F=F, e a segunda é V∨(F∧V)=V. Basta esse contraexemplo para negar equivalência. Desafio: (¬p∧q)→r.",
+              "metodologia": "Referências consultadas Q-REAL-RAC-L01-0005; calibração Q-REAL-RAC-L01-0004; estratégia condicoes; Analisar condições, limites ou casos-limite.",
+              "dificuldade": "Demanda editorial Analisar condições, limites ou casos-limite; Interpretar automaticamente conectivos da esquerda para a direita ou mover parênteses através de implicações. Identifique o operador de menor precedência como conectivo principal. Sem calibração psicométrica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre 28 propostas 0.3250; triagem cumulativa no CI.",
+              "curriculo": "RAC-03-004 — Precedência de conectivos e parênteses; Precedência determina agrupamento sem parênteses; equivalência exige mesmas colunas em todas as valorações."
+            },
+            "resolucaoIndependente": "Colunas VFVVVVVVVFVFVFVF versus VFVVFFFFVVVVVVVV",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Triagem lexical interna; referências Q-REAL-RAC-L01-0005, calibração Q-REAL-RAC-L01-0004; comparação cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-03-004: Parênteses delimitam o escopo; uma negação de subexpressão não equivale necessariamente à negação de um único termo.. Precedência determina agrupamento sem parênteses; equivalência exige mesmas colunas em todas as valorações.",
+            "solucaoDesafio": "(¬p∧q)→r.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração computacional das valorações ou domínio finito quando aplicável; sem revisão humana externa ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-03-04",
+          "id": "Q-RAC-03-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Coluna VFVFVFVV; F=3.",
+              "distratores": "Incorreta. A primeira procede, mas a segunda troca o número de linhas verdadeiras de T pelo número da negação. | Correta. A condicional falha em três combinações com r falso e algum antecedente verdadeiro; r falso com T verdadeira exige ambos falsos. | Incorreta. A segunda é falsa: negar T inverte as oito linhas, de modo que somente três se tornam verdadeiras. | Incorreta. A terceira é correta, mas a primeira também, pois existem três combinações em que a disjunção antecedente é verdadeira. | Incorreta. A segunda está incorreta porque o complemento de uma coluna com cinco valores verdadeiros contém apenas três verdadeiros.",
+              "explicacoes": "Quando r=V, as quatro linhas são V. Quando r=F, apenas p=q=F torna T verdadeira. Portanto T tem cinco V e três F, confirmando I. Sua negação tem três V, refutando II. Com r=F e T=V, a disjunção antecedente é F, logo p=q=F; III verdadeira. Desafio: Uma.",
+              "metodologia": "Referências consultadas Q-REAL-RAC-L04-0003; calibração Q-REAL-RAC-L01-0004; estratégia afirmacoes; Julgar proposições parcialmente corretas.",
+              "dificuldade": "Demanda editorial Julgar proposições parcialmente corretas; Contar linhas de T como se fossem linhas de ¬T. Particione pelo consequente e faça a contagem complementar. Sem calibração psicométrica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre 28 propostas 0.3250; triagem cumulativa no CI.",
+              "curriculo": "RAC-03-005 — Resolução de questões com tabelas-verdade; Em uma tabela de n átomos independentes existem 2ⁿ linhas; a negação troca V por F e F por V."
+            },
+            "resolucaoIndependente": "Coluna VFVFVFVV; F=3.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Triagem lexical interna; referências Q-REAL-RAC-L04-0003, calibração Q-REAL-RAC-L01-0004; comparação cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-03-005: Uma conjunção é verdadeira somente se cada fator for verdadeiro; use restrições para reduzir as linhas candidatas.. Em uma tabela de n átomos independentes existem 2ⁿ linhas; a negação troca V por F e F por V.",
+            "solucaoDesafio": "Uma.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração computacional das valorações ou domínio finito quando aplicável; sem revisão humana externa ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-03-05",
+          "id": "Q-RAC-03-003-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A=VVVV; B=FFFF; C=FFVF",
+              "distratores": "Incorreta. A não é contingente porque sua condicional não possui contraexemplo; C não é verdadeira em todas as linhas. | Incorreta. B não admite nenhuma valoração verdadeira, enquanto C admite a valoração em que apenas q é verdadeira. | Incorreta. A é sempre verdadeira, não falsa; B é sempre falsa, não verdadeira, por incompatibilidade dos seus membros. | Correta. A codifica uma inferência válida; B exige igualdade e desigualdade simultâneas; C é verdadeira somente quando p=F,q=V. | Incorreta. A classificação de B está errada: a bicondicional e a disjunção exclusiva têm colunas complementares.",
+              "explicacoes": "A é sempre V: quando o antecedente é verdadeiro, p e p→q garantem q=V. B é sempre F porque p↔q e p⊕q são complementares. C é verdadeira somente em F,V e falsa nas outras três linhas, logo contingente. Desafio: Contradição.",
+              "metodologia": "Referências consultadas Q-REAL-RAC-L02-0009; calibração Q-REAL-RAC-L04-0002; estratégia interpretacao; Interpretar efeitos ou detalhes discretos.",
+              "dificuldade": "Demanda editorial Interpretar efeitos ou detalhes discretos; Classificar por aparência sintática em vez de função de verdade. Calcule colunas finais antes de nomear cada categoria. Sem calibração psicométrica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre 28 propostas 0.3250; triagem cumulativa no CI.",
+              "curriculo": "RAC-03-003 — Tautologia, contradição e contingência; Tautologia: todas as linhas V; contradição: todas F; contingência: ambas as possibilidades."
+            },
+            "resolucaoIndependente": "A=VVVV; B=FFFF; C=FFVF",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Triagem lexical interna; referências Q-REAL-RAC-L02-0009, calibração Q-REAL-RAC-L04-0002; comparação cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-03-003: Tautologia apresenta apenas V; contradição apresenta apenas F; contingência apresenta ao menos um V e um F.. Tautologia: todas as linhas V; contradição: todas F; contingência: ambas as possibilidades.",
+            "solucaoDesafio": "Contradição.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração computacional das valorações ou domínio finito quando aplicável; sem revisão humana externa ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-03-06",
+          "id": "Q-RAC-03-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Y=FVVV; Z=VVVV",
+              "distratores": "Correta. X coincide com a negação da conjunção em todas as linhas; comparar colunas iguais por bicondicional gera sempre verdadeiro. | Incorreta. Essa é a coluna de X e Y individualmente, não o resultado da comparação por bicondicional entre elas. | Incorreta. A contradição exigiria colunas opostas em todas as linhas, mas X e Y são idênticas linha por linha. | Incorreta. Essa coluna representa p∧q, o complemento das saídas individuais, não a bicondicional entre saídas iguais. | Incorreta. A terceira linha tem X=V e Y=V, de modo que Z não pode ser falsa nessa posição.",
+              "explicacoes": "Y é falsa apenas em VV; portanto Y=F,V,V,V, exatamente X. A bicondicional vale V quando seus membros coincidem, inclusive quando ambos são falsos. Z=V,V,V,V, uma tautologia. Não se exige que as saídas originais sejam sempre verdadeiras. Desafio: Contradição.",
+              "metodologia": "Referências consultadas Q-REAL-RAC-L04-0005; calibração Q-REAL-RAC-L01-0004; estratégia integracao; Integrar conceitos em etapas.",
+              "dificuldade": "Demanda editorial Integrar conceitos em etapas; Confundir igualdade de colunas com conjunção das saídas. Compare pares de valores em cada linha, inclusive F,F. Sem calibração psicométrica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre 28 propostas 0.3250; triagem cumulativa no CI.",
+              "curriculo": "RAC-03-001 — Construção de tabelas para duas proposições; Equivalência lógica entre fórmulas significa igualdade de colunas; sua bicondicional é tautológica."
+            },
+            "resolucaoIndependente": "Y=FVVV; Z=VVVV",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Triagem lexical interna; referências Q-REAL-RAC-L04-0005, calibração Q-REAL-RAC-L01-0004; comparação cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-03-001: Para n proposições independentes existem 2^n atribuições de V/F; duas variáveis geram quatro linhas.. Equivalência lógica entre fórmulas significa igualdade de colunas; sua bicondicional é tautológica.",
+            "solucaoDesafio": "Contradição.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração computacional das valorações ou domínio finito quando aplicável; sem revisão humana externa ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-03-07",
+          "id": "Q-RAC-03-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Enumeração de 16 linhas: FFFFVFVVVFVVFFFF",
+              "distratores": "Incorreta. Oito contaria as duas configurações exclusivas com qualquer combinação do outro par, ignorando a falsidade de r→s. | Incorreta. Três conta somente as combinações válidas de r,s, sem multiplicar pelas duas possibilidades de p e q. | Correta. Há duas valorações aceitas para p,q e três para r,s; como os pares são independentes, existem seis combinações verdadeiras. | Incorreta. Doze resulta de aceitar qualquer combinação de p,q e impor somente a condicional entre r e s. | Incorreta. A contagem de verdadeiras e falsas foi trocada; seis satisfazem ambas as condições, enquanto dez não satisfazem.",
+              "explicacoes": "Há 16 linhas. O ou exclusivo é verdadeiro em VF e FV (2). A implicação é verdadeira em VV,FV,FF (3). Como os pares de variáveis são distintos, o produto 2·3=6 conta linhas que satisfazem a conjunção; as outras 10 são falsas. Desafio: 9.",
+              "metodologia": "Referências consultadas Q-REAL-RAC-L02-0006; calibração Q-REAL-RAC-L01-0004; estratégia caso; Resolver situação-problema e justificar escolha.",
+              "dificuldade": "Demanda editorial Resolver situação-problema e justificar escolha; Somar contagens de subfórmulas quando é exigida conjunção. Verifique se os conjuntos de variáveis são disjuntos antes de multiplicar. Sem calibração psicométrica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre 28 propostas 0.3250; triagem cumulativa no CI.",
+              "curriculo": "RAC-03-002 — Tabelas com três ou mais proposições; Para restrições sobre conjuntos disjuntos de átomos, contagens de combinações compatíveis multiplicam-se."
+            },
+            "resolucaoIndependente": "Enumeração de 16 linhas: FFFFVFVVVFVVFFFF",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Triagem lexical interna; referências Q-REAL-RAC-L02-0006, calibração Q-REAL-RAC-L01-0004; comparação cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-03-002: Se n proposições distintas forem independentes, a tabela-verdade completa contém 2^n linhas.. Para restrições sobre conjuntos disjuntos de átomos, contagens de combinações compatíveis multiplicam-se.",
+            "solucaoDesafio": "9.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração computacional das valorações ou domínio finito quando aplicável; sem revisão humana externa ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-04-01",
+          "id": "Q-RAC-04-002-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Coluna VFVVVVVV",
+              "distratores": "Incorreta. A negação de p∧q não é a conjunção de suas negações; basta que um requisito do antecedente falhe. | Incorreta. Essa fórmula representa precisamente o caso de falsidade da implicação original, ou seja, sua negação completa. | Incorreta. Com p verdadeiro e q falso, a implicação original é verdadeira, mas a fórmula proposta é falsa. | Incorreta. Quando p=q=V e r=F, a regra original é falsa, enquanto essa disjunção é verdadeira. | Correta. Negar o antecedente composto dá ¬p∨¬q; a disjunção com r reproduz a implicação material inteira.",
+              "explicacoes": "(p∧q)→r equivale a ¬(p∧q)∨r. De Morgan resulta ¬p∨¬q∨r. Ambas são falsas somente em V,V,F. A equivalência é verificada nas oito valorações, sem depender de fatos externos. Desafio: ¬p∨¬q.",
+              "metodologia": "Referências consultadas Q-REAL-RAC-L04-0004; calibração Q-REAL-RAC-L01-0004; estratégia diferenciacao; Diferenciar conceitos próximos.",
+              "dificuldade": "Demanda editorial Diferenciar conceitos próximos; Negar ambos os átomos com e ou confundir equivalência com negação. Substitua a implicação antes de aplicar De Morgan. Sem calibração psicométrica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre 28 propostas 0.3250; triagem cumulativa no CI.",
+              "curriculo": "RAC-04-002 — Equivalência da condicional; Implica material A→B equivale a ¬A∨B; antecedente composto deve ser negado como unidade."
+            },
+            "resolucaoIndependente": "Coluna VFVVVVVV",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Triagem lexical interna; referências Q-REAL-RAC-L04-0004, calibração Q-REAL-RAC-L01-0004; comparação cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-04-002: A condicional material é equivalente à disjunção ¬p∨q e à negação ¬(p∧¬q).. Implica material A→B equivale a ¬A∨B; antecedente composto deve ser negado como unidade.",
+            "solucaoDesafio": "¬p∨¬q.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração computacional das valorações ou domínio finito quando aplicável; sem revisão humana externa ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-04-02",
+          "id": "Q-RAC-04-004-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Coluna FVVF",
+              "distratores": "Incorreta. A fórmula aceita valores iguais de p e q, enquanto a regra original aceita valores opostos entre esses átomos. | Correta. Comparar p com não q exige valores opostos de p e q; as duas conjunções descrevem exatamente esses casos. | Incorreta. Essa disjunção aceita também p=V,q=V, situação em que p e não q têm valores diferentes. | Incorreta. Essa conjunção aceita p=V,q=F, mas omite a valoração p=F,q=V, que também satisfaz a regra. | Incorreta. A negação da disjunção exige p=q=F, mas nesse caso p e não q têm valores opostos.",
+              "explicacoes": "Use A↔B=(A∧B)∨(¬A∧¬B). Para A=p e B=¬q, obtém-se (p∧¬q)∨(¬p∧¬¬q)=(p∧¬q)∨(¬p∧q). A coluna final é F,V,V,F na ordem VV,VF,FV,FF. Desafio: F,V,V,F.",
+              "metodologia": "Referências consultadas Q-REAL-RAC-L02-0004; calibração Q-REAL-RAC-L01-0004; estratégia aplicacao; Aplicar em contexto inédito.",
+              "dificuldade": "Demanda editorial Aplicar em contexto inédito; Aplicar fórmula de igualdade diretamente a p e q sem observar a negação. Substitua membros completos na identidade e simplifique dupla negação. Sem calibração psicométrica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre 28 propostas 0.3250; triagem cumulativa no CI.",
+              "curriculo": "RAC-04-004 — Equivalências envolvendo bicondicional; Bicondicional com um membro negado equivale à disjunção exclusiva entre os átomos originais."
+            },
+            "resolucaoIndependente": "Coluna FVVF",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Triagem lexical interna; referências Q-REAL-RAC-L02-0004, calibração Q-REAL-RAC-L01-0004; comparação cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-04-004: p↔q equivale a (p→q)∧(q→p) e a (p∧q)∨(¬p∧¬q).. Bicondicional com um membro negado equivale à disjunção exclusiva entre os átomos originais.",
+            "solucaoDesafio": "F,V,V,F.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração computacional das valorações ou domínio finito quando aplicável; sem revisão humana externa ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-04-03",
+          "id": "Q-RAC-04-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Colunas VVVVVFVF e VVVVVFVF",
+              "distratores": "Correta. O produto dos dois primeiros fatores reduz a p; a absorção generalizada transforma p∨(¬p∧r) em p∨r. | Incorreta. A alegação de diferença exigiria uma valoração em que as duas fórmulas divergissem, mas a distributividade elimina q integralmente.",
+              "explicacoes": "Por distributividade, (p∨q)∧(p∨¬q)=p∨(q∧¬q)=p. Assim F=p∨(¬p∧r)=(p∨¬p)∧(p∨r)=p∨r. Não há hipótese sobre q: a redução é uma identidade lógica em todas as oito linhas. Desafio: q.",
+              "metodologia": "Referências consultadas Q-REAL-RAC-L04-0008; calibração Q-REAL-RAC-L01-0004; estratégia condicoes; Analisar condições, limites ou casos-limite.",
+              "dificuldade": "Demanda editorial Analisar condições, limites ou casos-limite; Supor que toda variável presente na escrita original deve permanecer na fórmula simplificada. Fatore os termos comuns e procure q∧¬q ou p∨¬p. Sem calibração psicométrica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre 28 propostas 0.3250; triagem cumulativa no CI.",
+              "curriculo": "RAC-04-005 — Simplificação de expressões lógicas; Distributividade e princípios de não contradição e terceiro excluído permitem eliminar átomos sem alterar a função."
+            },
+            "resolucaoIndependente": "Colunas VVVVVFVF e VVVVVFVF",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Triagem lexical interna; referências Q-REAL-RAC-L04-0008, calibração Q-REAL-RAC-L01-0004; comparação cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-04-005: Leis úteis: p∨(p∧q)≡p; p∧(p∨q)≡p; p∨p≡p; p∧V≡p; p∨F≡p.. Distributividade e princípios de não contradição e terceiro excluído permitem eliminar átomos sem alterar a função.",
+            "solucaoDesafio": "q.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração computacional das valorações ou domínio finito quando aplicável; sem revisão humana externa ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-04-04",
+          "id": "Q-RAC-04-001-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "I=true; II=true; III=false",
+              "distratores": "Correta. As duas primeiras aplicam De Morgan e dupla negação; a terceira mantém a própria implicação em vez de negá-la. | Incorreta. A primeira é verdadeira, mas a segunda também, pois negar não p e q produz p ou não q. | Incorreta. A segunda é verdadeira; a terceira é falsa, porque a negação da implicação exige p verdadeiro e q falso. | Incorreta. A terceira não procede: não p ou q é a equivalência positiva de p→q, não sua negação. | Incorreta. As duas primeiras são identidades válidas, porém a terceira confunde a forma disjuntiva da implicação com seu complemento.",
+              "explicacoes": "I: ¬(p∨¬q)=¬p∧¬¬q=¬p∧q. II: ¬(¬p∧q)=¬¬p∨¬q=p∨¬q. III: p→q=¬p∨q; sua negação é p∧¬q. Logo somente I e II são equivalências corretas. Cada comparação foi conferida nas quatro valorações. Desafio: p∧q.",
+              "metodologia": "Referências consultadas Q-REAL-RAC-L04-0008; calibração Q-REAL-RAC-L01-0004; estratégia afirmacoes; Julgar proposições parcialmente corretas.",
+              "dificuldade": "Demanda editorial Julgar proposições parcialmente corretas; Aplicar a equivalência da implicação sem a negação externa. Calcule o escopo externo primeiro. Sem calibração psicométrica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre 28 propostas 0.3250; triagem cumulativa no CI.",
+              "curriculo": "RAC-04-001 — Dupla negação e leis de De Morgan; Leis de De Morgan invertem conectivos e negam membros; dupla negação cancela; negação da implicação é conjunção."
+            },
+            "resolucaoIndependente": "I=true; II=true; III=false",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Triagem lexical interna; referências Q-REAL-RAC-L04-0008, calibração Q-REAL-RAC-L01-0004; comparação cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-04-001: Dupla negação: ¬¬p≡p. De Morgan: ¬(p∧q)≡¬p∨¬q e ¬(p∨q)≡¬p∧¬q.. Leis de De Morgan invertem conectivos e negam membros; dupla negação cancela; negação da implicação é conjunção.",
+            "solucaoDesafio": "p∧q.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração computacional das valorações ou domínio finito quando aplicável; sem revisão humana externa ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-04-05",
+          "id": "Q-RAC-04-003-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Coluna VFFFVVVV",
+              "distratores": "Incorreta. Essa versão exige falha de ambos os requisitos; a contrapositiva integral deve contemplar falha de qualquer um deles. | Incorreta. Essa é a inversa da condicional original, que não é garantida; equipamento não calibrado pode coexistir com ambos os registros. | Correta. A contrapositiva troca os membros e nega ambos; negar t∧r produz ¬t∨¬r, com conclusão ¬c. | Incorreta. Essa versão é a recíproca da regra, afirmando uma condição suficiente para calibragem que não foi estabelecida. | Incorreta. A conclusão preserva c em vez de negá-lo; quando c é falso e algum requisito falha, essa implicação pode ser falsa.",
+              "explicacoes": "Original c→(t∧r). Contrapositiva ¬(t∧r)→¬c, ou (¬t∨¬r)→¬c. As duas têm a mesma coluna de verdade. A falta de apenas um requisito basta para tornar o consequente original falso e exigir c falso se a regra for verdadeira. Desafio: ¬r→(¬p∨¬q).",
+              "metodologia": "Referências consultadas Q-REAL-RAC-L01-0002; calibração Q-REAL-RAC-L01-0004; estratégia interpretacao; Interpretar efeitos ou detalhes discretos.",
+              "dificuldade": "Demanda editorial Interpretar efeitos ou detalhes discretos; Negar consequente composto sem alterar o conectivo interno. Troque os membros inteiros e depois aplique De Morgan. Sem calibração psicométrica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre 28 propostas 0.3250; triagem cumulativa no CI.",
+              "curriculo": "RAC-04-003 — Contrapositiva da implicação; Contraposição preserva equivalência; recíproca e inversa não são equivalentes em geral. Negação de conjunção usa ou."
+            },
+            "resolucaoIndependente": "Coluna VFFFVVVV",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Triagem lexical interna; referências Q-REAL-RAC-L01-0002, calibração Q-REAL-RAC-L01-0004; comparação cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-04-003: A contrapositiva de p→q é ¬q→¬p; recíproca q→p; inversa ¬p→¬q.. Contraposição preserva equivalência; recíproca e inversa não são equivalentes em geral. Negação de conjunção usa ou.",
+            "solucaoDesafio": "¬r→(¬p∨¬q).",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração computacional das valorações ou domínio finito quando aplicável; sem revisão humana externa ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-04-06",
+          "id": "Q-RAC-04-002-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Coluna VFFFVVVV",
+              "distratores": "Incorreta. A disjunção no consequente exige apenas um dos dois resultados, mas as regras originais exigem os dois quando p ocorre. | Incorreta. Essa versão inverte a direção da relação, fazendo q e r suficientes para p, algo não estabelecido. | Incorreta. Essa expressão permite p verdadeiro e q falso, ainda que a primeira regra original seja falsa nessa situação. | Incorreta. A disjunção antecedente acrescenta a condição q→r, que não decorre das duas regras quando p é falso. | Correta. Ambas as regras exigem que q e r sejam verdadeiros quando p é verdadeiro; com p falso, ambas são verdadeiras.",
+              "explicacoes": "Convertendo: (¬p∨q)∧(¬p∨r)=¬p∨(q∧r), por distributividade. Voltando à implicação, p→(q∧r). Também por casos: p=F torna ambos os lados verdadeiros; p=V reduz ambos a q∧r. Desafio: ¬p.",
+              "metodologia": "Referências consultadas Q-REAL-RAC-L05-0001; calibração Q-REAL-RAC-L01-0004; estratégia integracao; Integrar conceitos em etapas.",
+              "dificuldade": "Demanda editorial Integrar conceitos em etapas; Trocar conjunção por disjunção ou acrescentar relação entre consequências. Fatore a negação comum do antecedente. Sem calibração psicométrica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre 28 propostas 0.3250; triagem cumulativa no CI.",
+              "curriculo": "RAC-04-002 — Equivalência da condicional; Conjunção de implicações com antecedente comum equivale à implicação com consequente conjuntivo."
+            },
+            "resolucaoIndependente": "Coluna VFFFVVVV",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Triagem lexical interna; referências Q-REAL-RAC-L05-0001, calibração Q-REAL-RAC-L01-0004; comparação cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-04-002: A condicional material é equivalente à disjunção ¬p∨q e à negação ¬(p∧¬q).. Conjunção de implicações com antecedente comum equivale à implicação com consequente conjuntivo.",
+            "solucaoDesafio": "¬p.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração computacional das valorações ou domínio finito quando aplicável; sem revisão humana externa ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-04-07",
+          "id": "Q-RAC-04-004-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Coluna VFFFFFFV",
+              "distratores": "Incorreta. A fórmula compara somente p e r, permitindo que q tenha valor diferente, o que viola ambas as regras originais. | Correta. Ambas as bicondicionais exigem igualdade dos três valores; somente VVV e FFF são aceitas pela expressão. | Incorreta. Essa fórmula seleciona combinações mistas, excluindo justamente as duas valorações uniformes aceitas pela condição original. | Incorreta. A disjunção aceita, por exemplo, p=q=V,r=F, embora a segunda bicondicional seja falsa nessa valoração. | Incorreta. Essas duas combinações tornam q diferente de p e de r, fazendo ambas as bicondicionais originais falsas.",
+              "explicacoes": "p↔q exige p=q, e q↔r exige q=r. Logo p=q=r. As possibilidades são todas V ou todas F. Cada possibilidade vira uma conjunção dos três literais, e a união delas é (p∧q∧r)∨(¬p∧¬q∧¬r). As outras seis linhas são falsas. Desafio: Duas: todas V ou todas F.",
+              "metodologia": "Referências consultadas Q-REAL-RAC-L02-0004; calibração Q-REAL-RAC-L01-0004; estratégia caso; Resolver situação-problema e justificar escolha.",
+              "dificuldade": "Demanda editorial Resolver situação-problema e justificar escolha; Comparar apenas extremos da cadeia ou interpretar bicondicional como disjunção exclusiva. Liste as valorações possíveis e escreva um termo conjuntivo por linha verdadeira. Sem calibração psicométrica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre 28 propostas 0.3250; triagem cumulativa no CI.",
+              "curriculo": "RAC-04-004 — Equivalências envolvendo bicondicional; Igualdade de valores é transitiva; a conjunção de bicondicionais encadeadas exige uniformidade dos átomos."
+            },
+            "resolucaoIndependente": "Coluna VFFFFFFV",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Triagem lexical interna; referências Q-REAL-RAC-L02-0004, calibração Q-REAL-RAC-L01-0004; comparação cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-04-004: p↔q equivale a (p→q)∧(q→p) e a (p∧q)∨(¬p∧¬q).. Igualdade de valores é transitiva; a conjunção de bicondicionais encadeadas exige uniformidade dos átomos.",
+            "solucaoDesafio": "Duas: todas V ou todas F.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração computacional das valorações ou domínio finito quando aplicável; sem revisão humana externa ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        }
+      ]
     }
   ]
 }

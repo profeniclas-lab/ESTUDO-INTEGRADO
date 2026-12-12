@@ -1,3 +1,5 @@
+import {DIF_067_QUESTIONS} from './expansao-2f/dif-067.js';
+import {DIF_068_QUESTIONS} from './expansao-2f/dif-068.js';
 import {DIF_065_QUESTIONS} from './expansao-2f/dif-065.js';
 import {DIF_066_QUESTIONS} from './expansao-2f/dif-066.js';
 import {DIF_063_QUESTIONS} from './expansao-2f/dif-063.js';
@@ -64,7 +66,7 @@ for(const q of EXPANSION_AUTHORIAL_QUESTIONS){
  known.add(q.id);
 }
 const PRE_2F_ACTIVE_AUTHORIAL_QUESTIONS=Object.freeze([...BASE_AUTHORIAL_QUESTIONS,...EXPANSION_AUTHORIAL_QUESTIONS]);
-const EXPANSION_2F_QUESTIONS=Object.freeze([...DIF_055_QUESTIONS,...DIF_056_QUESTIONS,...DIF_057_QUESTIONS,...DIF_058_QUESTIONS,...DIF_059_QUESTIONS,...DIF_060_QUESTIONS,...DIF_061_QUESTIONS,...DIF_062_QUESTIONS,...DIF_063_QUESTIONS,...DIF_064_QUESTIONS,...DIF_065_QUESTIONS,...DIF_066_QUESTIONS]);
+const EXPANSION_2F_QUESTIONS=Object.freeze([...DIF_055_QUESTIONS,...DIF_056_QUESTIONS,...DIF_057_QUESTIONS,...DIF_058_QUESTIONS,...DIF_059_QUESTIONS,...DIF_060_QUESTIONS,...DIF_061_QUESTIONS,...DIF_062_QUESTIONS,...DIF_063_QUESTIONS,...DIF_064_QUESTIONS,...DIF_065_QUESTIONS,...DIF_066_QUESTIONS,...DIF_067_QUESTIONS,...DIF_068_QUESTIONS]);
 for(const q of EXPANSION_2F_QUESTIONS){
  if(known.has(q.id)||q.tipo!=='AUTORAL'||q.origem!=='AUTORAL_INEDITA'||q.difficulty!=='dificil'||!/^Q-(?:MAT|RAC)-\d{2}-\d{3}-2F-0[1-7]$/.test(q.id)||!q.desafioResposta?.trim()||!isQuestionContextAvailable(q))throw new Error('Expansão 2F inválida: '+q.id);
  known.add(q.id);
