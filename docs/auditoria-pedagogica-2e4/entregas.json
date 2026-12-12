@@ -813,6 +813,230 @@
           "notaEditorial": "Revisão individual de alternativas e fundamento; gabarito preservado. CF/1988, art(s). 95, parágrafo único, I. Texto constitucional consultado em 12/12/2026: https://www2.camara.leg.br/atividade-legislativa/legislacao/Constituicoes_Brasileiras/constituicao-cidada/constituicao-federal/index.html/CF1988.html; https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
         }
       ]
+    },
+    {
+      "lote": "AUT-006",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-18-002-04",
+          "optionComments": [
+            "Incorreta. O quórum qualificado da Câmara dos Deputados não integra o procedimento de remoção judicial por interesse público. A competência é do tribunal respectivo ou do CNJ, conforme a hipótese.",
+            "Incorreta. O prefeito não exerce poder disciplinar sobre a magistratura. A autonomia judicial impede que a remoção funcional seja condicionada à autorização do Executivo municipal.",
+            "Incorreta. A remoção por interesse público não equivale à perda definitiva do cargo de juiz vitalício. Trata-se de medida sujeita a procedimento próprio, sem exigência de condenação penal transitada em julgado.",
+            "Correta. A inamovibilidade admite exceção por interesse público mediante deliberação por maioria absoluta do tribunal competente ou do CNJ, com garantia de ampla defesa."
+          ],
+          "explanation": "A inamovibilidade protege a independência funcional do juiz, mas não é absoluta. O art. 93, VIII, na redação da EC 103/2019, exige maioria absoluta do tribunal ou do CNJ para remoção ou disponibilidade por interesse público e assegura ampla defesa. A decisão administrativa deve ser motivada; a ausência de defesa invalida o procedimento descrito.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988: 93, VIII e X; 95, II. Texto compilado consultado em 12/12/2026: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-18-005-01",
+          "optionComments": [
+            "Correta. A participação de empresa pública federal como autora, ré, assistente ou oponente é critério constitucional de competência da Justiça Federal, ressalvadas as exceções expressas.",
+            "Incorreta. A natureza empresarial da entidade não afasta automaticamente a competência federal. O art. 109, I, inclui expressamente empresas públicas federais; não se deve equipará-las às sociedades de economia mista."
+          ],
+          "explanation": "O art. 109, I, estabelece competência federal em função da participação processual da União, de autarquia ou de empresa pública federal, ressalvadas falência, acidentes do trabalho e matérias eleitoral e trabalhista. Como o enunciado exclui essas hipóteses, a participação da empresa pública federal pode determinar o ramo competente.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988: 109, I. Texto compilado consultado em 12/12/2026: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-18-005-02",
+          "optionComments": [
+            "Correta. A Justiça do Trabalho julga relações de trabalho nas hipóteses constitucionais, a Eleitoral cuida da matéria eleitoral e a Militar da União processa crimes militares definidos em lei.",
+            "Incorreta. Acerta a relação entre Justiça do Trabalho e matéria trabalhista, mas atribui crimes militares à Eleitoral e matéria eleitoral à Militar, trocando os dois ramos especializados.",
+            "Incorreta. A matéria eleitoral não pertence à Justiça do Trabalho, e relações trabalhistas não são atribuição típica da Eleitoral. Apenas a associação dos crimes militares está correta.",
+            "Incorreta. A Justiça do Trabalho não é o ramo destinado aos crimes militares, nem a Justiça Militar da União é competente genericamente para relações de trabalho. Somente a associação eleitoral está correta."
+          ],
+          "explanation": "A Constituição distribui competências especializadas segundo a matéria: o art. 114 trata da Justiça do Trabalho, os arts. 118 a 121 organizam a Justiça Eleitoral e o art. 124 define a competência criminal militar da União. A sequência correta distingue as três áreas, sem atribuir competência trabalhista universal a qualquer vínculo com o poder público.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988: 114, 118–121 e 124. Texto compilado consultado em 12/12/2026: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-18-005-04",
+          "optionComments": [
+            "Incorreta. A presença de autarquia federal não cria, por si só, competência originária do STF. As hipóteses originárias dessa Corte são especificamente delimitadas pela Constituição.",
+            "Correta. A autarquia federal figura como ré em causa comum e nenhuma das exceções do art. 109, I, foi indicada. A competência é da Justiça Federal comum.",
+            "Incorreta. A presença de entidade pública não transforma toda demanda em litígio trabalhista. A competência especializada depende da matéria constitucionalmente atribuída à Justiça do Trabalho.",
+            "Incorreta. Uma pretensão patrimonial pode tramitar na Justiça Federal. O critério da presença da autarquia federal prevalece no caso, pois não há exceção constitucional aplicável."
+          ],
+          "explanation": "O art. 109, I, atribui aos juízes federais as causas comuns em que autarquia federal participa nas posições processuais previstas, respeitadas as exceções expressas. O pedido patrimonial não desloca automaticamente a causa para a Justiça estadual, e não há fundamento no enunciado para competência originária do STF ou especializada.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988: 102 e 109, I. Texto compilado consultado em 12/12/2026: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-03-001-02",
+          "optionComments": [
+            "Incorreta. O desenvolvimento nacional é finalidade que a República deve perseguir, prevista no art. 3º, II, e não fundamento enumerado no art. 1º.",
+            "Incorreta. A solução pacífica de conflitos orienta a atuação brasileira nas relações internacionais, conforme o art. 4º, VII, não compondo o rol de fundamentos.",
+            "Correta. A cidadania integra expressamente os fundamentos da República no art. 1º, II, relacionando-se à participação das pessoas na vida política e jurídica.",
+            "Incorreta. A defesa da paz é princípio das relações internacionais previsto no art. 4º, VI. Sua importância não a converte em fundamento literal do art. 1º."
+          ],
+          "explanation": "Os fundamentos do art. 1º constituem bases do Estado Democrático de Direito. Entre eles está a cidadania. Objetivos do art. 3º representam fins a alcançar, e princípios do art. 4º orientam as relações externas. A questão exige distinguir essas três enumerações constitucionais.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988: 1º, II; 3º, II; 4º, VI–VII. Texto compilado consultado em 12/12/2026: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-03-001-04",
+          "optionComments": [
+            "Correta. I reconhece a valorização conjunta do trabalho e da livre iniciativa, e III identifica a dignidade humana como fundamento. II restringe indevidamente o pluralismo político.",
+            "Incorreta. I está de acordo com o inciso IV, mas II é falsa: o pluralismo político não se limita à existência de partidos, abrangendo diversidade de ideias e participação política.",
+            "Incorreta. III encontra fundamento no inciso III, mas II reduz o pluralismo a uma única forma de organização. A opção ainda omite I, que é verdadeira.",
+            "Incorreta. III está correta, porém não é a única proposição válida. Os valores sociais do trabalho e da livre iniciativa também são fundamento constitucional expresso."
+          ],
+          "explanation": "Os incisos III, IV e V do art. 1º consagram dignidade, valores sociais do trabalho e da livre iniciativa, e pluralismo político. Este último não se confunde com mero pluripartidarismo: inclui a convivência democrática de diferentes concepções políticas. Assim, I e III são verdadeiras, e II é falsa.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988: 1º, III–V. Texto compilado consultado em 12/12/2026: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-03-004-02",
+          "optionComments": [
+            "Incorreta. O pluralismo político integra os fundamentos do art. 1º, V. A questão pede uma finalidade fundamental expressa no art. 3º.",
+            "Incorreta. A igualdade entre Estados orienta as relações internacionais brasileiras, nos termos do art. 4º, V; não é objetivo listado no art. 3º.",
+            "Incorreta. A concessão de asilo político constitui princípio internacional do art. 4º, X. Não integra a enumeração de objetivos fundamentais.",
+            "Correta. Garantir o desenvolvimento nacional é objetivo previsto no art. 3º, II, indicando finalidade constitucional a ser perseguida pelas políticas estatais."
+          ],
+          "explanation": "O art. 3º estabelece objetivos fundamentais, entre eles garantir o desenvolvimento nacional. O art. 1º trata das bases constitutivas da República e o art. 4º, dos princípios para a atuação internacional. A alternativa D corresponde ao grupo normativo solicitado, sem confundir categorias.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988: 1º, V; 3º, II; 4º, V e X. Texto compilado consultado em 12/12/2026: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-03-004-03",
+          "optionComments": [
+            "Incorreta. Classifica I como falsa, embora a erradicação da pobreza seja objetivo expresso no art. 3º, III. Os juízos sobre II e III estão corretos.",
+            "Incorreta. I e III são objetivos expressos, enquanto II pertence aos princípios internacionais. Essa sequência inverte os três valores de verdade exigidos.",
+            "Correta. I e III integram os objetivos fundamentais dos incisos III e IV. II é falsa porque a defesa da paz está no art. 4º, VI, não na lista do art. 3º.",
+            "Incorreta. Acerta I, mas considera indevidamente a defesa da paz objetivo literal do art. 3º e nega o objetivo de promover o bem de todos."
+          ],
+          "explanation": "A erradicação da pobreza e a promoção do bem de todos, sem discriminação, integram o art. 3º. A defesa da paz é princípio que rege relações internacionais, no art. 4º. O julgamento deve observar o dispositivo pedido, não apenas a relevância geral de cada valor. A sequência é verdadeira, falsa, verdadeira.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988: 3º, III–IV; 4º, VI. Texto compilado consultado em 12/12/2026: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-04-004-01",
+          "optionComments": [
+            "Incorreta. A reunião pacífica e sem armas em local aberto ao público não exige licença estatal. A comunicação prévia não atribui à autoridade poder discricionário de autorizar o exercício do direito.",
+            "Correta. A Constituição dispensa autorização e prevê aviso prévio, sem frustrar reunião anterior no mesmo local. O STF admite que o aviso seja satisfeito por divulgação apta a informar o poder público."
+          ],
+          "explanation": "O art. 5º, XVI, protege reuniões pacíficas, sem armas, em locais abertos ao público, desde que não frustrem reunião anteriormente convocada. O Tema 855 do STF esclarece que informação divulgada de modo apto a permitir a atuação preventiva do poder público satisfaz o aviso; não se exige pedido formal de licença.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988: 5º, XVI; STF Tema 855. Texto compilado consultado em 12/12/2026: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; STF Tema 855: https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=855"
+        },
+        {
+          "id": "Q-CONST-04-004-03",
+          "optionComments": [
+            "Incorreta. I viola a liberdade negativa de associação, que impede obrigar alguém a associar-se ou permanecer associado. II e III reproduzem garantias constitucionais aplicáveis.",
+            "Correta. II reconhece a criação de associações sem autorização estatal, e III distingue fins lícitos de organização paramilitar proibida. I contraria a liberdade de desligamento.",
+            "Incorreta. III está correta, mas a permanência forçada indicada em I contraria o inciso XX. A opção também exclui a garantia válida de criação sem autorização.",
+            "Incorreta. II corresponde à autonomia associativa, porém I é incompatível com a liberdade de desassociação. III também é verdadeira e não poderia ser omitida."
+          ],
+          "explanation": "A liberdade de associação compreende criar entidades lícitas sem autorização estatal, aderir a elas e desligar-se voluntariamente. A Constituição proíbe associações paramilitares e interferência estatal no funcionamento regular. À luz dos incisos XVII, XVIII e XX, I é falsa, enquanto II e III são verdadeiras.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988: 5º, XVII–XVIII e XX. Texto compilado consultado em 12/12/2026: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-04-004-04",
+          "optionComments": [
+            "Correta. A dissolução compulsória exige decisão do Poder Judiciário que não esteja mais sujeita a recurso. Um ato administrativo não satisfaz a reserva judicial constitucional.",
+            "Incorreta. Um parecer administrativo adicional pode instruir uma decisão, mas não substitui o julgamento definitivo exigido para dissolver compulsoriamente uma associação.",
+            "Incorreta. A aprovação por maioria simples do Legislativo não supre a reserva de jurisdição. A Constituição não atribui à lei individual a função de dissolver compulsoriamente associação.",
+            "Incorreta. O aviso aos associados não transforma a decisão unilateral da Administração em decisão judicial transitada em julgado. O requisito constitucional continua ausente."
+          ],
+          "explanation": "O art. 5º, XIX, distingue suspensão das atividades e dissolução compulsória. Ambas dependem de decisão judicial, mas o trânsito em julgado é exigido expressamente para a dissolução. Como o caso envolve extinção definitiva imposta pela Administração, falta decisão judicial definitiva, não uma formalidade administrativa adicional.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988: 5º, XIX. Texto compilado consultado em 12/12/2026: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-06-006-01",
+          "optionComments": [
+            "Incorreta. A garantia constitucional dirige-se a empresas com número de empregados superior a duzentos. Exatamente duzentos não satisfaz a condição literal do art. 11.",
+            "Correta. A expressão constitucional estabelece limite estritamente superior a duzentos, não igual ou superior. Portanto, a proposição que inclui exatamente duzentos é falsa."
+          ],
+          "explanation": "A representação empresarial prevista no art. 11 visa promover entendimento direto entre empregados e empregadores. O texto fixa o critério quantitativo acima de duzentos empregados; 201 satisfaz a condição, 200 não. Essa conclusão literal não exclui outras formas de representação eventualmente previstas em normas ou instrumentos coletivos.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988: 11. Texto compilado consultado em 12/12/2026: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-06-006-02",
+          "optionComments": [
+            "Incorreta. Acerta o representante empresarial do art. 11, mas atribui organização sindical ao art. 10 e colegiados públicos ao art. 8º. Essas duas correspondências estão invertidas.",
+            "Incorreta. O art. 10 realmente trata da participação em colegiados, mas o art. 11 cuida do representante empresarial, não da organização sindical, regida pelo art. 8º.",
+            "Correta. O art. 10 contempla colegiados públicos, o art. 11 prevê representante de empregados na empresa e o art. 8º disciplina a liberdade e organização sindical.",
+            "Incorreta. Identifica corretamente o art. 8º, mas troca os espaços de participação dos arts. 10 e 11: colegiado público e entendimento direto no ambiente empresarial."
+          ],
+          "explanation": "A Constituição prevê canais distintos de participação coletiva dos trabalhadores. O art. 8º trata da organização sindical; o art. 10, da presença de trabalhadores e empregadores em colegiados públicos que deliberem seus interesses; e o art. 11, da representação de empregados para diálogo direto nas empresas acima do limite constitucional.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988: 8º, 10 e 11. Texto compilado consultado em 12/12/2026: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-06-006-03",
+          "optionComments": [
+            "Incorreta. III inverte o requisito de tamanho da empresa: o texto exige mais de duzentos empregados. Além disso, I e II descrevem corretamente as formas constitucionais de participação.",
+            "Correta. I corresponde à participação nos colegiados públicos e II à finalidade de entendimento direto com empregadores. III é falsa pelo limite quantitativo invertido.",
+            "Incorreta. I está correta, mas III afirma uma condição oposta à do art. 11. A alternativa também omite II, que identifica a finalidade específica da representação empresarial.",
+            "Incorreta. II é verdadeira, porém III desrespeita o critério de empresas com mais de duzentos empregados. I também encontra previsão expressa no art. 10."
+          ],
+          "explanation": "O art. 10 assegura participação de trabalhadores e empregadores nos colegiados públicos que discutem seus interesses profissionais ou previdenciários. O art. 11 prevê representante dos empregados para entendimento direto em empresas com mais de duzentos empregados. I e II são verdadeiras; III altera o sentido do limite legal.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988: 10 e 11. Texto compilado consultado em 12/12/2026: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-10-002-01",
+          "optionComments": [
+            "Correta. Emitir moeda é atribuição material expressamente reservada à União pelo art. 21, VII. Sua execução compete exclusivamente ao Banco Central, conforme o art. 164.",
+            "Incorreta. A emissão monetária não é competência material indistinta dos entes federativos. A Constituição atribui essa atividade à União e determina o órgão responsável pela sua execução."
+          ],
+          "explanation": "A competência material é atribuição de agir e prestar atividades constitucionalmente previstas. Emitir moeda pertence à União, pelo art. 21, VII, e é exercida exclusivamente pelo Banco Central, nos termos do art. 164. Não se confunde com a competência legislativa federal relativa ao sistema monetário.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988: 21, VII; 164. Texto compilado consultado em 12/12/2026: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        }
+      ]
+    },
+    {
+      "lote": "AUT-007",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-10-002-02",
+          "optionComments": [
+            "Correta. A representação externa relaciona-se às relações internacionais, a correspondência ao serviço postal e a gestão monetária à emissão de moeda. Todas integram atribuições federais.",
+            "Incorreta. A correspondência está ligada ao serviço postal, não às relações internacionais; a representação externa pertence à atuação internacional. Somente a função monetária está corretamente associada.",
+            "Incorreta. A associação internacional está correta, mas a gestão monetária não corresponde ao serviço postal e a correspondência não corresponde à emissão monetária.",
+            "Incorreta. A correspondência foi corretamente vinculada ao serviço postal, mas a gestão monetária não caracteriza relações internacionais, e a representação externa não caracteriza emissão de moeda."
+          ],
+          "explanation": "Os incisos I, VII e X do art. 21 atribuem à União manter relações com Estados estrangeiros, emitir moeda e manter serviço postal. Cada atividade tem objeto distinto. Gestão monetária, correspondência e representação externa são, no contexto da associação, as áreas correspondentes às três atribuições.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988: 21, I, VII e X. Texto compilado consultado em 12/12/2026: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-10-002-04",
+          "optionComments": [
+            "Incorreta. A instalação física da rede em um município não transfere a competência constitucional sobre telecomunicações ao governo local. A atribuição federal permanece.",
+            "Incorreta. O art. 21, XI, prevê tanto execução direta quanto exploração mediante instrumentos de delegação legalmente disciplinados. A prestação por particulares não é constitucionalmente proibida.",
+            "Incorreta. A participação privada na execução do serviço não cria competência legislativa concorrente entre entes federativos. A repartição constitucional de competências não muda por contrato.",
+            "Correta. A União pode permitir a exploração do serviço por terceiros segundo a legislação, mantendo sua atribuição constitucional e o regime federal de organização e regulação."
+          ],
+          "explanation": "O art. 21, XI, permite à União explorar telecomunicações diretamente ou mediante autorização, concessão ou permissão. A delegação da execução não altera a atribuição constitucional federal. Deve-se distinguir quem tem competência para organizar o serviço de quem executa a atividade sob o regime legal aplicável.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988: 21, XI; 22, IV. Texto compilado consultado em 12/12/2026: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-01-002-02",
+          "optionComments": [
+            "Incorreta. Dogmática classifica o modo de elaboração, rígida classifica estabilidade e promulgada classifica origem. A sequência não respeita os critérios solicitados e omite a extensão analítica.",
+            "Incorreta. A Constituição de 1988 decorreu de processo constituinte representativo, não de imposição unilateral. Embora analítica, não é flexível, pois a reforma exige procedimento agravado.",
+            "Incorreta. Promulgada e rígida são classificações adequadas, mas sintética descreve texto conciso. A Constituição de 1988 disciplina numerosos temas de maneira detalhada, sendo analítica.",
+            "Correta. Promulgada descreve origem representativa; analítica indica extensão detalhada; rígida significa alteração por procedimento mais exigente que o legislativo ordinário."
+          ],
+          "explanation": "A classificação doutrinária utiliza critérios independentes. A Constituição de 1988 é promulgada pela Assembleia Nacional Constituinte, analítica por sua amplitude temática e rígida pelo procedimento de emenda do art. 60, que exige dois turnos em cada Casa e três quintos dos respectivos membros. Rigidez não significa imutabilidade total.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988: classificação doutrinária; preâmbulo e art. 60. Texto compilado consultado em 12/12/2026: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-05-007-02",
+          "optionComments": [
+            "Incorreta. Dados próprios são objeto do habeas data, não do mandado de injunção. A omissão normativa impeditiva é hipótese do mandado de injunção; somente a ação popular foi corretamente associada.",
+            "Incorreta. Identifica a omissão normativa para mandado de injunção, mas atribui impugnação de ato lesivo ao habeas data e acesso a dados próprios à ação popular.",
+            "Correta. O mandado de injunção enfrenta omissão normativa impeditiva, o habeas data protege conhecimento ou retificação de dados pessoais em registros pertinentes, e a ação popular impugna atos lesivos por iniciativa de cidadão.",
+            "Incorreta. A ação popular não se confunde com mandado de injunção: a primeira combate atos lesivos a bens constitucionalmente tutelados, o segundo enfrenta omissão regulamentar. Apenas habeas data está correto."
+          ],
+          "explanation": "O art. 5º, LXXI, protege por mandado de injunção o exercício de direitos constitucionais inviabilizado por falta de regulamentação. O LXXII disciplina o habeas data para dados referentes ao impetrante em registros governamentais ou de caráter público. O LXXIII prevê ação popular por cidadão contra lesão aos bens constitucionalmente especificados.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988: 5º, LXXI–LXXIII. Texto compilado consultado em 12/12/2026: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-13-005-02",
+          "optionComments": [
+            "Incorreta. Acerta o afastamento do mandato estadual, mas atribui ao prefeito a acumulação própria do vereador com horários compatíveis, e ao vereador a opção remuneratória do prefeito.",
+            "Correta. Mandato estadual implica afastamento; prefeito afasta-se com escolha remuneratória; vereador com horários compatíveis pode continuar no cargo e receber as vantagens funcionais e a remuneração eletiva.",
+            "Incorreta. A opção remuneratória expressa refere-se ao prefeito, não ao mandato estadual. A regra do inciso I não descreve o regime especial do prefeito; somente a associação do vereador está correta.",
+            "Incorreta. A acumulação de funções com compatibilidade refere-se ao vereador, não ao mandato estadual. A opção remuneratória do prefeito está correta, mas a regra do inciso I foi indevidamente atribuída ao vereador."
+          ],
+          "explanation": "Para servidor da administração direta, autárquica ou fundacional, o art. 38 distingue o mandato federal, estadual ou distrital, com afastamento; o mandato de prefeito, com afastamento e opção remuneratória; e o mandato de vereador, que admite exercício concomitante se os horários forem compatíveis. Sem compatibilidade, aplica-se ao vereador a regra remuneratória do prefeito.",
+          "notaEditorial": "Revisão individual; gabarito preservado. CF/1988: 38, I–III. Texto compilado consultado em 12/12/2026: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        }
+      ]
     }
   ]
 }
