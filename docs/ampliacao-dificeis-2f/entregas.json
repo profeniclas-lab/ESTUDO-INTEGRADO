@@ -45292,6 +45292,655 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-073",
+      "disciplina": "mat",
+      "modulos": [
+        "RAC-13",
+        "RAC-14"
+      ],
+      "arquivos": [
+        "disciplinas/mat/js/data/expansao-2f/dif-073.js"
+      ],
+      "recursos": [
+        {
+          "path": "disciplinas/mat/assets/questoes-autorais/2f/dif-073-grade-trajetos.png",
+          "sha256": "30e7256d4081ba4e035a3466e97587f573fafd1c6df3b6e9ad87c3cd92d5c458"
+        }
+      ],
+      "registros": [
+        {
+          "planoId": "2F-RAC-13-01",
+          "id": "Q-RAC-13-003-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "16 valorações; modelos FFVF, VVFV.",
+              "distratores": "Incorreta. Se p é verdadeira, q é verdadeira e r é falsa; nenhuma valoração admissível contém p e r verdadeiras juntas. | Incorreta. O modelo p=F,q=F,r=V,s=F respeita todas as regras e refuta a suposta necessidade de p. | Correta. O encadeamento p→q→¬r exclui coexistência, mas os modelos VVFV e FFVF demonstram possibilidade individual de ambas. | Incorreta. O modelo VVFV tem p verdadeira e r falsa; assim p→r não é uma consequência das regras. | Incorreta. A valoração VVFV torna p verdadeira, enquanto FFVF torna r verdadeira; portanto nenhuma delas é necessariamente falsa.",
+              "explicacoes": "Se p vale, q vale e r não vale. Se r vale, q não vale, logo p não vale e s também não, por contraposição. Se r é falsa, s verdadeira força p e q verdadeiras. Portanto há exatamente dois modelos na ordem p,q,r,s: VVFV e FFVF. As hipóteses p e r não coexistem, mas cada uma ocorre em um modelo admissível. Desafio: Verdadeiro, pela disjunção r∨s.",
+              "metodologia": "Referência Q-REAL-RAC-L02-0001; calibração Q-REAL-RAC-L04-0002; diferenciacao: Diferenciar conceitos próximos.",
+              "dificuldade": "Demanda editorial: Diferenciar conceitos próximos; Confundir atributos de conceitos semelhantes. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3125; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-13-003 — Hipóteses incompatíveis e casos possíveis; Hipóteses são incompatíveis quando não podem ser simultaneamente satisfeitas; a eliminação requer checar todas as condições."
+            },
+            "resolucaoIndependente": "16 valorações; modelos FFVF, VVFV.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L02-0001; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-13-003: Hipóteses são incompatíveis quando não podem ser simultaneamente satisfeitas; a eliminação requer checar todas as condições.",
+            "solucaoDesafio": "Verdadeiro, pela disjunção r∨s.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-13-02",
+          "id": "Q-RAC-13-004-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "32 valorações; modelo FFFFV.",
+              "distratores": "Incorreta. q falsa é uma consequência das premissas, porque q verdadeira obrigaria s verdadeira e, então, t falsa. | Incorreta. A verdade de t exige s falsa por contraposição, portanto essa hipótese reforça uma conclusão já necessária. | Incorreta. r falsa é compatível e necessária, pois r verdadeira implicaria s verdadeira, o que contradiz t verdadeira. | Correta. p verdadeira exige ao menos q ou r verdadeira, ambas implicando s verdadeira e depois t falsa, em contradição com t. | Incorreta. A quinta premissa afirma t verdadeira; repeti-la como hipótese não cria uma contradição em um conjunto consistente.",
+              "explicacoes": "Por redução ao absurdo, suponha p. A primeira regra obriga q∨r; em qualquer ramo, s é verdadeira e então ¬t. Isso contradiz a premissa t. A valoração FFFFV, na ordem p,q,r,s,t, satisfaz as premissas originais, provando sua consistência e a impossibilidade exclusiva de acrescentar p. Desafio: Falso.",
+              "metodologia": "Referência Q-REAL-RAC-L02-0002; calibração Q-REAL-RAC-L01-0004; aplicacao: Aplicar em contexto inédito.",
+              "dificuldade": "Demanda editorial: Aplicar em contexto inédito; Escolher procedimento válido em contexto inadequado. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3125; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-13-004 — Contradição e exclusão lógica; Redução ao absurdo: suponha p; se as premissas e p levam a uma contradição, conclua ¬p."
+            },
+            "resolucaoIndependente": "32 valorações; modelo FFFFV.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L02-0002; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-13-004: Redução ao absurdo: suponha p; se as premissas e p levam a uma contradição, conclua ¬p.",
+            "solucaoDesafio": "Falso.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-13-03",
+          "id": "Q-RAC-13-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "3 casos; falas FVF, VFV, VFF; admissíveis A e C.",
+              "distratores": "Correta. Com A ou C selecionado, há exatamente uma etiqueta verdadeira; com B selecionado, duas etiquetas se tornam verdadeiras. | Incorreta. A contagem de falas não identifica unicamente A nem C, pois ambos satisfazem a exigência de uma única verdade.",
+              "explicacoes": "Teste as três localizações. Em A, as falas na ordem A,B,C são F,V,F; em B, V,F,V; em C, V,F,F. A condição de exatamente uma verdadeira admite A e C e exclui B. Não se pode determinar uma localização única sem outra pista. Desafio: Em C.",
+              "metodologia": "Referência Q-REAL-RAC-L02-0001; calibração Q-REAL-RAC-L01-0004; condicoes: Analisar condições, limites ou casos-limite.",
+              "dificuldade": "Demanda editorial: Analisar condições, limites ou casos-limite; Omitir condição necessária ou generalizar exceção. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3125; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-13-005 — Problemas de verdadeiros e falsos; Uma fala verdadeira corresponde a uma proposição V; uma fala falsa corresponde a F. “Exatamente um” exige V/F ou F/V."
+            },
+            "resolucaoIndependente": "3 casos; falas FVF, VFV, VFF; admissíveis A e C.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L02-0001; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-13-005: Uma fala verdadeira corresponde a uma proposição V; uma fala falsa corresponde a F. “Exatamente um” exige V/F ou F/V.",
+            "solucaoDesafio": "Em C.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-13-04",
+          "id": "Q-RAC-13-001-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "16 valorações; modelos FFFF, FFFV, FVVV, VVVV; FFFV refuta II.",
+              "distratores": "Incorreta. I procede, mas III também é garantida, pois uma bicondicional estabelece implicação válida em ambas as direções. | Correta. p→q faz q necessária para p; q↔r estabelece reciprocidade. A afirmação II inverte uma implicação sem justificativa. | Incorreta. III é verdadeira, mas II admite o contraexemplo p=q=r=F,s=V, compatível com todas as regras. | Incorreta. III procede, porém I decorre diretamente da primeira condicional: p não pode ocorrer sem a presença de q. | Incorreta. II é falsa porque s pode ocorrer sem r, como demonstra a valoração FFFV que respeita todas as regras.",
+              "explicacoes": "A necessidade de q para p significa p→q, dada. Para s ser suficiente para r seria necessário s→r, que falha no modelo FFFV. A bicondicional q↔r contém q→r e r→q, logo r é necessária e suficiente para q. Portanto I e III. Desafio: Sim, por p→q→r.",
+              "metodologia": "Referência Q-REAL-RAC-L02-0001; calibração Q-REAL-RAC-L04-0002; afirmacoes: Julgar proposições parcialmente corretas.",
+              "dificuldade": "Demanda editorial: Julgar proposições parcialmente corretas; Aceitar proposição por apenas uma de suas partes. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3125; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-13-001 — Necessidade e suficiência; Em p → q, p é condição suficiente para q; q é condição necessária para p. A condicional falha somente com p verdadeiro e q falso."
+            },
+            "resolucaoIndependente": "16 valorações; modelos FFFF, FFFV, FVVV, VVVV; FFFV refuta II.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L02-0001; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-13-001: Em p → q, p é condição suficiente para q; q é condição necessária para p. A condicional falha somente com p verdadeiro e q falso.",
+            "solucaoDesafio": "Sim, por p→q→r.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-13-05",
+          "id": "Q-RAC-13-002-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "16 valorações; único modelo VVFF (p,e,q,r).",
+              "distratores": "Incorreta. Sem protocolo, a segunda regra impede inspeção; urgência sem dispensa obrigaria inspeção e contrariaria essa conclusão. | Incorreta. A hipótese da primeira condicional inclui a ausência de dispensa; não se pode eliminar esse requisito do antecedente composto. | Incorreta. q verdadeira com r falsa falsificaria diretamente a segunda regra, portanto inspeção sem protocolo não é um modelo admissível. | Incorreta. Como q é falsa e p verdadeira, negar o antecedente composto da primeira regra força a presença de dispensa. | Correta. A contraposição de q→r dá ¬q; de ¬q e urgência obtém-se e, pois p∧¬e é impossível.",
+              "explicacoes": "Formalize a observação como p∧¬r. De q→r, segue ¬q por modus tollens. A primeira condicional fornece ¬(p∧¬e)=¬p∨e. Como p é verdadeira, conclui-se e. A exceção não pode ser removida da hipótese inicial. Desafio: Não; p=F,e=F,q=F,r=F satisfaz as regras.",
+              "metodologia": "Referência Q-REAL-RAC-L02-0002; calibração Q-REAL-RAC-L04-0002; interpretacao: Interpretar efeitos ou detalhes discretos.",
+              "dificuldade": "Demanda editorial: Interpretar efeitos ou detalhes discretos; Confundir informação necessária e conclusão autorizada. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3125; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-13-002 — Condições encadeadas e exceções; A transitividade da implicação permite A→C a partir de A→B e B→C; exceções devem fazer parte da hipótese formal."
+            },
+            "resolucaoIndependente": "16 valorações; único modelo VVFF (p,e,q,r).",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L02-0002; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-13-002: A transitividade da implicação permite A→C a partir de A→B e B→C; exceções devem fazer parte da hipótese formal.",
+            "solucaoDesafio": "Não; p=F,e=F,q=F,r=F satisfaz as regras.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-13-06",
+          "id": "Q-RAC-13-003-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "16 valorações; modelos FVFF, FVFV, VFVV.",
+              "distratores": "Incorreta. O modo B admite d verdadeira mesmo com c falsa; o modelo FVFV na ordem a,b,c,d refuta a suficiência de d para a. | Correta. Se a vale, c vale; se c vale, b não pode valer e a exclusividade obriga a. As duas implicações são satisfeitas. | Incorreta. O modo A exige c verdadeira e as duas hipóteses coexistem no modelo VFVV, que respeita todas as regras. | Incorreta. O modo A obriga d verdadeira por encadeamento, portanto d pode ocorrer sem b verdadeira, refutando essa necessidade. | Incorreta. O modelo FVFF admite b verdadeira e d falsa; portanto selecionar B não garante a ocorrência de d.",
+              "explicacoes": "a→c é dada. Para obter c→a, suponha c verdadeira: b→¬c impede b verdadeira, e a exclusividade obriga a. Logo a↔c. Os modelos são VFVV, FVFF e FVFV. d pode ocorrer no modo B, não sendo suficiente para a. Desafio: B, pois A implicaria c e d verdadeiras.",
+              "metodologia": "Referência Q-REAL-RAC-L02-0001; calibração Q-REAL-RAC-L04-0002; integracao: Integrar conceitos em etapas.",
+              "dificuldade": "Demanda editorial: Integrar conceitos em etapas; Aplicar regra correta na ordem ou base errada. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3125; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-13-003 — Hipóteses incompatíveis e casos possíveis; Hipóteses são incompatíveis quando não podem ser simultaneamente satisfeitas; a eliminação requer checar todas as condições."
+            },
+            "resolucaoIndependente": "16 valorações; modelos FVFF, FVFV, VFVV.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L02-0001; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-13-003: Hipóteses são incompatíveis quando não podem ser simultaneamente satisfeitas; a eliminação requer checar todas as condições.",
+            "solucaoDesafio": "B, pois A implicaria c e d verdadeiras.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-13-07",
+          "id": "Q-RAC-13-004-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "32 valorações; 8 modelos; somente p nunca verdadeira: FFFFF, FFFFV, FFFVF, FFFVV, FFVFV, FFVVF, FFVVV, FVVFV.",
+              "distratores": "Correta. Se p vale, então q e r valem; qualquer ramo de s∨t contradiz q ou p, respectivamente. | Incorreta. q pode valer com p falsa, r e t verdadeiras e s falsa, preservando todas as condicionais informadas. | Incorreta. r pode ser verdadeira com p e q falsas e s verdadeira, sem violar a disjunção exigida. | Incorreta. s pode valer quando p e q são falsas; a escolha r falsa e t falsa também satisfaz as regras. | Incorreta. t pode ser verdadeira desde que p seja falsa; com q,r,s falsas, todas as demais regras são atendidas.",
+              "explicacoes": "Suponha p verdadeira. Resultam q e r verdadeiras; r exige s∨t. Se s vale, ¬q contradiz q. Se t vale, ¬p contradiz p. Ambos os ramos são impossíveis sob p. As outras quatro hipóteses admitem modelos, de modo que somente p é necessariamente falsa. Desafio: Verdadeiro, pois q força r, s é falsa e r exige s∨t.",
+              "metodologia": "Referência Q-REAL-RAC-L02-0001; calibração Q-REAL-RAC-L01-0004; caso: Resolver situação-problema e justificar escolha.",
+              "dificuldade": "Demanda editorial: Resolver situação-problema e justificar escolha; Escolher solução isolada sem considerar restrições. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3125; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-13-004 — Contradição e exclusão lógica; Redução ao absurdo: suponha p; se as premissas e p levam a uma contradição, conclua ¬p."
+            },
+            "resolucaoIndependente": "32 valorações; 8 modelos; somente p nunca verdadeira: FFFFF, FFFFV, FFFVF, FFFVV, FFVFV, FFVVF, FFVVV, FVVFV.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L02-0001; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-13-004: Redução ao absurdo: suponha p; se as premissas e p levam a uma contradição, conclua ¬p.",
+            "solucaoDesafio": "Verdadeiro, pois q força r, s é falsa e r exige s∨t.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-14-01",
+          "id": "Q-RAC-14-002-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Transformações matriciais: [[1,2],[3,-1],[-2,0]].",
+              "distratores": "Incorreta. A primeira coordenada de P deveria ser positiva um e a de Q positiva três; os sinais desses valores foram invertidos. | Incorreta. Esses pontos correspondem somente à reflexão no eixo vertical, sem executar a rotação de noventa graus prescrita. | Incorreta. A rotação horária isolada produz esses pontos, mas o enunciado exige também a reflexão anterior no eixo y. | Correta. A reflexão dá (−x,y) e a rotação horária dá (y,x), produzindo exatamente os três vértices rotulados indicados. | Incorreta. Essas coordenadas refletem a figura no eixo horizontal, alterando o sinal de y sem efetuar a composição solicitada.",
+              "explicacoes": "A reflexão vertical R(x,y)=(−x,y) é seguida da rotação horária H(u,v)=(v,−u). Assim H(R(x,y))=(y,x), reflexão na reta y=x. Aplicando separadamente: P→(1,2), Q→(3,−1), R→(−2,0). Desafio: (5,5).",
+              "metodologia": "Referência Q-REAL-RAC-L02-0003; calibração Q-REAL-RAC-L04-0002; diferenciacao: Diferenciar conceitos próximos.",
+              "dificuldade": "Demanda editorial: Diferenciar conceitos próximos; Confundir atributos de conceitos semelhantes. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3125; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-14-002 — Simetria, rotação e reflexão básicas; Reflexão em relação ao eixo vertical troca (x,y) por (−x,y); rotação de 180° na origem troca (x,y) por (−x,−y)."
+            },
+            "resolucaoIndependente": "Transformações matriciais: [[1,2],[3,-1],[-2,0]].",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L02-0003; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-14-002: Reflexão em relação ao eixo vertical troca (x,y) por (−x,y); rotação de 180° na origem troca (x,y) por (−x,−y).",
+            "solucaoDesafio": "(5,5).",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-14-02",
+          "id": "Q-RAC-14-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Busca em grade com bloqueios e limite inferior Manhattan: 7 passos, 4 caminhos.",
+              "distratores": "Incorreta. Trinta e cinco é a contagem de sequências sem barreiras, escolhendo três subidas dentre sete passos, ignorando as células bloqueadas. | Incorreta. É possível chegar em sete passos pela passagem (2,3); nove passos não representam o mínimo realizável da trajetória. | Correta. Sete é o limite Manhattan e é atingível. Antes de cruzar a coluna bloqueada, são necessárias três subidas e uma ida a leste, em quatro ordens. | Incorreta. Dez não é a quantidade de permutações admissíveis: antes da travessia pela linha 3 há somente quatro passos ordenáveis. | Incorreta. A soma das variações líquidas é sete, e qualquer desvio aumenta o comprimento em quantidade par, nunca apenas um.",
+              "explicacoes": "A distância Manhattan é 4+3=7. Um caminho de comprimento 7 só usa leste e norte. Para cruzar x=2, deve estar em y=3, pois y=4 ultrapassaria o destino e y≤2 está bloqueado. Até (1,3) há três subidas e uma ida a leste, C(4,1)=4 ordens. Os três passos finais são a leste, sem escolha adicional. Desafio: C(7,3)=35.",
+              "metodologia": "Referência Q-REAL-RAC-L06-0005; calibração Q-REAL-RAC-L04-0002; aplicacao: Aplicar em contexto inédito.",
+              "dificuldade": "Demanda editorial: Aplicar em contexto inédito; Escolher procedimento válido em contexto inadequado. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3125; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-14-003 — Orientação espacial e trajetórias; Deslocamentos no plano somam vetorialmente: leste +x, oeste −x, norte +y e sul −y."
+            },
+            "resolucaoIndependente": "Busca em grade com bloqueios e limite inferior Manhattan: 7 passos, 4 caminhos.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L06-0005; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-14-003: Deslocamentos no plano somam vetorialmente: leste +x, oeste −x, norte +y e sul −y.",
+            "solucaoDesafio": "C(7,3)=35.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-14-03",
+          "id": "Q-RAC-14-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "12 entradas: [[1,4,7],[2,1,4],[3,10,6],[4,2,5],[5,16,12],[6,3,6],[7,22,18],[8,4,7],[9,28,24],[10,5,8],[11,34,30],[12,6,9]].",
+              "distratores": "Correta. No ramo par, a saída é x/2+3, que iguala oito apenas em x=10; nenhum ímpar produz oito. | Incorreta. Nos ramos ímpares, x=1 produz sete e os demais produzem múltiplos de três, nenhum igual a oito.",
+              "explicacoes": "Para x par, y varia de 1 a 6, portanto z=x/2+3 e z=8 implica x=10. Para x=1, y=4,z=7. Para ímpares x≥3, y≥10 e z=3x−3, múltiplo de 3, jamais 8. A saída é única no domínio especificado. Desafio: 6, pois y=10 e z=10−4.",
+              "metodologia": "Referência Q-REAL-RAC-L02-0003; calibração Q-REAL-RAC-L01-0004; condicoes: Analisar condições, limites ou casos-limite.",
+              "dificuldade": "Demanda editorial: Analisar condições, limites ou casos-limite; Omitir condição necessária ou generalizar exceção. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3125; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-14-005 — Interpretação de esquemas e fluxogramas; Fluxogramas descrevem operações e decisões em ordem; cada condição determina qual ramo executar."
+            },
+            "resolucaoIndependente": "12 entradas: [[1,4,7],[2,1,4],[3,10,6],[4,2,5],[5,16,12],[6,3,6],[7,22,18],[8,4,7],[9,28,24],[10,5,8],[11,34,30],[12,6,9]].",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L02-0003; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-14-005: Fluxogramas descrevem operações e decisões em ordem; cada condição determina qual ramo executar.",
+            "solucaoDesafio": "6, pois y=10 e z=10−4.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-14-04",
+          "id": "Q-RAC-14-001-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Iteração das oito figuras: [[1,2],[-2,1],[0,0],[0,0],[2,-1],[1,2],[3,1],[-1,3]].",
+              "distratores": "Incorreta. I é verdadeira, mas II também: após o quinto movimento, o ponto volta às coordenadas iniciais da sequência. | Correta. F3=F4=(0,0) e F6=(1,2)=F1. Contudo F7=(3,1) é diferente de F2=(−2,1), refutando o período cinco. | Incorreta. II é verdadeira, mas III é falsa porque a igualdade de posições não garante coincidência da fase da transformação seguinte. | Incorreta. A alegação de período cinco falha já ao comparar F2 e F7, cujas coordenadas são distintas entre si. | Incorreta. III não procede: ao retornar à posição inicial em F6, a próxima operação é translação, e não giro.",
+              "explicacoes": "Calcule em ordem: F1=(1,2), F2=(−2,1), F3=(0,0), F4=(0,0), F5=(2,−1), F6=(1,2), F7=(3,1). I e II são verdadeiras. A fase alternada em F6 difere de F1; F7≠F2 refuta a identidade de período cinco. Desafio: (−1,3), pela rotação anti-horária de F7.",
+              "metodologia": "Referência Q-REAL-RAC-L02-0003; calibração Q-REAL-RAC-L04-0002; afirmacoes: Julgar proposições parcialmente corretas.",
+              "dificuldade": "Demanda editorial: Julgar proposições parcialmente corretas; Aceitar proposição por apenas uma de suas partes. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3125; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-14-001 — Padrões em figuras e transformações; Padrões visuais podem ser descritos por transformações sucessivas: giro, translação, reflexão ou alternância de atributos."
+            },
+            "resolucaoIndependente": "Iteração das oito figuras: [[1,2],[-2,1],[0,0],[0,0],[2,-1],[1,2],[3,1],[-1,3]].",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L02-0003; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-14-001: Padrões visuais podem ser descritos por transformações sucessivas: giro, translação, reflexão ou alternância de atributos.",
+            "solucaoDesafio": "(−1,3), pela rotação anti-horária de F7.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-14-05",
+          "id": "Q-RAC-14-004-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Matriz final [[11,21,31,41],[12,22,32,42],[13,23,33,43],[14,24,34,44]]; soma 78.",
+              "distratores": "Incorreta. Oitenta e sete é a soma das entradas originais 14,32,41, sem efetuar qualquer uma das transformações. | Incorreta. O giro horário isolado produz 11, 33, 44 nas posições pedidas, totalizando 88; falta inverter as colunas. | Incorreta. O giro anti-horário isolado produz 44, 22, 11 nas posições pedidas, totalizando 77, mas não corresponde à composição solicitada. | Incorreta. Sessenta e quatro é apenas a soma 41+23 das duas primeiras entradas finais; falta adicionar 14. | Correta. A composição equivale à transposição; as posições finais têm valores 41,23,14, cuja soma é setenta e oito.",
+              "explicacoes": "Após rotação horária, B(i,j)=A(5−j,i). Após inverter as colunas, C(i,j)=B(i,5−j)=A(j,i). Assim C(1,4)=41, C(3,2)=23, C(4,1)=14. Soma 78. A operação é transposição. Desafio: 42.",
+              "metodologia": "Referência Q-REAL-RAC-L06-0005; calibração Q-REAL-RAC-L04-0002; interpretacao: Interpretar efeitos ou detalhes discretos.",
+              "dificuldade": "Demanda editorial: Interpretar efeitos ou detalhes discretos; Confundir informação necessária e conclusão autorizada. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3125; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-14-004 — Grades, matrizes e posições; Em grades, (i,j) indica linha i e coluna j quando essa é a convenção explícita; a posição não é o mesmo que o valor."
+            },
+            "resolucaoIndependente": "Matriz final [[11,21,31,41],[12,22,32,42],[13,23,33,43],[14,24,34,44]]; soma 78.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L06-0005; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-14-004: Em grades, (i,j) indica linha i e coluna j quando essa é a convenção explícita; a posição não é o mesmo que o valor.",
+            "solucaoDesafio": "42.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-14-06",
+          "id": "Q-RAC-14-002-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Composição: (5,3) → 3,-5 → 1,3.",
+              "distratores": "Incorreta. Esse ponto é o resultado de uma única aplicação de T, mas o enunciado exige realizar a composição duas vezes. | Correta. T(x,y)=(x−2,−2−y); aplicá-la duas vezes desloca x em menos quatro e restaura y, produzindo (1,3). | Incorreta. A composição não é uma involução: o componente horizontal sofre uma translação de menos dois a cada aplicação. | Incorreta. A coordenada x está correta, mas a segunda aplicação restaura y ao valor inicial, não mantém o valor intermediário. | Incorreta. O sentido horizontal foi invertido indevidamente; cada aplicação subtrai dois de x, em vez de acrescentar dois.",
+              "explicacoes": "Reflexão na reta x=2: (x,y)→(4−x,y). Giro de 180° em torno de (1,−1): (u,v)→(2−u,−2−v). Logo T(x,y)=(x−2,−2−y); T²(x,y)=(x−4,y). Para P, T(P)=(3,−5) e T²(P)=(1,3). Desafio: (−1,−5).",
+              "metodologia": "Referência Q-REAL-RAC-L02-0003; calibração Q-REAL-RAC-L04-0002; integracao: Integrar conceitos em etapas.",
+              "dificuldade": "Demanda editorial: Integrar conceitos em etapas; Aplicar regra correta na ordem ou base errada. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3125; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-14-002 — Simetria, rotação e reflexão básicas; Reflexão em relação ao eixo vertical troca (x,y) por (−x,y); rotação de 180° na origem troca (x,y) por (−x,−y)."
+            },
+            "resolucaoIndependente": "Composição: (5,3) → 3,-5 → 1,3.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L02-0003; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-14-002: Reflexão em relação ao eixo vertical troca (x,y) por (−x,y); rotação de 180° na origem troca (x,y) por (−x,−y).",
+            "solucaoDesafio": "(−1,−5).",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-14-07",
+          "id": "Q-RAC-14-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Simulação dos seis deslocamentos; posição -2,3; percurso 15.",
+              "distratores": "Incorreta. A posição (1,5) é alcançada após dois blocos completos, antes dos dois segmentos do terceiro bloco. | Incorreta. A posição final está correta, mas cinco é apenas o comprimento de um bloco, não de três blocos sucessivos. | Incorreta. O ponto indicado troca o sinal das duas coordenadas finais, correspondendo a um sentido oposto do deslocamento líquido. | Correta. Os três vetores resultantes são (3,2),(−2,3),(−3,−2); somam (−2,3), e cada bloco tem comprimento cinco. | Incorreta. A origem é recuperada ao completar quatro blocos, cujo comprimento acumulado é vinte; o comando limita-se a três.",
+              "explicacoes": "O vetor resultante do bloco 1 é (3,2). Girá-lo anti-horário produz (−2,3), e girar novamente produz (−3,−2). A soma é (−2,3). Cada bloco preserva os comprimentos 3 e 2, logo o percurso totaliza 3×5=15. Desafio: (0,0), pois o quarto vetor é (2,−3).",
+              "metodologia": "Referência Q-REAL-RAC-L02-0003; calibração Q-REAL-RAC-L04-0002; caso: Resolver situação-problema e justificar escolha.",
+              "dificuldade": "Demanda editorial: Resolver situação-problema e justificar escolha; Escolher solução isolada sem considerar restrições. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3125; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-14-003 — Orientação espacial e trajetórias; Deslocamentos no plano somam vetorialmente: leste +x, oeste −x, norte +y e sul −y."
+            },
+            "resolucaoIndependente": "Simulação dos seis deslocamentos; posição -2,3; percurso 15.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L02-0003; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-14-003: Deslocamentos no plano somam vetorialmente: leste +x, oeste −x, norte +y e sul −y.",
+            "solucaoDesafio": "(0,0), pois o quarto vetor é (2,−3).",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        }
+      ]
     }
   ]
 }
