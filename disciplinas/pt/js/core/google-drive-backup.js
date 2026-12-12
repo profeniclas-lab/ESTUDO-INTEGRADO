@@ -1,3 +1,4 @@
+import {withProgressWriteLock} from '../../../../js/integrado/progress-write-lock.js';
 /** PT-ESTUDO — Google Drive manual (GIS / drive.file), separado do ADM-ESTUDO.
  * Token somente em memória. Não mescla dispositivos; confirma e verifica cada gravação.
  */
@@ -143,7 +144,7 @@ async function restoreFromDrive(ask){
   if(!ask(`Restaurar backup PT-ESTUDO de ${dateText(file.modifiedTime)}? ${summary.modules} módulos; ${summary.lessons} aulas; ${summary.errors} erros. O progresso local será substituído, não mesclado.`))return 'Restauração cancelada.';
   if(!ask('CONFIRMAÇÃO FINAL: a restauração solicitará download do estado anterior. Continuar?'))return 'Restauração cancelada.';
   if(window.localStorage.getItem(STORAGE_KEY)!==before)throw Error('Progresso local alterado; restauração cancelada.');
-  const result=restoreProgressBackup(prepared,true);if(!result.ok)throw Error(result.message);
+  const result=await withProgressWriteLock(()=>restoreProgressBackup(prepared,true));if(!result.ok)throw Error(result.message);
   window.alert(result.message+'\nConfira a cópia anterior após o recarregamento.');window.location.reload();
   return result.message;
 }

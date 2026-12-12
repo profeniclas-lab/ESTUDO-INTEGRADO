@@ -1,4 +1,5 @@
 /** 3A.9 — correção derivada da seleção imutável; integração recuperável por disciplina. */
+import {PROGRESS_WRITE_LOCK} from './progress-write-lock.js';
 import {validateSession} from './general-simulation-session.js';
 import {validateGeneralSelection} from './general-simulation-generator.js';
 import {PROGRESS_SOURCES,inspectJourneyEvents} from './global-progress.js';
@@ -88,12 +89,12 @@ function applyDiscipline(state,result,discipline){
 }
 /** The delivered session is the durable source, each state contains its own
  * receipt and effects in a single write. Retrying only applies absent receipts.
- * Same Web Lock for all general integrations, raw comparison for legacy writers.
+ * Same Web Lock for all current UI progress writers, raw comparison for older clients.
  * No await between capture, validation, mutation and write of a given state. */
 export function createGeneralResultRepository({storage,sessionRepository,bank,assetExists,lock}){
  return {async integrate(id){
   if(typeof lock!=='function')return fail('lock-unavailable');
-  try{return await lock('estudoIntegrado.generalSimulation.integration.v1',async()=>{
+  try{return await lock(PROGRESS_WRITE_LOCK,async()=>{
    const x=await sessionRepository.load(id);if(!x.ok)return x;
    const c=await correctGeneralSimulation(x.selection,x.session,{bank,assetExists});if(!c.ok)return c;
    const result=c.result,parts=[];

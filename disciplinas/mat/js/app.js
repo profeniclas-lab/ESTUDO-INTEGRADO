@@ -1,3 +1,4 @@
+import {withProgressWriteLock} from '../../../js/integrado/progress-write-lock.js';
 import {installDisciplineShell} from "../../../js/core/discipline-router.js";
 import { loadState, saveState } from "./core/storage.js";
 import { isSaveBlocked, reportSaveFailure } from "./core/save-failure-ui.js";
@@ -99,8 +100,13 @@ function renderCurrentPage() {
   }
   refreshAchievementCopy(mainElement, state.navigation.currentRoute);
 }
-function commitAndRender(journeyActivity = null) {
-  if (isSaveBlocked()) return;
+let progressWritePending=false;
+ // Não permitir uma segunda ação pedagógica enquanto a primeira aguarda o lock.
+ for(const type of ['click','change','input','keydown'])document.addEventListener(type,event=>{
+   if(progressWritePending){event.preventDefault();event.stopImmediatePropagation();}
+ },true);
+ async function commitAndRender(journeyActivity = null) {
+  if (isSaveBlocked() || progressWritePending) return;
   if (!storageSafety.ok) {
     reportSaveFailure({message:storageSafety.message || 'Progresso protegido; gravação bloqueada.'}, state);
     return;
@@ -110,7 +116,10 @@ function commitAndRender(journeyActivity = null) {
   if (journeyActivity && !CURRICULUM_READY) return;
   if (journeyActivity) recordJourneyEvent(state, journeyActivity);
   refreshUnifiedReviewQueue(state);
-  const result = saveState(state);
+  progressWritePending=true;
+  let result;
+  try{result=await withProgressWriteLock(()=>saveState(state));}
+  finally{progressWritePending=false;}
   if (!result.ok) { reportSaveFailure(result,state); return; }
   renderCurrentPage();
 }

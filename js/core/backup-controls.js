@@ -1,3 +1,4 @@
+import {withProgressWriteLock} from '../integrado/progress-write-lock.js';
 /** ADM-ESTUDO F22/L02 — liga as ações existentes às telas, sem gravação automática. */
 import { exportProgressBackup } from './progress-backup.js';
 import { inspectProgressBackupFile } from './progress-backup-validator.js';
@@ -81,7 +82,7 @@ export function initBackupControls() {
         if(!window.confirm('CONFIRMAÇÃO FINAL: restaurar agora? A operação criará uma cópia de recuperação local e solicitará o download da versão anterior.')) {
           statusText('backup-restore-result','Cancelado; nenhuma restauração executada.');return;
         }
-        const r=restoreProgressBackup(prepared,true);
+        const r=await withProgressWriteLock(()=>restoreProgressBackup(prepared,true));
         statusText('backup-restore-result',r.message);
         if(r.ok){window.alert('Restauração concluída. Confira o download da cópia anterior. O aplicativo será recarregado.');window.location.reload();}
       } catch(e){statusText('backup-restore-result','Restauração bloqueada: '+getMessage(e));}

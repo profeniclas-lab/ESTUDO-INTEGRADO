@@ -10,6 +10,7 @@ export const BASE_3A = '668e0f6eb49acc918510a50d324bf1a28b33ff92';
 // 3A.7: autorização exata, checkpoint 3e44232b5c838179ff9f80bbdcd68a8dedc261cc.
 // 3A.8: autorização exata, checkpoint f68b490222d6e1f82b3945008025a790bc1b125d.
 // 3A.9: autorização exata, checkpoint 7c76aef9ff71d78ded95e1799d11e663b8781963.
+// 3A.10: autorização exata de concorrência, checkpoint 8ce9812354d70863c01b8f74d3cbb208bdb169f9.
 export const SHELL_3A = Object.freeze({
   "index.html": "81a1cc4d5391e0ffc5b9684161ef31a4cadd8623",
   "disciplinas/pt/index.html": "d3c1fc196fd4ec7560d12b91167201a5286b1d0c",
@@ -36,7 +37,23 @@ export const SHELL_3A = Object.freeze({
   "simulados-gerais.html": "ad8861eca3bc8d68eeff262f78e534d4b7fda58e",
   "css/simulados-gerais.css": "85e38524057e84870e208c9ec2540252555bd66a",
   "js/integrado/general-simulation-page.js": "a2cd0b3e880e67871b03db8396152bfb3e980be0",
-  "js/integrado/general-simulation-results.js": "e309ba7cb42f0a143baace43110441e126028130"
+  "js/integrado/general-simulation-results.js": "f8096c8ef41b15c13486cdd339359b9659ba04c7",
+  "js/integrado/progress-write-lock.js": "00bd03e9cf4e1921a079e995520b146f82c2597b",
+  "js/app.js": "18e99c2a7681c78d6c5b36d8fb6ae32590abe1b5",
+  "js/core/backup-controls.js": "ea154cf5e4862c4025ffc2611b199fa531aca961",
+  "js/core/google-drive-backup.js": "4d4fbc079ec23fafdfab81148d2be2d25edc1e87",
+  "disciplinas/pt/js/app.js": "cc92a15c92f89a50268ab40e69e83d8316f208b0",
+  "disciplinas/pt/js/core/backup-controls.js": "e60b79b68e175c60f761d54804a3626462c6b778",
+  "disciplinas/pt/js/core/google-drive-backup.js": "f1d23bdf238c3d0f1dd72331db436265fd1ee212",
+  "disciplinas/inf/js/app.js": "3c6dea29afa915be3bdf188dfd38f171f436290e",
+  "disciplinas/inf/js/core/backup-controls.js": "e60b79b68e175c60f761d54804a3626462c6b778",
+  "disciplinas/inf/js/core/google-drive-backup.js": "bbe7cbdcffc74f9a4f3fc6db5fd92b1ec4aa60d3",
+  "disciplinas/const/js/app.js": "e1771712d7893f6cd35f3fbb27f74ff57fad16d7",
+  "disciplinas/const/js/core/backup-controls.js": "e60b79b68e175c60f761d54804a3626462c6b778",
+  "disciplinas/const/js/core/google-drive-backup.js": "52ff2195dc1cc51b43ba1c4a9c2414b99716dbf6",
+  "disciplinas/mat/js/app.js": "d7a6fac0ed7888e8793b8c3e2d7d8d6bf1c036a0",
+  "disciplinas/mat/js/core/backup-controls.js": "e60b79b68e175c60f761d54804a3626462c6b778",
+  "disciplinas/mat/js/core/google-drive-backup.js": "71b1e684af5b7a17280920e84bb7f769aafec96f"
 });
 export function isAuthorizedShell3A(path) {
   if (!Object.hasOwn(SHELL_3A,path)) return false;

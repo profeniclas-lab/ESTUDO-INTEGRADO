@@ -1,0 +1,30 @@
+import assert from 'node:assert/strict';
+import {chromium} from 'playwright';
+import http from 'node:http';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+const root=path.resolve('preview-fase-2f'),out=path.resolve('docs/fase-3a/gerado');await fs.mkdir(out,{recursive:true});
+const server=http.createServer(async(req,res)=>{try{let p=path.resolve(root,'.'+decodeURIComponent(new URL(req.url,'http://localhost').pathname));if(p!==root&&!p.startsWith(root+path.sep))throw Error('path');if((await fs.stat(p)).isDirectory())p=path.join(p,'index.html');const data=await fs.readFile(p);res.setHeader('Content-Type',({'.html':'text/html','.js':'text/javascript','.css':'text/css','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.webp':'image/webp','.gif':'image/gif','.svg':'image/svg+xml'})[path.extname(p)]||'application/octet-stream');res.end(data)}catch{res.statusCode=404;res.end()}});
+await new Promise(r=>server.listen(0,'127.0.0.1',r));const url='http://127.0.0.1:'+server.address().port+'/';let browser;
+try{
+ browser=await chromium.launch({headless:true,channel:'chrome'});
+ const ctx=await browser.newContext({viewport:{width:1100,height:700}}),a=await ctx.newPage(),b=await ctx.newPage(),errors=[];
+ for(const p of [a,b])p.on('pageerror',e=>errors.push(e.message));
+ await a.goto(url+'?context=adm&route=dashboard');await b.goto(url+'?context=adm&route=dashboard');
+ const key='estudoIntegrado.v1.state',lock='estudoIntegrado.generalSimulation.integration.v1';
+ const read=()=>a.evaluate(key=>localStorage.getItem(key),key);
+ await a.locator('[data-nav="modulos"]').click();await a.waitForFunction(k=>JSON.parse(localStorage.getItem(k)||'null')?.navigation.currentRoute==='modulos',key);
+ await b.reload();
+ const original=await read();
+ await b.evaluate(async name=>{let acquired;const got=new Promise(r=>acquired=r);window.__hold= new Promise(r=>window.__release=r);void navigator.locks.request(name,async()=>{acquired();await window.__hold});await got;},lock);
+ await a.locator('[data-nav="jornada"]').click();
+ await a.waitForFunction(async name=>(await navigator.locks.query()).pending.some(l=>l.name===name),lock);
+ assert.equal(await read(),original);
+ const newer=await b.evaluate(k=>{const s=JSON.parse(localStorage.getItem(k));s.metadata.updatedAt='2026-12-12T18:00:00.000Z';const raw=JSON.stringify(s);localStorage.setItem(k,raw);return raw;},key);
+ await b.evaluate(()=>window.__release());
+ await a.getByRole('alertdialog').waitFor({state:'visible'});assert.equal(await read(),newer);
+ await a.reload();await a.locator('[data-nav="jornada"]').click();await a.waitForFunction(k=>JSON.parse(localStorage.getItem(k))?.navigation.currentRoute==='jornada',key);
+ assert.deepEqual(errors,[]);
+ await fs.writeFile(path.join(out,'concorrencia-3a10.json'),JSON.stringify({queued:true,staleWriterBlocked:true,newerSnapshotPreserved:true,reloadWorks:true},null,2));await ctx.close();
+ console.log('3A.10 Chrome: mesmo Web Lock, gravação pendente, snapshot concorrente preservado e retomada após reload.');
+}finally{await browser?.close();await new Promise(r=>server.close(r))}

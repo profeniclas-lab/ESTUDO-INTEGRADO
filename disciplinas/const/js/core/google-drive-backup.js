@@ -1,3 +1,4 @@
+import {withProgressWriteLock} from '../../../../js/integrado/progress-write-lock.js';
 /** DIR-CONSTITUCIONAL — Google Drive manual (GIS / drive.file), separado do ADM-ESTUDO.
  * Token somente em memória. Não mescla dispositivos; confirma e verifica cada gravação.
  */
@@ -178,7 +179,7 @@ async function restoreFromDrive(ask){
   const latest=await metadata(file.id);
   if(!isOwnedDriveItem(latest,DRIVE_OAUTH_CONFIG.fileName,FILE_MIME)||String(latest.version)!==String(file.version))throw Error('Backup remoto alterado durante a confirmação; restauração cancelada.');
   if(window.localStorage.getItem(STORAGE_KEY)!==before)throw Error('Progresso local alterado; restauração cancelada.');
-  const result=restoreProgressBackup(prepared,true);if(!result.ok)throw Error(result.message);
+  const result=await withProgressWriteLock(()=>restoreProgressBackup(prepared,true));if(!result.ok)throw Error(result.message);
   window.alert(result.message+'\nConfira a cópia anterior após o recarregamento.');window.location.reload();
   return result.message;
 }
