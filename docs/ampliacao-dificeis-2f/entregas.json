@@ -36276,6 +36276,1294 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-059",
+      "disciplina": "mat",
+      "modulos": [
+        "MAT-09",
+        "MAT-10"
+      ],
+      "arquivos": [
+        "disciplinas/mat/js/data/expansao-2f/dif-059.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-MAT-09-01",
+          "id": "Q-MAT-09-003-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-09-003-2F-01 — gabarito A; 12000×18×165/(100×360)=990. Verificação executada: R$ 12.990. Referência Q-REAL-MAT-L05-0004; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Correta. O capital rende 180 reais por mês; cinco meses e meio geram 990 reais e montante 12990. Incorreta. R$ 12900 corresponde a cinco meses completos de juros, omitindo os quinze dias adicionais do prazo comercial. Incorreta. R$ 13080 corresponde a seis meses completos, arredondando indevidamente a duração comercial de cinco meses e meio. Incorreta. R$ 13188 resulta de juros de 1188 reais, incompatíveis com a taxa proporcional de 1,5% ao mês. Incorreta. R$ 14160 acrescenta os juros de um ano inteiro, embora a aplicação dure apenas 165 dias.",
+              "explicacoes": "O prazo é 165 dias, isto é, 165/360 de ano, ou 5,5 meses. A taxa mensal proporcional é 18%/12=1,5%. J=12000×0,015×5,5=990. Assim, M=12990. A conversão proporcional de taxa é válida no regime simples, não como regra geral de equivalência composta. Exemplo: R$ 6000 a 12% ao ano por 90 dias comerciais rende R$ 180. Desafio: R$ 240.",
+              "metodologia": "Diferenciar conceitos próximos; referência real lida Q-REAL-MAT-L05-0004; calibração Q-REAL-MAT-L03-0007; Contrastar Conversão coerente de taxa e período com conceito próximo (Capital, taxa, prazo, juros e montante); exigir distinção por propriedade e aplicação.",
+              "dificuldade": "Diferenciar conceitos próximos; Usar taxa anual diretamente com meses ou arredondar prazo fracionário.; resolução em etapas, comparação de regimes, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L05-0004 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1545; triagem global condicionada ao CI.",
+              "curriculo": "MAT-09-003; Conversão coerente de taxa e período; classica; Contrastar Conversão coerente de taxa e período com conceito próximo (Capital, taxa, prazo, juros e montante); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "- Q-MAT-09-003-2F-01 — gabarito A; 12000×18×165/(100×360)=990. Verificação executada: R$ 12.990. Referência Q-REAL-MAT-L05-0004; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L05-0004 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-09-003: Em juros simples, taxas proporcionais para períodos de mesma convenção: 24% ao ano = 2% ao mês (12 meses/ano); n sempre na unidade de i.; Juros simples são lineares no tempo e exigem taxa e prazo na mesma unidade.. Referências metodológicas Q-REAL-MAT-L05-0004, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "R$ 240.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-09-02",
+          "id": "Q-MAT-09-004-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-09-004-2F-02 — gabarito B; 15600/1,1−15600×0,9=141,818181... Verificação executada: R$ 141,82. Referência Q-REAL-MAT-L06-0016; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. R$ 156 corresponde a 1% do nominal, mas a diferença entre os métodos é menor por causa do divisor 1,10. Correta. O valor racional é 14181,818... e o comercial é 14040; a diferença arredondada é 141,82. Incorreta. R$ 1560 é o desconto comercial total, não a diferença entre os valores líquidos das duas propostas. Incorreta. R$ 1418,18 é o desconto racional, ou nominal menos valor atual, não a vantagem relativa ao banco A. Incorreta. Os métodos não coincidem para taxa e prazo positivos: o racional desconta sobre uma base menor que o nominal.",
+              "explicacoes": "A taxa acumulada simples é 0,025×4=0,10. No comercial, A_c=15600×(1−0,10)=14040. No racional, A_r=15600/(1+0,10)=14181,818... A diferença é 141,818..., ou R$ 141,82. O desconto comercial incide no nominal; o racional, no valor atual. Exemplo: N=1100, in=0,10: comercial 990, racional 1000. Desafio: R$ 2000.",
+              "metodologia": "Aplicar em contexto inédito; referência real lida Q-REAL-MAT-L06-0016; calibração Q-REAL-MAT-L03-0007; Selecionar aplicação válida de Descontos simples e valores nominais em dados originais de atendimento, estoque ou planejamento, se pertinente; explicitar dados e critérios de escolha.",
+              "dificuldade": "Aplicar em contexto inédito; Confundir o valor descontado com o valor atual.; resolução em etapas, comparação de regimes, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L06-0016 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1545; triagem global condicionada ao CI.",
+              "curriculo": "MAT-09-004; Descontos simples e valores nominais; classica; Selecionar aplicação válida de Descontos simples e valores nominais em dados originais de atendimento, estoque ou planejamento, se pertinente; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "- Q-MAT-09-004-2F-02 — gabarito B; 15600/1,1−15600×0,9=141,818181... Verificação executada: R$ 141,82. Referência Q-REAL-MAT-L06-0016; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L06-0016 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-09-004: Desconto comercial simples: D_c=N×i×n; valor atual A_c=N−D_c. Desconto racional simples: A_r=N/(1+i×n); D_r=N−A_r.; Desconto comercial simples: A=N(1−in); racional: A=N/(1+in).. Referências metodológicas Q-REAL-MAT-L06-0016, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "R$ 2000.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-09-03",
+          "id": "Q-MAT-09-001-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-09-001-2F-03 — gabarito C; Varredura em reais inteiros: 11999 gera 2159,94; 12000 gera 2160. Verificação executada: R$ 12.000. Referência Q-REAL-MAT-L05-0004; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. Com 8000 em A, os juros são 1440+480=1920, abaixo da meta de 2160 reais. Incorreta. Com 10800 em A, a remuneração total é 2088 reais, ainda 72 abaixo do objetivo estabelecido. Correta. O limite inferior é 12000, que produz exatamente 2160 de juros somando as duas aplicações simples. Incorreta. 14400 em A produz 2304 reais, mas excede o menor capital que já atende à restrição. Incorreta. 18000 em A gera 2520 reais; é suficiente, porém a pergunta exige minimizar o capital de A.",
+              "explicacoes": "Se x vai para A, 24000−x vai para B. J=0,12x+0,06(24000−x)=1440+0,06x. Para J≥2160, exige-se 0,06x≥720, logo x≥12000. A aplicação de 12000 em cada fundo gera 1440+720=2160. Valores menores não atingem a meta. Exemplo: R$ 1000 a 2% e R$ 2000 a 1% por um mês rendem R$ 40. Desafio: R$ 150.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real lida Q-REAL-MAT-L05-0004; calibração Q-REAL-MAT-L03-0007; Examinar limites, requisitos ou caso-limite pertinente a Capital, taxa, prazo, juros e montante; verificar qual condição altera a conclusão.",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Aplicar a maior taxa a todo o fundo ou confundir capital com juros.; resolução em etapas, comparação de regimes, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L05-0004 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1545; triagem global condicionada ao CI.",
+              "curriculo": "MAT-09-001; Capital, taxa, prazo, juros e montante; classica; Examinar limites, requisitos ou caso-limite pertinente a Capital, taxa, prazo, juros e montante; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "- Q-MAT-09-001-2F-03 — gabarito C; Varredura em reais inteiros: 11999 gera 2159,94; 12000 gera 2160. Verificação executada: R$ 12.000. Referência Q-REAL-MAT-L05-0004; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L05-0004 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-09-001: Capital C é o principal inicial; taxa i é o percentual por período; n é o número de períodos; juros simples J=C×i×n; montante M=C+J.; Juros simples de capitais independentes somam-se; uma meta mínima produz desigualdade linear.. Referências metodológicas Q-REAL-MAT-L05-0004, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "R$ 150.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-09-04",
+          "id": "Q-MAT-09-002-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-09-002-2F-04 — gabarito D; 8000×0,0125×3=300; (2n)(i/2)=ni; 1+2×0,08=1,16. Verificação executada: I e II, apenas.. Referência Q-REAL-MAT-L03-0002; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. I está correta pela remuneração mensal fixa, mas II também é verdadeira porque o produto taxa-prazo permanece constante. Incorreta. II procede, porém III introduz juros sobre juros e I também é verdadeira no regime simples. Incorreta. I procede, mas III confunde capitalização composta com crescimento linear e exclui indevidamente a proposição II verdadeira. Correta. I rende 300, II conserva o produto in e III deveria indicar 116% do capital original. Incorreta. A combinação inclui III, que multiplica fatores acumulados como se houvesse capitalização dos juros entre os períodos.",
+              "explicacoes": "I: cada mês rende 8000×0,0125=100; entre t=2 e t=5 decorrem três meses, rendendo 300. II: (i/2)(2n)=in, mantendo C(1+in). III: oito meses duplicam os juros de 8% para 16%, gerando 116%, não 116,64%. O último valor decorre da composição de dois fatores 1,08, incompatível com juros simples sobre o capital original. Exemplo: R$ 100 a 2% ao mês: após 3 meses, R$ 106. Desafio: 30%.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real lida Q-REAL-MAT-L03-0002; calibração Q-REAL-MAT-L03-0007; Julgar proposições sobre Regime de juros simples, com combinação de regra, condição e consequência; cada proposição deve ser independente.",
+              "dificuldade": "Julgar proposições parcialmente corretas; Reinvestir automaticamente juros anteriores em uma aplicação simples sem reinvestimento.; resolução em etapas, comparação de regimes, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L03-0002 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1545; triagem global condicionada ao CI.",
+              "curriculo": "MAT-09-002; Regime de juros simples; afirmacoes; Julgar proposições sobre Regime de juros simples, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "- Q-MAT-09-002-2F-04 — gabarito D; 8000×0,0125×3=300; (2n)(i/2)=ni; 1+2×0,08=1,16. Verificação executada: I e II, apenas.. Referência Q-REAL-MAT-L03-0002; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L03-0002 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-09-002: No regime simples, J(n)=C×i×n é linear em n: cada período rende exatamente C×i, sem juros sobre juros.; No regime simples, incrementos em períodos iguais são iguais e incidem sempre no capital inicial.. Referências metodológicas Q-REAL-MAT-L03-0002, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "30%.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-09-05",
+          "id": "Q-MAT-09-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-09-005-2F-05 — gabarito E; X=900+2700×1,09=3843; Y=600+3225=3825. Verificação executada: Y, R$ 18. Referência Q-REAL-MAT-L06-0016; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. O valor de dezoito é correto, mas o plano X totaliza 3843 reais, portanto é o mais caro. Incorreta. R$ 225 é a diferença entre Y e o pagamento à vista, enquanto entre X e Y há apenas 18. Incorreta. R$ 243 é o juro do financiamento X, não a diferença entre os dois planos completos. Incorreta. R$ 225 é o acréscimo nominal do Y sobre o preço à vista, não uma economia do X. Correta. Y totaliza 3825 reais e X totaliza 3843; a economia nominal de Y é 18 reais.",
+              "explicacoes": "No X, o saldo financiado é 3600−900=2700. Os juros pré-calculados são 2700×0,018×5=243; total nominal 900+2700+243=3843. No Y, 600+5×645=3825. Y custa 18 reais a menos nominalmente. Não se calcula valor presente ou taxa efetiva porque o comando explicitamente restringe a comparação à soma nominal. Exemplo: Entrada 200 e quatro parcelas de 250: total 1200. Desafio: R$ 60.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real lida Q-REAL-MAT-L06-0016; calibração Q-REAL-MAT-L03-0007; Interpretar detalhe relevante de Problemas financeiros em compras e pagamentos; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Aplicar juros ao preço integral apesar da entrada ou comparar somente parcelas.; resolução em etapas, comparação de regimes, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L06-0016 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1545; triagem global condicionada ao CI.",
+              "curriculo": "MAT-09-005; Problemas financeiros em compras e pagamentos; classica; Interpretar detalhe relevante de Problemas financeiros em compras e pagamentos; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "- Q-MAT-09-005-2F-05 — gabarito E; X=900+2700×1,09=3843; Y=600+3225=3825. Verificação executada: Y, R$ 18. Referência Q-REAL-MAT-L06-0016; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L06-0016 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-09-005: Preço parcelado nominal = entrada + soma das parcelas. Acréscimo nominal = total parcelado − preço à vista.; A soma nominal inclui entrada e todas as prestações; juros pré-calculados incidem no saldo definido contratualmente.. Referências metodológicas Q-REAL-MAT-L06-0016, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "R$ 60.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-09-06",
+          "id": "Q-MAT-09-003-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-09-003-2F-06 — gabarito A; 18000×(1+0,216×80/360)×1,025=19335,6. Verificação executada: R$ 19.335,60. Referência Q-REAL-MAT-L05-0004; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Correta. R$ 18864 reinvestidos por dois meses rendem 471,60 reais, chegando ao montante final de 19335,60. Incorreta. R$ 19314 soma 864 e 450 ao capital original, ignorando que a segunda aplicação remunera o montante reinvestido. Incorreta. R$ 18864 é o resgate da primeira operação, antes de completar os dois meses da segunda aplicação. Incorreta. R$ 19764 considera remuneração adicional de 900 sobre o primeiro resgate, incompatível com a taxa de 1,25%. Incorreta. R$ 19188 não incorpora corretamente os juros das duas operações, pois o segundo rendimento precisa ser 471,60.",
+              "explicacoes": "Primeira etapa: J1=18000×0,216×80/360=864; M1=18864. Na segunda operação, o novo capital é 18864, não 18000. J2=18864×0,0125×2=471,60; M2=19335,60. Cada contrato é simples, mas a reaplicação do montante modifica a base do segundo contrato. Exemplo: R$ 1000 rende 10%; reaplicar 1100 a 5% gera 1155. Desafio: R$ 2101,20.",
+              "metodologia": "Integrar conceitos em etapas; referência real lida Q-REAL-MAT-L05-0004; calibração Q-REAL-MAT-L03-0007; Integrar Conversão coerente de taxa e período a Capital, taxa, prazo, juros e montante em duas etapas verificáveis, com resultado intermediário e conclusão.",
+              "dificuldade": "Integrar conceitos em etapas; Manter o capital original como base da segunda operação após o reinvestimento integral.; resolução em etapas, comparação de regimes, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L05-0004 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1545; triagem global condicionada ao CI.",
+              "curriculo": "MAT-09-003; Conversão coerente de taxa e período; classica; Integrar Conversão coerente de taxa e período a Capital, taxa, prazo, juros e montante em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "- Q-MAT-09-003-2F-06 — gabarito A; 18000×(1+0,216×80/360)×1,025=19335,6. Verificação executada: R$ 19.335,60. Referência Q-REAL-MAT-L05-0004; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L05-0004 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-09-003: Em juros simples, taxas proporcionais para períodos de mesma convenção: 24% ao ano = 2% ao mês (12 meses/ano); n sempre na unidade de i.; Em operações sucessivas, cada novo capital recebe juros de seu próprio contrato; taxa anual simples pode ser proporcionalizada.. Referências metodológicas Q-REAL-MAT-L05-0004, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "R$ 2101,20.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-09-07",
+          "id": "Q-MAT-09-004-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-09-004-2F-07 — gabarito C; 25000×0,92×1,10−25000=300. Verificação executada: R$ 300. Referência Q-REAL-MAT-L06-0016; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. R$ 200 não corresponde à diferença entre os montantes comparáveis na data de vencimento de cinco meses. Incorreta. R$ 500 surge de aplicar a diferença de taxas acumuladas de 2% sobre o nominal, ignorando a base reduzida. Correta. O valor antecipado de 23000 rende 2300, produzindo 25300 no vencimento, 300 acima do nominal original. Incorreta. R$ 2000 é o desconto inicialmente suportado no título, não o ganho líquido da estratégia completa. Incorreta. R$ 2300 são os juros recebidos na segunda operação, mas é necessário descontar os 2000 perdidos na antecipação.",
+              "explicacoes": "O desconto comercial é 25000×0,016×5=2000. O valor recebido hoje é 23000. A aplicação rende 23000×0,02×5=2300, totalizando 25300 no vencimento. Manter o título rende 25000 na mesma data. A diferença é ganho de 300, e não a diferença direta entre as taxas sobre o nominal. Exemplo: N=1000, desconto 10%, aplicação 20% sobre 900: montante 1080. Desafio: R$ 60.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real lida Q-REAL-MAT-L06-0016; calibração Q-REAL-MAT-L03-0007; Resolver situação nova sobre Descontos simples e valores nominais articulada a Capital, taxa, prazo, juros e montante em dados originais de atendimento, estoque ou planejamento, se pertinente; confrontar soluções plausíveis.",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Aplicar a taxa da segunda operação sobre o valor nominal em vez do líquido recebido.; resolução em etapas, comparação de regimes, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L06-0016 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1545; triagem global condicionada ao CI.",
+              "curriculo": "MAT-09-004; Descontos simples e valores nominais; classica; Resolver situação nova sobre Descontos simples e valores nominais articulada a Capital, taxa, prazo, juros e montante em dados originais de atendimento, estoque ou planejamento, se pertinente; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "- Q-MAT-09-004-2F-07 — gabarito C; 25000×0,92×1,10−25000=300. Verificação executada: R$ 300. Referência Q-REAL-MAT-L06-0016; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L06-0016 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-09-004: Desconto comercial simples: D_c=N×i×n; valor atual A_c=N−D_c. Desconto racional simples: A_r=N/(1+i×n); D_r=N−A_r.; Desconto comercial reduz o capital disponível; compare valores na mesma data para medir ganho nominal.. Referências metodológicas Q-REAL-MAT-L06-0016, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "R$ 60.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-10-01",
+          "id": "Q-MAT-10-002-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-10-002-2F-01 — gabarito E; 13310/1,3−13310/1,331=238,461538... Verificação executada: R$ 238,46. Referência Q-REAL-MAT-L05-0007; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. R$ 310 é a diferença dos montantes de um mesmo capital de 10000 nos dois regimes, não dos capitais iniciais. Incorreta. Os capitais só coincidiriam se os fatores de acumulação fossem iguais, o que não ocorre para três períodos positivos. Incorreta. R$ 331 não representa a diferença entre 13310/1,3 e 13310/1,331 calculada com precisão antes do arredondamento. Incorreta. R$ 1331 confunde o fator de capitalização 1,331 com uma diferença monetária entre os valores presentes. Correta. Para atingir 13310, o simples exige 10238,46 aproximadamente e o composto exige 10000, diferença de 238,46.",
+              "explicacoes": "No composto, Cc=13310/(1,1³)=13310/1,331=10000. No simples, Cs=13310/(1+0,10×3)=13310/1,3=10238,4615... A diferença Cs−Cc é 238,4615..., ou R$ 238,46. A mesma meta demanda capital maior no regime simples, para taxa positiva e três períodos. Exemplo: Para alcançar 1210 a 10% em dois meses compostos, invista 1000. Desafio: R$ 1200.",
+              "metodologia": "Diferenciar conceitos próximos; referência real lida Q-REAL-MAT-L05-0007; calibração Q-REAL-MAT-L03-0007; Contrastar Montante e valor inicial em juros compostos com conceito próximo (Diferença entre juros simples e compostos); exigir distinção por propriedade e aplicação.",
+              "dificuldade": "Diferenciar conceitos próximos; Comparar montantes para capital fixo quando a meta fixa é o montante.; resolução em etapas, comparação de regimes, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L05-0007 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1545; triagem global condicionada ao CI.",
+              "curriculo": "MAT-10-002; Montante e valor inicial em juros compostos; classica; Contrastar Montante e valor inicial em juros compostos com conceito próximo (Diferença entre juros simples e compostos); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "- Q-MAT-10-002-2F-01 — gabarito E; 13310/1,3−13310/1,331=238,461538... Verificação executada: R$ 238,46. Referência Q-REAL-MAT-L05-0007; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L05-0007 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-10-002: Montante M=C×(1+i)^n; valor presente C=M/(1+i)^n, assumindo taxa i por período e capitalização ao fim de cada período.; Valor presente é montante dividido pelo fator de capitalização do regime escolhido.. Referências metodológicas Q-REAL-MAT-L05-0007, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "R$ 1200.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-10-02",
+          "id": "Q-MAT-10-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-10-003-2F-02 — gabarito B; 20000×106³/100³=23820,32. Verificação executada: R$ 23.820,32. Referência Q-REAL-MAT-L05-0007; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. R$ 23600 corresponde à soma linear de três juros trimestrais de 6% sobre o capital inicial, sem capitalização. Correta. Três fatores trimestrais de 1,06 produzem 1,191016, que multiplicado por 20000 resulta em 23820,32 reais. Incorreta. R$ 24800 aplica a taxa nominal anual inteira de 24% a um prazo de apenas nove meses. Incorreta. R$ 25249,54 equivale a quatro trimestres compostos aproximadamente, um trimestre a mais do que o prazo contratado. Incorreta. R$ 21200 incorpora um único trimestre de juros, omitindo os outros dois períodos de capitalização.",
+              "explicacoes": "Nove meses correspondem a três trimestres. A taxa periódica é 0,24/4=0,06, conforme a convenção nominal declarada. M=20000×1,06³=20000×1,191016=23820,32. O produto i×n forneceria o montante simples e não a capitalização contratada. Exemplo: 12% nominal anual capitalizado mensalmente significa 1% por mês. Desafio: R$ 1102,50.",
+              "metodologia": "Aplicar em contexto inédito; referência real lida Q-REAL-MAT-L05-0007; calibração Q-REAL-MAT-L03-0007; Selecionar aplicação válida de Taxas e períodos no regime composto em dados originais de atendimento, estoque ou planejamento, se pertinente; explicitar dados e critérios de escolha.",
+              "dificuldade": "Aplicar em contexto inédito; Usar nove como expoente de uma taxa trimestral ou tratar taxa nominal como efetiva.; resolução em etapas, comparação de regimes, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L05-0007 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1545; triagem global condicionada ao CI.",
+              "curriculo": "MAT-10-003; Taxas e períodos no regime composto; classica; Selecionar aplicação válida de Taxas e períodos no regime composto em dados originais de atendimento, estoque ou planejamento, se pertinente; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "- Q-MAT-10-003-2F-02 — gabarito B; 20000×106³/100³=23820,32. Verificação executada: R$ 23.820,32. Referência Q-REAL-MAT-L05-0007; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L05-0007 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-10-003: O expoente n é a quantidade de períodos de capitalização compatíveis com a taxa efetiva informada.; Taxa nominal anual conversível trimestralmente divide-se por quatro para obter a taxa periódica; o expoente conta trimestres.. Referências metodológicas Q-REAL-MAT-L05-0007, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "R$ 1102,50.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-10-03",
+          "id": "Q-MAT-10-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-10-005-2F-03 — gabarito D; Teto de 2000000/1,05⁴ em centavos; verificar ambos os centavos vizinhos. Verificação executada: R$ 16.454,05. Referência Q-REAL-MAT-L07-0015; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. R$ 16454,04 fica abaixo do valor presente exato e produz montante ligeiramente inferior aos 20000 exigidos. Incorreta. R$ 17276,75 corresponde aproximadamente ao desconto por três meses, omitindo um período de capitalização previsto. Incorreta. R$ 16666,67 resulta de descontar por juros simples de 20%, não por quatro capitalizações compostas de 5%. Correta. R$ 16454,05 é o primeiro valor com dois decimais que, multiplicado por 1,21550625, cobre a obrigação. Incorreta. R$ 19047,62 é o valor presente para um mês, mas a obrigação vencerá somente após quatro meses.",
+              "explicacoes": "O capital necessário satisfaz C×1,05⁴≥20000. Como 1,05⁴=1,21550625, C≥20000/1,21550625=16454,04949... reais. O menor valor em centavos é 16454,05; 16454,04 não atinge o pagamento. Usa-se arredondamento para cima por haver uma restrição de suficiência. Exemplo: Para quitar 1210 após dois meses a 10%, reserve 1000. Desafio: R$ 1000.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real lida Q-REAL-MAT-L07-0015; calibração Q-REAL-MAT-L03-0007; Examinar limites, requisitos ou caso-limite pertinente a Problemas de financiamentos e aplicações hipotéticas; verificar qual condição altera a conclusão.",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Arredondar para baixo um valor que deve garantir suficiência.; resolução em etapas, comparação de regimes, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0015 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1545; triagem global condicionada ao CI.",
+              "curriculo": "MAT-10-005; Problemas de financiamentos e aplicações hipotéticas; classica; Examinar limites, requisitos ou caso-limite pertinente a Problemas de financiamentos e aplicações hipotéticas; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "- Q-MAT-10-005-2F-03 — gabarito D; Teto de 2000000/1,05⁴ em centavos; verificar ambos os centavos vizinhos. Verificação executada: R$ 16.454,05. Referência Q-REAL-MAT-L07-0015; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0015 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-10-005: Um pagamento único M no período n equivale, sob taxa composta i, ao valor presente C=M/(1+i)^n.; Valor presente de pagamento único é VF/(1+i)^n; uma reserva mínima em centavos exige teto, não piso.. Referências metodológicas Q-REAL-MAT-L07-0015, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "R$ 1000.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-10-04",
+          "id": "Q-MAT-10-001-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-10-001-2F-04 — gabarito A; 5000×(104³/100³−1,12)=24,32; identidade do binômio. Verificação executada: I e II, apenas.. Referência Q-REAL-MAT-L05-0007; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Correta. I decorre do quadrado do binômio e II confirma a diferença numérica; III é falsa pela igualdade no primeiro período. Incorreta. I é verdadeira, mas II também procede: os juros compostos excedem os simples em exatamente 24,32 reais. Incorreta. II é válida, porém III é falsa, e I deveria integrar a combinação porque a diferença algébrica é Ci². Incorreta. I procede, mas III contraria a igualdade dos fatores simples e composto quando o prazo é exatamente um período. Incorreta. A inclusão de III torna o conjunto incorreto, pois ambos os regimes coincidem após um único período.",
+              "explicacoes": "I: C(1+i)²−C(1+2i)=Ci², verdadeira. II: 5000×(1,04³−1,12)=5000×0,004864=24,32, verdadeira. III: para n=1, ambos os montantes são C(1+i); falsa. A diferença surge de termos de ordem pelo menos dois no desenvolvimento do fator composto. Exemplo: C=1000, i=10%, dois períodos: diferença 10. Desafio: R$ 5.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real lida Q-REAL-MAT-L05-0007; calibração Q-REAL-MAT-L03-0007; Julgar proposições sobre Diferença entre juros simples e compostos, com combinação de regra, condição e consequência; cada proposição deve ser independente.",
+              "dificuldade": "Julgar proposições parcialmente corretas; Generalizar a superioridade composta a qualquer prazo.; resolução em etapas, comparação de regimes, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L05-0007 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1545; triagem global condicionada ao CI.",
+              "curriculo": "MAT-10-001; Diferença entre juros simples e compostos; afirmacoes; Julgar proposições sobre Diferença entre juros simples e compostos, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "- Q-MAT-10-001-2F-04 — gabarito A; 5000×(104³/100³−1,12)=24,32; identidade do binômio. Verificação executada: I e II, apenas.. Referência Q-REAL-MAT-L05-0007; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L05-0007 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-10-001: Simples: M_s=C(1+i×n). Compostos: M_c=C(1+i)^n. No composto cada período remunera também juros anteriores.; Com taxa positiva e períodos inteiros, juros compostos superam simples a partir do segundo período; em um período coincidem.. Referências metodológicas Q-REAL-MAT-L05-0007, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "R$ 5.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-10-05",
+          "id": "Q-MAT-10-004-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-10-004-2F-05 — gabarito C; 100×(1,03⁶−1,092²)=0,1588296529. Verificação executada: A, 0,1588 p.p.. Referência Q-REAL-MAT-L07-0015; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. 0,1800 p.p. não é a diferença calculada dos fatores compostos para seis meses; a superioridade de A está correta. Incorreta. A proposta B não supera A: seu fator semestral é 1,192464, inferior a 1,194052296529. Correta. A supera B pela diferença dos fatores semestrais multiplicada por cem, resultando em 0,1588 ponto percentual. Incorreta. A diferença numérica entre os fatores não favorece B; A tem crescimento semestral maior sob as taxas declaradas. Incorreta. 0,3062 p.p. excede a diferença efetiva, calculada por subtração dos percentuais semestrais, não por duplicação de uma aproximação.",
+              "explicacoes": "A cresce (1,03)^6−1=0,194052296529, ou 19,4052296529%. B cresce (1,092)^2−1=0,192464, ou 19,2464%. A diferença é 0,1588296529 ponto percentual, arredondada a 0,1588 p.p. Não basta comparar 3×3 com 9,2, pois a taxa mensal deve ser composta para a equivalência trimestral. Exemplo: 10% mensais equivalem a 21% bimestrais. Desafio: 4,04%.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real lida Q-REAL-MAT-L07-0015; calibração Q-REAL-MAT-L03-0007; Interpretar detalhe relevante de Taxa equivalente e crescimento acumulado; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Comparar taxas com períodos distintos ou somar taxas mensais compostas.; resolução em etapas, comparação de regimes, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0015 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1545; triagem global condicionada ao CI.",
+              "curriculo": "MAT-10-004; Taxa equivalente e crescimento acumulado; classica; Interpretar detalhe relevante de Taxa equivalente e crescimento acumulado; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "- Q-MAT-10-004-2F-05 — gabarito C; 100×(1,03⁶−1,092²)=0,1588296529. Verificação executada: A, 0,1588 p.p.. Referência Q-REAL-MAT-L07-0015; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0015 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-10-004: Duas taxas i_a e i_b são equivalentes quando (1+i_a)^a=(1+i_b)^b no mesmo intervalo. Para m períodos iguais: i_eq=(1+i)^m−1.; Taxas equivalentes produzem o mesmo fator em um intervalo comum; diferenças de taxas acumuladas são expressas em pontos percentuais.. Referências metodológicas Q-REAL-MAT-L07-0015, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "4,04%.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-10-06",
+          "id": "Q-MAT-10-002-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-10-002-2F-06 — gabarito E; 22050×1,06−22050/1,1025=3373. Verificação executada: R$ 3.373. Referência Q-REAL-MAT-L05-0007; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. R$ 2050 é apenas o ganho da primeira etapa, antes de transferir o montante para a segunda aplicação. Incorreta. R$ 1323 são os juros simples da segunda operação, não o lucro total obtido desde o investimento inicial. Incorreta. R$ 3250 resulta de calcular os juros simples sobre 20000, embora o capital reinvestido seja 22050. Incorreta. R$ 3430 não corresponde à composição dos dois contratos informados; o segundo rendimento é exatamente 1323. Correta. R$ 3373 soma os ganhos de 2050 e 1323, ou subtrai 20000 do resgate final de 23373.",
+              "explicacoes": "O capital inicial é 22050/1,05²=22050/1,1025=20000. A segunda aplicação rende 22050×0,015×4=1323, formando montante 23373. O lucro total é 23373−20000=3373. A capitalização composta inicial é invertida para reconstruir a base original; a etapa simples remunera o novo capital. Exemplo: Montante 1210 a 10% por dois meses compostos implica capital 1000. Desafio: R$ 270,50.",
+              "metodologia": "Integrar conceitos em etapas; referência real lida Q-REAL-MAT-L05-0007; calibração Q-REAL-MAT-L03-0007; Integrar Montante e valor inicial em juros compostos a Diferença entre juros simples e compostos em duas etapas verificáveis, com resultado intermediário e conclusão.",
+              "dificuldade": "Integrar conceitos em etapas; Calcular os juros da segunda etapa sobre o capital inicial de uma operação encerrada.; resolução em etapas, comparação de regimes, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L05-0007 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1545; triagem global condicionada ao CI.",
+              "curriculo": "MAT-10-002; Montante e valor inicial em juros compostos; classica; Integrar Montante e valor inicial em juros compostos a Diferença entre juros simples e compostos em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "- Q-MAT-10-002-2F-06 — gabarito E; 22050×1,06−22050/1,1025=3373. Verificação executada: R$ 3.373. Referência Q-REAL-MAT-L05-0007; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L05-0007 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-10-002: Montante M=C×(1+i)^n; valor presente C=M/(1+i)^n, assumindo taxa i por período e capitalização ao fim de cada período.; Valor inicial composto é reconstruído por divisão; juros simples seguintes incidem sobre o capital efetivamente reaplicado.. Referências metodológicas Q-REAL-MAT-L05-0007, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "R$ 270,50.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-10-07",
+          "id": "Q-MAT-10-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-10-003-2F-07 — gabarito B; Busca k=1 a 6: primeiro 1,04^k>1+0,042k em k=4. Verificação executada: 8 meses. Referência Q-REAL-MAT-L05-0007; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. Em dois meses, o composto cresce 4% e o simples 4,2%; ainda não há superioridade composta. Correta. Em oito meses, 16,985856% compostos superam 16,8% simples pela primeira vez entre os prazos considerados. Incorreta. Em seis meses, o composto cresce 12,4864%, ainda abaixo dos 12,6% do regime simples oferecido. Incorreta. Em quatro meses, 8,16% compostos são inferiores a 8,4% simples, embora a diferença tenha diminuído. Incorreta. Dez meses também apresentam superioridade composta, mas não são o primeiro prazo par que satisfaz a condição.",
+              "explicacoes": "Para k bimestres, o composto tem fator 1,04^k; o simples, 1+0,021×2k=1+0,042k. Em k=1: 1,04<1,042; k=2: 1,0816<1,084; k=3: 1,124864<1,126; k=4: 1,16985856>1,168. Logo a primeira superioridade ocorre em oito meses, não se podendo presumir superioridade quando taxas periódicas diferentes são comparadas. Exemplo: Em dois meses, 4% ao bimestre e 2% simples ao mês dão fatores iguais. Desafio: 12,4864%.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real lida Q-REAL-MAT-L05-0007; calibração Q-REAL-MAT-L03-0007; Resolver situação nova sobre Taxas e períodos no regime composto articulada a Diferença entre juros simples e compostos em dados originais de atendimento, estoque ou planejamento, se pertinente; confrontar soluções plausíveis.",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Confundir taxa bimestral efetiva com taxa mensal ou assumir que compostos sempre vencem.; resolução em etapas, comparação de regimes, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L05-0007 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1545; triagem global condicionada ao CI.",
+              "curriculo": "MAT-10-003; Taxas e períodos no regime composto; classica; Resolver situação nova sobre Taxas e períodos no regime composto articulada a Diferença entre juros simples e compostos em dados originais de atendimento, estoque ou planejamento, se pertinente; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "- Q-MAT-10-003-2F-07 — gabarito B; Busca k=1 a 6: primeiro 1,04^k>1+0,042k em k=4. Verificação executada: 8 meses. Referência Q-REAL-MAT-L05-0007; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L05-0007 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-10-003: O expoente n é a quantidade de períodos de capitalização compatíveis com a taxa efetiva informada.; A comparação de regimes com taxas diferentes requer avaliar os fatores no mesmo prazo; não vale a regra de mesma taxa automaticamente.. Referências metodológicas Q-REAL-MAT-L05-0007, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "12,4864%.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-060",
+      "disciplina": "mat",
+      "modulos": [
+        "MAT-11",
+        "MAT-12"
+      ],
+      "arquivos": [
+        "disciplinas/mat/js/data/expansao-2f/dif-060.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-MAT-11-01",
+          "id": "Q-MAT-11-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-11-001-2F-01 — gabarito C; 4400×10/11+7260×100/121=10000. Verificação executada: R$ 10.000. Referência Q-REAL-MAT-L07-0003; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. R$ 11000 é o valor equivalente no fim do primeiro mês, não o valor presente na data zero. Incorreta. R$ 10600 desconta apenas o segundo crédito por um mês em vez de dois, embora vença no segundo mês. Correta. Os dois créditos futuros correspondem respectivamente a 4000 e 6000 reais na data zero, totalizando 10000. Incorreta. R$ 11660 soma os créditos nominais sem descontar qualquer período, confundindo valor futuro com valor presente. Incorreta. R$ 9636,36 desconta a soma nominal inteira por dois meses, embora o primeiro crédito vença antes.",
+              "explicacoes": "Cada recebimento deve ser descontado até a data zero pelo próprio prazo. VP=4400/1,10+7260/1,10²=4000+6000=10000. A soma nominal de 11660 não equivale a esse valor hoje sob taxa positiva. A equivalência exige comparar todos os valores na mesma data. Exemplo: 110 hoje equivalem a 121 em um mês a 10%. Desafio: R$ 1000.",
+              "metodologia": "Diferenciar conceitos próximos; referência real lida Q-REAL-MAT-L07-0003; calibração Q-REAL-MAT-L03-0007; Contrastar Valor presente e valor futuro com conceito próximo (Fluxo de caixa: entradas, saídas e saldos); exigir distinção por propriedade e aplicação.",
+              "dificuldade": "Diferenciar conceitos próximos; Descontar todos os fluxos pelo mesmo prazo ou somar valores de datas diferentes.; resolução em etapas, comparação de regimes, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0003 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1545; triagem global condicionada ao CI.",
+              "curriculo": "MAT-11-001; Valor presente e valor futuro; classica; Contrastar Valor presente e valor futuro com conceito próximo (Fluxo de caixa: entradas, saídas e saldos); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "- Q-MAT-11-001-2F-01 — gabarito C; 4400×10/11+7260×100/121=10000. Verificação executada: R$ 10.000. Referência Q-REAL-MAT-L07-0003; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0003 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-11-001: VF=VP×(1+i)^n; VP=VF/(1+i)^n; a taxa i e o prazo n devem ter unidades compatíveis.; O valor presente de fluxos em datas distintas é a soma dos valores individualmente descontados para a mesma data.. Referências metodológicas Q-REAL-MAT-L07-0003, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "R$ 1000.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-11-02",
+          "id": "Q-MAT-11-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-11-002-2F-02 — gabarito E; Saldos [2600,4700,−2200,2600]; aporte=2200; final=4800. Verificação executada: R$ 2.200 e R$ 4.800. Referência Q-REAL-MAT-L07-0003; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. Sem aporte, o saldo final é 2600, mas o terceiro movimento gera saldo negativo de 2200 reais. Incorreta. A maior saída individual não representa a necessidade de aporte, pois já existe saldo de caixa para cobri-la parcialmente. Incorreta. O aporte está correto, porém o saldo final de 2600 desconsidera o ingresso inicial da reserva externa. Incorreta. O recebimento final é 4800, mas não precisa ser integralmente antecipado; o déficit máximo é somente 2200. Correta. A transferência mínima elimina o déficit intermediário de 2200 e aumenta o saldo final de 2600 para 4800.",
+              "explicacoes": "Sem aporte, os saldos sucessivos são 8200−5600=2600; 4700; −2200; 2600. O menor saldo é −2200 após o terceiro movimento. Um aporte inicial de 2200 eleva todos os saldos nesse valor, deixando o menor em zero e o final em 4800. Saldo final positivo não assegura liquidez em cada data. Exemplo: Saldo 100, saída 150, entrada 80: aporte mínimo 50. Desafio: 60 e 70.",
+              "metodologia": "Aplicar em contexto inédito; referência real lida Q-REAL-MAT-L07-0003; calibração Q-REAL-MAT-L03-0007; Selecionar aplicação válida de Fluxo de caixa: entradas, saídas e saldos em dados originais de atendimento, estoque ou planejamento, se pertinente; explicitar dados e critérios de escolha.",
+              "dificuldade": "Aplicar em contexto inédito; Verificar somente o saldo final ou usar a maior despesa como déficit.; resolução em etapas, comparação de regimes, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0003 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1545; triagem global condicionada ao CI.",
+              "curriculo": "MAT-11-002; Fluxo de caixa: entradas, saídas e saldos; classica; Selecionar aplicação válida de Fluxo de caixa: entradas, saídas e saldos em dados originais de atendimento, estoque ou planejamento, se pertinente; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "- Q-MAT-11-002-2F-02 — gabarito E; Saldos [2600,4700,−2200,2600]; aporte=2200; final=4800. Verificação executada: R$ 2.200 e R$ 4.800. Referência Q-REAL-MAT-L07-0003; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0003 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-11-002: Fluxo líquido=entradas−saídas; saldo final=saldo inicial+fluxo líquido. Entradas são positivas e saídas negativas.; Fluxo acumulado determina liquidez; aporte mínimo é o módulo do menor saldo negativo antes do aporte.. Referências metodológicas Q-REAL-MAT-L07-0003, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "60 e 70.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-11-03",
+          "id": "Q-MAT-11-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-11-004-2F-03 — gabarito B; 6600/1,1+4840/1,21=10000; 6600/1,12+4840/1,12²<10000. Verificação executada: 10%; rejeitar. Referência Q-REAL-MAT-L07-0003; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. A 8%, o valor presente das entradas supera 10000, de modo que essa taxa não zera o VPL. Correta. A taxa de 10% anula o VPL, enquanto a taxa exigida de 12% desconta mais fortemente as entradas. Incorreta. A TIR é 10%, porém fica abaixo da taxa mínima de 12%, implicando VPL negativo e rejeição. Incorreta. A taxa de atratividade não é a TIR; a 12% o VPL já é negativo, e não zero. Incorreta. 14,4% é o ganho nominal total em dois anos sobre o desembolso, não a taxa anual que zera o VPL.",
+              "explicacoes": "Com x=1+r>0, VPL=−10000+6600/x+4840/x². Para r=10%, 6600/1,1=6000 e 4840/1,21=4000, logo VPL=0. Com fluxo convencional (saída inicial e entradas positivas), o VPL decresce estritamente para r>−1; a raiz é única. Como 12%>10%, VPL a 12% é negativo e o projeto deve ser rejeitado por esse critério. Exemplo: Saída 1000 e entrada 1100 em um ano: TIR 10%. Desafio: 10%.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real lida Q-REAL-MAT-L07-0003; calibração Q-REAL-MAT-L03-0007; Examinar limites, requisitos ou caso-limite pertinente a Taxa interna de retorno (TIR): interpretação básica; verificar qual condição altera a conclusão.",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Confundir retorno nominal acumulado com TIR ou aceitar projeto com TIR abaixo da taxa mínima.; resolução em etapas, comparação de regimes, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0003 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1545; triagem global condicionada ao CI.",
+              "curriculo": "MAT-11-004; Taxa interna de retorno (TIR): interpretação básica; classica; Examinar limites, requisitos ou caso-limite pertinente a Taxa interna de retorno (TIR): interpretação básica; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "- Q-MAT-11-004-2F-03 — gabarito B; 6600/1,1+4840/1,21=10000; 6600/1,12+4840/1,12²<10000. Verificação executada: 10%; rejeitar. Referência Q-REAL-MAT-L07-0003; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0003 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-11-004: TIR é a taxa r que satisfaz VPL(r)=0; para saída C hoje e entrada F em um período: −C+F/(1+r)=0.; TIR é a taxa que anula o VPL; para um fluxo convencional, VPL diminui com a taxa de desconto.. Referências metodológicas Q-REAL-MAT-L07-0003, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "10%.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-11-04",
+          "id": "Q-MAT-11-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-11-005-2F-04 — gabarito D; CA(200)=CB(200)=6000; CB(300)=7200; CA(201)−CB(201)=6. Verificação executada: I e II, apenas.. Referência Q-REAL-MAT-L07-0003; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. I está correta, mas II também segue da desigualdade de orçamento, que limita B a 300 atendimentos. Incorreta. II é verdadeira, mas III inverte a ordem dos custos após o ponto de equilíbrio e exclui I verdadeira. Incorreta. I identifica o ponto de equilíbrio; III é falsa porque A cresce seis reais a mais por atendimento. Correta. As duas primeiras proposições resultam da igualdade de custos e da restrição orçamentária; III contradiz as inclinações. Incorreta. A inclusão de III torna a combinação falsa, pois para 201 atendimentos A já custa seis reais a mais.",
+              "explicacoes": "I: 2400+18q=3600+12q implica 6q=1200, q=200; ambos custam 6000. II: 3600+12q≤7200 implica q≤300. III: CA−CB=6q−1200>0 para q>200; portanto A é mais caro, não mais barato. I e II são verdadeiras, III é falsa. Exemplo: A=100+5q e B=200+3q se igualam em q=50. Desafio: 75 atendimentos.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real lida Q-REAL-MAT-L07-0003; calibração Q-REAL-MAT-L03-0007; Julgar proposições sobre Custos e orçamento em problemas administrativos, com combinação de regra, condição e consequência; cada proposição deve ser independente.",
+              "dificuldade": "Julgar proposições parcialmente corretas; Escolher menor custo fixo independentemente da quantidade.; resolução em etapas, comparação de regimes, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0003 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1545; triagem global condicionada ao CI.",
+              "curriculo": "MAT-11-005; Custos e orçamento em problemas administrativos; afirmacoes; Julgar proposições sobre Custos e orçamento em problemas administrativos, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "- Q-MAT-11-005-2F-04 — gabarito D; CA(200)=CB(200)=6000; CB(300)=7200; CA(201)−CB(201)=6. Verificação executada: I e II, apenas.. Referência Q-REAL-MAT-L07-0003; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0003 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-11-005: Custo total CT=CF+CVu×q; saldo orçamentário nominal=limite−gastos previstos, sob hipóteses declaradas.; Custo total é fixo mais variável unitário vezes quantidade; comparar custos significa analisar a diferença das funções.. Referências metodológicas Q-REAL-MAT-L07-0003, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "75 atendimentos.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-11-05",
+          "id": "Q-MAT-11-003-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-11-003-2F-05 — gabarito A; 2500+3300×10/11+4840×100/121=9500. Verificação executada: As duas opções são equivalentes. Referência Q-REAL-MAT-L07-0003; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Correta. O valor presente do parcelamento é 9500, idêntico à saída à vista, tornando as opções financeiramente equivalentes. Incorreta. O pagamento parcelado tem valor presente exatamente igual ao preço imediato, não quinhentos reais acima dele. Incorreta. O parcelado não tem vantagem de quinhentos reais, pois as parcelas descontadas somam os mesmos 9500 reais. Incorreta. Novecentos reais não resultam do desconto individual dos dois pagamentos futuros pelos respectivos prazos contratados. Incorreta. R$ 1140 é o acréscimo nominal de 10640 sobre 9500, não uma diferença de valor presente à taxa dada.",
+              "explicacoes": "O valor presente das parcelas é 2500+3300/1,10+4840/1,21=2500+3000+4000=9500. A opção à vista também exige 9500 hoje. Apesar de o total nominal parcelado ser 10640, a equivalência a 10% ao mês torna as propostas indiferentes pelo critério de valor presente. Exemplo: À vista 1000 ou 1100 em um mês a 10% são equivalentes. Desafio: R$ 1000.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real lida Q-REAL-MAT-L07-0003; calibração Q-REAL-MAT-L03-0007; Interpretar detalhe relevante de Comparação de pagamentos à vista e parcelados; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Comparar apenas a soma nominal ou descontar a entrada que ocorre hoje.; resolução em etapas, comparação de regimes, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0003 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1545; triagem global condicionada ao CI.",
+              "curriculo": "MAT-11-003; Comparação de pagamentos à vista e parcelados; classica; Interpretar detalhe relevante de Comparação de pagamentos à vista e parcelados; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "- Q-MAT-11-003-2F-05 — gabarito A; 2500+3300×10/11+4840×100/121=9500. Verificação executada: As duas opções são equivalentes. Referência Q-REAL-MAT-L07-0003; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0003 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-11-003: Para prestações futuras P_k ao fim do período k, VP_total=entrada imediata+Σ[P_k/(1+i)^k] no regime composto.; Valores de pagamentos em datas distintas devem ser descontados a uma data focal antes da comparação.. Referências metodológicas Q-REAL-MAT-L07-0003, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "R$ 1000.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-11-06",
+          "id": "Q-MAT-11-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-11-001-2F-06 — gabarito C; C=(11550+2100×1,05−1050)/1,05²=11523,809523... Verificação executada: R$ 11.523,81. Referência Q-REAL-MAT-L07-0003; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. R$ 10000 gera saldo final de 9870 reais, insuficiente após considerar o saque e o depósito nas datas corretas. Incorreta. R$ 11000 gera 10972,50 no final, abaixo da meta, porque o saque reduz a base antes da segunda capitalização. Correta. O capital exato é 12705/1,1025, cujo valor arredondado ao centavo é 11523,81; os movimentos ocorrem nas datas indicadas. Incorreta. R$ 12000 gera saldo final de 12075 reais, superior ao valor necessário para atingir exatamente a meta. Incorreta. R$ 10476,19 não satisfaz a equação do saldo final, pois desconsidera parte da retirada capitalizada por um período.",
+              "explicacoes": "Se C é o capital inicial, o saldo final é (1,05C−2100)×1,05+1050=1,1025C−2205+1050. Igualando a 11550: 1,1025C=12705, logo C=11523,8095... (aproximadamente R$ 11523,81). O saque do primeiro mês deixa de render no segundo; o depósito final não recebe juros retroativos. Exemplo: 1000 a 10%, saque de 100 após um mês: saldo 1000. Desafio: R$ 1900.",
+              "metodologia": "Integrar conceitos em etapas; referência real lida Q-REAL-MAT-L07-0003; calibração Q-REAL-MAT-L03-0007; Integrar Valor presente e valor futuro a Fluxo de caixa: entradas, saídas e saldos em duas etapas verificáveis, com resultado intermediário e conclusão.",
+              "dificuldade": "Integrar conceitos em etapas; Capitalizar o depósito final ou ignorar o rendimento perdido pelo saque.; resolução em etapas, comparação de regimes, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0003 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1545; triagem global condicionada ao CI.",
+              "curriculo": "MAT-11-001; Valor presente e valor futuro; classica; Integrar Valor presente e valor futuro a Fluxo de caixa: entradas, saídas e saldos em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "- Q-MAT-11-001-2F-06 — gabarito C; C=(11550+2100×1,05−1050)/1,05²=11523,809523... Verificação executada: R$ 11.523,81. Referência Q-REAL-MAT-L07-0003; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0003 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-11-001: VF=VP×(1+i)^n; VP=VF/(1+i)^n; a taxa i e o prazo n devem ter unidades compatíveis.; Fluxos intermediários alteram a base que rende juros nos períodos seguintes; cada movimento tem seu próprio prazo.. Referências metodológicas Q-REAL-MAT-L07-0003, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "R$ 1900.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-11-07",
+          "id": "Q-MAT-11-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-11-002-2F-07 — gabarito E; À vista mínimo −3000; parcelado mínimo −1000; diferença 2000. Verificação executada: R$ 2.000. Referência Q-REAL-MAT-L07-0003; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. R$ 1000 é o aporte mínimo do parcelamento isoladamente, não a diferença em relação ao aporte à vista. Incorreta. R$ 500 é a diferença nominal entre 9500 parcelados e 9000 à vista, não a diferença de liquidez. Incorreta. R$ 2500 é a prestação do segundo mês, mas o recebimento anterior a ela cobre essa obrigação parcial. Incorreta. R$ 3000 é o aporte à vista isoladamente e não desconta a necessidade de mil reais do parcelamento. Correta. O pagamento imediato exige 3000, enquanto o parcelamento exige 1000 para não ficar negativo; diferença de 2000.",
+              "explicacoes": "À vista, o caixa imediato fica 6000−9000=−3000, exigindo aporte de 3000; a entrada futura não cobre o déficit de hoje. Parcelado, sem aporte os saldos são 2000 hoje, −1000 após a parcela do primeiro mês e 500 após o recebimento e a última parcela. Logo o aporte mínimo parcelado é 1000. A diferença é 3000−1000=2000. Compara-se liquidez, não custo nominal. Exemplo: Caixa 500, pagamento hoje 800 e entrada amanhã 400: aporte mínimo 300. Desafio: R$ 400.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real lida Q-REAL-MAT-L07-0003; calibração Q-REAL-MAT-L03-0007; Resolver situação nova sobre Fluxo de caixa: entradas, saídas e saldos articulada a Comparação de pagamentos à vista e parcelados em dados originais de atendimento, estoque ou planejamento, se pertinente; confrontar soluções plausíveis.",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Confundir custo total do contrato com necessidade imediata de caixa.; resolução em etapas, comparação de regimes, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0003 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1545; triagem global condicionada ao CI.",
+              "curriculo": "MAT-11-002; Fluxo de caixa: entradas, saídas e saldos; classica; Resolver situação nova sobre Fluxo de caixa: entradas, saídas e saldos articulada a Comparação de pagamentos à vista e parcelados em dados originais de atendimento, estoque ou planejamento, se pertinente; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "- Q-MAT-11-002-2F-07 — gabarito E; À vista mínimo −3000; parcelado mínimo −1000; diferença 2000. Verificação executada: R$ 2.000. Referência Q-REAL-MAT-L07-0003; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0003 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-11-002: Fluxo líquido=entradas−saídas; saldo final=saldo inicial+fluxo líquido. Entradas são positivas e saídas negativas.; Aporte mínimo depende do menor saldo acumulado; um recebimento futuro não cobre um déficit anterior sem financiamento.. Referências metodológicas Q-REAL-MAT-L07-0003, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "R$ 400.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-12-01",
+          "id": "Q-MAT-12-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-12-001-2F-01 — gabarito B; Para x=4,y=5: inicial 88; retirada 12; acréscimo 15; descarte 15; final 76=9×4+11×5−15. Verificação executada: 9x+11y−15. Referência Q-REAL-MAT-L06-0009; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. O coeficiente oito omite as três peças adicionadas a cada caixa de y, e o descarte foi alterado para doze. Correta. Os coeficientes nove e onze representam as quantidades por caixa após os ajustes; quinze é subtraído uma única vez. Incorreta. O coeficiente do primeiro tipo deveria cair de doze para nove, pois um quarto das peças foi retirado. Incorreta. Três é a quantidade retirada por caixa do primeiro tipo, não o número de peças que permanece nela. Incorreta. O descarte representa uma saída de quinze peças, não uma entrada de dezoito peças na quantidade disponível.",
+              "explicacoes": "Cada caixa do primeiro tipo passa de 12 para 12−12/4=9 peças. Cada caixa do segundo passa de 8 para 8+3=11. Assim há 9x+11y peças antes do descarte geral de 15, e 9x+11y−15 depois. O descarte é único, não por caixa. Exemplo: x caixas de 10, retirada de 2 por caixa: 8x. Desafio: 6x+6y.",
+              "metodologia": "Diferenciar conceitos próximos; referência real lida Q-REAL-MAT-L06-0009; calibração Q-REAL-MAT-L03-0007; Contrastar Variáveis e tradução algébrica de problemas com conceito próximo (Operações e redução de termos semelhantes); exigir distinção por propriedade e aplicação.",
+              "dificuldade": "Diferenciar conceitos próximos; Usar a quantidade retirada como quantidade restante ou distribuir um descarte único.; resolução em etapas, comparação de regimes, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L06-0009 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1545; triagem global condicionada ao CI.",
+              "curriculo": "MAT-12-001; Variáveis e tradução algébrica de problemas; classica; Contrastar Variáveis e tradução algébrica de problemas com conceito próximo (Operações e redução de termos semelhantes); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "- Q-MAT-12-001-2F-01 — gabarito B; Para x=4,y=5: inicial 88; retirada 12; acréscimo 15; descarte 15; final 76=9×4+11×5−15. Verificação executada: 9x+11y−15. Referência Q-REAL-MAT-L06-0009; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L06-0009 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-12-001: Uma variável representa um valor desconhecido ou que pode mudar. “O triplo de x menos 4” é 3x−4; “o triplo de (x menos 4)” é 3(x−4).; Variáveis representam quantidades de grupos; coeficientes traduzem a quantidade unitária. Ajustes globais não multiplicam cada grupo.. Referências metodológicas Q-REAL-MAT-L06-0009, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "6x+6y.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-12-02",
+          "id": "Q-MAT-12-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-12-002-2F-02 — gabarito D; Comparação dos coeficientes [6−2−4,−3−6+7,12+10−8]=[0,−2,14]. Verificação executada: 14 menos 2x. Referência Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. Manter 4x² desconsidera a subtração do último termo quadrático, que cancela o restante de 4x². Incorreta. O termo constante seis não corresponde a 12+10−8, pois a multiplicação de −2 por −5 é positiva. Incorreta. O coeficiente linear deve ser −2, pois menos três menos seis mais sete resulta em menos dois. Correta. Os termos quadráticos cancelam, os coeficientes lineares somam menos dois e as constantes resultam em catorze. Incorreta. A constante negativa surge de erro na distribuição dos sinais; o resultado correto das constantes é positivo catorze.",
+              "explicacoes": "Distribuindo: S=6x²−3x+12−2x²−6x+10−4x²+7x−8. Os termos quadráticos cancelam (6−2−4=0); os lineares somam (−3−6+7)x=−2x; as constantes somam 12+10−8=14. Portanto S=14−2x para todo x real. Exemplo: 2(x²−3x)−x²=x²−6x. Desafio: x−14.",
+              "metodologia": "Aplicar em contexto inédito; referência real lida Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007; Selecionar aplicação válida de Operações e redução de termos semelhantes em dados originais de atendimento, estoque ou planejamento, se pertinente; explicitar dados e critérios de escolha.",
+              "dificuldade": "Aplicar em contexto inédito; Distribuir sinal negativo somente ao primeiro termo ou somar x e x².; resolução em etapas, comparação de regimes, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L03-0007 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1545; triagem global condicionada ao CI.",
+              "curriculo": "MAT-12-002; Operações e redução de termos semelhantes; classica; Selecionar aplicação válida de Operações e redução de termos semelhantes em dados originais de atendimento, estoque ou planejamento, se pertinente; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "- Q-MAT-12-002-2F-02 — gabarito D; Comparação dos coeficientes [6−2−4,−3−6+7,12+10−8]=[0,−2,14]. Verificação executada: 14 menos 2x. Referência Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L03-0007 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-12-002: Termos semelhantes possuem a mesma parte literal com os mesmos expoentes; 3x−5x=−2x, mas x e x² não são semelhantes.; Só termos com mesma parte literal e expoentes iguais podem ser somados; sinal antes de parênteses muda cada termo.. Referências metodológicas Q-REAL-MAT-L03-0007, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "x−14.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-12-03",
+          "id": "Q-MAT-12-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-12-003-2F-03 — gabarito A; Expansão de E: a²+6a−27; fatores (a−3)(a+9), raízes 3 e −9. Verificação executada: (a−3)(a+9); a=3 ou a=−9. Referência Q-REAL-MAT-L07-0013; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Correta. O fator comum é a−3 e a soma interna é a+9; ambos os fatores podem zerar o produto. Incorreta. A constante interna é cinco mais quatro, igual a nove, não um; a raiz menos um não satisfaz E=0. Incorreta. Os termos 2a e −a somam a, não 3a, por isso menos três não é a segunda raiz. Incorreta. Trocar a−3 por a+3 altera o fator comum; além disso, a soma interna não é a+8. Incorreta. O segundo fator é a+9, distinto de a−3, e gera a raiz adicional menos nove.",
+              "explicacoes": "O fator a−3 ocorre nos dois termos. Pela distributiva inversa, E=(a−3)[(2a+5)+(4−a)]=(a−3)(a+9). Em reais, produto zero implica pelo menos um fator zero, portanto a=3 ou a=−9. Não é permitido cancelar a−3 em uma equação E=0 sem considerar sua raiz. Exemplo: 2x(x+1)−x(x+1)=x(x+1). Desafio: (x−2)(3x+5).",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real lida Q-REAL-MAT-L07-0013; calibração Q-REAL-MAT-L03-0007; Examinar limites, requisitos ou caso-limite pertinente a Distributiva e fator comum em evidência; verificar qual condição altera a conclusão.",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Dividir por fator possivelmente nulo e perder uma solução.; resolução em etapas, comparação de regimes, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0013 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1545; triagem global condicionada ao CI.",
+              "curriculo": "MAT-12-003; Distributiva e fator comum em evidência; classica; Examinar limites, requisitos ou caso-limite pertinente a Distributiva e fator comum em evidência; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "- Q-MAT-12-003-2F-03 — gabarito A; Expansão de E: a²+6a−27; fatores (a−3)(a+9), raízes 3 e −9. Verificação executada: (a−3)(a+9); a=3 ou a=−9. Referência Q-REAL-MAT-L07-0013; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0013 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-12-003: a(b+c)=ab+ac; fatorar por evidência é o processo inverso: ab+ac=a(b+c).; A distributiva inversa põe fator comum em evidência; produto de reais é zero se algum fator é zero.. Referências metodológicas Q-REAL-MAT-L07-0013, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "(x−2)(3x+5).",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-12-04",
+          "id": "Q-MAT-12-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-12-004-2F-04 — gabarito C; Expansão por coeficientes: I [0,4,0], II [4,0,−9], III [1,−4,4]. Verificação executada: I e II, apenas.. Referência Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. I é verdadeira, mas II também é identidade, pois o produto conjugado elimina os termos mistos. Incorreta. II está correta; III erra o coeficiente do termo cruzado, e I também deve ser incluída. Correta. I produz quatro vezes xy, II produz diferença de quadrados e III omite metade do termo cruzado. Incorreta. I procede, mas III apresenta −2xy em vez de −4xy, além de excluir a identidade II. Incorreta. A inclusão de III torna a combinação falsa, como se verifica, por exemplo, com x=y=1.",
+              "explicacoes": "I: expandindo os quadrados, os termos x² e y² cancelam e 2xy−(−2xy)=4xy. II: produto da soma pela diferença resulta em (2x)²−(3y)²=4x²−9y². III: o termo cruzado é −2×x×2y=−4xy, não −2xy. Portanto I e II são identidades, III é falsa. Exemplo: (x+3)²=x²+6x+9. Desafio: 9x²−12x+4.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real lida Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007; Julgar proposições sobre Produtos notáveis fundamentais, com combinação de regra, condição e consequência; cada proposição deve ser independente.",
+              "dificuldade": "Julgar proposições parcialmente corretas; Omitir o dobro do produto misto ou esquecer o quadrado dos coeficientes.; resolução em etapas, comparação de regimes, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L03-0007 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1545; triagem global condicionada ao CI.",
+              "curriculo": "MAT-12-004; Produtos notáveis fundamentais; afirmacoes; Julgar proposições sobre Produtos notáveis fundamentais, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "- Q-MAT-12-004-2F-04 — gabarito C; Expansão por coeficientes: I [0,4,0], II [4,0,−9], III [1,−4,4]. Verificação executada: I e II, apenas.. Referência Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L03-0007 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-12-004: (a+b)²=a²+2ab+b²; (a−b)²=a²−2ab+b²; (a+b)(a−b)=a²−b².; Quadrado de binômio contém o dobro do produto dos termos; conjugados produzem diferença de quadrados.. Referências metodológicas Q-REAL-MAT-L03-0007, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "9x²−12x+4.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-12-05",
+          "id": "Q-MAT-12-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-12-005-2F-05 — gabarito E; Verificação em x=0,1,4,5 dá 5; denominadores nulos em 2 e 3. Verificação executada: F(x)=5 somente para x≠2 e x≠3. Referência Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. O valor simplificado é cinco, mas a afirmação inclui dois pontos em que a expressão original não está definida. Incorreta. Os termos lineares x e menos x se cancelam após a fatoração, deixando a constante cinco no domínio. Incorreta. O sinal negativo diante de x−2 transforma a constante −2 em +2, produzindo 3+2=5, não um. Incorreta. Além de x=3, o valor x=2 também deve ser excluído porque anula o segundo denominador original. Correta. O cancelamento é válido somente quando os fatores cancelados não são zero; nos demais pontos a diferença é cinco.",
+              "explicacoes": "O domínio original exclui x=3 e x=2, pois os denominadores se anulam. Fatorando x²−9=(x−3)(x+3) e x²−4x+4=(x−2)², obtemos, no domínio, F=(x+3)−(x−2)=5. Simplificar fatores não torna válidos os pontos excluídos da expressão original. Exemplo: (x²−1)/(x−1)=x+1 apenas para x≠1. Desafio: x−4, com x≠−4.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real lida Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007; Interpretar detalhe relevante de Fatoração e simplificação de expressões; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Cancelar termos isolados ou preencher automaticamente pontos excluídos.; resolução em etapas, comparação de regimes, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L03-0007 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1545; triagem global condicionada ao CI.",
+              "curriculo": "MAT-12-005; Fatoração e simplificação de expressões; classica; Interpretar detalhe relevante de Fatoração e simplificação de expressões; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "- Q-MAT-12-005-2F-05 — gabarito E; Verificação em x=0,1,4,5 dá 5; denominadores nulos em 2 e 3. Verificação executada: F(x)=5 somente para x≠2 e x≠3. Referência Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L03-0007 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-12-005: a²−b²=(a−b)(a+b); a²±2ab+b²=(a±b)². É permitido cancelar fatores não nulos, jamais termos isolados.; A simplificação de uma expressão racional preserva o domínio original; só se cancelam fatores não nulos.. Referências metodológicas Q-REAL-MAT-L03-0007, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "x−4, com x≠−4.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-12-06",
+          "id": "Q-MAT-12-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-12-001-2F-06 — gabarito B; Para x=3: 3×7+2×2=25 pessoas; 75+10=85; polinômio 27+54+4=85. Verificação executada: 3x²+18x+4. Referência Q-REAL-MAT-L03-0004; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. O termo 12x omite os participantes das duas turmas especiais e a respectiva distribuição de fichas. Correta. A expressão reúne os dois tipos de turmas, multiplica o total de pessoas por três e acrescenta dez fichas. Incorreta. A expressão calcula as três fichas por participante, mas esquece a reserva extra de dez fichas. Incorreta. Os coeficientes do total de pessoas não foram multiplicados por três antes de incorporar a reserva de fichas. Incorreta. O termo constante dez ignora as seis fichas a menos decorrentes de 2(x−1) nas turmas especiais.",
+              "explicacoes": "As turmas regulares têm x(x+4)=x²+4x participantes. As especiais têm 2(x−1)=2x−2. O total de pessoas é x²+6x−2. Multiplicando por três fichas e somando a reserva única: 3(x²+6x−2)+10=3x²+18x+4. A reserva não é multiplicada pelo número de participantes. Exemplo: x grupos de x+2 pessoas: x²+2x. Desafio: 2x²+2x+3.",
+              "metodologia": "Integrar conceitos em etapas; referência real lida Q-REAL-MAT-L03-0004; calibração Q-REAL-MAT-L03-0007; Integrar Variáveis e tradução algébrica de problemas a Operações e redução de termos semelhantes em duas etapas verificáveis, com resultado intermediário e conclusão.",
+              "dificuldade": "Integrar conceitos em etapas; Distribuir três apenas sobre parte do total ou omitir o termo constante das turmas especiais.; resolução em etapas, comparação de regimes, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L03-0004 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1545; triagem global condicionada ao CI.",
+              "curriculo": "MAT-12-001; Variáveis e tradução algébrica de problemas; classica; Integrar Variáveis e tradução algébrica de problemas a Operações e redução de termos semelhantes em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "- Q-MAT-12-001-2F-06 — gabarito B; Para x=3: 3×7+2×2=25 pessoas; 75+10=85; polinômio 27+54+4=85. Verificação executada: 3x²+18x+4. Referência Q-REAL-MAT-L03-0004; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L03-0004 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-12-001: Uma variável representa um valor desconhecido ou que pode mudar. “O triplo de x menos 4” é 3x−4; “o triplo de (x menos 4)” é 3(x−4).; Produtos traduzem quantidade de grupos vezes tamanho de grupo; a distributiva permite reduzir a expressão global.. Referências metodológicas Q-REAL-MAT-L03-0004, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "2x²+2x+3.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-12-07",
+          "id": "Q-MAT-12-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-12-002-2F-07 — gabarito D; Numerador 20t; para t=1,2,3, valores 7,6,5; t=0 excluído. Verificação executada: G(t)=8 menos t, com t≠0. Referência Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. Dois é apenas o primeiro quociente simplificado, não o indicador completo, que ainda contém termos em t. Incorreta. A expressão 6−t representa só a parte posterior ao quociente, omitindo a contribuição constante de dois. Incorreta. A distribuição de −2(t−3) gera −2t+6, e somar t resulta em −t, não +t. Correta. Somando o quociente dois aos termos 6−t, resulta 8−t; a restrição original t≠0 permanece válida. Incorreta. A forma algébrica está correta, porém inclui t=0, no qual o denominador original se anula.",
+              "explicacoes": "O numerador do quociente é 20t pela diferença dos quadrados de binômios. Para t≠0, o quociente vale 2. Os demais termos são −2t+6+t=6−t. Assim G(t)=8−t no domínio t≠0. O quociente constante não torna constante a expressão completa, e o cancelamento não amplia o domínio. Exemplo: (x²−4)/(x−2)−x=2 para x≠2. Desafio: 2+x, com x≠0.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real lida Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007; Resolver situação nova sobre Operações e redução de termos semelhantes articulada a Fatoração e simplificação de expressões em dados originais de atendimento, estoque ou planejamento, se pertinente; confrontar soluções plausíveis.",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Generalizar a constância de uma parcela para toda a expressão.; resolução em etapas, comparação de regimes, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L03-0007 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1545; triagem global condicionada ao CI.",
+              "curriculo": "MAT-12-002; Operações e redução de termos semelhantes; classica; Resolver situação nova sobre Operações e redução de termos semelhantes articulada a Fatoração e simplificação de expressões em dados originais de atendimento, estoque ou planejamento, se pertinente; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "- Q-MAT-12-002-2F-07 — gabarito D; Numerador 20t; para t=1,2,3, valores 7,6,5; t=0 excluído. Verificação executada: G(t)=8 menos t, com t≠0. Referência Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L03-0007 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-12-002: Termos semelhantes possuem a mesma parte literal com os mesmos expoentes; 3x−5x=−2x, mas x e x² não são semelhantes.; Produtos notáveis e redução de termos semelhantes simplificam expressões, mas não removem restrições de domínio.. Referências metodológicas Q-REAL-MAT-L03-0007, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "2+x, com x≠0.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        }
+      ]
     }
   ]
 }
