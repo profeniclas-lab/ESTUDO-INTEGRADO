@@ -20,7 +20,7 @@ try{
  await old.goto(url+'repro-160/?context=adm&route=dashboard');
  await old.locator('#study-discipline').waitFor();
  await b.evaluate(async name=>{let acquired;const got=new Promise(r=>acquired=r);window.__hold=new Promise(r=>window.__release=r);void navigator.locks.request(name,async()=>{acquired();await window.__hold});await got;},lock);
- await old.locator('[data-nav="modulos"]').click();
+ await old.locator('.sidebar [data-nav="modulos"]').click();
  await old.waitForFunction(async name=>(await navigator.locks.query()).pending.some(l=>l.name===name),lock);
  assert.equal(await old.locator('#study-discipline').isEnabled(),true);
  await old.locator('#study-discipline').selectOption('const');
@@ -33,10 +33,10 @@ try{
  // select and nav, then allow the same action without a second click or timeout.
  for(const id of ['const','pt','inf','mat','adm']){
   await b.evaluate(async name=>{let acquired;const got=new Promise(r=>acquired=r);window.__hold=new Promise(r=>window.__release=r);void navigator.locks.request(name,async()=>{acquired();await window.__hold});await got;},lock);
-  await a.locator('[data-nav="modulos"]').click();
+  await a.locator('.sidebar [data-nav="modulos"]').click();
   await a.waitForFunction(async name=>(await navigator.locks.query()).pending.some(l=>l.name===name),lock);
   assert.equal(await a.locator('#study-discipline').isDisabled(),true);
-  assert.equal(await a.locator('[data-nav="jornada"]').isDisabled(),true);
+  assert.equal(await a.locator('.sidebar [data-nav="jornada"]').isDisabled(),true);
   assert.equal(await a.locator('#main').getAttribute('aria-busy'),'true');
   const switching=a.locator('#study-discipline').selectOption(id);
   await b.evaluate(()=>window.__release());
@@ -48,17 +48,17 @@ try{
  await a.reload();await b.reload();
  console.log('3A.10 reprodução CI160: seletor habilitado descartava evento durante lock; corrigido nas cinco disciplinas.');
 
- await a.locator('[data-nav="modulos"]').click();await a.waitForFunction(k=>JSON.parse(localStorage.getItem(k)||'null')?.navigation.currentRoute==='modulos',key);
+ await a.locator('.sidebar [data-nav="modulos"]').click();await a.waitForFunction(k=>JSON.parse(localStorage.getItem(k)||'null')?.navigation.currentRoute==='modulos',key);
  await b.reload();
  const original=await read();
  await b.evaluate(async name=>{let acquired;const got=new Promise(r=>acquired=r);window.__hold= new Promise(r=>window.__release=r);void navigator.locks.request(name,async()=>{acquired();await window.__hold});await got;},lock);
- await a.locator('[data-nav="jornada"]').click();
+ await a.locator('.sidebar [data-nav="jornada"]').click();
  await a.waitForFunction(async name=>(await navigator.locks.query()).pending.some(l=>l.name===name),lock);
  assert.equal(await read(),original);
  const newer=await b.evaluate(k=>{const s=JSON.parse(localStorage.getItem(k));s.metadata.updatedAt='2026-12-12T18:00:00.000Z';const raw=JSON.stringify(s);localStorage.setItem(k,raw);return raw;},key);
  await b.evaluate(()=>window.__release());
  await a.getByRole('alertdialog').waitFor({state:'visible'});assert.equal(await read(),newer);
- await a.reload();await a.locator('[data-nav="jornada"]').click();await a.waitForFunction(k=>JSON.parse(localStorage.getItem(k))?.navigation.currentRoute==='jornada',key);
+ await a.reload();await a.locator('.sidebar [data-nav="jornada"]').click();await a.waitForFunction(k=>JSON.parse(localStorage.getItem(k))?.navigation.currentRoute==='jornada',key);
  assert.deepEqual(errors,[]);
  await fs.writeFile(path.join(out,'concorrencia-3a10.json'),JSON.stringify({reproduced160:true,contextSwitchFive:true,queued:true,staleWriterBlocked:true,newerSnapshotPreserved:true,reloadWorks:true},null,2));await ctx.close();
  console.log('3A.10 Chrome: mesmo Web Lock, gravação pendente, snapshot concorrente preservado e retomada após reload.');
