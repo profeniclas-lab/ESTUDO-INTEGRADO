@@ -5,6 +5,7 @@ import {execFileSync} from 'node:child_process';
 export const BASE_3A = '668e0f6eb49acc918510a50d324bf1a28b33ff92';
 // Autorização adicional explícita da entrega 3A.3 (checkpoint c4091c65986cf474722d04d3dbc4cfb5093d5f9a).
 // 3A.4: autorização exata adicional, checkpoint ebf5416cd911562bf79bfa86e682c34e58ec2f30.
+// 3A.5: autorização exata, checkpoint 5ad86a98301d739587767f263152bbf76b733f8b.
 export const SHELL_3A = Object.freeze({
   "index.html": "81a1cc4d5391e0ffc5b9684161ef31a4cadd8623",
   "disciplinas/pt/index.html": "d3c1fc196fd4ec7560d12b91167201a5286b1d0c",
@@ -14,11 +15,16 @@ export const SHELL_3A = Object.freeze({
   "css/shell-fase-3a.css": "dcb71a9cbb0b742db68d9fcc0aff087bbefda681",
   "js/integrado/global-progress.js": "afcd8931d5d151ecdf43dd315ebd52f448f90f5c",
   "js/integrado/global-xp-header.js": "80f4d877410904237ff4d463da47f45f9dfa3de0",
-  "js/features/study-context-ui.js": "0536038ad03abde3a351698d368f7a8794bdd692",
-  "jornada-geral.html": "30c9231031dcf20bea80bce0099292b095786ac1",
+  "js/features/study-context-ui.js": "59d9bb2978b9a0eab04dc5b80dde709fb9bc8a5c",
+  "jornada-geral.html": "1127d887af5421f4d7a4e613d8b469efafad02d1",
   "css/jornada-geral.css": "58b6b67a8dabb1c3930bd6dcb69223099aea337e",
   "js/integrado/global-journey.js": "68d669f37400af694ce13e954850c0d478a90935",
-  "js/integrado/global-journey-page.js": "e7286ab75cee79f37092f44a9747481000b6e5fe"
+  "js/integrado/global-journey-page.js": "e7286ab75cee79f37092f44a9747481000b6e5fe",
+  "README.md": "fb16d6b5ba0d2b07646e6c35d648a4521aba1bc7",
+  "js/integrado/global-statistics.js": "361eddd5e5accbeca740973b30eb5faafa43d483",
+  "estatisticas-gerais.html": "74f390815292329d1115a8d7fee7a3385ce17d5a",
+  "css/estatisticas-gerais.css": "7cf5565ac43531e446a1029e45c908eb755cadf4",
+  "js/integrado/global-statistics-page.js": "d0b117c30703f5f85c9f85a881ea3f46837232dd"
 });
 export function isAuthorizedShell3A(path) {
   if (!Object.hasOwn(SHELL_3A,path)) return false;
