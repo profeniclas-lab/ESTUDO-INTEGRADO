@@ -1,3 +1,4 @@
+import {isAuthorizedShell3A} from './guard-fase-3a.mjs';
 import assert from 'node:assert/strict';
 import {execFileSync} from 'node:child_process';
 import fs from 'node:fs/promises';
@@ -7,7 +8,7 @@ import {BASE} from './audit-fase-2e4.mjs';
 // e novas camadas autorais podem ser alterados no código de dados.
 const paths=execFileSync('git',['diff','--name-only',BASE,'--','js','disciplinas'],{encoding:'utf8'}).trim().split('\n').filter(Boolean);
 const exp=await load2F(process.cwd());
-for(const p of paths)assert.ok(isAuthorizedPath(p,exp)||/^(?:disciplinas\/(?:pt|inf|const|mat)\/)?js\/data\/(?:questions\.js|editorial\/autorais-2e4\/[\w.-]+\.js)$/.test(p),'Arquivo protegido alterado: '+p);
+for(const p of paths)assert.ok(isAuthorizedShell3A(p)||isAuthorizedPath(p,exp)||/^(?:disciplinas\/(?:pt|inf|const|mat)\/)?js\/data\/(?:questions\.js|editorial\/autorais-2e4\/[\w.-]+\.js)$/.test(p),'Arquivo protegido alterado: '+p);
 const prior=process.env.PREVIOUS_SHA;
 assert.ok(prior&&/^[a-f0-9]{40}$/.test(prior)&&!/^0+$/.test(prior),'Informe PREVIOUS_SHA com o checkpoint validado');
 if(prior&&/^[a-f0-9]{40}$/.test(prior)&&!/^0+$/.test(prior)){

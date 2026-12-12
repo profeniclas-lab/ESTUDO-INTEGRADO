@@ -1,7 +1,7 @@
 name: Fases 2E.4 e 2F - validacao cumulativa e historicos
 on:
   push:
-    branches: [fase-2e4-1-validacao, fase-2f-validacao, main]
+    branches: [fase-2e4-1-validacao, fase-2f-validacao, fase-3a-validacao, main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -48,6 +48,11 @@ jobs:
           node tools/test-fase-2e4.mjs | tee docs/TESTES-FASE-2E4.txt
           node tools/test-fase-2f-selftest.mjs | tee docs/TESTES-FASE-2F-SELF.txt
           node tools/test-fase-2f.mjs | tee docs/TESTES-FASE-2F.txt
+      - name: Verificar escopo exato 3A.1 e 3A.2
+        shell: bash
+        run: |
+          set -o pipefail
+          node tools/test-fase-3a.mjs | tee docs/fase-3a/TESTES-ESCOPO.txt
       - name: Navegador no banco ativo atual
         shell: bash
         run: |
@@ -57,6 +62,11 @@ jobs:
           npm install --no-save --no-package-lock playwright@1.56.1
           google-chrome --version
           node tools/browser-fase-2f.mjs | tee docs/TESTES-FASE-2F-BROWSER.txt
+      - name: Validar scroll independente e cabeçalho em cinco disciplinas
+        shell: bash
+        run: |
+          set -o pipefail
+          node tools/browser-fase-3a.mjs | tee docs/fase-3a/TESTES-BROWSER.txt
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -66,6 +76,7 @@ jobs:
             docs/TESTES-FASE-2E4.txt
             docs/ampliacao-dificeis-2f/
             docs/TESTES-FASE-2F*.txt
+            docs/fase-3a/
           if-no-files-found: error
   historico-2e:
     runs-on: ubuntu-24.04

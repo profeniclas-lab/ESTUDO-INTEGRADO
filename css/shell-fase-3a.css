@@ -1,0 +1,49 @@
+/* 3A.2: shell comum, apenas apresentação. Não altera o scroll do documento,
+   rotas, eventos pedagógicos, persistência nem os estilos históricos. */
+#app .sidebar {
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255,255,255,.45) transparent;
+}
+@media (min-width: 781px) {
+  #app .sidebar {
+    position: sticky;
+    top: 56px;
+    align-self: start;
+    height: calc(100vh - 56px);
+    height: calc(100dvh - 56px);
+    min-height: 0;
+  }
+}
+@media (max-width: 780px) {
+  #app .sidebar {
+    max-height: calc(100vh - 56px);
+    max-height: calc(100dvh - 56px);
+  }
+}
+.global-xp-slot {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 9px;
+  border: 1px solid rgba(255,255,255,.30);
+  border-radius: 999px;
+  background: rgba(255,255,255,.10);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+.global-xp-value { color: #f7d38b; font-variant-numeric: tabular-nums; }
+.app-header .theme-switch { flex-shrink: 0; }
+@media (max-width: 590px) {
+  .app-header { padding-inline: 8px; gap: 6px; }
+  .app-header .brand { flex: 1 1 auto; min-width: 0; }
+  .app-header #brandName { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .app-header .header-spacer { flex: 0 0 0; min-width: 0; }
+  .app-header .menu-toggle { flex-shrink: 0; }
+  .global-xp-slot { padding: 5px 6px; font-size: 11px; gap: 3px; }
+}

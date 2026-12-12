@@ -1,3 +1,4 @@
+import {isAuthorizedShell3A} from './guard-fase-3a.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs/promises';
 import {execFileSync} from 'node:child_process';
@@ -28,7 +29,7 @@ if(old){
 }
 const oldAut=JSON.parse(git('show',`${sha}:docs/auditoria-pedagogica-2e4/entregas.json`));const nowAut=JSON.parse(await fs.readFile('docs/auditoria-pedagogica-2e4/entregas.json','utf8'));assertPrefix(oldAut.lotes,nowAut.lotes,'Entregas AUT anteriores');
 // Congelar os arquivos de referência e as alterações 2E.4 anteriores à fase 2F.
-const allowed=p=>/^(?:disciplinas\/(?:pt|inf|const|mat)\/)?js\/data\/(?:questions\.js|editorial\/autorais-2e4\/[\w.-]+\.js)$/.test(p)||exp.files.has(p)||exp.resources.has(p)||infra.has(p);
+const allowed=p=>isAuthorizedShell3A(p)||/^(?:disciplinas\/(?:pt|inf|const|mat)\/)?js\/data\/(?:questions\.js|editorial\/autorais-2e4\/[\w.-]+\.js)$/.test(p)||exp.files.has(p)||exp.resources.has(p)||infra.has(p);
 for(const p of changes(BASE_2F,'HEAD'))assert.ok(allowed(p),'Arquivo protegido alterado: '+p);
 for(const [p,hash] of infra)assert.equal(createHash('sha256').update(await fs.readFile(p)).digest('hex'),hash,'Compatibilidade B.1 alterada: '+p);
 const paths0=new Set(git('ls-tree','-r','--name-only',BASE_2F,'--','js','disciplinas').split('\n'));
