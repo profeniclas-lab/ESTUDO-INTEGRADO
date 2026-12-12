@@ -38852,6 +38852,1294 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-063",
+      "disciplina": "mat",
+      "modulos": [
+        "MAT-17",
+        "MAT-18"
+      ],
+      "arquivos": [
+        "disciplinas/mat/js/data/expansao-2f/dif-063.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-MAT-17-01",
+          "id": "Q-MAT-17-002-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A(8)=50, B(8)=51; A(9)=56, B(9)=55; diferença 2n−17.",
+              "distratores": "Incorreta. Em n=8, A vale 50 e B vale 51; a diferença de uma unidade exclui coincidência. | Incorreta. Em n=9, A vale 56 e B vale 55; a ultrapassagem ocorreu entre as duas posições. | Correta. Igualar 6n+2 e 4n+19 fornece n=8,5, que não é índice inteiro; nenhuma posição coincide. | Incorreta. O encontro das extensões algébricas ocorre em 8,5, com valor 53, mas esse índice não pertence à sequência. | Incorreta. Em n=7, A vale 44 e B vale 47; os valores ainda são diferentes.",
+              "explicacoes": "Em A, r=(68−26)/7=6 e a₁=8, logo A(n)=6n+2. Em B, r=(51−31)/5=4 e b₁=23, logo B(n)=4n+19. A igualdade fornece 2n=17, n=8,5. Não existe coincidência em índice inteiro; a passagem ocorre entre 8 e 9. Desafio: n=3; 11.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L01-0002; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada diferenciacao; Diferenciar conceitos próximos.",
+              "dificuldade": "Demanda editorial Diferenciar conceitos próximos; Aceitar índice fracionário como posição de um termo. Escreva os dois termos gerais e teste a admissibilidade do índice. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3014; triagem cumulativa no CI.",
+              "curriculo": "MAT-17-002 — Progressão aritmética e termo geral; PA tem diferença constante, mas igualdade das extensões algébricas não garante igualdade em índice natural."
+            },
+            "resolucaoIndependente": "A(8)=50, B(8)=51; A(9)=56, B(9)=55; diferença 2n−17.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L01-0002, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-17-002: Progressão aritmética (PA) é sequência em que a diferença entre termos consecutivos é constante: r=aₙ₊₁−aₙ.. PA tem diferença constante, mas igualdade das extensões algébricas não garante igualdade em índice natural.",
+            "solucaoDesafio": "n=3; 11.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-17-02",
+          "id": "Q-MAT-17-004-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Sequência por multiplicação: 8,24,72,216,648; 24+648=672.",
+              "distratores": "Incorreta. O valor 648 representa apenas a quinta rodada, omitindo os arquivos gerados na segunda rodada. | Incorreta. O valor 656 adiciona a primeira rodada de oito arquivos à quinta, em vez da segunda. | Incorreta. O valor 720 acrescentaria 72 arquivos da terceira rodada aos 648, contrariando os índices solicitados. | Incorreta. O valor 864 soma a quarta e a quinta rodadas, mas a quarta não entra na verificação. | Correta. A primeira rodada contém 8 arquivos; a segunda contém 24 e a quinta 648, totalizando 672.",
+              "explicacoes": "Na PG a₄=a₁·3³=216, portanto a₁=8. Assim a₂=24 e a₅=648. A soma dos dois termos selecionados é 24+648=672; não é a soma de todas as rodadas. Desafio: 216.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L03-0003; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada aplicacao; Aplicar em contexto inédito.",
+              "dificuldade": "Demanda editorial Aplicar em contexto inédito; Confundir número de multiplicações com índice do termo. Reconstrua a sequência a partir do termo conhecido. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3014; triagem cumulativa no CI.",
+              "curriculo": "MAT-17-004 — Progressão geométrica e termo geral; Em PG, aₙ=a₁qⁿ⁻¹; seleção de termos não equivale a soma de um intervalo consecutivo."
+            },
+            "resolucaoIndependente": "Sequência por multiplicação: 8,24,72,216,648; 24+648=672.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L03-0003, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-17-004: Progressão geométrica (PG) é sequência em que cada termo se obtém multiplicando o anterior por razão q: aₙ=a₁q^(n−1).. Em PG, aₙ=a₁qⁿ⁻¹; seleção de termos não equivale a soma de um intervalo consecutivo.",
+            "solucaoDesafio": "216.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-17-03",
+          "id": "Q-MAT-17-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "S₆=213, S₇=273, S₈=340 por soma direta.",
+              "distratores": "Incorreta. Oito remessas somam 340 peças, ultrapassando a capacidade; não existe saldo livre positivo nessa hipótese. | Correta. Sete remessas somam 273 peças, deixando 27 posições, enquanto a oitava elevaria a ocupação acima de 300. | Incorreta. Seis remessas somam 213 peças e deixam 87 livres, mas uma sétima remessa ainda pode ser recebida. | Incorreta. O número de remessas está correto, mas 300 menos 273 é 27, e não 21. | Incorreta. Quarenta peças correspondem ao excesso da oitava remessa sobre a capacidade, não a posições livres.",
+              "explicacoes": "Sₙ=n[2·18+(n−1)·7]/2=n(7n+29)/2. S₇=273 e S₈=340. Como as remessas são positivas, as somas crescem estritamente. Portanto sete é o máximo e restam 300−273=27 posições. Desafio: 4; total 70.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L03-0003; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada condicoes; Analisar condições, limites ou casos-limite.",
+              "dificuldade": "Demanda editorial Analisar condições, limites ou casos-limite; Comparar a última remessa isolada com a capacidade total. Calcule soma acumulada e confirme a remessa seguinte. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3014; triagem cumulativa no CI.",
+              "curriculo": "MAT-17-005 — Somas e problemas contextualizados de progressões; Para somas crescentes de PA positiva, encontre o maior n que satisfaz Sₙ≤capacidade e teste n+1."
+            },
+            "resolucaoIndependente": "S₆=213, S₇=273, S₈=340 por soma direta.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L03-0003, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-17-005: Para q≠1, a soma finita dos n primeiros termos da PG é Sₙ=a₁(qⁿ−1)/(q−1); se q=1, Sₙ=na₁.. Para somas crescentes de PA positiva, encontre o maior n que satisfaz Sₙ≤capacidade e teste n+1.",
+            "solucaoDesafio": "4; total 70.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-17-04",
+          "id": "Q-MAT-17-001-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Recorrência 4→7→12→19; n²+3 em n=4 dá 19.",
+              "distratores": "Incorreta. A primeira é verdadeira, porém a diferença entre incrementos sucessivos é dois, validando também a segunda. | Incorreta. A segunda é verdadeira, mas a terceira confunde a sequência de diferenças com os termos originais. | Incorreta. A terceira é falsa porque o incremento varia de três para cinco e depois sete, em vez de permanecer constante. | Correta. Os termos iniciais são 4,7,12,19; os incrementos são 3,5,7, uma PA, mas os termos não são PA. | Incorreta. As duas primeiras procedem; a terceira não, pois uma PA exige a mesma diferença entre quaisquer termos consecutivos.",
+              "explicacoes": "Aplicando n=1,2,3, obtêm-se a₂=7, a₃=12, a₄=19. As diferenças dₙ=2n+1 são uma PA de razão 2. Como d₁=3 e d₂=5, a sequência original não é PA. A expressão fechada é aₙ=n²+3, confirmada pela recorrência. Desafio: 14.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L01-0002; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada afirmacoes; Julgar proposições parcialmente corretas.",
+              "dificuldade": "Demanda editorial Julgar proposições parcialmente corretas; Confundir a propriedade dos incrementos com a propriedade da sequência. Calcule diferenças e, se necessário, diferenças das diferenças. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3014; triagem cumulativa no CI.",
+              "curriculo": "MAT-17-001 — Padrões de sequências numéricas; Uma sequência pode ter primeiras diferenças em PA sem ser ela própria uma PA; nesse caso a expressão é quadrática."
+            },
+            "resolucaoIndependente": "Recorrência 4→7→12→19; n²+3 em n=4 dá 19.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L01-0002, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-17-001: Uma sequência é uma lista ordenada de números; uma regra pode ser explícita (fórmula do termo) ou recursiva (relação com termos anteriores).. Uma sequência pode ter primeiras diferenças em PA sem ser ela própria uma PA; nesse caso a expressão é quadrática.",
+            "solucaoDesafio": "14.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-17-05",
+          "id": "Q-MAT-17-003-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Soma direta dos índices não múltiplos de 3: 365.",
+              "distratores": "Correta. O total geral é 511; as quatro fileiras interditadas somam 146, deixando 365 cadeiras disponíveis. | Incorreta. A soma 511 inclui todas as fileiras, inclusive aquelas que estão expressamente interditadas no enunciado. | Incorreta. O número 146 é a soma das cadeiras interditadas, não a quantidade que permanece disponível para uso. | Incorreta. O valor 377 retira somente 134 cadeiras, mas a soma dos quatro termos interditados é 146. | Incorreta. A quantidade 389 retira 122 cadeiras, deixando parte das quatro fileiras interditadas na contagem.",
+              "explicacoes": "A razão é (56−17)/13=3. S₁₄=14(17+56)/2=511. As interditadas são a₃=23, a₆=32, a₉=41, a₁₂=50, soma 146. Logo 511−146=365 cadeiras disponíveis. Desafio: 44.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L03-0003; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada interpretacao; Interpretar efeitos ou detalhes discretos.",
+              "dificuldade": "Demanda editorial Interpretar efeitos ou detalhes discretos; Retirar três fileiras ou retirar todos os índices pares. Liste os índices múltiplos de três antes de somar. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3014; triagem cumulativa no CI.",
+              "curriculo": "MAT-17-003 — Soma de termos de uma PA; Uma subsequência de PA tomada a cada k índices também é PA, de razão kr."
+            },
+            "resolucaoIndependente": "Soma direta dos índices não múltiplos de 3: 365.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L03-0003, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-17-003: A soma dos n primeiros termos de uma PA é Sₙ=n(a₁+aₙ)/2; alternativamente, Sₙ=n[2a₁+(n−1)r]/2.. Uma subsequência de PA tomada a cada k índices também é PA, de razão kr.",
+            "solucaoDesafio": "44.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-17-06",
+          "id": "Q-MAT-17-002-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Somas diretas 90+110+130+150+170=650; 190+210+230+250+270=1150; a₁₂=310.",
+              "distratores": "Incorreta. O valor 290 é o custo do décimo primeiro setor, pois o décimo segundo exige mais um incremento. | Incorreta. O valor 270 corresponde ao décimo setor, e não ao setor situado duas posições depois dele. | Correta. Os blocos de cinco termos diferem em 500 reais; a razão é 20 e o primeiro termo é 90, levando a 310. | Incorreta. O valor 330 corresponde ao décimo terceiro setor, acrescentando um incremento além da posição solicitada. | Incorreta. O valor 250 é o custo do nono setor, obtido antes dos três incrementos restantes.",
+              "explicacoes": "Cada termo do segundo bloco é 5r superior ao correspondente do primeiro; a diferença das somas é 25r=500, logo r=20. S₅=5(a₁+2r)=650, então a₁=90. a₁₂=90+11·20=310 reais. Desafio: 3.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L01-0002; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada integracao; Integrar conceitos em etapas.",
+              "dificuldade": "Demanda editorial Integrar conceitos em etapas; Usar a diferença dos totais como razão de cada termo. Compare termos correspondentes dos blocos antes de resolver. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3014; triagem cumulativa no CI.",
+              "curriculo": "MAT-17-002 — Progressão aritmética e termo geral; Blocos consecutivos de igual comprimento m em PA têm diferença de somas m²r."
+            },
+            "resolucaoIndependente": "Somas diretas 90+110+130+150+170=650; 190+210+230+250+270=1150; a₁₂=310.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L01-0002, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-17-002: Progressão aritmética (PA) é sequência em que a diferença entre termos consecutivos é constante: r=aₙ₊₁−aₙ.. Blocos consecutivos de igual comprimento m em PA têm diferença de somas m²r.",
+            "solucaoDesafio": "3.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-17-07",
+          "id": "Q-MAT-17-004-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "640/2⁴=40>25; 640/2⁵=20≤25; 640−20=620.",
+              "distratores": "Incorreta. No início do dia cinco restam quarenta registros, quantidade superior ao limite de vinte e cinco estabelecido. | Incorreta. Vinte é a quantidade ainda pendente no dia seis, não o total de registros já resolvidos. | Incorreta. O dia sete teria dez registros pendentes, mas a condição já foi satisfeita no dia anterior. | Incorreta. No dia cinco ainda restam quarenta registros; 620 resolvidos correspondem ao início do dia seis. | Correta. No início do dia seis restam vinte registros, após cinco reduções pela metade; 640 menos 20 foram resolvidos.",
+              "explicacoes": "No início do dia n, Pₙ=640·(1/2)ⁿ⁻¹. Os valores são 640,320,160,80,40,20. O primeiro abaixo ou igual a 25 é o sexto; foram resolvidos 640−20=620 registros. Desafio: Dia 4; restam 12.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L01-0002; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada caso; Resolver situação-problema e justificar escolha.",
+              "dificuldade": "Demanda editorial Resolver situação-problema e justificar escolha; Confundir início do dia com final do mesmo dia. Enumere os estados e teste o anterior ao limite. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3014; triagem cumulativa no CI.",
+              "curriculo": "MAT-17-004 — Progressão geométrica e termo geral; PG decrescente com 0<q<1; o índice inicial deve ser distinguido do número de reduções efetuadas."
+            },
+            "resolucaoIndependente": "640/2⁴=40>25; 640/2⁵=20≤25; 640−20=620.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L01-0002, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-17-004: Progressão geométrica (PG) é sequência em que cada termo se obtém multiplicando o anterior por razão q: aₙ=a₁q^(n−1).. PG decrescente com 0<q<1; o índice inicial deve ser distinguido do número de reduções efetuadas.",
+            "solucaoDesafio": "Dia 4; restam 12.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-18-01",
+          "id": "Q-MAT-18-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Em mg: 3200+850+125+1750=5925 mg.",
+              "distratores": "Incorreta. O valor 4,175 é a massa líquida dos três lotes, sem incluir a tara do recipiente vazio. | Correta. Os lotes equivalem a 3,2 g, 0,85 g e 0,125 g; adicionando 1,75 g obtém-se 5,925 g. | Incorreta. O valor 5,800 soma recipiente e os dois primeiros lotes, mas omite os 125000 microgramas. | Incorreta. O valor 6,050 conta os 0,125 g do terceiro lote duas vezes, aumentando indevidamente a massa total. | Incorreta. O valor 130,800 surge ao interpretar 125000 microgramas como 125 gramas, erro de três ordens de grandeza.",
+              "explicacoes": "Quilo representa 10³, mili 10⁻³ e micro 10⁻⁶ da unidade de referência. Assim 0,0032 kg=3,2 g, 850 mg=0,85 g, 125000 µg=0,125 g. Massa bruta=3,2+0,85+0,125+1,75=5,925 g. Desafio: 3 g.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L06-0003; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada diferenciacao; Diferenciar conceitos próximos.",
+              "dificuldade": "Demanda editorial Diferenciar conceitos próximos; Confundir mili e micro ou deixar de somar a tara. Converta cada parcela para a mesma unidade antes de somar. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3014; triagem cumulativa no CI.",
+              "curriculo": "MAT-18-001 — Sistema internacional e prefixos métricos; Prefixos métricos são potências de dez; massa bruta inclui a tara, massa líquida a exclui."
+            },
+            "resolucaoIndependente": "Em mg: 3200+850+125+1750=5925 mg.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L06-0003, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-18-001: No SI, prefixos indicam multiplicadores decimais das unidades: k=10³; c=10⁻²; m=10⁻³.. Prefixos métricos são potências de dez; massa bruta inclui a tara, massa líquida a exclui.",
+            "solucaoDesafio": "3 g.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-18-02",
+          "id": "Q-MAT-18-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Em dm: 12,5×8×4,5=450 dm³; 384×0,75=288 L.",
+              "distratores": "Incorreta. O valor 432 resulta da divisão dos 324 litros iniciais por 0,75, sem descontar a retirada. | Incorreta. O valor 480 não considera simultaneamente o preenchimento parcial do tanque e a retirada de 36 litros. | Incorreta. O número 288 é o volume restante em litros; cada frasco comporta apenas três quartos de litro. | Correta. O volume total é 450 L; 72% correspondem a 324 L, dos quais restam 288 L, equivalentes a 384 frascos. | Incorreta. O valor 600 corresponde ao tanque inteiramente cheio, sem desconto do volume retirado nem do espaço vazio.",
+              "explicacoes": "Em metros, 1,25×0,80×0,45=0,45 m³=450 L. O conteúdo inicial é 0,72×450=324 L; após retirada, 288 L. Como 750 mL=0,75 L, a divisão 288/0,75=384 é exata. Desafio: 200.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L06-0003; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada aplicacao; Aplicar em contexto inédito.",
+              "dificuldade": "Demanda editorial Aplicar em contexto inédito; Multiplicar dimensões expressas em unidades diferentes ou usar volume total como conteúdo. Converta dimensões antes do produto e use a fração preenchida. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3014; triagem cumulativa no CI.",
+              "curriculo": "MAT-18-002 — Comprimento, massa, capacidade e volume; 1 m³=1000 L e 1 L=1000 mL; volume geométrico e capacidade preenchida são grandezas relacionadas."
+            },
+            "resolucaoIndependente": "Em dm: 12,5×8×4,5=450 dm³; 384×0,75=288 L.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L06-0003, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-18-002: 1 L=1 dm³=1000 cm³; 1 m³=1000 L; 1 kg=1000 g; 1 m=100 cm.. 1 m³=1000 L e 1 L=1000 mL; volume geométrico e capacidade preenchida são grandezas relacionadas.",
+            "solucaoDesafio": "200.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-18-03",
+          "id": "Q-MAT-18-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "612×2500=1530000 cm²; 153 m² é 85% de 180.",
+              "distratores": "Correta. A superfície é 180 m², dos quais 153 serão cobertos; cada placa tem 0,25 m² e são necessárias 612. | Incorreta. O valor 720 corresponde à cobertura de todos os 180 metros quadrados, sem excluir os quinze por cento. | Incorreta. O valor 61 é incompatível com a área de cada placa; 61 placas cobrem somente 15,25 metros quadrados. | Incorreta. O valor 648 cobriria 162 metros quadrados, equivalentes a noventa por cento da superfície total, não 85%. | Incorreta. O valor 108 representa as placas correspondentes à área que ficará descoberta, não a área que será coberta.",
+              "explicacoes": "1 ha=10000 m², logo 0,018 ha=180 m². Como 1 m²=10000 cm², cada placa tem 0,25 m². A cobertura é 0,85×180=153 m²; 153/0,25=612, inteiro exato. A hipótese de disposição elimina perdas geométricas. Desafio: 80.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L06-0003; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada condicoes; Analisar condições, limites ou casos-limite.",
+              "dificuldade": "Demanda editorial Analisar condições, limites ou casos-limite; Usar fator linear 100 para cm² ou aplicar o percentual à parte errada. Converta a área da placa e da superfície para m². Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3014; triagem cumulativa no CI.",
+              "curriculo": "MAT-18-004 — Área e unidades quadradas; Conversões de área usam o quadrado do fator linear; hectare é 10000 m²."
+            },
+            "resolucaoIndependente": "612×2500=1530000 cm²; 153 m² é 85% de 180.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L06-0003, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-18-004: Em áreas, a conversão linear deve ser elevada ao quadrado: 1 m²=10⁴ cm²; 1 km²=10⁶ m².. Conversões de área usam o quadrado do fator linear; hectare é 10000 m².",
+            "solucaoDesafio": "80.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-18-04",
+          "id": "Q-MAT-18-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "18000/1440=12,5; 30000/2160×3,6=50.",
+              "distratores": "Incorreta. A segunda é verdadeira, porém 45 dividido por 3,6 fornece 12,5 m/s, tornando também verdadeira a primeira. | Incorreta. A primeira procede, mas a terceira ignora a diferença entre os tempos dos dois trechos; a segunda também é verdadeira. | Correta. O primeiro trecho tem velocidade de 45 km/h ou 12,5 m/s; o total é 30 km em 0,6 h, ou 50 km/h. | Incorreta. A segunda é verdadeira, porém a média aritmética simples de 45 e 60 vale 52,5, diferente de 50. | Incorreta. A terceira é falsa porque os tempos são diferentes; a velocidade média é ponderada pelas durações dos trechos.",
+              "explicacoes": "v₁=18/(24/60)=45 km/h=12,5 m/s; v₂=12/(12/60)=60 km/h. vtotal=30/(36/60)=50 km/h. A média simples (45+60)/2=52,5 km/h não coincide com a média total. I e II verdadeiras. Desafio: 30 km/h.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L06-0003; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada afirmacoes; Julgar proposições parcialmente corretas.",
+              "dificuldade": "Demanda editorial Julgar proposições parcialmente corretas; Fazer média simples de velocidades de trechos com tempos diferentes. Some distâncias e tempos em unidades coerentes. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3014; triagem cumulativa no CI.",
+              "curriculo": "MAT-18-005 — Velocidade e grandezas compostas; Velocidade média escalar é distância total dividida pelo tempo total; km/h para m/s divide-se por 3,6."
+            },
+            "resolucaoIndependente": "18000/1440=12,5; 30000/2160×3,6=50.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L06-0003, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-18-005: Velocidade média escalar=distância percorrida/tempo gasto; 1 m/s=3,6 km/h.. Velocidade média escalar é distância total dividida pelo tempo total; km/h para m/s divide-se por 3,6.",
+            "solucaoDesafio": "30 km/h.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-18-05",
+          "id": "Q-MAT-18-003-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "209×60−2×1050−3×760=8160 s.",
+              "distratores": "Incorreta. Duas horas e 31 minutos equivalem a 151 minutos, quinze acima do saldo correto de 136. | Incorreta. Duas horas e 51 minutos resultam de descontar somente 38 minutos de operações, omitindo as pausas. | Incorreta. As duas pausas de 30 segundos e as três operações de 40 segundos completam minutos inteiros; não sobra meio minuto. | Incorreta. Três horas e 29 minutos correspondem à duração bruta que atravessa a meia-noite, sem nenhum desconto. | Correta. O intervalo bruto é 209 minutos; pausas somam 35 minutos e operações 38 minutos, deixando 136 minutos.",
+              "explicacoes": "De 22h48 à meia-noite são 72 min; de 0h a 2h17, 137 min; total 209 min. Pausas: 2·1050=2100 s=35 min. Operações: 3·760=2280 s=38 min. Restam 209−35−38=136 min=2h16min. Desafio: 1h17min30s.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L06-0003; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada interpretacao; Interpretar efeitos ou detalhes discretos.",
+              "dificuldade": "Demanda editorial Interpretar efeitos ou detalhes discretos; Subtrair horários diretamente sem considerar a virada ou tratar segundos como centésimos. Converta para segundos e volte à forma horária. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3014; triagem cumulativa no CI.",
+              "curriculo": "MAT-18-003 — Tempo e conversões de unidades; Tempo utiliza base 60; diferenças que atravessam meia-noite devem considerar a mudança de dia."
+            },
+            "resolucaoIndependente": "209×60−2×1050−3×760=8160 s.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L06-0003, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-18-003: 1 hora=60 minutos; 1 minuto=60 segundos; 1 dia=24 horas. Frações de hora têm base 60.. Tempo utiliza base 60; diferenças que atravessam meia-noite devem considerar a mudança de dia.",
+            "solucaoDesafio": "1h17min30s.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-18-06",
+          "id": "Q-MAT-18-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Em kB: (2400×225+750×140)×0,8=516000.",
+              "distratores": "Incorreta. O valor 645 é o total antes da compactação, não o tamanho após a redução percentual. | Correta. O primeiro arquivo tem 540 MB e o segundo 105 MB; conservar 80% de 645 resulta em 516. | Incorreta. O valor 540 é o tamanho original do primeiro arquivo, sem considerar o segundo ou a compactação. | Incorreta. O valor 129 corresponde à parcela de vinte por cento eliminada, não à parcela mantida no arquivo. | Incorreta. O valor 432 é o primeiro arquivo compactado, deixando de contabilizar os 84 MB do segundo.",
+              "explicacoes": "3min45s=225 s, 2min20s=140 s. Primeiro: 2,4×225=540 MB. Segundo: 750×140=105000 kB=105 MB. Total 645 MB; após redução, 0,8×645=516 MB. Foram fixadas unidades decimais, não binárias. Desafio: 90 MB.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L06-0003; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada integracao; Integrar conceitos em etapas.",
+              "dificuldade": "Demanda editorial Integrar conceitos em etapas; Confundir redução de 20% com retenção de 20% ou usar 1024 sem autorização. Uniformize unidades de armazenamento e tempo antes da porcentagem. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3014; triagem cumulativa no CI.",
+              "curriculo": "MAT-18-001 — Sistema internacional e prefixos métricos; Prefixos decimais quilo e mega representam 10³ e 10⁶; taxas devem ser multiplicadas pelo tempo correspondente."
+            },
+            "resolucaoIndependente": "Em kB: (2400×225+750×140)×0,8=516000.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L06-0003, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-18-001: No SI, prefixos indicam multiplicadores decimais das unidades: k=10³; c=10⁻²; m=10⁻³.. Prefixos decimais quilo e mega representam 10³ e 10⁶; taxas devem ser multiplicadas pelo tempo correspondente.",
+            "solucaoDesafio": "90 MB.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-18-07",
+          "id": "Q-MAT-18-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "337×2350=791950 g≤792000; 338×2350=794300 g.",
+              "distratores": "Incorreta. O valor 349 considera aproximadamente toda a capacidade de 820 kg, ignorando os 28 kg de embalagem coletiva. | Incorreta. O valor 396 divide a carga útil apenas pela massa do líquido, omitindo a tara individual de 350 g. | Incorreta. Trezentos e trinta e oito recipientes pesariam 794,30 kg, ultrapassando a carga útil de 792 kg. | Correta. Cada recipiente cheio pesa 2,35 kg e a carga útil é 792 kg; 337 unidades pesam 791,95 kg. | Incorreta. Trezentos e trinta e seis são viáveis, mas ainda há espaço em massa para acrescentar mais um recipiente.",
+              "explicacoes": "0,82 t=820 kg; a embalagem coletiva deixa 792 kg. Cada recipiente tem líquido de massa 1,6×1,25=2 kg e tara 0,350 kg, total 2,35 kg. 792/2,35≈337,02. O máximo inteiro é 337, com 791,95 kg; 338 exigem 794,30 kg. Desafio: 31.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L06-0003; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada caso; Resolver situação-problema e justificar escolha.",
+              "dificuldade": "Demanda editorial Resolver situação-problema e justificar escolha; Confundir litros com quilogramas ou desconsiderar as taras. Calcule a massa unitária bruta e teste o próximo inteiro. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3014; triagem cumulativa no CI.",
+              "curriculo": "MAT-18-002 — Comprimento, massa, capacidade e volume; Densidade relaciona massa e volume: m=ρV; capacidade de carga discreta exige parte inteira inferior."
+            },
+            "resolucaoIndependente": "337×2350=791950 g≤792000; 338×2350=794300 g.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L06-0003, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-18-002: 1 L=1 dm³=1000 cm³; 1 m³=1000 L; 1 kg=1000 g; 1 m=100 cm.. Densidade relaciona massa e volume: m=ρV; capacidade de carga discreta exige parte inteira inferior.",
+            "solucaoDesafio": "31.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-064",
+      "disciplina": "mat",
+      "modulos": [
+        "MAT-19",
+        "MAT-20"
+      ],
+      "arquivos": [
+        "disciplinas/mat/js/data/expansao-2f/dif-064.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-MAT-19-01",
+          "id": "Q-MAT-19-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "102+78=180; 5×18+12=102; 3×18+24=78.",
+              "distratores": "Incorreta. Cento e dois graus é o ângulo obtuso, enquanto o comando pede primeiro a medida do agudo. | Incorreta. Setenta e oito é a medida aguda, mas doze representa apenas metade da diferença entre as medidas. | Correta. Ângulos colaterais internos são suplementares; x=18, as medidas são 102° e 78°, com diferença de 24°. | Incorreta. Os ângulos seriam ambos retos somente se os dados algébricos produzissem duas medidas de noventa graus. | Incorreta. As medidas 72° e 108° somam 180°, mas não satisfazem simultaneamente as duas expressões fornecidas.",
+              "explicacoes": "Colaterais internos somam 180°. (5x+12)+(3x+24)=180, então 8x=144 e x=18. As medidas são 102° e 78°. O agudo é 78° e a diferença 102−78=24°. Desafio: 25.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L07-0021; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada diferenciacao; Diferenciar conceitos próximos.",
+              "dificuldade": "Demanda editorial Diferenciar conceitos próximos; Igualar colaterais internos em vez de somá-los. Identifique a posição relativa antes de montar a equação. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3014; triagem cumulativa no CI.",
+              "curriculo": "MAT-19-001 — Ângulos e retas paralelas; Em paralelas cortadas por transversal, alternos internos são congruentes; colaterais internos são suplementares."
+            },
+            "resolucaoIndependente": "102+78=180; 5×18+12=102; 3×18+24=78.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L07-0021, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-19-001: Ângulos complementares somam 90°; suplementares somam 180°; opostos pelo vértice são congruentes.. Em paralelas cortadas por transversal, alternos internos são congruentes; colaterais internos são suplementares.",
+            "solucaoDesafio": "25.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-19-02",
+          "id": "Q-MAT-19-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "92+42+46=180; 92=2×42+8; 92+42=134.",
+              "distratores": "Correta. O ângulo externo é a soma de A e B; B=42°, A=92° e C=46°, logo o triângulo é obtusângulo. | Incorreta. O maior ângulo interno ultrapassa noventa graus, pois a condição algébrica determina A igual a 92°. | Incorreta. Cento e trinta e quatro graus é o ângulo externo em C, e não um ângulo interno do triângulo. | Incorreta. Nenhum ângulo mede noventa graus; o ângulo A mede 92°, suficiente para afastar a classificação retângula. | Incorreta. Quarenta e seis graus é o ângulo interno em C, mas não o maior ângulo interno.",
+              "explicacoes": "Teorema do ângulo externo: A+B=134°. Como A=2B+8°, resulta 3B=126°, B=42°, A=92°. C=180°−134°=46°. As três medidas somam 180° e A>90°, caracterizando triângulo obtusângulo. Desafio: 100°,50°,30°.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L07-0021; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada aplicacao; Aplicar em contexto inédito.",
+              "dificuldade": "Demanda editorial Aplicar em contexto inédito; Classificar pelo ângulo externo em vez de pelos internos. Determine todos os ângulos internos antes da classificação. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3014; triagem cumulativa no CI.",
+              "curriculo": "MAT-19-002 — Triângulos: tipos e soma dos ângulos; Ângulo externo adjacente é suplementar ao interno e igual à soma dos internos não adjacentes."
+            },
+            "resolucaoIndependente": "92+42+46=180; 92=2×42+8; 92+42=134.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L07-0021, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-19-002: Num triângulo euclidiano, A+B+C=180° e cada lado é menor que a soma dos outros dois.. Ângulo externo adjacente é suplementar ao interno e igual à soma dos internos não adjacentes.",
+            "solucaoDesafio": "100°,50°,30°.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-19-03",
+          "id": "Q-MAT-19-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "18+27+36=81; 18+27>36; 36/12=3.",
+              "distratores": "Incorreta. Vinte e sete centímetros é o lado intermediário da ampliação de perímetro 81, não o maior lado. | Incorreta. Um lado máximo de 36 determina fator três e perímetro 81, incompatível com o perímetro 78 proposto. | Incorreta. O fator 8/3 produz lados 16,24,32 e perímetro 72, mas o fator três também é viável. | Incorreta. Vinte e quatro é o maior lado quando o fator é dois, caso em que o perímetro seria 54. | Correta. O fator de escala máximo é 81/27=3; ele é admissível e produz lados inteiros 18,27,36.",
+              "explicacoes": "Triângulos semelhantes têm lados proporcionais e perímetros na mesma razão. O perímetro original é 27. Para k>0, 27k≤81 implica k≤3. Em k=3, os lados 18,27,36 são inteiros e satisfazem a desigualdade triangular; o máximo é alcançável. Desafio: Sim; lados 10,15,20.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L07-0021; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada condicoes; Analisar condições, limites ou casos-limite.",
+              "dificuldade": "Demanda editorial Analisar condições, limites ou casos-limite; Usar o quadrado da razão para converter perímetro. Encontre o fator limite e confira as restrições discretas. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3014; triagem cumulativa no CI.",
+              "curriculo": "MAT-19-003 — Congruência e semelhança básicas; Semelhança preserva proporções e ângulos; congruência é o caso de razão um. Perímetros variam linearmente."
+            },
+            "resolucaoIndependente": "18+27+36=81; 18+27>36; 36/12=3.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L07-0021, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-19-003: Triângulos semelhantes têm ângulos correspondentes iguais e lados correspondentes proporcionais; congruentes possuem lados correspondentes iguais.. Semelhança preserva proporções e ângulos; congruência é o caso de razão um. Perímetros variam linearmente.",
+            "solucaoDesafio": "Sim; lados 10,15,20.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-19-04",
+          "id": "Q-MAT-19-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "9²+12²=15²; 15²−12²=9²; 12−9=3.",
+              "distratores": "Incorreta. A primeira é verdadeira, mas a segunda também, pois a troca dos catetos preserva a hipotenusa de quinze metros. | Correta. Pitágoras fornece 15 m; depois do afastamento, a altura é 9 m, e o topo desce 3 m, não 12. | Incorreta. A segunda é verdadeira, porém a terceira confunde deslocamentos com o comprimento fixo da hipotenusa; a primeira também procede. | Incorreta. A terceira é falsa: o pé avança três metros e o topo desce três, não quinze menos três. | Incorreta. As duas primeiras são verdadeiras, mas a terceira atribui doze metros de deslocamento vertical a uma redução de três.",
+              "explicacoes": "Como chão e parede são perpendiculares, L²=9²+12²=225, L=15. Na nova posição, h²=15²−12²=81, h=9. O topo desce 12−9=3 m e o pé avança 12−9=3 m. A expressão L−3=12 não descreve o deslocamento vertical. I e II verdadeiras. Desafio: 6 m.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L07-0021; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada afirmacoes; Julgar proposições parcialmente corretas.",
+              "dificuldade": "Demanda editorial Julgar proposições parcialmente corretas; Subtrair os catetos diretamente da hipotenusa. Modele cada posição como triângulo retângulo distinto. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3014; triagem cumulativa no CI.",
+              "curriculo": "MAT-19-004 — Teorema de Pitágoras; Pitágoras relaciona os quadrados dos catetos à hipotenusa, não uma soma linear de deslocamentos."
+            },
+            "resolucaoIndependente": "9²+12²=15²; 15²−12²=9²; 12−9=3.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L07-0021, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-19-004: Em triângulo retângulo, hipotenusa²=cateto₁²+cateto₂²; a hipotenusa é o maior lado.. Pitágoras relaciona os quadrados dos catetos à hipotenusa, não uma soma linear de deslocamentos.",
+            "solucaoDesafio": "6 m.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-19-05",
+          "id": "Q-MAT-19-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "78−6+4+6+4=86; diferença 8.",
+              "distratores": "Incorreta. O perímetro inalterado seria típico de recorte no canto, não de uma reentrância no meio de um lado. | Incorreta. Doze metros seriam o dobro da largura do recorte, mas as duas bordas novas relevantes medem quatro cada. | Incorreta. O perímetro não diminui oito metros; a reentrância acrescenta duas profundidades à extensão original da borda. | Correta. O recorte substitui 6 m de borda por 4+6+4 m; o aumento é 8 e o perímetro passa a 86. | Incorreta. Vinte metros correspondem a somar duas vezes largura e profundidade, sem descontar a borda de seis substituída.",
+              "explicacoes": "Perímetro inicial 2(24+15)=78 m. Retira-se um trecho de 6 m e entram três trechos de 4,6,4 m. O novo perímetro é 78−6+14=86, aumento de 8 m. Ao contrário de um recorte no canto, este cria duas bordas adicionais. Desafio: 60 m.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L07-0021; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada interpretacao; Interpretar efeitos ou detalhes discretos.",
+              "dificuldade": "Demanda editorial Interpretar efeitos ou detalhes discretos; Aplicar a regra do recorte no canto a uma abertura no meio do lado. Percorra o contorno e identifique a borda substituída. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3014; triagem cumulativa no CI.",
+              "curriculo": "MAT-19-005 — Perímetros, diagonais e problemas geométricos; Perímetro mede a extensão do contorno, incluindo reentrâncias; a área removida não determina sozinha a mudança."
+            },
+            "resolucaoIndependente": "78−6+4+6+4=86; diferença 8.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L07-0021, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-19-005: Perímetro é a soma das medidas do contorno; diagonal de retângulo liga vértices opostos e vale √(a²+b²).. Perímetro mede a extensão do contorno, incluindo reentrâncias; a área removida não determina sozinha a mudança.",
+            "solucaoDesafio": "60 m.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-19-06",
+          "id": "Q-MAT-19-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "57+123=180; 49,2+73,8=123; 49,2/73,8=2/3.",
+              "distratores": "Correta. As expressões suplementares determinam x=16 e obtuso de 123°; dois quintos desse ângulo valem 49,2°. | Incorreta. O valor 50,4 pressupõe ângulo obtuso de 126°, que não satisfaz a soma das expressões fornecidas. | Incorreta. O valor 60,8 não é dois quintos do ângulo obtuso de 123° obtido da condição de paralelismo. | Incorreta. O valor 73,8 representa três quintos de 123°, isto é, a parte maior, não a menor. | Incorreta. O valor 61,5 corresponderia a uma bissetriz de 123°, mas a divisão prescrita é desigual.",
+              "explicacoes": "Agudo e obtuso são suplementares: 4x−7+7x+11=180, então 11x=176 e x=16. O obtuso é 7·16+11=123°. As partes são 2/5·123=49,2° e 3/5·123=73,8°. A menor é 49,2°. Desafio: 60°.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L07-0021; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada integracao; Integrar conceitos em etapas.",
+              "dificuldade": "Demanda editorial Integrar conceitos em etapas; Usar metade do ângulo em divisão na razão 2:3. Resolva primeiro a medida total e só depois a subdivisão. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3014; triagem cumulativa no CI.",
+              "curriculo": "MAT-19-001 — Ângulos e retas paralelas; Paralelismo fixa as duas classes de ângulos suplementares; divisão proporcional usa a soma dos pesos."
+            },
+            "resolucaoIndependente": "57+123=180; 49,2+73,8=123; 49,2/73,8=2/3.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L07-0021, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-19-001: Ângulos complementares somam 90°; suplementares somam 180°; opostos pelo vértice são congruentes.. Paralelismo fixa as duas classes de ângulos suplementares; divisão proporcional usa a soma dos pesos.",
+            "solucaoDesafio": "60°.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-19-07",
+          "id": "Q-MAT-19-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Enumeração de x inteiro positivo com x+11>17, x<28, x+28≤49.",
+              "distratores": "Incorreta. Dezesseis inclui indevidamente x=6, que deixaria os três vértices colineares, sem área de triângulo. | Incorreta. Quatorze exclui x=21, embora esse valor satisfaça a desigualdade triangular e atinja exatamente o perímetro permitido. | Correta. A desigualdade triangular exige 6<x<28, e o perímetro impõe x≤21; os inteiros de 7 a 21 são quinze. | Incorreta. Vinte e um conta os inteiros de sete a vinte e sete sem aplicar o limite adicional de perímetro. | Incorreta. Vinte e dois ignora tanto a exclusão de um extremo degenerado quanto a restrição de perímetro máximo.",
+              "explicacoes": "Para existir triângulo não degenerado, |17−11|<x<17+11, ou 6<x<28. Perímetro 11+17+x≤49 implica x≤21. Interseção inteira: 7,8,...,21. A contagem inclusiva é 21−7+1=15. Desafio: 9; de 6 a 14.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L07-0021; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada caso; Resolver situação-problema e justificar escolha.",
+              "dificuldade": "Demanda editorial Resolver situação-problema e justificar escolha; Incluir lados degenerados ou excluir igualdade admitida no orçamento. Interseccione restrições antes de contar inteiros. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3014; triagem cumulativa no CI.",
+              "curriculo": "MAT-19-002 — Triângulos: tipos e soma dos ângulos; Desigualdade triangular é estrita; um limite externo de perímetro pode ser não estrito."
+            },
+            "resolucaoIndependente": "Enumeração de x inteiro positivo com x+11>17, x<28, x+28≤49.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L07-0021, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-19-002: Num triângulo euclidiano, A+B+C=180° e cada lado é menor que a soma dos outros dois.. Desigualdade triangular é estrita; um limite externo de perímetro pode ser não estrito.",
+            "solucaoDesafio": "9; de 6 a 14.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-20-01",
+          "id": "Q-MAT-20-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "15²−20×10=25; 6×10=60.",
+              "distratores": "Incorreta. A direção da diferença está invertida: a área do quadrado de lado quinze é maior que 200. | Incorreta. Perímetros iguais não garantem áreas iguais; as dimensões 20 e 10 geram área menor que 15×15. | Incorreta. A diferença é 25, não cinquenta; além disso, seis lados de doze metros exigiriam 72 metros. | Incorreta. A diferença de áreas está correta, mas quinze metros é o lado do quadrado, não o do hexágono. | Correta. O quadrado tem área 225, o retângulo tem área 200, e seis lados iguais de dez metros totalizam sessenta.",
+              "explicacoes": "Quadrado: lado 60/4=15 m, área 225 m². Retângulo: largura w e comprimento 2w, perímetro 6w=60, w=10 e comprimento 20, área 200 m². Diferença 25 m². Hexágono regular tem seis lados iguais, cada um com 60/6=10 m. Desafio: 9 m².",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L01-0003; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada diferenciacao; Diferenciar conceitos próximos.",
+              "dificuldade": "Demanda editorial Diferenciar conceitos próximos; Confundir lado de quadrado com lado de hexágono ou supor áreas iguais. Calcule as dimensões específicas de cada figura. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3014; triagem cumulativa no CI.",
+              "curriculo": "MAT-20-001 — Quadriláteros e polígonos usuais; Perímetro soma lados; área depende da forma e das dimensões, mesmo sob perímetro fixo."
+            },
+            "resolucaoIndependente": "15²−20×10=25; 6×10=60.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L01-0003, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-20-001: A soma dos ângulos internos de polígono convexo de n lados é (n−2)×180°; paralelogramos têm lados opostos paralelos e iguais.. Perímetro soma lados; área depende da forma e das dimensões, mesmo sob perímetro fixo.",
+            "solucaoDesafio": "9 m².",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-20-02",
+          "id": "Q-MAT-20-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "40×6−45=195; 195×(50−2)=9360.",
+              "distratores": "Incorreta. O valor 11520 corresponde à praça inteira, sem subtrair os quarenta e cinco metros quadrados do canteiro. | Correta. A área do trapézio é 240 m² e a do canteiro 45 m²; a diferença de 195 multiplicada por 48 é 9360. | Incorreta. O valor 10440 seria o custo após retirar apenas 22,5 m², tratando o paralelogramo como triângulo. | Incorreta. O valor 8280 corresponde a 172,5 m², retirando área superior à do canteiro previsto no projeto. | Incorreta. O valor 20880 resulta de esquecer a divisão por dois na fórmula do trapézio, embora se desconte o canteiro.",
+              "explicacoes": "Atrap=(26+14)·12/2=240 m². Apar=9·5=45 m², pois a altura é perpendicular. A área pavimentada é 195 m²; custo 195×48=9360 reais. A hipótese de inclusão integral permite subtrair áreas sem sobreposições adicionais. Desafio: 58 m².",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L01-0003; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada aplicacao; Aplicar em contexto inédito.",
+              "dificuldade": "Demanda editorial Aplicar em contexto inédito; Omitir o fator 1/2 do trapézio ou aplicá-lo indevidamente ao paralelogramo. Identifique bases paralelas e alturas perpendiculares. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3014; triagem cumulativa no CI.",
+              "curriculo": "MAT-20-003 — Áreas de paralelogramos e trapézios; Trapézio usa média das bases vezes altura; paralelogramo usa base vezes altura perpendicular."
+            },
+            "resolucaoIndependente": "40×6−45=195; 195×(50−2)=9360.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L01-0003, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-20-003: Paralelogramo: A=b×h; trapézio: A=(B+b)h/2; losango: A=Dd/2 pelas diagonais.. Trapézio usa média das bases vezes altura; paralelogramo usa base vezes altura perpendicular.",
+            "solucaoDesafio": "58 m².",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-20-03",
+          "id": "Q-MAT-20-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "θ=60: arco 4π, área 24π; θ=75: arco 5π, área 30π.",
+              "distratores": "Incorreta. Os limites são não estritos, logo os setores de 60 e 75 graus também satisfazem as respectivas condições. | Incorreta. Trinta graus geram arco de 2π centímetros, abaixo da exigência mínima de 4π centímetros. | Incorreta. Cento e cinquenta graus geram área 60π, o dobro do máximo admitido para a placa recortada. | Correta. O arco é θπ/15 e a área é 2θπ/5; as condições exigem θ≥60 e θ≤75. | Incorreta. Setenta e cinco graus são admissíveis, mas todos os inteiros de sessenta a setenta e cinco também são.",
+              "explicacoes": "Para θ em graus, arco=(θ/360)·2π·12=θπ/15 e área=(θ/360)·π·12²=2θπ/5. Arco≥4π implica θ≥60; área≤30π implica θ≤75. A interseção inteira contém 60 a 75, incluindo extremos. Desafio: 4π cm e 12π cm².",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L01-0003; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada condicoes; Analisar condições, limites ou casos-limite.",
+              "dificuldade": "Demanda editorial Analisar condições, limites ou casos-limite; Usar o raio como diâmetro ou trocar área por comprimento de arco. Mantenha π simbolicamente e resolva ambas as desigualdades. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3014; triagem cumulativa no CI.",
+              "curriculo": "MAT-20-004 — Circunferência, círculo e setor básico; Arco e área de setor são proporcionais à fração angular θ/360, mas têm unidades diferentes."
+            },
+            "resolucaoIndependente": "θ=60: arco 4π, área 24π; θ=75: arco 5π, área 30π.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L01-0003, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-20-004: C=2πr=πd; A=πr². Um setor de θ graus tem fração θ/360 da área do círculo.. Arco e área de setor são proporcionais à fração angular θ/360, mas têm unidades diferentes.",
+            "solucaoDesafio": "4π cm e 12π cm².",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-20-04",
+          "id": "Q-MAT-20-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Coeficientes: 320−18π; 72+12π; área ampliada 1280−72π.",
+              "distratores": "Correta. A área subtrai dois discos de 9π e as bordas incluem duas circunferências de 6π; dobrar dimensões quadruplica a área. | Incorreta. A primeira é verdadeira, mas a segunda também, porque o contorno dos furos integra a extensão de bordas solicitada. | Incorreta. A segunda é verdadeira; a terceira erra o fator de escala da área, e a primeira também deveria ser incluída. | Incorreta. A terceira é falsa: áreas variam com o quadrado do fator linear, resultando quatro vezes a área inicial. | Incorreta. As duas primeiras procedem, mas a terceira confunde a escala linear de comprimentos com a escala quadrática de áreas.",
+              "explicacoes": "Área retangular 20·16=320; dois furos retiram 2π·3²=18π. Bordas: perímetro externo 2(20+16)=72 e dois contornos 2·2π·3=12π. Ao dobrar dimensões, a área é 4(320−18π) e o comprimento total das bordas dobra. I e II verdadeiras. Desafio: 40−π cm²; 26+2π cm.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L01-0003; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada afirmacoes; Julgar proposições parcialmente corretas.",
+              "dificuldade": "Demanda editorial Julgar proposições parcialmente corretas; Descontar circunferência do perímetro externo ou aplicar escala linear à área. Separe contorno e superfície em cálculos distintos. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3014; triagem cumulativa no CI.",
+              "curriculo": "MAT-20-005 — Figuras compostas e áreas sombreadas; Furos internos subtraem área e adicionam bordas; escala k multiplica comprimentos por k e áreas por k²."
+            },
+            "resolucaoIndependente": "Coeficientes: 320−18π; 72+12π; área ampliada 1280−72π.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L01-0003, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-20-005: A região composta pode ser calculada pela soma de áreas não sobrepostas ou pela subtração da parte retirada de uma figura maior.. Furos internos subtraem área e adicionam bordas; escala k multiplica comprimentos por k e áreas por k².",
+            "solucaoDesafio": "40−π cm²; 26+2π cm.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-20-05",
+          "id": "Q-MAT-20-002-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "30×18−15×9/2=472,5.",
+              "distratores": "Incorreta. O valor 405 retira 135 metros quadrados, usando metade da área do triângulo em vez de um quarto. | Incorreta. O valor 270 é a área de um dos triângulos originais, não a área restante do terreno inteiro. | Correta. O triângulo retirado possui catetos 15 e 9, área 67,5; subtraindo de 540 restam 472,5 metros quadrados. | Incorreta. O valor 337,5 não considera corretamente a área íntegra do segundo triângulo somada à parte disponível do primeiro. | Incorreta. O valor 135 é metade da área de um triângulo original, mas não representa a área total disponível.",
+              "explicacoes": "Área do retângulo=30·18=540 m²; cada triângulo tem 270 m². A faixa semelhante com razão 1/2 possui área (1/2)²·270=67,5 m², confirmada por 15·9/2. Restam 540−67,5=472,5 m². Desafio: 84 m².",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L01-0003; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada interpretacao; Interpretar efeitos ou detalhes discretos.",
+              "dificuldade": "Demanda editorial Interpretar efeitos ou detalhes discretos; Reduzir a área pela mesma razão linear dos catetos. Calcule diretamente pelos catetos para conferir a escala. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3014; triagem cumulativa no CI.",
+              "curriculo": "MAT-20-002 — Perímetros e áreas de retângulos e triângulos; Diagonal divide retângulo em triângulos congruentes; semelhança com razão k altera área por k²."
+            },
+            "resolucaoIndependente": "30×18−15×9/2=472,5.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L01-0003, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-20-002: Retângulo: A=base×altura e P=2(base+altura). Triângulo: A=base×altura perpendicular/2.. Diagonal divide retângulo em triângulos congruentes; semelhança com razão k altera área por k².",
+            "solucaoDesafio": "84 m².",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-20-06",
+          "id": "Q-MAT-20-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "12×30=360; C(12,2)−12=66−12=54; (2×8)²=256.",
+              "distratores": "Incorreta. Sessenta e seis é o total de pares de vértices, que inclui também os doze lados do polígono. | Incorreta. Sessenta e quatro é a área de quadrado com lado oito, mas a figura solicitada tem lado dezesseis. | Incorreta. Quarenta e quatro é o número de diagonais de um polígono de onze lados, não de doze. | Incorreta. Cento e vinte e oito não é o quadrado de dezesseis; a área é o produto de dois lados iguais. | Correta. Cada ângulo externo mede 30°, logo são doze lados; há 54 diagonais e o quadrado tem lado 16.",
+              "explicacoes": "Ângulo externo=180−150=30°, n=360/30=12. Cada vértice liga-se por diagonais a n−3=9 outros; contando cada diagonal duas vezes, D=12·9/2=54. Lado=96/12=8 cm, quadrado lado 16 e área 256 cm². Desafio: 20 diagonais; 6 cm.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L01-0003; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada integracao; Integrar conceitos em etapas.",
+              "dificuldade": "Demanda editorial Integrar conceitos em etapas; Contar lados como diagonais ou esquecer a dupla contagem. Determine n pelo ângulo externo e só depois calcule diagonais. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3014; triagem cumulativa no CI.",
+              "curriculo": "MAT-20-001 — Quadriláteros e polígonos usuais; Soma dos ângulos externos de polígono convexo é 360°; diagonais são n(n−3)/2."
+            },
+            "resolucaoIndependente": "12×30=360; C(12,2)−12=66−12=54; (2×8)²=256.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L01-0003, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-20-001: A soma dos ângulos internos de polígono convexo de n lados é (n−2)×180°; paralelogramos têm lados opostos paralelos e iguais.. Soma dos ângulos externos de polígono convexo é 360°; diagonais são n(n−3)/2.",
+            "solucaoDesafio": "20 diagonais; 6 cm.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-20-07",
+          "id": "Q-MAT-20-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "23×32=736≥720; 22×32=704<720.",
+              "distratores": "Incorreta. Doze latas seriam suficientes para uma única demão, mas o trabalho exige aplicar duas sobre toda a área. | Correta. A área a pintar é 360 m² por demão; duas demãos exigem cobertura de 720 m², ou 22,5 latas, arredondadas para 23. | Incorreta. Vinte e sete latas correspondem a duas demãos na área integral de 420 m², sem excluir o corredor. | Incorreta. Vinte e duas latas cobrem 704 m², deixando dezesseis metros quadrados de uma demão sem tinta. | Incorreta. Vinte e quatro latas cobrem 768 m²; vinte e três já cobrem 736 m², portanto a compra não é mínima.",
+              "explicacoes": "Atrap=(34+22)·15/2=420 m². O corredor tem 12·5=60 m². Área líquida=360 m². Duas demãos requerem cobertura equivalente a 720 m². 720/32=22,5; por serem latas inteiras, mínimo 23. Com 22 seriam apenas 704 m². Desafio: 5 latas.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L01-0003; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada caso; Resolver situação-problema e justificar escolha.",
+              "dificuldade": "Demanda editorial Resolver situação-problema e justificar escolha; Arredondar para baixo ou ignorar segunda demão. Teste a cobertura da quantidade inteira imediatamente inferior. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3014; triagem cumulativa no CI.",
+              "curriculo": "MAT-20-003 — Áreas de paralelogramos e trapézios; Áreas de trapézio e paralelogramo usam altura perpendicular; consumo por demão acumula e compra discreta exige teto."
+            },
+            "resolucaoIndependente": "23×32=736≥720; 22×32=704<720.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L01-0003, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-20-003: Paralelogramo: A=b×h; trapézio: A=(B+b)h/2; losango: A=Dd/2 pelas diagonais.. Áreas de trapézio e paralelogramo usam altura perpendicular; consumo por demão acumula e compra discreta exige teto.",
+            "solucaoDesafio": "5 latas.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        }
+      ]
     }
   ]
 }
