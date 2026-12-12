@@ -40140,6 +40140,1294 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-065",
+      "disciplina": "mat",
+      "modulos": [
+        "MAT-21",
+        "MAT-22"
+      ],
+      "arquivos": [
+        "disciplinas/mat/js/data/expansao-2f/dif-065.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-MAT-21-01",
+          "id": "Q-MAT-21-002-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "30000−21600=8400 cm³; 8400/9420×100=89,17197...%.",
+              "distratores": "Incorreta. Oitenta por cento é a fração ocupada do cubo, não necessariamente a fração ocupada do outro sólido. | Incorreta. O percentual 31,11 compara 8,4 L com a capacidade de 27 L do cubo, denominador inadequado. | Correta. O cubo recebe 21,6 L; sobram 8,4 L para a capacidade cilíndrica de 9,42 L, razão de 89,17%. | Incorreta. O número 8,40 representa volume em litros; percentual exige dividir pela capacidade cilíndrica e multiplicar por cem. | Incorreta. O percentual 92 não corresponde à razão entre 8,4 L de líquido e 9,42 L de capacidade.",
+              "explicacoes": "V_cubo=30³=27000 cm³=27 L. Recebe 0,8·27=21,6 L; restam 8,4 L. V_cil=3,14·10²·30=9420 cm³=9,42 L. Ocupação=100·8,4/9,42≈89,17%; o restante cabe no cilindro. Desafio: 1,57 L.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L06-0019; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada diferenciacao; Diferenciar conceitos próximos.",
+              "dificuldade": "Demanda editorial Diferenciar conceitos próximos; Trocar denominadores ou confundir volume e percentual. Uniformize unidades e teste a capacidade. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3269; triagem cumulativa no CI.",
+              "curriculo": "MAT-21-002 — Cubo, cilindro e volume; Volume cúbico é a³ e cilíndrico é πr²h; a ocupação relativa usa a capacidade correspondente."
+            },
+            "resolucaoIndependente": "30000−21600=8400 cm³; 8400/9420×100=89,17197...%.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L06-0019, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-21-002: V_cubo=a³; V_cilindro=πr²h. O diâmetro é igual a duas vezes o raio.. Volume cúbico é a³ e cilíndrico é πr²h; a ocupação relativa usa a capacidade correspondente.",
+            "solucaoDesafio": "1,57 L.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-21-02",
+          "id": "Q-MAT-21-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "11×32=352≤360; 12×32=384>360; diferença 8 em terços de π.",
+              "distratores": "Incorreta. Doze esferas exigem 128π, volume que ultrapassa os 120π disponíveis no interior do molde cônico. | Incorreta. Dez esferas deixam 40π/3, saldo que permite produzir mais uma esfera de volume 32π/3. | Incorreta. Onze é a quantidade máxima, porém o resto é 360π/3 menos 352π/3, não 8π. | Incorreta. Trinta e três esferas excedem o volume porque esse cálculo desconsidera o fator de um terço no cone. | Correta. O cone possui 120π e cada esfera 32π/3; onze esferas usam 352π/3 e sobram 8π/3.",
+              "explicacoes": "V_cone=π·6²·10/3=120π cm³. V_esfera=4π·2³/3=32π/3 cm³. Razão 360/32=11,25, permitindo 11 esferas. Resto=120π−11·32π/3=8π/3, menor que o volume unitário. Desafio: 36π cm³.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L06-0019; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada aplicacao; Aplicar em contexto inédito.",
+              "dificuldade": "Demanda editorial Aplicar em contexto inédito; Arredondar para cima ou omitir os fatores. Cancele π e teste o próximo inteiro. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3269; triagem cumulativa no CI.",
+              "curriculo": "MAT-21-003 — Pirâmide, cone e esfera: noções; Volumes de cone e esfera têm fatores 1/3 e 4/3; conservação de volume permite comparar sólidos distintos."
+            },
+            "resolucaoIndependente": "11×32=352≤360; 12×32=384>360; diferença 8 em terços de π.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L06-0019, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-21-003: Pirâmide V=A_base×h/3; cone V=πr²h/3; esfera V=4πr³/3.. Volumes de cone e esfera têm fatores 1/3 e 4/3; conservação de volume permite comparar sólidos distintos.",
+            "solucaoDesafio": "36π cm³.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-21-03",
+          "id": "Q-MAT-21-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "5×45²=10125≤11250; 5×50²=12500>11250; 45³/1000=91,125.",
+              "distratores": "Incorreta. Cinco faces de 50 cm exigiriam 12500 cm², superando os 11250 cm² de chapa disponíveis. | Correta. Cinco faces de 45 cm consomem 10125 cm² e o cubo comporta 91125 cm³, ou 91,125 L. | Incorreta. A aresta de 45 cm é admissível e máxima, mas 112,5 L não é seu volume cúbico. | Incorreta. Quarenta centímetros são viáveis, porém ainda há chapa suficiente para cinco faces de quarenta e cinco centímetros. | Incorreta. Trinta e cinco centímetros consomem menos chapa, mas não maximizam a capacidade sob o limite apresentado.",
+              "explicacoes": "1,125 m²=11250 cm². A condição 5a²≤11250 dá a≤√2250≈47,43 cm. O maior múltiplo admissível é 45; 50 exigiria chapa excessiva. Volume=45³=91125 cm³=91,125 L. Desafio: 30 cm.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L07-0009; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada condicoes; Analisar condições, limites ou casos-limite.",
+              "dificuldade": "Demanda editorial Analisar condições, limites ou casos-limite; Contar seis faces ou arredondar para múltiplo superior. Teste o candidato e o próximo múltiplo. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3269; triagem cumulativa no CI.",
+              "curriculo": "MAT-21-004 — Área superficial e planificações simples; Caixa aberta tem cinco faces; área cresce com o quadrado da aresta e volume com o cubo."
+            },
+            "resolucaoIndependente": "5×45²=10125≤11250; 5×50²=12500>11250; 45³/1000=91,125.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L07-0009, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-21-004: Caixa fechada: A_total=2(ab+ac+bc). Cubo fechado: 6a². Cilindro fechado: 2πrh+2πr².. Caixa aberta tem cinco faces; área cresce com o quadrado da aresta e volume com o cubo.",
+            "solucaoDesafio": "30 cm.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-21-04",
+          "id": "Q-MAT-21-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "180000+24000=204000 cm³; dividido por 4000 dá 51 cm; capacidade 240000 cm³.",
+              "distratores": "Incorreta. A primeira é verdadeira, mas a elevação é 24000/4000=6 cm; o nível final de 51 cm cabe no tanque. | Incorreta. A segunda é verdadeira, porém o bloco não altera as dimensões internas do reservatório; a primeira também procede. | Incorreta. A terceira confunde volume livre para água com capacidade geométrica, que continua sendo 240 litros pelas dimensões internas. | Correta. A base tem 4000 cm²; a água ocupa 180000 cm³ e o bloco desloca 24000 cm³, elevando o nível seis centímetros. | Incorreta. As duas primeiras são verdadeiras; a terceira atribui ao recipiente mudança geométrica causada pela presença do bloco.",
+              "explicacoes": "Volume inicial=80·50·45=180 L. A imersão desloca 24000 cm³; altura adicional=24000/4000=6 cm. Nível final 51<60 cm. Capacidade geométrica=80·50·60=240 L; 216 L seria o máximo de água com bloco dentro. I e II verdadeiras. Desafio: 5 cm.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L06-0019; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada afirmacoes; Julgar proposições parcialmente corretas.",
+              "dificuldade": "Demanda editorial Julgar proposições parcialmente corretas; Confundir capacidade total com volume livre para líquido. Calcule área da base e confira o nível final. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3269; triagem cumulativa no CI.",
+              "curriculo": "MAT-21-005 — Problemas com caixas, reservatórios e capacidade; Corpo totalmente submerso desloca volume igual ao próprio volume; ocupação não altera capacidade geométrica."
+            },
+            "resolucaoIndependente": "180000+24000=204000 cm³; dividido por 4000 dá 51 cm; capacidade 240000 cm³.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L06-0019, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-21-005: 1 m³=1.000 litros; 1 dm³=1 litro; 1 cm³=1 mL. Volume útil depende do nível preenchido.. Corpo totalmente submerso desloca volume igual ao próprio volume; ocupação não altera capacidade geométrica.",
+            "solucaoDesafio": "5 cm.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-21-05",
+          "id": "Q-MAT-21-001-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "44×0,18=7,92; 45×0,18=8,10; 9×0,88=7,92.",
+              "distratores": "Correta. A base triangular tem área 1,8 m²; o volume útil é 7,92 m³ e comporta 44 caixas de 0,18 m³. | Incorreta. Cinquenta caixas ocupariam os nove metros cúbicos totais, sem descontar o espaço consumido pela divisória. | Incorreta. Oitenta e oito decorre de tratar a base triangular como retângulo de área duas vezes maior que a real. | Incorreta. Quarenta e cinco caixas exigiriam 8,1 m³, ultrapassando os 7,92 m³ disponíveis para armazenamento. | Incorreta. Trinta e oito caixas são possíveis, mas não representam a capacidade máxima, pois cabem seis adicionais.",
+              "explicacoes": "Área da base=2,4·1,5/2=1,8 m². Volume=1,8·5=9 m³. Fração útil 88%, logo 7,92 m³. Dividindo por 0,18 obtêm-se 44 caixas. A hipótese de encaixe integral permite concluir pela razão de volumes. Desafio: 12 m³.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L01-0005; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada interpretacao; Interpretar efeitos ou detalhes discretos.",
+              "dificuldade": "Demanda editorial Interpretar efeitos ou detalhes discretos; Esquecer metade na área triangular ou ignorar divisória. Calcule capacidade útil e verifique aproveitamento. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3269; triagem cumulativa no CI.",
+              "curriculo": "MAT-21-001 — Prismas e paralelepípedos; Volume de prisma é área da base vezes altura; capacidade volumétrica só assegura acomodação sob hipótese de encaixe."
+            },
+            "resolucaoIndependente": "44×0,18=7,92; 45×0,18=8,10; 9×0,88=7,92.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L01-0005, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-21-001: Para um prisma reto, V=A_base×h; para paralelepípedo retângulo, V=comprimento×largura×altura.. Volume de prisma é área da base vezes altura; capacidade volumétrica só assegura acomodação sob hipótese de encaixe.",
+            "solucaoDesafio": "12 m³.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-21-06",
+          "id": "Q-MAT-21-002-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "23,864×2500=59660 cm³; 59660/62800=0,95.",
+              "distratores": "Incorreta. O valor 25,12 é a altura que seria obtida transferindo os dois cilindros sem perda de líquido. | Incorreta. O valor 11,932 corresponde à contribuição líquida de um único cilindro, não dos dois reservatórios iguais. | Correta. O volume inicial é 62800 cm³; após perda restam 59660 cm³, divididos pela base de 2500 cm². | Incorreta. O valor 47,728 dobra indevidamente a quantidade já calculada para os dois reservatórios de origem. | Incorreta. Vinte e cinco centímetros é a altura inicial nos cilindros, mas o recipiente cúbico possui área de base diferente.",
+              "explicacoes": "Cada cilindro contém 3,14·20²·25=31400 cm³. Total 62800 cm³; retenção de 95% deixa 59660 cm³. Base do cubo=50²=2500 cm². Altura=59660/2500=23,864 cm, inferior à aresta. Desafio: 18 cm.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L06-0019; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada integracao; Integrar conceitos em etapas.",
+              "dificuldade": "Demanda editorial Integrar conceitos em etapas; Conservar altura em vez de volume ao mudar de recipiente. Faça balanço volumétrico e confira capacidade. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3269; triagem cumulativa no CI.",
+              "curriculo": "MAT-21-002 — Cubo, cilindro e volume; Conservação de volume com perdas usa fração retida; altura em prisma é volume dividido pela área da base."
+            },
+            "resolucaoIndependente": "23,864×2500=59660 cm³; 59660/62800=0,95.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L06-0019, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-21-002: V_cubo=a³; V_cilindro=πr²h. O diâmetro é igual a duas vezes o raio.. Conservação de volume com perdas usa fração retida; altura em prisma é volume dividido pela área da base.",
+            "solucaoDesafio": "18 cm.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-21-07",
+          "id": "Q-MAT-21-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "V_cone(20)=753,6>720; h=2160/113,04<20.",
+              "distratores": "Incorreta. A altura 6,37 omite o fator três ao isolar a altura do cone, reduzindo-a indevidamente. | Incorreta. O valor 57,32 multiplica novamente por três uma altura já calculada com o fator correto do cone. | Incorreta. A altura quinze iguala as alturas, porém a base circular possui área menor do que a base quadrada. | Incorreta. Vinte centímetros é o limite permitido, mas nesse ponto o cone contém 753,6 cm³, excedendo o volume requerido. | Correta. A pirâmide possui volume 720 cm³; a altura do cone é 2160/(36·3,14)≈19,11 cm, inferior ao limite de 20.",
+              "explicacoes": "V_pir=12²·15/3=720 cm³. Para o cone, 3,14·6²·h/3=720. Logo h=2160/113,04≈19,1083 cm. Como h<20, a construção é viável; altura aproximada 19,11 cm. Desafio: 9 cm.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L06-0019; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada caso; Resolver situação-problema e justificar escolha.",
+              "dificuldade": "Demanda editorial Resolver situação-problema e justificar escolha; Supor alturas iguais com bases distintas. Isole a altura e compare com a restrição. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3269; triagem cumulativa no CI.",
+              "curriculo": "MAT-21-003 — Pirâmide, cone e esfera: noções; Pirâmide e cone têm volume igual a um terço da área da base vezes a altura perpendicular."
+            },
+            "resolucaoIndependente": "V_cone(20)=753,6>720; h=2160/113,04<20.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L06-0019, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-21-003: Pirâmide V=A_base×h/3; cone V=πr²h/3; esfera V=4πr³/3.. Pirâmide e cone têm volume igual a um terço da área da base vezes a altura perpendicular.",
+            "solucaoDesafio": "9 cm.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-22-01",
+          "id": "Q-MAT-22-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "44/70×100=62,857...; 44/140×100=31,428... .",
+              "distratores": "Incorreta. As duas razões foram trocadas: a primeira condiciona aos pendentes e a segunda ao canal digital. | Correta. Há 70 pendentes no total; 44/70≈62,86%. Dentro do canal digital, o denominador é 140, dando 31,43%. | Incorreta. Quatorze vírgula sessenta e sete por cento usa 300 atendimentos como denominador, em vez dos 70 pendentes. | Incorreta. A segunda frequência deveria ser calculada sobre 140 atendimentos digitais, não sobre todos os 300 atendimentos. | Incorreta. Quarenta e quatro é frequência absoluta de pendências digitais, não percentual de qualquer dos universos solicitados.",
+              "explicacoes": "Total pendente=20+6+44=70. Digital pendente=44. Proporção digital entre pendentes=44/70=0,62857...; proporção pendente entre digitais=44/(96+44)=0,31428... . Arredondando: 62,86% e 31,43%. Desafio: 60%.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L06-0009; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada diferenciacao; Diferenciar conceitos próximos.",
+              "dificuldade": "Demanda editorial Diferenciar conceitos próximos; Trocar totais de linha e coluna. Identifique o universo de cada percentual. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3269; triagem cumulativa no CI.",
+              "curriculo": "MAT-22-001 — Tabelas de frequências e totais; Frequência relativa divide frequência absoluta pelo total pertinente; condicionamentos distintos produzem denominadores diferentes."
+            },
+            "resolucaoIndependente": "44/70×100=62,857...; 44/140×100=31,428... .",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L06-0009, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-22-001: Frequência absoluta é contagem; relativa é contagem/total; acumulada soma classes anteriores.. Frequência relativa divide frequência absoluta pelo total pertinente; condicionamentos distintos produzem denominadores diferentes.",
+            "solucaoDesafio": "60%.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-22-02",
+          "id": "Q-MAT-22-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "60−6/3=58; 52+18/3=58.",
+              "distratores": "Incorreta. Após dois terços de mês, A vale 56 e B vale 64, portanto ainda são diferentes. | Incorreta. O instante está correto, mas a ordenada de A caiu duas unidades em relação aos sessenta do mês dois. | Incorreta. No ponto médio, A vale 57 e B vale 61, logo não há encontro das linhas nesse ponto. | Correta. Entre 2 e 3, A cai seis unidades e B sobe dezoito; o desnível inicial de oito fecha em um terço de mês. | Incorreta. No mês três, os pontos medidos são 54 e 70; 62 seria sua média, não uma interseção.",
+              "explicacoes": "Se s é a fração de mês após mês 2, A=60−6s e B=52+18s. Igualando, 8=24s, s=1/3. Então t=2+1/3 e ordenada 58. A interpolação linear é hipótese explícita, não observação real entre meses. Desafio: s=1; valor 26.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada aplicacao; Aplicar em contexto inédito.",
+              "dificuldade": "Demanda editorial Aplicar em contexto inédito; Calcular média dos extremos sem considerar taxas distintas. Escreva expressões afins no intervalo. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3269; triagem cumulativa no CI.",
+              "curriculo": "MAT-22-002 — Gráficos de barras, colunas e linhas; Segmentos de gráfico representam interpolação quando assumidos lineares; interseção exige igualdade das ordenadas."
+            },
+            "resolucaoIndependente": "60−6/3=58; 52+18/3=58.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L03-0007, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-22-002: Barras e colunas representam magnitudes por categoria; linha mostra variação ao longo de uma sequência, sobretudo temporal.. Segmentos de gráfico representam interpolação quando assumidos lineares; interseção exige igualdade das ordenadas.",
+            "solucaoDesafio": "s=1; valor 26.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-22-03",
+          "id": "Q-MAT-22-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "50/240×360=75; 35/225×360=56.",
+              "distratores": "Correta. Setenta e cinco graus representam 50 recursos; restam 35 em um total de 225, correspondendo a 56 graus. | Incorreta. Cinquenta e dois vírgula cinco graus resultam de reduzir o ângulo na proporção dos recursos mantendo indevidamente o denominador inicial. | Incorreta. O ângulo original não permanece constante, porque a exclusão modifica a participação relativa da categoria no total. | Incorreta. Vinte e dois vírgula cinco graus correspondem aos quinze recursos excluídos com base no gráfico original de 240. | Incorreta. Sessenta graus representam um sexto dos casos; 35 de 225 corresponde a fração menor que um sexto.",
+              "explicacoes": "Quantidade original=240·75/360=50. Após exclusão, recursos=35 e total=225. Novo ângulo=360·35/225=56°. O denominador deve refletir a exclusão. Desafio: 40°.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L07-0013; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada condicoes; Analisar condições, limites ou casos-limite.",
+              "dificuldade": "Demanda editorial Analisar condições, limites ou casos-limite; Subtrair ângulos calculados com total antigo. Recupere as contagens e recalcule os ângulos. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3269; triagem cumulativa no CI.",
+              "curriculo": "MAT-22-003 — Gráficos de setores e percentuais; Ângulo de setor é 360° vezes frequência relativa; alteração no total exige renormalização."
+            },
+            "resolucaoIndependente": "50/240×360=75; 35/225×360=56.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L07-0013, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-22-003: Um setor de θ graus representa θ/360 do todo; o ângulo correspondente a p% é 360×p/100.. Ângulo de setor é 360° vezes frequência relativa; alteração no total exige renormalização.",
+            "solucaoDesafio": "40°.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-22-04",
+          "id": "Q-MAT-22-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "350/500=0,70; 450/600=0,75; 432/540=0,80; 18/450=0,04.",
+              "distratores": "Incorreta. A primeira é verdadeira, mas a terceira também, pois as taxas não resolvidas são 25% e 20%. | Incorreta. A terceira é verdadeira, mas a segunda inverte o sentido da variação de 450 para 432. | Correta. As taxas são 70%, 75% e 80%; as pendências percentuais caem cinco pontos e as resoluções absolutas diminuem. | Incorreta. A segunda é falsa, pois o número de resoluções sofreu redução de dezoito, equivalente a quatro por cento. | Incorreta. A segunda não procede: houve redução de 4% nas resoluções absolutas, apesar da elevação da taxa.",
+              "explicacoes": "Taxas=350/500=70%, 450/600=75%, 432/540=80%. Diferença inicial=5 pontos percentuais. Variação das resoluções=(432−450)/450=−4%. Não resolvidas: 25% no ano 2 e 20% no ano 3, queda de cinco pontos. I e III verdadeiras. Desafio: 8 pontos percentuais; 10%.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada afirmacoes; Julgar proposições parcialmente corretas.",
+              "dificuldade": "Demanda editorial Julgar proposições parcialmente corretas; Confundir aumento da taxa com aumento da quantidade. Calcule separadamente razões e variações. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3269; triagem cumulativa no CI.",
+              "curriculo": "MAT-22-004 — Taxas de crescimento e comparação temporal; Variação percentual usa valor anterior; diferença entre taxas percentuais mede-se em pontos percentuais."
+            },
+            "resolucaoIndependente": "350/500=0,70; 450/600=0,75; 432/540=0,80; 18/450=0,04.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L03-0007, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-22-004: Variação absoluta=final−inicial; variação percentual=(final−inicial)/inicial×100%, se inicial ≠0.. Variação percentual usa valor anterior; diferença entre taxas percentuais mede-se em pontos percentuais.",
+            "solucaoDesafio": "8 pontos percentuais; 10%.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-22-05",
+          "id": "Q-MAT-22-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "204+144+76=424; 12+8+5=25; 144/160>204/240 e >76/100.",
+              "distratores": "Incorreta. A conclui 85% dos recebidos, abaixo dos 90% de B, embora o indicador global esteja correto. | Incorreta. Dezoito processos por servidor é a produtividade de B isoladamente, não a produtividade global das unidades. | Incorreta. C tem taxa de conclusão de 76%, e vinte é a quantidade global recebida por servidor, não concluída. | Incorreta. O número 83,67 aproxima a média simples das taxas percentuais das três unidades, não a produção global por servidor. | Correta. A unidade B conclui 90% dos recebidos; globalmente são 424 conclusões por 25 servidores, equivalendo a 16,96.",
+              "explicacoes": "Taxas A=204/240=85%, B=144/160=90%, C=76/100=76%; B é maior. Soma das conclusões=424; servidores=25. Produtividade global=424/25=16,96. Indicadores têm denominadores e unidades distintos. Desafio: 8.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada interpretacao; Interpretar efeitos ou detalhes discretos.",
+              "dificuldade": "Demanda editorial Interpretar efeitos ou detalhes discretos; Confundir quantidade concluída com percentual ou produtividade. Combine tabelas pela identificação da unidade. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3269; triagem cumulativa no CI.",
+              "curriculo": "MAT-22-005 — Questões com múltiplas fontes de dados; Comparações de indicadores exigem grandezas definidas e combinação de totais compatíveis."
+            },
+            "resolucaoIndependente": "204+144+76=424; 12+8+5=25; 144/160>204/240 e >76/100.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L03-0007, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-22-005: Conferência de dados exige identificar unidade, período, denominador, categorias sobrepostas e a relação saldo final=saldo inicial+entradas−saídas.. Comparações de indicadores exigem grandezas definidas e combinação de totais compatíveis.",
+            "solucaoDesafio": "8.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-22-06",
+          "id": "Q-MAT-22-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "48/80=0,6; 18+30+20=68; 68/100=68%.",
+              "distratores": "Incorreta. O valor 85% é a frequência acumulada original até quinze minutos, antes de acrescentar vinte atendimentos longos. | Correta. A frequência 48 representa 60% de 80 casos; x=20. Até quinze minutos há 68 casos entre 100 após a inclusão. | Incorreta. Sessenta por cento era a frequência original até dez minutos, com limite de classe e denominador diferentes. | Incorreta. O percentual 80% usa os oitenta casos iniciais como numerador, incluindo indevidamente doze atendimentos longos iniciais. | Incorreta. Quarenta e oito por cento corresponde ao acumulado até dez minutos após a inclusão, não até quinze minutos.",
+              "explicacoes": "18+30=48 é 0,60N, logo N=80. Então x=80−18−30−12=20. Até quinze minutos são 68 casos. Inclusão aumenta N para 100 sem alterar o acumulado; nova frequência=68%. Desafio: 48%.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L03-0004; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada integracao; Integrar conceitos em etapas.",
+              "dificuldade": "Demanda editorial Integrar conceitos em etapas; Confundir frequência acumulada com frequência isolada. Reconstrua total original antes da alteração. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3269; triagem cumulativa no CI.",
+              "curriculo": "MAT-22-001 — Tabelas de frequências e totais; Frequência acumulada soma classes até um limite; novos casos acima dele alteram o denominador."
+            },
+            "resolucaoIndependente": "48/80=0,6; 18+30+20=68; 68/100=68%.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L03-0004, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-22-001: Frequência absoluta é contagem; relativa é contagem/total; acumulada soma classes anteriores.. Frequência acumulada soma classes até um limite; novos casos acima dele alteram o denominador.",
+            "solucaoDesafio": "48%.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-22-07",
+          "id": "Q-MAT-22-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Entradas 360, saídas 345; saldo final 25+15=40; trajetória 45,25,55,40.",
+              "distratores": "Incorreta. Quarenta e cinco é o saldo ao final da primeira semana, superado pelas cinquenta e cinco pendências da terceira. | Incorreta. Quinze é a variação acumulada de entradas menos saídas, não o saldo final, que inclui as 25 pendências iniciais. | Incorreta. Cento e dez é o número de entradas da terceira semana, não o saldo acumulado de solicitações pendentes. | Correta. Os saldos finais sucessivos são 45,25,55,40; o maior ocorre na terceira semana e o último vale 40. | Incorreta. Os valores foram invertidos: quarenta é o saldo final e cinquenta e cinco é o maior saldo semanal.",
+              "explicacoes": "Saldo inicial mais entradas menos saídas: 25+90−70=45; 45+75−95=25; 25+110−80=55; 55+85−100=40. Máximo entre fins de semana=55, saldo final=40. Picos intrassemanais não são determinados. Desafio: 20 e 18.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada caso; Resolver situação-problema e justificar escolha.",
+              "dificuldade": "Demanda editorial Resolver situação-problema e justificar escolha; Confundir maior coluna com maior saldo acumulado. Reconstrua saldos respeitando a resolução temporal. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3269; triagem cumulativa no CI.",
+              "curriculo": "MAT-22-002 — Gráficos de barras, colunas e linhas; Gráficos de fluxos medem variações; estoque requer saldo inicial e soma algébrica dos fluxos."
+            },
+            "resolucaoIndependente": "Entradas 360, saídas 345; saldo final 25+15=40; trajetória 45,25,55,40.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L03-0007, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-22-002: Barras e colunas representam magnitudes por categoria; linha mostra variação ao longo de uma sequência, sobretudo temporal.. Gráficos de fluxos medem variações; estoque requer saldo inicial e soma algébrica dos fluxos.",
+            "solucaoDesafio": "20 e 18.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-066",
+      "disciplina": "mat",
+      "modulos": [
+        "MAT-23",
+        "MAT-24"
+      ],
+      "arquivos": [
+        "disciplinas/mat/js/data/expansao-2f/dif-066.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-MAT-23-01",
+          "id": "Q-MAT-23-005-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "90×12+30×18=1620; 1620/120=13,5; 60×16+30×4=1080.",
+              "distratores": "Incorreta. Quinze é a média simples das duas médias, ignorando tamanhos distintos; nem essa média provaria a afirmação sobre maioria. | Incorreta. A média correta não implica que todos os valores sejam inferiores ao limiar; a segunda unidade possui média de dezoito. | Correta. A ponderação pelos 90 e 30 atendimentos dá 13,5; médias de grupo não determinam quantos valores ficam abaixo do limiar. | Incorreta. A ponderação foi invertida e nenhuma das médias fornecidas determina que todos os tempos sejam iguais ou tenham dispersão nula. | Incorreta. A unidade maior tem peso de três quartos, não peso unitário; a segunda unidade também contribui para a média global.",
+              "explicacoes": "Média global=(90·12+30·18)/120=13,5 min. Não se conhece a distribuição individual. Contraexemplo: unidade 1 com 60 tempos de 16 e 30 de 4 soma 1080; unidade 2 com 30 de 18 soma 540. Apenas 30/120 ficam abaixo de 15 nesse cenário. Desafio: 11.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L01-0008; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada diferenciacao; Diferenciar conceitos próximos.",
+              "dificuldade": "Demanda editorial Diferenciar conceitos próximos; Usar média não ponderada ou interpretar média como mediana. Calcule somas implícitas e procure contraexemplo. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3269; triagem cumulativa no CI.",
+              "curriculo": "MAT-23-005 — Leitura crítica de indicadores e médias; Média ponderada agrega somas e contagens; tendência central não determina proporções abaixo de um limiar."
+            },
+            "resolucaoIndependente": "90×12+30×18=1620; 1620/120=13,5; 60×16+30×4=1080.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L01-0008, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-23-005: Para combinar médias de grupos, use os tamanhos dos grupos como pesos; índices e percentuais exigem denominadores compatíveis.. Média ponderada agrega somas e contagens; tendência central não determina proporções abaixo de um limiar.",
+            "solucaoDesafio": "11.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-23-02",
+          "id": "Q-MAT-23-001-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "160/800=20%; 120/160=75%; contagem inteira versus duração.",
+              "distratores": "Correta. Os 800 são a população-alvo, 160 foram selecionados e 120 responderam; duração é contínua e contagem é discreta. | Incorreta. Cento e sessenta é a quantidade sorteada, não o universo de interesse; tempo medido representa grandeza quantitativa. | Incorreta. Cento e vinte são os respondentes, não todos os selecionados; setor é categoria qualitativa nominal, não contagem. | Incorreta. A população não se limita aos respondentes; duração é grandeza contínua, ainda que registrada com precisão finita. | Incorreta. As duas quantidades populacionais estão corretas, mas o número de conexões é contagem quantitativa discreta, não categoria nominal.",
+              "explicacoes": "A população-alvo contém 800 servidores. A amostra selecionada é 160, enquanto a observada tem 120 respondentes; não resposta pode afetar representatividade. Setor é nominal, tempo físico é contínuo e número de conexões é discreto. Desafio: 75%.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L04-0008; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada aplicacao; Aplicar em contexto inédito.",
+              "dificuldade": "Demanda editorial Aplicar em contexto inédito; Confundir seleção com resposta ou classificar pela precisão do registro. Distinga unidade estatística, universo e variável. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3269; triagem cumulativa no CI.",
+              "curriculo": "MAT-23-001 — População, amostra e variáveis; População é universo de interesse; amostras selecionada e observada podem diferir. Contagem discreta e mensuração contínua são quantitativas."
+            },
+            "resolucaoIndependente": "160/800=20%; 120/160=75%; contagem inteira versus duração.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L04-0008, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-23-001: População é o conjunto-alvo; amostra é parte dele; variável quantitativa representa número e qualitativa representa categoria.. População é universo de interesse; amostras selecionada e observada podem diferir. Contagem discreta e mensuração contínua são quantitativas.",
+            "solucaoDesafio": "75%.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-23-03",
+          "id": "Q-MAT-23-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Desvios −4,−2,0,2,4,0 têm quadrados 16,4,0,4,16,0; soma 40.",
+              "distratores": "Incorreta. Raiz de oito é o desvio padrão populacional dos cinco valores originais, antes de incluir a nova observação central. | Incorreta. Doze é a média resultante, não a amplitude; o maior tempo continua dezesseis e o menor permanece oito. | Incorreta. Vinte terços é a variância populacional, medida em minutos quadrados; o desvio padrão exige extrair a raiz quadrada. | Incorreta. Quatro é a distância do mínimo ou máximo até a média; a amplitude total abrange ambos os extremos. | Correta. A soma original é 60, portanto x=12; a amplitude continua 8 e a soma dos quadrados dos desvios é 40, dividida por seis.",
+              "explicacoes": "Soma inicial=60; para seis valores de média 12 a soma é 72, logo x=12. Amplitude=16−8=8. Desvios −4,−2,0,2,4,0 têm soma de quadrados 40. Variância populacional=40/6=20/3 min²; desvio padrão=√(20/3) min. Desafio: 4 e 2.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L05-0006; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada condicoes; Analisar condições, limites ou casos-limite.",
+              "dificuldade": "Demanda editorial Analisar condições, limites ou casos-limite; Dividir pela contagem antiga ou confundir variância e desvio padrão. Determine x pela média e recalcule dispersão. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3269; triagem cumulativa no CI.",
+              "curriculo": "MAT-23-004 — Amplitude e noções de dispersão; Amplitude é máximo menos mínimo; variância populacional é média dos quadrados dos desvios; desvio padrão é sua raiz."
+            },
+            "resolucaoIndependente": "Desvios −4,−2,0,2,4,0 têm quadrados 16,4,0,4,16,0; soma 40.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L05-0006, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-23-004: Amplitude = valor máximo − valor mínimo. Desvio padrão e variância avaliam afastamento dos dados em relação à média.. Amplitude é máximo menos mínimo; variância populacional é média dos quadrados dos desvios; desvio padrão é sua raiz.",
+            "solucaoDesafio": "4 e 2.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-23-04",
+          "id": "Q-MAT-23-002-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "140+240+450=830; novo numerador 850; pesos trocados 350+240+180=770.",
+              "distratores": "Incorreta. A segunda é verdadeira, mas a primeira confunde média ponderada com média simples das três notas originais. | Correta. A média original é 83, sobe dois pontos com o aumento da nota A e cai seis com os pesos trocados. | Incorreta. A primeira é falsa, pois a soma ponderada é 830 e a soma dos pesos é dez. | Incorreta. A terceira é verdadeira, porém a segunda também procede: 10 vezes o peso relativo 2/10 dá dois. | Incorreta. A primeira não procede, pois o maior peso atribuído à maior nota eleva a média acima de 80.",
+              "explicacoes": "Média=(2·70+3·80+5·90)/10=83. Aumento de 10 em A acrescenta 2·10/10=2. Pesos trocados: (5·70+3·80+2·90)/10=77; queda 6. II e III verdadeiras. Desafio: 60.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L04-0005; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada afirmacoes; Julgar proposições parcialmente corretas.",
+              "dificuldade": "Demanda editorial Julgar proposições parcialmente corretas; Dividir pelo número de etapas ou ignorar associação nota-peso. Confira numerador e denominador em cada situação. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3269; triagem cumulativa no CI.",
+              "curriculo": "MAT-23-002 — Média aritmética simples e ponderada; Média ponderada divide soma de produtos valor-peso pela soma dos pesos; sensibilidade depende do peso relativo."
+            },
+            "resolucaoIndependente": "140+240+450=830; novo numerador 850; pesos trocados 350+240+180=770.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L04-0005, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-23-002: Média simples = soma dos valores / quantidade; ponderada = soma(valor×peso) / soma dos pesos.. Média ponderada divide soma de produtos valor-peso pela soma dos pesos; sensibilidade depende do peso relativo.",
+            "solucaoDesafio": "60.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-23-05",
+          "id": "Q-MAT-23-003-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Lista após inclusão: posições 5 e 6 são 9 e 10; moda original 6.",
+              "distratores": "Incorreta. A moda inicial está correta, mas a inclusão de dois valores elevados desloca as posições centrais para nove e dez. | Incorreta. Quatorze aparece uma vez no conjunto original, portanto não é a moda inicial, embora passe a aparecer três vezes depois. | Incorreta. Seis e quatorze não têm a mesma frequência após a alteração; quatorze ocorre três vezes e seis ocorre duas. | Correta. A mediana inicial determina x=9; seis é a moda inicial e os centrais após inserir os dois 14 são nove e dez. | Incorreta. Nove é o valor desconhecido determinado pela mediana inicial, mas ocorre apenas uma vez no conjunto original.",
+              "explicacoes": "Para oito dados, mediana=(8+x)/2=8,5, então x=9. Moda inicial=6, duas ocorrências. Com dois 14 adicionais, lista 4,6,6,8,9,10,12,14,14,14; mediana=(9+10)/2=9,5. O comando pede a moda original. Desafio: 4 e 3.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L01-0007; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada interpretacao; Interpretar efeitos ou detalhes discretos.",
+              "dificuldade": "Demanda editorial Interpretar efeitos ou detalhes discretos; Manter posições centrais antigas quando n muda. Ordene dados antes e após cada alteração. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3269; triagem cumulativa no CI.",
+              "curriculo": "MAT-23-003 — Mediana e moda; Mediana depende da posição após ordenar; moda depende da maior frequência, não da magnitude."
+            },
+            "resolucaoIndependente": "Lista após inclusão: posições 5 e 6 são 9 e 10; moda original 6.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L01-0007, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-23-003: Mediana é o centro da lista ordenada; com n par é a média dos dois centrais. Moda é o valor mais frequente.. Mediana depende da posição após ordenar; moda depende da maior frequência, não da magnitude.",
+            "solucaoDesafio": "4 e 3.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-23-06",
+          "id": "Q-MAT-23-005-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "117/150=0,78; 108/125=0,864; 45/50=90/100; 72/100=18/25.",
+              "distratores": "Correta. A mantém 90% e B mantém 72%; o peso de A cresce, levando a taxa total de 117/150 a 108/125. | Incorreta. As contagens mudaram, mas 45/50=90/100 e 72/100=18/25, mantendo ambas as taxas departamentais. | Incorreta. O valor 81% é a média não ponderada de 90% e 72%, ignorando o volume de tarefas de cada departamento. | Incorreta. A taxa de B realmente permanece igual, mas a ordem temporal dos percentuais agregados está invertida na alternativa. | Incorreta. O crescimento do indicador global decorre da mudança de composição, sem exigir aumento em nenhum dos dois departamentos.",
+              "explicacoes": "Período 1: A=90%, B=72%, agregado=(45+72)/(50+100)=78%. Período 2: A=90%, B=72%, agregado=(90+18)/(100+25)=86,4%. Participação de A sobe de 1/3 a 4/5. Aumento de 8,4 pontos percentuais é efeito de composição. Desafio: 60% e 70%.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L04-0009; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada integracao; Integrar conceitos em etapas.",
+              "dificuldade": "Demanda editorial Integrar conceitos em etapas; Interpretar alteração agregada como melhora de cada grupo. Compare taxas específicas e composição dos denominadores. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3269; triagem cumulativa no CI.",
+              "curriculo": "MAT-23-005 — Leitura crítica de indicadores e médias; Indicador agregado é média ponderada por volume; mudanças de pesos alteram resultados globais sem mudanças intragrupo."
+            },
+            "resolucaoIndependente": "117/150=0,78; 108/125=0,864; 45/50=90/100; 72/100=18/25.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L04-0009, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-23-005: Para combinar médias de grupos, use os tamanhos dos grupos como pesos; índices e percentuais exigem denominadores compatíveis.. Indicador agregado é média ponderada por volume; mudanças de pesos alteram resultados globais sem mudanças intragrupo.",
+            "solucaoDesafio": "60% e 70%.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-23-07",
+          "id": "Q-MAT-23-001-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "(450×27/45+150×36/45)/600=(270+120)/600=65%.",
+              "distratores": "Incorreta. Setenta por cento é a proporção bruta entre respondentes; sorteio separado por tipo não é sorteio simples global. | Incorreta. A estimativa está correta, mas um censo observaria todos os 600 usuários, não apenas os noventa sorteados. | Correta. As taxas amostrais são 60% e 80%; pesos populacionais 75% e 25% dão 65%, com alocação igual desproporcional. | Incorreta. Oitenta por cento é a taxa digital; tamanhos amostrais iguais não reproduzem a composição populacional desigual. | Incorreta. Sessenta por cento é a taxa presencial; seleção aleatória dentro de cada estrato não configura conveniência.",
+              "explicacoes": "Presenciais: 27/45=60%; digitais: 36/45=80%. Pesos populacionais 450/600=0,75 e 150/600=0,25. Estimativa=0,75·0,60+0,25·0,80=0,65. Estratos têm amostras iguais, embora pesos populacionais desiguais: estratificação desproporcional. Desafio: 62%.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L04-0008; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada caso; Resolver situação-problema e justificar escolha.",
+              "dificuldade": "Demanda editorial Resolver situação-problema e justificar escolha; Usar proporção bruta de amostra com composição diferente. Calcule taxa por estrato e aplique pesos. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3269; triagem cumulativa no CI.",
+              "curriculo": "MAT-23-001 — População, amostra e variáveis; Amostragem estratificada sorteia dentro de grupos; ponderação populacional corrige alocação desproporcional para estimativa global."
+            },
+            "resolucaoIndependente": "(450×27/45+150×36/45)/600=(270+120)/600=65%.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L04-0008, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-23-001: População é o conjunto-alvo; amostra é parte dele; variável quantitativa representa número e qualitativa representa categoria.. Amostragem estratificada sorteia dentro de grupos; ponderação populacional corrige alocação desproporcional para estimativa global.",
+            "solucaoDesafio": "62%.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-24-01",
+          "id": "Q-MAT-24-003-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Enumeração dos 36 pares, teste XOR entre soma 8 e presença de 3.",
+              "distratores": "Incorreta. Quatro nonos resulta de somar 5 e 11 sem descontar os dois pares presentes em ambos os eventos. | Incorreta. Dois nonos representa oito casos em 36, mas o evento simétrico contém três exclusivos de A e nove de B. | Incorreta. Um dezoito é a probabilidade da interseção, correspondente a dois pares que satisfazem ambos os eventos. | Incorreta. Sete dezoito é a probabilidade da união inclusiva, que inclui dois pares simultaneamente pertencentes a A e B. | Correta. A possui cinco pares, B possui onze e a interseção tem dois; exatamente um ocorre em doze dos 36 pares.",
+              "explicacoes": "Há 36 pares ordenados equiprováveis. A={(2,6),(3,5),(4,4),(5,3),(6,2)} tem 5. B tem 6+6−1=11. A∩B={(3,5),(5,3)} tem 2. Exatamente um: 5+11−2·2=12. P=12/36=1/3. Desafio: 9/20.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L03-0001; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada diferenciacao; Diferenciar conceitos próximos.",
+              "dificuldade": "Demanda editorial Diferenciar conceitos próximos; Contar pares sem ordem ou descontar interseção só uma vez. Enumere eventos pequenos e confira interseção. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3269; triagem cumulativa no CI.",
+              "curriculo": "MAT-24-003 — Espaço amostral e eventos; União inclusiva conta pelo menos um evento; diferença simétrica exclui interseção."
+            },
+            "resolucaoIndependente": "Enumeração dos 36 pares, teste XOR entre soma 8 e presença de 3.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L03-0001, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-24-003: Espaço amostral S reúne resultados possíveis; evento E é qualquer subconjunto de S; evento impossível é vazio.. União inclusiva conta pelo menos um evento; diferença simétrica exclui interseção.",
+            "solucaoDesafio": "9/20.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-24-02",
+          "id": "Q-MAT-24-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "C(5,2)×C(4,2)−4×3=48.",
+              "distratores": "Incorreta. Sessenta conta todas as comissões com dois de cada grupo, incluindo as que contêm simultaneamente as duas pessoas incompatíveis. | Correta. Há 10 escolhas técnicas e 6 administrativas; do total 60 excluem-se 4×3=12 comissões contendo simultaneamente o par proibido. | Incorreta. Doze é a quantidade de comissões proibidas que contêm o par especificado, não a quantidade de comissões permitidas. | Incorreta. Trinta e seis exclui mais que as doze comissões proibidas; pessoas específicas podem participar separadamente sem violar a regra. | Incorreta. Noventa e seis duplica as comissões válidas, como se houvesse distinção de ordem inexistente na composição.",
+              "explicacoes": "Sem restrição, C(5,2)·C(4,2)=10·6=60. Com as duas pessoas incompatíveis, falta uma técnica entre quatro e um administrativo entre três: 4·3=12. Subtraindo, há 48 válidas. Ordem não importa. Desafio: 9.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L07-0013; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada aplicacao; Aplicar em contexto inédito.",
+              "dificuldade": "Demanda editorial Aplicar em contexto inédito; Excluir completamente as duas pessoas em vez de presença conjunta. Conte universo e casos incompatíveis. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3269; triagem cumulativa no CI.",
+              "curriculo": "MAT-24-002 — Permutações, arranjos e combinações básicas; Combinação escolhe subconjuntos sem ordem; restrição simultânea pode ser resolvida subtraindo casos proibidos."
+            },
+            "resolucaoIndependente": "C(5,2)×C(4,2)−4×3=48.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L07-0013, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-24-002: Permutação de n distintos: n!; arranjo A(n,p)=n!/(n−p)!; combinação C(n,p)=n!/[p!(n−p)!].. Combinação escolhe subconjuntos sem ordem; restrição simultânea pode ser resolvida subtraindo casos proibidos.",
+            "solucaoDesafio": "9.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-24-03",
+          "id": "Q-MAT-24-001-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Enumeração exaustiva de três caracteres distintos; primeira letra e condição inclusiva: 57.",
+              "distratores": "Incorreta. Sessenta e três soma 48 e 15 sem retirar os seis códigos contados nos dois conjuntos simultaneamente. | Incorreta. Quarenta e oito conta somente identificadores com um dígito, deixando de fora aqueles com dois dígitos e final quatro. | Incorreta. Cinquenta e um desconta a interseção duas vezes, como se a regra exigisse OU exclusivo, embora aceite ambos. | Correta. Exatamente um dígito gera 48 identificadores e final 4 gera 15; seis satisfazem ambos, então a união tem 57. | Incorreta. Setenta e dois não resulta da união, pois mesmo a soma bruta das contagens separadas é apenas 63.",
+              "explicacoes": "X: exatamente um dígito, primeira letra (3), outra letra (2), posição do dígito (2), dígito (4): 48. Y: final 4, primeira letra (3), posição intermediária (5): 15. Interseção: primeira letra (3), segunda letra (2), final 4 fixo: 6. União=57. Desafio: 17.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L04-0002; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada condicoes; Analisar condições, limites ou casos-limite.",
+              "dificuldade": "Demanda editorial Analisar condições, limites ou casos-limite; Somar casos sobrepostos ou confundir OU inclusivo e exclusivo. Fixe posições e conte interseção. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3269; triagem cumulativa no CI.",
+              "curriculo": "MAT-24-001 — Princípios aditivo e multiplicativo de contagem; Princípio multiplicativo conta escolhas sucessivas; adição direta exige casos disjuntos; união sobreposta usa inclusão-exclusão."
+            },
+            "resolucaoIndependente": "Enumeração exaustiva de três caracteres distintos; primeira letra e condição inclusiva: 57.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L04-0002, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-24-001: Alternativas mutuamente exclusivas: somar. Etapas sucessivas independentes da escolha: multiplicar as quantidades de opções.. Princípio multiplicativo conta escolhas sucessivas; adição direta exige casos disjuntos; união sobreposta usa inclusão-exclusão.",
+            "solucaoDesafio": "17.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-24-04",
+          "id": "Q-MAT-24-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "10×14=5×28; 18×14=9×28; 15≠18.",
+              "distratores": "Correta. Entre 28 pares, dez são verdes; o complemento tem dezoito, mas exatamente uma amarela ocorre em quinze pares, não dezoito. | Incorreta. A primeira é verdadeira, porém a segunda também: dez pares de duas verdes representam 5/14 do total. | Incorreta. A segunda é verdadeira, mas a terceira ignora os três pares de duas amarelas, que integram pelo menos uma. | Incorreta. A terceira é falsa porque retirar duas amarelas tem probabilidade positiva e não satisfaz o evento exatamente uma. | Incorreta. As duas primeiras são verdadeiras, mas a terceira iguala eventos distintos, desconsiderando a possibilidade de duas amarelas.",
+              "explicacoes": "Total C(8,2)=28 pares equiprováveis. Nenhuma amarela: C(5,2)=10, P=5/14. Pelo menos uma: 1−5/14=9/14. Exatamente uma: 5·3/28=15/28, diferente de 18/28. I e II verdadeiras. Desafio: 2/5.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L03-0005; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada afirmacoes; Julgar proposições parcialmente corretas.",
+              "dificuldade": "Demanda editorial Julgar proposições parcialmente corretas; Confundir exatamente uma e pelo menos uma ou usar probabilidades constantes sem reposição. Calcule complemento e confira ocorrência dupla. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3269; triagem cumulativa no CI.",
+              "curriculo": "MAT-24-004 — Probabilidade clássica e evento complementar; Complemento de pelo menos uma é nenhuma; exatamente uma exclui ocorrências múltiplas."
+            },
+            "resolucaoIndependente": "10×14=5×28; 18×14=9×28; 15≠18.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L03-0005, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-24-004: Se os casos elementares são equiprováveis, P(E)=favoráveis/possíveis; P(não E)=1−P(E).. Complemento de pelo menos uma é nenhuma; exatamente uma exclui ocorrências múltiplas.",
+            "solucaoDesafio": "2/5.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-24-05",
+          "id": "Q-MAT-24-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Combinações: 3×6/C(9,2)=18/36=1/2.",
+              "distratores": "Incorreta. Dois quintos é a chance inicial de uma A, não a probabilidade de par misto após a condição observada. | Incorreta. O valor 8/15 considera quatro A em dez peças para duas retiradas, ignorando a primeira A já retirada. | Correta. Após a primeira A restam três A e seis B; há 18 pares mistos entre 36 pares possíveis, dando metade. | Incorreta. Três quintos é a chance inicial de uma B, sem considerar a redução da caixa nem o segundo resultado. | Incorreta. Um quarto omite uma das ordens possíveis; A depois B e B depois A são resultados distintos.",
+              "explicacoes": "Condicionada à primeira A, caixa contém 3 A e 6 B. Caminhos A,B: (3/9)(6/8)=1/4; B,A: (6/9)(3/8)=1/4. Soma 1/2. Não se multiplica por 4/10, pois primeira retirada já é conhecida. Desafio: 3/7.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L06-0012; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada interpretacao; Interpretar efeitos ou detalhes discretos.",
+              "dificuldade": "Demanda editorial Interpretar efeitos ou detalhes discretos; Multiplicar pela probabilidade da condição conhecida ou esquecer uma ordem. Atualize composição e some caminhos exclusivos. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3269; triagem cumulativa no CI.",
+              "curriculo": "MAT-24-005 — Probabilidade de eventos sucessivos simples; Probabilidade condicional restringe espaço a estados compatíveis com informação observada; sem reposição, contagens mudam."
+            },
+            "resolucaoIndependente": "Combinações: 3×6/C(9,2)=18/36=1/2.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L06-0012, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-24-005: P(A e B)=P(A)×P(B dado A); em eventos independentes, P(B dado A)=P(B).. Probabilidade condicional restringe espaço a estados compatíveis com informação observada; sem reposição, contagens mudam.",
+            "solucaoDesafio": "3/7.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-24-06",
+          "id": "Q-MAT-24-003-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Enumeração de 1 a 60 com regra exata: 14 valores.",
+              "distratores": "Incorreta. Um terço corresponde à união de vinte números, antes de excluir os cinco múltiplos de doze e o número trinta. | Incorreta. Cinco doze avos soma os 25 múltiplos das duas classes sem descontar a interseção nem a exclusão de trinta. | Incorreta. Um quarto representa quinze números que satisfazem exatamente um evento, mas ainda inclui o número trinta. | Incorreta. Sete vinte avos corresponde a 21 casos de 60, quantidade superior até mesmo à união inclusiva de vinte. | Correta. A união contém vinte números, dos quais cinco múltiplos de doze e o número trinta são excluídos; restam quatorze.",
+              "explicacoes": "Há ⌊60/4⌋=15 múltiplos de 4, ⌊60/6⌋=10 de 6 e ⌊60/12⌋=5 comuns. Excluir múltiplos de 12 da união deixa 15+10−2·5=15. O 30 é múltiplo de 6 e não de 4, então também se retira. Restam 14; P=14/60=7/30. Desafio: 1/15.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L06-0008; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada integracao; Integrar conceitos em etapas.",
+              "dificuldade": "Demanda editorial Integrar conceitos em etapas; Descontar interseção uma vez quando a regra a exclui completamente. Enumere conjunto final para confirmar exclusões. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3269; triagem cumulativa no CI.",
+              "curriculo": "MAT-24-003 — Espaço amostral e eventos; Interseção de múltiplos usa MMC; exclusões adicionais são aplicadas se ainda pertencem ao conjunto."
+            },
+            "resolucaoIndependente": "Enumeração de 1 a 60 com regra exata: 14 valores.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L06-0008, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-24-003: Espaço amostral S reúne resultados possíveis; evento E é qualquer subconjunto de S; evento impossível é vazio.. Interseção de múltiplos usa MMC; exclusões adicionais são aplicadas se ainda pertencem ao conjunto.",
+            "solucaoDesafio": "1/15.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-MAT-24-07",
+          "id": "Q-MAT-24-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "6 coordenadores × [C(5,2)C(4,2)+C(5,1)C(4,3)+C(5,0)C(4,4)]=486.",
+              "distratores": "Incorreta. Cento e oitenta e seis conta somente equipes sem distinguir qual analista foi designado coordenador em cada uma. | Correta. Com dois, três ou quatro assistentes, as escolhas são multiplicadas por três, dois ou um coordenadores, totalizando 486. | Incorreta. Duzentos e quarenta e seis não soma corretamente produtos de combinações e números de possíveis coordenadores por composição. | Incorreta. Quinhentos e dezesseis acrescenta configurações além das admissíveis; nenhuma equipe pode conter cinco assistentes pois existem apenas quatro. | Incorreta. Novecentos e trinta superestima a contagem; as 360, 120 e 6 configurações são casos disjuntos e exaustivos.",
+              "explicacoes": "Com 2 assistentes e 3 analistas: C(4,2)C(6,3)·3=360. Com 3 assistentes e 2 analistas: 4·15·2=120. Com 4 assistentes e 1 analista: 1·6·1=6. Total=486. Casos disjuntos; coordenador pertence à equipe. Desafio: 36.",
+              "metodologia": "Referências efetivamente consultadas Q-REAL-MAT-L07-0013; calibração Q-REAL-MAT-L03-0007. Contexto e dados inéditos; estratégia congelada caso; Resolver situação-problema e justificar escolha.",
+              "dificuldade": "Demanda editorial Resolver situação-problema e justificar escolha; Multiplicar todas equipes pelo mesmo número de coordenadores. Separe casos por composição e atribua cargo. Sem calibração psicométrica.",
+              "originalidade": "Enunciado e dados próprios; Jaccard máximo entre 28 propostas 0.3269; triagem cumulativa no CI.",
+              "curriculo": "MAT-24-002 — Permutações, arranjos e combinações básicas; Composição sem ordem usa combinação, mas atribuição de cargo distingue configurações com a mesma equipe."
+            },
+            "resolucaoIndependente": "6 coordenadores × [C(5,2)C(4,2)+C(5,1)C(4,3)+C(5,0)C(4,4)]=486.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Triagem lexical interna executada; referência Q-REAL-MAT-L07-0013, calibração Q-REAL-MAT-L03-0007; comparação cumulativa condicionada ao CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-24-002: Permutação de n distintos: n!; arranjo A(n,p)=n!/(n−p)!; combinação C(n,p)=n!/[p!(n−p)!].. Composição sem ordem usa combinação, mas atribuição de cargo distingue configurações com a mesma equipe.",
+            "solucaoDesafio": "36.",
+            "revisor": "Revisão editorial interna por ChatGPT; verificações computacionais dos resultados e desafios, sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        }
+      ]
     }
   ]
 }
