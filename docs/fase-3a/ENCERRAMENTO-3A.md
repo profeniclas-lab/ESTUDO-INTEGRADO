@@ -22,3 +22,6 @@ Visão geral: XP no cabeçalho abre Jornada Geral; Estatísticas Gerais exibem t
 1. Homologação só após CI integral e pós-publicação, com evidência externa do Pages pendente se não acessível.
 2. Retomar AUT-005 somente sob autorização: 107 lotes, 1.509 questões. Não há novas questões nesta etapa.
 3. Futuro: completar documentação e lacunas de perfis mediante autorização; backup integral de sessões gerais e teste humano de acessibilidade.
+
+## Correção de infraestrutura na validação
+CI 159: a comparação do planejamento 3A apontava para base anterior à sua criação. Referência corrigida para c4091c65986cf474722d04d3dbc4cfb5093d5f9a, onde o documento existe; todas as demais verificações e referências preservadas. Main não alterada.

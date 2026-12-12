@@ -16,7 +16,7 @@ assert.deepEqual(git('diff','--name-only',BASE,'HEAD').split('\n').sort(),expect
 for(const l of git('diff','--name-status',BASE,'HEAD').split('\n'))assert.match(l,/^[AM]\t/);
 const roots=['js','disciplinas/pt/js','disciplinas/inf/js','disciplinas/const/js','disciplinas/mat/js'];
 const protectedPaths=[...roots.map(r=>r+'/data'),'docs/fase-3a/PLANEJAMENTO.md','docs/ampliacao-dificeis-2f/entregas.json','docs/auditoria-pedagogica-2e4/entregas.json'];
-for(const p of protectedPaths)assert.equal(git('rev-parse',ORIGINAL+':'+p),git('rev-parse','HEAD:'+p),p);
+for(const p of protectedPaths)assert.equal(git('rev-parse',(p==='docs/fase-3a/PLANEJAMENTO.md'?'c4091c65986cf474722d04d3dbc4cfb5093d5f9a':ORIGINAL)+':'+p),git('rev-parse','HEAD:'+p),p);
 for(const p of git('ls-tree','-r','--name-only',ORIGINAL).split('\n').filter(x=>/^(?:disciplinas\/[^/]+\/)?(?:assets|content)\//.test(x)))assert.equal(git('rev-parse',ORIGINAL+':'+p),git('rev-parse','HEAD:'+p),p);
 for(const p of git('ls-tree','-r','--name-only',BASE,'tools').split('\n').filter(x=>/\/(?:test|browser)-/.test(x)))assert.equal(git('rev-parse',BASE+':'+p),git('rev-parse','HEAD:'+p),p);
 let checks=0;const eq=(a,b)=>{assert.deepEqual(a,b);checks++};
