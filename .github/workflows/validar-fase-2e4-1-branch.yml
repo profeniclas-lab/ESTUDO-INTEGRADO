@@ -48,11 +48,11 @@ jobs:
           node tools/test-fase-2e4.mjs | tee docs/TESTES-FASE-2E4.txt
           node tools/test-fase-2f-selftest.mjs | tee docs/TESTES-FASE-2F-SELF.txt
           node tools/test-fase-2f.mjs | tee docs/TESTES-FASE-2F.txt
-      - name: Verificar escopo, catálogo e cobertura documental 3A.6
+      - name: Verificar escopo, geração e persistência 3A.7
         shell: bash
         run: |
           set -o pipefail
-          node tools/test-fase-3a6.mjs | tee docs/fase-3a/TESTES-3A6-ESCOPO-E-COBERTURA.txt
+          node tools/test-fase-3a7.mjs | tee docs/fase-3a/TESTES-3A7-GERACAO.txt
       - name: Navegador no banco ativo atual
         shell: bash
         run: |
@@ -307,8 +307,22 @@ jobs:
           node-version: '22'
       - name: Executar contrato original 3A.5
         run: node tools/test-fase-3a5.mjs
+  historico-3a6:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 3e44232b5c838179ff9f80bbdcd68a8dedc261cc
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Executar contrato original 3A.6
+        run: node tools/test-fase-3a6.mjs
   pacote:
-    needs: [cumulativo, historico-2e, historico-2e1, historico-2e2-const, historico-2e2-info, historico-2e2-mat, historico-2e2-pt, historico-2e3, historico-3a2, historico-3a3, historico-3a4, historico-3a5]
+    needs: [cumulativo, historico-2e, historico-2e1, historico-2e2-const, historico-2e2-info, historico-2e2-mat, historico-2e2-pt, historico-2e3, historico-3a2, historico-3a3, historico-3a4, historico-3a5, historico-3a6]
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4

@@ -7,6 +7,7 @@ export const BASE_3A = '668e0f6eb49acc918510a50d324bf1a28b33ff92';
 // 3A.4: autorização exata adicional, checkpoint ebf5416cd911562bf79bfa86e682c34e58ec2f30.
 // 3A.5: autorização exata, checkpoint 5ad86a98301d739587767f263152bbf76b733f8b.
 // 3A.6: autorização exata, checkpoint 775b64a596a4b0f84a4d3b842c8f39f298a2e35b.
+// 3A.7: autorização exata, checkpoint 3e44232b5c838179ff9f80bbdcd68a8dedc261cc.
 export const SHELL_3A = Object.freeze({
   "index.html": "81a1cc4d5391e0ffc5b9684161ef31a4cadd8623",
   "disciplinas/pt/index.html": "d3c1fc196fd4ec7560d12b91167201a5286b1d0c",
@@ -27,7 +28,8 @@ export const SHELL_3A = Object.freeze({
   "css/estatisticas-gerais.css": "7cf5565ac43531e446a1029e45c908eb755cadf4",
   "js/integrado/global-statistics-page.js": "d0b117c30703f5f85c9f85a881ea3f46837232dd",
   "js/integrado/exam-profiles.js": "bc82a29dbd5d4db01b9c2bd55816837d0f8df123",
-  "js/integrado/exam-profile-coverage.js": "f0243c28e54b774d66fd8f3bb0f57aad1516d0fd"
+  "js/integrado/exam-profile-coverage.js": "f0243c28e54b774d66fd8f3bb0f57aad1516d0fd",
+  "js/integrado/general-simulation-generator.js": "73f5b0bee686a166db089074b53a89bd3673983d"
 });
 export function isAuthorizedShell3A(path) {
   if (!Object.hasOwn(SHELL_3A,path)) return false;
