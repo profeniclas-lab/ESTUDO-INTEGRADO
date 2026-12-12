@@ -122,7 +122,7 @@ export async function preflightGeneralSimulation(plan,{bank,assetExists=browserA
 // Randomized augmenting-path matching: distinct content across all slots.
 // Mixed mode requires at least one real and one authorial; no silent fallback.
 function allocate(candidates,r,mix){
- const arrays=candidates.map(a=>shuffle(a,r)),indices=shuffle(arrays.map((_,i)=>i),attempt=(fixed=[])=>{
+ const arrays=candidates.map(a=>shuffle(a,r)),indices=shuffle(arrays.map((_,i)=>i),r),attempt=(fixed=[])=>{
   const assigned=new Map(),owner=new Map(),locked=new Set();
   for(const [i,c] of fixed){if(owner.has(c.key))return null;owner.set(c.key,i);assigned.set(i,c);locked.add(i);}
   const visit=(i,seen)=>{for(const c of arrays[i]){if(seen.has(c.key))continue;seen.add(c.key);const j=owner.get(c.key);if(j===undefined||!locked.has(j)&&visit(j,seen)){owner.set(c.key,i);assigned.set(i,c);return true;}}return false;};

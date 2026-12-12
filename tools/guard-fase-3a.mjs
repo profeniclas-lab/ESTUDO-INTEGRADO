@@ -29,7 +29,7 @@ export const SHELL_3A = Object.freeze({
   "js/integrado/global-statistics-page.js": "d0b117c30703f5f85c9f85a881ea3f46837232dd",
   "js/integrado/exam-profiles.js": "bc82a29dbd5d4db01b9c2bd55816837d0f8df123",
   "js/integrado/exam-profile-coverage.js": "f0243c28e54b774d66fd8f3bb0f57aad1516d0fd",
-  "js/integrado/general-simulation-generator.js": "73f5b0bee686a166db089074b53a89bd3673983d"
+  "js/integrado/general-simulation-generator.js": "84b5444cdba605c19f24804b0040f38565d5b2bd"
 });
 export function isAuthorizedShell3A(path) {
   if (!Object.hasOwn(SHELL_3A,path)) return false;

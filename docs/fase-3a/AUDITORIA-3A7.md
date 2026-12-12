@@ -11,3 +11,6 @@ Base 3e44232b5c838179ff9f80bbdcd68a8dedc261cc; 3A.6 homologada nas execuções 1
 - Redação COMPERVE permanece referência distinta (separada ou explicitamente omitida); não é gerada, corrigida nem substituída por item objetivo.
 ## Testes e próximos passos
 Teste de escopo/hashes; catálogos ativos, quatro perfis e propostas temáticas, bloqueios oficiais, aceite exato, cotas, origens, sementes, duplicatas, mídia, contexto, deriva, persistência, falhas de quota e registros inválidos. Relatório GERACAO-PERFIS-3A7.json produzido no CI. Se proposta integral adaptada não passar, teste pode usar subconjunto explícito somente em fixture de teste, registrando insuficiência. Regressores Chrome anteriores inalterados, contratos históricos 3A.6/anteriores em checkpoints. Sem interface nova nesta etapa (3A.8), nenhum acesso ao progresso pessoal. Revisão 2E.4 suspensa em AUT-005, 107 lotes e 1.509 questões. Próxima etapa: interface geral de seleção e confirmação, duração, execução, prazo e retomada; autorização separada necessária. Correção e integração de resultados em 3A.9.
+
+## Correção comprovada na validação
+Execução 152: erro de sintaxe na chamada shuffle da ordem dos slots; fechamento da chamada e passagem explícita do PRNG corrigidos. Main não alterada. Reexecutar a suíte integral sem reduzir critérios.
