@@ -44004,6 +44004,1294 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-071",
+      "disciplina": "mat",
+      "modulos": [
+        "RAC-09",
+        "RAC-10"
+      ],
+      "arquivos": [
+        "disciplinas/mat/js/data/expansao-2f/dif-071.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-RAC-09-01",
+          "id": "Q-RAC-09-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "720 permutações; ABEDCF,DCABEF.",
+              "distratores": "Incorreta. A pode ocupar a terceira posição na ordem DCABEF, embora possa iniciar a outra ordem. | Incorreta. Na ordem ABEDCF, D ocupa a quarta posição, e todas as pistas permanecem satisfeitas. | Correta. A diferença de dois índices impõe um único elemento intermediário em qualquer disposição admissível. | Incorreta. Na ordem ABEDCF, C ocupa a quinta posição, depois de B, que é segundo. | Incorreta. Na ordem DCABEF, C ocupa a segunda posição e E a quinta, contrariando essa vizinhança.",
+              "explicacoes": "Fixe F em 6 e teste o bloco DC nas cinco primeiras posições, impondo E=A+2 e A antes de B. Sobram ABEDCF e DCABEF; em ambas, há um elemento entre A e E. Desafio: Uma: DCABEF.",
+              "metodologia": "Referência Q-REAL-RAC-L02-0007; calibração Q-REAL-RAC-L04-0002; diferenciacao: Diferenciar conceitos próximos.",
+              "dificuldade": "Demanda editorial: Diferenciar conceitos próximos; Confundir atributos de conceitos semelhantes. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre propostas 0.5897; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-09-001 — Ordenação linear e classificação; Uma ordem linear coloca elementos em sequência e respeita todas as relações de precedência informadas."
+            },
+            "resolucaoIndependente": "720 permutações; ABEDCF,DCABEF.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L02-0007; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-09-001: Uma ordem linear coloca elementos em sequência e respeita todas as relações de precedência informadas.",
+            "solucaoDesafio": "Uma: DCABEF.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-09-02",
+          "id": "Q-RAC-09-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "720 permutações; CDEABF,DCEABF.",
+              "distratores": "Incorreta. C deve estar à esquerda de A; o bloco de C e D ocupa as duas primeiras posições. | Incorreta. O bloco pode ter essa orientação, mas ocupa as posições 1 e 2, não as solicitadas. | Incorreta. E está fixado na terceira posição e não pode integrar as duas posições pedidas no comando. | Correta. O bloco AB fica após E e antes de F; ocupa necessariamente os lugares quatro e cinco. | Incorreta. F é o último e B é imediatamente posterior a A, por isso o par BF não ocupa 4 e 5.",
+              "explicacoes": "Os dois blocos consecutivos não podem atravessar E, fixado em 3. C antes de A força CD ou DC em 1–2, AB em 4–5 e F em 6. As duas ordens são CDEABF e DCEABF. Desafio: Não, ambos são possíveis.",
+              "metodologia": "Referência Q-REAL-RAC-L02-0007; calibração Q-REAL-RAC-L04-0002; aplicacao: Aplicar em contexto inédito.",
+              "dificuldade": "Demanda editorial: Aplicar em contexto inédito; Escolher procedimento válido em contexto inadequado. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre propostas 0.5897; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-09-002 — Posições relativas e vizinhança; Vizinhos ocupam posições consecutivas; a direção esquerda/direita deve ser definida pelo referencial."
+            },
+            "resolucaoIndependente": "720 permutações; CDEABF,DCEABF.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L02-0007; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-09-002: Vizinhos ocupam posições consecutivas; a direção esquerda/direita deve ser definida pelo referencial.",
+            "solucaoDesafio": "Não, ambos são possíveis.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-09-03",
+          "id": "Q-RAC-09-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Vetor (3,7), orientação norte, trajeto 14.",
+              "distratores": "Incorreta. A posição e orientação finais estão corretas, mas o percurso inclui os quatro segmentos e soma quatorze metros. | Correta. A afirmação combina fatos verdadeiros com distância percorrida falsa: cinco mais três mais dois mais quatro totaliza quatorze.",
+              "explicacoes": "Com leste e norte positivos, os vetores são (5,0),(0,3),(−2,0),(0,4). A soma é (3,7), orientação final norte. O comprimento do trajeto é 14 m, não 10. Desafio: √58 m.",
+              "metodologia": "Referência Q-REAL-RAC-L02-0007; calibração Q-REAL-RAC-L04-0002; condicoes: Analisar condições, limites ou casos-limite.",
+              "dificuldade": "Demanda editorial: Analisar condições, limites ou casos-limite; Omitir condição necessária ou generalizar exceção. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre propostas 0.5897; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-09-003 — Direções e deslocamentos básicos; Norte, leste, sul e oeste formam um ciclo de quatro orientações; direita e esquerda dependem da direção atual."
+            },
+            "resolucaoIndependente": "Vetor (3,7), orientação norte, trajeto 14.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L02-0007; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-09-003: Norte, leste, sul e oeste formam um ciclo de quatro orientações; direita e esquerda dependem da direção atual.",
+            "solucaoDesafio": "√58 m.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-09-04",
+          "id": "Q-RAC-09-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "720 permutações; CAEFBD,CAFEBD.",
+              "distratores": "Incorreta. I procede, mas D também é necessariamente sexto porque B ocupa a quinta posição e D vem depois. | Correta. As posições 1,2,5,6 ficam fixas e E e F podem trocar os lugares 3 e 4. | Incorreta. D é sexto, porém E pode ocupar o quarto lugar; além disso existem três candidatos entre C e B. | Incorreta. E não está fixado, pois os lugares intermediários restantes podem ser ocupados por E ou F em qualquer ordem. | Incorreta. A terceira afirmação não decorre das pistas: a ordem CAFEBD refuta a alegada fixação de E.",
+              "explicacoes": "A=2 implica B=5. C=1 e D=6 são obrigatórios pelos limites. Entre C e B estão 2,3,4. E e F ocupam 3 e 4 em qualquer ordem. I e II são verdadeiras. Desafio: Duas.",
+              "metodologia": "Referência Q-REAL-RAC-L02-0007; calibração Q-REAL-RAC-L04-0002; afirmacoes: Julgar proposições parcialmente corretas.",
+              "dificuldade": "Demanda editorial: Julgar proposições parcialmente corretas; Aceitar proposição por apenas uma de suas partes. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre propostas 0.5897; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-09-004 — Problemas com filas, lugares e rankings; Uma posição é inclusiva: quem ocupa a quinta posição tem quatro pessoas antes, não cinco."
+            },
+            "resolucaoIndependente": "720 permutações; CAEFBD,CAFEBD.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L02-0007; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-09-004: Uma posição é inclusiva: quem ocupa a quinta posição tem quatro pessoas antes, não cinco.",
+            "solucaoDesafio": "Duas.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-09-05",
+          "id": "Q-RAC-09-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "720 permutações; única CFDABE.",
+              "distratores": "Incorreta. D separa C e F, contrariando a exigência de F imediatamente depois de C na ordem proposta. | Incorreta. A está antes de D nessa disposição, enquanto a pista determina expressamente D antes de A. | Incorreta. F antecede C, invertendo a direção de vizinhança determinada pela pista de C seguido de F. | Incorreta. E antecede B, invertendo o bloco obrigatório B seguido imediatamente por E na disposição apresentada. | Correta. Os blocos CF e BE são consecutivos e a cadeia de precedência C, D, A, B permanece respeitada.",
+              "explicacoes": "C<D<A<B fixa a ordem relativa dos quatro elementos. Insira F imediatamente depois de C e E imediatamente depois de B. A única expansão é CFDABE. Desafio: D.",
+              "metodologia": "Referência Q-REAL-RAC-L02-0007; calibração Q-REAL-RAC-L01-0004; interpretacao: Interpretar efeitos ou detalhes discretos.",
+              "dificuldade": "Demanda editorial: Interpretar efeitos ou detalhes discretos; Confundir informação necessária e conclusão autorizada. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre propostas 0.5897; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-09-005 — Restrições simultâneas de posição; Uma solução válida satisfaz simultaneamente todas as restrições, e unicidade requer excluir as demais disposições."
+            },
+            "resolucaoIndependente": "720 permutações; única CFDABE.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L02-0007; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-09-005: Uma solução válida satisfaz simultaneamente todas as restrições, e unicidade requer excluir as demais disposições.",
+            "solucaoDesafio": "D.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-09-06",
+          "id": "Q-RAC-09-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "720 permutações; única AEBCFD.",
+              "distratores": "Incorreta. C é quarto e D sexto, de modo que existe uma posição intermediária entre esses dois corredores. | Incorreta. E fica em 2 e F em 5; só as posições 3 e 4 estão estritamente entre eles. | Correta. E é segundo e F quinto, com B e C entre ambos; F precede imediatamente o sexto colocado D. | Incorreta. B ocupa a terceira posição, não a quinta, e existe também C entre E e F. | Incorreta. Quatro intermediários exigiriam cinco índices de distância, mas E e F estão nas posições dois e cinco.",
+              "explicacoes": "As pistas fixam A=1, B=3, C=4, D=6. E antes de B implica E=2; F=5. Há dois intermediários entre E e F, e F precede D. Desafio: Quarta.",
+              "metodologia": "Referência Q-REAL-RAC-L02-0007; calibração Q-REAL-RAC-L04-0002; integracao: Integrar conceitos em etapas.",
+              "dificuldade": "Demanda editorial: Integrar conceitos em etapas; Aplicar regra correta na ordem ou base errada. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre propostas 0.5897; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-09-001 — Ordenação linear e classificação; Uma ordem linear coloca elementos em sequência e respeita todas as relações de precedência informadas."
+            },
+            "resolucaoIndependente": "720 permutações; única AEBCFD.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L02-0007; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-09-001: Uma ordem linear coloca elementos em sequência e respeita todas as relações de precedência informadas.",
+            "solucaoDesafio": "Quarta.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-09-07",
+          "id": "Q-RAC-09-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "120 permutações; ECABD; destino 6 m.",
+              "distratores": "Incorreta. A fica a quatro metros a oeste de D, mas o segundo movimento leva o técnico dois metros adiante. | Correta. A ordem E,C,A,B,D é única; depois de chegar a A, o técnico avança dois metros até B. | Incorreta. C fica seis metros a oeste de D; o primeiro deslocamento de quatro metros não chega a C. | Incorreta. O deslocamento líquido é dois metros a oeste, portanto o técnico não retorna ao terminal de partida. | Incorreta. E ocupa o extremo oeste e não corresponde ao ponto localizado dois metros a oeste do terminal D.",
+              "explicacoes": "Em índices de 0 a 4, E=0. D−C=3 e C não pode ocupar 0, logo C=1,D=4. Restam A=2,B=3. D está em 8 m e o percurso acaba em 8−4+2=6 m, terminal B. Desafio: 2 m a oeste.",
+              "metodologia": "Referência Q-REAL-RAC-L02-0007; calibração Q-REAL-RAC-L04-0002; caso: Resolver situação-problema e justificar escolha.",
+              "dificuldade": "Demanda editorial: Resolver situação-problema e justificar escolha; Escolher solução isolada sem considerar restrições. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre propostas 0.5897; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-09-002 — Posições relativas e vizinhança; Vizinhos ocupam posições consecutivas; a direção esquerda/direita deve ser definida pelo referencial."
+            },
+            "resolucaoIndependente": "120 permutações; ECABD; destino 6 m.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L02-0007; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-09-002: Vizinhos ocupam posições consecutivas; a direção esquerda/direita deve ser definida pelo referencial.",
+            "solucaoDesafio": "2 m a oeste.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-10-01",
+          "id": "Q-RAC-10-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "576 associações; [[[1,2,0,3],[1,2,3,0]]].",
+              "distratores": "Incorreta. A usa material 1, mas a bancada X corresponde exclusivamente ao material 3 e não pode ser sua. | Incorreta. O material 0 corresponde a W, incompatível com Z, bancada explicitamente atribuída ao restaurador B. | Incorreta. W está vinculada ao material 0, e a bijeção impede atribuir simultaneamente dois materiais diferentes à mesma bancada. | Correta. Material 3 não pertence a A nem C; B ocupa Z, não X, portanto D recebe 3 e X. | Incorreta. D é explicitamente excluído de Y e recebe material 3 por eliminação dos outros três participantes.",
+              "explicacoes": "Material 3, ligado a X, só pode ser de D. Material 0, ligado a W, não pode ser A, B ou D, então pertence a C. B recebe 2,Z e A recebe 1,Y. As pistas determinam uma única associação. Desafio: Y.",
+              "metodologia": "Referência Q-REAL-RAC-L06-0001; calibração Q-REAL-RAC-L01-0004; diferenciacao: Diferenciar conceitos próximos.",
+              "dificuldade": "Demanda editorial: Diferenciar conceitos próximos; Confundir atributos de conceitos semelhantes. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre propostas 0.5897; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-10-001 — Quadros de associação entre pessoas e atributos; Em uma correspondência bijetiva, cada pessoa recebe um atributo único e cada atributo pertence a uma só pessoa."
+            },
+            "resolucaoIndependente": "576 associações; [[[1,2,0,3],[1,2,3,0]]].",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L06-0001; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-10-001: Em uma correspondência bijetiva, cada pessoa recebe um atributo único e cada atributo pertence a uma só pessoa.",
+            "solucaoDesafio": "Y.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-10-02",
+          "id": "Q-RAC-10-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "24 bijeções; 2301,3201.",
+              "distratores": "Incorreta. A associação A=3,B=2,C=0,D=1 respeita todas as pistas e mostra que A também pode receber 3. | Incorreta. B pode receber 2 quando A recebe 3; excluir 1 não determina isoladamente a atribuição de B. | Correta. C recebe 0; A e B ocupam 2 e 3 em qualquer ordem; resta 1 para D. | Incorreta. C=0 foi explicitamente informado e não admite substituição por 1 na configuração que respeita as pistas. | Incorreta. A correspondência é bijetiva: cada projeto é destinado a um único analista, sem repetição de valores.",
+              "explicacoes": "C=0 e A só pode receber 2 ou 3. B não pode receber 1 nem o 0 já usado. Assim A e B trocam 2 e 3, e D recebe 1. Existem duas associações completas. Desafio: Duas.",
+              "metodologia": "Referência Q-REAL-RAC-L06-0001; calibração Q-REAL-RAC-L04-0002; aplicacao: Aplicar em contexto inédito.",
+              "dificuldade": "Demanda editorial: Aplicar em contexto inédito; Escolher procedimento válido em contexto inadequado. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre propostas 0.5897; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-10-003 — Pistas negativas e exclusões; Uma restrição negativa elimina combinações, mas não confirma automaticamente a alternativa restante se houver várias."
+            },
+            "resolucaoIndependente": "24 bijeções; 2301,3201.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L06-0001; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-10-003: Uma restrição negativa elimina combinações, mas não confirma automaticamente a alternativa restante se houver várias.",
+            "solucaoDesafio": "Duas.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-10-03",
+          "id": "Q-RAC-10-002-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "24 bijeções; 0231.",
+              "distratores": "Correta. C fica limitado a 3; B não pode receber 1 e só pode receber 2, restando 1 para D. | Incorreta. As duas exclusões de C, com 0 ocupado, eliminam todas as alternativas exceto 3 e fixam as restantes.",
+              "explicacoes": "Antes da pista adicional, B,C,D podem receber (2,3,1) ou (3,1,2). C≠1 elimina a segunda possibilidade. A primeira respeita todas as condições e é única. Desafio: 1 ou 2.",
+              "metodologia": "Referência Q-REAL-RAC-L06-0001; calibração Q-REAL-RAC-L01-0004; condicoes: Analisar condições, limites ou casos-limite.",
+              "dificuldade": "Demanda editorial: Analisar condições, limites ou casos-limite; Omitir condição necessária ou generalizar exceção. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre propostas 0.5897; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-10-002 — Construção de tabelas de possibilidades; Uma possibilidade não contradita continua em aberto; só a exclusão de todas as outras fixa uma resposta."
+            },
+            "resolucaoIndependente": "24 bijeções; 0231.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L06-0001; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-10-002: Uma possibilidade não contradita continua em aberto; só a exclusão de todas as outras fixa uma resposta.",
+            "solucaoDesafio": "1 ou 2.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-10-04",
+          "id": "Q-RAC-10-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "16 valorações; único modelo FFFF.",
+              "distratores": "Incorreta. I procede por modus tollens encadeado, mas III também decorre do silogismo hipotético entre as duas últimas condicionais. | Incorreta. A cadeia e a negação de s forçam r,q,p falsos, tornando a disjunção p∨r incompatível com as premissas. | Correta. A cadeia força ¬p e permite compor q→s; a disjunção p∨r é falsa em todo modelo admissível. | Incorreta. III procede, porém II contradiz o retrocesso obrigatório de ¬s para ¬r e depois para ¬p. | Incorreta. Não existe valoração que satisfaça as quatro premissas e p∨r, de modo que incluir II é incorreto.",
+              "explicacoes": "Por modus tollens, ¬s implica ¬r, depois ¬q e ¬p. I vale, II é impossível. As condicionais q→r e r→s compõem q→s, confirmando III. Desafio: FFFF.",
+              "metodologia": "Referência Q-REAL-RAC-L07-0003; calibração Q-REAL-RAC-L01-0004; afirmacoes: Julgar proposições parcialmente corretas.",
+              "dificuldade": "Demanda editorial: Julgar proposições parcialmente corretas; Aceitar proposição por apenas uma de suas partes. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre propostas 0.5897; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-10-004 — Dedução por implicações encadeadas; O silogismo hipotético estabelece (P→Q) e (Q→R) portanto P→R."
+            },
+            "resolucaoIndependente": "16 valorações; único modelo FFFF.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L07-0003; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-10-004: O silogismo hipotético estabelece (P→Q) e (Q→R) portanto P→R.",
+            "solucaoDesafio": "FFFF.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-10-05",
+          "id": "Q-RAC-10-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "576 associações; [[[2,0,3,1],[2,0,1,3]]].",
+              "distratores": "Incorreta. A recebe kit 2 pela primeira pista, de modo que não pode receber simultaneamente o kit 3. | Incorreta. A sala X é atribuída ao kit 0; a bijeção impede que X também esteja associada ao kit 3. | Correta. Y não corresponde aos kits 0 ou 1; A recebe 2, portanto C recebe necessariamente o kit 3. | Incorreta. A sala W está vinculada ao kit 1, não ao kit 3 solicitado na pergunta do enunciado. | Incorreta. A identificação de C está correta, mas a segunda pista fixa sua sala em Y e não em Z.",
+              "explicacoes": "C em Y não pode receber 0 (X), 1 (W) nem 2 (A), logo recebe 3. Restam 0 e 1 para B,D. B≠1 fixa B=0,X; D=1,W; A=2,Z. Desafio: B.",
+              "metodologia": "Referência Q-REAL-RAC-L04-0007; calibração Q-REAL-RAC-L01-0004; interpretacao: Interpretar efeitos ou detalhes discretos.",
+              "dificuldade": "Demanda editorial: Interpretar efeitos ou detalhes discretos; Confundir informação necessária e conclusão autorizada. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre propostas 0.5897; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-10-005 — Problemas com múltiplas condições; Um problema com várias categorias é uma satisfação de restrições: a solução deve atender a todas as regras."
+            },
+            "resolucaoIndependente": "576 associações; [[[2,0,3,1],[2,0,1,3]]].",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L04-0007; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-10-005: Um problema com várias categorias é uma satisfação de restrições: a solução deve atender a todas as regras.",
+            "solucaoDesafio": "B.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-10-06",
+          "id": "Q-RAC-10-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "576 associações; [[[0,2,3,1],[0,2,1,3]]].",
+              "distratores": "Incorreta. W está vinculado à tarefa 1, portanto A com tarefa 0 não pode atuar nesse dia de trabalho. | Correta. B em Z só pode ter 2; C não tem 1 e recebe 3 entre as duas tarefas restantes. | Incorreta. Tarefa 1 implica W, e a pista que fixa B em Z elimina essa combinação de atributos. | Incorreta. D não atua em X e a tarefa 3 corresponde a Y, contrariando duas das pistas fornecidas. | Incorreta. O dia Y corresponde à tarefa 3, e o dia Z de B obriga que ele receba 2.",
+              "explicacoes": "A já tem 0; W,Y pertencem a 1,3, logo B em Z tem 2. Restam 1 e 3 para C,D. C≠1 fixa C=3,Y, D=1,W e A=0,X. Desafio: 1.",
+              "metodologia": "Referência Q-REAL-RAC-L04-0007; calibração Q-REAL-RAC-L01-0004; integracao: Integrar conceitos em etapas.",
+              "dificuldade": "Demanda editorial: Integrar conceitos em etapas; Aplicar regra correta na ordem ou base errada. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre propostas 0.5897; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-10-001 — Quadros de associação entre pessoas e atributos; Em uma correspondência bijetiva, cada pessoa recebe um atributo único e cada atributo pertence a uma só pessoa."
+            },
+            "resolucaoIndependente": "576 associações; [[[0,2,3,1],[0,2,1,3]]].",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L04-0007; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-10-001: Em uma correspondência bijetiva, cada pessoa recebe um atributo único e cada atributo pertence a uma só pessoa.",
+            "solucaoDesafio": "1.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-10-07",
+          "id": "Q-RAC-10-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "24 bijeções; 2301,3012.",
+              "distratores": "Incorreta. D recebe 3, expressamente excluído, embora os três primeiros valores respeitem as respectivas proibições de cada revisor. | Incorreta. B recebe 2, valor proibido; a ausência de repetição não é suficiente para validar todas as atribuições. | Incorreta. A recebe 1, que está na lista de exclusões, impedindo a validade da associação completa proposta. | Incorreta. D recebe 0, incompatível com a pista negativa, apesar de todos os códigos da alternativa serem distintos. | Correta. Cada revisor recebe um código permitido e os quatro códigos são distintos, cumprindo todas as restrições simultaneamente.",
+              "explicacoes": "A:{2,3}, B:{0,3}, C:{0,1}, D:{1,2}. Se A=2, D=1,C=0,B=3. Se A=3, B=0,C=1,D=2. Apenas a segunda disposição está entre as alternativas. Desafio: Duas.",
+              "metodologia": "Referência Q-REAL-RAC-L06-0001; calibração Q-REAL-RAC-L04-0002; caso: Resolver situação-problema e justificar escolha.",
+              "dificuldade": "Demanda editorial: Resolver situação-problema e justificar escolha; Escolher solução isolada sem considerar restrições. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre propostas 0.5897; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-10-003 — Pistas negativas e exclusões; Uma restrição negativa elimina combinações, mas não confirma automaticamente a alternativa restante se houver várias."
+            },
+            "resolucaoIndependente": "24 bijeções; 2301,3012.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L06-0001; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-10-003: Uma restrição negativa elimina combinações, mas não confirma automaticamente a alternativa restante se houver várias.",
+            "solucaoDesafio": "Duas.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-072",
+      "disciplina": "mat",
+      "modulos": [
+        "RAC-11",
+        "RAC-12"
+      ],
+      "arquivos": [
+        "disciplinas/mat/js/data/expansao-2f/dif-072.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-RAC-11-01",
+          "id": "Q-RAC-11-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "14641 pares; 20,12; equação linear prova unicidade.",
+              "distratores": "Incorreta. Idades 10 e 6 tornam-se 18 e 14, cuja razão futura é nove sétimos, não sete quintos. | Incorreta. As idades 30 e 18 tornam-se 38 e 26, e a razão futura não é 7:5. | Incorreta. As idades 40 e 24 tornam-se 48 e 32, cuja razão é três meios, não sete quintos. | Correta. As idades vinte e doze tornam-se vinte e oito e vinte, preservando diferença oito e satisfazendo ambas as razões. | Incorreta. As idades 50 e 30 passam a 58 e 38, proporção incompatível com a segunda condição.",
+              "explicacoes": "Escreva as idades como 5k e 3k. Então 5(5k+8)=7(3k+8), logo 4k=16 e k=4. Idades 20 e 12; diferença 8 e soma 32. O tempo altera a razão, mas preserva a diferença. Desafio: 48 anos.",
+              "metodologia": "Referência Q-REAL-RAC-L02-0008; calibração Q-REAL-RAC-L01-0004; diferenciacao: Diferenciar conceitos próximos.",
+              "dificuldade": "Demanda editorial: Diferenciar conceitos próximos; Confundir atributos de conceitos semelhantes. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre propostas 0.5897; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-11-001 — Problemas de idades e relações entre quantidades; Em problemas de idades, o tempo decorrido é adicionado ou subtraído igualmente de todas as idades; a diferença entre duas pessoas permanece constante."
+            },
+            "resolucaoIndependente": "14641 pares; 20,12; equação linear prova unicidade.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L02-0008; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-11-001: Em problemas de idades, o tempo decorrido é adicionado ou subtraído igualmente de todas as idades; a diferença entre duas pessoas permanece constante.",
+            "solucaoDesafio": "48 anos.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-11-02",
+          "id": "Q-RAC-11-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Pesos inteiros 1:2:3 e 3:2:1; cotas 510,420,330.",
+              "distratores": "Incorreta. Trezentos é a parcela inversa da segunda equipe, mas falta somar sua parcela direta de cento e vinte. | Incorreta. Trezentos e sessenta é o total da primeira etapa, não a cota acumulada de uma equipe específica. | Correta. A segunda recebe 120 na etapa direta e 300 na inversa, resultando em uma cota de 420. | Incorreta. Quatrocentos e cinquenta é a parcela inversa da primeira equipe, que possui o menor tempo entre as três. | Incorreta. A segunda equipe tem parcela direta de 120 e inversa de 300, não 420 adicionais à primeira parcela.",
+              "explicacoes": "Na primeira etapa, pesos 1:2:3 somam seis; segunda recebe 360×2/6=120. Na segunda, os recíprocos equivalem a 3:2:1; segunda recebe 900×2/6=300. Total 420. Desafio: 510 reais.",
+              "metodologia": "Referência Q-REAL-RAC-L04-0001; calibração Q-REAL-RAC-L01-0004; aplicacao: Aplicar em contexto inédito.",
+              "dificuldade": "Demanda editorial: Aplicar em contexto inédito; Escolher procedimento válido em contexto inadequado. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre propostas 0.5897; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-11-003 — Problemas de proporções e repartições; Na repartição direta, cada cota tem a mesma razão para seu peso; na inversa, os pesos são recíprocos das grandezas dadas."
+            },
+            "resolucaoIndependente": "Pesos inteiros 1:2:3 e 3:2:1; cotas 510,420,330.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L04-0001; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-11-003: Na repartição direta, cada cota tem a mesma razão para seu peso; na inversa, os pesos são recíprocos das grandezas dadas.",
+            "solucaoDesafio": "510 reais.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-11-03",
+          "id": "Q-RAC-11-004-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Entrada 12 gera 18,5; inversa 37/3 não inteira.",
+              "distratores": "Incorreta. O valor doze produz (36−7)/2+4=18,5, portanto não retorna a saída exata indicada no enunciado. | Correta. Desfazendo as operações obtém-se 37/3, que não é inteiro; nenhum inteiro inicial pode gerar a saída dezenove.",
+              "explicacoes": "Partindo de 19, desfaça +4: 15. Desfaça ÷2: 30. Desfaça −7: 37. Desfaça ×3: 37/3. A composição é injetiva e a única entrada real não é inteira. Desafio: 20.",
+              "metodologia": "Referência Q-REAL-RAC-L02-0008; calibração Q-REAL-RAC-L04-0002; condicoes: Analisar condições, limites ou casos-limite.",
+              "dificuldade": "Demanda editorial: Analisar condições, limites ou casos-limite; Omitir condição necessária ou generalizar exceção. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre propostas 0.5897; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-11-004 — Raciocínio reverso e operações inversas; Raciocínio reverso recupera o valor inicial desfazendo a última operação primeiro."
+            },
+            "resolucaoIndependente": "Entrada 12 gera 18,5; inversa 37/3 não inteira.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L02-0008; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-11-004: Raciocínio reverso recupera o valor inicial desfazendo a última operação primeiro.",
+            "solucaoDesafio": "20.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-11-04",
+          "id": "Q-RAC-11-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "8000 triplas; [[3,6,10]].",
+              "distratores": "Incorreta. I é falsa porque a=3,b=6,c=10 satisfaz todas as condições; apenas a afirmação II procede nessa combinação. | Incorreta. I é falsa pelo exemplo admissível 3,6,10; III também é falsa, pois a diferença entre c e b é quatro. | Correta. As desigualdades impõem a=3 como único inteiro possível; c−b=4, refutando I e III simultaneamente. | Incorreta. II é verdadeira, mas a diferença entre dez e seis é quatro, e não três como afirma III. | Incorreta. A primeira afirmação contradiz a solução existente e a terceira atribui diferença errada às quantidades da solução.",
+              "explicacoes": "Substitua b=2a,c=19−3a. c≤10 exige a≥3; b<c exige 5a<19, ou a≤3. Assim a=3,b=6,c=10. I falsa, II verdadeira, III falsa porque c−b=4. Desafio: 10.",
+              "metodologia": "Referência Q-REAL-RAC-L02-0008; calibração Q-REAL-RAC-L01-0004; afirmacoes: Julgar proposições parcialmente corretas.",
+              "dificuldade": "Demanda editorial: Julgar proposições parcialmente corretas; Aceitar proposição por apenas uma de suas partes. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre propostas 0.5897; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-11-005 — Estratégias de casos e eliminação de alternativas; A busca exaustiva examina casos possíveis sem omissões nem repetições; a eliminação descarta candidatos incompatíveis com uma condição."
+            },
+            "resolucaoIndependente": "8000 triplas; [[3,6,10]].",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L02-0008; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-11-005: A busca exaustiva examina casos possíveis sem omissões nem repetições; a eliminação descarta candidatos incompatíveis com uma condição.",
+            "solucaoDesafio": "10.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-11-05",
+          "id": "Q-RAC-11-002-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "68921 triplas; máximo x=10; 10,13,17; 10,14,16.",
+              "distratores": "Incorreta. A escolha x=10,y=13,z=17 respeita todas as condições, portanto nove não é o máximo possível. | Incorreta. O mínimo com x=11 é y=14,z=16; a soma já alcança 41, excedendo a disponibilidade. | Correta. As desigualdades dão 3x+8≤40 e x≤10; a escolha 10,13,17 realiza esse limite superior inteiro. | Incorreta. A soma mínima para x=12 é 12+15+17=44, impossibilitando respeitar simultaneamente as condições apresentadas. | Incorreta. Oito é o limite inferior dado; existem atribuições admissíveis com valores maiores, inclusive x igual a dez.",
+              "explicacoes": "De y≥x+3 e z≥y+2 segue z≥x+5. Logo 40≥3x+8 e x≤32/3, isto é, x≤10. Para x=10, y=13,z=17 é admissível e prova que o máximo é atingido. Desafio: 16; também é admissível.",
+              "metodologia": "Referência Q-REAL-RAC-L02-0008; calibração Q-REAL-RAC-L01-0004; interpretacao: Interpretar efeitos ou detalhes discretos.",
+              "dificuldade": "Demanda editorial: Interpretar efeitos ou detalhes discretos; Confundir informação necessária e conclusão autorizada. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre propostas 0.5897; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-11-002 — Sistemas simples de restrições e comparação; Uma solução de um sistema de restrições deve satisfazer todas as condições ao mesmo tempo: limites, integralidade, ordem e somas."
+            },
+            "resolucaoIndependente": "68921 triplas; máximo x=10; 10,13,17; 10,14,16.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L02-0008; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-11-002: Uma solução de um sistema de restrições deve satisfazer todas as condições ao mesmo tempo: limites, integralidade, ordem e somas.",
+            "solucaoDesafio": "16; também é admissível.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-11-06",
+          "id": "Q-RAC-11-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "57 idades testadas; j=20.",
+              "distratores": "Incorreta. Esse valor corresponderia a 16/56 do prêmio, mas a pessoa mais nova tem vinte anos atualmente. | Correta. As idades atuais são 36 e 20, e a parcela de 20/56 de 840 equivale a 300. | Incorreta. Dividir na razão passada 2:1 gera 280 para a mais nova, mas o enunciado exige idades atuais. | Incorreta. Esse valor corresponde ao peso 24 de um total 56, diferente da idade atual obtida pela equação. | Incorreta. Metade do prêmio pressupõe idades iguais, incompatíveis com a proporção de dois para um quatro anos antes.",
+              "explicacoes": "Se j é a idade atual da mais nova, a mais velha tem 56−j. Há quatro anos, 52−j=2(j−4), logo j=20. A mais velha tem 36. A cota é 840×20/56=300. Desafio: 540 reais.",
+              "metodologia": "Referência Q-REAL-RAC-L02-0008; calibração Q-REAL-RAC-L01-0004; integracao: Integrar conceitos em etapas.",
+              "dificuldade": "Demanda editorial: Integrar conceitos em etapas; Aplicar regra correta na ordem ou base errada. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre propostas 0.5897; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-11-001 — Problemas de idades e relações entre quantidades; Em problemas de idades, o tempo decorrido é adicionado ou subtraído igualmente de todas as idades; a diferença entre duas pessoas permanece constante."
+            },
+            "resolucaoIndependente": "57 idades testadas; j=20.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L02-0008; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-11-001: Em problemas de idades, o tempo decorrido é adicionado ou subtraído igualmente de todas as idades; a diferença entre duas pessoas permanece constante.",
+            "solucaoDesafio": "540 reais.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-11-07",
+          "id": "Q-RAC-11-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Pesos inteiros 15,12,10; cotas 600,480,400.",
+              "distratores": "Incorreta. Quatrocentos e quarenta corresponderiam a onze partes de quarenta, mas o peso do irmão intermediário é doze. | Incorreta. Seiscentos é a cota de peso quinze, correspondente ao irmão que terá vinte e quatro anos no futuro. | Incorreta. Quatrocentos corresponde ao peso dez, associado ao irmão mais velho, que terá trinta e seis anos. | Correta. A idade futura do intermediário será trinta; seu peso doze em 37 partes rende 1480×12/37=480. | Incorreta. A divisão em três partes iguais ignora as diferenças entre os pesos inversos das idades futuras.",
+              "explicacoes": "As idades futuras são 24,30,36. Multiplique os recíprocos por 360: pesos 15,12,10, soma 37. Cada parte vale 1480/37=40. O irmão intermediário recebe 12×40=480. Desafio: 600 reais.",
+              "metodologia": "Referência Q-REAL-RAC-L02-0008; calibração Q-REAL-RAC-L01-0004; caso: Resolver situação-problema e justificar escolha.",
+              "dificuldade": "Demanda editorial: Resolver situação-problema e justificar escolha; Escolher solução isolada sem considerar restrições. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre propostas 0.5897; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-11-003 — Problemas de proporções e repartições; Na repartição direta, cada cota tem a mesma razão para seu peso; na inversa, os pesos são recíprocos das grandezas dadas."
+            },
+            "resolucaoIndependente": "Pesos inteiros 15,12,10; cotas 600,480,400.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L02-0008; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-11-003: Na repartição direta, cada cota tem a mesma razão para seu peso; na inversa, os pesos são recíprocos das grandezas dadas.",
+            "solucaoDesafio": "600 reais.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-12-01",
+          "id": "Q-RAC-12-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "600 códigos; união 300.",
+              "distratores": "Incorreta. Somar 240 e 100 sem descontar a interseção contaria duas vezes os quarenta códigos que satisfazem ambos os critérios. | Incorreta. Esse é o número de códigos com primeira letra A ou E, mas omite os demais com zero inicial. | Correta. A união exige 240 mais 100 menos 40, resultando em trezentos códigos distintos, sem duplicar resultados. | Incorreta. Esse total conta somente códigos cujo primeiro algarismo é zero e omite os demais iniciados por vogal. | Incorreta. Quarenta é apenas a interseção dos dois critérios; o ou inclusivo também admite códigos com apenas um deles.",
+              "explicacoes": "Com vogal inicial: 2×4×6×5=240. Com zero inicial na parte numérica: 5×4×1×5=100. Com ambos: 2×4×1×5=40. Por inclusão-exclusão, 240+100−40=300. Desafio: 40.",
+              "metodologia": "Referência Q-REAL-RAC-L04-0002; calibração Q-REAL-RAC-L04-0002; diferenciacao: Diferenciar conceitos próximos.",
+              "dificuldade": "Demanda editorial: Diferenciar conceitos próximos; Confundir atributos de conceitos semelhantes. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre propostas 0.5897; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-12-001 — Contagem por etapas e princípio multiplicativo; Alternativas mutuamente exclusivas são somadas; escolhas realizadas em etapas independentes são multiplicadas."
+            },
+            "resolucaoIndependente": "600 códigos; união 300.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L04-0002; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-12-001: Alternativas mutuamente exclusivas são somadas; escolhas realizadas em etapas independentes são multiplicadas.",
+            "solucaoDesafio": "40.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-12-02",
+          "id": "Q-RAC-12-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "66 pares; condicionados 45, favoráveis 10.",
+              "distratores": "Incorreta. Dez pares vermelhos sobre 66 pares totais seria a probabilidade incondicional, não a condicionada à informação dada. | Correta. Há dez pares de duas vermelhas e 45 pares com ao menos uma vermelha; a razão simplifica a dois nonos. | Incorreta. Essa é a fração de fichas vermelhas no total, não a probabilidade condicional de um par inteiramente vermelho. | Incorreta. Essa razão não usa o espaço amostral restrito, que contém 35 pares mistos e dez pares vermelhos. | Incorreta. Os eventos uma vermelha e duas vermelhas não são equiprováveis: existem 35 pares do primeiro tipo e dez do segundo.",
+              "explicacoes": "Há C(5,2)=10 pares vermelhos e 5×7=35 pares com exatamente uma vermelha. O condicionamento restringe o espaço a 45 pares equiprováveis. P=10/45=2/9. Desafio: 7/9.",
+              "metodologia": "Referência Q-REAL-RAC-L04-0002; calibração Q-REAL-RAC-L04-0002; aplicacao: Aplicar em contexto inédito.",
+              "dificuldade": "Demanda editorial: Aplicar em contexto inédito; Escolher procedimento válido em contexto inadequado. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre propostas 0.5897; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-12-002 — Casos possíveis versus casos favoráveis; No modelo equiprovável, probabilidade de um evento é número de casos favoráveis dividido pelo número de casos possíveis."
+            },
+            "resolucaoIndependente": "66 pares; condicionados 45, favoráveis 10.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L04-0002; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-12-002: No modelo equiprovável, probabilidade de um evento é número de casos favoráveis dividido pelo número de casos possíveis.",
+            "solucaoDesafio": "7/9.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-12-03",
+          "id": "Q-RAC-12-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "56 grupos, 50 admissíveis, 300 designações.",
+              "distratores": "Correta. Das 56 comissões totais, seis contêm ambos os proibidos; restam cinquenta, cada qual com seis atribuições de cargos. | Incorreta. A mudança de comissão sem ordem para cargos distintos multiplica as cinquenta seleções por 3!, sem alterar a restrição.",
+              "explicacoes": "C(8,3)=56. Se os dois proibidos estiverem juntos, a terceira escolha é qualquer um dos outros seis. Restam 50 comissões, cada qual com 3!=6 designações distintas, total 300. Desafio: 2×C(6,2)=30.",
+              "metodologia": "Referência Q-REAL-RAC-L04-0002; calibração Q-REAL-RAC-L04-0002; condicoes: Analisar condições, limites ou casos-limite.",
+              "dificuldade": "Demanda editorial: Analisar condições, limites ou casos-limite; Omitir condição necessária ou generalizar exceção. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre propostas 0.5897; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-12-003 — Contagem sem duplicação de possibilidades; Em seleção sem ordem, permutações dos mesmos escolhidos não criam novos resultados; em distribuição de cargos distintos, a ordem importa."
+            },
+            "resolucaoIndependente": "56 grupos, 50 admissíveis, 300 designações.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L04-0002; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-12-003: Em seleção sem ordem, permutações dos mesmos escolhidos não criam novos resultados; em distribuição de cargos distintos, a ordem importa.",
+            "solucaoDesafio": "2×C(6,2)=30.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-12-04",
+          "id": "Q-RAC-12-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "90 pares sem reposição, 100 com reposição; 12/90,48/100,24/54.",
+              "distratores": "Incorreta. I vale, mas II também, pois as duas ordens de cores distintas têm probabilidade seis vinte e cinco avos cada. | Correta. Sem reposição há 4/10×3/9; com reposição há 2×4/10×6/10; III ignora a alteração da composição após a retirada anterior. | Incorreta. II está correta, porém III usa denominador dez quando restam somente nove fichas após retirar uma branca. | Incorreta. A retirada branca deixa quatro pretas em nove fichas, o que refuta a probabilidade de dois quintos. | Incorreta. A terceira afirmação é falsa porque a composição sem reposição muda, embora as duas primeiras estejam corretas.",
+              "explicacoes": "I: 4/10×3/9=2/15. II: PB ou BP são disjuntos, cada um vale 4/10×6/10=6/25, total 12/25. III: restam quatro pretas entre nove fichas, dando 4/9, não 2/5. Desafio: 1/3.",
+              "metodologia": "Referência Q-REAL-RAC-L04-0002; calibração Q-REAL-RAC-L04-0002; afirmacoes: Julgar proposições parcialmente corretas.",
+              "dificuldade": "Demanda editorial: Julgar proposições parcialmente corretas; Aceitar proposição por apenas uma de suas partes. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre propostas 0.5897; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-12-004 — Probabilidade em sorteios hipotéticos; Sem reposição, os eventos sucessivos dependem da primeira retirada; com reposição, a composição inicial é restabelecida."
+            },
+            "resolucaoIndependente": "90 pares sem reposição, 100 com reposição; 12/90,48/100,24/54.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L04-0002; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-12-004: Sem reposição, os eventos sucessivos dependem da primeira retirada; com reposição, a composição inicial é restabelecida.",
+            "solucaoDesafio": "1/3.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-12-05",
+          "id": "Q-RAC-12-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "903 pares; 450 mistos.",
+              "distratores": "Incorreta. Essa fração não representa os 25×18 pares mistos sobre os C(43,2) pares possíveis no grupo condicionado. | Incorreta. Essa é a proporção de usuários exclusivos de A, não a probabilidade de um par com serviços diferentes. | Correta. Há 25 exclusivos de A e 18 de B; 450 pares mistos entre 903 equiprováveis, razão 150/301. | Incorreta. As regiões exclusivas não têm o mesmo tamanho, e seleção sem reposição impede presumir equiprobabilidade dos tipos. | Incorreta. Dezessete conta usuários de ambos os serviços, precisamente excluídos pela condição de uso de um único serviço.",
+              "explicacoes": "As regiões exclusivas contêm 25 e 18 pessoas, total 43. Pares possíveis C(43,2)=903, pares entre regiões 25×18=450. A razão 450/903 reduz a 150/301. Desafio: 20.",
+              "metodologia": "Referência Q-REAL-RAC-L04-0002; calibração Q-REAL-RAC-L04-0002; interpretacao: Interpretar efeitos ou detalhes discretos.",
+              "dificuldade": "Demanda editorial: Interpretar efeitos ou detalhes discretos; Confundir informação necessária e conclusão autorizada. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre propostas 0.5897; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-12-005 — Problemas integrados com diagramas e tabelas; Para dois conjuntos, |A∪B|=|A|+|B|−|A∩B|; o complementar contém os elementos fora da união."
+            },
+            "resolucaoIndependente": "903 pares; 450 mistos.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L04-0002; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-12-005: Para dois conjuntos, |A∪B|=|A|+|B|−|A∩B|; o complementar contém os elementos fora da união.",
+            "solucaoDesafio": "20.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-12-06",
+          "id": "Q-RAC-12-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "34 grupos, 12 destaques por grupo.",
+              "distratores": "Incorreta. C(7,4)=35 inclui a seleção de quatro pinturas e não distingue a atribuição dos dois lugares de destaque. | Incorreta. Trinta e quatro conta grupos admissíveis sem ordem, mas omite as doze atribuições distintas de destaque por grupo. | Incorreta. Multiplicar por seis escolhe dois destaques sem distinguir entrada de saída, embora as duas posições sejam distintas. | Correta. Há 35−1=34 grupos válidos, cada um com 4×3=12 atribuições de dois lugares distintos, totalizando 408. | Incorreta. Esse resultado usa todas as 35 seleções, incluindo o único grupo de quatro pinturas que viola a restrição.",
+              "explicacoes": "C(7,4)=35. Exclua o grupo de quatro pinturas; não há quatro fotografias. Restam 34 grupos. Cada um gera 4×3=12 designações, pois entrada e saída são distintas. Total 408. Desafio: C(3,2)×C(4,2)=18.",
+              "metodologia": "Referência Q-REAL-RAC-L04-0002; calibração Q-REAL-RAC-L04-0002; integracao: Integrar conceitos em etapas.",
+              "dificuldade": "Demanda editorial: Integrar conceitos em etapas; Aplicar regra correta na ordem ou base errada. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre propostas 0.5897; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-12-001 — Contagem por etapas e princípio multiplicativo; Alternativas mutuamente exclusivas são somadas; escolhas realizadas em etapas independentes são multiplicadas."
+            },
+            "resolucaoIndependente": "34 grupos, 12 destaques por grupo.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L04-0002; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-12-001: Alternativas mutuamente exclusivas são somadas; escolhas realizadas em etapas independentes são multiplicadas.",
+            "solucaoDesafio": "C(3,2)×C(4,2)=18.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-12-07",
+          "id": "Q-RAC-12-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "20 trios; 10 condicionados; 4 incluem seis.",
+              "distratores": "Incorreta. Não basta dividir entre presença e ausência do seis, pois as duas categorias não têm o mesmo número de casos. | Incorreta. Três quintos exigiria seis trios favoráveis, mas há quatro: um de pares e três com dois ímpares. | Correta. Entre dez trios de soma par, quatro incluem seis: o trio de três pares e três escolhas de dois ímpares. | Incorreta. Essa fração não decorre dos dez trios de soma par, cujo número de favoráveis é exatamente quatro. | Incorreta. Um quinto contaria apenas dois casos favoráveis, omitindo escolhas possíveis de dois números ímpares com o seis.",
+              "explicacoes": "Soma de três números é par com zero ou dois ímpares. Há um trio de pares e C(3,2)×3=9 trios de dois ímpares e um par. Com seis, há um trio de pares e três escolhas de dois ímpares. P=4/10=2/5. Desafio: 1/2.",
+              "metodologia": "Referência Q-REAL-RAC-L04-0002; calibração Q-REAL-RAC-L04-0002; caso: Resolver situação-problema e justificar escolha.",
+              "dificuldade": "Demanda editorial: Resolver situação-problema e justificar escolha; Escolher solução isolada sem considerar restrições. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard máximo entre propostas 0.5897; triagem cumulativa pelo CI.",
+              "curriculo": "RAC-12-002 — Casos possíveis versus casos favoráveis; No modelo equiprovável, probabilidade de um evento é número de casos favoráveis dividido pelo número de casos possíveis."
+            },
+            "resolucaoIndependente": "20 trios; 10 condicionados; 4 incluem seis.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referências Q-REAL-RAC-L04-0002; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-12-002: No modelo equiprovável, probabilidade de um evento é número de casos favoráveis dividido pelo número de casos possíveis.",
+            "solucaoDesafio": "1/2.",
+            "revisor": "Revisão editorial interna por ChatGPT; enumeração e cálculo independente; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        }
+      ]
     }
   ]
 }
