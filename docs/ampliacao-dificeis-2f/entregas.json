@@ -42716,6 +42716,1294 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-069",
+      "disciplina": "mat",
+      "modulos": [
+        "RAC-05",
+        "RAC-06"
+      ],
+      "arquivos": [
+        "disciplinas/mat/js/data/expansao-2f/dif-069.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-RAC-05-01",
+          "id": "Q-RAC-05-003-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "16 modelos de dois elementos; somente B equivale. Identidade geral por De Morgan.",
+              "distratores": "Incorreta. A inexistência de completos exige que todos falhem; a negação do universal exige uma única falha. | Correta. Um testemunho com pelo menos um atributo ausente é precisamente o que torna o universal falso. | Incorreta. Exige duas falhas no mesmo registro, embora apenas uma delas seja suficiente para refutar o universal. | Incorreta. Essa condição pode coexistir tanto com todos completos quanto com um registro incompleto, sem estabelecer equivalência. | Incorreta. A negação pode ser verdadeira em domínio unitário, portanto não implica existência de duas testemunhas distintas.",
+              "explicacoes": "A negação do quantificador universal é existencial. De Morgan transforma ¬(R∧S) em ¬R∨¬S. A falta de um dos requisitos em um único registro é suficiente. Desafio: Existe x sem revisão e sem assinatura.",
+              "metodologia": "Referência Q-REAL-RAC-L01-0001; calibração Q-REAL-RAC-L04-0002; diferenciacao: Diferenciar conceitos próximos.",
+              "dificuldade": "Demanda editorial: Diferenciar conceitos próximos; Confundir atributos de conceitos semelhantes. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3200; triagem cumulativa condicionada ao CI.",
+              "curriculo": "RAC-05-003 — Quantificadores universal e existencial; ∀x P(x): todos satisfazem P. ∃x P(x): há ao menos um. O domínio é essencial."
+            },
+            "resolucaoIndependente": "16 modelos de dois elementos; somente B equivale. Identidade geral por De Morgan.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referências do plano: Q-REAL-RAC-L01-0001; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-05-003: ∀x P(x): todos satisfazem P. ∃x P(x): há ao menos um. O domínio é essencial.",
+            "solucaoDesafio": "Existe x sem revisão e sem assinatura.",
+            "revisor": "Revisão editorial interna por ChatGPT; checagem computacional e derivação; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-05-02",
+          "id": "Q-RAC-05-005-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "16 modelos de dois elementos; única D.",
+              "distratores": "Incorreta. Essa formulação é equivalente à própria afirmação original, pois mantém ambas as condições sem negar nenhuma. | Incorreta. Os membros são negados corretamente, mas a conjunção exige duas falhas quando uma única já basta. | Incorreta. A disjunção de condições positivas pode ser verdadeira quando a afirmação original também é verdadeira. | Correta. A primeira condição nega a inexistência; a segunda nega a existência, e a disjunção nega a conjunção externa. | Incorreta. São os membros positivos em ordem invertida; permutar a ordem não produz a negação lógica desejada.",
+              "explicacoes": "Escreva ¬∃x(A∧¬V)∧∃x(V∧¬A). Negando o conectivo externo e os membros, resulta ∃x(A∧¬V)∨∀x(V→A). As duas condições não precisam ocorrer juntas. Desafio: Existe oficina autorizada e vistoriada.",
+              "metodologia": "Referência Q-REAL-RAC-L01-0001; calibração Q-REAL-RAC-L04-0002; aplicacao: Aplicar em contexto inédito.",
+              "dificuldade": "Demanda editorial: Aplicar em contexto inédito; Escolher procedimento válido em contexto inadequado. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3200; triagem cumulativa condicionada ao CI.",
+              "curriculo": "RAC-05-005 — Problemas com afirmações e negações em provas; Traduza frases para fórmulas, delimite o alcance de NÃO e negue a estrutura externa."
+            },
+            "resolucaoIndependente": "16 modelos de dois elementos; única D.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referências do plano: Q-REAL-RAC-L01-0001; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-05-005: Traduza frases para fórmulas, delimite o alcance de NÃO e negue a estrutura externa.",
+            "solucaoDesafio": "Existe oficina autorizada e vistoriada.",
+            "revisor": "Revisão editorial interna por ChatGPT; checagem computacional e derivação; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-05-03",
+          "id": "Q-RAC-05-002-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "8 valorações; falsidade de H em VVF e FFF.",
+              "distratores": "Correta. A bicondicional é verdadeira também em FF; com r falso, as duas possibilidades de igualdade produzem a falsidade de H. | Incorreta. Rejeitar a equivalência excluiria indevidamente FFF ou VVF, precisamente as duas valorações que falsificam a condicional.",
+              "explicacoes": "A implicação só falha com antecedente verdadeiro e consequente falso. O antecedente p↔q exige igualdade, tanto VV quanto FF. Distribuir ¬r sobre os dois casos dá a fórmula apresentada. Desafio: Duas: VVF e FFF.",
+              "metodologia": "Referência Q-REAL-RAC-L07-0001; calibração Q-REAL-RAC-L01-0004; condicoes: Analisar condições, limites ou casos-limite.",
+              "dificuldade": "Demanda editorial: Analisar condições, limites ou casos-limite; Omitir condição necessária ou generalizar exceção. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3200; triagem cumulativa condicionada ao CI.",
+              "curriculo": "RAC-05-002 — Negação de condicionais e bicondicionais; ¬(p→q)≡p∧¬q; ¬(p↔q)≡(p∧¬q)∨(¬p∧q)."
+            },
+            "resolucaoIndependente": "8 valorações; falsidade de H em VVF e FFF.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referências do plano: Q-REAL-RAC-L07-0001; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-05-002: ¬(p→q)≡p∧¬q; ¬(p↔q)≡(p∧¬q)∨(¬p∧q).",
+            "solucaoDesafio": "Duas: VVF e FFF.",
+            "revisor": "Revisão editorial interna por ChatGPT; checagem computacional e derivação; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-05-04",
+          "id": "Q-RAC-05-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "16 modelos; I e II verdadeiras, III falsa.",
+              "distratores": "Incorreta. I é verdadeira, mas II também segue da troca de quantificador e da negação da disjunção. | Incorreta. II procede, mas III exige duas falhas no mesmo elemento, condição mais forte que negar a conjunção. | Correta. As duas primeiras são identidades clássicas; a terceira troca indevidamente a disjunção de negações por conjunção. | Incorreta. Um domínio unitário com P verdadeiro e Q falso torna o lado esquerdo de III verdadeiro e o direito falso. | Incorreta. Incluir III é incorreto, pois a negação de P e Q exige pelo menos uma falha, não necessariamente duas.",
+              "explicacoes": "I troca o universal por existencial e nega a condicional. II troca existencial por universal e aplica De Morgan. III deveria usar ¬P∨¬Q; o caso P=V,Q=F refuta a equivalência. Desafio: ∃x(¬P∨¬Q).",
+              "metodologia": "Referência Q-REAL-RAC-L07-0005; calibração Q-REAL-RAC-L01-0004; afirmacoes: Julgar proposições parcialmente corretas.",
+              "dificuldade": "Demanda editorial: Julgar proposições parcialmente corretas; Aceitar proposição por apenas uma de suas partes. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3200; triagem cumulativa condicionada ao CI.",
+              "curriculo": "RAC-05-004 — Negação de todo, algum e nenhum; ¬∀x P(x)≡∃x ¬P(x); ¬∃x P(x)≡∀x ¬P(x)."
+            },
+            "resolucaoIndependente": "16 modelos; I e II verdadeiras, III falsa.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referências do plano: Q-REAL-RAC-L07-0005; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-05-004: ¬∀x P(x)≡∃x ¬P(x); ¬∃x P(x)≡∀x ¬P(x).",
+            "solucaoDesafio": "∃x(¬P∨¬Q).",
+            "revisor": "Revisão editorial interna por ChatGPT; checagem computacional e derivação; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-05-05",
+          "id": "Q-RAC-05-001-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "8 valorações; somente A equivale.",
+              "distratores": "Correta. A ausência de assinatura deve coexistir com a falha de pelo menos um requisito da conjunção interna. | Incorreta. Essa disjunção admite minuta assinada com prazo descumprido, situação que garante a verdade da frase original. | Incorreta. Exigir ambas as falhas internas é excessivo, pois um único requisito ausente já falsifica a conjunção. | Incorreta. A assinatura verdadeira garante a disjunção original independentemente de qualquer valor do prazo e do parecer. | Incorreta. A conjunção interna verdadeira garante a frase original, mesmo com ausência de assinatura na minuta.",
+              "explicacoes": "Com m,p,t, a declaração é m∨(p∧t). Sua negação é ¬m∧(¬p∨¬t). A primeira falha é obrigatória, mas as duas últimas podem ocorrer isoladamente ou juntas. Desafio: ¬m∨(¬p∧¬t).",
+              "metodologia": "Referência Q-REAL-RAC-L01-0001; calibração Q-REAL-RAC-L01-0004; interpretacao: Interpretar efeitos ou detalhes discretos.",
+              "dificuldade": "Demanda editorial: Interpretar efeitos ou detalhes discretos; Confundir informação necessária e conclusão autorizada. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3200; triagem cumulativa condicionada ao CI.",
+              "curriculo": "RAC-05-001 — Negação de conjunção e disjunção; Leis de De Morgan: ¬(p∧q)≡¬p∨¬q; ¬(p∨q)≡¬p∧¬q."
+            },
+            "resolucaoIndependente": "8 valorações; somente A equivale.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referências do plano: Q-REAL-RAC-L01-0001; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-05-001: Leis de De Morgan: ¬(p∧q)≡¬p∨¬q; ¬(p∨q)≡¬p∧¬q.",
+            "solucaoDesafio": "¬m∨(¬p∧¬t).",
+            "revisor": "Revisão editorial interna por ChatGPT; checagem computacional e derivação; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-05-06",
+          "id": "Q-RAC-05-003-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "16 matrizes binárias; somente E equivale.",
+              "distratores": "Incorreta. As duas partes são incompatíveis, pois ter algum teste em cada local exige pelo menos um par testado. | Incorreta. Uma coluna vazia não impede a outra de estar completa, mantendo verdadeiros ambos os requisitos originais. | Incorreta. Cada linha pode ter uma falha enquanto a mesma outra amostra permanece testada em todos os locais. | Incorreta. A conjunção é excessiva: testes somente na diagonal falham na condição original sem que haja linha vazia. | Correta. A disjunção das duas falhas reproduz exatamente a troca dos quantificadores aninhados e a negação externa.",
+              "explicacoes": "Negue separadamente os membros: ∃l∀a¬T e ∀a∃l¬T. A negação da conjunção os une por ou. Uma linha vazia ou ausência de coluna completa é suficiente. Desafio: Não, nenhuma amostra foi testada em ambos os locais.",
+              "metodologia": "Referência Q-REAL-RAC-L06-0002; calibração Q-REAL-RAC-L04-0002; integracao: Integrar conceitos em etapas.",
+              "dificuldade": "Demanda editorial: Integrar conceitos em etapas; Aplicar regra correta na ordem ou base errada. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3200; triagem cumulativa condicionada ao CI.",
+              "curriculo": "RAC-05-003 — Quantificadores universal e existencial; ∀x P(x): todos satisfazem P. ∃x P(x): há ao menos um. O domínio é essencial."
+            },
+            "resolucaoIndependente": "16 matrizes binárias; somente E equivale.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referências do plano: Q-REAL-RAC-L06-0002; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-05-003: ∀x P(x): todos satisfazem P. ∃x P(x): há ao menos um. O domínio é essencial.",
+            "solucaoDesafio": "Não, nenhuma amostra foi testada em ambos os locais.",
+            "revisor": "Revisão editorial interna por ChatGPT; checagem computacional e derivação; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-05-07",
+          "id": "Q-RAC-05-005-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "8 valorações, 3 modelos com ¬r e p∨q.",
+              "distratores": "Incorreta. A disjunção admite uma cobertura isolada e a condição de falsidade obriga a ausência de comunicado. | Correta. A dupla negação recupera a conjunção interna, exigindo r falso e pelo menos um disjunto verdadeiro. | Incorreta. Com r verdadeiro, o fator negado é falso e a declaração original seria verdadeira, contrariando a hipótese. | Incorreta. As duas coberturas falsas tornam a disjunção falsa e, consequentemente, a declaração negada seria verdadeira. | Incorreta. A ausência de comunicado é necessária, porém a disjunção verdadeira também garante a existência de alguma cobertura.",
+              "explicacoes": "A falsidade de ¬X implica X verdadeiro. Assim (p∨q)∧¬r deve valer. Logo r é falso e ao menos uma das duas coberturas existe, sem necessidade de ambas. Desafio: Verdadeiro.",
+              "metodologia": "Referência Q-REAL-RAC-L01-0001; calibração Q-REAL-RAC-L04-0002; caso: Resolver situação-problema e justificar escolha.",
+              "dificuldade": "Demanda editorial: Resolver situação-problema e justificar escolha; Escolher solução isolada sem considerar restrições. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3200; triagem cumulativa condicionada ao CI.",
+              "curriculo": "RAC-05-005 — Problemas com afirmações e negações em provas; Traduza frases para fórmulas, delimite o alcance de NÃO e negue a estrutura externa."
+            },
+            "resolucaoIndependente": "8 valorações, 3 modelos com ¬r e p∨q.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referências do plano: Q-REAL-RAC-L01-0001; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-05-005: Traduza frases para fórmulas, delimite o alcance de NÃO e negue a estrutura externa.",
+            "solucaoDesafio": "Verdadeiro.",
+            "revisor": "Revisão editorial interna por ChatGPT; checagem computacional e derivação; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-06-01",
+          "id": "Q-RAC-06-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "8 valorações; único modelo VVF.",
+              "distratores": "Incorreta. Negar r não equivale a negar a disjunção q∨r, de modo que não autoriza esse modus tollens. | Incorreta. A segunda premissa fixa r como falso, o que impede essa conclusão em qualquer modelo das premissas. | Incorreta. p é premissa explícita; a recíproca da condicional não constitui inferência legítima a partir do consequente. | Correta. Modus ponens fornece q∨r; a segunda premissa elimina r e o silogismo disjuntivo fornece q. | Incorreta. A disjunção obtida não fornece ambos os membros; r é expressamente falso por uma das premissas.",
+              "explicacoes": "Aplique modus ponens a p e à primeira regra, obtendo q∨r. Como r é falso, a disjunção só permanece verdadeira se q for verdadeiro. Trata-se de silogismo disjuntivo. Desafio: Não: p=V,q=F,r=V é contraexemplo.",
+              "metodologia": "Referência Q-REAL-RAC-L01-0009; calibração Q-REAL-RAC-L04-0002; diferenciacao: Diferenciar conceitos próximos.",
+              "dificuldade": "Demanda editorial: Diferenciar conceitos próximos; Confundir atributos de conceitos semelhantes. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3200; triagem cumulativa condicionada ao CI.",
+              "curriculo": "RAC-06-001 — Premissas, conclusão e estrutura argumentativa; Argumento: conjunto de premissas apresentadas para justificar uma conclusão."
+            },
+            "resolucaoIndependente": "8 valorações; único modelo VVF.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referências do plano: Q-REAL-RAC-L01-0009; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-06-001: Argumento: conjunto de premissas apresentadas para justificar uma conclusão.",
+            "solucaoDesafio": "Não: p=V,q=F,r=V é contraexemplo.",
+            "revisor": "Revisão editorial interna por ChatGPT; checagem computacional e derivação; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-06-02",
+          "id": "Q-RAC-06-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "8 valorações; nenhum modelo com p verdadeiro.",
+              "distratores": "Incorreta. Validade é propriedade da forma argumentativa, não da confirmação factual posterior de uma das proposições. | Incorreta. Com p verdadeiro, q e r precisariam ser verdadeiros pelas duas regras, contradizendo a terceira premissa. | Correta. A cadeia preserva verdade, logo a conclusão falsa revela que as premissas não eram todas verdadeiras. | Incorreta. Solidez exige validade e verdade efetiva de todas as premissas; uma premissa falsa impede esse segundo requisito. | Incorreta. Basta uma falha; p=q=r verdadeiros, por exemplo, mantêm ambas as implicações verdadeiras e falsificam apenas ¬r.",
+              "explicacoes": "De p→q e q→r segue p→r; por modus tollens com ¬r, conclui-se ¬p. A conclusão factual falsa implica ao menos uma premissa falsa, sem invalidar a forma. Desafio: q→r.",
+              "metodologia": "Referência Q-REAL-RAC-L01-0007; calibração Q-REAL-RAC-L01-0004; aplicacao: Aplicar em contexto inédito.",
+              "dificuldade": "Demanda editorial: Aplicar em contexto inédito; Escolher procedimento válido em contexto inadequado. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3200; triagem cumulativa condicionada ao CI.",
+              "curriculo": "RAC-06-002 — Validade versus verdade factual; Validade é preservação necessária de verdade: premissas verdadeiras implicam conclusão verdadeira."
+            },
+            "resolucaoIndependente": "8 valorações; nenhum modelo com p verdadeiro.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referências do plano: Q-REAL-RAC-L01-0007; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-06-002: Validade é preservação necessária de verdade: premissas verdadeiras implicam conclusão verdadeira.",
+            "solucaoDesafio": "q→r.",
+            "revisor": "Revisão editorial interna por ChatGPT; checagem computacional e derivação; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-06-03",
+          "id": "Q-RAC-06-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "16 valorações; nenhuma com premissas verdadeiras e s verdadeiro.",
+              "distratores": "Correta. q falso torna a conjunção falsa independentemente de r; dois passos de modus tollens fornecem ¬p e ¬s. | Incorreta. A ausência de informação sobre r não impede a inferência, pois q falso já determina a falsidade do consequente composto.",
+              "explicacoes": "De ¬q segue ¬(q∧r). Modus tollens em p→(q∧r) fornece ¬p, e o mesmo procedimento em s→p fornece ¬s. Não é preciso determinar r. Desafio: Não: p=q=r=s=V é contraexemplo.",
+              "metodologia": "Referência Q-REAL-RAC-L01-0003; calibração Q-REAL-RAC-L04-0002; condicoes: Analisar condições, limites ou casos-limite.",
+              "dificuldade": "Demanda editorial: Analisar condições, limites ou casos-limite; Omitir condição necessária ou generalizar exceção. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3200; triagem cumulativa condicionada ao CI.",
+              "curriculo": "RAC-06-003 — Modus ponens e modus tollens; Modus ponens: p→q, p ⊢ q. Modus tollens: p→q, ¬q ⊢ ¬p."
+            },
+            "resolucaoIndependente": "16 valorações; nenhuma com premissas verdadeiras e s verdadeiro.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referências do plano: Q-REAL-RAC-L01-0003; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-06-003: Modus ponens: p→q, p ⊢ q. Modus tollens: p→q, ¬q ⊢ ¬p.",
+            "solucaoDesafio": "Não: p=q=r=s=V é contraexemplo.",
+            "revisor": "Revisão editorial interna por ChatGPT; checagem computacional e derivação; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-06-04",
+          "id": "Q-RAC-06-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "8 valorações por argumento; FVF e FVV refutam I e II.",
+              "distratores": "Incorreta. Ambas admitem contraexemplos: q verdadeiro não obriga p, e r verdadeiro é compatível com p falso. | Incorreta. III é válida, mas I afirma indevidamente o antecedente a partir do consequente obtido por silogismo disjuntivo. | Incorreta. II permite p falso, q e r verdadeiros, portanto suas premissas podem ser verdadeiras com conclusão falsa. | Incorreta. Os dois primeiros esquemas possuem contraexemplos explícitos; a validade do terceiro não altera os resultados individuais. | Correta. Somente III encadeia dois modus tollens, primeiro obtendo ¬p e depois ¬r, sem inverter implicações.",
+              "explicacoes": "I é refutada por F,V,F. II é refutada por F,V,V. III permite obter ¬p a partir de ¬q e depois ¬r a partir de ¬p. Apenas a terceira preserva verdade. Desafio: p=F,q=V.",
+              "metodologia": "Referência Q-REAL-RAC-L01-0009; calibração Q-REAL-RAC-L01-0004; afirmacoes: Julgar proposições parcialmente corretas.",
+              "dificuldade": "Demanda editorial: Julgar proposições parcialmente corretas; Aceitar proposição por apenas uma de suas partes. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3200; triagem cumulativa condicionada ao CI.",
+              "curriculo": "RAC-06-004 — Falácias de afirmação do consequente e negação do antecedente; Afirmação do consequente: p→q, q ⊬ p. Negação do antecedente: p→q, ¬p ⊬ ¬q."
+            },
+            "resolucaoIndependente": "8 valorações por argumento; FVF e FVV refutam I e II.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Referências do plano: Q-REAL-RAC-L01-0009; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-06-004: Afirmação do consequente: p→q, q ⊬ p. Negação do antecedente: p→q, ¬p ⊬ ¬q.",
+            "solucaoDesafio": "p=F,q=V.",
+            "revisor": "Revisão editorial interna por ChatGPT; checagem computacional e derivação; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-06-05",
+          "id": "Q-RAC-06-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "16 valorações; único contraexemplo VFVF.",
+              "distratores": "Incorreta. q verdadeiro e s falso violam a segunda premissa, mesmo que a conclusão seja de fato falsa. | Incorreta. p falso faz ¬p verdadeira, portanto a valoração não constitui contraexemplo mesmo satisfazendo as três premissas. | Correta. As duas implicações e ¬s são verdadeiras, enquanto ¬p é falsa, caracterizando exatamente um contraexemplo. | Incorreta. p verdadeiro e os dois disjuntos falsos tornam a primeira premissa falsa, impedindo o contraexemplo desejado. | Incorreta. s verdadeiro falsifica a terceira premissa, independentemente de a conclusão estar falsa e as implicações satisfeitas.",
+              "explicacoes": "Para falsificar ¬p, p deve ser verdadeiro. ¬s força s falso; q→s força q falso; a primeira regra com p verdadeiro exige r verdadeiro. Logo VFVF é o único modelo contrário. Desafio: Verdadeiro.",
+              "metodologia": "Referência Q-REAL-RAC-L01-0007; calibração Q-REAL-RAC-L01-0004; interpretacao: Interpretar efeitos ou detalhes discretos.",
+              "dificuldade": "Demanda editorial: Interpretar efeitos ou detalhes discretos; Confundir informação necessária e conclusão autorizada. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3200; triagem cumulativa condicionada ao CI.",
+              "curriculo": "RAC-06-005 — Testes de validade por contraexemplo; Contraexemplo de validade = premissas todas V e conclusão F na mesma atribuição."
+            },
+            "resolucaoIndependente": "16 valorações; único contraexemplo VFVF.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referências do plano: Q-REAL-RAC-L01-0007; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-06-005: Contraexemplo de validade = premissas todas V e conclusão F na mesma atribuição.",
+            "solucaoDesafio": "Verdadeiro.",
+            "revisor": "Revisão editorial interna por ChatGPT; checagem computacional e derivação; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-06-06",
+          "id": "Q-RAC-06-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "16 valorações; único modelo VFFF.",
+              "distratores": "Correta. Os dois passos negam r e depois p∧q; p verdadeiro elimina ¬p, restando ¬q. | Incorreta. Se p e q fossem ambos verdadeiros, a primeira regra obrigaria r verdadeiro, contrariando o modus tollens. | Incorreta. A negação da conjunção é uma disjunção de negações; p é expressamente uma premissa verdadeira. | Incorreta. O antecedente exige também q; p isolado não autoriza aplicar modus ponens à condicional composta. | Incorreta. A premissa ¬s exclui s verdadeiro e a cadeia começa com uma conjunção, não apenas p.",
+              "explicacoes": "De r→s e ¬s, segue ¬r. De (p∧q)→r e ¬r, segue ¬(p∧q), ou ¬p∨¬q. Com p verdadeiro, o silogismo disjuntivo conclui ¬q. Desafio: ¬p∨¬q.",
+              "metodologia": "Referência Q-REAL-RAC-L01-0009; calibração Q-REAL-RAC-L04-0002; integracao: Integrar conceitos em etapas.",
+              "dificuldade": "Demanda editorial: Integrar conceitos em etapas; Aplicar regra correta na ordem ou base errada. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3200; triagem cumulativa condicionada ao CI.",
+              "curriculo": "RAC-06-001 — Premissas, conclusão e estrutura argumentativa; Argumento: conjunto de premissas apresentadas para justificar uma conclusão."
+            },
+            "resolucaoIndependente": "16 valorações; único modelo VFFF.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referências do plano: Q-REAL-RAC-L01-0009; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-06-001: Argumento: conjunto de premissas apresentadas para justificar uma conclusão.",
+            "solucaoDesafio": "¬p∨¬q.",
+            "revisor": "Revisão editorial interna por ChatGPT; checagem computacional e derivação; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-06-07",
+          "id": "Q-RAC-06-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "8 valorações por argumento; B refutado por VVF.",
+              "distratores": "Incorreta. Somente A contém a cadeia até r que autoriza o retrocesso por modus tollens; B não contém essa conexão. | Incorreta. Um consequente comum não conecta logicamente os dois antecedentes; B admite p e q verdadeiros, r falso. | Incorreta. A validade independe de comprovação factual; A é uma inferência dedutiva válida em qualquer valoração admissível. | Correta. A não admite contraexemplo, enquanto B admite p=q=V,r=F, independentemente da conclusão em um caso particular. | Incorreta. Verdade da conclusão não garante validade nem verdade das premissas, requisitos cumulativos para a solidez do argumento.",
+              "explicacoes": "A permite p→r por encadeamento e ¬p por modus tollens. B é refutado por VVF: ambas as implicações e ¬r são verdadeiras, mas ¬p é falsa. Desafio: p=q=V,r=F.",
+              "metodologia": "Referência Q-REAL-RAC-L01-0007; calibração Q-REAL-RAC-L01-0004; caso: Resolver situação-problema e justificar escolha.",
+              "dificuldade": "Demanda editorial: Resolver situação-problema e justificar escolha; Escolher solução isolada sem considerar restrições. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3200; triagem cumulativa condicionada ao CI.",
+              "curriculo": "RAC-06-002 — Validade versus verdade factual; Validade é preservação necessária de verdade: premissas verdadeiras implicam conclusão verdadeira."
+            },
+            "resolucaoIndependente": "8 valorações por argumento; B refutado por VVF.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referências do plano: Q-REAL-RAC-L01-0007; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-06-002: Validade é preservação necessária de verdade: premissas verdadeiras implicam conclusão verdadeira.",
+            "solucaoDesafio": "p=q=V,r=F.",
+            "revisor": "Revisão editorial interna por ChatGPT; checagem computacional e derivação; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-070",
+      "disciplina": "mat",
+      "modulos": [
+        "RAC-07",
+        "RAC-08"
+      ],
+      "arquivos": [
+        "disciplinas/mat/js/data/expansao-2f/dif-070.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-RAC-07-01",
+          "id": "Q-RAC-07-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Enumeração extensional de conjuntos e potência.",
+              "distratores": "Incorreta. Isso exige A⊆B, mas o elemento {1} pertence a A e não pertence a B. | Incorreta. B inteiro não está entre os três elementos listados de A; seus elementos não devem ser confundidos com ele. | Correta. O número 1 pertence a A e o conjunto unitário aparece explicitamente como outro elemento desse conjunto. | Incorreta. O vazio está explicitamente na enumeração dos elementos de A, portanto a relação de pertinência é verdadeira. | Incorreta. B pertence a P(B), mas B não é elemento de A, refutando a inclusão proposta.",
+              "explicacoes": "A pertinência examina elementos da lista, enquanto inclusão examina cada elemento de um conjunto. {1} aparece na lista A e seu único elemento 1 também aparece; as duas relações valem. Desafio: Quatro.",
+              "metodologia": "Referência Q-REAL-RAC-L01-0004; calibração Q-REAL-RAC-L01-0004; diferenciacao: Diferenciar conceitos próximos.",
+              "dificuldade": "Demanda editorial: Diferenciar conceitos próximos; Confundir atributos de conceitos semelhantes. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3200; triagem cumulativa condicionada ao CI.",
+              "curriculo": "RAC-07-001 — Elementos, conjuntos e subconjuntos; A⊆B significa que cada elemento de A também pertence a B; A∈B significa que A é um elemento de B."
+            },
+            "resolucaoIndependente": "Enumeração extensional de conjuntos e potência.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referências do plano: Q-REAL-RAC-L01-0004; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-07-001: A⊆B significa que cada elemento de A também pertence a B; A∈B significa que A é um elemento de B.",
+            "solucaoDesafio": "Quatro.",
+            "revisor": "Revisão editorial interna por ChatGPT; checagem computacional e derivação; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-07-02",
+          "id": "Q-RAC-07-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Regiões 23,12,31,24; selecionadas 27.",
+              "distratores": "Correta. As regiões somente A e somente B somam 35; excluir oito fichas dessa seleção deixa 27. | Incorreta. Esse é o total com exatamente uma marca antes da exclusão dos oito defeitos, não o total final. | Incorreta. Resulta de descontar oito da união de 66, incluindo indevidamente as 31 fichas com ambas as marcas. | Incorreta. A união inclui também a interseção e não desconta os defeitos, divergindo em dois pontos da regra. | Incorreta. Doze menos oito considera somente a região exclusiva de B, esquecendo as 23 fichas da região exclusiva de A.",
+              "explicacoes": "Apenas A: 54−31=23. Apenas B: 43−31=12. A diferença simétrica totaliza 35. Após retirar oito fichas dessa região, restam 27; a união de 66 é outra quantidade. Desafio: 24.",
+              "metodologia": "Referência Q-REAL-RAC-L07-0006; calibração Q-REAL-RAC-L01-0004; aplicacao: Aplicar em contexto inédito.",
+              "dificuldade": "Demanda editorial: Aplicar em contexto inédito; Escolher procedimento válido em contexto inadequado. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3200; triagem cumulativa condicionada ao CI.",
+              "curriculo": "RAC-07-002 — União, interseção e diferença; A∩B={x:x∈A E x∈B}; A∪B={x:x∈A OU x∈B}; A−B={x:x∈A E x∉B}."
+            },
+            "resolucaoIndependente": "Regiões 23,12,31,24; selecionadas 27.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referências do plano: Q-REAL-RAC-L07-0006; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-07-002: A∩B={x:x∈A E x∈B}; A∪B={x:x∈A OU x∈B}; A−B={x:x∈A E x∉B}.",
+            "solucaoDesafio": "24.",
+            "revisor": "Revisão editorial interna por ChatGPT; checagem computacional e derivação; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-07-03",
+          "id": "Q-RAC-07-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "3 padrões de pertinência permitidos; identidade pontual.",
+              "distratores": "Correta. De Morgan dá interseção complementar vazia pela cobertura e união complementar total exatamente quando a interseção original é vazia. | Incorreta. A afirmação não confunde cobertura com partição; ela explicita a condição adicional necessária para os complementares cobrirem U.",
+              "explicacoes": "Aᶜ∩Bᶜ=(A∪B)ᶜ=∅. Por sua vez Aᶜ∪Bᶜ=(A∩B)ᶜ, igual a U se e somente se A∩B=∅. Cobertura não garante disjunção dos conjuntos originais. Desafio: ∅.",
+              "metodologia": "Referência Q-REAL-RAC-L01-0004; calibração Q-REAL-RAC-L01-0004; condicoes: Analisar condições, limites ou casos-limite.",
+              "dificuldade": "Demanda editorial: Analisar condições, limites ou casos-limite; Omitir condição necessária ou generalizar exceção. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3200; triagem cumulativa condicionada ao CI.",
+              "curriculo": "RAC-07-003 — Complementar de conjuntos; Se A⊆U, seu complementar Aᶜ contém os elementos de U que não pertencem a A."
+            },
+            "resolucaoIndependente": "3 padrões de pertinência permitidos; identidade pontual.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referências do plano: Q-REAL-RAC-L01-0004; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-07-003: Se A⊆U, seu complementar Aᶜ contém os elementos de U que não pertencem a A.",
+            "solucaoDesafio": "∅.",
+            "revisor": "Revisão editorial interna por ChatGPT; checagem computacional e derivação; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-07-04",
+          "id": "Q-RAC-07-005-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Regiões 4,8,6,7 em B; exterior de B não restrito.",
+              "distratores": "Incorreta. I procede, mas II também vale, pois a região de B externa a A e C tem sete elementos. | Correta. As duas contagens são determinadas; C ainda pode conter elementos externos a B, tornando III não necessária. | Incorreta. II é verdadeira, porém a informação sobre a interseção não impõe que todos os elementos de C estejam em B. | Incorreta. Um dos quinze elementos externos a B pode pertencer a C sem modificar nenhum dos números apresentados. | Incorreta. Incluir III transforma dados sobre interseções em inclusão total de C, não estabelecida pelas hipóteses do problema.",
+              "explicacoes": "A⊆B garante que a região B∩C fora de A tem 10−4=6. A região B fora de A∪C tem 25−(12+10−4)=7. A pertinência a C fora de B não é determinada. Desafio: 8.",
+              "metodologia": "Referência Q-REAL-RAC-L07-0002; calibração Q-REAL-RAC-L01-0004; afirmacoes: Julgar proposições parcialmente corretas.",
+              "dificuldade": "Demanda editorial: Julgar proposições parcialmente corretas; Aceitar proposição por apenas uma de suas partes. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3200; triagem cumulativa condicionada ao CI.",
+              "curriculo": "RAC-07-005 — Problemas com quantificadores e contagem de elementos; Para dois conjuntos finitos, |A∪B|=|A|+|B|−|A∩B|."
+            },
+            "resolucaoIndependente": "Regiões 4,8,6,7 em B; exterior de B não restrito.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referências do plano: Q-REAL-RAC-L07-0002; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-07-005: Para dois conjuntos finitos, |A∪B|=|A|+|B|−|A∩B|.",
+            "solucaoDesafio": "8.",
+            "revisor": "Revisão editorial interna por ChatGPT; checagem computacional e derivação; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-07-05",
+          "id": "Q-RAC-07-004-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Regiões 14,13,10,11,8,6,5; diferença 12.",
+              "distratores": "Correta. As três regiões exclusivas somam 37 e as regiões de exatamente duas somam 25; a diferença é 12. | Incorreta. Os pares exclusivos são 11, 8 e 6; subtrair a tripla de cada interseção é indispensável para a contagem. | Incorreta. Esse valor não resulta da diferença de 37 exclusivos e 25 duplos obtidos pelas regiões disjuntas. | Incorreta. Contar os pares sem descontar a tripla de cada um distorce o número de membros em exatamente duas categorias. | Incorreta. A soma dos exclusivos deve corrigir as interseções pares e repor a tripla; não é uma diferença de 33.",
+              "explicacoes": "Exatamente duas: 11+8+6=25. Exclusivas: 38−16−13+5=14; 35−16−11+5=13; 29−13−11+5=10. Total 37. Diferença 12. Desafio: 30.",
+              "metodologia": "Referência Q-REAL-RAC-L02-0005; calibração Q-REAL-RAC-L01-0004; interpretacao: Interpretar efeitos ou detalhes discretos.",
+              "dificuldade": "Demanda editorial: Interpretar efeitos ou detalhes discretos; Confundir informação necessária e conclusão autorizada. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3200; triagem cumulativa condicionada ao CI.",
+              "curriculo": "RAC-07-004 — Diagramas de Venn com duas e três classes; Um diagrama de Venn com três classes possui oito regiões quando se inclui a área externa aos três conjuntos."
+            },
+            "resolucaoIndependente": "Regiões 14,13,10,11,8,6,5; diferença 12.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referências do plano: Q-REAL-RAC-L02-0005; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-07-004: Um diagrama de Venn com três classes possui oito regiões quando se inclui a área externa aos três conjuntos.",
+            "solucaoDesafio": "30.",
+            "revisor": "Revisão editorial interna por ChatGPT; checagem computacional e derivação; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-07-06",
+          "id": "Q-RAC-07-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "16 máscaras; duas extremas excluídas.",
+              "distratores": "Incorreta. As dezesseis escolhas incluem X=B e X=A, que violam as condições estritas do enunciado. | Incorreta. Excluir apenas uma das escolhas extremas conserva um subconjunto que o comando expressamente proíbe na contagem. | Correta. Quatro elementos livres geram dezesseis escolhas, das quais se excluem exatamente a vazia e a completa. | Incorreta. Os subconjuntos com um, dois ou três elementos adicionais somam 4+6+4, não doze escolhas distintas. | Incorreta. Oito corresponde a três elementos livres; aqui A menos B tem quatro elementos disponíveis para a seleção.",
+              "explicacoes": "Os dois membros de B são obrigatórios, e cada um dos quatro restantes pode entrar ou não. Há 2⁴=16 subconjuntos; excluem-se os extremos X=B e X=A. Restam 14. Desafio: 4.",
+              "metodologia": "Referência Q-REAL-RAC-L01-0004; calibração Q-REAL-RAC-L01-0004; integracao: Integrar conceitos em etapas.",
+              "dificuldade": "Demanda editorial: Integrar conceitos em etapas; Aplicar regra correta na ordem ou base errada. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3200; triagem cumulativa condicionada ao CI.",
+              "curriculo": "RAC-07-001 — Elementos, conjuntos e subconjuntos; A⊆B significa que cada elemento de A também pertence a B; A∈B significa que A é um elemento de B."
+            },
+            "resolucaoIndependente": "16 máscaras; duas extremas excluídas.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referências do plano: Q-REAL-RAC-L01-0004; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-07-001: A⊆B significa que cada elemento de A também pertence a B; A∈B significa que A é um elemento de B.",
+            "solucaoDesafio": "4.",
+            "revisor": "Revisão editorial interna por ChatGPT; checagem computacional e derivação; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-07-07",
+          "id": "Q-RAC-07-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "A∪B 80; C compartilhada 23; total 70.",
+              "distratores": "Correta. As 57 peças de A∪B sem C e as treze somente C formam regiões disjuntas, somando setenta. | Incorreta. Essa quantidade conta somente a primeira região e omite as treze peças que têm exclusivamente C. | Incorreta. A interseção de C com A∪B tem 23 elementos, impondo regiões de tamanhos 57 e 13. | Incorreta. Essa quantidade inclui peças de regiões sobrepostas que devem ser rejeitadas quando C coexiste com outro selo. | Incorreta. Esse é o tamanho da união de todos os selos, incluindo as 23 peças de C com outro selo.",
+              "explicacoes": "|A∪B|=80. Sua interseção com C tem 17+14−8=23. A parte sem C tem 57, somente C tem 36−23=13. São disjuntas; total 70. Desafio: 7.",
+              "metodologia": "Referência Q-REAL-RAC-L07-0006; calibração Q-REAL-RAC-L01-0004; caso: Resolver situação-problema e justificar escolha.",
+              "dificuldade": "Demanda editorial: Resolver situação-problema e justificar escolha; Escolher solução isolada sem considerar restrições. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3200; triagem cumulativa condicionada ao CI.",
+              "curriculo": "RAC-07-002 — União, interseção e diferença; A∩B={x:x∈A E x∈B}; A∪B={x:x∈A OU x∈B}; A−B={x:x∈A E x∉B}."
+            },
+            "resolucaoIndependente": "A∪B 80; C compartilhada 23; total 70.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referências do plano: Q-REAL-RAC-L07-0006; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-07-002: A∩B={x:x∈A E x∈B}; A∪B={x:x∈A OU x∈B}; A−B={x:x∈A E x∉B}.",
+            "solucaoDesafio": "7.",
+            "revisor": "Revisão editorial interna por ChatGPT; checagem computacional e derivação; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-08-01",
+          "id": "Q-RAC-08-004-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "5 regras testadas em 3 linhas; 2b−a; x=19.",
+              "distratores": "Incorreta. A soma na primeira linha seria dez, não onze; a hipótese já falha no primeiro exemplo. | Incorreta. A diferença na primeira linha é quatro; ela é o incremento, não a terceira entrada observada. | Incorreta. Dobrar sete e somar três produz dezessete, divergindo do onze fornecido na primeira linha da matriz. | Correta. A regra 2b−a mantém a diferença da linha, reproduz os três exemplos e fornece dezenove na última. | Incorreta. O produto de três e sete é vinte e um, incompatível com a terceira entrada conhecida da matriz.",
+              "explicacoes": "As linhas satisfazem c=2b−a, que prolonga a PA iniciada por a,b. As diferenças são 4,3,6 nas linhas conhecidas e 7 na última, portanto x=12+7=19. Desafio: 2.",
+              "metodologia": "Referência Q-REAL-RAC-L04-0006; calibração Q-REAL-RAC-L04-0002; diferenciacao: Diferenciar conceitos próximos.",
+              "dificuldade": "Demanda editorial: Diferenciar conceitos próximos; Confundir atributos de conceitos semelhantes. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3200; triagem cumulativa condicionada ao CI.",
+              "curriculo": "RAC-08-004 — Regularidades em quadros e matrizes; Matrizes lógicas são problemas de regularidade em que uma regra vincula entradas de linhas ou colunas."
+            },
+            "resolucaoIndependente": "5 regras testadas em 3 linhas; 2b−a; x=19.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referências do plano: Q-REAL-RAC-L04-0006; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-08-004: Matrizes lógicas são problemas de regularidade em que uma regra vincula entradas de linhas ou colunas.",
+            "solucaoDesafio": "2.",
+            "revisor": "Revisão editorial interna por ChatGPT; checagem computacional e derivação; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-08-02",
+          "id": "Q-RAC-08-005-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Diferenças 3,5,7,9,11,13; demais famílias falham.",
+              "distratores": "Incorreta. Repetir o incremento nove não conserva a progressão de diferenças, que aumenta duas unidades a cada passo. | Incorreta. O primeiro incremento seria doze, mas a progressão de diferenças exige onze imediatamente após o incremento nove. | Correta. Os incrementos onze e treze prolongam a PA das diferenças, produzindo sucessivamente os valores 39 e 52. | Incorreta. Duplicar sucessivamente não reproduz os dados iniciais, pois quatro passaria a oito em vez de sete. | Incorreta. Duplicar e subtrair um produz sete inicialmente, mas depois produziria treze, divergindo do doze fornecido.",
+              "explicacoes": "Diferenças 3,5,7,9 têm razão 2; próximas 11 e 13. Fator fixo, alternância, duplicação menos um e incrementos quadrados falham em pelo menos uma transição conhecida. Logo 39 e 52. Desafio: 15.",
+              "metodologia": "Referência Q-REAL-RAC-L07-0008; calibração Q-REAL-RAC-L01-0004; aplicacao: Aplicar em contexto inédito.",
+              "dificuldade": "Demanda editorial: Aplicar em contexto inédito; Escolher procedimento válido em contexto inadequado. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3200; triagem cumulativa condicionada ao CI.",
+              "curriculo": "RAC-08-005 — Seleção da continuação logicamente consistente; Uma hipótese de padrão precisa ser coerente com todos os dados, não apenas com o último par."
+            },
+            "resolucaoIndependente": "Diferenças 3,5,7,9,11,13; demais famílias falham.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referências do plano: Q-REAL-RAC-L07-0008; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-08-005: Uma hipótese de padrão precisa ser coerente com todos os dados, não apenas com o último par.",
+            "solucaoDesafio": "15.",
+            "revisor": "Revisão editorial interna por ChatGPT; checagem computacional e derivação; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-08-03",
+          "id": "Q-RAC-08-001-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "100 posições verificadas; equações lineares asseguram unicidade global.",
+              "distratores": "Incorreta. A posição sete fornece quinze, porém o índice par exigiria k fracionário, proibido pela definição da sequência. | Correta. A equação dos termos pares não possui solução inteira positiva, restando somente a ocorrência na posição sete.",
+              "explicacoes": "Nos ímpares, 4k−1=15 dá k=4, posição 7. Nos pares, 31−3k=15 dá k=16/3, não inteiro. Assim existe uma única ocorrência em toda a sequência. Desafio: 12.",
+              "metodologia": "Referência Q-REAL-RAC-L07-0004; calibração Q-REAL-RAC-L04-0002; condicoes: Analisar condições, limites ou casos-limite.",
+              "dificuldade": "Demanda editorial: Analisar condições, limites ou casos-limite; Omitir condição necessária ou generalizar exceção. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3200; triagem cumulativa condicionada ao CI.",
+              "curriculo": "RAC-08-001 — Sequências aritméticas e relações alternadas; Sequência alternada utiliza regras distintas nas posições ímpares e nas pares."
+            },
+            "resolucaoIndependente": "100 posições verificadas; equações lineares asseguram unicidade global.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Referências do plano: Q-REAL-RAC-L07-0004; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-08-001: Sequência alternada utiliza regras distintas nas posições ímpares e nas pares.",
+            "solucaoDesafio": "12.",
+            "revisor": "Revisão editorial interna por ChatGPT; checagem computacional e derivação; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-08-04",
+          "id": "Q-RAC-08-002-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Termos 3,6,11,18,27,38,51.",
+              "distratores": "Correta. As diferenças aumentam de dois em dois e os cinco incrementos somam 35; as razões não são constantes. | Incorreta. I é verdadeira, mas III também, pois 3+3+5+7+9+11 resulta no sexto termo 38. | Incorreta. Crescimento regular das diferenças não implica razão constante; as razões 6/3 e 11/6 já refutam II. | Incorreta. III é verdadeira, porém II é falsa porque os dois primeiros quocientes consecutivos apresentam valores diferentes. | Incorreta. Incluir II confunde progressão aritmética das diferenças com multiplicação dos termos por um fator geométrico fixo.",
+              "explicacoes": "Os termos são 3,6,11,18,27,38. As diferenças 3,5,7,9,11 crescem de dois em dois. As razões 2 e 11/6 diferem. Assim I e III são verdadeiras, II falsa. Desafio: 51.",
+              "metodologia": "Referência Q-REAL-RAC-L07-0008; calibração Q-REAL-RAC-L04-0002; afirmacoes: Julgar proposições parcialmente corretas.",
+              "dificuldade": "Demanda editorial: Julgar proposições parcialmente corretas; Aceitar proposição por apenas uma de suas partes. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3200; triagem cumulativa condicionada ao CI.",
+              "curriculo": "RAC-08-002 — Sequências por diferenças e razões; Diferença a(n+1)−a(n) e razão a(n+1)/a(n) são testes diferentes de regularidade."
+            },
+            "resolucaoIndependente": "Termos 3,6,11,18,27,38,51.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referências do plano: Q-REAL-RAC-L07-0008; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-08-002: Diferença a(n+1)−a(n) e razão a(n+1)/a(n) são testes diferentes de regularidade.",
+            "solucaoDesafio": "51.",
+            "revisor": "Revisão editorial interna por ChatGPT; checagem computacional e derivação; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-08-05",
+          "id": "Q-RAC-08-003-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Iteração XD,ZC,DA,JX,RT.",
+              "distratores": "Incorreta. R está correto, porém D corresponderia a manter a segunda letra sem efetuar qualquer deslocamento acumulado. | Incorreta. A primeira letra é correta, mas E não corresponde ao recuo acumulado de dez posições partindo de D. | Incorreta. Z representa posição 26; a segunda letra deve chegar à posição 20 após redução módulo 26. | Correta. Os avanços somam vinte e os recuos dez; as reduções circulares produzem R e T, respectivamente. | Incorreta. H representa a posição oito, distinta da posição vinte obtida após os quatro recuos prescritos pela regra.",
+              "explicacoes": "Em quatro transições, avanço acumulado 20: 24+20=44, reduzido a 18=R. Recuo 10: 4−10=−6, reduzido a 20=T. O quinto par é RT. Desafio: ZC.",
+              "metodologia": "Referência Q-REAL-RAC-L04-0006; calibração Q-REAL-RAC-L04-0002; interpretacao: Interpretar efeitos ou detalhes discretos.",
+              "dificuldade": "Demanda editorial: Interpretar efeitos ou detalhes discretos; Confundir informação necessária e conclusão autorizada. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3200; triagem cumulativa condicionada ao CI.",
+              "curriculo": "RAC-08-003 — Padrões com letras, símbolos e códigos; A posição ordinal das letras pode traduzir um padrão textual em sequência numérica."
+            },
+            "resolucaoIndependente": "Iteração XD,ZC,DA,JX,RT.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Referências do plano: Q-REAL-RAC-L04-0006; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-08-003: A posição ordinal das letras pode traduzir um padrão textual em sequência numérica.",
+            "solucaoDesafio": "ZC.",
+            "revisor": "Revisão editorial interna por ChatGPT; checagem computacional e derivação; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-08-06",
+          "id": "Q-RAC-08-004-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Primeira linha k=10, z=35.",
+              "distratores": "Incorreta. Na linha sete, x vale quinze e z vale vinte e três, diferença oito abaixo do limite. | Incorreta. Na linha nove, x vale dezenove, logo a diferença é doze, ainda menor do que a exigida. | Correta. x vale 21 e z vale 35, diferença 14; as linhas anteriores apresentam diferenças menores que esse limite. | Incorreta. A diferença dezesseis satisfaz a condição, mas não é a primeira ocorrência, pois a linha dez já serve. | Incorreta. x vale dezessete e z vinte e sete, diferença dez, insuficiente para atingir o limite de quatorze.",
+              "explicacoes": "z=2y−x=4k−5. Então z−x=2k−6. A desigualdade 2k−6≥14 implica k≥10. Na primeira linha admissível, k=10 e z=35. Desafio: k=3.",
+              "metodologia": "Referência Q-REAL-RAC-L04-0006; calibração Q-REAL-RAC-L04-0002; integracao: Integrar conceitos em etapas.",
+              "dificuldade": "Demanda editorial: Integrar conceitos em etapas; Aplicar regra correta na ordem ou base errada. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3200; triagem cumulativa condicionada ao CI.",
+              "curriculo": "RAC-08-004 — Regularidades em quadros e matrizes; Matrizes lógicas são problemas de regularidade em que uma regra vincula entradas de linhas ou colunas."
+            },
+            "resolucaoIndependente": "Primeira linha k=10, z=35.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Referências do plano: Q-REAL-RAC-L04-0006; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-08-004: Matrizes lógicas são problemas de regularidade em que uma regra vincula entradas de linhas ou colunas.",
+            "solucaoDesafio": "k=3.",
+            "revisor": "Revisão editorial interna por ChatGPT; checagem computacional e derivação; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        },
+        {
+          "planoId": "2F-RAC-08-07",
+          "id": "Q-RAC-08-005-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 93.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "Primeiro bloco k=5, posição 9.",
+              "distratores": "Correta. No quinto bloco, vinte e oito supera vinte e cinco; os quatro blocos anteriores não satisfazem a desigualdade. | Incorreta. A posição onze corresponde ao sexto bloco, mas o cruzamento das duas progressões já ocorreu no quinto. | Incorreta. A posição treze pertence ao sétimo bloco e por isso não pode ser a primeira ocorrência do cruzamento. | Incorreta. A posição quinze pertence ao oitavo bloco e ignora a desigualdade já satisfeita no quinto bloco da sequência. | Incorreta. A posição dezessete pertence ao nono bloco, posterior ao primeiro par que satisfaz a condição de comparação.",
+              "explicacoes": "No bloco k, o ímpar é 5k+3 e o par é 45−4k. Exige-se 9k>42, então k≥5. A posição ímpar do quinto bloco é 2×5−1=9, com 28>25. Desafio: 3.",
+              "metodologia": "Referência Q-REAL-RAC-L07-0008; calibração Q-REAL-RAC-L01-0004; caso: Resolver situação-problema e justificar escolha.",
+              "dificuldade": "Demanda editorial: Resolver situação-problema e justificar escolha; Escolher solução isolada sem considerar restrições. Sem calibração empírica.",
+              "originalidade": "Enunciado próprio; Jaccard de tokens máximo entre propostas 0.3200; triagem cumulativa condicionada ao CI.",
+              "curriculo": "RAC-08-005 — Seleção da continuação logicamente consistente; Uma hipótese de padrão precisa ser coerente com todos os dados, não apenas com o último par."
+            },
+            "resolucaoIndependente": "Primeiro bloco k=5, posição 9.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Referências do plano: Q-REAL-RAC-L07-0008; comparação interna entre propostas; cumulativa pelo CI.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula RAC-08-005: Uma hipótese de padrão precisa ser coerente com todos os dados, não apenas com o último par.",
+            "solucaoDesafio": "3.",
+            "revisor": "Revisão editorial interna por ChatGPT; checagem computacional e derivação; sem revisão humana externa nem calibração psicométrica",
+            "data": "2026-12-12"
+          }
+        }
+      ]
     }
   ]
 }
