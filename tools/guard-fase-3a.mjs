@@ -9,6 +9,7 @@ export const BASE_3A = '668e0f6eb49acc918510a50d324bf1a28b33ff92';
 // 3A.6: autorização exata, checkpoint 775b64a596a4b0f84a4d3b842c8f39f298a2e35b.
 // 3A.7: autorização exata, checkpoint 3e44232b5c838179ff9f80bbdcd68a8dedc261cc.
 // 3A.8: autorização exata, checkpoint f68b490222d6e1f82b3945008025a790bc1b125d.
+// 3A.9: autorização exata, checkpoint 7c76aef9ff71d78ded95e1799d11e663b8781963.
 export const SHELL_3A = Object.freeze({
   "index.html": "81a1cc4d5391e0ffc5b9684161ef31a4cadd8623",
   "disciplinas/pt/index.html": "d3c1fc196fd4ec7560d12b91167201a5286b1d0c",
@@ -25,16 +26,17 @@ export const SHELL_3A = Object.freeze({
   "js/integrado/global-journey-page.js": "e7286ab75cee79f37092f44a9747481000b6e5fe",
   "README.md": "fb16d6b5ba0d2b07646e6c35d648a4521aba1bc7",
   "js/integrado/global-statistics.js": "361eddd5e5accbeca740973b30eb5faafa43d483",
-  "estatisticas-gerais.html": "74f390815292329d1115a8d7fee7a3385ce17d5a",
+  "estatisticas-gerais.html": "0b348f039099414ba1f6632357de4eb757bb6bf7",
   "css/estatisticas-gerais.css": "7cf5565ac43531e446a1029e45c908eb755cadf4",
-  "js/integrado/global-statistics-page.js": "d0b117c30703f5f85c9f85a881ea3f46837232dd",
+  "js/integrado/global-statistics-page.js": "4512ede011331e0c56e400bd347cc241fd6bf5c7",
   "js/integrado/exam-profiles.js": "bc82a29dbd5d4db01b9c2bd55816837d0f8df123",
   "js/integrado/exam-profile-coverage.js": "f0243c28e54b774d66fd8f3bb0f57aad1516d0fd",
   "js/integrado/general-simulation-generator.js": "84b5444cdba605c19f24804b0040f38565d5b2bd",
   "js/integrado/general-simulation-session.js": "3ab0770d3b7af18f62e112187aecc715c2060913",
-  "simulados-gerais.html": "2ac9e8191d107888229c75f41d39ccab55954cc3",
-  "css/simulados-gerais.css": "1c2528fd1624246d016e45f6e1060f8f0be17081",
-  "js/integrado/general-simulation-page.js": "5b71e4226b14f0b8faf1b0af62159598d06534e7"
+  "simulados-gerais.html": "ad8861eca3bc8d68eeff262f78e534d4b7fda58e",
+  "css/simulados-gerais.css": "85e38524057e84870e208c9ec2540252555bd66a",
+  "js/integrado/general-simulation-page.js": "a2cd0b3e880e67871b03db8396152bfb3e980be0",
+  "js/integrado/general-simulation-results.js": "e309ba7cb42f0a143baace43110441e126028130"
 });
 export function isAuthorizedShell3A(path) {
   if (!Object.hasOwn(SHELL_3A,path)) return false;

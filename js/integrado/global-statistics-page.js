@@ -1,3 +1,4 @@
+import {collectGeneralResultSummaries} from './general-simulation-results.js';
 import {readGlobalProgress,PROGRESS_SOURCES} from './global-progress.js';
 import {buildGlobalStatistics,totals,simulationTotals,filterAttempts,monthlyStats} from './global-statistics.js';
 import {DISCIPLINES} from '../config/disciplines.js';
@@ -39,13 +40,14 @@ function render(){
  const st=simulationTotals(sims);$('gs-sims-summary').textContent=known?fmt(st.count)+' simulados · '+fmt(st.correct)+'/'+fmt(st.total)+' acertos · '+pct(st.rate)+' de acertos ponderados pelas questões.':'Resultados indisponíveis.';
  $('gs-sims').innerHTML=table('Histórico dos simulados',['Disciplina','Data','Escopo','Acertos','Total','Taxa'],sims.slice(0,limit).map(s=>[esc(labels[s.discipline]),esc(new Date(s.at).toLocaleDateString('pt-BR')),esc(s.area||'—'),fmt(s.correct),fmt(s.total),pct(100*s.correct/s.total)]));
  $('gs-more').hidden=sims.length<=limit;
+ $('gs-general').innerHTML=table('Simulados gerais integrados',['Perfil','Data','Acertos','Erros','Em branco','Total','Taxa','Integração'],(model.general??[]).map(g=>[esc(g.profile),esc(new Date(g.at).toLocaleDateString('pt-BR')),fmt(g.correct),fmt(g.wrong),fmt(g.blank),fmt(g.total),pct(g.rate),g.complete?'Completa':'Parcial ou conflitante']));
  const legacy=filterAttempts(model.legacy,{discipline:f.discipline,moduleId:f.moduleId,difficulty:f.difficulty,origin:f.origin,from:f.from,to:f.to}),lt=totals(legacy);
  $('gs-quality').innerHTML='<p>'+fmt(lt.total)+' últimas respostas antigas verificáveis nesta seleção ('+fmt(lt.correct)+' corretas). Fora dos totais detalhados.</p>'+table('Ressalvas por disciplina',['Disciplina','Sem catálogo','Inválidos','Duplicados','Conflitos','Gabarito divergente','Resumos inválidos/conflitantes'],scope.map(r=>[esc(labels[r.id]),fmt(r.issues.unknown||0),fmt(r.issues.invalid||0),fmt((r.issues.duplicates||0)+(r.issues.simDuplicates||0)),fmt(r.issues.conflicts||0),fmt(r.issues.mismatch||0),fmt((r.issues.simInvalid||0)+(r.issues.simConflicts||0))]));
 }
 function storage(){try{return window.localStorage;}catch{return null;}}
 async function refresh(){
  if(running){again=true;return;}running=true;
- try{const p=await readGlobalProgress(storage()),sig=JSON.stringify(p);if(sig!==signature){model=await buildGlobalStatistics(p);signature=sig;updateModules();render();}}
+ try{const p=await readGlobalProgress(storage()),sig=JSON.stringify(p);if(sig!==signature){model=await buildGlobalStatistics(p);model.general=collectGeneralResultSummaries(p);signature=sig;updateModules();render();}}
  catch{$('gs-status').dataset.status='unavailable';$('gs-status').textContent='Não foi possível consolidar os dados. Registros originais preservados.';}
  finally{running=false;if(again){again=false;void refresh();}}
 }

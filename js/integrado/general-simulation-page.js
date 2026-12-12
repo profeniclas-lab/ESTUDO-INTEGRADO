@@ -1,3 +1,5 @@
+import {correctGeneralSimulation,groupResults,createGeneralResultRepository} from './general-simulation-results.js';
+import {commentOrNotice,originalAnswerLabel} from '../core/pedagogical-contract.js';
 import {getGeneralProfiles,proposeAdaptation,buildGenerationPlan,preflightGeneralSimulation,questionDependencies,SELECTION_PREFIX} from './general-simulation-generator.js';
 import {createSessionRepository,remainingMs,SESSION_PREFIX} from './general-simulation-session.js';
 import {loadExamBank} from './exam-profile-coverage.js';
@@ -6,7 +8,7 @@ const el=(tag,text,cls)=>{const x=document.createElement(tag);if(text!=null)x.te
 const button=(text,fn)=>{const x=el('button',text,'btn');x.type='button';x.addEventListener('click',fn);return x};
 const status=(s)=>{$('sg-status').textContent=s};
 const errorText=c=>({'official-blocked':'Modo fiel bloqueado: faltam cobertura e documentação oficial.','invalid-adaptation':'Escolha ao menos uma referência e informe uma duração inteira de 1 a 1.440 minutos.','insufficient':'Quantidade insuficiente nos módulos indicados.','insufficient-distinct-or-origin':'Não há combinação distinta com a origem escolhida.','conflict':'Outra aba modificou a sessão. Confira os dados recarregados antes de tentar novamente.','storage-unavailable':'Armazenamento indisponível ou sem espaço. A ação não foi confirmada.','lock-unavailable':'Este navegador não oferece bloqueio seguro entre abas. Use um navegador compatível em HTTPS ou localhost.','bank-changed':'O banco mudou; a seleção original não pode ser retomada sem revisão.','already-finished':'A sessão já foi entregue.','asset-unavailable':'Material visual indisponível.','invalid-session':'Registro inválido; não foi sobrescrito.','invalid-selection':'Seleção inválida; não foi sobrescrita.'})[c]??('Operação não concluída: '+c);
-let bank,repo,storage,profile=profiles[0],prepared=null,active=null,busy=false,pending=false,configEpoch=0,essayPending=null;
+let bank,repo,resultRepo,storage,profile=profiles[0],prepared=null,active=null,busy=false,pending=false,configEpoch=0,essayPending=null;
 const formIds=['sg-profile','sg-mode','sg-origin','sg-duration','sg-essay'];
 function showProfile(){
  profile=profiles.find(p=>p.id===$('sg-profile').value)??profiles[0];
@@ -53,6 +55,7 @@ async function savedList(){
  for(const id of l.ids){
   const r=await repo.load(id),row=el('div',null,'sg-saved-row'),p=r.selection?.plan;
   row.append(el('span',(p?.profileId??id)+' · '+(r.ok?(r.session.status==='entregue'?'Entregue':'Em andamento'):(r.code==='not-found'&&r.selection?'Seleção salva, ainda não iniciada':errorText(r.code)))));
+  if(r.ok&&r.session.status==='entregue'){const c=await correctGeneralSimulation(r.selection,r.session,{bank});if(c.ok)row.append(el('span',c.result.total.correct+'/'+c.result.total.total+' acertos · '+c.result.total.blank+' em branco · '+pct(c.result.total.rate)+' · '+new Date(c.result.finishedAt).toLocaleString('pt-BR')));}
   if(r.ok||r.selection&&r.code==='not-found')row.append(button(r.ok?'Abrir simulado':'Iniciar seleção salva',async()=>{if(busy)return;busy=true;try{const x=r.ok?await repo.load(id):await repo.startSaved(id);if(x.ok){active=x;setView(true);renderExam();status('Sessão recuperada.');}else status(errorText(x.code));}finally{busy=false;}}));
   box.append(row);
  }
@@ -79,6 +82,41 @@ function context(d){
 }
 function counts(){const s=active.session,n=active.selection.items.length,a=Object.keys(s.answers).length;return {a,n,blank:n-a,marked:s.marked.length};}
 function clock(){if(!active)return;const n=Math.ceil(remainingMs(active.session)/1000);$('sg-clock').textContent=[Math.floor(n/3600),Math.floor(n%3600/60),n%60].map(x=>String(x).padStart(2,'0')).join(':');}
+const pct=x=>x===null?'—':x.toLocaleString('pt-BR',{maximumFractionDigits:1})+'%';
+const labels={adm:'Administração e Direito Administrativo',pt:'Português e Redação Oficial',inf:'Informática',const:'Direito Constitucional',mat:'Matemática e Raciocínio Lógico'};
+function resultTable(title,rows){
+ const section=el('section');section.append(el('h3',title));const wrap=el('div',null,'sg-table-wrap'),t=el('table'),head=el('thead'),tr=el('tr');
+ for(const h of ['Grupo','Total','Acertos','Erros','Em branco','Taxa']){const th=el('th',h);th.scope='col';tr.append(th);}head.append(tr);t.append(head);
+ const body=el('tbody');for(const r of rows){const tr=el('tr'),th=el('th',labels[r.key]??r.key);th.scope='row';tr.append(th);for(const v of [r.total,r.correct,r.wrong,r.blank,pct(r.rate)])tr.append(el('td',String(v)));body.append(tr);}t.append(body);wrap.append(t);section.append(wrap);return section;
+}
+function field(box,label,value){if(value==null||value==='')return;const p=el('p',null,'sg-pre');p.append(el('strong',label+': '),document.createTextNode(typeof value==='string'?value:JSON.stringify(value)));box.append(p);}
+function correctionCard(row,item){
+ const q=bank.questions.get(row.questionId),d=questionDependencies(q),card=el('details',null,'sg-block');card.append(el('summary','Questão '+row.number+' — '+({correct:'Acerto',wrong:'Erro',blank:'Em branco'})[row.outcome]+' · '+row.moduleId));
+ field(card,'Conteúdo',q.subtopicId);field(card,'Origem',item.origin);if(item.source)field(card,'Referência original',Object.values(item.source).filter(v=>v!=null).join(' · '));
+ if(d.ok&&(d.textBase||d.inlineText))card.append(context(d));card.append(el('p',q.stem,'sg-pre'));
+ const imgs=q.imagens??(q.imagemQuestao?[{src:q.imagemQuestao,alt:q.imagemAlt}]:[]);
+ imgs.filter(x=>x.optionIndex===undefined).forEach(x=>card.append(figure(x,d.root)));
+ for(const [pos,i] of item.optionOrder.entries()){
+  const box=el('div',null,'sg-notice');box.append(el('strong',String.fromCharCode(65+pos)+') '+q.options[i]+(i===q.answer?' — correta':' — incorreta')+(i===row.answer?' · sua resposta':'')));
+  imgs.filter(x=>x.optionIndex===i).forEach(x=>box.append(figure(x,d.root)));box.append(el('p',commentOrNotice(q,i),'sg-pre'));card.append(box);
+ }
+ field(card,'Gabarito original',originalAnswerLabel(q));for(const [label,key] of [['Fundamento','explanation'],['Conceito','concept'],['Pegadinha','trap'],['Exemplo','newExample'],['Dica','examTip'],['Desafio','challenge'],['Referências','references'],['Referências','referencias'],['Nota técnica','notaTecnica'],['Fonte','fonte']])field(card,label,q[key]);
+ if(row.outcome!=='correct')card.append(el('p','Revisar o conteúdo '+(q.subtopicId??q.moduleId)+'. Consulte o fundamento e os comentários acima.'));
+ return card;
+}
+async function showResult(x){
+ const panel=$('sg-result');panel.hidden=false;panel.replaceChildren(el('p','Conferindo resultado…'));
+ const c=await correctGeneralSimulation(x.selection,x.session,{bank});
+ if(active?.selection.id!==x.selection.id||active.session.status!=='entregue')return;
+ if(!c.ok){panel.replaceChildren(el('p','Correção bloqueada: '+errorText(c.code)));return;}
+ const r=c.result,t=r.total;panel.replaceChildren(el('h2','Resultado do Simulado Geral'),el('p','Treino adaptado — sem pontuação ou classificação oficial.'),el('p',t.correct+' acertos · '+t.wrong+' erros · '+t.blank+' em branco · '+t.total+' questões'),el('p','Aproveitamento sobre a prova: '+pct(t.rate)+'; sobre respostas: '+pct(t.responseRate)),el('p','Tempo decorrido registrado: '+Math.floor(r.elapsedMs/60000)+' min '+Math.floor(r.elapsedMs%60000/1000)+' s (inclui interrupções).'));
+ for(const [title,key] of [['Por disciplina','discipline'],['Por módulo','moduleId'],['Por dificuldade','difficulty'],['Por origem','origin']])panel.append(resultTable(title,groupResults(r.rows,key)));
+ if(r.essay){panel.append(el('h3','Redação — sem nota oficial'),el('p',r.essay.text||'Sem texto entregue.','sg-pre'));}
+ const notice=el('p','Integre uma vez ao progresso das disciplinas. Questões em branco não geram tentativas nem erros; 30 XP por prova com resposta, atribuídos à primeira disciplina respondida.','sg-notice'),msg=el('p');msg.id='sg-integration-status';msg.setAttribute('role','status');
+ const integrate=button('Integrar resultado ao progresso',async()=>{if(busy)return;busy=true;integrate.disabled=true;msg.textContent='Conferindo integração…';try{const z=await resultRepo.integrate(r.id);msg.textContent=z.parts?((z.ok?'Integração concluída. ':'Integração parcial; tente novamente. ')+z.parts.map(p=>(labels[p.discipline]??p.discipline)+': '+({applied:'registrada','already-applied':'já registrada',pending:'pendente'})[p.status]+(p.reason?' ('+p.reason+')':'')).join(' · ')):errorText(z.code);}catch{msg.textContent='Integração não confirmada; tente novamente.';}finally{busy=false;integrate.disabled=false;}});
+ panel.append(notice,integrate,msg,el('h3','Correção comentada'));r.rows.forEach((row,i)=>panel.append(correctionCard(row,x.selection.items[i])));
+}
+
 function renderExam(){
  const {session:s,selection:sel}=active,finished=s.status==='entregue',c=counts(),item=sel.items[s.cursor],q=bank.questions.get(item.questionId),d=questionDependencies(q);
  $('sg-exam-title').textContent=sel.plan.profileId+' — adaptado';$('sg-counts').textContent=c.a+'/'+c.n+' respondidas · '+c.blank+' em branco · '+c.marked+' marcadas';clock();
@@ -93,7 +131,7 @@ function renderExam(){
  for(const [pos,i] of item.optionOrder.entries()){const label=el('label',null,'sg-answer'),input=el('input');input.type='radio';input.name='sg-answer';input.value=String(i);input.checked=s.answers[item.questionId]===i;input.disabled=finished;input.addEventListener('change',()=>act({type:'answer',id:item.questionId,choice:i}));const content=el('div',String.fromCharCode(65+pos)+') '+q.options[i]);images.filter(x=>x.optionIndex===i).forEach(x=>content.append(figure(x,d.root)));label.append(input,content);choices.append(label);}box.append(choices);
  $('sg-prev').disabled=finished||s.cursor===0;$('sg-next').disabled=finished||s.cursor===c.n-1;$('sg-mark').disabled=finished;$('sg-clear-answer').disabled=finished||!Object.hasOwn(s.answers,item.questionId);$('sg-mark').textContent=s.marked.includes(item.questionId)?'Remover marcação':'Marcar para revisar';
  $('sg-essay-area').hidden=sel.plan.essay!=='separada';if(sel.plan.essay==='separada'){const e=sel.plan.essayReference;$('sg-essay-topic').textContent=e.tema+' · '+e.tipo+' · '+e.minLinhas+' a '+e.maxLinhas+' linhas · mínimo '+e.minArgumentos+' argumentos.';if(document.activeElement!==$('sg-essay-text')||finished)$('sg-essay-text').value=s.essay;$('sg-essay-text').disabled=finished;}
- $('sg-deliver').disabled=finished;$('sg-confirm').hidden=true;$('sg-finished').hidden=!finished;if(finished)$('sg-finished').textContent='Entregue '+(s.finishReason==='prazo'?'por término do prazo':'por confirmação')+'. '+c.a+' respostas e '+c.blank+' em branco. Correção não disponível nesta etapa.';
+ $('sg-deliver').disabled=finished;$('sg-confirm').hidden=true;$('sg-finished').hidden=!finished;if(finished){$('sg-finished').textContent='Entregue '+(s.finishReason==='prazo'?'por término do prazo':'por confirmação')+'. '+c.a+' respostas e '+c.blank+' em branco.';void showResult(active);}else{$('sg-result').hidden=true;$('sg-result').replaceChildren();}
 }
 async function refreshActive(){
  if(!active||busy)return;busy=true;
@@ -120,4 +158,4 @@ $('sg-leave').addEventListener('click',async()=>{if(busy)return;active=null;setV
 window.addEventListener('storage',e=>{if(e.key===null||e.key?.startsWith(SESSION_PREFIX)||e.key?.startsWith(SELECTION_PREFIX)){if(active){if(busy)pending=true;else void refreshActive();}else if(!busy)void savedList();}});
 window.addEventListener('focus',()=>{if(active&&!busy)void refreshActive();});
 window.setInterval(()=>{if(!active)return;clock();if(active.session.status==='em_andamento'&&remainingMs(active.session)===0&&!busy)void act({type:'tick'});},500);
-try{storage=window.localStorage;if(!navigator.locks?.request)throw Error('lock-unavailable');bank=await loadExamBank();repo=createSessionRepository({storage,bank,lock:(name,fn)=>navigator.locks.request(name,{mode:'exclusive'},fn)});for(const p of profiles)$('sg-profile').append(new Option(p.banca+' — '+p.orgao+' '+p.ano,p.id));showProfile();setView(false);await savedList();status('Selecione um perfil e configure a duração de treino.');}catch(e){status(e.message==='lock-unavailable'?errorText('lock-unavailable'):'Banco ou armazenamento indisponível. Nenhum dado foi alterado.');}
+try{storage=window.localStorage;if(!navigator.locks?.request)throw Error('lock-unavailable');bank=await loadExamBank();const lock=(name,fn)=>navigator.locks.request(name,{mode:'exclusive'},fn);repo=createSessionRepository({storage,bank,lock});resultRepo=createGeneralResultRepository({storage,sessionRepository:repo,bank,lock});for(const p of profiles)$('sg-profile').append(new Option(p.banca+' — '+p.orgao+' '+p.ano,p.id));showProfile();setView(false);await savedList();status('Selecione um perfil e configure a duração de treino.');}catch(e){status(e.message==='lock-unavailable'?errorText('lock-unavailable'):'Banco ou armazenamento indisponível. Nenhum dado foi alterado.');}

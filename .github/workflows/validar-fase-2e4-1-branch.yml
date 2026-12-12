@@ -48,11 +48,11 @@ jobs:
           node tools/test-fase-2e4.mjs | tee docs/TESTES-FASE-2E4.txt
           node tools/test-fase-2f-selftest.mjs | tee docs/TESTES-FASE-2F-SELF.txt
           node tools/test-fase-2f.mjs | tee docs/TESTES-FASE-2F.txt
-      - name: Verificar escopo, sessão e prazo 3A.8
+      - name: Verificar escopo, correção e integração 3A.9
         shell: bash
         run: |
           set -o pipefail
-          node tools/test-fase-3a8.mjs | tee docs/fase-3a/TESTES-3A8-SESSAO.txt
+          node tools/test-fase-3a9.mjs | tee docs/fase-3a/TESTES-3A9-INTEGRACAO.txt
       - name: Navegador no banco ativo atual
         shell: bash
         run: |
@@ -71,6 +71,7 @@ jobs:
           node tools/browser-fase-3a4.mjs | tee docs/fase-3a/TESTES-3A4-BROWSER.txt
           node tools/browser-fase-3a5.mjs | tee docs/fase-3a/TESTES-3A5-BROWSER.txt
           node tools/browser-fase-3a8.mjs | tee docs/fase-3a/TESTES-3A8-BROWSER.txt
+          node tools/browser-fase-3a9.mjs | tee docs/fase-3a/TESTES-3A9-BROWSER.txt
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -336,8 +337,22 @@ jobs:
           node-version: '22'
       - name: Executar contrato original 3A.7
         run: node tools/test-fase-3a7.mjs
+  historico-3a8:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 7c76aef9ff71d78ded95e1799d11e663b8781963
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Executar contrato original 3A.8
+        run: node tools/test-fase-3a8.mjs
   pacote:
-    needs: [cumulativo, historico-2e, historico-2e1, historico-2e2-const, historico-2e2-info, historico-2e2-mat, historico-2e2-pt, historico-2e3, historico-3a2, historico-3a3, historico-3a4, historico-3a5, historico-3a6, historico-3a7]
+    needs: [cumulativo, historico-2e, historico-2e1, historico-2e2-const, historico-2e2-info, historico-2e2-mat, historico-2e2-pt, historico-2e3, historico-3a2, historico-3a3, historico-3a4, historico-3a5, historico-3a6, historico-3a7, historico-3a8]
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
