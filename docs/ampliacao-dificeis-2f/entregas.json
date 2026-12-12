@@ -34988,6 +34988,1294 @@
           }
         }
       ]
+    },
+    {
+      "lote": "DIF-057",
+      "disciplina": "mat",
+      "modulos": [
+        "MAT-05",
+        "MAT-06"
+      ],
+      "arquivos": [
+        "disciplinas/mat/js/data/expansao-2f/dif-057.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-MAT-05-01",
+          "id": "Q-MAT-05-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-05-001-2F-01 — gabarito B; Cálculo direto por módulos 33 e 3; diferença 33/3+3/3=12. Verificação executada: 12. Referência Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. Dez surge se a parcela de dois for omitida em apenas uma expressão; as parcelas iguais cancelam na diferença. Correta. A vale menos nove e B vale três, logo subtrair A equivale a adicionar nove a três. Incorreta. Catorze soma dois à diferença já calculada, embora os dois termos constantes se anulem na subtração. Incorreta. Dezesseis acrescenta indevidamente ambas as constantes à diferença dos termos anteriores às parcelas de dois. Incorreta. Oito resulta de reduzir doze em quatro, como se as constantes iguais fossem ambas descontos adicionais.",
+              "explicacoes": "Primeiro 7−12=−5 e 3×(−5)=−15. A=−|18+15|/3+2=−11+2=−9. B=|−18+15|/3+2=3/3+2=3. Logo B−A=3−(−9)=12. O sinal externo ao módulo de A não desaparece. Exemplo: −|2−7|+3=−2. Desafio: 10.",
+              "metodologia": "Diferenciar conceitos próximos; referência real lida Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007; Contrastar Hierarquia das operações e agrupamentos com conceito próximo (Uso de sinais e valores absolutos); exigir distinção por propriedade e aplicação.",
+              "dificuldade": "Diferenciar conceitos próximos; Confundir o sinal externo com um sinal dentro do módulo.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L03-0007 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1379; triagem global condicionada ao CI.",
+              "curriculo": "MAT-05-001; Hierarquia das operações e agrupamentos; classica; Contrastar Hierarquia das operações e agrupamentos com conceito próximo (Uso de sinais e valores absolutos); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "- Q-MAT-05-001-2F-01 — gabarito B; Cálculo direto por módulos 33 e 3; diferença 33/3+3/3=12. Verificação executada: 12. Referência Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L03-0007 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-05-001: Parênteses, colchetes e chaves determinam agrupamentos. Dentro de cada um, potências e raízes precedem multiplicação/divisão, que precedem adição/subtração.; A hierarquia exige resolver agrupamentos e produtos antes do módulo; −|x| é não positivo.. Referências metodológicas Q-REAL-MAT-L03-0007, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "10.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-05-02",
+          "id": "Q-MAT-05-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-05-002-2F-02 — gabarito C; Somas assinadas [0,−1,−1,−2]; somas absolutas [24,19,17,18]. Verificação executada: C. Referência Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. A tem média nula, porém soma absoluta 24, a maior entre as quatro balanças aceitas. Incorreta. B tem média de −1/3, mas a soma absoluta 19 supera os 17 da balança C. Correta. C respeita a tolerância média e apresenta soma absoluta de 17, inferior às demais candidatas. Incorreta. D atende ao primeiro requisito, mas soma 18 em valores absolutos, uma unidade acima de C. Incorreta. Todas as quatro balanças são aceitas pela tolerância; a comparação seguinte seleciona unicamente a balança C.",
+              "explicacoes": "As somas algébricas são 0,−1,−1,−2; dividindo por três, todos os erros médios têm módulo ≤1. As somas dos módulos são 24,19,17,18, respectivamente. O mínimo é 17, da balança C. A soma algébrica mede tendência, mas não a magnitude total dos desvios. Exemplo: Desvios −4 e +4 têm média zero e soma absoluta oito. Desafio: 10 g.",
+              "metodologia": "Aplicar em contexto inédito; referência real lida Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007; Selecionar aplicação válida de Uso de sinais e valores absolutos em dados originais de atendimento, estoque ou planejamento, se pertinente; explicitar dados e critérios de escolha.",
+              "dificuldade": "Aplicar em contexto inédito; Otimizar a média em vez do critério de desempate.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L03-0007 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1379; triagem global condicionada ao CI.",
+              "curriculo": "MAT-05-002; Uso de sinais e valores absolutos; classica; Selecionar aplicação válida de Uso de sinais e valores absolutos em dados originais de atendimento, estoque ou planejamento, se pertinente; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "- Q-MAT-05-002-2F-02 — gabarito C; Somas assinadas [0,−1,−1,−2]; somas absolutas [24,19,17,18]. Verificação executada: C. Referência Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L03-0007 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-05-002: O valor absoluto |a| é a distância de a até zero, sempre não negativa; −|a| pode ser negativo. Subtração de negativo equivale a soma do oposto.; O módulo da soma não é, em geral, a soma dos módulos. Cada medida responde a um critério distinto.. Referências metodológicas Q-REAL-MAT-L03-0007, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "10 g.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-05-03",
+          "id": "Q-MAT-05-003-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-05-003-2F-03 — gabarito C; 198×497+103×704+1890=172808; 173000−172808=192. Verificação executada: Sobra R$ 1,92. Referência Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. Uma sobra de 14,92 exigiria custo de 1715,08, que não inclui corretamente todos os produtos. Incorreta. O orçamento não é excedido: o custo calculado em centavos é inferior a 173000 centavos. Correta. O custo exato de 1728,08 deixa 1,92 do orçamento de 1730, conforme a diferença em centavos. Incorreta. Uma falta de 14,92 implicaria custo superior a 1744 reais, contrário à soma exata. Incorreta. Trinta reais de sobra correspondem a custo de 1700 reais, omitindo parte da despesa.",
+              "explicacoes": "Uma estimativa por 200×5+100×7+19=1719 sugere proximidade ao limite, mas não certifica a compra. Em centavos, 198×497=98406; 103×704=72512; frete=1890. Total=172808 centavos, isto é, R$ 1728,08. A sobra exata é R$ 1,92. Exemplo: 9×1,99=17,91, próximo de 18. Desafio: R$ 0,05.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real lida Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007; Examinar limites, requisitos ou caso-limite pertinente a Estimativas e checagem da plausibilidade; verificar qual condição altera a conclusão.",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Usar números arredondados como se fossem o custo final.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L03-0007 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1379; triagem global condicionada ao CI.",
+              "curriculo": "MAT-05-003; Estimativas e checagem da plausibilidade; classica; Examinar limites, requisitos ou caso-limite pertinente a Estimativas e checagem da plausibilidade; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "- Q-MAT-05-003-2F-03 — gabarito C; 198×497+103×704+1890=172808; 173000−172808=192. Verificação executada: Sobra R$ 1,92. Referência Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L03-0007 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-05-003: Estimar significa substituir valores por números próximos e convenientes, mantendo a escala. A resposta exata deve ser confirmada quando solicitada.; Estimativas testam a escala do resultado; decisões próximas a um limite exigem aritmética exata.. Referências metodológicas Q-REAL-MAT-L03-0007, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "R$ 0,05.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-05-04",
+          "id": "Q-MAT-05-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-05-004-2F-04 — gabarito D; Cálculos das duas primeiras expressões: 73,30; comparação de III: 12 contra −3. Verificação executada: I e II, apenas.. Referência Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. I é verdadeira, mas II também resulta em trinta após calcular o dobro antes da soma. Incorreta. II procede; III não, porque a parcela 18 também deve ser dividida por seis na distribuição. Incorreta. I procede, mas III compara doze com menos três e exclui indevidamente a proposição II verdadeira. Correta. As expressões de I e II produzem 73 e 30; as duas expressões de III são diferentes. Incorreta. A inclusão de III torna o conjunto falso, pois a divisão não se distribui apenas a uma parcela.",
+              "explicacoes": "I: 3×(46−19)−8=81−8=73, verdadeira. II: (32+2×14)/2=60/2=30, verdadeira. III: (90−18)/6=12, mas 90/6−18=−3, falsa. A divisão distributiva correta seria 90/6−18/6. Exemplo: O dobro da soma de 3 e 7 é 2×(3+7)=20. Desafio: 14.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real lida Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007; Julgar proposições sobre Tradução de enunciados em operações, com combinação de regra, condição e consequência; cada proposição deve ser independente.",
+              "dificuldade": "Julgar proposições parcialmente corretas; Aplicar uma operação apenas à primeira parcela de uma diferença.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L03-0007 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1379; triagem global condicionada ao CI.",
+              "curriculo": "MAT-05-004; Tradução de enunciados em operações; afirmacoes; Julgar proposições sobre Tradução de enunciados em operações, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "- Q-MAT-05-004-2F-04 — gabarito D; Cálculos das duas primeiras expressões: 73,30; comparação de III: 12 contra −3. Verificação executada: I e II, apenas.. Referência Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L03-0007 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-05-004: Expressões como dobro, metade, diferença e restante indicam operações; parênteses delimitam a parte do enunciado sobre a qual a operação age.; Parênteses representam o alcance de palavras como diferença e soma; divisão por constante distribui-se a todas as parcelas.. Referências metodológicas Q-REAL-MAT-L03-0007, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "14.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-05-05",
+          "id": "Q-MAT-05-005-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-05-005-2F-05 — gabarito D; Conservação: 1260−420−375+84+125=674. Verificação executada: 674. Referência Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. 465 é o número de páginas ainda não processadas, mas omite as 209 rejeições das duas etapas. Incorreta. 549 soma às páginas inéditas apenas as 84 rejeições da primeira etapa, omitindo as 125 da segunda. Incorreta. 590 soma às páginas inéditas apenas as 125 rejeições da segunda etapa, omitindo as 84 da primeira. Correta. As 465 páginas inéditas mais 84 e 125 rejeitadas totalizam 674 páginas sem digitalização válida. Incorreta. 795 corresponde às páginas inicialmente processadas, não às páginas que ainda precisam de digitalização válida.",
+              "explicacoes": "Foram processadas 420 e 375 páginas. Rejeições: 420/5=84 e 375/3=125. Páginas válidas: 336+250=586. Logo faltam 1260−586=674, incluindo inéditas e rejeitadas. Não se deve tratar páginas rejeitadas como já concluídas. Exemplo: De 100 itens processados, 15 rejeitados: 85 válidos. Desafio: 90.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real lida Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007; Interpretar detalhe relevante de Problemas aritméticos contextualizados; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Confundir produção bruta com produção aceita.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L03-0007 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1379; triagem global condicionada ao CI.",
+              "curriculo": "MAT-05-005; Problemas aritméticos contextualizados; classica; Interpretar detalhe relevante de Problemas aritméticos contextualizados; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "- Q-MAT-05-005-2F-05 — gabarito D; Conservação: 1260−420−375+84+125=674. Verificação executada: 674. Referência Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L03-0007 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-05-005: Operações aritméticas representam adição de entradas, subtração de saídas, multiplicação de grupos iguais e divisão de repartições.; A quantidade válida é a quantidade processada menos as rejeições; o saldo é o total menos a quantidade válida.. Referências metodológicas Q-REAL-MAT-L03-0007, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "90.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-05-06",
+          "id": "Q-MAT-05-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-05-001-2F-06 — gabarito A; E=8, F=1; produto 8 e diferença absoluta 7. Verificação executada: 1. Referência Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Correta. O produto vale oito, o módulo da diferença vale sete e sua subtração resulta em um. Incorreta. Oito corresponde somente ao produto de E por F, antes de descontar o módulo da diferença. Incorreta. Quinze soma o produto e o módulo, contrariando a subtração indicada na expressão do índice. Incorreta. Vinte e três não corresponde à combinação de oito e sete, indicando erro em agrupamentos anteriores. Incorreta. Quarenta e nove é o quadrado da diferença de sete, operação que não consta na expressão solicitada.",
+              "explicacoes": "E=|−24−20|/2−[6+8]=22−14=8. F=−|12−20|+9=−8+9=1. Logo EF−|E−F|=8×1−|7|=1. Os sinais externos e as potências devem ser resolvidos antes da diferença final. Exemplo: −|4−9|+2²=−1. Desafio: −11.",
+              "metodologia": "Integrar conceitos em etapas; referência real lida Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007; Integrar Hierarquia das operações e agrupamentos a Uso de sinais e valores absolutos em duas etapas verificáveis, com resultado intermediário e conclusão.",
+              "dificuldade": "Integrar conceitos em etapas; Perder o sinal negativo anterior ao módulo ou substituir subtração por soma.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L03-0007 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1379; triagem global condicionada ao CI.",
+              "curriculo": "MAT-05-001; Hierarquia das operações e agrupamentos; classica; Integrar Hierarquia das operações e agrupamentos a Uso de sinais e valores absolutos em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "- Q-MAT-05-001-2F-06 — gabarito A; E=8, F=1; produto 8 e diferença absoluta 7. Verificação executada: 1. Referência Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L03-0007 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-05-001: Parênteses, colchetes e chaves determinam agrupamentos. Dentro de cada um, potências e raízes precedem multiplicação/divisão, que precedem adição/subtração.; Resolva agrupamentos, potências e módulos antes dos produtos e somas exteriores.. Referências metodológicas Q-REAL-MAT-L03-0007, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "−11.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-05-07",
+          "id": "Q-MAT-05-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-05-002-2F-07 — gabarito A; 252−256=−4; 252+256=508. Verificação executada: Saldo aceitável; movimentação aceitável. Referência Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Correta. O saldo de −4 fica no intervalo permitido e a movimentação de 508 não supera 510. Incorreta. A movimentação não excede o limite em duas unidades; na realidade fica duas unidades abaixo dele. Incorreta. O saldo de −4 é aceito pelo intervalo fechado, portanto o primeiro diagnóstico não é verdadeiro. Incorreta. Os dois critérios são satisfeitos; nenhum deles justifica o diagnóstico de rejeição apresentado nesta opção. Incorreta. O movimento de 508 é inferior ao máximo de 510 e não o excede em oito unidades.",
+              "explicacoes": "Os créditos somam 252; os débitos têm módulo 256, dando saldo −4. Portanto o saldo é aceitável. A movimentação é 252+256=508, abaixo de 510. A estimativa por centenas e dezenas é útil, mas o cálculo exato é necessário porque ambos os valores estão próximos dos limites. Exemplo: Crédito 80 e débito 75: saldo 5 e movimentação 155. Desafio: −5 e 77.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real lida Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007; Resolver situação nova sobre Uso de sinais e valores absolutos articulada a Estimativas e checagem da plausibilidade em dados originais de atendimento, estoque ou planejamento, se pertinente; confrontar soluções plausíveis.",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Somar módulos para obter saldo ou confundir aproximação com valor exato.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L03-0007 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1379; triagem global condicionada ao CI.",
+              "curriculo": "MAT-05-002; Uso de sinais e valores absolutos; classica; Resolver situação nova sobre Uso de sinais e valores absolutos articulada a Estimativas e checagem da plausibilidade em dados originais de atendimento, estoque ou planejamento, se pertinente; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "- Q-MAT-05-002-2F-07 — gabarito A; 252−256=−4; 252+256=508. Verificação executada: Saldo aceitável; movimentação aceitável. Referência Q-REAL-MAT-L03-0007; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L03-0007 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-05-002: O valor absoluto |a| é a distância de a até zero, sempre não negativa; −|a| pode ser negativo. Subtração de negativo equivale a soma do oposto.; Saldo algébrico e movimentação absoluta são medidas distintas; arredondamentos perto de limites podem alterar decisões.. Referências metodológicas Q-REAL-MAT-L03-0007, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "−5 e 77.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-06-01",
+          "id": "Q-MAT-06-003-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-06-003-2F-01 — gabarito A; 600×18/240=45; 600/(2×360/12)=10. Verificação executada: 45 mL e 10 min. Referência Q-REAL-MAT-L06-0001; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Correta. A concentração fixa determina 45 mL, e a taxa conjunta de 60 mL/min produz 600 mL em dez minutos. Incorreta. 27 mL é o insumo para 360 mL; vinte minutos seria o tempo de um equipamento para 600 mL. Incorreta. A quantidade de insumo está correta, mas vinte minutos ignora a segunda máquina de produtividade idêntica. Incorreta. Trinta é a taxa de uma máquina em mL/min, não o volume de insumo exigido pela concentração. Incorreta. Noventa duplica o insumo por haver dois equipamentos, embora ambos produzam um único volume total de 600 mL.",
+              "explicacoes": "A quantidade de insumo é diretamente proporcional ao volume: 18/240×600=45 mL. A taxa de um equipamento é 360/12=30 mL/min; dois produzem 60 mL/min. Para 600 mL, o tempo é 10 min. O volume de insumo cresce com o volume final, mas o tempo para um volume fixo cai ao aumentar equipamentos. Exemplo: Para 100 mL com 5% de insumo, são necessários 5 mL. Desafio: 5 minutos.",
+              "metodologia": "Diferenciar conceitos próximos; referência real lida Q-REAL-MAT-L06-0001; calibração Q-REAL-MAT-L03-0007; Contrastar Grandezas diretamente proporcionais com conceito próximo (Grandezas inversamente proporcionais); exigir distinção por propriedade e aplicação.",
+              "dificuldade": "Diferenciar conceitos próximos; Duplicar o insumo em função das máquinas, em vez do volume produzido.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L06-0001 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1379; triagem global condicionada ao CI.",
+              "curriculo": "MAT-06-003; Grandezas diretamente proporcionais; classica; Contrastar Grandezas diretamente proporcionais com conceito próximo (Grandezas inversamente proporcionais); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "- Q-MAT-06-003-2F-01 — gabarito A; 600×18/240=45; 600/(2×360/12)=10. Verificação executada: 45 mL e 10 min. Referência Q-REAL-MAT-L06-0001; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L06-0001 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-06-003: Grandezas diretamente proporcionais satisfazem y=kx, com k constante. Ao multiplicar x por c, y é multiplicado pelo mesmo c.; Na proporção direta a razão é constante; para tarefa fixa e taxas iguais, número de máquinas e tempo são inversos.. Referências metodológicas Q-REAL-MAT-L06-0001, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "5 minutos.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-06-02",
+          "id": "Q-MAT-06-004-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-06-004-2F-02 — gabarito B; 60+12×(14−4)=180; atraso 14−12=2. Verificação executada: 2 h. Referência Q-REAL-MAT-L07-0004; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. Uma hora adicional daria duração total de 13 horas, insuficiente para produzir as 180 técnico-horas necessárias. Correta. Os 12 técnicos remanescentes precisam de dez horas; somadas às quatro já decorridas, excedem o prazo em duas. Incorreta. Três é o número de técnicos que saíram, não o atraso obtido pela produtividade restante. Incorreta. Quatro é o tempo já trabalhado com a equipe completa, não a diferença entre as durações finais. Incorreta. Seis horas de atraso levariam a 18 horas totais, superestimando a necessidade da equipe reduzida.",
+              "explicacoes": "O trabalho total equivale a 15×12=180 técnico-horas. Em 4 horas realizam-se 60, restando 120. Com 12 técnicos, são necessárias 120/12=10 horas adicionais após a saída. A duração total é 4+10=14 horas, excedendo o prazo original em 2 horas. Exemplo: 10 pessoas por 6 h equivalem a 60 pessoa-horas. Desafio: 6 horas.",
+              "metodologia": "Aplicar em contexto inédito; referência real lida Q-REAL-MAT-L07-0004; calibração Q-REAL-MAT-L03-0007; Selecionar aplicação válida de Grandezas inversamente proporcionais em dados originais de atendimento, estoque ou planejamento, se pertinente; explicitar dados e critérios de escolha.",
+              "dificuldade": "Aplicar em contexto inédito; Aplicar a redução de equipe retroativamente às horas já trabalhadas.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0004 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1379; triagem global condicionada ao CI.",
+              "curriculo": "MAT-06-004; Grandezas inversamente proporcionais; classica; Selecionar aplicação válida de Grandezas inversamente proporcionais em dados originais de atendimento, estoque ou planejamento, se pertinente; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "- Q-MAT-06-004-2F-02 — gabarito B; 60+12×(14−4)=180; atraso 14−12=2. Verificação executada: 2 h. Referência Q-REAL-MAT-L07-0004; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0004 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-06-004: Em uma tarefa fixa com mesmo rendimento por pessoa, n×t=k. Se o número de trabalhadores aumenta por fator c, o tempo diminui por esse fator.; Para quantidade fixa de trabalho, trabalhadores e tempo são inversamente proporcionais; mudanças de equipe exigem separar etapas.. Referências metodológicas Q-REAL-MAT-L07-0004, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "6 horas.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-06-03",
+          "id": "Q-MAT-06-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-06-005-2F-03 — gabarito C; B=(2340×2/6)+(2340×3/6−1000)×2/3=893,333... Verificação executada: R$ 893,33. Referência Q-REAL-MAT-L07-0007; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. R$ 780 é a parcela inicial de B, antes da redistribuição dos 170 reais que excedem o teto. Incorreta. R$ 850 adiciona apenas 70 à parcela inicial; B deve receber dois terços do excedente de 170. Correta. B recebe 780 mais 340/3, totalizando 893,333..., que arredondado ao centavo resulta em 893,33 reais. Incorreta. R$ 900 adiciona 120, o que não respeita exatamente a razão dois para um na redistribuição. Incorreta. R$ 1.000 é o teto aplicado a A, não a parcela final de B após o ajuste.",
+              "explicacoes": "Os recíprocos 1/2,1/3,1/6 formam a razão 3:2:1. A recebe inicialmente 1170, B 780, C 390. O teto reduz A em 170. B e C repartem esse excedente na razão 2:1; B recebe mais 340/3=113,333... O valor final de B é 893,333..., ou R$ 893,33 ao centavo mais próximo. Exemplo: Dividir 600 inversamente a 2,3,6 dá 300,200,100. Desafio: 60 e 30.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real lida Q-REAL-MAT-L07-0007; calibração Q-REAL-MAT-L03-0007; Examinar limites, requisitos ou caso-limite pertinente a Divisão em partes proporcionais; verificar qual condição altera a conclusão.",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Aplicar o teto a todas as equipes ou repartir o excedente igualmente.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0007 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1379; triagem global condicionada ao CI.",
+              "curriculo": "MAT-06-005; Divisão em partes proporcionais; classica; Examinar limites, requisitos ou caso-limite pertinente a Divisão em partes proporcionais; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "- Q-MAT-06-005-2F-03 — gabarito C; B=(2340×2/6)+(2340×3/6−1000)×2/3=893,333... Verificação executada: R$ 893,33. Referência Q-REAL-MAT-L07-0007; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0007 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-06-005: Divisão direta em pesos a,b,c: as partes são T·a/S, T·b/S, T·c/S, com S=a+b+c. Divisão inversa usa os recíprocos dos pesos.; Divisão inversa usa os recíprocos dos pesos; um teto exige recalcular o excedente e repartir apenas esse saldo.. Referências metodológicas Q-REAL-MAT-L07-0007, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "60 e 30.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-06-04",
+          "id": "Q-MAT-06-002-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-06-002-2F-04 — gabarito D; Parametrização simbólica e contraexemplo k=1: 5/7≠3/5. Verificação executada: I e II, apenas.. Referência Q-REAL-MAT-L07-0004; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. I é válida, mas adicionar a mesma constante a numerador e denominador não preserva uma razão diferente de um. Incorreta. II é válida, porém a soma dos numeradores e dos denominadores de I também preserva a razão comum. Incorreta. III falha pela multiplicação cruzada, enquanto I e II seguem da parametrização das razões iguais. Correta. I e II são identidades para k,m positivos; III exigiria a igualdade impossível entre dez e seis. Incorreta. A inclusão de III contradiz a propriedade fundamental da proporção ao adicionar dois aos dois termos.",
+              "explicacoes": "Escreva a=3k,b=5k,c=3m,d=5m, k,m>0. I: 3(k+m)/5(k+m)=3/5. II: 8k/8m=k/m=a/c. III: (3k+2)/(5k+2)=3/5 exigiria 15k+10=15k+6, impossível. I e II verdadeiras; III falsa. Exemplo: 2/3=4/6 implica (2+4)/(3+6)=2/3. Desafio: Não: 4/8=1/2.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real lida Q-REAL-MAT-L07-0004; calibração Q-REAL-MAT-L03-0007; Julgar proposições sobre Proporções e propriedade fundamental, com combinação de regra, condição e consequência; cada proposição deve ser independente.",
+              "dificuldade": "Julgar proposições parcialmente corretas; Supor que somar a mesma constante preserva qualquer razão.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0004 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1379; triagem global condicionada ao CI.",
+              "curriculo": "MAT-06-002; Proporções e propriedade fundamental; afirmacoes; Julgar proposições sobre Proporções e propriedade fundamental, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "- Q-MAT-06-002-2F-04 — gabarito D; Parametrização simbólica e contraexemplo k=1: 5/7≠3/5. Verificação executada: I e II, apenas.. Referência Q-REAL-MAT-L07-0004; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0004 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-06-002: Se a/b=c/d, com b e d não nulos, então a×d=b×c. A igualdade cruzada permite encontrar o termo desconhecido.; Razões iguais admitem parametrização por múltiplos de uma mesma dupla; operações aditivas devem respeitar a proporcionalidade.. Referências metodológicas Q-REAL-MAT-L07-0004, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "Não: 4/8=1/2.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-06-05",
+          "id": "Q-MAT-06-001-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-06-001-2F-05 — gabarito E; 390/8=48,75; média ponderada (60×3+42×5)/8. Verificação executada: 48,75. Referência Q-REAL-MAT-L06-0001; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. Quarenta e oito arredonda para baixo o resultado exato, sem que o comando autorize desprezar a parte decimal. Incorreta. Cinquenta e um é a média simples de 60 e 42, ignorando os diferentes tempos de operação. Incorreta. Cinquenta e dois não é a razão entre os 390 atendimentos e as oito horas de guichê acumuladas. Incorreta. Setenta e oito divide 390 por cinco, usando só o maior tempo em vez da soma dos tempos individuais. Correta. O total de 390 atendimentos dividido por oito horas de guichê é exatamente 48,75 atendimentos por hora.",
+              "explicacoes": "Os guichês têm taxas 60 e 42 atendimentos/h. O indicador agregado usa a exposição total: (180+210)/(3+5)=390/8=48,75. É uma média ponderada das taxas pelos tempos, e não a média aritmética simples de 60 e 42. Exemplo: 100 itens em 2 h e 90 em 3 h dão 190/5=38 itens/h. Desafio: 20 itens/h.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real lida Q-REAL-MAT-L06-0001; calibração Q-REAL-MAT-L03-0007; Interpretar detalhe relevante de Razão entre grandezas e taxas; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Calcular a média simples de taxas com exposições diferentes.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L06-0001 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1379; triagem global condicionada ao CI.",
+              "curriculo": "MAT-06-001; Razão entre grandezas e taxas; classica; Interpretar detalhe relevante de Razão entre grandezas e taxas; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "- Q-MAT-06-001-2F-05 — gabarito E; 390/8=48,75; média ponderada (60×3+42×5)/8. Verificação executada: 48,75. Referência Q-REAL-MAT-L06-0001; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 4,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L06-0001 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-06-001: Razão é quociente a/b com b≠0; taxa relaciona grandezas com unidades distintas, como km/h, R$/kg e páginas/minuto.; Taxas agregadas são razões de totais; equivalem à média ponderada pelos denominadores individuais.. Referências metodológicas Q-REAL-MAT-L06-0001, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "20 itens/h.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-06-06",
+          "id": "Q-MAT-06-003-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-06-003-2F-06 — gabarito B; 900×96/240=360; 3×75×3=675<900; 4×75×3=900. Verificação executada: R$ 360 e 4. Referência Q-REAL-MAT-L06-0001; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. O custo está correto, mas três operadores em três horas produzem somente 675 etiquetas, abaixo da demanda. Correta. A taxa unitária gera custo 360; quatro operadores produzem exatamente 900 etiquetas nas três horas disponíveis. Incorreta. R$ 384 seria o preço de 960 etiquetas; o número de operadores está correto para a quantidade solicitada. Incorreta. Cinco operadores cumpririam o prazo, mas não constituem o menor número necessário, pois quatro já bastam. Incorreta. R$ 96 é o custo do lote de 240, não de 900 etiquetas; quatro operadores está correto.",
+              "explicacoes": "O preço unitário é 96/240=0,40 real. O custo de 900 etiquetas é 360 reais. Em três horas, cada operador produz 225 etiquetas; 900/225=4 operadores. A relação custo-quantidade é direta; para produção fixa, o tempo varia inversamente com o número de operadores. Exemplo: A R$ 2 por item, 30 itens custam 60. Desafio: 5 pessoas.",
+              "metodologia": "Integrar conceitos em etapas; referência real lida Q-REAL-MAT-L06-0001; calibração Q-REAL-MAT-L03-0007; Integrar Grandezas diretamente proporcionais a Grandezas inversamente proporcionais em duas etapas verificáveis, com resultado intermediário e conclusão.",
+              "dificuldade": "Integrar conceitos em etapas; Confundir número de operadores adicionais com número total ou arredondar sem verificar capacidade.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L06-0001 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1379; triagem global condicionada ao CI.",
+              "curriculo": "MAT-06-003; Grandezas diretamente proporcionais; classica; Integrar Grandezas diretamente proporcionais a Grandezas inversamente proporcionais em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "- Q-MAT-06-003-2F-06 — gabarito B; 900×96/240=360; 3×75×3=675<900; 4×75×3=900. Verificação executada: R$ 360 e 4. Referência Q-REAL-MAT-L06-0001; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L06-0001 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-06-003: Grandezas diretamente proporcionais satisfazem y=kx, com k constante. Ao multiplicar x por c, y é multiplicado pelo mesmo c.; Proporção direta calcula custos unitários; capacidade por pessoa em tempo fixo permite dimensionar equipes.. Referências metodológicas Q-REAL-MAT-L06-0001, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "5 pessoas.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-06-07",
+          "id": "Q-MAT-06-004-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-06-004-2F-07 — gabarito C; 48+72+36×(8/3)=216; 13h+2h40=15h40. Verificação executada: 15h40. Referência Q-REAL-MAT-L07-0004; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. Às 14h, apenas uma hora após a retomada, terão sido feitas 156 unidades, abaixo das 216 necessárias. Incorreta. Às 15h, duas horas após a retomada, o total será 192 unidades, ainda faltando vinte e quatro. Correta. As etapas anteriores somam 120 unidades e as 96 restantes exigem duas horas e quarenta minutos após 13h. Incorreta. Às 16h o total teórico seria 228 unidades; o serviço já teria terminado vinte minutos antes. Incorreta. Às 16h30 haveria capacidade para 246 unidades, mas a tarefa de 216 termina antes desse horário.",
+              "explicacoes": "Das 8h às 10h realizam-se 6×4×2=48 unidades. Das 10h às 12h, nove agentes realizam 9×4×2=72. Restam 96. Após a pausa, a taxa é 36 unidades/h, então 96/36=8/3 h=2h40. A retomada é às 13h, e a conclusão às 15h40. Exemplo: Três agentes a 5 unidades/h por 2 h produzem 30. Desafio: 2h30.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real lida Q-REAL-MAT-L07-0004; calibração Q-REAL-MAT-L03-0007; Resolver situação nova sobre Grandezas inversamente proporcionais articulada a Grandezas diretamente proporcionais em dados originais de atendimento, estoque ou planejamento, se pertinente; confrontar soluções plausíveis.",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Contar a pausa como trabalho ou aplicar a equipe ampliada ao período inicial.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0004 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1379; triagem global condicionada ao CI.",
+              "curriculo": "MAT-06-004; Grandezas inversamente proporcionais; classica; Resolver situação nova sobre Grandezas inversamente proporcionais articulada a Grandezas diretamente proporcionais em dados originais de atendimento, estoque ou planejamento, se pertinente; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "- Q-MAT-06-004-2F-07 — gabarito C; 48+72+36×(8/3)=216; 13h+2h40=15h40. Verificação executada: 15h40. Referência Q-REAL-MAT-L07-0004; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0004 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-06-004: Em uma tarefa fixa com mesmo rendimento por pessoa, n×t=k. Se o número de trabalhadores aumenta por fator c, o tempo diminui por esse fator.; Trabalho realizado é taxa multiplicada pelo tempo efetivo; a taxa conjunta cresce diretamente com a equipe.. Referências metodológicas Q-REAL-MAT-L07-0004, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "2h30.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        }
+      ]
+    },
+    {
+      "lote": "DIF-058",
+      "disciplina": "mat",
+      "modulos": [
+        "MAT-07",
+        "MAT-08"
+      ],
+      "arquivos": [
+        "disciplinas/mat/js/data/expansao-2f/dif-058.js"
+      ],
+      "recursos": [],
+      "registros": [
+        {
+          "planoId": "2F-MAT-07-01",
+          "id": "Q-MAT-07-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-07-001-2F-01 — gabarito A; 18×420/240=31,5; 7×6×60/9=280 minutos. Verificação executada: 31,5 L e 4h40. Referência Q-REAL-MAT-L06-0004; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Correta. A quantidade de solução aumenta na razão 420/240, enquanto o tempo resulta de 42 operador-horas divididas por nove. Incorreta. O volume está correto, mas o tempo aumenta indevidamente quando há mais operadores para a mesma tarefa. Incorreta. O volume foi reduzido na razão inversa 240/420, embora áreas maiores exijam mais solução na mesma dosagem. Incorreta. O tempo de cinco horas e vinte minutos representa 48 operador-horas com nove pessoas, acima das 42 necessárias. Incorreta. Quarenta e dois é o produto sete operadores por seis horas, não o volume obtido pela proporção direta.",
+              "explicacoes": "Pela proporção direta, V=18×420/240=31,5 L. Para a mesma tarefa, o produto operadores×tempo é constante: 7×6=42 operador-horas. Logo T=42/9=14/3 h=4h40. O consumo cresce com a área; o tempo diminui com a equipe, mantida a tarefa. Exemplo: 10 L tratam 100 m²; 15 L tratam 150 m². Desafio: 6 horas.",
+              "metodologia": "Diferenciar conceitos próximos; referência real lida Q-REAL-MAT-L06-0004; calibração Q-REAL-MAT-L03-0007; Contrastar Regra de três simples direta com conceito próximo (Regra de três simples inversa); exigir distinção por propriedade e aplicação.",
+              "dificuldade": "Diferenciar conceitos próximos; Inverter a proporção de área ou usar relação direta entre equipe e duração.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L06-0004 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1379; triagem global condicionada ao CI.",
+              "curriculo": "MAT-07-001; Regra de três simples direta; classica; Contrastar Regra de três simples direta com conceito próximo (Regra de três simples inversa); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "- Q-MAT-07-001-2F-01 — gabarito A; 18×420/240=31,5; 7×6×60/9=280 minutos. Verificação executada: 31,5 L e 4h40. Referência Q-REAL-MAT-L06-0004; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L06-0004 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-07-001: Direta: y=kx, com k constante; portanto y1/x1=y2/x2 quando x1 e x2 são diferentes de zero.; Uma relação direta conserva o quociente; uma relação inversa conserva o produto sob condições fixas.. Referências metodológicas Q-REAL-MAT-L06-0004, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "6 horas.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-07-02",
+          "id": "Q-MAT-07-002-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-07-002-2F-02 — gabarito C; Conservação: 4×6×20+2×6×110=1800. Verificação executada: 130 min. Referência Q-REAL-MAT-L06-0010; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. Cento e dez minutos é o tempo necessário após o desligamento, não o tempo contado desde o início. Incorreta. Cento e vinte e cinco minutos não bastam: após os vinte iniciais, 105 minutos drenam somente 1260 L restantes. Correta. As quatro bombas drenam 480 L inicialmente, e duas retiram os 1320 restantes em 110 minutos; total 130. Incorreta. Cento e cinquenta minutos corresponderiam a utilizar duas bombas desde o início, ignorando a primeira etapa com quatro. Incorreta. Noventa e cinco minutos deixam apenas 75 minutos para as duas bombas, insuficientes para retirar o volume restante.",
+              "explicacoes": "A vazão de cada bomba é 1800/(4×75)=6 L/min. Nos primeiros 20 minutos saem 4×6×20=480 L. Restam 1320 L; duas bombas drenam 12 L/min, exigindo 110 min adicionais. Tempo total: 20+110=130 min. A redução de bombas afeta apenas o volume restante. Exemplo: Duas bombas de 5 L/min drenam 60 L em 6 min. Desafio: 12 minutos.",
+              "metodologia": "Aplicar em contexto inédito; referência real lida Q-REAL-MAT-L06-0010; calibração Q-REAL-MAT-L03-0007; Selecionar aplicação válida de Regra de três simples inversa em dados originais de atendimento, estoque ou planejamento, se pertinente; explicitar dados e critérios de escolha.",
+              "dificuldade": "Aplicar em contexto inédito; Aplicar a redução de vazão ao volume já retirado.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L06-0010 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1379; triagem global condicionada ao CI.",
+              "curriculo": "MAT-07-002; Regra de três simples inversa; classica; Selecionar aplicação válida de Regra de três simples inversa em dados originais de atendimento, estoque ou planejamento, se pertinente; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "- Q-MAT-07-002-2F-02 — gabarito C; Conservação: 4×6×20+2×6×110=1800. Verificação executada: 130 min. Referência Q-REAL-MAT-L06-0010; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L06-0010 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-07-002: Inversa: x×y=k (produto constante), mantido o trabalho ou a distância e a produtividade.; Para volume fixo, vazão total e duração são inversamente proporcionais. Mudanças exigem contabilizar os volumes de cada etapa.. Referências metodológicas Q-REAL-MAT-L06-0010, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "12 minutos.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-07-03",
+          "id": "Q-MAT-07-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-07-005-2F-03 — gabarito C; Tempo total limite 3,5 h; 120/(3,5−90/75−15/60)=2400/41. Verificação executada: 58,54 km/h aproximadamente. Referência Q-REAL-MAT-L03-0006; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. A 50 km/h, os 120 km levam 2,4 horas e o tempo total chega a 3,85 horas. Incorreta. A 55 km/h, o segundo trecho demanda cerca de 2,18 horas, excedendo as 2,05 horas disponíveis. Correta. Dividir 120 pela janela de 2,05 horas fornece o limite inferior exato de 2400/41 km/h, aproximadamente 58,54. Incorreta. Sessenta quilômetros por hora satisfazem a meta, mas não são a menor velocidade constante possível no trecho restante. Incorreta. Sessenta e cinco quilômetros por hora também cumprem a meta, mas excedem desnecessariamente a velocidade mínima calculada.",
+              "explicacoes": "O tempo máximo total é 210/60=3,5 h. O primeiro trecho leva 90/75=1,2 h, e a parada 0,25 h. Restam 3,5−1,2−0,25=2,05 h para 120 km. A velocidade mínima exata é 120/2,05=2400/41≈58,536585 km/h, representada aproximadamente por 58,54. Velocidades menores excedem o tempo permitido. Exemplo: 120 km em 2 h, com parada incluída, têm média de 60 km/h. Desafio: 72 km/h.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real lida Q-REAL-MAT-L03-0006; calibração Q-REAL-MAT-L03-0007; Examinar limites, requisitos ou caso-limite pertinente a Consumo, produtividade e velocidade média; verificar qual condição altera a conclusão.",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Fazer média aritmética das velocidades ou omitir a parada.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L03-0006 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1379; triagem global condicionada ao CI.",
+              "curriculo": "MAT-07-005; Consumo, produtividade e velocidade média; classica; Examinar limites, requisitos ou caso-limite pertinente a Consumo, produtividade e velocidade média; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "- Q-MAT-07-005-2F-03 — gabarito C; Tempo total limite 3,5 h; 120/(3,5−90/75−15/60)=2400/41. Verificação executada: 58,54 km/h aproximadamente. Referência Q-REAL-MAT-L03-0006; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L03-0006 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-07-005: Velocidade média = distância total/tempo total; produtividade = unidades produzidas/tempo; consumo = quantidade consumida/distância, conforme a unidade.; Velocidade média global é distância total dividida pelo tempo total, incluindo paradas se o enunciado assim determinar.. Referências metodológicas Q-REAL-MAT-L03-0006, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "72 km/h.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-07-04",
+          "id": "Q-MAT-07-004-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-07-004-2F-04 — gabarito D; 6×400/100=24; 6×0,75=4,5; 0,75²=0,5625. Verificação executada: I e II, apenas.. Referência Q-REAL-MAT-L07-0016; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. I está correta, mas II também descreve a redução linear sem alterar a distância real representada. Incorreta. I é válida, porém III confunde o fator linear de 75% com o fator de área de 56,25%. Incorreta. II procede, mas III é falsa e I deve ser incluída, pois seis centímetros representam 24 metros. Correta. As proposições I e II respeitam escala e redução linear; III falha porque a área varia quadraticamente. Incorreta. A inclusão de III torna a combinação falsa: reduzir ambos os comprimentos produz área de 56,25% da original.",
+              "explicacoes": "I: 6×400=2400 cm=24 m, verdadeira. II: 6×0,75=4,5 cm, verdadeira, pois a cópia representa a mesma realidade. III: as duas dimensões são multiplicadas por 0,75, logo a área é multiplicada por 0,75²=0,5625, ou 56,25%, não 75%. A escala efetiva da cópia é 1:(400/0,75). Exemplo: Redução linear a 50% resulta em área de 25%. Desafio: 20 metros.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real lida Q-REAL-MAT-L07-0016; calibração Q-REAL-MAT-L03-0007; Julgar proposições sobre Escalas e leitura de mapas e plantas, com combinação de regra, condição e consequência; cada proposição deve ser independente.",
+              "dificuldade": "Julgar proposições parcialmente corretas; Aplicar uma redução de comprimento diretamente à área.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0016 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1379; triagem global condicionada ao CI.",
+              "curriculo": "MAT-07-004; Escalas e leitura de mapas e plantas; afirmacoes; Julgar proposições sobre Escalas e leitura de mapas e plantas, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "- Q-MAT-07-004-2F-04 — gabarito D; 6×400/100=24; 6×0,75=4,5; 0,75²=0,5625. Verificação executada: I e II, apenas.. Referência Q-REAL-MAT-L07-0016; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0016 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-07-004: Escala numérica 1:n = medida no desenho/medida real, expressas na mesma unidade.; Escala linear compara comprimentos em unidades iguais; áreas variam com o quadrado do fator linear.. Referências metodológicas Q-REAL-MAT-L07-0016, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "20 metros.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-07-05",
+          "id": "Q-MAT-07-003-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-07-003-2F-05 — gabarito C; 10×(4−0,5)×3600/(8×6×5)=525; 10×525<5400≤11×525. Verificação executada: 11. Referência Q-REAL-MAT-L07-0005; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. Nove dias processam 4725 registros, ficando 675 abaixo da demanda total de 5400 registros. Incorreta. Dez dias produzem 5250 registros, faltando 150; não é permitido arredondar para baixo neste problema. Correta. Onze dias permitem capacidade de 5775 registros, enquanto dez são insuficientes, satisfazendo o critério mínimo. Incorreta. Doze dias seriam suficientes, porém onze já atendem à demanda com o tempo de calibração descontado. Incorreta. Treze dias excedem a necessidade mínima, que decorre da produtividade líquida de 525 registros por dia.",
+              "explicacoes": "A produtividade é 3600/(8×6×5)=15 registros por máquina-hora. No novo regime, cada máquina trabalha produtivamente 4−0,5=3,5 h/dia. Dez máquinas produzem 10×3,5×15=525 registros/dia. São necessários 5400/525=72/7≈10,286 dias; portanto 11 dias inteiros de operação. Exemplo: 4 máquinas a 20 itens/h, por 3 h, produzem 240 itens. Desafio: 6 dias.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real lida Q-REAL-MAT-L07-0005; calibração Q-REAL-MAT-L03-0007; Interpretar detalhe relevante de Regra de três composta; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Usar quatro horas como tempo produtivo ou arredondar dias para o inteiro mais próximo.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L07-0005 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1379; triagem global condicionada ao CI.",
+              "curriculo": "MAT-07-003; Regra de três composta; classica; Interpretar detalhe relevante de Regra de três composta; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "- Q-MAT-07-003-2F-05 — gabarito C; 10×(4−0,5)×3600/(8×6×5)=525; 10×525<5400≤11×525. Verificação executada: 11. Referência Q-REAL-MAT-L07-0005; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L07-0005 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-07-003: Isole a incógnita e ajuste por fatores diretos ou inversos, mantendo constantes as demais condições.; A produção varia diretamente com número de máquinas, produtividade e horas efetivas; dias inteiros exigem arredondamento superior.. Referências metodológicas Q-REAL-MAT-L07-0005, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "6 dias.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-07-06",
+          "id": "Q-MAT-07-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-07-001-2F-06 — gabarito C; 1250×1,8/750=3; 2×500<1250≤3×500. Verificação executada: 3 kg e 3. Referência Q-REAL-MAT-L06-0004; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. A massa de 2,5 kg seria insuficiente porque a dosagem unitária exige 3 kg para o lote; três impressoras bastam. Incorreta. Três quilogramas estão corretos, mas duas impressoras produzem apenas mil formulários durante os noventa minutos disponíveis. Correta. Três quilogramas decorrem do consumo direto; três impressoras são o menor inteiro capaz de produzir os 1250 formulários. Incorreta. A massa de 3,6 kg corresponde à produção de 1500 formulários e superestima o consumo do lote pedido. Incorreta. Cinco impressoras seriam suficientes, mas três já cumprem o prazo; a questão solicita o menor número.",
+              "explicacoes": "A massa unitária é 1,8/750=0,0024 kg; para 1250, são 3 kg. Cada impressora produz 500 formulários em 90 minutos. A quantidade mínima de impressoras é o teto de 1250/500=2,5, isto é, três. Duas fariam apenas 1000. Exemplo: 2 kg para 400 itens implicam 5 kg para 1000. Desafio: 3 máquinas.",
+              "metodologia": "Integrar conceitos em etapas; referência real lida Q-REAL-MAT-L06-0004; calibração Q-REAL-MAT-L03-0007; Integrar Regra de três simples direta a Regra de três simples inversa em duas etapas verificáveis, com resultado intermediário e conclusão.",
+              "dificuldade": "Integrar conceitos em etapas; Confundir capacidade máxima de produção com consumo real do lote.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L06-0004 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1379; triagem global condicionada ao CI.",
+              "curriculo": "MAT-07-001; Regra de três simples direta; classica; Integrar Regra de três simples direta a Regra de três simples inversa em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "- Q-MAT-07-001-2F-06 — gabarito C; 1250×1,8/750=3; 2×500<1250≤3×500. Verificação executada: 3 kg e 3. Referência Q-REAL-MAT-L06-0004; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L06-0004 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-07-001: Direta: y=kx, com k constante; portanto y1/x1=y2/x2 quando x1 e x2 são diferentes de zero.; Consumo unitário constante permite proporção direta; tempo de uma tarefa fixa cai com a capacidade conjunta.. Referências metodológicas Q-REAL-MAT-L06-0004, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "3 máquinas.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-07-07",
+          "id": "Q-MAT-07-002-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-07-002-2F-07 — gabarito C; 12×10×1,25−12×3=114; 16×7=112<114≤17×7. Verificação executada: 5. Referência Q-REAL-MAT-L06-0010; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. Três adicionais resultam em 15 trabalhadores, cuja capacidade de 105 trabalhador-horas não alcança as 114 restantes. Incorreta. Quatro adicionais resultam em 16 trabalhadores e 112 trabalhador-horas, duas unidades abaixo da necessidade efetiva. Correta. Cinco adicionais elevam a equipe a 17, garantindo 119 trabalhador-horas, e dezesseis trabalhadores não bastariam. Incorreta. Seis adicionais garantiriam o prazo, mas não são o número mínimo porque cinco já resolvem a insuficiência. Incorreta. Sete adicionais também garantiriam o prazo, porém superdimensionam a equipe em dois trabalhadores além do mínimo.",
+              "explicacoes": "O trabalho original é 12×10=120 trabalhador-horas. A ampliação para 125% exige 150. Em 3 horas foram feitas 36, restando 114 trabalhador-horas para 7 horas. A equipe total mínima é teto(114/7)=17. Portanto é preciso acrescentar 17−12=5 trabalhadores. Com 16, a capacidade restante seria 112, insuficiente. Exemplo: 10 trabalhadores por 8 h fornecem 80 trabalhador-horas. Desafio: 13 trabalhadores.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real lida Q-REAL-MAT-L06-0010; calibração Q-REAL-MAT-L03-0007; Resolver situação nova sobre Regra de três simples inversa articulada a Regra de três simples direta em dados originais de atendimento, estoque ou planejamento, se pertinente; confrontar soluções plausíveis.",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Aplicar 25% ao saldo em vez da demanda original ou ignorar trabalho já realizado.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L06-0010 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1379; triagem global condicionada ao CI.",
+              "curriculo": "MAT-07-002; Regra de três simples inversa; classica; Resolver situação nova sobre Regra de três simples inversa articulada a Regra de três simples direta em dados originais de atendimento, estoque ou planejamento, se pertinente; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "- Q-MAT-07-002-2F-07 — gabarito C; 12×10×1,25−12×3=114; 16×7=112<114≤17×7. Verificação executada: 5. Referência Q-REAL-MAT-L06-0010; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L06-0010 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-07-002: Inversa: x×y=k (produto constante), mantido o trabalho ou a distância e a produtividade.; O trabalho é diretamente proporcional à equipe e ao tempo; em tarefa restante fixa, equipe e duração são inversas.. Referências metodológicas Q-REAL-MAT-L06-0010, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "13 trabalhadores.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-08-01",
+          "id": "Q-MAT-08-001-2F-01",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-08-001-2F-01 — gabarito B; (45+54)/700×100≈14,14%; 54−45=9. Verificação executada: 14,14% aproximadamente e 9. Referência Q-REAL-MAT-L01-0001; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. Quinze por cento é a média simples de 18% e 12%, que ignora as diferentes quantidades de processos. Correta. A taxa conjunta é 99/700 e B devolveu nove processos a mais que A, apesar da taxa menor. Incorreta. O percentual conjunto está correto, mas seis corresponde à diferença em pontos percentuais, não à diferença de processos. Incorreta. Somar 18% e 12% é incorreto porque os percentuais incidem sobre bases distintas; nove processos está correto. Incorreta. Quinze por cento ignora as bases, e seis pontos percentuais não equivalem a seis processos devolvidos.",
+              "explicacoes": "O setor A devolve 0,18×250=45 processos; B devolve 0,12×450=54. O total devolvido é 99 sobre 700, logo 99/700×100=99/7%=14,142857...%, aproximadamente 14,14%. A diferença é 54−45=9 processos. Taxa menor pode produzir quantidade maior se a base for maior. Exemplo: 10% de 100 e 20% de 300 somam 70 de 400, ou 17,5%. Desafio: 30 casos, 6%.",
+              "metodologia": "Diferenciar conceitos próximos; referência real lida Q-REAL-MAT-L01-0001; calibração Q-REAL-MAT-L03-0007; Contrastar Porcentagem como razão centesimal com conceito próximo (Cálculo de partes e totais); exigir distinção por propriedade e aplicação.",
+              "dificuldade": "Diferenciar conceitos próximos; Confundir pontos percentuais com quantidade absoluta ou tirar média simples de taxas.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L01-0001 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1379; triagem global condicionada ao CI.",
+              "curriculo": "MAT-08-001; Porcentagem como razão centesimal; classica; Contrastar Porcentagem como razão centesimal com conceito próximo (Cálculo de partes e totais); exigir distinção por propriedade e aplicação."
+            },
+            "resolucaoIndependente": "- Q-MAT-08-001-2F-01 — gabarito B; (45+54)/700×100≈14,14%; 54−45=9. Verificação executada: 14,14% aproximadamente e 9. Referência Q-REAL-MAT-L01-0001; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L01-0001 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-08-001: p% = p/100; parte percentual = taxa decimal × base.; Percentual é uma razão centesimal sobre uma base; taxas conjuntas exigem soma dos numeradores e denominadores.. Referências metodológicas Q-REAL-MAT-L01-0001, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "30 casos, 6%.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-08-02",
+          "id": "Q-MAT-08-003-2F-02",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-08-003-2F-02 — gabarito D; 2400×1,15×0,8−96=2112; 1−2112/2400=0,12. Verificação executada: 12%. Referência Q-REAL-MAT-L06-0011; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. Cinco por cento resulta da diferença nominal entre 20% e 15%, ignorando composição e abatimento fixo. Incorreta. Oito por cento é o desconto efetivo antes do abatimento fixo, pois 2208 corresponde a 92% da tabela. Incorreta. Dez por cento implicaria preço final de 2160 reais, superior aos 2112 obtidos pelas três operações. Correta. O preço final de 2112 representa 88% da tabela inicial, portanto o desconto efetivo é de 12%. Incorreta. Quinze por cento reproduz o primeiro reajuste, sem representar a economia líquida sobre o preço original.",
+              "explicacoes": "O preço reajustado é 2400×1,15=2760. Depois do desconto, 2760×0,80=2208. O abatimento fixo reduz a 2112. A economia ante a tabela é 2400−2112=288; 288/2400=0,12, ou 12%. Cada taxa usa sua própria base; o abatimento fixo entra em reais. Exemplo: 100 com aumento de 20% e desconto de 20% vira 96. Desafio: 15%.",
+              "metodologia": "Aplicar em contexto inédito; referência real lida Q-REAL-MAT-L06-0011; calibração Q-REAL-MAT-L03-0007; Selecionar aplicação válida de Aumentos e descontos percentuais em dados originais de atendimento, estoque ou planejamento, se pertinente; explicitar dados e critérios de escolha.",
+              "dificuldade": "Aplicar em contexto inédito; Somar taxas de bases diferentes ou transformar abatimento em percentual sobre a base errada.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L06-0011 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1379; triagem global condicionada ao CI.",
+              "curriculo": "MAT-08-003; Aumentos e descontos percentuais; classica; Selecionar aplicação válida de Aumentos e descontos percentuais em dados originais de atendimento, estoque ou planejamento, se pertinente; explicitar dados e critérios de escolha."
+            },
+            "resolucaoIndependente": "- Q-MAT-08-003-2F-02 — gabarito D; 2400×1,15×0,8−96=2112; 1−2112/2400=0,12. Verificação executada: 12%. Referência Q-REAL-MAT-L06-0011; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 3,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L06-0011 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-08-003: Aumento de p%: multiplique por (1+p/100); desconto de p%: por (1−p/100).; Aumentos e descontos multiplicam fatores sobre bases sucessivas; desconto efetivo compara valor final com base inicial.. Referências metodológicas Q-REAL-MAT-L06-0011, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "15%.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-08-03",
+          "id": "Q-MAT-08-005-2F-03",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-08-005-2F-03 — gabarito C; P mínimo exato 192/(0,72×0,9)=296,296...; teste 296,29 e 296,30. Verificação executada: R$ 296,30. Referência Q-REAL-MAT-L01-0006; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. R$ 266,67 é aproximadamente o preço efetivo mínimo, mas não incorpora o desconto de dez por cento sobre o anúncio. Incorreta. R$ 288,89 gera receita efetiva de aproximadamente 260 reais, insuficiente para a margem líquida de vinte por cento. Correta. R$ 296,30 gera receita de 266,67 e satisfaz a desigualdade; R$ 296,29 não satisfaz sob cálculo exato. Incorreta. R$ 300 atende à margem, mas não é mínimo, porque 296,30 já garante o percentual de lucro. Incorreta. R$ 320 também atende à condição, porém é superior ao menor preço anunciado determinado pela inequação.",
+              "explicacoes": "Se V=0,9P é o preço efetivo, lucro líquido L=V−0,08V−180−12=0,92V−192. A exigência L≥0,20V dá 0,72V≥192, ou V≥800/3=266,666... Como V=0,9P, segue P≥8000/27=296,296..., então o menor preço com centavos é R$ 296,30, considerando cálculo exato sem arredondamentos intermediários. Exemplo: Custo 80, venda 100: margem 20%, markup 25%. Desafio: R$ 120.",
+              "metodologia": "Analisar condições, limites ou casos-limite; referência real lida Q-REAL-MAT-L01-0006; calibração Q-REAL-MAT-L03-0007; Examinar limites, requisitos ou caso-limite pertinente a Lucro, prejuízo, margem e comparação de preços; verificar qual condição altera a conclusão.",
+              "dificuldade": "Analisar condições, limites ou casos-limite; Calcular 20% sobre o custo em vez do preço de venda ou esquecer a comissão.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L01-0006 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1379; triagem global condicionada ao CI.",
+              "curriculo": "MAT-08-005; Lucro, prejuízo, margem e comparação de preços; classica; Examinar limites, requisitos ou caso-limite pertinente a Lucro, prejuízo, margem e comparação de preços; verificar qual condição altera a conclusão."
+            },
+            "resolucaoIndependente": "- Q-MAT-08-005-2F-03 — gabarito C; P mínimo exato 192/(0,72×0,9)=296,296...; teste 296,29 e 296,30. Verificação executada: R$ 296,30. Referência Q-REAL-MAT-L01-0006; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 2,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L01-0006 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-08-005: Lucro=preço de venda−custo; markup=lucro/custo; margem=lucro/preço de venda.; Margem líquida é lucro líquido dividido pela receita efetiva; despesas variáveis dependem da base de venda.. Referências metodológicas Q-REAL-MAT-L01-0006, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "R$ 120.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-08-04",
+          "id": "Q-MAT-08-002-2F-04",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-08-002-2F-04 — gabarito A; 84/0,35=240; (36+12)/200=0,24; 0,6/0,4=1,5. Verificação executada: I e II, apenas.. Referência Q-REAL-MAT-L05-0001; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Correta. I reconstrói corretamente o total, II pondera pelos volumes, e III inverte a razão entre os totais. Incorreta. I é verdadeira, porém II também está correta porque os 48 litros constituem 24% de 200 litros. Incorreta. II procede; III não, porque a igualdade dos valores percentuais exige razão dos totais de três para dois. Incorreta. I procede, mas III inverte a razão correta e exclui a proposição II, que resulta em 24%. Incorreta. A inclusão de III contradiz a igualdade 0,4A=0,6B, de onde se deduz A/B=1,5.",
+              "explicacoes": "I: 84/0,35=240, verdadeira. II: concentrado=120×0,30+80×0,15=36+12=48 L; 48/200=24%, verdadeira. III: 0,4A=0,6B implica A/B=0,6/0,4=3/2, não 2/3; falsa. Reconstruir totais exige distinguir taxa e base. Exemplo: 20 L a 50% e 30 L a 10% contêm 13 L em 50 L, ou 26%. Desafio: 300 unidades.",
+              "metodologia": "Julgar proposições parcialmente corretas; referência real lida Q-REAL-MAT-L05-0001; calibração Q-REAL-MAT-L03-0007; Julgar proposições sobre Cálculo de partes e totais, com combinação de regra, condição e consequência; cada proposição deve ser independente.",
+              "dificuldade": "Julgar proposições parcialmente corretas; Inverter a razão das bases ou usar média simples de concentrações.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L05-0001 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1379; triagem global condicionada ao CI.",
+              "curriculo": "MAT-08-002; Cálculo de partes e totais; afirmacoes; Julgar proposições sobre Cálculo de partes e totais, com combinação de regra, condição e consequência; cada proposição deve ser independente."
+            },
+            "resolucaoIndependente": "- Q-MAT-08-002-2F-04 — gabarito A; 84/0,35=240; (36+12)/200=0,24; 0,6/0,4=1,5. Verificação executada: I e II, apenas.. Referência Q-REAL-MAT-L05-0001; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L05-0001 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-08-002: Se P = r×T, então T=P/r e r=P/T, desde que os denominadores sejam não nulos.; Para parte P e taxa r não nula, T=P/r. Misturas de volumes aditivos exigem razão entre quantidade total de componente e volume total.. Referências metodológicas Q-REAL-MAT-L05-0001, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "300 unidades.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-08-05",
+          "id": "Q-MAT-08-004-2F-05",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-08-004-2F-05 — gabarito B; 0,84×1,25=1,05; 1−1/1,05=1/21. Verificação executada: 4,76% aproximadamente. Referência Q-REAL-MAT-L04-0006; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. Cinco por cento usa o estoque inicial como base; aplicar 5% a 105 resultaria em 99,75, não 100. Correta. A redução exata de 1/21 do saldo de 105 remove cinco unidades e devolve o estoque ao original. Incorreta. Nove por cento é a diferença nominal entre 25% e 16%, não o efeito composto nem sua reversão. Incorreta. Quatro por cento retira 4,2 de 105, deixando 100,8, ainda acima do estoque original desejado. Incorreta. Uma redução de 6,25% sobre 105 retiraria 6,5625 unidades, deixando menos que o estoque original.",
+              "explicacoes": "Tomando estoque inicial 100, após a perda restam 84; após a recuperação, 84×1,25=105. Para voltar a 100, retira-se 5 sobre a base atual 105. A taxa é 5/105=1/21≈0,047619, ou 4,76%. A diferença de 5% em relação ao inicial não é a taxa sobre o saldo final. Exemplo: Aumento de 25% exige desconto de 20% para retornar. Desafio: 37,5%.",
+              "metodologia": "Interpretar efeitos ou detalhes discretos; referência real lida Q-REAL-MAT-L04-0006; calibração Q-REAL-MAT-L03-0007; Interpretar detalhe relevante de Variações percentuais sucessivas; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença.",
+              "dificuldade": "Interpretar efeitos ou detalhes discretos; Usar a base inicial para calcular o percentual reverso.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L04-0006 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1379; triagem global condicionada ao CI.",
+              "curriculo": "MAT-08-004; Variações percentuais sucessivas; classica; Interpretar detalhe relevante de Variações percentuais sucessivas; comparar duas leituras ou procedimentos plausíveis e fundamentar a diferença."
+            },
+            "resolucaoIndependente": "- Q-MAT-08-004-2F-05 — gabarito B; 0,84×1,25=1,05; 1−1/1,05=1/21. Verificação executada: 4,76% aproximadamente. Referência Q-REAL-MAT-L04-0006; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L04-0006 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-08-004: Variações sucessivas se compõem por produto de fatores, não por soma simples de taxas.; Variações sucessivas compõem fatores; reverter um aumento líquido de r exige multiplicar por 1/(1+r).. Referências metodológicas Q-REAL-MAT-L04-0006, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "37,5%.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-08-06",
+          "id": "Q-MAT-08-001-2F-06",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-08-001-2F-06 — gabarito A; Enumeração de B inicial inteiro: 1,32(1500−B)+0,92B=1740 seleciona B=600; B final=552. Verificação executada: 552. Referência Q-REAL-MAT-L06-0002; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Correta. B tinha 600 atendimentos e conservou 92% deles, resultando em 552, com total conjunto de 1740. Incorreta. Seiscentos é a quantidade inicial de B, antes de aplicar a redução de oito por cento. Incorreta. Seiscentos e sessenta implicaria crescimento de B, embora o enunciado determine uma queda de oito por cento. Incorreta. Setecentos e vinte não decorre da participação inicial de quarenta por cento nem da redução posterior indicada. Incorreta. Oitocentos e vinte e oito corresponde a reduzir 900 em oito por cento, usando incorretamente a base inicial de A.",
+              "explicacoes": "Se x era a participação inicial de A, a variação ponderada é 0,32x−0,08(1−x)=0,16. Assim 0,40x=0,24 e x=0,60. B representava 40% dos 1500, ou 600 atendimentos. Com queda de 8%, realizou 600×0,92=552. Conferência: A passou de 900 para 1188, totalizando 1740 com B. Exemplo: Grupos iguais com variações +20% e −10% geram variação total de +5%. Desafio: 20%.",
+              "metodologia": "Integrar conceitos em etapas; referência real lida Q-REAL-MAT-L06-0002; calibração Q-REAL-MAT-L03-0007; Integrar Porcentagem como razão centesimal a Cálculo de partes e totais em duas etapas verificáveis, com resultado intermediário e conclusão.",
+              "dificuldade": "Integrar conceitos em etapas; Aplicar o crescimento total igualmente a cada setor ou trocar as bases iniciais.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L06-0002 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1379; triagem global condicionada ao CI.",
+              "curriculo": "MAT-08-001; Porcentagem como razão centesimal; classica; Integrar Porcentagem como razão centesimal a Cálculo de partes e totais em duas etapas verificáveis, com resultado intermediário e conclusão."
+            },
+            "resolucaoIndependente": "- Q-MAT-08-001-2F-06 — gabarito A; Enumeração de B inicial inteiro: 1,32(1500−B)+0,92B=1740 seleciona B=600; B final=552. Verificação executada: 552. Referência Q-REAL-MAT-L06-0002; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 0,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L06-0002 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-08-001: p% = p/100; parte percentual = taxa decimal × base.; A variação global é média ponderada das variações setoriais pelas participações iniciais, não pelas finais.. Referências metodológicas Q-REAL-MAT-L06-0002, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "20%.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        },
+        {
+          "planoId": "2F-MAT-08-07",
+          "id": "Q-MAT-08-003-2F-07",
+          "auditoria": {
+            "notas": {
+              "correcao": 10,
+              "distratores": 9.5,
+              "explicacoes": 9.5,
+              "metodologia": 9,
+              "dificuldade": 9,
+              "originalidade": 9,
+              "curriculo": 10
+            },
+            "pontuacao": 94.25,
+            "impeditivos": {
+              "gabarito": false,
+              "conceito": false,
+              "ambiguidade": false,
+              "dificuldade": false,
+              "duplicidade": false,
+              "norma": false,
+              "comentarios": false,
+              "distratores": false,
+              "curriculo": false,
+              "origem": false
+            },
+            "evidencias": {
+              "correcao": "- Q-MAT-08-003-2F-07 — gabarito B; Em centavos, 31500×112×90/10000=31752; 58×31752+25200≤1890000<59×31752+25200. Verificação executada: 58. Referência Q-REAL-MAT-L06-0011; calibração Q-REAL-MAT-L03-0007.",
+              "distratores": "Incorreta. Cinquenta e sete itens cabem no orçamento, mas cinquenta e oito também cabem, logo não representam o máximo. Correta. Cinquenta e oito custam 18668,16 incluindo frete; o próximo inteiro excede o orçamento de 18900 reais. Incorreta. Cinquenta e nove custariam 18985,68 incluindo frete, ultrapassando o orçamento em 85,68 reais. Incorreta. Sessenta seriam compráveis pelo preço original sem frete, mas não após o reajuste líquido e o custo fixo. Incorreta. Sessenta e um excedem até a quantidade de sessenta que seria possível ao preço original sem frete.",
+              "explicacoes": "O preço unitário final é 315×1,12×0,90=317,52 reais. O valor disponível após o frete é 18900−252=18648. Divide-se 18648/317,52≈58,730; cabem 58 itens. Conferindo, 58×317,52+252=18668,16 e 59×317,52+252=18985,68, que excede o limite. Não se arredonda para cima. Exemplo: Com 100 reais e itens a 9 reais, cabem 11. Desafio: 10 itens.",
+              "metodologia": "Resolver situação-problema e justificar escolha; referência real lida Q-REAL-MAT-L06-0011; calibração Q-REAL-MAT-L03-0007; Resolver situação nova sobre Aumentos e descontos percentuais articulada a Cálculo de partes e totais em dados originais de atendimento, estoque ou planejamento, se pertinente; confrontar soluções plausíveis.",
+              "dificuldade": "Resolver situação-problema e justificar escolha; Compensar aumento e desconto por soma simples ou esquecer o frete fixo.; resolução em etapas, verificação de restrições ou distinção conceitual. Classificação editorial sem calibração empírica.",
+              "originalidade": "Enunciado, dados e distratores próprios; referência Q-REAL-MAT-L06-0011 e calibração Q-REAL-MAT-L03-0007; triagem entre os 28 itens: máximo Jaccard 0.1379; triagem global condicionada ao CI.",
+              "curriculo": "MAT-08-003; Aumentos e descontos percentuais; classica; Resolver situação nova sobre Aumentos e descontos percentuais articulada a Cálculo de partes e totais em dados originais de atendimento, estoque ou planejamento, se pertinente; confrontar soluções plausíveis."
+            },
+            "resolucaoIndependente": "- Q-MAT-08-003-2F-07 — gabarito B; Em centavos, 31500×112×90/10000=31752; 58×31752+25200≤1890000<59×31752+25200. Verificação executada: 58. Referência Q-REAL-MAT-L06-0011; calibração Q-REAL-MAT-L03-0007.",
+            "respostaIndependente": 1,
+            "comparacaoOriginalidade": "Questão elaborada com dados e situação próprios; contraste editorial com Q-REAL-MAT-L06-0011 e Q-REAL-MAT-L03-0007. Comparação lexical entre as 28 propostas sem candidato ≥0,55; triagem cumulativa pendente.",
+            "similaridadesRevisadas": [],
+            "fonteConceitual": "Aula MAT-08-003: Aumento de p%: multiplique por (1+p/100); desconto de p%: por (1−p/100).; Reajustes sucessivos multiplicam fatores. Em restrição orçamentária, quantidade inteira máxima é o piso do saldo dividido pelo preço unitário.. Referências metodológicas Q-REAL-MAT-L06-0011, calibração Q-REAL-MAT-L03-0007.",
+            "solucaoDesafio": "10 itens.",
+            "revisor": "Revisão editorial interna por ChatGPT; conferência computacional dos gabaritos; sem revisão humana independente ou calibração psicométrica",
+            "data": "2026-12-11"
+          }
+        }
+      ]
     }
   ]
 }
