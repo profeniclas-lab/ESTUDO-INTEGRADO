@@ -1037,6 +1037,266 @@
           "notaEditorial": "Revisão individual; gabarito preservado. CF/1988: 38, I–III. Texto compilado consultado em 12/12/2026: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
         }
       ]
+    },
+    {
+      "lote": "AUT-008",
+      "disciplina": "mat",
+      "registros": [
+        {
+          "id": "Q-MAT-02-003-01",
+          "optionComments": [
+            "Correta. 4,50 representa 450 centésimos, ou 45 décimos; 4,5 representa os mesmos 45 décimos. O zero final não altera o valor posicional.",
+            "Incorreta. Acrescentar um zero à direita da parte decimal não multiplica o número por dez: 450/100 = 45/10. Assim, as duas escritas são equivalentes."
+          ],
+          "explanation": "No sistema decimal, 4,50 = 4 + 5/10 + 0/100 = 4,5. Zeros finais após a vírgula não alteram a quantidade, embora possam indicar precisão de uma medida.",
+          "notaEditorial": "Revisão de resolução, distratores e fundamento; cálculo ou lógica conferidos independentemente; gabarito e versão ativa preservados."
+        },
+        {
+          "id": "Q-MAT-02-005-03",
+          "optionComments": [
+            "Incorreta. 40 é um terço de 120, quantidade já catalogada; a fração não catalogada deve ser aplicada aos 180 livros restantes após a separação.",
+            "Correta. Separam-se 240/4 = 60 livros. Restam 180; dois terços são catalogados e o terço complementar é 180/3 = 60.",
+            "Incorreta. 80 resulta de 240/3, usando o total inicial. O segundo estágio incide exclusivamente sobre os 180 livros restantes.",
+            "Incorreta. 120 é a quantidade catalogada, calculada por 180 × 2/3. A pergunta pede seu complemento dentro do grupo restante, ou seja, 60."
+          ],
+          "explanation": "Frações sucessivas podem ter bases diferentes. Primeiro, 240 × 3/4 = 180 livros ficam disponíveis; depois, 180 × (1 − 2/3) = 60 ficam sem catalogação. A conferência 60 separados + 120 catalogados + 60 não catalogados = 240 confirma a partição.",
+          "notaEditorial": "Revisão de resolução, distratores e fundamento; cálculo ou lógica conferidos independentemente; gabarito e versão ativa preservados."
+        },
+        {
+          "id": "Q-MAT-03-002-05",
+          "optionComments": [
+            "Correta. O cubo de −6 vale −216, pois o produto de três fatores negativos é negativo. Já x² é não negativo para qualquer x real, impossibilitando x² = −216.",
+            "Incorreta. Não se pode aplicar a mesma restrição de domínio a índices pares e ímpares: a raiz cúbica real de radicando negativo existe e é negativa."
+          ],
+          "explanation": "A raiz de índice ímpar é definida para todo radicando real; para índice par, o radicando deve ser não negativo no conjunto real. Como (−6)³ = −216 e x² ≥ 0 para x real, a afirmação reúne dois fatos corretos.",
+          "notaEditorial": "Revisão de resolução, distratores e fundamento; cálculo ou lógica conferidos independentemente; gabarito e versão ativa preservados."
+        },
+        {
+          "id": "Q-MAT-03-004-01",
+          "optionComments": [
+            "Incorreta. As potências e raízes precedem a multiplicação, e esta precede a adição. O cálculo 8 + 7 × 2 fornece 22, não 30.",
+            "Correta. Calculando 2³ = 8 e √49 = 7, a multiplicação é 7 × 2 = 14. A soma final é 8 + 14 = 22; portanto, a igualdade proposta é falsa."
+          ],
+          "explanation": "A hierarquia das operações exige calcular primeiro potência e raiz, depois produto e finalmente soma. Não há parênteses modificando a prioridade: 2³ + √49 × 2 = 8 + 14 = 22. Uma igualdade com 30 não se verifica.",
+          "notaEditorial": "Revisão de resolução, distratores e fundamento; cálculo ou lógica conferidos independentemente; gabarito e versão ativa preservados."
+        },
+        {
+          "id": "Q-MAT-18-001-05",
+          "optionComments": [
+            "Correta. Cada quilômetro corresponde a mil metros, e cada metro a mil milímetros. Assim, 0,004 × 1.000 × 1.000 = 4.000 mm.",
+            "Incorreta. A conversão não termina em 4 m, pois a unidade pedida é milímetro. Multiplicar novamente por mil dá 4.000 mm, confirmando a afirmação."
+          ],
+          "explanation": "Para converter comprimento, empregam-se os fatores lineares das unidades: 1 km = 10³ m e 1 m = 10³ mm. Portanto 0,004 km = 0,004 × 10⁶ mm = 4.000 mm. O fator não deve ser elevado ao quadrado, pois se trata de comprimento, não de área.",
+          "notaEditorial": "Revisão de resolução, distratores e fundamento; cálculo ou lógica conferidos independentemente; gabarito e versão ativa preservados."
+        },
+        {
+          "id": "Q-MAT-18-003-05",
+          "optionComments": [
+            "Correta. A parte inteira é uma hora, e 0,75 h corresponde a três quartos de 60 minutos, isto é, 45 minutos. A duração é 1h45min.",
+            "Incorreta. Interpretar a parte decimal 0,75 como 75 minutos confunde base decimal com a divisão sexagesimal da hora. O fator correto é 60, não 100."
+          ],
+          "explanation": "Em horas decimais, a parte fracionária deve ser multiplicada por 60 para obter minutos. Assim, 1,75 h = 1 h + 0,75 × 60 min = 1h45min. A conversão inversa 105/60 = 1,75 confirma o resultado.",
+          "notaEditorial": "Revisão de resolução, distratores e fundamento; cálculo ou lógica conferidos independentemente; gabarito e versão ativa preservados."
+        },
+        {
+          "id": "Q-MAT-01-003-06",
+          "optionComments": [
+            "Correta. Convertem-se os lançamentos em minutos: −200 + 105 − 50 + 50 = −95. O saldo negativo de 95 minutos equivale a −1h35min.",
+            "Incorreta. −2h25min equivale a −145 minutos, resultado de −200 + 105 − 50. Esse valor mantém o lançamento errado de quarta-feira sem efetuar o estorno.",
+            "Incorreta. −3h15min equivale a −195 minutos, obtidos ao subtrair 50 minutos duas vezes. O estorno de um débito exige somar seu oposto, não repetir a baixa.",
+            "Incorreta. −45 minutos resulta de −200 + 105 + 50, isto é, adicionar o estorno sem incluir o débito que está sendo corrigido. O par −50 + 50 deve anular-se."
+          ],
+          "explanation": "Representando o saldo em minutos, segunda-feira vale −200 e terça acrescenta 105. A baixa de quarta é −50, e a correção integral é +50. O par se cancela e sobra −95 minutos, ou −1h35min. O sinal negativo aplica-se à duração total, não apenas à parcela de horas.",
+          "notaEditorial": "Revisão de resolução, distratores e fundamento; cálculo ou lógica conferidos independentemente; gabarito e versão ativa preservados."
+        },
+        {
+          "id": "Q-MAT-22-005-02",
+          "optionComments": [
+            "Incorreta. 10 é a diferença entre entradas e conclusões no mês (60 − 50). Ela representa a variação do estoque, não o saldo final que inclui 20 solicitações iniciais.",
+            "Incorreta. 20 é o estoque inicial, mas as entradas superam as conclusões em dez solicitações. O saldo não permanece inalterado.",
+            "Correta. Somam-se as 20 pendências iniciais às 60 entradas e descontam-se as 50 conclusões: 20 + 60 − 50 = 30 pendências.",
+            "Incorreta. 80 soma as pendências iniciais e as entradas, mas não retira as 50 solicitações concluídas. Corresponde ao total disponível antes da baixa."
+          ],
+          "explanation": "O balanço de estoque é saldo final = saldo inicial + entradas − saídas. Neste caso, 20 + 60 − 50 = 30. A diferença entre saldo final e inicial é 10, igual ao fluxo líquido do período, o que permite conferir a conta.",
+          "notaEditorial": "Revisão de resolução, distratores e fundamento; cálculo ou lógica conferidos independentemente; gabarito e versão ativa preservados."
+        },
+        {
+          "id": "Q-RAC-13-002-02-V2",
+          "optionComments": [
+            "Correta. Se C significa conferida, E encaminhada e P protocolada, as premissas C → E e E → P implicam C → P por transitividade da implicação.",
+            "Incorreta. De não ser encaminhada (¬E) não se conclui P: é possível E ser falsa e P também falsa, sem violar a segunda condicional. A primeira premissa pode ser satisfeita com C falsa.",
+            "Incorreta. A ausência de conferência não determina o protocolo. A valoração C falsa, E falsa e P falsa satisfaz as premissas, mas refuta ¬C → P.",
+            "Incorreta. A condição de pendência não aparece nas premissas; uma tarefa pendente pode não receber protocolo sem contrariar as duas regras."
+          ],
+          "explanation": "O silogismo hipotético encadeia C → E e E → P para concluir C → P. Quando C é verdadeira, E precisa ser verdadeira e, então, P também. As premissas não autorizam negar o antecedente para obter a conclusão, nem estabelecem uma relação entre pendência e protocolo.",
+          "notaEditorial": "Revisão de resolução, distratores e fundamento; cálculo ou lógica conferidos independentemente; gabarito e versão ativa preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-009",
+      "disciplina": "pt",
+      "registros": [
+        {
+          "id": "Q-POR-01-001-03",
+          "optionComments": [
+            "Incorreta como resposta ao EXCETO. A síntese preserva a ampliação dos pontos e a necessidade de orientar a população, sem eliminar a desigualdade relatada.",
+            "Incorreta como resposta ao EXCETO. A oposição entre avanço na oferta e adesão desigual corresponde ao contraste central do trecho.",
+            "Incorreta como resposta ao EXCETO. A intenção de orientar a população decorre da campanha planejada, motivada pela adesão desigual; a afirmação é compatível com o texto.",
+            "Correta como resposta ao EXCETO. A afirmação de que as diferenças foram eliminadas contradiz diretamente a informação de que a adesão continua desigual entre bairros."
+          ],
+          "explanation": "O comando EXCETO pede a síntese incompatível. A ideia central combina ampliação da infraestrutura, participação desigual e necessidade de orientação. A alternativa D transforma um problema persistente em problema resolvido, invertendo a relação causal que fundamenta a campanha.",
+          "notaEditorial": "Revisão de interpretação ancorada no texto original; comando e gabarito preservados."
+        },
+        {
+          "id": "Q-POR-01-002-02",
+          "optionComments": [
+            "Correta. I reproduz o início de duas unidades em agosto; II é falsa porque a terceira ainda fará teste em setembro; III reproduz essa previsão. A sequência é V–F–V.",
+            "Incorreta. I está corretamente marcada como verdadeira, mas II generaliza o início a três unidades e III nega a previsão explicitada no segundo período.",
+            "Incorreta. II e III estão bem classificadas, porém I é verdadeira: o primeiro período afirma literalmente o atendimento noturno de duas unidades em agosto.",
+            "Incorreta. III está correta, mas I não é falsa e II não é verdadeira. A distinção temporal entre as duas primeiras unidades e a terceira impede a generalização."
+          ],
+          "explanation": "A compreensão literal exige preservar número de unidades e referência temporal. Duas iniciaram em agosto, enquanto a terceira fará teste em setembro. A sequência I verdadeira, II falsa, III verdadeira decorre diretamente dos dois períodos, sem inferência externa.",
+          "notaEditorial": "Revisão de interpretação ancorada no texto original; comando e gabarito preservados."
+        },
+        {
+          "id": "Q-POR-01-002-03",
+          "optionComments": [
+            "Incorreta. A data de início da nova programação não informa qual era o horário em janeiro. A afirmação sobre funcionamento passado extrapola a informação fornecida.",
+            "Incorreta. O aviso delimita segunda a sábado e exclui domingos expressamente; afirmar funcionamento diário contradiz essa restrição.",
+            "Correta. Sábado pertence ao intervalo de dias indicado, e o encerramento às 18h consta do horário válido a partir de 12 de abril.",
+            "Incorreta. O aviso informa o fechamento aos domingos, mas não apresenta sua motivação. A falta de funcionários é uma hipótese não sustentada."
+          ],
+          "explanation": "Na interpretação literal, uma conclusão deve decorrer das informações disponíveis. O aviso define início da vigência, dias e horário; não informa o regime anterior nem motivos administrativos. A alternativa C conserva os três parâmetros sem acrescentar fatos.",
+          "notaEditorial": "Revisão de interpretação ancorada no texto original; comando e gabarito preservados."
+        },
+        {
+          "id": "Q-POR-01-003-02",
+          "optionComments": [
+            "Incorreta. A expressão 'deixou de usar' indica cessação de uso anterior, não continuidade; 'ainda usa' sinaliza persistência, não encerramento.",
+            "Correta. 'Deixou de usar' pressupõe uso anterior cessado (C); 'voltou a usar' indica retomada (B); 'ainda usa' expressa continuidade (A).",
+            "Incorreta. A retomada é marcada por 'voltou a', e a cessação por 'deixou de'; a alternativa troca essas duas relações e acerta apenas a continuidade.",
+            "Incorreta. Acerta a cessação em 1, mas atribui continuidade simples à retomada em 2 e retomada à continuidade em 3, invertendo as últimas relações."
+          ],
+          "explanation": "Expressões aspectuais permitem recuperar informação implícita sobre fases de uma ação. 'Deixar de' marca interrupção, 'voltar a' pressupõe realização anterior seguida de retomada, e 'ainda' marca persistência em relação a um momento anterior. A associação correta é C–B–A.",
+          "notaEditorial": "Revisão de interpretação ancorada no texto original; comando e gabarito preservados."
+        },
+        {
+          "id": "Q-POR-01-004-01",
+          "optionComments": [
+            "Correta. A quantidade de visitantes é uma informação suscetível de conferência em registros; 'considero excelente' explicita a avaliação subjetiva do enunciador.",
+            "Incorreta. O fato de um número ser verificável não torna objetiva toda a frase. O verbo 'considero' e o adjetivo 'excelente' introduzem uma apreciação, não uma contagem."
+          ],
+          "explanation": "Um enunciado pode combinar dado factual verificável com julgamento de valor. O número 350 é uma alegação que pode ser confrontada com registros de frequência; 'excelente' qualifica o resultado segundo o critério do falante. Verificável não significa necessariamente já comprovado.",
+          "notaEditorial": "Revisão de interpretação ancorada no texto original; comando e gabarito preservados."
+        },
+        {
+          "id": "Q-POR-01-004-02",
+          "optionComments": [
+            "Correta. I apresenta ocorrência passível de conferência, II atribui qualidade negativa ao edital e III defende uma ação desejável. As três classificações procedem.",
+            "Incorreta. II é verdadeira porque 'muito confuso' contém julgamento avaliativo intensificado pelo advérbio; não é mera descrição neutra.",
+            "Incorreta. I é verdadeira: a data da publicação pode ser examinada em registros oficiais. Não é necessário comprovar o fato para reconhecer seu caráter verificável.",
+            "Incorreta. III é verdadeira porque 'é necessário' formula uma posição normativa sobre o que deveria ser feito, e não apenas relata um acontecimento."
+          ],
+          "explanation": "A distinção discursiva envolve verificabilidade, avaliação e posicionamento. I admite verificação documental; II expressa juízo de clareza; III apresenta uma tese sobre a necessidade de mudança. A sequência V–V–V reconhece cada função.",
+          "notaEditorial": "Revisão de interpretação ancorada no texto original; comando e gabarito preservados."
+        },
+        {
+          "id": "Q-POR-01-004-04",
+          "optionComments": [
+            "Incorreta. I procede, mas a resposta omite II e III: o adjetivo avalia o índice e a oração causal justifica a apreciação pela meta superada.",
+            "Incorreta. I e II são verdadeiras, porém III também: a conjunção 'porque' explicita a razão apresentada para considerar o resultado satisfatório.",
+            "Incorreta. II e III procedem, mas I não pode ser excluída. O percentual de respostas no prazo é informação mensurável, passível de conferência.",
+            "Correta. O percentual é o dado, 'satisfatório' é a avaliação, e a superação da meta constitui a justificativa introduzida por 'porque'. Todas as proposições são verdadeiras."
+          ],
+          "explanation": "O trecho reúne uma informação quantitativa, um juízo de valor e um argumento. A meta de 90% funciona como critério de comparação com os 92%, sustentando a avaliação. A relação causal indicada por 'porque' permite reconhecer a justificativa explicitamente formulada.",
+          "notaEditorial": "Revisão de interpretação ancorada no texto original; comando e gabarito preservados."
+        },
+        {
+          "id": "Q-POR-01-005-01",
+          "optionComments": [
+            "Correta. 'Apresente' funciona como imperativo dirigido ao destinatário, orientando a ação de levar ou exibir o comprovante no atendimento.",
+            "Incorreta. A frase não se limita a descrever um fato passado ou presente. A forma verbal dirige uma instrução prática ao leitor, característica da função diretiva."
+          ],
+          "explanation": "A função diretiva procura orientar o comportamento do interlocutor. No aviso, a forma 'apresente' tem valor imperativo e estabelece uma instrução relativa ao atendimento. O contexto permite distinguir esse emprego de outros usos formais da mesma forma verbal.",
+          "notaEditorial": "Revisão de interpretação ancorada no texto original; comando e gabarito preservados."
+        },
+        {
+          "id": "Q-POR-01-005-02",
+          "optionComments": [
+            "Incorreta. 'Talvez' indica possibilidade ou incerteza, não ordem. 'Certamente' reforça a certeza expressa, não a dúvida.",
+            "Correta. 'Talvez' reduz o compromisso do enunciador com a ocorrência, enquanto 'certamente' sinaliza grau mais alto de convicção, conforme o contexto.",
+            "Incorreta. 'Talvez' não comprova a ocorrência, e 'certamente' não expressa proibição. Modalizadores indicam atitude perante a proposição, não sua comprovação factual.",
+            "Incorreta. Nenhum dos advérbios implica ironia obrigatória ou neutralidade. Ambos podem expressar o posicionamento do falante quanto à certeza da informação."
+          ],
+          "explanation": "Modalização epistêmica expressa o grau de compromisso do enunciador com a verdade de uma proposição. 'Talvez' apresenta a ampliação como possível, e 'certamente' indica convicção. A certeza linguística expressa não equivale necessariamente a prova objetiva do fato.",
+          "notaEditorial": "Revisão de interpretação ancorada no texto original; comando e gabarito preservados."
+        },
+        {
+          "id": "Q-POR-01-005-03",
+          "optionComments": [
+            "Incorreta como resposta ao EXCETO. O imperativo 'confirme' orienta explicitamente a consulta prévia sobre o funcionamento do setor.",
+            "Incorreta como resposta ao EXCETO. A segunda frase apresenta a consulta como útil porque permite evitar deslocamentos desnecessários.",
+            "Correta como resposta ao EXCETO. O aviso não afirma que o setor fechará definitivamente, nem estabelece prazo mensal. A alternativa acrescenta previsão sem apoio textual.",
+            "Incorreta como resposta ao EXCETO. O texto estabelece justamente uma relação entre consultar antes e prevenir deslocamentos; essa é a justificativa da orientação."
+          ],
+          "explanation": "A leitura deve respeitar a finalidade preventiva do aviso. O imperativo orienta uma verificação anterior à visita, e a segunda frase explica sua utilidade. Não há anúncio de fechamento permanente ou previsão para o mês seguinte; somente C extrapola o trecho.",
+          "notaEditorial": "Revisão de interpretação ancorada no texto original; comando e gabarito preservados."
+        },
+        {
+          "id": "Q-POR-08-001-01",
+          "optionComments": [
+            "Correta. Na divisão mé-di-co, a primeira sílaba é a tônica e corresponde à antepenúltima contada do fim. A palavra é, portanto, proparoxítona.",
+            "Incorreta. Classificar 'médico' como não proparoxítona contraria sua tonicidade: 'di' seria a penúltima e 'co' a última, mas a maior intensidade recai em 'mé'."
+          ],
+          "explanation": "A classificação quanto à tonicidade depende da posição da sílaba forte, contada a partir do fim da palavra. Em MÉ-di-co, mé é a antepenúltima. As proparoxítonas recebem acento gráfico, conforme a Base XI do Acordo Ortográfico.",
+          "notaEditorial": "Revisão de tonicidade e acentuação; Acordo Ortográfico, Bases VIII, IX e XI, Decreto 6.583/2008 (https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm). Gabarito preservado."
+        },
+        {
+          "id": "Q-POR-08-001-02",
+          "optionComments": [
+            "Correta. Pa-PEL e ca-JU têm tonicidade final (1); LÁ-pis tem tonicidade penúltima (2); LÂM-pa-da tem tonicidade antepenúltima (3). A sequência é 1–2–3–1.",
+            "Incorreta. Papel e caju são oxítonas, não paroxítonas. Lápis é paroxítona, não oxítona. Apenas lâmpada está corretamente classificada.",
+            "Incorreta. Acerta papel e caju, mas troca as classes de lápis e lâmpada. Lápis tem duas sílabas e tonicidade penúltima, enquanto lâmpada é proparoxítona.",
+            "Incorreta. Papel não é proparoxítona, pois a tonicidade é final. Lâmpada não é oxítona, pois a tonicidade recai na antepenúltima. Lápis e caju estão corretos."
+          ],
+          "explanation": "A classificação depende da posição tônica, não da presença de acento gráfico. Pa-PEL e ca-JU são oxítonas; LÁ-pis é paroxítona; LÂM-pa-da é proparoxítona. Contar a posição a partir do fim produz 1–2–3–1.",
+          "notaEditorial": "Revisão de tonicidade e acentuação; Acordo Ortográfico, Bases VIII, IX e XI, Decreto 6.583/2008 (https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm). Gabarito preservado."
+        },
+        {
+          "id": "Q-POR-08-001-03",
+          "optionComments": [
+            "Incorreta. I e II estão corretas, mas III é falsa: o acento de público indica tonicidade na antepenúltima sílaba, e não na última.",
+            "Correta. Pa-PEL é oxítona sem acento gráfico, ME-sa é paroxítona sem acento, e PÚ-bli-co é proparoxítona acentuada. Logo, V–V–F.",
+            "Incorreta. II e III estão classificadas corretamente, mas I é verdadeira. Papel tem tonicidade final e não se enquadra nas terminações oxítonas que exigem acento.",
+            "Incorreta. I é verdadeira, porém II também: mesa tem tonicidade penúltima. III é falsa porque público é proparoxítona, independentemente da mera presença do acento."
+          ],
+          "explanation": "A sílaba tônica é uma propriedade da pronúncia; o acento gráfico obedece a regras ortográficas específicas. Papel é oxítona terminada em l, mesa é paroxítona terminada em a e público é proparoxítona. A sequência é V–V–F.",
+          "notaEditorial": "Revisão de tonicidade e acentuação; Acordo Ortográfico, Bases VIII, IX e XI, Decreto 6.583/2008 (https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm). Gabarito preservado."
+        },
+        {
+          "id": "Q-POR-08-002-02",
+          "optionComments": [
+            "Incorreta. Café, lápis e herói estão corretos; caju é oxítona terminada em u e não recebe acento nessa configuração. A forma 'cajú' está inadequada.",
+            "Correta. Café é oxítona terminada em e; júri é paroxítona terminada em i; parabéns é oxítona terminada em ens; chapéu tem ditongo aberto tônico final. Todas estão corretas.",
+            "Incorreta. As formas 'cafe' e 'parabens' omitem acentos exigidos nas respectivas oxítonas. Júri e herói estão corretos, mas não tornam toda a sequência adequada.",
+            "Incorreta. Café, parabéns e chapéu estão corretos. 'Juri' omite o acento exigido na paroxítona terminada em i, cuja forma normativa é júri."
+          ],
+          "explanation": "As regras de acentuação das oxítonas e paroxítonas dependem da terminação e da tonicidade. Café e parabéns enquadram-se nas terminações oxítonas acentuadas; júri termina em i átono; chapéu possui ditongo aberto tônico em posição final. A sequência B é a única integralmente adequada, conforme Bases VIII e IX.",
+          "notaEditorial": "Revisão de tonicidade e acentuação; Acordo Ortográfico, Bases VIII, IX e XI, Decreto 6.583/2008 (https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm). Gabarito preservado."
+        },
+        {
+          "id": "Q-POR-08-002-04",
+          "optionComments": [
+            "Incorreta. Papéis e júri estão corretos, mas 'heroi' omite o acento do ditongo aberto tônico final ói. A grafia exigida é herói.",
+            "Incorreta. Herói está correto, porém 'papeis' omite o acento do ditongo aberto éi na oxítona, e 'juri' omite o acento da paroxítona terminada em i.",
+            "Correta. Herói e papéis contêm ditongos abertos tônicos em oxítonas; júri é paroxítona terminada em i. As três formas atendem ao sentido pedido e às regras ortográficas.",
+            "Incorreta. O adjetivo heroico perdeu o acento do ditongo aberto em posição paroxítona e não é o substantivo pedido para personagem corajoso. Papéis e júri estão corretos."
+          ],
+          "explanation": "Herói e papéis conservam acento nos ditongos abertos tônicos de palavras oxítonas; júri recebe acento por ser paroxítona terminada em i. Heroico é adjetivo paroxítono sem acento nesse ditongo, conforme a Base IX do Acordo Ortográfico. A alternativa C combina grafia e sentido adequados.",
+          "notaEditorial": "Revisão de tonicidade e acentuação; Acordo Ortográfico, Bases VIII, IX e XI, Decreto 6.583/2008 (https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2008/decreto/d6583.htm). Gabarito preservado."
+        }
+      ]
     }
   ]
 }

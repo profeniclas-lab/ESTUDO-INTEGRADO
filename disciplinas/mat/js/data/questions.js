@@ -1,3 +1,4 @@
+import {applyAut008,AUT008_HISTORY} from './editorial/autorais-2e4/aut-008.js';
 import {DIF_073_QUESTIONS} from './expansao-2f/dif-073.js';
 import {DIF_071_QUESTIONS} from './expansao-2f/dif-071.js';
 import {DIF_072_QUESTIONS} from './expansao-2f/dif-072.js';
@@ -83,7 +84,9 @@ for(const q of EXPANSION_2F_QUESTIONS){
  if(known.has(q.id)||q.tipo!=='AUTORAL'||q.origem!=='AUTORAL_INEDITA'||q.difficulty!=='dificil'||!/^Q-(?:MAT|RAC)-\d{2}-\d{3}-2F-0[1-7]$/.test(q.id)||!q.desafioResposta?.trim()||!isQuestionContextAvailable(q))throw new Error('Expansão 2F inválida: '+q.id);
  known.add(q.id);
 }
-export const ACTIVE_AUTHORIAL_QUESTIONS=Object.freeze([...PRE_2F_ACTIVE_AUTHORIAL_QUESTIONS,...EXPANSION_2F_QUESTIONS]);
+export const AUTHORIAL_EDITORIAL_HISTORY=AUT008_HISTORY;
+const REVIEWED_PRE_2F_AUTHORIAL=Object.freeze(applyAut008(PRE_2F_ACTIVE_AUTHORIAL_QUESTIONS));
+export const ACTIVE_AUTHORIAL_QUESTIONS=Object.freeze([...REVIEWED_PRE_2F_AUTHORIAL,...EXPANSION_2F_QUESTIONS]);
 export const ALL_AUTHORIAL_VERSIONS=Object.freeze([...ACTIVE_AUTHORIAL_QUESTIONS,...archived]);
 export const baseAuthorialQuestionsForModule=id=>BASE_AUTHORIAL_QUESTIONS.filter(q=>q.moduleId===id);
 for(const [area,items] of [['MAT',[...MAT_REAL_QUESTIONS,...MAT_REAL_STUDY_ONLY]],['RAC',[...RAC_REAL_QUESTIONS,...RAC_REAL_STUDY_ONLY]]]){
@@ -111,7 +114,7 @@ export const ORIGINAL_ACTIVE_REAL_QUESTIONS=Object.freeze(realActive);
 export const ACTIVE_REAL_QUESTIONS=applyEditorialReal(ORIGINAL_ACTIVE_REAL_QUESTIONS);
 for(const q of ACTIVE_REAL_QUESTIONS)assertRealQuestion(q);
 export const STUDY_ONLY_REAL_QUESTIONS=Object.freeze(neutral);
-export const ACTIVE_QUESTIONS=Object.freeze([...PRE_2F_ACTIVE_AUTHORIAL_QUESTIONS,...ACTIVE_REAL_QUESTIONS,...EXPANSION_2F_QUESTIONS]);
+export const ACTIVE_QUESTIONS=Object.freeze([...REVIEWED_PRE_2F_AUTHORIAL,...ACTIVE_REAL_QUESTIONS,...EXPANSION_2F_QUESTIONS]);
 export const ORIGINAL_ALL_QUESTION_VERSIONS=Object.freeze([...PRE_2F_ACTIVE_AUTHORIAL_QUESTIONS,...ORIGINAL_ACTIVE_REAL_QUESTIONS,...archived]);
 export const ALL_QUESTION_VERSIONS=Object.freeze([...ACTIVE_QUESTIONS,...archived]);
 export const authorialQuestionsForModule=id=>ACTIVE_AUTHORIAL_QUESTIONS.filter(q=>q.moduleId===id);
