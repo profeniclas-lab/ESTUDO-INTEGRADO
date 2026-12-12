@@ -1,0 +1,27 @@
+{
+  "base": "c3c2605e951774a7c7adba8efdbe692cd5bcb25e",
+  "correcoes": [
+    {
+      "id": "Q-RAC-05-001-2F-05",
+      "lote": "DIF-069",
+      "severity": "P1 — ambiguidade de comando",
+      "field": "stem",
+      "before": "Em qual hipótese a declaração é falsa?",
+      "after": "Qual alternativa descreve exatamente todos os casos em que a declaração é falsa?",
+      "proof": "Com m=p=t=F, A e C são condições suficientes; com m=F,p=V,t=F, somente A dentre essas duas é verdadeira. A representa a negação equivalente em todas as oito valorações. C é condição suficiente, mas não necessária.",
+      "answer": 0
+    },
+    {
+      "id": "Q-RAC-05-005-2F-02",
+      "lote": "DIF-069",
+      "severity": "P2 — distratores semanticamente redundantes",
+      "field": "options[4]; optionComments[4]",
+      "before": "Alguma vistoriada não foi autorizada ou toda autorizada foi vistoriada.",
+      "after": "Nenhuma oficina foi autorizada ou nenhuma oficina foi vistoriada.",
+      "beforeComment": "Incorreta. São os membros positivos em ordem invertida; permutar a ordem não produz a negação lógica desejada.",
+      "afterComment": "Incorreta. A negação da frase não exige que algum grupo seja vazio: uma oficina autorizada e vistoriada pode coexistir com outra autorizada sem vistoria.",
+      "proof": "C e E originais eram disjunções comutadas; a nova E é distinta e não equivale à negação. Contraexemplo: uma oficina autorizada e vistoriada e outra autorizada não vistoriada; a frase original é falsa, mas ambos os grupos são não vazios.",
+      "answer": 3
+    }
+  ]
+}

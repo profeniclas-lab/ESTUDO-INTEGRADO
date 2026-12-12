@@ -71,7 +71,14 @@ for(const q of EXPANSION_AUTHORIAL_QUESTIONS){
  known.add(q.id);
 }
 const PRE_2F_ACTIVE_AUTHORIAL_QUESTIONS=Object.freeze([...BASE_AUTHORIAL_QUESTIONS,...EXPANSION_AUTHORIAL_QUESTIONS]);
-const EXPANSION_2F_QUESTIONS=Object.freeze([...DIF_055_QUESTIONS,...DIF_056_QUESTIONS,...DIF_057_QUESTIONS,...DIF_058_QUESTIONS,...DIF_059_QUESTIONS,...DIF_060_QUESTIONS,...DIF_061_QUESTIONS,...DIF_062_QUESTIONS,...DIF_063_QUESTIONS,...DIF_064_QUESTIONS,...DIF_065_QUESTIONS,...DIF_066_QUESTIONS,...DIF_067_QUESTIONS,...DIF_068_QUESTIONS,...DIF_069_QUESTIONS,...DIF_070_QUESTIONS,...DIF_071_QUESTIONS,...DIF_072_QUESTIONS,...DIF_073_QUESTIONS]);
+// Homologação 2F: camada editorial explícita; arquivos DIF originais e ledger imutáveis.
+// Evidências, antes/depois e testes: docs/ampliacao-dificeis-2f/CORRECOES-HOMOLOGACAO.json.
+const ORIGINAL_EXPANSION_2F_QUESTIONS=Object.freeze([...DIF_055_QUESTIONS,...DIF_056_QUESTIONS,...DIF_057_QUESTIONS,...DIF_058_QUESTIONS,...DIF_059_QUESTIONS,...DIF_060_QUESTIONS,...DIF_061_QUESTIONS,...DIF_062_QUESTIONS,...DIF_063_QUESTIONS,...DIF_064_QUESTIONS,...DIF_065_QUESTIONS,...DIF_066_QUESTIONS,...DIF_067_QUESTIONS,...DIF_068_QUESTIONS,...DIF_069_QUESTIONS,...DIF_070_QUESTIONS,...DIF_071_QUESTIONS,...DIF_072_QUESTIONS,...DIF_073_QUESTIONS]);
+const EXPANSION_2F_QUESTIONS=Object.freeze(ORIGINAL_EXPANSION_2F_QUESTIONS.map(q=>{
+ if(q.id==="Q-RAC-05-001-2F-05")return Object.freeze({...q,stem:q.stem.replace("Em qual hipótese a declaração é falsa?","Qual alternativa descreve exatamente todos os casos em que a declaração é falsa?")});
+ if(q.id==="Q-RAC-05-005-2F-02")return Object.freeze({...q,options:Object.freeze(q.options.map((s,i)=>i===4?"Nenhuma oficina foi autorizada ou nenhuma oficina foi vistoriada.":s)),optionComments:Object.freeze(q.optionComments.map((s,i)=>i===4?"Incorreta. A negação da frase não exige que algum grupo seja vazio: uma oficina autorizada e vistoriada pode coexistir com outra autorizada sem vistoria.":s))});
+ return q;
+}));
 for(const q of EXPANSION_2F_QUESTIONS){
  if(known.has(q.id)||q.tipo!=='AUTORAL'||q.origem!=='AUTORAL_INEDITA'||q.difficulty!=='dificil'||!/^Q-(?:MAT|RAC)-\d{2}-\d{3}-2F-0[1-7]$/.test(q.id)||!q.desafioResposta?.trim()||!isQuestionContextAvailable(q))throw new Error('Expansão 2F inválida: '+q.id);
  known.add(q.id);
