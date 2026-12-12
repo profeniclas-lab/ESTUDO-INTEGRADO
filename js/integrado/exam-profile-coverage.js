@@ -8,12 +8,13 @@ const roots=[
  ()=>Promise.all([import('../../disciplinas/mat/js/data/modules.js'),import('../../disciplinas/mat/js/data/questions.js')])
 ];
 export async function loadExamBank(){
- const modules=new Map(),questions=new Map();
+ const modules=new Map(),questions=new Map(),editorialHistory=new Map();
  for(const [m,q] of await Promise.all(roots.map(fn=>fn()))){
   for(const x of m.MODULES){if(modules.has(x.id))throw Error('Módulo duplicado '+x.id);modules.set(x.id,x);}
   for(const x of q.ACTIVE_QUESTIONS??q.QUESTIONS){if(questions.has(x.id))throw Error('Questão duplicada '+x.id);questions.set(x.id,x);}
+  for(const x of q.AUTHORIAL_EDITORIAL_HISTORY??[]){const entries=editorialHistory.get(x.id)??[];entries.push(x);editorialHistory.set(x.id,entries);}
  }
- return {modules,questions};
+ return {modules,questions,editorialHistory};
 }
 export function profileCoverage(profile,bank){
  const byModule=new Map(),byBlock=[],status={tematica:0,parcial:0,lacuna:0},gaps=[];

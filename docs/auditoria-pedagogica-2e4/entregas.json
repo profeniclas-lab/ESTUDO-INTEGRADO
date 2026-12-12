@@ -648,6 +648,171 @@
           "notaEditorial": "Revisão individual; gabarito preservado. CF/1988, texto compilado: https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm; CF, art. 74"
         }
       ]
+    },
+    {
+      "lote": "AUT-005",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-16-004-04",
+          "optionComments": [
+            "Incorreta. O TCU não integra o Poder Judiciário: auxilia o Congresso Nacional no controle externo da União. A circunstância de a ilegalidade ocorrer em órgão judicial não exclui o controle de sua gestão orçamentária.",
+            "Correta. A independência jurisdicional não dispensa o Judiciário da fiscalização administrativa e financeira. Os responsáveis pelo controle interno devem comunicar ao TCU irregularidades ou ilegalidades conhecidas, nos termos do art. 74, § 1º.",
+            "Incorreta. A legitimidade do cidadão para denunciar ao TCU decorre do § 2º e não elimina o dever funcional dos responsáveis pelo controle interno previsto no § 1º.",
+            "Incorreta. O sistema integrado de controle interno abrange Legislativo, Executivo e Judiciário. O dever de comunicar irregularidades não é privativo dos agentes de controle do Executivo."
+          ],
+          "explanation": "A separação dos Poderes protege a independência de suas funções constitucionais, mas não imuniza a gestão de recursos públicos. O art. 74 inclui os três Poderes no sistema integrado de controle interno. Seu § 1º prevê dever de ciência ao TCU, com possibilidade de responsabilidade solidária por omissão; o § 2º disciplina a legitimidade para denúncia, instituto distinto.",
+          "notaEditorial": "Revisão individual de alternativas e fundamento; gabarito preservado. CF/1988, art(s). 74, caput e §§ 1º–2º; arts. 70–71. Texto constitucional consultado em 12/12/2026: https://www2.camara.leg.br/atividade-legislativa/legislacao/Constituicoes_Brasileiras/constituicao-cidada/constituicao-federal/index.html/CF1988.html; https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-16-007-01",
+          "optionComments": [
+            "Correta. A Constituição exige autorização legislativa prévia e indicação dos recursos para abertura de créditos suplementares ou especiais. Trata-se de controle sobre alterações na programação de despesas.",
+            "Incorreta. Negar a vedação permitiria ampliar ou criar dotações sem a cobertura e a autorização exigidas constitucionalmente. O crédito suplementar ou especial não se confunde com o extraordinário."
+          ],
+          "explanation": "O art. 167, V, condiciona a abertura dos créditos suplementares e especiais à autorização legislativa anterior e à identificação dos recursos. A autorização de suplementação pode constar da própria lei orçamentária, dentro dos limites autorizados (art. 165, § 8º); o crédito especial atende despesa sem dotação específica.",
+          "notaEditorial": "Revisão individual de alternativas e fundamento; gabarito preservado. CF/1988, art(s). 167, V; 165, § 8º. Texto constitucional consultado em 12/12/2026: https://www2.camara.leg.br/atividade-legislativa/legislacao/Constituicoes_Brasileiras/constituicao-cidada/constituicao-federal/index.html/CF1988.html; https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-16-007-02",
+          "optionComments": [
+            "Incorreta. O reforço de uma dotação já existente, em situação ordinária, é típico do crédito suplementar. Não demonstra simultaneamente urgência e imprevisibilidade para crédito extraordinário.",
+            "Correta. A hipótese de calamidade pública pode ensejar despesa simultaneamente urgente e imprevisível, requisitos do art. 167, § 3º. A simples existência de calamidade não dispensa a verificação desses pressupostos na despesa concreta.",
+            "Incorreta. A inexistência de dotação específica para uma despesa previsível remete, em princípio, ao crédito especial. Ausência de previsão orçamentária não equivale, por si só, a urgência imprevisível.",
+            "Incorreta. A Constituição proíbe créditos ilimitados no inciso VII do art. 167. A natureza extraordinária não autoriza financiamento indefinido de projetos comuns."
+          ],
+          "explanation": "Crédito suplementar reforça dotação, crédito especial atende despesa sem dotação específica e crédito extraordinário atende despesas urgentes e imprevisíveis. O art. 167, § 3º, aponta guerra, comoção interna e calamidade pública como exemplos. Na esfera federal, o art. 62, § 1º, I, d, ressalva esse crédito da vedação de medidas provisórias sobre matéria orçamentária.",
+          "notaEditorial": "Revisão individual de alternativas e fundamento; gabarito preservado. CF/1988, art(s). 167, VII e § 3º; 62, § 1º, I, d. Texto constitucional consultado em 12/12/2026: https://www2.camara.leg.br/atividade-legislativa/legislacao/Constituicoes_Brasileiras/constituicao-cidada/constituicao-federal/index.html/CF1988.html; https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-17-001-04",
+          "optionComments": [
+            "Incorreta. Uma viagem oficial regular não extingue automaticamente o mandato. Sucessão pressupõe vacância do cargo presidencial, não mera ausência temporária do titular.",
+            "Correta. O Vice exerce a Presidência durante o impedimento temporário, sem assumir definitivamente a titularidade do mandato. O retorno do titular encerra a substituição.",
+            "Incorreta. A competência do Vice para substituir o Presidente provém diretamente do art. 79, e não de uma delegação de mandato pelo Congresso.",
+            "Incorreta. A eleição indireta prevista no art. 81, § 1º, pressupõe dupla vacância na etapa final do período presidencial. A situação descrita tem Vice apto a exercer temporariamente a Presidência."
+          ],
+          "explanation": "O art. 79 distingue substituição, que ocorre durante impedimento, de sucessão, que decorre da vaga. A viagem descrita indica exercício interino. Não se deve confundir essa situação com a perda do cargo por ausência do País superior a quinze dias sem licença congressional, hipótese específica do art. 83.",
+          "notaEditorial": "Revisão individual de alternativas e fundamento; gabarito preservado. CF/1988, art(s). 79–80 e 83. Texto constitucional consultado em 12/12/2026: https://www2.camara.leg.br/atividade-legislativa/legislacao/Constituicoes_Brasileiras/constituicao-cidada/constituicao-federal/index.html/CF1988.html; https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-17-002-02",
+          "optionComments": [
+            "Incorreta. O Senado sozinho não é o órgão eleitoral competente nessa hipótese. O prazo de noventa dias corresponde à regra geral da dupla vacância, não à exceção dos últimos dois anos.",
+            "Incorreta. O prazo de trinta dias é compatível com a exceção temporal, mas o STF não elege Presidente e Vice. O Congresso Nacional realiza a eleição.",
+            "Incorreta. Identifica corretamente o Congresso Nacional, porém emprega o prazo da regra geral. Na dupla vacância dos últimos dois anos, aplica-se o prazo especial de trinta dias.",
+            "Correta. A eleição para ambos os cargos ocorre pelo Congresso Nacional, trinta dias depois da abertura da última vaga, segundo o art. 81, § 1º."
+          ],
+          "explanation": "O art. 81 estabelece dois procedimentos para dupla vacância: eleição após noventa dias na regra geral e, nos últimos dois anos do período presidencial, eleição pelo Congresso Nacional após trinta dias da última vaga. Em ambos, os eleitos completam o período anterior, conforme o § 2º.",
+          "notaEditorial": "Revisão individual de alternativas e fundamento; gabarito preservado. CF/1988, art(s). 81, §§ 1º–2º. Texto constitucional consultado em 12/12/2026: https://www2.camara.leg.br/atividade-legislativa/legislacao/Constituicoes_Brasileiras/constituicao-cidada/constituicao-federal/index.html/CF1988.html; https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-17-002-04",
+          "optionComments": [
+            "Incorreta. A sucessão do Vice após a primeira renúncia não aciona a regra de eleição indireta. A dupla vacância só se forma com a segunda renúncia e ocorre no primeiro ano.",
+            "Incorreta. O Presidente da Câmara é o primeiro na ordem de exercício interino do art. 80, não um sucessor definitivo autorizado a completar o mandato sem eleição.",
+            "Incorreta. O prazo começa na última vaga, não na renúncia inicial. Ademais, os eleitos completam o período dos antecessores, em vez de iniciarem automaticamente novo mandato de quatro anos.",
+            "Correta. Formada a dupla vacância no primeiro ano, aplica-se a regra geral do art. 81: eleição noventa dias depois da última vaga. Até a posse, observa-se a ordem interina do art. 80."
+          ],
+          "explanation": "A primeira renúncia provoca sucessão pelo Vice; a segunda abre a última vaga e determina o início da contagem do prazo eleitoral. Como ocorre antes dos últimos dois anos, vale o prazo de noventa dias. O exercício temporário segue Câmara, Senado e STF, nessa ordem, e os eleitos completam o período remanescente.",
+          "notaEditorial": "Revisão individual de alternativas e fundamento; gabarito preservado. CF/1988, art(s). 79–81. Texto constitucional consultado em 12/12/2026: https://www2.camara.leg.br/atividade-legislativa/legislacao/Constituicoes_Brasileiras/constituicao-cidada/constituicao-federal/index.html/CF1988.html; https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-17-006-01",
+          "optionComments": [
+            "Correta. O Conselho de Defesa Nacional opina sobre medidas de defesa institucional; a competência para decretar o sítio é presidencial, condicionada à autorização do Congresso e à consulta constitucionalmente exigida.",
+            "Incorreta. O caráter consultivo do Conselho não lhe confere poder de editar o decreto. Sua manifestação integra o procedimento, mas não substitui a decisão presidencial nem a autorização congressional."
+          ],
+          "explanation": "O Conselho de Defesa Nacional é órgão consultivo do Presidente. O art. 137 determina que o Presidente ouça os dois Conselhos e solicite autorização ao Congresso para decretar o estado de sítio. Consulta, autorização legislativa e decretação são atos atribuídos a órgãos diferentes.",
+          "notaEditorial": "Revisão individual de alternativas e fundamento; gabarito preservado. CF/1988, art(s). 91, § 1º, II; 137; 49, IV. Texto constitucional consultado em 12/12/2026: https://www2.camara.leg.br/atividade-legislativa/legislacao/Constituicoes_Brasileiras/constituicao-cidada/constituicao-federal/index.html/CF1988.html; https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-17-006-02",
+          "optionComments": [
+            "Incorreta. Associa corretamente o Conselho da República à estabilidade democrática, mas troca as demais competências: o Conselho de Defesa Nacional opina sobre guerra e paz; o Congresso autoriza o sítio.",
+            "Correta. A estabilidade das instituições democráticas integra a consulta ao Conselho da República; guerra e paz integram a consulta ao Conselho de Defesa Nacional; autorizar o sítio compete ao Congresso.",
+            "Incorreta. A sequência atribui guerra e paz ao Conselho da República, autorização do sítio ao Conselho de Defesa e estabilidade democrática ao Congresso. Nenhuma dessas correspondências expressa a atribuição específica indicada.",
+            "Incorreta. A autorização do sítio não compete ao Conselho da República, nem a consulta sobre guerra e paz é a atribuição congressional pedida. A competência consultiva sobre estabilidade democrática é do Conselho da República."
+          ],
+          "explanation": "Os arts. 90, II, e 91, § 1º, I, distinguem as consultas sobre estabilidade democrática e sobre guerra e paz. O art. 49, IV, reserva ao Congresso a autorização do estado de sítio, e o art. 137 exige a audiência dos dois Conselhos antes da solicitação presidencial.",
+          "notaEditorial": "Revisão individual de alternativas e fundamento; gabarito preservado. CF/1988, art(s). 49, IV; 90, II; 91, § 1º, I; 137. Texto constitucional consultado em 12/12/2026: https://www2.camara.leg.br/atividade-legislativa/legislacao/Constituicoes_Brasileiras/constituicao-cidada/constituicao-federal/index.html/CF1988.html; https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-17-006-04",
+          "optionComments": [
+            "Incorreta. O Tribunal de Contas fiscaliza recursos e gestão pública; não é o órgão consultivo constitucional incumbido de propor critérios de uso de áreas indispensáveis à segurança territorial.",
+            "Incorreta. O CNJ exerce controle administrativo e financeiro do Judiciário e fiscaliza deveres funcionais da magistratura. Essa competência não inclui a consulta estratégica territorial descrita.",
+            "Correta. O art. 91, § 1º, III, atribui ao Conselho de Defesa Nacional a proposição de critérios e condições de utilização de áreas essenciais à segurança nacional e opinião sobre seu efetivo uso, com destaque para a fronteira.",
+            "Incorreta. A composição do Conselho da República não altera suas atribuições do art. 90. A função específica de consulta territorial pertence ao Conselho de Defesa Nacional."
+          ],
+          "explanation": "O Conselho de Defesa Nacional presta assessoramento sobre soberania e defesa do Estado democrático. A competência específica do art. 91, § 1º, III, inclui áreas estratégicas de fronteira e as ligadas a recursos naturais. O parecer não transfere ao Conselho poderes decisórios atribuídos por outras normas.",
+          "notaEditorial": "Revisão individual de alternativas e fundamento; gabarito preservado. CF/1988, art(s). 91, § 1º, III; 90; 103-B, § 4º. Texto constitucional consultado em 12/12/2026: https://www2.camara.leg.br/atividade-legislativa/legislacao/Constituicoes_Brasileiras/constituicao-cidada/constituicao-federal/index.html/CF1988.html; https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-08-003-02",
+          "optionComments": [
+            "Incorreta. A associação dá trinta anos ao Senador e trinta e cinco ao Governador. Os mínimos constitucionais são, respectivamente, trinta e cinco e trinta anos; Prefeito tem vinte e um.",
+            "Incorreta. Acerta a idade do Senador, mas atribui vinte e um anos ao Governador e trinta ao Prefeito, invertendo os mínimos desses dois cargos.",
+            "Incorreta. Vinte e um anos não bastam para o Senado; trinta e cinco não é o mínimo para Prefeitura. Apenas os trinta anos do Governador estão corretamente associados.",
+            "Correta. Senador exige trinta e cinco anos, Governador trinta e Prefeito vinte e um. A sequência corresponde às alíneas a, b e c do inciso VI."
+          ],
+          "explanation": "A idade mínima para candidatura varia por cargo, não pelo âmbito federal, estadual ou municipal isoladamente. O art. 14, § 3º, VI, estabelece 35 para Senador, 30 para Governador e 21 para Prefeito. Idade suficiente é apenas uma das condições cumulativas de elegibilidade.",
+          "notaEditorial": "Revisão individual de alternativas e fundamento; gabarito preservado. CF/1988, art(s). 14, § 3º, VI. Texto constitucional consultado em 12/12/2026: https://www2.camara.leg.br/atividade-legislativa/legislacao/Constituicoes_Brasileiras/constituicao-cidada/constituicao-federal/index.html/CF1988.html; https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-08-003-03",
+          "optionComments": [
+            "Incorreta. Deputado federal tem idade mínima de vinte e um anos; aos trinta e dois anos a pessoa atende esse requisito, independentemente das demais condições presumidas.",
+            "Incorreta. Para Prefeito a Constituição exige vinte e um anos. A idade indicada supera o mínimo constitucional para o cargo.",
+            "Correta. O Senado exige trinta e cinco anos, requisito que a pessoa de trinta e dois ainda não satisfaz, na data relevante definida pela legislação eleitoral.",
+            "Incorreta. Governador exige trinta anos, de modo que a idade indicada é suficiente. Não se deve equiparar o mínimo desse cargo ao do Senado."
+          ],
+          "explanation": "O art. 14, § 3º, VI, distingue idades de 35 anos para Senador, 30 para Governador e 21 para Deputado federal e Prefeito. O enunciado isola a condição etária; só o Senado tem mínimo superior a 32 anos. Não se infere o atendimento de outras condições fora das premissas.",
+          "notaEditorial": "Revisão individual de alternativas e fundamento; gabarito preservado. CF/1988, art(s). 14, § 3º, VI. Texto constitucional consultado em 12/12/2026: https://www2.camara.leg.br/atividade-legislativa/legislacao/Constituicoes_Brasileiras/constituicao-cidada/constituicao-federal/index.html/CF1988.html; https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-08-003-04",
+          "optionComments": [
+            "Incorreta. A proposição III é falsa, pois a idade mínima não substitui o pleno exercício dos direitos políticos. Além disso, exclui indevidamente as proposições I e II, ambas constitucionais.",
+            "Correta. I identifica a filiação partidária e II o domicílio eleitoral na circunscrição, condições dos incisos V e IV. III é falsa, porque idade e direitos políticos são requisitos distintos e cumulativos.",
+            "Incorreta. I é verdadeira, mas III não é: atender ao requisito etário não dispensa o pleno exercício dos direitos políticos. A opção também deixa de incluir a proposição II.",
+            "Incorreta. II corresponde ao domicílio eleitoral exigido, mas III contraria o inciso II. A alternativa omite I, que corretamente indica a filiação partidária."
+          ],
+          "explanation": "O § 3º do art. 14 estabelece condições de elegibilidade que devem coexistir, na forma da lei. Domicílio na circunscrição e filiação partidária são exigências próprias, assim como direitos políticos plenos e idade mínima. A satisfação de um requisito não supre a ausência de outro; apenas I e II são verdadeiras.",
+          "notaEditorial": "Revisão individual de alternativas e fundamento; gabarito preservado. CF/1988, art(s). 14, § 3º, II, IV, V e VI. Texto constitucional consultado em 12/12/2026: https://www2.camara.leg.br/atividade-legislativa/legislacao/Constituicoes_Brasileiras/constituicao-cidada/constituicao-federal/index.html/CF1988.html; https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-08-004-02",
+          "optionComments": [
+            "Incorreta. A diplomação ocorre após a eleição e não atende ao prazo de renúncia anterior ao pleito. O afastamento definitivo deve ocorrer no momento constitucionalmente previsto.",
+            "Incorreta. A possibilidade de reeleição para o mesmo cargo não autoriza disputar indistintamente outro cargo sem renúncia. O § 6º contém regra específica para Chefes do Executivo.",
+            "Correta. Presidente, Governadores e Prefeitos que pretendam concorrer a outros cargos devem renunciar ao mandato até seis meses antes do pleito, segundo o art. 14, § 6º.",
+            "Incorreta. Um prazo posterior ao pleito não atende à finalidade de desincompatibilização prévia. O texto constitucional estabelece seis meses antes, não três meses depois."
+          ],
+          "explanation": "A regra de reeleição para o mesmo cargo do art. 14, § 5º, não se confunde com a candidatura a cargo diverso do § 6º. Para esta última, Chefes do Executivo devem deixar definitivamente seus mandatos até seis meses antes da eleição. A renúncia não equivale a simples licença temporária.",
+          "notaEditorial": "Revisão individual de alternativas e fundamento; gabarito preservado. CF/1988, art(s). 14, §§ 5º–6º. Texto constitucional consultado em 12/12/2026: https://www2.camara.leg.br/atividade-legislativa/legislacao/Constituicoes_Brasileiras/constituicao-cidada/constituicao-federal/index.html/CF1988.html; https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-08-004-03",
+          "optionComments": [
+            "Incorreta. A proposição I generaliza a inelegibilidade reflexa além do território de jurisdição do titular, ignorando o limite e a exceção constitucionais. II e III estão corretas.",
+            "Correta. II corresponde à possibilidade de lei complementar prever outras hipóteses de inelegibilidade; III expressa o limite de um período subsequente para reeleição. I é falsa por eliminar o recorte territorial.",
+            "Incorreta. III é verdadeira, mas I atribui alcance nacional indiscriminado à inelegibilidade reflexa. A alternativa ainda exclui II, que encontra fundamento no § 9º.",
+            "Incorreta. II é verdadeira, porém I contraria o recorte territorial do § 7º. Também omite a regra correta de reeleição da proposição III."
+          ],
+          "explanation": "A inelegibilidade reflexa do § 7º alcança cônjuge e parentes nos graus indicados no território de jurisdição do titular, ressalvada a hipótese constitucional de titular de mandato eletivo candidato à reeleição. O § 9º autoriza lei complementar a estabelecer outras inelegibilidades, e o § 5º limita a reeleição a um período subsequente. Portanto, II e III são verdadeiras.",
+          "notaEditorial": "Revisão individual de alternativas e fundamento; gabarito preservado. CF/1988, art(s). 14, §§ 5º, 7º e 9º. Texto constitucional consultado em 12/12/2026: https://www2.camara.leg.br/atividade-legislativa/legislacao/Constituicoes_Brasileiras/constituicao-cidada/constituicao-federal/index.html/CF1988.html; https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        },
+        {
+          "id": "Q-CONST-18-002-01",
+          "optionComments": [
+            "Correta. A vedação ao exercício de outro cargo ou função pelo magistrado, inclusive em disponibilidade, comporta a exceção constitucional de magistério, observadas as regras de compatibilidade aplicáveis.",
+            "Incorreta. A proibição não é absoluta, pois o próprio inciso I excepciona o magistério. Isso não permite acumular livremente cargos administrativos ou atividades incompatíveis com a magistratura."
+          ],
+          "explanation": "O art. 95, parágrafo único, I, procura assegurar dedicação e independência da magistratura ao restringir o exercício de outras funções, inclusive na disponibilidade. O magistério é a exceção constitucional expressa. Seu exercício permanece sujeito às normas de compatibilidade, não sendo licença genérica para acumular cargos.",
+          "notaEditorial": "Revisão individual de alternativas e fundamento; gabarito preservado. CF/1988, art(s). 95, parágrafo único, I. Texto constitucional consultado em 12/12/2026: https://www2.camara.leg.br/atividade-legislativa/legislacao/Constituicoes_Brasileiras/constituicao-cidada/constituicao-federal/index.html/CF1988.html; https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+        }
+      ]
     }
   ]
 }

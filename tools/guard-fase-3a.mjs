@@ -11,6 +11,7 @@ export const BASE_3A = '668e0f6eb49acc918510a50d324bf1a28b33ff92';
 // 3A.8: autorização exata, checkpoint f68b490222d6e1f82b3945008025a790bc1b125d.
 // 3A.9: autorização exata, checkpoint 7c76aef9ff71d78ded95e1799d11e663b8781963.
 // 3A.10: autorização exata de concorrência, checkpoint 8ce9812354d70863c01b8f74d3cbb208bdb169f9.
+// AUT-005: autorização exata apenas para compatibilidade de snapshots editoriais; base ea05e8137660f2ba13e6359593e1bc9e32bf2217.
 export const SHELL_3A = Object.freeze({
   "index.html": "81a1cc4d5391e0ffc5b9684161ef31a4cadd8623",
   "disciplinas/pt/index.html": "d3c1fc196fd4ec7560d12b91167201a5286b1d0c",
@@ -31,8 +32,8 @@ export const SHELL_3A = Object.freeze({
   "css/estatisticas-gerais.css": "7cf5565ac43531e446a1029e45c908eb755cadf4",
   "js/integrado/global-statistics-page.js": "4512ede011331e0c56e400bd347cc241fd6bf5c7",
   "js/integrado/exam-profiles.js": "bc82a29dbd5d4db01b9c2bd55816837d0f8df123",
-  "js/integrado/exam-profile-coverage.js": "f0243c28e54b774d66fd8f3bb0f57aad1516d0fd",
-  "js/integrado/general-simulation-generator.js": "84b5444cdba605c19f24804b0040f38565d5b2bd",
+  "js/integrado/exam-profile-coverage.js": "a59dfc5e05b7ba6d91d066862223af728c60adf3",
+  "js/integrado/general-simulation-generator.js": "95800ed8cee26f4b4c62350bab1def97abf8dc04",
   "js/integrado/general-simulation-session.js": "3ab0770d3b7af18f62e112187aecc715c2060913",
   "simulados-gerais.html": "ad8861eca3bc8d68eeff262f78e534d4b7fda58e",
   "css/simulados-gerais.css": "85e38524057e84870e208c9ec2540252555bd66a",

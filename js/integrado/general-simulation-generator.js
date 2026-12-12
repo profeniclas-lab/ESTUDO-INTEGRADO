@@ -170,7 +170,17 @@ export async function validateGeneralSelection(selection,{bank,assetExists=brows
    if(!q||q.moduleId!==s.moduleId||!bank.modules.has(q.moduleId)||!structural(q,selection.plan)||ids.has(q.id))return fail('bank-changed');
    const d=questionDependencies(q),o=origin(q),key=duplicateKey(q,d);
    if(seen.has(key)||selection.plan.origin!=='mista'&&o!==selection.plan.origin)return fail('invalid-items');
-   if(!same(item,await itemRecord(s,{q,d,origin:o})))return fail('bank-changed');
+   if(!same(item,await itemRecord(s,{q,d,origin:o}))){
+    // Only versioned, exact historical AUT snapshots can preserve a saved
+    // selection. All non-editorial fields must still match the active item.
+    const withoutFeedback=({optionComments,explanation,...rest})=>rest;
+    let historicalMatch=false;
+    if(o==='autoral')for(const prior of bank.editorialHistory?.get(q.id)??[]){
+     if(prior.id!==q.id||isRealQuestion(prior)||!same(withoutFeedback(prior),withoutFeedback(q)))continue;
+     if(same(item,await itemRecord(s,{q:prior,d,origin:o}))){historicalMatch=true;break;}
+    }
+    if(!historicalMatch)return fail('bank-changed');
+   }
    for(const img of d.images){if(!assets.has(img.path))assets.set(img.path,await assetExists(img.path));if(assets.get(img.path)!==true)return fail('asset-unavailable',{path:img.path});}
    ids.add(q.id);seen.add(key);origins.add(o);
   }
