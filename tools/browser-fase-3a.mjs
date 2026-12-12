@@ -48,7 +48,7 @@ try{
   await page.goto(target);await page.locator('#study-discipline').waitFor();await page.locator('[data-module-id]').first().waitFor();
   const mobileInitial=await read();
   assert.ok(await slot.isVisible(),id+' XP reservado oculto no mobile');
-  const bounds=await slot.boundingBox();assert.ok(bounds.x>=0&&bounds.x+bounds.width<=321,id+' XP fora do cabeçalho');
+  const bounds=await slot.boundingBox();const layout=await page.evaluate(()=>({viewport:innerWidth,scrollX,header:document.querySelector('.app-header').getBoundingClientRect().toJSON(),brand:document.querySelector('.brand').getBoundingClientRect().toJSON(),xp:document.querySelector('#globalXpSlot').getBoundingClientRect().toJSON()}));assert.ok(bounds.x>=0&&bounds.x+bounds.width<=321,id+' XP fora do cabeçalho: '+JSON.stringify(layout));
   const toggle=page.locator('[data-action="toggle-sidebar"]');
   await toggle.click();await page.waitForFunction(()=>document.body.classList.contains('sidebar-open'));
   await page.waitForFunction(()=>Math.abs(document.querySelector('#sidebar').getBoundingClientRect().left)<2);

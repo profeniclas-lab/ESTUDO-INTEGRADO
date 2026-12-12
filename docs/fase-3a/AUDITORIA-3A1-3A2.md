@@ -25,3 +25,6 @@ Cinco HTMLs recebem uma folha comum CSS; os 11 botões e scripts originais são 
 
 ## Limites e próximo passo
 Não se implantou agregador de XP, jornada geral, estatística geral, nem simulado geral. Nenhuma prova ou edital foi recebido. Compatibilidade com navegadores reais além do Chrome automatizado requer inspeção adicional. O progresso local de cada usuário não foi acessado. Próxima autorização sugerida: 3A.3, sistema de XP/progresso geral somente leitura; 3A.4 depois, respeitando a sequência.
+
+## Registro da primeira execução
+CI 139: sete jobs históricos, testes cumulativos, proteção de dados, escopo exato e navegador legado aprovados. O teste novo detectou XP ultrapassando o cabeçalho em ADM a 320 px. Publicação bloqueada; pacote completo não gerado. Corrigida a trilha grid móvel para minmax(0,1fr), limite da largura do cabeçalho e truncamento seguro da marca, preservando controles. Mantida a asserção de cabimento do XP e acrescentado diagnóstico geométrico; nova execução integral obrigatória.

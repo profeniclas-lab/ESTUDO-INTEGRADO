@@ -9,7 +9,7 @@ export const SHELL_3A = Object.freeze({
   "disciplinas/inf/index.html": "9f73d5b0ecb6a5189d004f1bdf21b10e9d3e1997",
   "disciplinas/const/index.html": "8727d513fcd3f585e37b21665127c04a75018fd0",
   "disciplinas/mat/index.html": "a53d2e7050c0a71a4b6a5e3e7aad0ddd046ed354",
-  "css/shell-fase-3a.css": "98fd99009b9b3eb5e09a2473240c9349cadaa487"
+  "css/shell-fase-3a.css": "a8f7edcaa200ebabf4760a72c0477cfb9e9156f5"
 });
 export function isAuthorizedShell3A(path) {
   if (!Object.hasOwn(SHELL_3A,path)) return false;
