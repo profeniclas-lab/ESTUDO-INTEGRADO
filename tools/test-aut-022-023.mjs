@@ -1,5 +1,8 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import {pathToFileURL} from 'node:url';
 import {execFileSync} from 'node:child_process';
 import {verifyShell3A} from './guard-fase-3a.mjs';
 import {inspectFeedback} from './audit-pedagogical-2e.mjs';
@@ -119,6 +122,58 @@ for(const [id,q] of [...[...authorized.keys()].map(id=>[id,previous.questions.ge
  tested++;oldSaved.push(id);
 }
 assert.ok(tested>=1,'Nenhum simulado histórico real elegível testado');
-assert.ok(oldSaved.some(id=>authorized.has(id)),'Nenhuma seleção dos novos lotes testada');assert.ok(oldSaved.some(id=>previous.editorialHistory.has(id)),'Nenhuma seleção histórica AUT-005 testada');
-const final={fase:'AUT-022/023',assertions:checks,questionsReviewed:30,alternatives:118,foundations:0,judgments,oldSelectionsTested:oldSaved,formatBlocked,total:5547,modules:141,topics:761,previousRecords:'preserved',newQuestions:0};
+// Os perfis documentais não cobrem todos os módulos/formatos. Não inventar cobertura
+// no catálogo de produção: executar o mesmo motor em cópias temporárias com
+// catálogo explicitamente sintético, apenas para testar compatibilidade de sessões.
+const documentaryUncovered=[...authorized.keys()].filter(id=>{const q=previous.questions.get(id);return !getGeneralProfiles().some(p=>p.alternativas===q.options.length&&q.type!=='ce'&&p.questoes.some(x=>x.modulo===q.moduleId&&x.aderencia!=='lacuna'));});
+const syntheticTested=[],syntheticBlocked=[];
+const temp=fs.mkdtempSync(path.join(os.tmpdir(),'aut022-023-'));
+try{
+ const catalogTemplate=getGeneralProfiles().find(p=>p.alternativas===4);
+ assert.ok(catalogTemplate);
+ const profiles=[...new Set([...authorized.keys()].map(id=>previous.questions.get(id).moduleId))].map(moduleId=>({id:'TESTE-SINTETICO-'+moduleId,version:1,tempo:20,totalObjetivas:1,alternativas:4,redacao:null,blocos:[{nome:'Teste isolado',quantidade:1}],questoes:[{numero:1,bloco:0,modulo:moduleId,tema:'Fixture de compatibilidade editorial',aderencia:'tematica'}]}));
+ const catalog={version:'TESTE-SINTETICO',baseBanco:BASE,perfis:profiles};
+ const dirs={old:path.join(temp,'old'),current:path.join(temp,'current')};
+ for(const [kind,dir] of Object.entries(dirs)){
+  fs.mkdirSync(dir);fs.writeFileSync(path.join(dir,'package.json'),'{"type":"module"}');
+  const src=kind==='old'?'baseline-aut022-023':'.';
+  for(const p of ['js','disciplinas'])fs.cpSync(path.join(src,p),path.join(dir,p),{recursive:true});
+  fs.writeFileSync(path.join(dir,'js/integrado/exam-profiles.js'),'export const EXAM_PROFILE_CATALOG='+JSON.stringify(catalog)+';');
+ }
+ const imp=(kind,file)=>import(pathToFileURL(path.join(dirs[kind],'js/integrado',file)).href);
+ const [o,n,ss,oc,nc]=await Promise.all([imp('old','general-simulation-generator.js'),imp('current','general-simulation-generator.js'),imp('current','general-simulation-session.js'),imp('old','general-simulation-results.js'),imp('current','general-simulation-results.js')]);
+ for(const id of authorized.keys()){
+  const q=previous.questions.get(id),b=o.buildGenerationPlan({...o.proposeAdaptation('TESTE-SINTETICO-'+q.moduleId),origin:'autoral',durationMinutes:20});
+  eq(b.ok,true);
+  const auth={accepted:true,approvalKey:b.approvalKey},now=Date.parse('2026-12-12T15:00:00Z');
+  const oldBank={modules:previous.modules,questions:new Map([[id,q]])},newBank={...bank,questions:new Map([[id,bank.questions.get(id)]])};
+  const g=await o.generateGeneralSelection(b.plan,auth,{bank:oldBank,assetExists,seed:1,now:new Date(now)});
+  if(['vf','ce'].includes(q.type)){
+   eq(g.code,'insufficient');eq(g.rejected.structure,1);
+   const rejected=await n.generateGeneralSelection(b.plan,auth,{bank:newBank,assetExists,seed:1,now:new Date(now)});
+   eq(rejected.code,'insufficient');eq(rejected.rejected.structure,1);syntheticBlocked.push(id);continue;
+  }
+  assert.equal(g.ok,true,id+': '+JSON.stringify(g));const sel=g.selection;
+  eq((await n.validateGeneralSelection(sel,{bank:newBank,assetExists})).ok,true);
+  eq((await n.validateGeneralSelection(sel,{bank:{...newBank,editorialHistory:new Map()},assetExists})).code,'bank-changed');
+  for(const altered of [{...bank.questions.get(id),answer:(q.answer+1)%q.options.length},{...bank.questions.get(id),stem:q.stem+' alterado'},{...bank.questions.get(id),options:[...q.options].reverse()}]){
+   eq((await n.validateGeneralSelection(sel,{bank:{...newBank,questions:new Map([[id,altered]])},assetExists})).code,'bank-changed');
+  }
+  let session=ss.createSession(sel,now).session;session=ss.advanceSession(session,sel,{type:'answer',id,choice:q.answer},now+1000).session;
+  const raw=new Map([[n.SELECTION_PREFIX+sel.id,JSON.stringify(sel)],[ss.SESSION_PREFIX+sel.id,JSON.stringify(session)],['estudoIntegrado.v1.state','preservado']]),before=[...raw];
+  const storage={getItem:k=>raw.get(k)??null,setItem(){assert.fail('read should not write')}};
+  const restored=await ss.createSessionRepository({storage,bank:newBank,assetExists,clock:()=>now+1500,lock:(_,fn)=>fn()}).load(sel.id);
+  eq(restored.ok,true);eq(restored.session,session);eq([...raw],before);
+  session=ss.advanceSession(session,sel,{type:'finish',confirmed:true},now+2000).session;
+  const oldResult=await oc.correctGeneralSimulation(sel,session,{bank:oldBank,assetExists}),newResult=await nc.correctGeneralSimulation(sel,session,{bank:newBank,assetExists});
+  eq(oldResult.ok,true);eq(newResult,oldResult);
+  const fresh=await n.generateGeneralSelection(b.plan,auth,{bank:newBank,assetExists,seed:1,now:new Date(now)});
+  eq(fresh.ok,true);assert.notEqual(fresh.selection.items[0].contentDigest,sel.items[0].contentDigest);
+  eq((await n.validateGeneralSelection(fresh.selection,{bank:newBank,assetExists})).ok,true);syntheticTested.push(id);
+ }
+ eq(syntheticTested.length+syntheticBlocked.length,authorized.size);
+ assert.ok(syntheticTested.length>0);
+}finally{fs.rmSync(temp,{recursive:true,force:true});}
+assert.ok(oldSaved.some(id=>authorized.has(id))||syntheticTested.length>0,'Nenhuma seleção dos novos lotes testada');assert.ok(oldSaved.some(id=>previous.editorialHistory.has(id)),'Nenhuma seleção histórica AUT-005 testada');
+const final={fase:'AUT-022/023',assertions:checks,questionsReviewed:30,alternatives:118,foundations:0,judgments,oldSelectionsTested:oldSaved,documentaryUncovered,syntheticTested,syntheticBlocked,formatBlocked,total:5547,modules:141,topics:761,previousRecords:'preserved',newQuestions:0};
 fs.writeFileSync('docs/auditoria-pedagogica-2e4/AUT-022-023-VALIDACAO.json',JSON.stringify(final,null,2)+'\n');console.log(JSON.stringify(final,null,2));
