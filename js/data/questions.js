@@ -1,3 +1,5 @@
+import {applyAut015,AUT015_HISTORY} from './editorial/autorais-2e4/aut-015.js';
+import {applyAut014,AUT014_HISTORY} from './editorial/autorais-2e4/aut-014.js';
 import {applyAut013,AUT013_HISTORY} from './editorial/autorais-2e4/aut-013.js';
 import {applyAut012,AUT012_HISTORY} from './editorial/autorais-2e4/aut-012.js';
 import { DIF_015_QUESTIONS } from './expansao-2f/dif-015.js';
@@ -91,6 +93,6 @@ export const ORIGINAL_QUESTIONS = [
   ...REAL_LOTE_08,
   ...REAL_LOTE_09,
 ];
-export const AUTHORIAL_EDITORIAL_HISTORY=Object.freeze([...AUT012_HISTORY,...AUT013_HISTORY]);
-export const QUESTIONS = [...applyAut013(applyAut012(applyEditorialADM(ORIGINAL_QUESTIONS))), ...DIF_001_QUESTIONS, ...DIF_002_QUESTIONS, ...DIF_003_QUESTIONS, ...DIF_004_QUESTIONS, ...DIF_005_QUESTIONS, ...DIF_006_QUESTIONS, ...DIF_007_QUESTIONS, ...DIF_008_QUESTIONS, ...DIF_009_QUESTIONS, ...DIF_010_QUESTIONS, ...DIF_011_QUESTIONS, ...DIF_012_QUESTIONS, ...DIF_013_QUESTIONS, ...DIF_014_QUESTIONS, ...DIF_015_QUESTIONS];
+export const AUTHORIAL_EDITORIAL_HISTORY=Object.freeze([...AUT012_HISTORY,...AUT013_HISTORY,...AUT014_HISTORY,...AUT015_HISTORY]);
+export const QUESTIONS = [...applyAut015(applyAut014(applyAut013(applyAut012(applyEditorialADM(ORIGINAL_QUESTIONS))))), ...DIF_001_QUESTIONS, ...DIF_002_QUESTIONS, ...DIF_003_QUESTIONS, ...DIF_004_QUESTIONS, ...DIF_005_QUESTIONS, ...DIF_006_QUESTIONS, ...DIF_007_QUESTIONS, ...DIF_008_QUESTIONS, ...DIF_009_QUESTIONS, ...DIF_010_QUESTIONS, ...DIF_011_QUESTIONS, ...DIF_012_QUESTIONS, ...DIF_013_QUESTIONS, ...DIF_014_QUESTIONS, ...DIF_015_QUESTIONS];
 export const questionsForModule = id => QUESTIONS.filter(q=>q.moduleId===id);
