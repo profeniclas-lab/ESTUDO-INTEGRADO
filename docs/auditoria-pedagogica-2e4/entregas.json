@@ -3504,6 +3504,316 @@
           "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF arts. 95 I e 41 caput e §4º. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
         }
       ]
+    },
+    {
+      "lote": "AUT-024",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-18-003-02",
+          "optionComments": [
+            "Incorreta. A Constituição exige idade superior a 35 e inferior a 70 anos, não exatamente 35 nem 70 completos; há também requisitos de saber jurídico e reputação.",
+            "Correta. A EC 122 elevou o limite superior para menos de 70 anos, mantendo idade superior a 35, notável saber jurídico e reputação ilibada.",
+            "Incorreta. A idade de 25 anos não satisfaz o mínimo do art. 101; 75 anos corresponde a outro instituto, a aposentadoria compulsória, não ao limite de ingresso.",
+            "Incorreta. O mínimo é superior a 35, não a 30; a EC 122 substituiu o limite anterior de menos de 65 pelo de menos de 70 anos."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 101; EC 122/2022. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        },
+        {
+          "id": "Q-CONST-18-004-02",
+          "optionComments": [
+            "Correta. O STF tem função precípua de guarda constitucional, o STJ uniformiza a interpretação do direito federal infraconstitucional e o CNJ controla a administração e as finanças do Judiciário.",
+            "Incorreta. O STJ está corretamente associado, mas guarda constitucional cabe precipuamente ao STF e controle administrativo ao CNJ; os itens 1 e 3 foram invertidos.",
+            "Incorreta. STF está correto; a uniformização federal infraconstitucional é função do STJ e o controle administrativo é do CNJ, não o contrário.",
+            "Incorreta. CNJ foi associado corretamente. A guarda constitucional cabe ao STF, e a interpretação uniforme da legislação federal infraconstitucional ao STJ."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF arts. 102, 105 e 103-B §4º. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        },
+        {
+          "id": "Q-CONST-18-004-04",
+          "optionComments": [
+            "Incorreta. CNJ exerce controle administrativo e financeiro e não é instância recursal jurisdicional para resolver controvérsia de ato local perante lei federal.",
+            "Incorreta. ADC é ação de controle concentrado sobre lei ou ato normativo federal com legitimados específicos do art. 103, não recurso individual contra decisão de tribunal estadual.",
+            "Correta. O art. 105 III b prevê REsp quando decisão de tribunal julga válido ato de governo local contestado em face de lei federal, observados os pressupostos recursais.",
+            "Incorreta. É essencial distinguir ato de governo local, hipótese do REsp, de lei local contestada perante lei federal, hipótese do recurso extraordinário do art. 102 III d."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF arts. 102 III d e 105 III b. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        },
+        {
+          "id": "Q-CONST-18-006-02",
+          "optionComments": [
+            "Incorreta. O CNJ exerce controle administrativo, financeiro e disciplinar; não substitui a iniciativa legislativa que o art. 125 §1º atribui ao TJ.",
+            "Incorreta. A Assembleia delibera sobre o projeto, mas iniciativa popular obrigatória não é prevista para lei de organização judiciária estadual.",
+            "Correta. A competência dos tribunais é definida na Constituição estadual e a iniciativa da lei de organização judiciária pertence ao Tribunal de Justiça.",
+            "Incorreta. O governador não detém iniciativa exclusiva para matéria reservada constitucionalmente ao Tribunal de Justiça; é preciso respeitar a iniciativa do órgão competente."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 125 §1º. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        },
+        {
+          "id": "Q-CONST-18-007-02",
+          "optionComments": [
+            "Correta. O Conselho Nacional de Justiça é composto por quinze membros e presidido pelo Presidente do STF; sua atuação não o torna tribunal recursal.",
+            "Incorreta. Onze é o número de ministros do STF, não de integrantes do CNJ. O Presidente da República não preside o Conselho.",
+            "Incorreta. Trinta e três corresponde ao mínimo de ministros do STJ, não à composição do CNJ; a presidência do Conselho cabe ao Presidente do STF.",
+            "Incorreta. O CNJ possui quinze membros; o PGR não é seu presidente, ainda que participe das sessões nos termos constitucionais."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 103-B caput e §1º. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        },
+        {
+          "id": "Q-CONST-03-002-02",
+          "optionComments": [
+            "Incorreta. Referendo é consulta posterior, não anterior; iniciativa popular é apresentação de proposta legislativa, e não consulta posterior.",
+            "Correta. Plebiscito consulta previamente o povo acerca da medida; referendo submete ato já adotado à ratificação ou rejeição popular, conforme a Lei 9.709.",
+            "Incorreta. A ordem está invertida: plebiscito antecede a decisão e referendo é posterior.",
+            "Incorreta. Iniciativa popular consiste em apresentar projeto conforme os requisitos legais; plebiscito é consulta prévia, não posterior."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF arts. 1º parágrafo único e 14; Lei 9.709/1998 art. 2º. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        },
+        {
+          "id": "Q-CONST-03-002-03",
+          "optionComments": [
+            "Correta. Iniciativa popular permite aos eleitores apresentar projeto de lei, cumpridos os requisitos constitucionais; não exige consulta popular sobre lei previamente aprovada.",
+            "Incorreta. Referendo é consulta posterior para ratificação ou rejeição de ato, não apresentação de projeto por eleitores.",
+            "Incorreta. Plebiscito consulta o povo antes da decisão sobre matéria relevante; não se confunde com subscrição de proposta legislativa.",
+            "Incorreta. Voto parlamentar integra deliberação representativa. O caso descreve participação dos eleitores na iniciativa legislativa, não votação de parlamentares."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF arts. 14 III e 61 §2º; Lei 9.709/1998 art. 13. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        },
+        {
+          "id": "Q-CONST-03-002-04",
+          "optionComments": [
+            "Incorreta. III é verdadeira, mas I é falsa: o poder emana do povo, que o exerce por representantes eleitos ou diretamente; II também procede.",
+            "Incorreta. II é verdadeira, mas I atribui titularidade exclusiva aos representantes, contrariando a soberania popular; III foi omitida.",
+            "Incorreta. I isoladamente é falsa, pois representantes exercem poder que emana do povo, não são seus titulares exclusivos.",
+            "Correta. II e III são verdadeiras: exercício direto observa os termos constitucionais e pode ocorrer por plebiscito, referendo e iniciativa popular. I é falsa."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 1º parágrafo único e art. 14. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        },
+        {
+          "id": "Q-CONST-03-005-03",
+          "optionComments": [
+            "Incorreta. II é falsa: o art. 4º prevê igualdade entre os Estados, não supremacia dos maiores; autodeterminação e repúdio ao terrorismo e racismo constam do texto.",
+            "Correta. I e III são verdadeiras: autodeterminação dos povos e repúdio ao terrorismo e ao racismo integram os princípios das relações internacionais brasileiras.",
+            "Incorreta. I é verdadeira, mas II contraria a igualdade entre os Estados prevista no inciso V; III também é verdadeira.",
+            "Incorreta. III é verdadeira, mas II é falsa porque o tamanho do Estado não fundamenta supremacia constitucional; I foi omitida."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 4º III, V e VIII. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        },
+        {
+          "id": "Q-CONST-03-006-01",
+          "optionComments": [
+            "Correta. Federação descreve a organização territorial e repartição de poder entre entes autônomos; República descreve a forma de governo, com chefia não hereditária e responsabilidade pública.",
+            "Incorreta. Negar a distinção confunde organização do Estado com forma de governo. O presidencialismo, por sua vez, é sistema de governo, não forma de Estado."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF arts. 1º e 18; ADCT art. 2º. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        },
+        {
+          "id": "Q-CONST-03-006-04",
+          "optionComments": [
+            "Incorreta. III é verdadeira, mas I é falsa: presidencialismo é sistema de governo; Federação é a forma de Estado. II também é correta.",
+            "Incorreta. II é verdadeira, mas I confunde sistema de governo com forma de Estado; III foi omitida apesar da cláusula pétrea expressa.",
+            "Incorreta. II é verdadeira, porém insuficiente: a autonomia dos entes não equivale à soberania e a forma federativa também é protegida contra emenda tendente a aboli-la.",
+            "Correta. II e III são verdadeiras: entes federados são autônomos e a Federação é cláusula pétrea do art. 60 §4º I. I é falsa."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF arts. 1º, 18 e 60 §4º I; ADCT art. 2º. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        },
+        {
+          "id": "Q-CONST-08-001-03",
+          "optionComments": [
+            "Correta. II e III são verdadeiras: voto tem igual valor e alistamento e voto de analfabetos são facultativos. I é falsa, pois conscritos não podem alistar-se durante serviço militar obrigatório.",
+            "Incorreta. III é verdadeira, mas I confunde inalistabilidade temporária de conscrito com facultatividade. II também consta do texto.",
+            "Incorreta. II é verdadeira, porém I é falsa: o conscrito durante serviço militar obrigatório é inalistável, não mero eleitor facultativo. III foi omitida.",
+            "Incorreta. I isoladamente é falsa porque o §2º estabelece proibição de alistamento para conscritos durante o serviço obrigatório, distinta da regra facultativa."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 14 caput e §§1º–2º. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        },
+        {
+          "id": "Q-CONST-08-002-03",
+          "optionComments": [
+            "Incorreta. O percentual nacional de 1% é necessário, mas não suficiente; exige-se distribuição em pelo menos cinco estados, com mínimo de 0,3% dos eleitores de cada um.",
+            "Incorreta. A Constituição exige distribuição por ao menos cinco estados, não assinatura de 5% dos eleitores de cada estado; o piso estadual é 0,3%.",
+            "Incorreta. Consulta local não substitui subscrições para iniciativa popular federal; os requisitos territoriais e quantitativos devem ser satisfeitos.",
+            "Correta. O estado com apenas 0,1% não atende ao piso de 0,3%; como somente cinco estados foram considerados, falta uma das condições cumulativas."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 61 §2º; Lei 9.709/1998 art. 13. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        },
+        {
+          "id": "Q-CONST-08-002-04",
+          "optionComments": [
+            "Incorreta. III é verdadeira, mas I é falsa: manifestações favoráveis e contrárias ocorrem durante a campanha sem uso da propaganda gratuita no rádio e na televisão.",
+            "Incorreta. I isoladamente é falsa porque o §13 expressamente exclui uso da propaganda gratuita de rádio e TV para essas manifestações; II e III são verdadeiras.",
+            "Correta. II e III são verdadeiras: consultas locais aprovadas pelas câmaras podem ocorrer concomitantemente às eleições municipais, encaminhadas à Justiça Eleitoral até 90 dias antes do pleito, observados limites operacionais.",
+            "Incorreta. II é verdadeira, mas I contraria a vedação de uso da propaganda gratuita; III foi omitida apesar do prazo constitucional de encaminhamento."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 14 §§12–13; EC 111/2021. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        },
+        {
+          "id": "Q-CONST-08-005-03",
+          "optionComments": [
+            "Correta. I é verdadeira pela condenação criminal transitada em julgado enquanto durarem seus efeitos; II é falsa porque a EC 142 acrescentou prisão provisória durante recolhimento; III é verdadeira pela vedação à cassação.",
+            "Incorreta. I é verdadeira, mas II ignora o novo inciso III-A, e III foi negada indevidamente: o caput ainda veda cassação de direitos políticos.",
+            "Incorreta. II é falsa e III é verdadeira, porém I também é verdadeira, pois a hipótese de condenação definitiva do inciso III não foi revogada.",
+            "Incorreta. As três classificações estão invertidas: condenação definitiva permanece no III, prisão provisória foi incluída no III-A e cassação continua vedada."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 15 III e III-A; EC 142/2026. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-025",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-08-005-04",
+          "optionComments": [
+            "Incorreta. III-A não repete o III: trata de prisão provisória durante recolhimento, enquanto III exige condenação criminal transitada em julgado e duração dos seus efeitos.",
+            "Incorreta. A EC 142 acrescentou hipótese específica; não revogou todos os demais incisos do art. 15, nem eliminou a distinção entre prisão provisória e condenação definitiva.",
+            "Incorreta. O caput continua vedando cassação de direitos políticos. A nova hipótese constitucional não autoriza privação irrestrita.",
+            "Correta. O inciso III-A acrescentado pela EC 142 trata de prisão provisória durante recolhimento, sem exigir trânsito em julgado do inciso III. A questão examina a literalidade atual, não eventual controvérsia judicial."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 15 III e III-A; EC 142/2026 art. 1º. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        },
+        {
+          "id": "Q-CONST-08-006-04",
+          "optionComments": [
+            "Incorreta. III é verdadeira, mas I generaliza indevidamente: a regra alcança lei que altera o processo eleitoral, não qualquer lei aprovada no período.",
+            "Incorreta. I isoladamente é falsa: a lei eleitoral pode entrar em vigor na publicação, embora não se aplique à eleição realizada até um ano da vigência.",
+            "Correta. II e III são verdadeiras: a anterioridade eleitoral protege previsibilidade e impede aplicação da mudança a pleito realizado até um ano da vigência, sem invalidar a própria lei.",
+            "Incorreta. II é verdadeira, porém I confunde inaplicabilidade temporal ao pleito com invalidade da lei e estende a regra a matérias que não alteram o processo eleitoral."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 16. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        },
+        {
+          "id": "Q-CONST-12-002-04",
+          "optionComments": [
+            "Incorreta. A autarquia deve ser criada por lei específica; ato administrativo isolado não satisfaz a reserva legal constitucional.",
+            "Correta. O inciso XIX distingue criação direta de autarquia por lei específica e autorização legal para instituição de empresa pública, sociedade de economia mista ou fundação, observada a disciplina própria.",
+            "Incorreta. A autorização é expressamente prevista para empresa pública; a lei autorizadora não se confunde com os atos constitutivos necessários à sua personalidade.",
+            "Incorreta. Empresa pública integra a administração indireta, com personalidade de direito privado, sem que isso elimine a exigência de autorização legislativa."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 37 XIX. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        },
+        {
+          "id": "Q-CONST-12-005-02",
+          "optionComments": [
+            "Incorreta. A necessidade rotineira permanente não justifica, por si, contratação excepcional e sem prazo determinado; a regra de ingresso é concurso.",
+            "Incorreta. Preferência pessoal não constitui interesse público excepcional e contrato curto não supre as exigências de temporariedade, previsão legal e necessidade.",
+            "Correta. O inciso IX permite contratação por prazo determinado para necessidade temporária de excepcional interesse público nos casos previstos em lei, conforme critérios do Tema 612.",
+            "Incorreta. Insuficiência orçamentária não cria exceção geral ao concurso para emprego permanente; a contratação temporária exige pressupostos constitucionais próprios."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 37 IX; STF Tema 612. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        },
+        {
+          "id": "Q-CONST-12-005-04",
+          "optionComments": [
+            "Incorreta. Reserva de vagas para pessoas com deficiência é garantia distinta e não dispensa a excepcionalidade exigida para contratação temporária.",
+            "Incorreta. Prazo determinado é somente um requisito; demanda permanente ordinária sem necessidade temporária excepcional não satisfaz o inciso IX.",
+            "Correta. O Tema 612 exige casos excepcionais previstos em lei, prazo predeterminado, necessidade temporária, interesse excepcional e indispensabilidade; autorização genérica não supre a ausência desses pressupostos.",
+            "Incorreta. A lei não valida sucessivas contratações para suprir rotineiramente demanda permanente: o uso da exceção deve ser justificado pela necessidade concreta, não pelo mero rótulo temporário."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 37 II e IX; STF RE 658026 Tema 612. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        },
+        {
+          "id": "Q-CONST-12-006-04",
+          "optionComments": [
+            "Incorreta. Professor com outro cargo não se restringe a profissional de saúde: a EC 138 ampliou a alínea b para outro cargo de qualquer natureza.",
+            "Incorreta. A compatibilidade de horários permanece requisito constitucional; a emenda ampliou a natureza do segundo cargo, não aboliu limites de acumulação.",
+            "Incorreta. A exigência de segundo cargo técnico ou científico foi substituída pela expressão qualquer natureza; não cabe aplicar automaticamente a redação anterior.",
+            "Correta. A EC 138/2025 permite professor com outro cargo de qualquer natureza, mantendo compatibilidade de horários, teto constitucional e demais requisitos aplicáveis; cargo administrativo não é impedimento por si só."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 37 XVI b e XI; EC 138/2025. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        },
+        {
+          "id": "Q-CONST-12-007-02",
+          "optionComments": [
+            "Incorreta. Informar quais documentos são necessários tem caráter informativo de interesse público e é compatível com publicidade institucional impessoal.",
+            "Incorreta. Orientação social sobre serviços é finalidade admitida pelo §1º, desde que não se transforme em promoção pessoal de agentes públicos.",
+            "Correta. A publicidade oficial deve ter caráter educativo, informativo ou de orientação social e não pode conter nomes, símbolos ou imagens que caracterizem promoção pessoal de autoridades ou servidores.",
+            "Incorreta. Material educativo de prevenção atende finalidade constitucional; sua licitude depende de preservar caráter institucional, e não promover agente individual."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 37 §1º. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        },
+        {
+          "id": "Q-CONST-12-008-04",
+          "optionComments": [
+            "Incorreta. Superior hierárquico não é automaticamente o legitimado passivo; a ação por dano funcional dirige-se à pessoa jurídica responsável pelo serviço.",
+            "Incorreta. O Tema 940 considera o agente autor do ato parte ilegítima na ação indenizatória fundada no §6º, sem excluir eventual ação regressiva.",
+            "Incorreta. A União não responde automaticamente por todo agente público; no caso, o vínculo funcional é municipal e a pessoa jurídica responsável é o Município.",
+            "Correta. A vítima deve demandar o Município, demonstrados os pressupostos da responsabilidade; assegura-se regresso contra o agente quando comprovado dolo ou culpa."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 37 §6º; STF RE 1027633 Tema 940. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        },
+        {
+          "id": "Q-CONST-13-001-02",
+          "optionComments": [
+            "Incorreta. A decisão não determina conversão automática dos vínculos existentes; seus efeitos prospectivos preservam o regime dos servidores já admitidos, nos termos do julgamento.",
+            "Incorreta. A flexibilização do regime jurídico não extingue a regra do concurso para cargo ou emprego público; livre nomeação é exceção constitucional específica.",
+            "Incorreta. A ADI 2135 validou a alteração constitucional que afastou obrigatoriedade de regime único, sem impor extinção dos estatutos ou adoção universal da CLT.",
+            "Correta. Permanece a exigência de concurso prévio para investidura em cargo ou emprego público, ressalvadas hipóteses constitucionais; a decisão sobre regime jurídico não altera o art. 37 II."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF arts. 37 II e 39; STF ADI 2135. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        },
+        {
+          "id": "Q-CONST-13-003-02",
+          "optionComments": [
+            "Incorreta. O prazo constitucional é de três anos de efetivo exercício, não cinco, e a avaliação especial não pode ser exclusivamente informal.",
+            "Incorreta. Dois anos não atende à regra atual de estabilidade; a avaliação especial de desempenho é obrigatória, não facultativa.",
+            "Correta. Servidor nomeado para cargo efetivo mediante concurso adquire estabilidade após três anos de efetivo exercício e avaliação especial por comissão instituída para essa finalidade.",
+            "Incorreta. O prazo de três anos está correto, mas avaliação periódica não substitui a avaliação especial prevista como condição de aquisição da estabilidade."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 41 caput e §4º. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        },
+        {
+          "id": "Q-CONST-13-004-04",
+          "optionComments": [
+            "Incorreta. A estabilidade não depende de votação parlamentar: a Constituição exige avaliação especial de desempenho por comissão constituída para essa finalidade.",
+            "Incorreta. Avaliação periódica de desempenho é instituto distinto, relacionado inclusive à perda do cargo nas condições constitucionais; não substitui a avaliação especial de ingresso na estabilidade.",
+            "Correta. O §4º estabelece avaliação especial por comissão própria como condição de aquisição da estabilidade; a questão se limita ao requisito textual, não às consequências judiciais da omissão administrativa.",
+            "Incorreta. Novo concurso não é requisito de estabilidade do servidor já nomeado por concurso; o elemento ainda faltante descrito é a avaliação especial."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 41 §4º. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        },
+        {
+          "id": "Q-CONST-13-006-02",
+          "optionComments": [
+            "Incorreta. As idades de 57 e 60 estão corretas para a regra permanente, mas o tempo mínimo exigido de contribuição e exercício na atividade é 25 anos, não 15.",
+            "Correta. O §5º-A prevê 57 anos para mulher e 60 para homem, com mínimo de 25 anos de contribuição e exercício na respectiva atividade profissional; a emenda também contém regras transitórias próprias.",
+            "Incorreta. O patamar feminino permanente não é 55, e 15 anos não satisfazem o requisito especial de tempo contributivo e de atividade.",
+            "Incorreta. 62 e 65 correspondem a referências gerais de aposentadoria em determinados regimes, não às idades diferenciadas fixadas no §5º-A; apenas os 25 anos estão corretos."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 40 §5º-A; EC 140/2026 arts. 1º–3º. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        },
+        {
+          "id": "Q-CONST-13-006-04",
+          "optionComments": [
+            "Incorreta. A idade de 60 anos atende ao requisito etário masculino da regra especial; 65 não é a idade fixada no §5º-A.",
+            "Correta. O requisito de 25 anos de contribuição e exercício na atividade é cumulativo com a idade; 20 anos são insuficientes para a regra especificada no enunciado.",
+            "Incorreta. A EC 140 estabelece 25 anos na regra permanente, não 15; a idade atingida não dispensa o período profissional e contributivo.",
+            "Incorreta. A aposentadoria diferenciada exige o cumprimento conjunto das condições previstas; atingir a idade não assegura automaticamente o benefício."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 40 §5º-A; EC 140/2026. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        },
+        {
+          "id": "Q-CONST-13-007-04",
+          "optionComments": [
+            "Incorreta. Disponibilidade tem pressupostos próprios, como extinção do cargo de servidor estável; limitação funcional não implica disponibilidade automaticamente integral.",
+            "Incorreta. Recondução pode decorrer de reintegração do anterior ocupante; não é o instituto adequado para adaptação de atribuições em razão de limitação funcional.",
+            "Correta. Readaptação permite exercício de cargo com atribuições e responsabilidades compatíveis com limitação física ou mental, enquanto persistir, observada habilitação e escolaridade e mantida remuneração do cargo de origem.",
+            "Incorreta. Reintegração é retorno após invalidação da demissão; o caso não descreve demissão, mas limitação funcional e possibilidade de atribuições compatíveis."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 37 §13. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        },
+        {
+          "id": "Q-CONST-22-005-02",
+          "optionComments": [
+            "Incorreta. Pensão por morte é benefício previdenciário sujeito a requisitos, não a garantia assistencial expressa no art. 203 V.",
+            "Incorreta. O benefício assistencial não constitui aposentadoria integral nem depende de contribuição; exige vulnerabilidade segundo critérios legais, não mera idade.",
+            "Incorreta. O BPC não é assegurado a todo contribuinte: é prestação de assistência social independente de contribuição, vinculada aos requisitos de elegibilidade.",
+            "Correta. O art. 203 V garante benefício mensal de um salário mínimo à pessoa com deficiência ou idosa sem meios de prover manutenção própria ou familiar, na forma da lei; não é benefício previdenciário."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 203 V; Lei 8.742/1993 art. 20. Consulta em 13/12/2026; fontes no relatório AUT-024/025."
+        }
+      ]
     }
   ]
 }
