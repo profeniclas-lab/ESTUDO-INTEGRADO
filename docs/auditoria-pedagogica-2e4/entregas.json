@@ -3194,6 +3194,316 @@
           "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CE/RN art. 30, caput e § 4º; CF art. 41. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
         }
       ]
+    },
+    {
+      "lote": "AUT-022",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-23-003-04",
+          "optionComments": [
+            "Incorreta. Concurso é via de ingresso originário; invalidar demissão restabelece o vínculo anterior, não exige nova investidura por concurso.",
+            "Incorreta. Aposentadoria compulsória decorre de requisito etário e regime previdenciário, não da invalidação judicial da demissão.",
+            "Correta. Reintegração restabelece o servidor estável no cargo após invalidada a demissão. Se o ocupante da vaga for estável, aplicam-se recondução, aproveitamento ou disponibilidade conforme o §2º.",
+            "Incorreta. Exoneração sem retorno contradiz a consequência expressamente prevista para demissão invalidada; o vínculo deve ser restabelecido."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CE/RN art. 30 §2º; CF art. 41 §2º. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        },
+        {
+          "id": "Q-CONST-23-005-02",
+          "optionComments": [
+            "Incorreta. O presidente da Assembleia é corretamente apontado como primeiro chamado, mas o Vice sucede na vaga do Governador e o presidente do TJ é o segundo chamado.",
+            "Incorreta. A sucessão pelo Vice está correta; o art. 60 coloca o presidente da Assembleia antes do presidente do TJ, não depois.",
+            "Correta. O Vice sucede o Governador na vaga; em dupla falta, a ordem de exercício interino é presidente da Assembleia e, depois, presidente do TJ.",
+            "Incorreta. O presidente do TJ é o segundo chamado, mas o Vice não é o primeiro chamado na dupla falta: ele sucede na vacância isolada; a Assembleia vem primeiro na dupla falta."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CE/RN arts. 59–60. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        },
+        {
+          "id": "Q-CONST-23-005-04",
+          "optionComments": [
+            "Incorreta. A eleição por dupla vacância destina-se a completar o período dos antecessores, conforme art. 61 §3º, não a iniciar novo mandato integral.",
+            "Incorreta. O STF invalidou o §2º do art. 61 na ADI 7085 por suprimir a eleição; o presidente da ALRN exerce a chefia apenas interinamente até a escolha.",
+            "Incorreta. O presidente do TJ pode ser chamado ao exercício provisório segundo a ordem constitucional; não lhe compete escolher definitivamente os sucessores sem eleição pela Assembleia.",
+            "Correta. Na dupla vacância não eleitoral a partir do terceiro ano, inclusive no último, há exercício interino pela linha do art. 60 e eleição indireta pela ALRN em até 30 dias da última vaga, conforme a disciplina estadual posterior à ADI 7085."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CE/RN arts. 60–61; ADI 7085; Lei RN 12.650/2026; Res. 212/2026. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        },
+        {
+          "id": "Q-CONST-23-006-04",
+          "optionComments": [
+            "Incorreta. A Assembleia exerce funções legislativas e fiscalizatórias; não é órgão judicial competente para julgar originariamente ADI estadual contra lei municipal.",
+            "Incorreta. A PGE exerce representação e consultoria jurídica estadual e pode atuar no processo conforme a disciplina pertinente, mas não julga a ADI.",
+            "Incorreta. O TCE realiza controle externo contábil, financeiro e orçamentário; não detém competência jurisdicional abstrata do art. 71 I b.",
+            "Correta. O TJRN processa e julga originariamente ADI contra lei ou ato normativo estadual ou municipal em face da Constituição estadual, inclusive pedido cautelar."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CE/RN art. 71 I b; CF art. 125 §2º. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        },
+        {
+          "id": "Q-CONST-23-007-02",
+          "optionComments": [
+            "Correta. O Tribunal tem sete conselheiros: quatro escolhidos pela Assembleia e três pelo Governador com aprovação parlamentar, observadas as reservas constitucionais.",
+            "Incorreta. A Assembleia escolhe quatro, mas a composição do TCE/RN é de sete, não nove; a primeira lacuna invalida a alternativa.",
+            "Incorreta. Onze não é a composição do TCE estadual e a Presidência da República não escolhe seus conselheiros; trata-se de atribuições estaduais.",
+            "Incorreta. Sete é o total correto, porém quatro escolhas pertencem à Assembleia Legislativa estadual, não à Câmara dos Deputados federal."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CE/RN art. 56 §§1º–2º; CF art. 75. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        },
+        {
+          "id": "Q-CONST-07-001-02",
+          "optionComments": [
+            "Incorreta. A filiação brasileira é justamente o vínculo que permite a incidência da alínea c; renunciar a ela não é requisito constitucional.",
+            "Incorreta. A opção é ato da pessoa interessada, observado o procedimento aplicável; não depende de autorização do Congresso Nacional.",
+            "Correta. Há duas vias na alínea c: registro em repartição brasileira competente ou residência no Brasil seguida de opção pela nacionalidade brasileira, em qualquer tempo após a maioridade.",
+            "Incorreta. Naturalização extraordinária é forma derivada do inciso II b, distinta da nacionalidade originária do filho de brasileiro prevista na alínea c."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 12 I c. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        },
+        {
+          "id": "Q-CONST-07-001-04",
+          "optionComments": [
+            "Correta. I e III são verdadeiras: a via de residência exige opção depois da maioridade, enquanto o registro competente constitui via alternativa. II ignora as hipóteses de nascimento no exterior.",
+            "Incorreta. III é verdadeira, mas II é falsa porque o nascimento no exterior não impede nacionalidade originária quando cumpridos os requisitos das alíneas b ou c; I foi omitida.",
+            "Incorreta. I é verdadeira, porém II é falsa: a Constituição prevê brasileiros natos nascidos no exterior. III também é verdadeira, pois admite registro em repartição competente.",
+            "Incorreta. II isoladamente é falsa: o lugar do nascimento não é critério exclusivo de nacionalidade originária; filiação e os requisitos específicos também importam."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 12 I b–c. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        },
+        {
+          "id": "Q-CONST-07-002-04",
+          "optionComments": [
+            "Incorreta. II é verdadeira, mas I confunde igualdade de direitos de português residente, sob reciprocidade, com aquisição de nacionalidade. III também é verdadeira.",
+            "Incorreta. III é verdadeira, mas I é falsa porque o regime de igualdade do §1º não opera naturalização automática; II foi omitida indevidamente.",
+            "Incorreta. I isoladamente é falsa: equiparação de direitos, ressalvados os casos constitucionais, não converte automaticamente o português em brasileiro naturalizado.",
+            "Correta. II e III procedem: a naturalização extraordinária alcança estrangeiros de qualquer nacionalidade com residência ininterrupta superior a quinze anos, sem condenação penal e mediante requerimento. I é falsa."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 12 II b e §1º. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        },
+        {
+          "id": "Q-CONST-07-003-03",
+          "optionComments": [
+            "Incorreta. I é verdadeira, mas III viola a regra que reserva à própria Constituição as distinções entre natos e naturalizados; II também é correta.",
+            "Incorreta. II é verdadeira, mas III é falsa: conveniência do legislador ordinário não permite criar distinções sem previsão constitucional. I foi omitida.",
+            "Incorreta. III isoladamente é falsa, pois o art. 12 §2º proíbe distinções legislativas além das constitucionais; os regimes de extradição dos brasileiros são definidos pela CF.",
+            "Correta. I e II são verdadeiras: nato não é extraditado; naturalizado pode sê-lo por crime comum anterior à naturalização ou comprovado envolvimento com tráfico ilícito de entorpecentes e drogas afins, na forma da lei. III é falsa."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 5º LI; art. 12 §2º. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        },
+        {
+          "id": "Q-CONST-07-004-03",
+          "optionComments": [
+            "Incorreta. I é verdadeira, mas II generaliza requisito da presidência do Senado para todos os senadores. III também é verdadeira.",
+            "Incorreta. II isoladamente é falsa: senador pode ser naturalizado se preencher os requisitos de elegibilidade, mas a presidência da Casa é reservada a nato.",
+            "Correta. I e III constam do rol constitucional de cargos privativos de brasileiro nato: presidente do Senado e oficial das Forças Armadas. II confunde cargo de senador com a presidência.",
+            "Incorreta. III é verdadeira, mas II é falsa porque a exigência de nacionalidade originária não abrange todos os membros do Senado; I foi indevidamente omitida."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 12 §3º III e VI. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        },
+        {
+          "id": "Q-CONST-07-005-03",
+          "optionComments": [
+            "Incorreta. I é falsa: a EC 131 eliminou a mera aquisição de outra nacionalidade como motivo de perda da brasileira; preserva hipóteses específicas de perda.",
+            "Correta. II e III são verdadeiras: fraude relacionada à naturalização pode motivar cancelamento judicial, e pedido expresso perante autoridade competente pode motivar perda, salvo risco de apatridia. I reflete regra superada.",
+            "Incorreta. II é verdadeira, mas I é falsa após a EC 131; adquirir outra nacionalidade não acarreta perda automática. III foi omitida.",
+            "Incorreta. III é verdadeira, mas I é falsa pela supressão da hipótese de perda por mera aquisição de nacionalidade estrangeira; II também deveria integrar a resposta."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 12 §4º; EC 131/2023. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        },
+        {
+          "id": "Q-CONST-07-005-04",
+          "optionComments": [
+            "Correta. O §5º admite reaquisição da nacionalidade brasileira originária após renúncia nos termos do §4º II, observadas as condições e o procedimento legais.",
+            "Incorreta. A proibição absoluta contraria o §5º, que expressamente preserva a possibilidade de reaquisição da nacionalidade originária.",
+            "Incorreta. A reaquisição não é necessariamente automática: a Constituição remete à disciplina legal, de modo que o interessado deve observar os requisitos aplicáveis.",
+            "Incorreta. O retorno não se limita à naturalização derivada: o §5º permite readquirir a nacionalidade originária anteriormente renunciada."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 12 §5º; EC 131/2023. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        },
+        {
+          "id": "Q-CONST-07-006-03",
+          "optionComments": [
+            "Correta. I e II são verdadeiras, pois estados e DF podem ter símbolos próprios. III é falsa: a mesma faculdade constitucional estende-se aos municípios.",
+            "Incorreta. I é verdadeira, mas III nega faculdade expressa dos municípios. II também é verdadeira, pois o DF pode ter símbolos próprios.",
+            "Incorreta. II é verdadeira, mas III contraria o §2º, que abrange municípios, e I foi omitida embora estados também possam adotar símbolos.",
+            "Incorreta. III isoladamente é falsa: a adoção de símbolos locais é permitida para estados, DF e municípios, sem substituir os símbolos da República."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 13 §§1º–2º. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        },
+        {
+          "id": "Q-CONST-20-002-02",
+          "optionComments": [
+            "Incorreta. Debate sobre conveniência de projeto integra a elaboração legislativa, não julgamento judicial de norma já existente.",
+            "Correta. ADI julgada pelo STF contra lei estadual promulgada é controle judicial concentrado posterior à formação da norma, portanto repressivo.",
+            "Incorreta. A análise de projeto pela CCJ é controle preventivo legislativo de constitucionalidade, anterior à formação da lei.",
+            "Incorreta. Veto jurídico por inconstitucionalidade é controle preventivo pelo Executivo na fase de sanção, não controle repressivo judicial."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF arts. 66 §1º, 102 I a. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        },
+        {
+          "id": "Q-CONST-20-002-04",
+          "optionComments": [
+            "Incorreta. O STF admite excepcional MS de parlamentar para proteger observância de regras constitucionais do processo legislativo; não cabe negar toda possibilidade de controle judicial preventivo.",
+            "Correta. MS 32033 afasta controle judicial preventivo material genérico de projeto de lei ordinária; admite controle excepcional ligado à violação de normas constitucionais do processo legislativo, ausente no caso.",
+            "Incorreta. Parlamentar individual não tem legitimidade universal para ADI: art. 103 enumera legitimados, e projeto ainda não é lei impugnável nessa via.",
+            "Incorreta. Projeto em tramitação ainda está em formação; controle repressivo judicial pressupõe ato normativo formado, observados os requisitos da via escolhida."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. STF MS 32033; CF arts. 59–69. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-023",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-20-003-02",
+          "optionComments": [
+            "Incorreta. Três quintos refere-se ao rito de emenda constitucional, não ao quórum de declaração judicial de inconstitucionalidade, que incide sobre membros do tribunal ou órgão especial.",
+            "Incorreta. A reserva de plenário não exige unanimidade; basta maioria absoluta dos membros do plenário ou órgão especial, nos termos do art. 97.",
+            "Correta. Maioria absoluta corresponde a mais da metade do total de membros, não apenas dos presentes; a declaração de inconstitucionalidade por tribunal observa a reserva de plenário.",
+            "Incorreta. Maioria simples de turma não atende ao art. 97; a SV 10 também impede contornar a reserva afastando incidência da norma por fundamento constitucional, ressalvadas hipóteses de precedente aplicável."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 97; STF SV 10. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        },
+        {
+          "id": "Q-CONST-20-005-01",
+          "optionComments": [
+            "Correta. ADO combate omissão total ou parcial relacionada a dever constitucional de agir, buscando efetividade do comando constitucional. Reconhecida a omissão, aplicam-se as providências constitucionais e legais pertinentes.",
+            "Incorreta. Negar essa finalidade confundiria ADO com controle de norma comissiva. O objeto específico é a omissão inconstitucional, não qualquer atraso ou inércia administrativa sem dever constitucional."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 103 §2º; Lei 9.868 arts. 12-A–12-H. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        },
+        {
+          "id": "Q-CONST-20-005-02",
+          "optionComments": [
+            "Incorreta. ADPF pode abranger atos do poder público e controvérsias sobre normas federais, estaduais ou municipais, inclusive anteriores à CF; não se limita a lei federal posterior.",
+            "Incorreta. A legitimidade ativa é definida pelo art. 2º, I, da Lei 9.882 em remissão aos legitimados da ADI, não por assinatura de toda a população.",
+            "Incorreta. O quórum de aprovação da norma não é requisito específico de cabimento de ADPF; interessa a lesão a preceito fundamental e a subsidiariedade.",
+            "Correta. O art. 4º §1º exige inexistência de outro meio eficaz de sanar a lesividade; examina-se a efetividade da via alternativa para resolver a controvérsia constitucional, não a mera existência de qualquer ação."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. Lei 9.882/1999 arts. 1º e 4º §1º. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        },
+        {
+          "id": "Q-CONST-20-006-02",
+          "optionComments": [
+            "Incorreta. Maioria absoluta é quórum de declaração de inconstitucionalidade; a modulação pelo STF exige maioria qualificada de dois terços e fundamento legal específico.",
+            "Incorreta. Maioria simples dos presentes não atende ao art. 27, que calcula dois terços sobre os membros do STF, não sobre os votantes presentes.",
+            "Correta. A modulação requer dois terços dos membros do STF e razões de segurança jurídica ou excepcional interesse social; em composição de onze, são necessários oito votos.",
+            "Incorreta. Unanimidade não é necessária: oito votos em onze satisfazem o quórum de dois terços, desde que presente a justificativa legal."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. Lei 9.868/1999 art. 27. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        },
+        {
+          "id": "Q-CONST-20-006-04",
+          "optionComments": [
+            "Incorreta. Sete votos não bastam para modular (mínimo oito); seis votos, contudo, atingem maioria absoluta de onze para declarar inconstitucionalidade.",
+            "Incorreta. Oito votos são exigidos para modulação, não para declaração. Com onze presentes, seis votos atingem o quórum decisório da declaração.",
+            "Incorreta. A declaração exige seis votos, mas modulação tem quórum qualificado de dois terços; sete não satisfazem os oito necessários.",
+            "Correta. Seis dos onze ministros satisfazem a maioria absoluta para declaração; dois terços de onze exigem arredondamento ao inteiro superior, oito, de modo que sete votos não aprovam a modulação."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. Lei 9.868/1999 arts. 22–23 e 27. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        },
+        {
+          "id": "Q-CONST-20-007-04",
+          "optionComments": [
+            "Correta. O Tema 484 admite controle abstrato de lei municipal pelo TJ tendo como parâmetro norma da CF de reprodução obrigatória pelos estados; a natureza federal do parâmetro não elimina essa competência.",
+            "Incorreta. A ADI originária do STF do art. 102 I a não abrange lei municipal; eventual controle por outras vias, inclusive ADPF se cabível, não equivale a ADI federal genérica.",
+            "Incorreta. A vedação absoluta contraria o Tema 484: normas federais de reprodução obrigatória podem servir de parâmetro ao controle abstrato estadual de lei municipal.",
+            "Incorreta. A Câmara pode apreciar validade no âmbito legislativo, mas não detém exclusividade; controle judicial abstrato estadual cabe ao TJ nas condições constitucionais."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 125 §2º; STF RE 650898 Tema 484. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        },
+        {
+          "id": "Q-CONST-06-001-03",
+          "optionComments": [
+            "Incorreta. I é verdadeira, mas III é falsa: renda básica familiar tem requisitos definidos em lei e deve observar legislação fiscal e orçamentária. II também é verdadeira.",
+            "Incorreta. III isoladamente é falsa porque a previsão constitucional não elimina requisitos legais nem a disciplina fiscal; I e II são direitos expressamente previstos.",
+            "Correta. I e II são verdadeiras: transporte integra o catálogo social e o parágrafo único assegura renda básica familiar a brasileiro em vulnerabilidade social, nos termos legais. III é falsa.",
+            "Incorreta. II é verdadeira, mas III é falsa: a legislação determina normas de acesso e requisitos e deve observar o regime fiscal e orçamentário. I foi indevidamente excluída."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 6º; EC 90/2015; EC 114/2021. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        },
+        {
+          "id": "Q-CONST-06-001-04",
+          "optionComments": [
+            "Incorreta. A previsão não estabelece pagamento indistinto e automático a qualquer pessoa: a proteção se dirige ao brasileiro em vulnerabilidade social, com critérios legais.",
+            "Correta. O direito tem fundamento expresso no parágrafo único do art. 6º. Necessidade de regulamentação e observância fiscal não eliminam sua natureza constitucional.",
+            "Incorreta. Direitos sociais vinculam o poder público, embora sua concretização possa exigir normas e políticas; a dependência de lei não torna inexistente o direito.",
+            "Incorreta. O fundamento é federal e constitucional, não exclusivamente municipal; programas locais não substituem a garantia do art. 6º."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 6º parágrafo único; EC 114/2021. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        },
+        {
+          "id": "Q-CONST-06-002-02",
+          "optionComments": [
+            "Incorreta. A antiga referência de 44 horas não é o primeiro patamar da transição criada pela emenda; esta estabelece 42 horas antes do limite definitivo de 40.",
+            "Incorreta. A ordem foi invertida: a emenda prevê redução progressiva para 42 horas após dois meses da publicação e para 40 um ano depois do término desse primeiro prazo.",
+            "Correta. A EC 141 de 16/10/2026 estabelece 42 horas semanais dois meses após publicação e 40 horas um ano depois desse marco. Em 13/12/2026 o primeiro prazo ainda não transcorreu; há regimes específicos.",
+            "Incorreta. A emenda não fixa 38 horas como limite final geral: o patamar final é 40, precedido pelo de 42, sem redução salarial decorrente da transição."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. EC 141/2026 arts. 1º, 4º, 6º e 10. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        },
+        {
+          "id": "Q-CONST-06-002-04",
+          "optionComments": [
+            "Correta. I e III são verdadeiras: adicional de hora extraordinária de pelo menos 50% e férias remuneradas com acréscimo mínimo de um terço. II contraria a proibição expressa de redução salarial pela emenda.",
+            "Incorreta. I é verdadeira, mas II é falsa porque a redução de jornada em cumprimento à EC 141 não pode acarretar diminuição salarial nominal nem proporcional; III foi omitida.",
+            "Incorreta. III é verdadeira, mas II viola a irredutibilidade salarial específica da transição, inclusive dos pisos. I também é verdadeira pelo inciso XVI.",
+            "Incorreta. II isoladamente é falsa: a EC 141 preserva os salários na redução de jornada que determina; não autoriza diminuir remuneração proporcionalmente."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 7º XVI–XVII; EC 141/2026 art. 2º. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        },
+        {
+          "id": "Q-CONST-06-003-03",
+          "optionComments": [
+            "Correta. I e III são verdadeiras: a EC 72 ampliou direitos domésticos, alguns dependentes das condições legais, como FGTS e seguro-desemprego. II ignora o rol específico constitucional.",
+            "Incorreta. III é verdadeira, mas II é falsa porque a Constituição enumera direitos domésticos e distingue aqueles sujeitos a condições legais; I também é verdadeira.",
+            "Incorreta. I é verdadeira, porém II confunde o regime doméstico com aplicação automática de todo inciso do art. 7º; III foi omitida apesar da ampliação de direitos pela EC 72.",
+            "Incorreta. II isoladamente é falsa: o regime constitucional doméstico tem extensão expressa e condições próprias; não basta aplicar indistintamente todos os direitos do caput."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 7º §1º (antigo parágrafo único); EC 72/2013; LC 150/2015. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        },
+        {
+          "id": "Q-CONST-06-005-03",
+          "optionComments": [
+            "Incorreta. I foi negada indevidamente, pois a lei define serviços essenciais e disciplina necessidades inadiáveis. II é falsa e III verdadeira pela autonomia dos trabalhadores.",
+            "Incorreta. I é verdadeira, II é falsa porque abusos sujeitam responsáveis às penas da lei, e III é verdadeira: a oportunidade da greve cabe aos trabalhadores. A sequência inverte as três.",
+            "Correta. I e III são verdadeiras: a lei define atividades essenciais e os trabalhadores decidem oportunidade e interesses defendidos pela greve. II é falsa porque abusos têm consequências legais.",
+            "Incorreta. I é verdadeira, mas II contraria o §2º, que prevê responsabilização por abusos, e III foi negada indevidamente apesar da decisão de oportunidade atribuída aos trabalhadores."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 9º caput e §§1º–2º. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        },
+        {
+          "id": "Q-CONST-06-005-04",
+          "optionComments": [
+            "Incorreta. O art. 9º não exige autorização prévia de toda greve privada; o exercício observa requisitos legais e necessidades inadiáveis em serviços essenciais.",
+            "Correta. A greve de servidores civis tem disciplina constitucional própria no art. 37 VII. O STF determinou aplicação da Lei 7.783/1989 no que couber, com adaptações à continuidade do serviço; não há identidade automática com a greve privada.",
+            "Incorreta. O art. 37 VII reconhece expressamente greve de servidores civis, exercida nos termos e limites legais; a ausência de regulamentação específica não elimina a previsão constitucional.",
+            "Incorreta. A Constituição veda greve aos militares, inclusive estaduais por remissão constitucional; não admite exercício irrestrito por essa categoria."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF arts. 9º, 37 VII, 42 §1º e 142 §3º IV; STF MI 670/708/712. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        },
+        {
+          "id": "Q-CONST-18-001-04",
+          "optionComments": [
+            "Correta. A organização judiciária e a iniciativa reservada aos tribunais devem ser examinadas à luz do art. 96 II e do art. 125 §1º; a inobservância pode configurar vício formal de iniciativa.",
+            "Incorreta. O CNJ exerce controle administrativo, financeiro e disciplinar nos limites constitucionais; não promulga diretamente lei estadual de organização judiciária.",
+            "Incorreta. O art. 70 disciplina fiscalização contábil, financeira e orçamentária; não atribui ao TCU iniciativa geral de lei sobre organização de tribunal estadual.",
+            "Incorreta. A iniciativa do Executivo não substitui competência reservada constitucionalmente ao Judiciário; deve-se observar o titular da iniciativa para a matéria específica."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 96 II e art. 125 §1º. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        },
+        {
+          "id": "Q-CONST-18-002-02",
+          "optionComments": [
+            "Incorreta. A vitaliciedade no primeiro grau exige dois anos, não três; a estabilidade do servidor efetivo concursado exige três anos e avaliação especial, não dois.",
+            "Incorreta. Cinco anos não corresponde à vitaliciedade judicial; embora três anos seja o prazo de estabilidade, a avaliação especial é condição obrigatória.",
+            "Incorreta. Dois anos é o prazo correto da vitaliciedade no primeiro grau, mas estabilidade exige três anos de efetivo exercício, além da avaliação especial.",
+            "Correta. No primeiro grau, a vitaliciedade é adquirida após dois anos de exercício; a estabilidade do servidor efetivo nomeado por concurso exige três anos de efetivo exercício e avaliação especial de desempenho."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF arts. 95 I e 41 caput e §4º. Consulta em 13/12/2026; fontes no relatório AUT-022/023."
+        }
+      ]
     }
   ]
 }
