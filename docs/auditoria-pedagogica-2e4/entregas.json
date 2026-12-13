@@ -2882,6 +2882,318 @@
           "notaEditorial": "Análise individual de cada proposição e alternativa; gabarito e fundamento preservados. Referências: Lei 13.146/2015, art. 3º; Lei 13.460/2017, art. 5º. Fontes consultadas em 13/12/2026 no relatório AUT-018/019."
         }
       ]
+    },
+    {
+      "lote": "AUT-020",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-04-001-02",
+          "optionComments": [
+            "Incorreta. A igualdade constitucional não depende de origem social; o caput assegura igualdade perante a lei e o inciso III trata de outra garantia.",
+            "Correta. O inciso III protege a integridade e a dignidade da pessoa, proibindo tortura e tratamento desumano ou degradante, inclusive na atuação estatal.",
+            "Incorreta. Punições coletivas não são autorizadas pelo inciso III; a individualização e a pessoalidade da pena são protegidas pelos incisos XLV e XLVI.",
+            "Incorreta. Direitos fundamentais limitam o poder e protegem seus titulares; o inciso III não atribui monopólio de direitos a entidades privadas."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 5º, caput e III. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        },
+        {
+          "id": "Q-CONST-04-001-03",
+          "optionComments": [
+            "Correta. I e II procedem: igualdade formal rejeita distinções arbitrárias, e igualdade material admite medidas proporcionais que removam barreiras, como acessibilidade.",
+            "Incorreta. II é válida, mas III é falsa: diferenciações com finalidade legítima e justificativa proporcional podem concretizar igualdade em vez de violá-la.",
+            "Incorreta. I é válida, porém III confunde distinção justificada com discriminação arbitrária; omite II, que reconhece instrumentos de igualdade material.",
+            "Incorreta. III isoladamente é falsa: nem toda diferença de tratamento viola igualdade. I e II expressam dimensões complementares do princípio."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 5º, caput; arts. 227 § 2º e 244. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        },
+        {
+          "id": "Q-CONST-04-002-03",
+          "optionComments": [
+            "Incorreta. I é válida, mas II é falsa: a crença isoladamente não autoriza retirar direitos. A assistência religiosa em internação coletiva é garantida na forma legal.",
+            "Incorreta. III é válida, mas II é falsa: a exceção do inciso VIII exige invocar convicção para eximir-se de obrigação geral e recusar prestação alternativa legalmente fixada.",
+            "Incorreta. II é falsa porque a proteção à liberdade de consciência impede privação de direitos por mera crença. A exceção possui requisitos cumulativos.",
+            "Correta. I corresponde ao inciso VII e III ao VIII: assistência religiosa é protegida; a exceção à escusa de consciência envolve recusar obrigação geral e alternativa prevista em lei."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 5º, VI–VIII. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        },
+        {
+          "id": "Q-CONST-04-003-02",
+          "optionComments": [
+            "Incorreta. Interesse administrativo genérico não integra as hipóteses constitucionais de ingresso sem consentimento; ordem judicial, quando necessária, tem limite diurno.",
+            "Incorreta. Curiosidade da autoridade não constitui flagrante, desastre, socorro nem determinação judicial; a intimidade domiciliar impede entrada arbitrária.",
+            "Incorreta. Denúncia vaga não autoriza automaticamente entrada forçada; se a justificativa for flagrante, exigem-se razões concretas nos termos do Tema 280.",
+            "Correta. Prestar socorro é exceção expressa à inviolabilidade da casa, inclusive à noite, diante de necessidade efetiva de auxílio, independentemente de mandado."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 5º, XI; STF Tema 280. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        },
+        {
+          "id": "Q-CONST-04-003-03",
+          "optionComments": [
+            "Incorreta. I foi indevidamente negada: o inciso LXXIX garante proteção de dados pessoais, inclusive digitais. II é falsa pelo limite diurno da ordem judicial; III é verdadeira.",
+            "Incorreta. I é verdadeira desde a EC 115/2022; II é falsa, pois a ordem judicial de ingresso domiciliar é prevista durante o dia. III identifica corretamente a finalidade penal da interceptação.",
+            "Correta. I é verdadeira pela inclusão expressa da proteção de dados; II é falsa pelo limite diurno da ordem judicial; III é verdadeira, pois a ressalva telefônica exige ordem judicial e finalidade criminal nos termos legais.",
+            "Incorreta. II foi aceita indevidamente, pois o mandado domiciliar não autoriza qualquer horário pela literalidade constitucional; III foi negada, apesar da ressalva penal expressa do inciso XII."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 5º, XI, XII e LXXIX; EC 115/2022. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        },
+        {
+          "id": "Q-CONST-04-003-04",
+          "optionComments": [
+            "Incorreta. Ser agente público não afasta a garantia domiciliar; a licitude do ingresso por flagrante exige elementos objetivos prévios que indiquem a ocorrência do delito dentro da casa.",
+            "Correta. O Tema 280 admite ingresso forçado sem mandado, inclusive noturno, se existirem razões concretas de flagrante, posteriormente justificadas; a mera alegação vaga não satisfaz o requisito.",
+            "Incorreta. A prestação efetiva de socorro é exceção expressa do inciso XI, inclusive à noite; não se confunde com entrada fundada em flagrante sem razões concretas.",
+            "Incorreta. Suspeita genérica não é fundamento suficiente. A localização posterior de prova não sana, por si, a ausência de razões anteriores ao ingresso."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 5º, XI; STF RE 603616, Tema 280. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        },
+        {
+          "id": "Q-CONST-04-005-02",
+          "optionComments": [
+            "Incorreta. A reparação da requisição é ulterior, não prévia; a condição de existir dano está correta, mas o momento indicado contraria o inciso XXV.",
+            "Correta. A requisição permite uso de propriedade particular pela autoridade competente diante de perigo público iminente. A reparação é posterior e depende de dano.",
+            "Incorreta. A alternativa confunde requisição com a regra indenizatória da desapropriação: não há pagamento prévio obrigatório nem indenização incondicionada.",
+            "Incorreta. O momento posterior é correto, mas a Constituição condiciona a indenização à ocorrência de dano; o mero uso não implica necessariamente reparação."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 5º, XXV. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        },
+        {
+          "id": "Q-CONST-04-005-04",
+          "optionComments": [
+            "Incorreta. II é verdadeira, mas III erra o regime da requisição: pagamento apenas ulterior se houver dano. A alternativa também omite I, sobre função social.",
+            "Incorreta. I é verdadeira, mas III é falsa porque a requisição não pressupõe indenização prévia. II, omitida, descreve a regra geral da desapropriação.",
+            "Incorreta. III isoladamente é falsa: requisição e desapropriação têm regimes distintos. I e II descrevem a função social e a indenização ordinária da desapropriação.",
+            "Correta. I e II são verdadeiras: propriedade atende à função social e desapropriação tem, como regra, indenização justa, prévia e em dinheiro, ressalvadas exceções constitucionais. III confunde institutos."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 5º, XXII–XXV. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        },
+        {
+          "id": "Q-CONST-04-006-02",
+          "optionComments": [
+            "Correta. XXXV assegura acesso à apreciação judicial de lesão ou ameaça; XXXVI protege direito adquirido, ato jurídico perfeito e coisa julgada; XXXVII veda juízo ou tribunal de exceção.",
+            "Incorreta. XXXVII foi associado corretamente, mas XXXV não trata de direito adquirido e XXXVI não é a cláusula de inafastabilidade da jurisdição; as duas primeiras associações foram trocadas.",
+            "Incorreta. XXXVI está corretamente relacionado à proteção de situações jurídicas consolidadas. XXXV trata de acesso judicial e XXXVII da vedação de tribunal de exceção, não o contrário.",
+            "Incorreta. XXXV está correto, mas XXXVI protege situações consolidadas, enquanto XXXVII impede a criação de tribunal de exceção; os dois últimos itens foram invertidos."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 5º, XXXV–XXXVII. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        },
+        {
+          "id": "Q-CONST-04-006-03",
+          "optionComments": [
+            "Incorreta. O inciso LV assegura contraditório e ampla defesa também a litigantes em processo administrativo e acusados em geral; não exige aguardar ação judicial.",
+            "Incorreta. A autonomia para definir procedimentos está subordinada ao devido processo legal e às garantias constitucionais, especialmente quando o processo pode impor sanção.",
+            "Incorreta. A duração razoável do processo (LXXVIII) e o contraditório (LV) são garantias cumulativas; rapidez não autoriza negar oportunidade de contestação.",
+            "Correta. O processo sancionador administrativo deve assegurar ciência, oportunidade de contestar e meios de defesa pertinentes; o inciso LV não restringe a garantia ao Judiciário."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 5º, LIV e LV. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        },
+        {
+          "id": "Q-CONST-04-006-04",
+          "optionComments": [
+            "Incorreta. II é verdadeira, mas III viola a proibição de tribunal de exceção, que não admite ressalva por repercussão pública; I também deveria ser incluída.",
+            "Incorreta. III isoladamente é falsa: repercussão do caso não permite órgão julgador excepcional. I e II enunciam garantias de acesso e duração razoável.",
+            "Correta. I e II são verdadeiras: a tutela judicial alcança ameaça e lesão, e duração razoável se aplica também à via administrativa. III contraria a vedação constitucional de tribunal de exceção.",
+            "Incorreta. I é verdadeira, mas III é falsa por proibir-se tribunal de exceção. II foi omitida indevidamente, apesar da aplicação expressa ao processo administrativo."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 5º, XXXV, XXXVII e LXXVIII. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        },
+        {
+          "id": "Q-CONST-04-007-03",
+          "optionComments": [
+            "Incorreta. II é verdadeira, mas I confunde pena pessoal com efeitos patrimoniais: reparação de dano e perdimento podem alcançar sucessores nos limites legais do patrimônio transferido; prisão não.",
+            "Incorreta. I isoladamente é falsa: privação de liberdade não se transmite a herdeiros. A ressalva patrimonial do XLV não autoriza cumprir pena corporal de terceiro.",
+            "Correta. II reproduz a garantia de presunção de não culpabilidade até condenação penal definitiva e III a inadmissibilidade de prova ilícita. I é falsa pela pessoalidade da pena.",
+            "Incorreta. III é verdadeira, mas I é falsa porque prisão não se transmite aos sucessores; II, omitida, expressa a garantia do inciso LVII."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 5º, XLV, LVI e LVII. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        },
+        {
+          "id": "Q-CONST-04-008-03",
+          "optionComments": [
+            "Incorreta. III é falsa: petição aos poderes públicos em defesa de direitos ou contra ilegalidade ou abuso independe de taxa; I e II são compatíveis com a Constituição.",
+            "Correta. I e II são verdadeiras: o sigilo da fonte é resguardado quando necessário à atividade profissional e o acesso à informação tem ressalva de sigilo imprescindível à segurança da sociedade e do Estado.",
+            "Incorreta. II é verdadeira, mas III contraria a gratuidade constitucional do direito de petição; omite I, que trata da proteção profissional da fonte.",
+            "Incorreta. I é verdadeira, mas III é falsa pela independência de taxa do direito de petição; II foi omitida apesar da ressalva constitucional de segurança."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 5º, XIV, XXXIII e XXXIV a. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        },
+        {
+          "id": "Q-CONST-04-009-02",
+          "optionComments": [
+            "Incorreta. O rito exige duas votações em cada Casa e três quintos de seus membros, não votação única e maioria absoluta.",
+            "Correta. O § 3º exige dois turnos em cada Casa do Congresso e três quintos dos respectivos membros para conferir equivalência às emendas constitucionais aos tratados de direitos humanos.",
+            "Incorreta. Três quintos é o quórum correto, mas uma única votação em cada Casa não atende ao rito de dois turnos previsto no § 3º.",
+            "Incorreta. Dois turnos é o número correto, porém maioria simples não satisfaz o quórum qualificado de três quintos dos membros de cada Casa."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 5º, § 3º. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        },
+        {
+          "id": "Q-CONST-04-009-03",
+          "optionComments": [
+            "Correta. I e III são verdadeiras: aplicação imediata não exclui regulamentação necessária e o catálogo é aberto a outras garantias. II é falsa: equivalência a emenda depende de conteúdo de direitos humanos e rito qualificado.",
+            "Incorreta. I é válida, mas II generaliza indevidamente o § 3º. Tratados de direitos humanos incorporados pelo rito ordinário têm caráter supralegal segundo o STF, não equivalência automática a emenda.",
+            "Incorreta. III é verdadeira, mas II é falsa: tratados internacionais comuns não recebem automaticamente hierarquia constitucional. I, omitida, admite regulamentação compatível com eficácia imediata.",
+            "Incorreta. II é falsa isoladamente: nem todo tratado equivale a emenda; o § 3º prevê requisitos especiais. I e III são compatíveis com os §§ 1º e 2º."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 5º, §§ 1º–3º; STF RE 466343. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-021",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-05-001-03",
+          "optionComments": [
+            "Incorreta. Paciente foi corretamente associado, mas o HC preventivo tutela ameaça de coação; o liberatório busca cessar coação já concretizada. Os dois primeiros itens foram invertidos.",
+            "Incorreta. O HC liberatório foi corretamente associado à coação existente. Paciente é a pessoa protegida, não a ameaça, e o HC preventivo volta-se ao risco de coação.",
+            "Incorreta. HC preventivo corresponde à ameaça, mas HC liberatório combate coação existente; paciente é o titular da liberdade protegida. Os itens 2 e 3 estão invertidos.",
+            "Correta. Ameaça concreta à locomoção corresponde ao HC preventivo; coação ilegal já existente, ao liberatório; paciente é a pessoa em favor de quem se requer proteção."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 5º, LXVIII; CPP arts. 647, 654 e 660. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        },
+        {
+          "id": "Q-CONST-05-001-04",
+          "optionComments": [
+            "Incorreta. O Ministério Público pode impetrar HC, mas não detém exclusividade: o CPP permite impetração por qualquer pessoa em benefício próprio ou alheio.",
+            "Incorreta. A Constituição garante gratuidade do habeas corpus no inciso LXXVII; o ajuizamento não depende de recolhimento de taxa judicial prévia.",
+            "Correta. A legitimação ampla do art. 654 do CPP permite ao familiar impetrar HC em favor do paciente mesmo sem advogado, observados os requisitos processuais pertinentes.",
+            "Incorreta. Impetrante e paciente podem ser pessoas distintas; a pessoa cuja locomoção está ameaçada ou restringida não precisa formular pessoalmente o pedido."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 5º, LXVIII e LXXVII; CPP art. 654. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        },
+        {
+          "id": "Q-CONST-05-002-03",
+          "optionComments": [
+            "Incorreta. II é verdadeira, mas I erra a subsidiariedade: MS não é o remédio próprio para direito amparado por HC ou HD. A alternativa omite III.",
+            "Incorreta. II isoladamente é válida, pois ato abusivo de agente no exercício de atribuição pública pode ser objeto de MS, mas III também é verdadeira: fatos devem ser demonstráveis de plano.",
+            "Correta. II e III são verdadeiras: o ato ilegal ou abusivo em atribuição pública pode fundamentar MS, e direito líquido e certo exige suporte fático demonstrável por prova pré-constituída. I é falsa.",
+            "Incorreta. III é verdadeira, mas I contraria o caráter residual do MS perante HC e HD. II, sobre exercício de atribuição pública, foi omitida indevidamente."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 5º, LXIX; Lei 12.016/2009 art. 1º. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        },
+        {
+          "id": "Q-CONST-05-003-02",
+          "optionComments": [
+            "Incorreta. Partido está corretamente associado à representação no Congresso, mas o requisito temporal pertence à associação, não ao MS individual; este tutela direito próprio ou de titular individualmente legitimado.",
+            "Incorreta. O MS individual foi corretamente associado. Partido exige representação no Congresso e a associação deve estar legalmente constituída e em funcionamento há pelo menos um ano; as duas primeiras relações foram trocadas.",
+            "Correta. Partido com representação no Congresso é legitimado coletivo; associação tem requisito de constituição e funcionamento mínimo de um ano; MS individual protege direito de titular individualmente legitimado.",
+            "Incorreta. Associação foi corretamente associada ao requisito anual, mas representação no Congresso é condição do partido; o item de direito individual corresponde ao MS individual."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 5º, LXIX–LXX; Lei 12.016/2009 arts. 1º e 21. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        },
+        {
+          "id": "Q-CONST-05-003-04",
+          "optionComments": [
+            "Correta. I e II são verdadeiras: o caráter coletivo não dispensa direito líquido e certo e sindicato tem legitimidade constitucional. III erra ao afastar a pertinência estatutária da associação.",
+            "Incorreta. II é verdadeira, mas III é falsa: a tutela coletiva associativa deve guardar relação com seus membros e finalidades estatutárias nos termos legais. I também deve ser incluída.",
+            "Incorreta. I é verdadeira, porém III contraria a exigência de pertinência com finalidades estatutárias; II foi indevidamente excluída apesar da legitimação sindical expressa.",
+            "Incorreta. I está correta, mas não é a única: o art. 5º, LXX, b, também legitima organização sindical para tutela coletiva nas condições constitucionais."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 5º, LXIX–LXX; Lei 12.016/2009 art. 21. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        },
+        {
+          "id": "Q-CONST-05-004-02",
+          "optionComments": [
+            "Incorreta. A impugnação por cidadão de ato lesivo aos bens constitucionalmente tutelados caracteriza ação popular, não suprimento de omissão normativa pelo MI.",
+            "Correta. A falta de regulamentação que inviabiliza exercício de direito, liberdade ou prerrogativa constitucional protegida é o pressuposto do MI, nos termos do inciso LXXI e da Lei 13.300/2016.",
+            "Incorreta. A obtenção de informação pessoal em registro governamental é matéria de habeas data, observados os requisitos legais, não de mandado de injunção.",
+            "Incorreta. Ameaça ilegal à liberdade de locomoção é objeto de habeas corpus preventivo; não pressupõe ausência de norma regulamentadora."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 5º, LXXI; Lei 13.300/2016 art. 2º. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        },
+        {
+          "id": "Q-CONST-05-004-03",
+          "optionComments": [
+            "Correta. I é verdadeira pela previsão de omissão total ou parcial; II é falsa porque existe MI coletivo; III é verdadeira porque a insuficiência normativa deve tornar inviável o exercício do direito tutelado.",
+            "Incorreta. I está correta, mas II ignora o MI coletivo previsto em lei; III foi negada embora a inviabilidade do exercício seja requisito constitucional.",
+            "Incorreta. II e III foram corretamente julgadas, mas I é verdadeira: regulamentação parcial insuficiente pode caracterizar omissão, quando inviabiliza o exercício protegido.",
+            "Incorreta. III é verdadeira, mas I também é verdadeira e II é falsa: a lei contempla omissão parcial e disciplina legitimados do MI coletivo."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. Lei 13.300/2016 arts. 2º e 12; CF art. 5º, LXXI. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        },
+        {
+          "id": "Q-CONST-05-005-02",
+          "optionComments": [
+            "Correta. A lei admite anotação de contestação ou explicação sobre dado verdadeiro, mas justificável e sob pendência judicial ou amigável, além de conhecimento e retificação de dados pessoais.",
+            "Incorreta. Desapropriação transfere compulsoriamente propriedade nas hipóteses legais e não constitui modalidade de tutela de dados pessoais pelo habeas data.",
+            "Incorreta. Sanção disciplinar é consequência de infração administrativa, não uma das finalidades do habeas data enumeradas no art. 7º.",
+            "Incorreta. Anular eleição não é finalidade do habeas data; o remédio diz respeito a informações relativas ao impetrante e às hipóteses de conhecimento, retificação e anotação."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. Lei 9.507/1997 art. 7º, III; CF art. 5º, LXXII. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        },
+        {
+          "id": "Q-CONST-05-006-02",
+          "optionComments": [
+            "Incorreta. A ação popular não se limita ao patrimônio financeiro federal; a Constituição alcança patrimônio público de entidades estatais, moralidade, meio ambiente e patrimônio histórico e cultural.",
+            "Incorreta. Liberdade de locomoção é objeto do habeas corpus; a ação popular protege os bens e interesses coletivos enumerados no inciso LXXIII.",
+            "Incorreta. Conhecimento de dado próprio em registro governamental ou público é matéria de habeas data, não o objeto exclusivo da ação popular.",
+            "Correta. O inciso LXXIII inclui expressamente patrimônio histórico e cultural, além de patrimônio público, moralidade administrativa e meio ambiente, na tutela contra atos lesivos."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 5º, LXXIII. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        },
+        {
+          "id": "Q-CONST-05-006-03",
+          "optionComments": [
+            "Incorreta. II é verdadeira, mas III é falsa: pessoa jurídica não tem legitimidade ativa para propor ação popular, conforme Súmula 365. I também deveria ser incluída.",
+            "Incorreta. III isoladamente é falsa, pois cidadania eleitoral é condição de pessoa física no exercício de direitos políticos; I e II descrevem objeto e regime de despesas.",
+            "Correta. I e II são verdadeiras: a moralidade administrativa é objeto autônomo de tutela e o autor fica isento de custas e sucumbência, salvo má-fé comprovada. III contraria a Súmula 365.",
+            "Incorreta. I é verdadeira, mas III é falsa porque pessoa jurídica não ostenta cidadania eleitoral; II foi omitida apesar da ressalva constitucional de má-fé."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 5º, LXXIII; STF Súmula 365. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        },
+        {
+          "id": "Q-CONST-05-007-03",
+          "optionComments": [
+            "Incorreta. I é verdadeira pela gratuidade expressa de HC e HD; II também é verdadeira pela regra da ação popular; III é falsa porque retificação de dado próprio é matéria de HD.",
+            "Correta. I e II são verdadeiras: HC e HD são gratuitos e a ação popular prevê isenção de custas e sucumbência, salvo má-fé comprovada. III é falsa porque MI trata de omissão regulamentadora.",
+            "Incorreta. I está correta, mas II foi negada indevidamente e III foi aceita apesar de confundir MI com o habeas data destinado à retificação de informações pessoais.",
+            "Incorreta. II e III foram corretamente avaliadas, porém I é verdadeira: o inciso LXXVII assegura a gratuidade de habeas corpus e habeas data."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CF art. 5º, LXXI–LXXIII e LXXVII. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        },
+        {
+          "id": "Q-CONST-23-001-02",
+          "optionComments": [
+            "Incorreta. A autonomia municipal é expressamente reconhecida; os municípios não estão sujeitos a subordinação irrestrita ao governador dentro da organização federativa.",
+            "Correta. O art. 1º, I, da CE/RN explicita a autonomia estadual e municipal como fundamento, compatível com a repartição constitucional de competências da Federação.",
+            "Incorreta. O RN tem autonomia federativa, não soberania internacional própria; a soberania pertence à República Federativa do Brasil, da qual o estado é parte integrante.",
+            "Incorreta. A separação de poderes impede supremacia geral do Executivo sobre o Legislativo; o fundamento específico estadual indicado no art. 1º, I, é a autonomia."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CE/RN art. 1º, I e art. 13; CF art. 18. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        },
+        {
+          "id": "Q-CONST-23-001-04",
+          "optionComments": [
+            "Correta. O § 3º do art. 12, incluído pela EC estadual 9/2013, proíbe fixar imagens de chefes de Poder ou presidentes de órgãos em repartições, reforçando a impessoalidade.",
+            "Incorreta. O art. 11 identifica Natal como capital estadual; não cria exceção à vedação de imagens de autoridades em repartições públicas na capital.",
+            "Incorreta. O art. 15 contém vedações ao Estado e aos Municípios, não uma permissão de preferência política na publicidade institucional. O art. 12, § 3º, disciplina diretamente as imagens.",
+            "Incorreta. O art. 13 organiza Estado e municípios autônomos, sem impor publicidade pessoal. A promoção individual de autoridade não decorre da autonomia administrativa."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CE/RN art. 12, § 3º; CF art. 37, § 1º. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        },
+        {
+          "id": "Q-CONST-23-002-04",
+          "optionComments": [
+            "Incorreta. Lei orgânica municipal organiza o município respectivo, mas não substitui o ato estadual exigido para agrupar municípios limítrofes em região metropolitana.",
+            "Correta. O art. 18, III, exige lei complementar estadual para instituir região metropolitana, visando integrar organização, planejamento e execução de funções de interesse comum.",
+            "Incorreta. A Constituição Federal já atribui essa competência aos estados no art. 25, § 3º; não exige emenda federal individual para cada região.",
+            "Incorreta. Decreto autônomo não substitui lei complementar estadual exigida pelo texto constitucional, ainda que possa haver atos posteriores de execução administrativa."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CE/RN art. 18, III; CF art. 25, § 3º. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        },
+        {
+          "id": "Q-CONST-23-003-02",
+          "optionComments": [
+            "Correta. A estabilidade exige três anos de efetivo exercício do servidor nomeado para cargo efetivo mediante concurso, além de avaliação especial por comissão instituída para esse fim.",
+            "Incorreta. Cinco anos não é o prazo constitucional. A avaliação periódica de desempenho é instituto distinto da avaliação especial exigida para adquirir estabilidade.",
+            "Incorreta. Dois anos não corresponde à regra vigente e a avaliação especial não é facultativa; ambas as lacunas contrariam o art. 30.",
+            "Incorreta. Três anos é correto, mas a chefia não pode dispensar a avaliação especial obrigatória prevista no § 4º, realizada por comissão própria."
+          ],
+          "notaEditorial": "Revisão individual de cada alternativa; gabarito e fundamento preservados. CE/RN art. 30, caput e § 4º; CF art. 41. Consulta em 13/12/2026; fontes no relatório AUT-020/021."
+        }
+      ]
     }
   ]
 }
