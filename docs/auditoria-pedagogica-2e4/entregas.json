@@ -7653,6 +7653,302 @@
           "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-054",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-18-001-03",
+          "optionComments": [
+            "Incorreta. II e III são verdadeiras, mas I atribui ao CNJ função jurisdicional recursal que não integra suas competências constitucionais de controle administrativo e financeiro.",
+            "Incorreta. II decorre do art. 99, porém I é falsa porque o CNJ não funciona como tribunal superior de apelação; III também é verdadeira.",
+            "Incorreta. III é verdadeira pelo art. 92, § 2º, mas I confunde controle administrativo com jurisdição recursal; II também corresponde ao texto constitucional.",
+            "Correta. II e III reproduzem os arts. 99 e 92, § 2º; I é falsa porque o CNJ exerce controle administrativo, financeiro e disciplinar, não julgamento de apelações."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-18-003-01",
+          "optionComments": [
+            "Correta. O art. 101 estabelece onze ministros e o art. 102 atribui ao Supremo Tribunal Federal, precipuamente, a guarda da Constituição.",
+            "Incorreta. A composição de onze ministros é expressa na Constituição, assim como a missão primordial de guarda constitucional, sem excluir outras competências enumeradas."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-18-003-03",
+          "optionComments": [
+            "Incorreta. I é falsa porque a ADC perante o STF tem objeto federal; II é verdadeira pela repercussão geral, e III também pela competência para ADI de lei estadual.",
+            "Incorreta. II e III são verdadeiras, mas I confunde o objeto da ADC com outras ações de controle concentrado, pois lei municipal não é objeto de ADC no STF.",
+            "Incorreta. III está correta, mas II também: a demonstração da repercussão geral integra os requisitos constitucionais do recurso extraordinário previstos no art. 102, § 3º.",
+            "Correta. II corresponde ao art. 102, § 3º, e III ao inciso I, a; I é falsa porque ADC perante o STF se restringe a norma federal."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-18-003-04",
+          "optionComments": [
+            "Correta. O art. 102, III, a, prevê recurso extraordinário quando decisão de única ou última instância contrariar dispositivo constitucional, observados os requisitos de admissibilidade.",
+            "Incorreta. O CNJ controla administração e finanças do Judiciário, mas não substitui os recursos jurisdicionais cabíveis contra decisões de última instância.",
+            "Incorreta. O recurso especial tutela direito federal infraconstitucional nas hipóteses do art. 105, III; contrariedade direta à Constituição remete ao recurso extraordinário.",
+            "Incorreta. ADC é ação objetiva perante o STF relativa a norma federal, com legitimados constitucionais específicos, e não recurso individual dirigido ao Senado."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-18-004-01",
+          "optionComments": [
+            "Incorreta. O art. 104 estabelece composição de no mínimo trinta e três ministros, e não número máximo ou fixo que impeça ampliação mediante disciplina legal.",
+            "Correta. A expressão constitucional indica piso de composição do STJ; número superior a trinta e três não é, por si só, incompatível com o art. 104."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-18-004-03",
+          "optionComments": [
+            "Incorreta. I é verdadeira porque o art. 105, I, a, prevê competência originária para crimes comuns de governadores; II é verdadeira e III é falsa.",
+            "Incorreta. I não pode ser classificada como falsa, pois governadores são julgados pelo STJ nos crimes comuns, observados os critérios constitucionais e jurisprudenciais de competência.",
+            "Incorreta. II também é verdadeira: a Lei 15.484/2026 e a Emenda Regimental 55/2026 regulamentaram o requisito para acórdãos publicados desde 3 de setembro de 2026.",
+            "Correta. I corresponde ao art. 105, I, a; II à regulamentação do filtro de relevância; III é falsa porque violação constitucional direta é matéria de recurso extraordinário."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-18-006-01",
+          "optionComments": [
+            "Incorreta. O art. 21, XIII, atribui à União a organização e manutenção do Poder Judiciário do Distrito Federal e dos Territórios.",
+            "Correta. A autonomia distrital não transfere ao DF a competência federal expressamente prevista para organizar e manter seu Poder Judiciário."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-18-006-03",
+          "optionComments": [
+            "Incorreta. I é falsa porque a Constituição estadual não pode deslocar competência constitucional da Justiça Eleitoral; II e III são verdadeiras pelos arts. 125 e 21.",
+            "Incorreta. II e III estão corretas, mas I viola a repartição constitucional de competências entre os ramos da Justiça, que não pode ser alterada por Constituição estadual.",
+            "Correta. A sequência F, V, V distingue a competência eleitoral constitucional, a organização estadual sujeita aos princípios federais e a manutenção federal do Judiciário distrital.",
+            "Incorreta. II é verdadeira, mas I é falsa pela competência eleitoral e III é verdadeira porque a União organiza e mantém o Judiciário distrital e territorial."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-18-006-04",
+          "optionComments": [
+            "Incorreta. O art. 125 assegura organização judiciária estadual observados os princípios federais; a irregularidade do caso é a desconsideração da iniciativa reservada ao Tribunal de Justiça.",
+            "Incorreta. O problema antecede o exame material do conteúdo: a apresentação do projeto por autoridade sem iniciativa reservada caracteriza vício formal subjetivo.",
+            "Correta. O art. 125, § 1º, reserva ao Tribunal de Justiça a iniciativa da lei de organização judiciária; projeto iniciado pelo Governador viola essa reserva.",
+            "Incorreta. O TCU exerce controle externo de recursos federais, sem competência para sanar vício de iniciativa legislativa em matéria de organização judiciária estadual."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-18-007-01",
+          "optionComments": [
+            "Correta. A EC 142/2026 incluiu no art. 103-B limitação expressa à atuação do CNJ quanto a medidas contrárias às competências constitucionais do Congresso Nacional.",
+            "Incorreta. O poder regulamentar do CNJ permanece vinculado aos limites constitucionais de sua atuação e não autoriza usurpar competências atribuídas ao Congresso."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-18-007-03",
+          "optionComments": [
+            "Incorreta. III é verdadeira pela EC 142/2026, mas II também: o CNJ exerce controle administrativo e financeiro do Judiciário nos termos do art. 103-B.",
+            "Incorreta. I é falsa porque o julgamento de recurso extraordinário compete ao STF, não ao CNJ; II também é verdadeira pela competência constitucional de controle.",
+            "Correta. II decorre do art. 103-B, § 4º, e III do art. 49, V-A; I confunde atribuição administrativa do CNJ com jurisdição constitucional.",
+            "Incorreta. II e III são verdadeiras, mas I é falsa porque o CNJ não exerce competência jurisdicional recursal para rever interpretação constitucional do STF."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-18-007-04",
+          "optionComments": [
+            "Incorreta. O CNJ integra expressamente a estrutura constitucional do Judiciário e não pode ser extinto por simples decreto do Presidente da República.",
+            "Correta. O art. 49, V-A, acrescentado pela EC 142/2026, permite ao Congresso sustar ato normativo do CNJ exorbitante do poder regulamentar em matéria processual penal.",
+            "Incorreta. O CNMP controla a atuação administrativa e financeira do Ministério Público, sem assumir competência recursal constitucionalmente atribuída ao STF.",
+            "Incorreta. O mecanismo acrescido incide sobre atos normativos exorbitantes nas matérias delimitadas, não autoriza o Senado a revogar indiscriminadamente decisões judiciais."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-19-001-03",
+          "optionComments": [
+            "Incorreta. II é verdadeira pelo controle externo da atividade policial, mas III é falsa porque o art. 129, IX, veda consultoria jurídica de entidades públicas; I também é verdadeira.",
+            "Correta. I corresponde ao art. 129, III, e II ao inciso VII; III é falsa porque a representação judicial e consultoria jurídica de entidades públicas são vedadas ao MP.",
+            "Incorreta. II está correta, porém I também: o inquérito civil e a ação civil pública integram expressamente as funções institucionais do Ministério Público.",
+            "Incorreta. I é verdadeira, mas III contraria vedação constitucional expressa à consultoria jurídica de entidades públicas; II também constitui função institucional."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-19-001-04",
+          "optionComments": [
+            "Incorreta. A atuação do MP não se restringe à esfera penal, abrangendo, entre outras funções, tutela coletiva e proteção do patrimônio público.",
+            "Correta. O art. 129, IX, veda representação judicial e consultoria jurídica de entidades públicas pelo Ministério Público, cuja missão não substitui a advocacia municipal.",
+            "Incorreta. A autonomia funcional protege o desempenho das atribuições institucionais, mas não permite assumir função constitucionalmente vedada de representação jurídica municipal.",
+            "Incorreta. A representação judicial ordinária de entes públicos pertence à respectiva advocacia pública, e não constitui atribuição necessária do Ministério Público."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-19-002-01",
+          "optionComments": [
+            "Correta. O art. 128, I, d, inclui expressamente o Ministério Público do Distrito Federal e Territórios entre os ramos do Ministério Público da União.",
+            "Incorreta. A localização distrital não o torna Ministério Público estadual: o MPDFT integra constitucionalmente a estrutura do MPU, conforme art. 128."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-055",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-19-002-03",
+          "optionComments": [
+            "Incorreta. I é falsa e III verdadeira, mas II também é verdadeira: membros do Ministério Público adquirem vitaliciedade após dois anos de exercício.",
+            "Correta. A sequência F, V, V corresponde à vedação de advocacia, à aquisição de vitaliciedade após dois anos e à exceção de uma função de magistério.",
+            "Incorreta. I é falsa porque o art. 128, § 5º, II, b, proíbe advocacia aos membros; II é verdadeira pela regra constitucional de vitaliciedade.",
+            "Incorreta. II é verdadeira, mas I contraria a vedação de advocacia e III é verdadeira pela ressalva expressa de uma função de magistério."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-19-003-01",
+          "optionComments": [
+            "Incorreta. O CNMP exerce controle administrativo, financeiro e disciplinar do Ministério Público, não competência jurisdicional para reformar sentenças penais por recurso.",
+            "Correta. A revisão disciplinar atribuída ao CNMP não equivale ao julgamento de recursos judiciais; a reforma de sentença penal compete aos órgãos jurisdicionais competentes."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-19-003-02",
+          "optionComments": [
+            "Incorreta. Congresso está corretamente associado à sustação delimitada, mas CNMP tem quatorze membros e CNJ quinze, com presidências constitucionalmente distintas.",
+            "Correta. O CNMP possui quatorze membros e é presidido pelo PGR; o CNJ possui quinze e é presidido pelo Presidente do STF; o Congresso exerce a competência do art. 49, V-A.",
+            "Incorreta. CNJ está corretamente associado à sua composição, mas a sustação normativa cabe ao Congresso e a composição de quatorze membros corresponde ao CNMP.",
+            "Incorreta. CNMP está corretamente associado a quatorze membros, mas a composição de quinze membros é do CNJ e a sustação delimitada compete ao Congresso."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-19-003-03",
+          "optionComments": [
+            "Incorreta. I extrapola o art. 49, V-A, que trata de atos normativos exorbitantes em matérias delimitadas; II e III reproduzem competências e limites constitucionais.",
+            "Incorreta. II é verdadeira, mas I é falsa porque a competência congressual não abrange indiscriminadamente qualquer ato individual; III também é verdadeira pela EC 142.",
+            "Correta. II corresponde ao art. 130-A, § 2º, IV, e III à limitação acrescentada pela EC 142; I é falsa pela delimitação material da sustação normativa.",
+            "Incorreta. II está correta, mas III também: a EC 142/2026 acrescentou vedação a medidas do CNMP contrárias às competências constitucionais do Congresso."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-19-004-03",
+          "optionComments": [
+            "Incorreta. II é falsa porque o art. 132 exige concurso de provas e títulos, com participação da OAB em todas as fases; I e III são verdadeiras.",
+            "Incorreta. III é verdadeira, mas II contraria a exigência constitucional de concurso para ingresso na carreira de procurador estadual; I também é verdadeira.",
+            "Incorreta. I e III correspondem às normas constitucionais, mas II é falsa: escolha política não substitui concurso público para ingresso na carreira de procurador.",
+            "Correta. I decorre do art. 132 e III do art. 131, § 3º; II é falsa porque o ingresso na carreira depende de concurso de provas e títulos."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-19-005-01",
+          "optionComments": [
+            "Incorreta. O art. 133 protege atos e manifestações do advogado no exercício profissional, nos limites da lei, sem estabelecer imunidade absoluta para condutas privadas.",
+            "Correta. A inviolabilidade é garantia funcional da advocacia, condicionada ao exercício da profissão e aos limites legais, não privilégio pessoal irrestrito."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-19-005-04",
+          "optionComments": [
+            "Correta. A indispensabilidade da advocacia convive com exceções legalmente previstas de postulação direta, como a impetração de habeas corpus por qualquer pessoa.",
+            "Incorreta. Exceções também podem existir perante órgãos jurisdicionais, como habeas corpus e hipóteses legais de atuação direta nos juizados especiais cíveis.",
+            "Incorreta. O art. 133 não suprimiu toda possibilidade de postulação direta; sua garantia institucional admite exceções constitucionais e legais específicas.",
+            "Incorreta. A existência de exceções delimitadas à representação técnica não elimina a condição constitucional da advocacia como função essencial à administração da Justiça."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-19-006-02",
+          "optionComments": [
+            "Incorreta. AGU está corretamente associada à representação da União, mas Defensoria presta orientação e defesa aos necessitados, enquanto MP promove ação penal pública.",
+            "Incorreta. Defensoria está corretamente associada à defesa jurídica dos necessitados, mas representação da União cabe à AGU e defesa da ordem jurídica ao MP.",
+            "Incorreta. MP está corretamente associado à defesa da ordem jurídica, porém Defensoria atende os necessitados e AGU representa juridicamente a União.",
+            "Correta. O art. 134 fundamenta a orientação e defesa dos necessitados; arts. 127 e 129, a atuação do MP; art. 131, a representação da União pela AGU."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-19-006-03",
+          "optionComments": [
+            "Correta. As três proposições correspondem ao art. 134: independência funcional como princípio, defesa individual e coletiva de direitos e garantia de inamovibilidade dos membros.",
+            "Incorreta. II e III são verdadeiras, mas I também: o art. 134, § 4º, enumera independência funcional entre os princípios institucionais da Defensoria.",
+            "Incorreta. II é verdadeira, porém I e III também estão expressamente previstas na Constituição, respectivamente como princípio institucional e garantia da carreira.",
+            "Incorreta. I e III estão corretas, mas II também: a redação constitucional contempla expressamente a defesa dos direitos individuais e coletivos dos necessitados."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-19-006-04",
+          "optionComments": [
+            "Incorreta. A missão constitucional da Defensoria consiste na orientação jurídica e defesa dos necessitados, não no exercício de advocacia particular fora das atribuições institucionais.",
+            "Incorreta. Autonomia administrativa não elimina vedações constitucionais incidentes sobre os membros da carreira, inclusive o exercício de advocacia fora das atribuições institucionais.",
+            "Incorreta. O art. 133 reconhece a importância da advocacia, mas não afasta a vedação específica aplicável aos defensores pelo art. 134, § 1º.",
+            "Correta. O art. 134, § 1º, veda expressamente o exercício da advocacia fora das atribuições institucionais, independentemente da disponibilidade de horário."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-22-001-03",
+          "optionComments": [
+            "Correta. II e III correspondem aos incisos V e VI do art. 170; I é falsa porque o parágrafo único admite exigência de autorização prevista em lei.",
+            "Incorreta. II é verdadeira, mas I ignora que a liberdade de atividade econômica admite exceções legais de autorização; III também corresponde ao princípio ambiental.",
+            "Incorreta. II e III são verdadeiras, mas I absolutiza indevidamente a livre iniciativa, pois o art. 170 admite autorizações nas hipóteses previstas em lei.",
+            "Incorreta. III é verdadeira, porém II também: a defesa do consumidor integra expressamente os princípios constitucionais da ordem econômica."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-22-002-03",
+          "optionComments": [
+            "Correta. I decorre do art. 173; II do art. 175; III é falsa porque estatais exploradoras não podem gozar de privilégios fiscais não extensivos ao setor privado.",
+            "Incorreta. I é verdadeira e III falsa, mas II também é verdadeira: concessão de serviço público deve ocorrer mediante licitação, nos termos do art. 175.",
+            "Incorreta. II é verdadeira e III falsa, porém I também: relevante interesse coletivo definido em lei pode justificar exploração direta de atividade econômica pelo Estado.",
+            "Incorreta. II é verdadeira, mas I também pela exceção prevista no art. 173; III contraria a vedação de privilégios fiscais não extensivos ao setor privado."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-22-003-03",
+          "optionComments": [
+            "Incorreta. I é verdadeira, mas II é falsa: as contribuições sociais do art. 195 submetem-se à noventena, sem anterioridade anual; III também é verdadeira.",
+            "Incorreta. I e III são verdadeiras, mas II inverte a disciplina temporal do art. 195, § 6º, que exige noventa dias e afasta a anterioridade anual.",
+            "Correta. I corresponde ao art. 195, § 5º, e III ao caput; II é falsa porque o § 6º estabelece anterioridade nonagesimal, afastando a anual.",
+            "Incorreta. III está correta, mas I também: nenhum benefício ou serviço da seguridade pode ser criado, majorado ou estendido sem fonte de custeio total."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-22-004-01",
+          "optionComments": [
+            "Incorreta. O art. 196 garante saúde como direito de todos e dever do Estado, com acesso universal e igualitário, sem exigir filiação previdenciária prévia.",
+            "Correta. O SUS possui caráter universal; a cobertura contributiva do RGPS constitui disciplina previdenciária distinta e não condiciona o acesso às ações de saúde."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-22-004-02",
+          "optionComments": [
+            "Correta. Descentralização corresponde à direção única em cada esfera, integralidade ao atendimento integral com prioridade preventiva sem prejuízo assistencial, e participação comunitária ao envolvimento social.",
+            "Incorreta. Integralidade está corretamente associada às ações preventivas e assistenciais, mas direção única é diretriz da descentralização e participação comunitária envolve a comunidade.",
+            "Incorreta. Descentralização está corretamente associada à direção única, mas integralidade relaciona-se ao atendimento preventivo e assistencial, e participação comunitária ao envolvimento social.",
+            "Incorreta. Participação comunitária está corretamente associada à gestão social, mas a alternativa inverte as diretrizes de descentralização e de atendimento integral."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        }
+      ]
     }
   ]
 }
