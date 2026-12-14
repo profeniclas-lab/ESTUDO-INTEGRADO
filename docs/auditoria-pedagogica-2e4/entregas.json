@@ -5887,6 +5887,294 @@
           "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-042",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-23-002-01",
+          "optionComments": [
+            "Correta. A competência estadual residual decorre do art. 25, § 1º, da CF: reservam-se aos Estados as competências que a Constituição não lhes veda.",
+            "Incorreta. A autonomia estadual não se limita às competências enumeradas expressamente; a reserva residual é exercida dentro dos limites da Constituição Federal."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-23-002-02",
+          "optionComments": [
+            "Incorreta. O gás canalizado local constitui serviço estadual, não objeto da lei complementar que institui regiões metropolitanas; somente a associação das terras está correta.",
+            "Correta. O serviço local de gás canalizado pertence ao Estado, região metropolitana exige lei complementar estadual e terras devolutas não federais constituem bens estaduais.",
+            "Incorreta. A região metropolitana está corretamente associada à lei complementar, mas gás canalizado é serviço público estadual e terras devolutas são bens estaduais.",
+            "Incorreta. Gás canalizado é serviço estadual, mas região metropolitana não é bem patrimonial e as terras devolutas não se confundem com instituição regional."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-23-002-03",
+          "optionComments": [
+            "Incorreta. I é falsa porque exige lei complementar; II é verdadeira pela possibilidade de convênios; III também é verdadeira, pois terras devolutas não federais pertencem ao Estado.",
+            "Incorreta. I é falsa, porém II e III são verdadeiras: o Estado pode celebrar convênios e possui as terras devolutas não compreendidas entre as da União.",
+            "Correta. A sequência F, V, V distingue a exigência de lei complementar para região metropolitana da competência convencional e da titularidade patrimonial estadual.",
+            "Incorreta. I é falsa porque não basta ato informal; II e III são verdadeiras, conforme as competências estaduais e o regime constitucional dos bens públicos."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-23-003-01",
+          "optionComments": [
+            "Correta. A exclusividade das funções de confiança aos ocupantes de cargo efetivo decorre da CE e do art. 37, V, da Constituição Federal.",
+            "Incorreta. A função de confiança não se confunde com cargo em comissão: a primeira pressupõe vínculo efetivo, enquanto o segundo admite outras formas de provimento."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-23-003-03",
+          "optionComments": [
+            "Correta. I descreve as finalidades constitucionais das funções de confiança; II reflete a EC 138/2025, mantidos compatibilidade de horários e teto; III contraria a ampla defesa no processo administrativo.",
+            "Incorreta. II está correta, mas I também, e III é falsa: a estabilidade não impede perda do cargo mediante processo administrativo com ampla defesa.",
+            "Incorreta. II reflete a nova redação federal, porém I também corresponde à destinação das funções de confiança para direção, chefia e assessoramento.",
+            "Incorreta. I é verdadeira, mas III contraria a previsão de perda do cargo em processo administrativo regular; II também é verdadeira pela EC 138/2025."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-23-004-01",
+          "optionComments": [
+            "Incorreta. O modelo estadual é unicameral: a Assembleia Legislativa exerce o Poder Legislativo, sem Senado estadual, conforme art. 32 da CE.",
+            "Correta. A estrutura bicameral de Câmara e Senado é característica do Congresso Nacional, não das Assembleias Legislativas estaduais, que possuem uma única Casa."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-23-004-02",
+          "optionComments": [
+            "Incorreta. O quórum de três quintos caracteriza determinadas deliberações especiais, como emendas constitucionais, e não toda votação ordinária da Assembleia.",
+            "Correta. O art. 34 combina dois requisitos: presença da maioria absoluta dos membros e aprovação pela maioria dos votos, ressalvadas as regras especiais.",
+            "Incorreta. A maioria dos votos não basta se faltar o quórum de presença da maioria absoluta dos membros, expressamente exigido pela Constituição estadual.",
+            "Incorreta. A unanimidade não é condição ordinária de deliberação; a regra constitucional distingue quórum de presença e maioria necessária para aprovação."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-23-004-03",
+          "optionComments": [
+            "Incorreta. I é verdadeira, pois matérias do art. 37 sujeitam-se à sanção, ressalvadas competências privativas do art. 35; II é verdadeira e III é falsa.",
+            "Correta. I e II reproduzem o regime legislativo e a duração do mandato parlamentar; III é falsa porque a Mesa promulga as emendas constitucionais estaduais.",
+            "Incorreta. I e II são verdadeiras, mas III confunde o procedimento de emenda constitucional com o de lei ordinária sujeita à sanção do Governador.",
+            "Incorreta. I é verdadeira e III falsa, porém II também é verdadeira: a Constituição prevê mandato de quatro anos para os deputados estaduais."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-23-004-04",
+          "optionComments": [
+            "Incorreta. A sanção governamental não integra o procedimento de emenda constitucional e não pode substituir dois turnos ou o quórum de três quintos.",
+            "Incorreta. A maioria absoluta não satisfaz o quórum especial de três quintos dos membros exigido para aprovação da proposta de emenda constitucional.",
+            "Incorreta. O Legislativo estadual é unicameral; a irregularidade é a ausência do segundo turno na própria Assembleia, além do quórum e da promulgação.",
+            "Correta. O art. 45 exige aprovação em dois turnos por três quintos dos membros e promulgação pela Mesa, não sanção do Governador."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-23-005-01",
+          "optionComments": [
+            "Correta. Na ADI 7085, julgada em 2025, o STF declarou inconstitucional o art. 61, § 2º, que afastava nova eleição na dupla vacância definitiva.",
+            "Incorreta. O STF reconheceu a indispensabilidade de eleição na vacância definitiva por causas não eleitorais, vedando que a substituição provisória se torne investidura definitiva sem eleição."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-23-005-03",
+          "optionComments": [
+            "Incorreta. II é falsa pela ADI 7085; I também deveria constar, pois o mandato tem quatro anos, e III reflete a Resolução 212/2026.",
+            "Correta. I corresponde à duração constitucional do mandato e III à disciplina da eleição indireta; II é falsa porque o STF invalidou a dispensa de eleição.",
+            "Incorreta. III está correta, mas I também: o mandato de Governador e Vice-Governador é constitucionalmente fixado em quatro anos.",
+            "Incorreta. I é verdadeira, mas II contraria a decisão do STF; III é verdadeira ao descrever a eleição indireta por causas não eleitorais."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-23-006-01",
+          "optionComments": [
+            "Incorreta. O Ministério Público é instituição autônoma essencial à função jurisdicional do Estado, não órgão julgador integrante do Tribunal de Justiça.",
+            "Correta. O Ministério Público atua na defesa da ordem jurídica e possui autonomia; suas funções constitucionais não se confundem com a jurisdição exercida pelo Judiciário."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-23-006-02",
+          "optionComments": [
+            "Incorreta. TJRN corresponde ao controle abstrato estadual, mas representação jurídica do Estado pertence à PGE e assistência aos necessitados à Defensoria.",
+            "Incorreta. O TJRN não presta assistência jurídica aos necessitados como função institucional; essa atribuição cabe à Defensoria, enquanto a PGE representa o Estado.",
+            "Correta. O TJRN exerce controle abstrato estadual, a PGE representa o Estado judicial e extrajudicialmente e a Defensoria presta assistência jurídica aos necessitados.",
+            "Incorreta. O controle abstrato estadual é atribuição jurisdicional do TJRN, não da PGE, que responde pela representação e consultoria jurídicas estaduais."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-23-006-03",
+          "optionComments": [
+            "Incorreta. I é falsa porque a Defensoria pode atuar extrajudicialmente; II e III são verdadeiras pelas competências da PGE e pela jurisdição territorial do TJRN.",
+            "Correta. A sequência F, V, V reconhece atuação extrajudicial da Defensoria, consultoria jurídica estadual pela PGE e jurisdição estadual do TJRN.",
+            "Incorreta. I é falsa, pois a atuação da Defensoria não se limita a processos judiciais; II também é verdadeira, pela função consultiva da PGE.",
+            "Incorreta. I é falsa e II verdadeira, mas III também é verdadeira: o Tribunal de Justiça exerce jurisdição no território estadual."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-23-007-01",
+          "optionComments": [
+            "Incorreta. O art. 56 da CE estabelece sete conselheiros, escolhidos por autoridades estaduais segundo a distribuição constitucional, não nove ministros pelo Congresso Nacional.",
+            "Correta. O TCE/RN possui sete conselheiros: quatro escolhidos pela Assembleia e três pelo Governador com aprovação parlamentar, conforme a disciplina estadual."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-043",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-23-007-03",
+          "optionComments": [
+            "Incorreta. II é verdadeira, mas I também: o art. 55-A atribui à Assembleia Legislativa a posição central no sistema de monitoramento e avaliação.",
+            "Incorreta. I é verdadeira, mas III é falsa porque o TCE aprecia contas anuais do Governador mediante parecer prévio; o julgamento cabe à Assembleia.",
+            "Incorreta. I é verdadeira, porém II também, pois a fiscalização constitucional envolve o controle interno de cada Poder, além do controle externo.",
+            "Correta. I e II correspondem aos arts. 55-A e 52; III confunde parecer prévio do TCE sobre contas anuais do Governador com julgamento pela Assembleia."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-23-007-04",
+          "optionComments": [
+            "Incorreta. O Governador não é o órgão central do sistema permanente de avaliação, que possui organização constitucional própria e coordenação atribuída à Assembleia.",
+            "Incorreta. O TJRN desempenha funções jurisdicionais e não é designado pelo art. 55-A como coordenador central da avaliação de políticas públicas.",
+            "Correta. O art. 55-A atribui a coordenação à Assembleia Legislativa, com auxílio do TCE, controles internos e outros órgãos de atribuições semelhantes.",
+            "Incorreta. O TCE auxilia o sistema permanente, mas não substitui a Assembleia Legislativa na posição de órgão central definida expressamente pela Constituição estadual."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-05-001-01",
+          "optionComments": [
+            "Correta. O habeas corpus tutela a liberdade de locomoção ameaçada ou violada por ilegalidade ou abuso de poder, conforme art. 5º, LXVIII.",
+            "Incorreta. A proteção constitucional inclui tanto coação efetiva quanto ameaça à liberdade de ir, vir e permanecer, admitindo habeas corpus repressivo ou preventivo."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-05-001-02",
+          "optionComments": [
+            "Correta. A simples retificação cadastral não atinge a liberdade de locomoção; pode envolver habeas data, observados os requisitos relativos a dados próprios.",
+            "Incorreta. A existência de ato público não basta para justificar habeas corpus: é indispensável relação com coação ilegal à liberdade de locomoção.",
+            "Incorreta. O pagamento de custas não altera a inadequação do instrumento; além disso, o habeas corpus é gratuito por determinação constitucional.",
+            "Incorreta. Endereço cadastral é informação sobre a pessoa, não restrição física à locomoção; corrigir esse dado não constitui objeto próprio do habeas corpus."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-05-002-01",
+          "optionComments": [
+            "Incorreta. O mandado de segurança protege direito líquido e certo não amparado por habeas corpus ou habeas data; a locomoção possui remédio específico.",
+            "Correta. A ameaça ilegal à locomoção é objeto do habeas corpus, enquanto o mandado de segurança possui caráter residual diante desse remédio constitucional."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-05-002-02",
+          "optionComments": [
+            "Incorreta. O prazo geral do art. 23 da Lei 12.016 é de 120 dias e começa com a ciência do ato impugnado, não publicação indiscriminada de lei.",
+            "Incorreta. A ciência do ato é o marco previsto na lei, mas o prazo decadencial geral é de 120 dias, e não trinta.",
+            "Incorreta. O prazo de 120 dias está correto, porém a contagem começa na ciência do ato pelo interessado, não em futura sentença judicial.",
+            "Correta. O art. 23 da Lei 12.016 estabelece prazo decadencial geral de 120 dias a contar da ciência, pelo interessado, do ato impugnado."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-05-002-04",
+          "optionComments": [
+            "Incorreta. O mandado de injunção combate omissão normativa que inviabiliza exercício constitucional; o enunciado apresenta ato de autoridade violador de direito documentalmente demonstrável.",
+            "Correta. O mandado de segurança protege, em tese, direito líquido e certo demonstrável por prova pré-constituída contra ilegalidade ou abuso de autoridade, respeitados os demais requisitos.",
+            "Incorreta. O habeas corpus tutela locomoção, não direito de candidata em concurso quando ausente ameaça ou restrição à liberdade física.",
+            "Incorreta. O habeas data protege acesso, retificação ou anotação de dados pessoais em registros públicos; não é a via descrita para impugnação do ato de concurso."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-05-003-01",
+          "optionComments": [
+            "Incorreta. O art. 5º, LXX, a, exige representação do partido político no Congresso Nacional para sua legitimidade constitucional ao mandado de segurança coletivo.",
+            "Correta. A legitimidade partidária não decorre apenas da existência formal da agremiação: o dispositivo constitucional exige representação no Congresso Nacional."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-05-003-03",
+          "optionComments": [
+            "Incorreta. O mandado de segurança coletivo não é reservado ao Ministério Público; a Constituição legitima partidos representados e entidades nas hipóteses do inciso LXX.",
+            "Correta. A Lei 12.016 e as Súmulas 629 e 630 do STF admitem defesa de parte da categoria sem autorização especial individual, presentes os demais requisitos.",
+            "Incorreta. A defesa coletiva não exige que a lesão atinja toda a categoria: a entidade pode atuar em favor de parte dos integrantes, conforme Súmula 630.",
+            "Incorreta. A substituição processual no mandado coletivo dispensa mandato individual especial dos substituídos, conforme a Lei 12.016 e Súmula 629."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-05-004-01",
+          "optionComments": [
+            "Correta. O mandado de injunção pressupõe falta total ou parcial de regulamentação que inviabilize exercício dos direitos e prerrogativas constitucionais protegidos pelo inciso LXXI.",
+            "Incorreta. Não basta omissão normativa abstrata: é necessária relação causal entre ausência de regulamentação e inviabilidade do exercício constitucional abrangido pelo remédio."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-05-004-04",
+          "optionComments": [
+            "Incorreta. O habeas data tutela dados próprios em registros públicos; não permite estabelecer condições gerais de exercício de direito constitucional diante de mora normativa.",
+            "Incorreta. A ação popular combate atos lesivos aos bens constitucionalmente protegidos e não se destina a suprir automaticamente falta de regulamentação constitucional.",
+            "Incorreta. Nem todo ato omissivo constitui mora normativa: o mandado de segurança não substitui o remédio específico para ausência regulamentadora que inviabiliza exercício constitucional.",
+            "Correta. O art. 8º da Lei 13.300 admite reconhecer a mora e estabelecer condições para exercício do direito caso não seja suprida a omissão."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-05-005-01",
+          "optionComments": [
+            "Correta. A gratuidade do habeas data está expressamente assegurada pelo art. 5º, LXXVII, e também prevista no regime legal desse remédio constitucional.",
+            "Incorreta. A Constituição assegura gratuidade das ações de habeas corpus e habeas data, não sendo pagamento de custas requisito de acesso a esse último."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-05-005-03",
+          "optionComments": [
+            "Incorreta. I é falsa porque o habeas data protege informações relativas ao próprio impetrante; III também deveria ser incluída, juntamente com II.",
+            "Incorreta. III está correta, mas I é falsa por admitir consulta indiscriminada de terceiros; II também é verdadeira pela exigência legal de recusa ou silêncio.",
+            "Incorreta. I é falsa, pois a titularidade dos dados é elemento essencial do habeas data; II e III correspondem ao regime constitucional e legal.",
+            "Correta. II reflete os requisitos legais de recusa ou silêncio e III o objeto constitucional relativo a dados próprios; I extrapola indevidamente essa finalidade."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-05-005-04",
+          "optionComments": [
+            "Incorreta. O prazo de quinze dias relaciona-se a retificação ou anotação; para pedido de acesso, o art. 8º prevê decurso de mais de dez dias sem decisão.",
+            "Incorreta. A ação popular exige ato lesivo a bem constitucionalmente protegido; o silêncio sobre acesso a dados próprios se relaciona ao interesse de agir no habeas data.",
+            "Correta. O art. 8º, parágrafo único, I, admite comprovação de recusa de acesso ou decurso de mais de dez dias sem decisão administrativa.",
+            "Incorreta. O silêncio administrativo acerca de informação cadastral não equivale a coação à liberdade de locomoção, objeto específico do habeas corpus."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-05-006-01",
+          "optionComments": [
+            "Incorreta. O art. 5º, LXXIII, assegura isenção de custas e sucumbência na ação popular, mas ressalva expressamente a hipótese de má-fé comprovada.",
+            "Correta. A proteção econômica ao cidadão autor da ação popular não se estende à má-fé comprovada, hipótese expressamente excepcionada pela Constituição."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        }
+      ]
     }
   ]
 }
