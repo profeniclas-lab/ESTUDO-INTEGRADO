@@ -1,3 +1,5 @@
+import {applyAut081,AUT081_HISTORY} from './editorial/autorais-2e4/aut-081.js';
+import {applyAut080,AUT080_HISTORY} from './editorial/autorais-2e4/aut-080.js';
 import {applyAut079,AUT079_HISTORY} from './editorial/autorais-2e4/aut-079.js';
 import {applyAut078,AUT078_HISTORY} from './editorial/autorais-2e4/aut-078.js';
 import {applyAut077,AUT077_HISTORY} from './editorial/autorais-2e4/aut-077.js';
@@ -108,8 +110,8 @@ for(const q of EXPANSION_2F_QUESTIONS){
  if(known.has(q.id)||q.tipo!=='AUTORAL'||q.origem!=='AUTORAL_INEDITA'||q.difficulty!=='dificil'||!/^Q-(?:MAT|RAC)-\d{2}-\d{3}-2F-0[1-7]$/.test(q.id)||!q.desafioResposta?.trim()||!isQuestionContextAvailable(q))throw new Error('Expansão 2F inválida: '+q.id);
  known.add(q.id);
 }
-export const AUTHORIAL_EDITORIAL_HISTORY=Object.freeze([...AUT008_HISTORY,...AUT029_HISTORY,...AUT030_HISTORY,...AUT058_HISTORY,...AUT059_HISTORY,...AUT060_HISTORY,...AUT061_HISTORY,...AUT062_HISTORY,...AUT063_HISTORY,...AUT064_HISTORY,...AUT065_HISTORY,...AUT066_HISTORY,...AUT067_HISTORY,...AUT068_HISTORY,...AUT069_HISTORY,...AUT070_HISTORY,...AUT071_HISTORY,...AUT072_HISTORY,...AUT073_HISTORY,...AUT074_HISTORY,...AUT075_HISTORY,...AUT076_HISTORY,...AUT077_HISTORY,...AUT078_HISTORY,...AUT079_HISTORY]);
-const REVIEWED_PRE_2F_AUTHORIAL=Object.freeze(applyAut079(applyAut078(applyAut077(applyAut076(applyAut075(applyAut074(applyAut073(applyAut072(applyAut071(applyAut070(applyAut069(applyAut068(applyAut067(applyAut066(applyAut065(applyAut064(applyAut063(applyAut062(applyAut061(applyAut060(applyAut059(applyAut058(applyAut030(applyAut029(applyAut008(PRE_2F_ACTIVE_AUTHORIAL_QUESTIONS))))))))))))))))))))))))));
+export const AUTHORIAL_EDITORIAL_HISTORY=Object.freeze([...AUT008_HISTORY,...AUT029_HISTORY,...AUT030_HISTORY,...AUT058_HISTORY,...AUT059_HISTORY,...AUT060_HISTORY,...AUT061_HISTORY,...AUT062_HISTORY,...AUT063_HISTORY,...AUT064_HISTORY,...AUT065_HISTORY,...AUT066_HISTORY,...AUT067_HISTORY,...AUT068_HISTORY,...AUT069_HISTORY,...AUT070_HISTORY,...AUT071_HISTORY,...AUT072_HISTORY,...AUT073_HISTORY,...AUT074_HISTORY,...AUT075_HISTORY,...AUT076_HISTORY,...AUT077_HISTORY,...AUT078_HISTORY,...AUT079_HISTORY,...AUT080_HISTORY,...AUT081_HISTORY]);
+const REVIEWED_PRE_2F_AUTHORIAL=Object.freeze(applyAut081(applyAut080(applyAut079(applyAut078(applyAut077(applyAut076(applyAut075(applyAut074(applyAut073(applyAut072(applyAut071(applyAut070(applyAut069(applyAut068(applyAut067(applyAut066(applyAut065(applyAut064(applyAut063(applyAut062(applyAut061(applyAut060(applyAut059(applyAut058(applyAut030(applyAut029(applyAut008(PRE_2F_ACTIVE_AUTHORIAL_QUESTIONS))))))))))))))))))))))))))));
 export const ACTIVE_AUTHORIAL_QUESTIONS=Object.freeze([...REVIEWED_PRE_2F_AUTHORIAL,...EXPANSION_2F_QUESTIONS]);
 export const ALL_AUTHORIAL_VERSIONS=Object.freeze([...ACTIVE_AUTHORIAL_QUESTIONS,...archived]);
 export const baseAuthorialQuestionsForModule=id=>BASE_AUTHORIAL_QUESTIONS.filter(q=>q.moduleId===id);

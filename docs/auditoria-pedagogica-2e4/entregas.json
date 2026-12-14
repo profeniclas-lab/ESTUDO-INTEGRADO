@@ -11637,6 +11637,298 @@
           "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-080",
+      "disciplina": "mat",
+      "registros": [
+        {
+          "id": "Q-MAT-06-004-03",
+          "optionComments": [
+            "Incorreta. I é verdadeira: ambos os arranjos fornecem 36 máquina-horas (4·9=6·6). Com produtividade individual constante, representam o mesmo trabalho. II é falsa e III verdadeira.",
+            "Incorreta. II é falsa: 5·8=40 pessoa-dias, mas 10·16=160, quatro vezes o trabalho. III é verdadeira porque, a distância fixa, t=d/v.",
+            "Correta. I: 4·9=6·6=36. II: 5·8=40, diferente de 10·16=160. III: t=d/v e t'=d/(2v)=t/2. A sequência é V,F,V.",
+            "Incorreta. I é verdadeira pela igualdade dos produtos máquina-horas. II é falsa porque duplicar a equipe, para trabalho fixo, reduz o prazo à metade: seriam 4 dias, não 16."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-06-004-04",
+          "optionComments": [
+            "Incorreta. 7h30min equivalem a 7,5 h; 12·7,5=90 máquina-horas. Faltariam 30 das 120 necessárias ao lote.",
+            "Correta. A tarefa requer 8·15=120 máquina-horas. Dispondo de 12 máquinas iguais desde o início, 12t=120, então t=10 h. Quantidade de máquinas e tempo são inversamente proporcionais.",
+            "Incorreta. 18 h com 12 máquinas forneceriam 216 máquina-horas, ultrapassando em 96 a exigência. O reforço diminui o prazo, não aumenta.",
+            "Incorreta. 22,5 h decorrem de multiplicar 15 por 12/8, tratando a relação como direta. O correto é 15·8/12=10 h, pois o trabalho é fixo."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-23-002-02",
+          "optionComments": [
+            "Incorreta. 7,5 é a média simples (6+9)/2, que ignora o peso maior da nota 9. A soma dos pesos é 2+3=5, não 2.",
+            "Correta. Multiplique cada nota pelo peso correspondente: 6·2+9·3=39. Divida pela soma dos pesos, 2+3=5. A média ponderada é 39/5=7,8 e o peso total é 5.",
+            "Incorreta. 8,0 exigiria numerador 40 com denominador 5. O numerador verdadeiro é 12+27=39, logo a média exata é 7,8.",
+            "Incorreta. 7,8 é a média correta, mas 3 é apenas o peso da segunda avaliação. O denominador inclui ambos os pesos: 5."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-23-002-04",
+          "optionComments": [
+            "Incorreta. As quatro parcelas conhecidas somam 40. Com 15, a soma seria 55 e a média 55/5=11, inferior a 12.",
+            "Incorreta. 18 faria a soma 58 e a média 58/5=11,6. A média solicitada exige soma 60.",
+            "Correta. Para média 12 em cinco observações, a soma é 5·12=60. As quatro conhecidas somam 40; a quinta é 60−40=20. A conferência 60/5=12 confirma.",
+            "Incorreta. 22 faria a soma 62 e a média 62/5=12,4, acima do valor informado."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-23-003-02",
+          "optionComments": [
+            "Correta. A lista tem cinco elementos, então a mediana é o terceiro, 4. A moda é 4, com duas ocorrências. A média é (2+4+4+6+10)/5=26/5=5,2; V,V,F.",
+            "Incorreta. II é verdadeira: 4 ocorre duas vezes, mais que qualquer outro valor. III é falsa, pois a média é 5,2 e não 6.",
+            "Incorreta. I é verdadeira: numa lista ordenada com cinco valores, a posição central é (5+1)/2=3, ocupada por 4.",
+            "Incorreta. III é falsa: uma média de 6 exigiria soma 30; a soma observada é 26. Mediana e moda são ambas 4."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-23-004-02",
+          "optionComments": [
+            "Incorreta. 12 minutos é o mínimo observado. A amplitude mede a extensão dos valores, obtida subtraindo o mínimo do máximo.",
+            "Incorreta. 15 minutos é o terceiro valor ordenado (mediana), não a amplitude. A medida pedida depende dos extremos 12 e 30.",
+            "Correta. A amplitude total é máximo menos mínimo: 30−12=18 minutos. Repetir o mínimo não altera os extremos nem a amplitude.",
+            "Incorreta. 30 minutos é o máximo da lista. Como o mínimo não é zero, o máximo sozinho não expressa a amplitude; é necessário subtrair 12."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-23-004-03",
+          "optionComments": [
+            "Incorreta. II é verdadeira: A tem amplitude 12−8=4 e B tem 18−2=16. A distribuição B possui maior extensão apesar de médias iguais.",
+            "Incorreta. III é falsa: média igual não implica dispersão igual. Aqui os afastamentos em relação a 10 são ±2 em A e ±8 em B, evidenciando dispersões distintas.",
+            "Incorreta. I é verdadeira: as somas de ambas as trincas são 30 e ambas têm três valores, então as médias são 10.",
+            "Correta. I: as médias são 30/3=10. II: as amplitudes são 4 e 16, respectivamente. III é falsa: as medidas de tendência central não determinam a dispersão. V,V,F."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-16-002-03",
+          "optionComments": [
+            "Correta. O coeficiente angular −3 torna f decrescente. Resolver −3x+9=0 dá x=3. Ao substituir −1, f(−1)=−3·(−1)+9=12, não 6; V,V,F.",
+            "Incorreta. II é verdadeira porque f(3)=−9+9=0. III é falsa: o produto de dois negativos vale +3, seguido da adição de 9.",
+            "Incorreta. I é verdadeira: para cada aumento de uma unidade em x, f diminui 3 unidades. III também é falsa, pois f(−1)=12.",
+            "Incorreta. III invalida a sequência: 6 seria f(1)=−3+9, não f(−1). As duas primeiras afirmações são verdadeiras."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-16-002-04",
+          "optionComments": [
+            "Incorreta. 15=3·5 considera apenas o termo variável. A reta tem intercepto 4, pois passa por (0,4). Falta somá-lo.",
+            "Incorreta. 17 não satisfaz a regra determinada pelos dois pontos: com intercepto 4, exigiria inclinação 13/5=2,6, distinta de (10−4)/2=3.",
+            "Correta. A inclinação é (10−4)/(2−0)=3 e o intercepto é f(0)=4. Assim f(x)=3x+4 e f(5)=15+4=19.",
+            "Incorreta. 21 exigiria, mantendo o intercepto 4, inclinação 17/5=3,4. Essa reta produziria f(2)=10,8 e não 10."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-16-003-02",
+          "optionComments": [
+            "Incorreta. Em x=−3, y=2·(−3)−6=−12, diferente de zero. O cruzamento horizontal exige ordenada zero.",
+            "Incorreta. x=0 corresponde ao encontro com o eixo vertical, no ponto (0,−6). O eixo horizontal é caracterizado por y=0.",
+            "Correta. No eixo x, a ordenada vale zero. Portanto 2x−6=0, 2x=6 e x=3; o ponto de interseção é (3,0).",
+            "Incorreta. Em x=6, y=12−6=6. O ponto (6,6) não pertence ao eixo horizontal."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-16-005-04",
+          "optionComments": [
+            "Incorreta. 32 representa acréscimo de apenas 5 reais em relação a C(6)=27. De seis a dez unidades há quatro incrementos de 2,50, totalizando 10 reais.",
+            "Incorreta. 35 implica acréscimo de 8 reais sobre 27, isto é, 2 reais por unidade adicional, incompatível com a inclinação observada de 2,50.",
+            "Correta. A taxa marginal é (27−17)/(6−2)=2,50. De C(2)=17 resulta b=17−5=12. Logo C(x)=2,50x+12 e C(10)=37 reais.",
+            "Incorreta. 42 acrescentaria 15 reais aos 27 cobrados por seis unidades, exigindo taxa de 3,75 por unidade nas quatro adicionais. A regra afim tem inclinação constante de 2,50."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-08-001-02",
+          "optionComments": [
+            "Incorreta. 9 seria o quinto termo da subsequência par: 21,18,15,12,9. A lacuna está na quarta posição dessa subsequência.",
+            "Correta. Separe os índices: ímpares 4,8,12,16; pares 21,18,15,12. O oitavo termo é o quarto par, obtido por 15−3=12.",
+            "Incorreta. 19 não respeita a regra dos índices pares: o sexto termo é 15 e o oitavo deve ser 3 unidades menor.",
+            "Incorreta. 24 pertence à continuação da subsequência crescente de múltiplos de 4, não à subsequência das posições pares, que decresce de 3 em 3."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-08-001-04",
+          "optionComments": [
+            "Correta. Os ímpares são 5,10,15,20,25; os pares 90,80,70,60,50. Os índices 9 e 10 correspondem, respectivamente, a 25 e 50.",
+            "Incorreta. 30 saltaria o quinto múltiplo de 5, que é 25. Embora 50 seja o próximo par, a primeira lacuna está errada.",
+            "Incorreta. 25 prolonga corretamente os índices ímpares, mas 70 já apareceu no sexto índice. Após 60, a subsequência par deve diminuir para 50.",
+            "Incorreta. 50 é o próximo valor par e 25 o próximo ímpar. As lacunas estão nos índices 9 e 10, nessa ordem, portanto não se pode inverter os dois valores."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-08-002-03",
+          "optionComments": [
+            "Incorreta. 36 é o sexto termo correto (25+11), mas o sétimo exige somar 13. 47 repetiria indevidamente o incremento anterior de 11.",
+            "Correta. O sexto termo é 25+11=36 e o sétimo é 36+13=49. São 6² e 7², coerentes com a sequência dos quadrados naturais.",
+            "Incorreta. 25+11=36, não 35. Mesmo aplicando o segundo incremento 13 a 35, o resultado 48 propagaria o erro inicial.",
+            "Incorreta. 49 e 64 são 7² e 8². A pergunta exige as posições 6 e 7, que são 36 e 49."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-08-005-04",
+          "optionComments": [
+            "Correta. O ciclo possui duas operações alternadas: 5+2=7; 7·2=14; 14+2=16; 16·2=32. Após multiplicar, volta-se à adição: 32+2=34.",
+            "Incorreta. 36 corresponderia a duas adições consecutivas de 2. A regra não prevê duas adições seguidas e exige somente uma operação para o sexto termo.",
+            "Incorreta. 64=32·2 repetiria a multiplicação que já produziu o quinto termo. A próxima operação do ciclo é adicionar 2.",
+            "Incorreta. 30=32−2 utiliza subtração, operação ausente da regra. A adição de 2 aumenta o valor para 34."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-081",
+      "disciplina": "mat",
+      "registros": [
+        {
+          "id": "Q-RAC-03-003-02",
+          "optionComments": [
+            "Incorreta. Contingência possui pelo menos uma linha verdadeira e uma falsa, por isso não pode ser a primeira categoria. Uma fórmula sempre verdadeira é tautologia.",
+            "Correta. Todas V caracteriza tautologia; todas F caracteriza contradição; presença de ambos os valores caracteriza contingência. As três classes distinguem-se pelo conjunto de resultados.",
+            "Incorreta. A primeira categoria está correta, mas contingência não significa todas F. Contradição é sempre falsa, enquanto contingência tem ambos os valores.",
+            "Incorreta. Contradição não possui nenhuma linha verdadeira e tautologia não possui nenhuma falsa. A alternativa troca as duas primeiras definições."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-03-003-04",
+          "optionComments": [
+            "Incorreta. p∧¬p é sempre falsa, pois uma proposição e sua negação não podem ser simultaneamente verdadeiras. Logo 1-C, não B; p↔q é contingente, não contraditória.",
+            "Correta. 1: p∧¬p=F em ambas as valorações (C). 2: p∨¬p=V em ambas (A). 3: p↔q é V com valores iguais e F com diferentes (B).",
+            "Incorreta. 1-C está correto, mas p∨¬p é sempre verdadeira, não contingente; p↔q depende de p e q, não é tautologia.",
+            "Incorreta. 1-A é incorreta porque p∧¬p nunca é V. 2-C também é incorreta, pois p∨¬p sempre vale V; apenas 3-B está correto."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-03-005-02",
+          "optionComments": [
+            "Incorreta. Com p=V, ¬p=F. Apesar de p∨q=V, a conjunção com F resulta F, não satisfazendo a premissa.",
+            "Incorreta. Com p=q=F, ¬p=V, mas p∨q=F. O primeiro fator falso torna toda a conjunção falsa.",
+            "Incorreta. Com p=V e q=F, p∨q=V, porém ¬p=F; portanto o resultado da conjunção continua falso.",
+            "Correta. Para a conjunção ser V, ¬p precisa ser V, logo p=F. Então p∨q somente será V quando q=V. A valoração F,V é a única possível."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-04-004-02",
+          "optionComments": [
+            "Incorreta. II é verdadeira: p→q e q→p têm antecedentes falsos, logo ambas são verdadeiras e sua conjunção também é V.",
+            "Correta. Na valoração F,F, a bicondicional é V por igualdade. As duas implicações são V e a conjunção é V. O OU exclusivo é F, pois não há valores diferentes. V,V,F.",
+            "Incorreta. I é verdadeira porque a bicondicional exige igualdade dos valores, não que ambos sejam verdadeiros. F,F também é uma linha verdadeira.",
+            "Incorreta. III é falsa: a disjunção exclusiva aceita somente V,F ou F,V. Com F,F, nenhuma proposição é verdadeira."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-04-004-04",
+          "optionComments": [
+            "Incorreta. A bicondicional não é verdadeira para valores diferentes: em V,F ou F,V, uma das implicações falha. Sua negação, ao contrário, é verdadeira nessas linhas.",
+            "Correta. p↔q é verdadeira em V,V e F,F (valores iguais). Sua negação troca os resultados, sendo verdadeira em V,F e F,V (valores diferentes).",
+            "Incorreta. A primeira lacuna está correta; a segunda não. Negar a igualdade lógica produz discordância, portanto os valores devem ser diferentes.",
+            "Incorreta. A segunda lacuna está correta, mas a primeira exige valores iguais. A bicondicional é falsa nas linhas em que p e q diferem."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-04-005-03",
+          "optionComments": [
+            "Incorreta. A primeira fórmula reduz-se a p, por absorção: quando p=F, a conjunção é F; quando p=V, é V. Não é a constante V.",
+            "Correta. 1-C: p∧(p∨q)=p, por absorção. 2-A: p∨¬p é o terceiro excluído, sempre V. 3-B: p∧¬p é contradição, sempre F.",
+            "Incorreta. A primeira fórmula não é constante F, pois p=V garante p∨q=V e a conjunção V. A terceira é constante F, não p.",
+            "Incorreta. 1-C está correto, mas as constantes das outras fórmulas estão invertidas: p∨¬p=V e p∧¬p=F para qualquer p."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-07-001-04",
+          "optionComments": [
+            "Incorreta. O símbolo ∈ relaciona um elemento ao conjunto. A lista B contém equipamentos individuais, não o conjunto A como elemento. Ter elementos comuns não estabelece A∈B.",
+            "Incorreta. Para B⊆A, todo elemento de B deveria estar em A. O scanner pertence a B, mas não a A, refutando a inclusão.",
+            "Correta. Notebook e impressora, todos os elementos de A, pertencem a B. Logo A⊆B. Como scanner está exclusivamente em B, B não é subconjunto de A; a inclusão é própria.",
+            "Incorreta. Igualdade de conjuntos exige os mesmos elementos em ambos. Compartilhar notebook e impressora não basta, pois B contém adicionalmente scanner."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-07-002-04",
+          "optionComments": [
+            "Incorreta. A lista {1,3} contém os elementos de A ausentes em B, portanto A−B e não A∩B. Os elementos comuns são 2 e 5.",
+            "Correta. A∩B={2,5} (C); A∪B={1,2,3,4,5} (B); A−B={1,3} (A). A união reúne elementos sem duplicá-los, a diferença é orientada.",
+            "Incorreta. A união B da coluna de resultados contém cinco elementos, mas a interseção contém somente 2 e 5. A diferença A−B exclui os elementos comuns.",
+            "Incorreta. 1-C está correto. A união deve incluir 4, presente em B, e todos os elementos de A; é a lista B. A diferença é a lista A, não B."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-12-001-02",
+          "optionComments": [
+            "Incorreta. 7=2+3+2 conta peças isoladas. Uma combinação exige uma escolha de cada categoria, então as quantidades devem ser multiplicadas.",
+            "Incorreta. 10=2·(3+2) trata calças e sapatos como escolhas alternativas. Cada combinação exige simultaneamente uma calça e um par de sapatos.",
+            "Correta. Pelo princípio multiplicativo, cada uma das 2 camisas pode ser combinada com 3 calças e, para cada par, com 2 escolhas de sapatos. Total 2·3·2=12.",
+            "Incorreta. 18=3·3·2 supõe três opções de camisa, mas existem apenas duas. As demais categorias possuem três e duas opções."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-12-001-04",
+          "optionComments": [
+            "Incorreta. 18=2·3·3 restringiria indevidamente a segunda posição a três algarismos. Após escolher o primeiro, ainda restam quatro disponíveis.",
+            "Incorreta. 20=2·5·2 não respeita as quantidades disponíveis em cada etapa. A segunda posição tem quatro opções e a terceira, três.",
+            "Correta. O primeiro algarismo é 2 ou 4, duas opções. Excluído o escolhido, há quatro opções para a segunda posição e três para a terceira, sem repetição. Total 2·4·3=24.",
+            "Incorreta. 30=2·5·3 permitiria cinco escolhas na segunda posição, incluindo o primeiro algarismo já usado. A exigência de distinção reduz essa etapa a quatro."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-24-004-02",
+          "optionComments": [
+            "Incorreta. 3 é a quantidade de resultados favoráveis, não o percentual. Para obter a probabilidade é preciso dividir pelo total de dez fichas.",
+            "Correta. Há 3 resultados favoráveis entre 3+7=10 fichas equiprováveis. P(vermelha)=3/10=0,30=30%.",
+            "Incorreta. 70%=7/10 é a probabilidade de retirar azul, evento complementar. Para vermelha, o numerador é 3.",
+            "Incorreta. 75% corresponderia a três resultados favoráveis em quatro equiprováveis, não aos três entre dez da urna."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-06-001-02",
+          "optionComments": [
+            "Incorreta. A frase condicional estabelece a primeira premissa p→q, utilizada para justificar a inferência. Não é a proposição que o argumento pretende concluir.",
+            "Incorreta. Há autorização representa p, a segunda premissa factual. Ela confirma o antecedente e permite aplicar modus ponens, mas não é a conclusão.",
+            "Correta. Identificando p como autorização e q como registro, as premissas são p→q e p. Pelo modus ponens, deduz-se q, ou 'há registro', introduzida por 'portanto'.",
+            "Incorreta. Autorização e registro são proposições distintas. A condicional relaciona as duas, mas não as identifica como uma única premissa; a conclusão é q."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-09-001-04",
+          "optionComments": [
+            "Incorreta. A lista põe Marta antes de Paulo, contrariando diretamente a pista Paulo à frente de Marta, embora as demais posições possam respeitar parte das relações.",
+            "Incorreta. A lista coloca Joana antes de Marta, violando a segunda pista. A ordem exige Marta antes de Joana.",
+            "Incorreta. Essa ordem é inversa à cadeia exigida: Rita não pode preceder Joana, Joana não pode preceder Marta e Marta não pode preceder Paulo.",
+            "Correta. As pistas estabelecem Paulo antes de Marta, Marta antes de Joana e Joana antes de Rita. Pela transitividade da precedência, a única ordem completa é Paulo, Marta, Joana, Rita."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        }
+      ]
     }
   ]
 }
