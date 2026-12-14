@@ -9465,6 +9465,314 @@
           "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-066",
+      "disciplina": "mat",
+      "registros": [
+        {
+          "id": "Q-MAT-22-002-06",
+          "optionComments": [
+            "Incorreta. I é verdadeira: as diferenças são 10, 15 e 20; II é falsa, porque 70/130 supera 80/180, mesmo com aumento da contagem.",
+            "Incorreta. II é falsa: Norte cai de 53,85% para 44,44%; III é verdadeira, pois 75/165=5/11. A alternativa exclui I, que é verdadeira.",
+            "Correta. Março tem a maior diferença, 20 contra 10 e 15; em fevereiro Sul representa 75/165=5/11. A participação de Norte cai de 53,85% para 44,44%, tornando II falsa.",
+            "Incorreta. Inclui II indevidamente: Norte cresce em quantidade, mas sua participação no total diminui; I e III são verdadeiras."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-22-002-07",
+          "optionComments": [
+            "Incorreta. 40 é somente a redução líquida de 25% de 160; ignorar as 50 entradas deixaria 170 processos.",
+            "Correta. A meta é 160×0,75=120; pelo balanço 160+50−x=120, são necessários 90 encerramentos.",
+            "Incorreta. 120 é o estoque final pretendido, não as saídas. Encerrar 120 deixaria 90 processos.",
+            "Incorreta. Encerrar 50 somente compensa as entradas e mantém o estoque em 160, sem a redução exigida."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-22-003-02",
+          "optionComments": [
+            "Incorreta. 20% corresponde a 72°, não 144°; seriam 30 ocorrências em um total de 150.",
+            "Correta. 144/360=0,4=40%; multiplicar 150 por 0,4 resulta em 60 ocorrências.",
+            "Incorreta. 45% exigiria 162° e corresponderia a 67,5 de 150; nenhum desses valores corresponde ao setor informado.",
+            "Incorreta. 60% equivale a 216°; embora 90 seja 60% de 150, o ângulo dado corresponde a 40%."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-22-003-04",
+          "optionComments": [
+            "Incorreta. I é verdadeira, pois 72/360×500=100; III é falsa, porque 180° representa metade, ou 250.",
+            "Incorreta. II é verdadeira: 108/360×500=150; III é falsa, pois metade de 500 vale 250.",
+            "Incorreta. Os dois primeiros setores reúnem 100 e 150 casos, mas o terceiro reúne 250, não 200.",
+            "Correta. A=72/360×500=100; B=108/360×500=150; C=180/360×500=250. Logo I e II verdadeiras e III falsa."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-22-003-06",
+          "optionComments": [
+            "Incorreta. 30% vem de 120/400, usando o total anterior; o novo denominador inclui os 40 registros adicionais.",
+            "Correta. Arquivo tinha 0,2×400=80; agora são 120 de 440 registros, ou 120/440×100≈27,27%.",
+            "Incorreta. 18,18% vem de 80/440, atualizando o total sem acrescentar os 40 registros ao numerador.",
+            "Incorreta. 20% é a proporção anterior; acrescentar registros exclusivamente a Arquivo eleva sua participação para 120/440."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-22-003-07",
+          "optionComments": [
+            "Incorreta. II também é verdadeira: (30%−25%)×600=30; III é falsa, pois o ângulo depende da proporção, não da contagem.",
+            "Incorreta. I é verdadeira: 20% de 600 equivale a 120; II é verdadeira e III falsa.",
+            "Incorreta. III é falsa: Protocolo continua representando 25% do círculo, isto é, 90°, ainda que a contagem cresça.",
+            "Correta. I: 0,2×600=120; II: 0,05×600=30; III: 0,25×360°=90°, sem mudança. Sequência V,V,F."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-22-003-08",
+          "optionComments": [
+            "Correta. Cada processo vale 360°/720=0,5°; transferir 36 desloca 18°. Os setores passam a 126−18=108° e 90+18=108°.",
+            "Incorreta. Confunde 36 processos com 36 graus; são dois processos por grau, então o deslocamento é de 18°.",
+            "Incorreta. 6,3° corresponde a 5% de 126°, mas os 36 processos representam 5% do círculo inteiro, ou 18°.",
+            "Incorreta. Aumenta corretamente o segundo setor em 18°, mas o primeiro deve perder os mesmos 18° para manter o total."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-22-004-02",
+          "optionComments": [
+            "Incorreta. 12 é o aumento em unidades, não em porcentagem; deve-se dividir 92−80 pela base inicial de 80.",
+            "Correta. O crescimento sobre abril é (92−80)/80×100=15%; maio equivale a 115% de abril.",
+            "Incorreta. 20% de 80 corresponde a 16 atendimentos extras e levaria a 96, não 92.",
+            "Incorreta. 25% de 80 equivale a 20 atendimentos extras, levando a 100, não 92."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-22-004-03",
+          "optionComments": [
+            "Correta. I: 50/200=25%; II: −25/250=−10%; III: 25/200=12,5%, não 25%. Somente I e II.",
+            "Incorreta. I é verdadeira, mas III é falsa, pois o crescimento total é 12,5%; exclui II, que é verdadeira.",
+            "Incorreta. II é verdadeira, mas III é falsa; I é verdadeira porque o acréscimo inicial de 50 equivale a 25% de 200.",
+            "Incorreta. III invalida o conjunto: os fatores sucessivos 1,25×0,9=1,125 representam aumento líquido de 12,5%."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-22-004-04",
+          "optionComments": [
+            "Correta. 1=120−100=20 unidades (A); 2=(108−120)/120=−10% (C); 3=(108−100)/100=8% (B).",
+            "Incorreta. Troca 1 e 3: +8% é a taxa total, enquanto a primeira diferença absoluta vale +20 unidades.",
+            "Incorreta. O item 2 é queda de 12 sobre 120, ou −10%; o item 3 é aumento de 8 sobre 100, ou +8%.",
+            "Incorreta. O item 1 é +20 unidades e o item 2 é −10%; apenas o item 3 está associado corretamente."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-22-005-03",
+          "optionComments": [
+            "Incorreta. 10 resulta de descontar as mesmas 50 conclusões duas vezes; os subtotais por equipe não são saídas adicionais.",
+            "Incorreta. 40 é o saldo inicial; as entradas superam as conclusões em 20, logo o estoque aumenta para 60.",
+            "Correta. Saldo=40+70−50=60. As 30 e 20 conclusões são componentes das 50 já descontadas.",
+            "Incorreta. 110 é o estoque antes das conclusões, pois 40+70=110; falta descontar 50 saídas."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-22-005-04",
+          "optionComments": [
+            "Incorreta. III é falsa: a tabela discrimina as mesmas 60 conclusões, e não outras 60; I e II são verdadeiras.",
+            "Incorreta. II é verdadeira: 35+25=60, exatamente o total informado. I é verdadeira e III falsa.",
+            "Correta. 15+85−60=40; 35+25=60; relatório e tabela contam as mesmas conclusões, não 120 distintas. V,V,F.",
+            "Incorreta. I é verdadeira: das 100 pendências após entradas retiram-se 60, restando 40; II é verdadeira e III falsa."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-22-005-05",
+          "optionComments": [
+            "Incorreta. Norte tem mais atendimentos no prazo em números absolutos, mas 180/240=75%, inferior aos 112/140=80% de Sul.",
+            "Correta. A taxa de Sul é 80%, contra 75% de Norte. É necessário usar o total de cada unidade como denominador."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-22-005-06",
+          "optionComments": [
+            "Correta. Os grupos são disjuntos: (180+112)/(240+140)=292/380≈76,842%, arredondados a 76,8%.",
+            "Incorreta. 77,5% é a média simples de 75% e 80%; os volumes 240 e 140 são distintos, exigindo ponderação.",
+            "Incorreta. 75% é somente a taxa de Norte; omite o numerador e o denominador da unidade Sul.",
+            "Incorreta. 80% é somente a taxa de Sul; a inclusão dos 240 atendimentos de Norte reduz a taxa conjunta."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-22-005-07",
+          "optionComments": [
+            "Correta. I: 64+52−96=20 comuns; II: 18/96, não 18/116; III: 96−20=76 exclusivos. V,F,V.",
+            "Incorreta. II é falsa porque 116 inclui duas vezes os 20 estabelecimentos comuns; III é verdadeira, pois há 76 exclusivos.",
+            "Incorreta. I é verdadeira pela inclusão-exclusão: 64+52−96=20; II é falsa e III verdadeira.",
+            "Incorreta. II é falsa: a população de estabelecimentos distintos é 96; 116 é a soma de visitas, com duplicidade."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-067",
+      "disciplina": "mat",
+      "registros": [
+        {
+          "id": "Q-MAT-04-002-01",
+          "optionComments": [
+            "Incorreta. Um primo precisa de exatamente dois divisores positivos distintos; 1 tem somente um, o próprio 1.",
+            "Correta. O enunciado é falso: 1 não é primo nem composto, pois possui um único divisor positivo."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-04-002-06",
+          "optionComments": [
+            "Incorreta. 450=2×3²×5² é múltiplo de 150, mas o expoente de 2 é ímpar, logo não é quadrado.",
+            "Incorreta. 2.250=2×3²×5³ tem expoentes ímpares de 2 e 5, incompatíveis com um quadrado perfeito.",
+            "Incorreta. 3.600=60² é múltiplo de 150, mas não é mínimo, pois 900=30² também satisfaz as condições.",
+            "Correta. 150=2×3×5²; os menores expoentes pares suficientes são 2,2,2. O menor quadrado múltiplo é 2²×3²×5²=900."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-04-002-07",
+          "optionComments": [
+            "Incorreta. 81=3⁴ tem apenas um primo distinto (C); 96=2⁵×3 tem dois primos distintos, um repetido (D). A alternativa troca as descrições.",
+            "Correta. 81=3⁴ (C); 77=7×11 (B); 96=2⁵×3 (D); 101 não é divisível por 2,3,5,7, os primos até √101, então é primo (A).",
+            "Incorreta. 77=7×11 não é primo; 101 é primo, não produto de dois primos distintos. As descrições A e B foram trocadas.",
+            "Incorreta. 81 é potência de um único primo, não produto de dois distintos; 77 tem dois fatores primos distintos."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-04-002-08",
+          "optionComments": [
+            "Correta. 9=3² tem exatamente três divisores, 1,3,9, e divide 360, pois 360/9=40.",
+            "Incorreta. 8=2³ tem quatro divisores, 1,2,4,8; a divisibilidade por 360 não basta.",
+            "Incorreta. 15=3×5 tem quatro divisores positivos, 1,3,5,15; não cumpre a condição de três.",
+            "Incorreta. 25=5² tem três divisores, mas 360 possui só um fator 5 na fatoração, então não é divisível por 25."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-04-003-03",
+          "optionComments": [
+            "Incorreta. 60 é múltiplo de 12 e 30, porém não de 18; o segundo alarme não toca nesse instante.",
+            "Incorreta. 90 é múltiplo de 18 e 30, mas 90/12=7,5 ciclos; o primeiro não coincide.",
+            "Incorreta. 120 é múltiplo de 12 e 30, mas 120/18 não é inteiro; falha o requisito de simultaneidade.",
+            "Correta. 12=2²×3; 18=2×3²; 30=2×3×5. O MMC utiliza os maiores expoentes: 2²×3²×5=180."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-04-003-04",
+          "optionComments": [
+            "Correta. 16=2⁴, 24=2³×3; MMC=2⁴×3=48. Somando 48 minutos a 9h10, chega-se a 9h58.",
+            "Incorreta. 8 é o MDC, não o MMC; nenhum período completo de 16 ou 24 minutos transcorre em oito minutos.",
+            "Incorreta. 24 completa o segundo ciclo, mas 24/16=1,5; os avisos não coincidem às 9h34.",
+            "Incorreta. 96 é múltiplo comum, porém a primeira coincidência ocorre após 48 minutos, não 96."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-04-003-06",
+          "optionComments": [
+            "Incorreta. Às 8h a segunda rotina ainda não iniciou; às 12h, 228 minutos após 8h12 não são múltiplos de 36. Há só três coincidências.",
+            "Incorreta. Exclui uma coincidência válida: os horários são 8h48, 10h e 11h12, separados pelo MMC de 72 minutos.",
+            "Correta. Em minutos após 8h, t é múltiplo de 24 e t−12 de 36. Os instantes válidos até 240 são 48,120,192: três coincidências.",
+            "Incorreta. Conta ciclos de apenas uma rotina; a segunda tem período de 36 minutos e início defasado, restringindo as coincidências."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-04-003-07",
+          "optionComments": [
+            "Incorreta. 10 fornece MMC 360 e MDC 2, mas não é mínimo: 5 já fornece o fator que falta em 72.",
+            "Incorreta. 15 fornece MMC 360 e MDC 3, porém repete um fator 3 que já existe em 72; 5 é suficiente.",
+            "Incorreta. 45 fornece MMC 360 e MDC 9, mas repete 3² sem necessidade. O menor n é 5.",
+            "Correta. 72=2³×3² e 360=2³×3²×5. Basta o fator ausente 5, logo n=5 e MDC(72,5)=1."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-04-004-02",
+          "optionComments": [
+            "Incorreta. 12 divide ambos os totais, mas 24 também divide e é maior; 12 conjuntos não são o máximo.",
+            "Correta. 48=2⁴×3 e 72=2³×3²; MDC=2³×3=24. São 24 conjuntos com 2 canetas e 3 blocos cada.",
+            "Incorreta. 8 é divisor comum, mas não o maior; o máximo é 24, tanto para o MDC quanto para o número de conjuntos.",
+            "Incorreta. O MDC é 24, mas 72 conjuntos exigiriam ao menos 72 canetas, e só há 48; 72 não divide 48."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-04-004-04",
+          "optionComments": [
+            "Correta. I: MDC(16,24)=8; II: 15 e 28 são coprimos, logo MDC=1; III: MDC(40,60)=20, não 10. Apenas I e II.",
+            "Incorreta. I é verdadeira, mas III é falsa porque 20 divide 40 e 60 e é maior que 10; II também é verdadeira.",
+            "Incorreta. II é verdadeira; III é falsa e I é verdadeira, pois os menores expoentes comuns em 16 e 24 dão 2³=8.",
+            "Incorreta. III é falsa: 40=2³×5 e 60=2²×3×5; o MDC é 2²×5=20. I e II são verdadeiras."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-04-004-07",
+          "optionComments": [
+            "Incorreta. 60×70=4.200, diferente de MDC×MMC=12×420=5.040; além disso MDC(60,70)=10.",
+            "Incorreta. 72 satisfaz MDC 12, mas o MMC correspondente é 60×72/12=360, não 420.",
+            "Correta. Pela identidade a×b=MDC×MMC, b=12×420/60=84. MDC(60,84)=12 e MMC=60×84/12=420.",
+            "Incorreta. 420 é múltiplo de 60, portanto o MDC é 60, não 12, embora o MMC seja 420."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-04-005-02",
+          "optionComments": [
+            "Incorreta. 30 minutos são múltiplos de 30, mas não de 20; só um ônibus parte às 8h30.",
+            "Incorreta. 40 minutos são múltiplos de 20, mas não de 30; não há partida simultânea às 8h40.",
+            "Correta. 20=2²×5 e 30=2×3×5; MMC=2²×3×5=60 minutos. A primeira coincidência após 8h é às 9h.",
+            "Incorreta. 90 minutos são múltiplos de 30, mas não de 20; a primeira coincidência ocorre antes, às 9h."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-04-005-03",
+          "optionComments": [
+            "Incorreta. 21 kits com 4 e 6 itens usam todos os materiais, porém 42 também divide ambos os totais e permite mais kits.",
+            "Correta. 84=2²×3×7 e 126=2×3²×7; MDC=42. Cada kit recebe 84/42=2 lápis e 126/42=3 canetas.",
+            "Incorreta. 63 não divide 84; 63 kits de dois lápis exigiriam 126 lápis, excedendo o estoque.",
+            "Incorreta. 14 kits de 6 lápis e 9 canetas são possíveis, mas não maximizam o número de kits; o MDC é 42."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-04-005-04",
+          "optionComments": [
+            "Incorreta. II é verdadeira porque MDC(72,90)=18; a sequência erra a segunda posição.",
+            "Incorreta. I é verdadeira: MMC(9,12)=36. As três afirmações são verdadeiras, portanto F na primeira posição é incorreto.",
+            "Correta. MMC(9,12)=36; MDC(72,90)=18; MMC(8,12)×MDC(8,12)=24×4=96=8×12. V,V,V.",
+            "Incorreta. III é verdadeira pela identidade MMC×MDC=a×b: 24×4=96=8×12."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-04-005-06",
+          "optionComments": [
+            "Correta. O MDC de 168,210,294 é 42, o maior tamanho comum. São 4+5+7=16 pilhas, exigindo 16/8=2 cartelas.",
+            "Incorreta. Uma cartela fornece oito etiquetas, menos que as 16 pilhas mínimas obtidas usando o MDC.",
+            "Incorreta. Três cartelas fornecem 24 etiquetas; as 16 pilhas de tamanho máximo exigem apenas duas, logo três não é mínimo.",
+            "Incorreta. Quatro cartelas são desnecessárias: o maior tamanho comum de 42 documentos minimiza o número de pilhas em 16."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
+        }
+      ]
     }
   ]
 }
