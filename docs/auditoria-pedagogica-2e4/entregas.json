@@ -12242,6 +12242,310 @@
           "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-084",
+      "disciplina": "pt",
+      "registros": [
+        {
+          "id": "Q-POR-03-005-04",
+          "optionComments": [
+            "Incorreta como resposta ao EXCETO. A descrição pode caracterizar personagens e cenários dentro de uma narrativa, fornecendo elementos para compreender os acontecimentos. A presença dessa sequência não altera necessariamente o gênero.",
+            "Incorreta como resposta ao EXCETO. Um tutorial pode apresentar conceitos em sequência expositiva antes de orientar a execução de tarefas em sequência injuntiva. A combinação é compatível com sua finalidade.",
+            "Incorreta como resposta ao EXCETO. O gênero é uma forma de comunicação situada socialmente: finalidade, interlocutores, suporte, esfera de circulação e composição contribuem para reconhecê-lo. Não depende de uma única estrutura frasal.",
+            "Correta como resposta ao EXCETO. Uma frase imperativa caracteriza localmente uma orientação ou ordem, mas pode aparecer em avisos, cartas, anúncios, receitas e outros gêneros. Não constitui condição suficiente para classificar todo o documento como manual."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-02-001-03",
+          "optionComments": [
+            "Incorreta como resposta ao EXCETO. A redução de erros de cadastro constitui o benefício informado no primeiro período. O verbo no pretérito perfeito registra um resultado já observado, sem afirmar que todos os problemas foram resolvidos.",
+            "Incorreta como resposta ao EXCETO. O advérbio 'ainda' indica persistência de uma dificuldade. A segunda frase limita a extensão do benefício, distinguindo redução de erros de eliminação de obstáculos de acesso.",
+            "Incorreta como resposta ao EXCETO. A manutenção do balcão de orientação é anunciada como providência coerente com as dificuldades das pessoas sem internet. A terceira frase apresenta uma resposta prática à limitação anteriormente identificada.",
+            "Correta como resposta ao EXCETO. Manter um balcão não comprova que os obstáculos desapareceram; ao contrário, responde à dificuldade persistente, explicitada na segunda frase. A alternativa confunde medida de suporte com comprovação de solução integral."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-02-002-02",
+          "optionComments": [
+            "Incorreta. A primeira frase formula a ideia geral de que a inclusão reduz barreiras, funcionando como tópico frasal. A segunda, introduzida por 'por exemplo', apresenta uma realização concreta dessa ideia, não o contrário.",
+            "Correta. A primeira estabelece o núcleo temático (1); a segunda particulariza-o com uma versão acessível do formulário (2); a terceira apresenta a explicação causal introduzida por 'porque' (3).",
+            "Incorreta. A primeira é corretamente identificada como tópico frasal, mas a segunda apresenta ilustração concreta, não explicação causal. O último período, marcado por 'porque', cumpre a função explicativa.",
+            "Incorreta. A justificativa das necessidades distintas desenvolve a ideia anterior, não constitui o tópico frasal inicial. A frase sobre atendimento inclusivo tem caráter geral e organiza os demais períodos."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-02-002-03",
+          "optionComments": [
+            "Incorreta. Um exemplo particulariza ou ilustra uma ideia, mas não necessariamente expressa o núcleo do parágrafo. Títulos identificam seções ou textos e não correspondem aos períodos que desenvolvem internamente a ideia principal.",
+            "Correta. O tópico frasal expressa a ideia central que orienta a organização do parágrafo. Os períodos de apoio podem explicá-la, exemplificá-la, contextualizá-la ou fornecer evidências, estabelecendo hierarquia informativa.",
+            "Incorreta. O vocativo é termo de chamamento do interlocutor, independente da estrutura sintática nuclear da oração. Subtítulos organizam seções, mas não são, por definição, períodos de desenvolvimento do parágrafo.",
+            "Incorreta. O desfecho normalmente encerra uma unidade textual, enquanto conectivos adversativos estabelecem oposição. Nenhum desses conceitos descreve adequadamente a relação geral entre ideia central e desenvolvimento."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-02-002-04",
+          "optionComments": [
+            "Incorreta como resposta ao EXCETO. A primeira frase enuncia a ideia abrangente de planejamento. Os períodos seguintes apresentam divulgação, acessibilidade e coordenação como medidas subordinadas a esse núcleo temático.",
+            "Incorreta como resposta ao EXCETO. Informar locais e horários e prever atendimento acessível são providências concretas que exemplificam dimensões do planejamento. Elas desenvolvem o tópico inicial sem mudar o tema.",
+            "Incorreta como resposta ao EXCETO. O último período explicita a integração das medidas por meio da coordenação, retomando o planejamento que articula as ações. Cumpre função de síntese ou fechamento do desenvolvimento.",
+            "Correta como resposta ao EXCETO. O tempo presente não determina a função de tópico frasal: essa função depende da hierarquia semântica. A terceira frase desenvolve uma medida específica de acessibilidade, subordinada à ideia geral de planejamento."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-02-003-02",
+          "optionComments": [
+            "Incorreta. II é verdadeira: 'essa instalação' nominaliza e retoma a ação de instalar anunciada no segundo período. III é falsa, pois o texto acrescenta prazo de instalação e necessidade de reorganização.",
+            "Incorreta. I é verdadeira: 'os móveis' recupera as estantes por uma expressão nominal de sentido mais abrangente. III é falsa porque a retomada coexiste com informações novas sobre o prazo e a consequência da instalação.",
+            "Correta. I: 'os móveis' retoma as estantes. II: 'essa instalação' recupera o evento anunciado. III é falsa, pois 'amanhã' e a reorganização das salas acrescentam informações. A coesão referencial permite a progressão temática.",
+            "Incorreta. As duas retomadas são válidas: móveis recupera o objeto mencionado e instalação recupera a ação prevista. Além disso, o texto progride com uma previsão temporal e uma consequência prática, contrariando III."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-02-003-03",
+          "optionComments": [
+            "Incorreta. 'Os arquivos' recupera uma entidade nominal, os documentos, não um evento. 'Essa mudança' sintetiza a alteração de horário anteriormente expressa, portanto as duas primeiras categorias foram invertidas.",
+            "Incorreta. A segunda expressão recupera um evento já informado, a ampliação do horário, em vez de introduzir novo dado temporal. O início na terça-feira é que exemplifica o acréscimo informativo.",
+            "Correta. 'Os arquivos' retoma o objeto (1); 'essa mudança' sintetiza o evento de alteração do horário (2); a indicação do início na terça-feira acrescenta informação temporal (3). A sequência distingue referência e progressão.",
+            "Incorreta. A primeira expressão mantém a continuidade referencial com documentos, não constitui exclusivamente informação nova. O terceiro enunciado acrescenta o início da aplicação, em vez de retomar um objeto nominal."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-02-003-04",
+          "optionComments": [
+            "Incorreta como resposta ao EXCETO. 'As peças' recupera, por relação entre conjunto e integrantes, os elementos da coleção mencionada anteriormente. Esse vínculo lexical mantém a continuidade temática.",
+            "Incorreta como resposta ao EXCETO. 'O trabalho' pode sintetizar a atividade de catalogação que acaba de ser anunciada. A expressão nominal retoma um processo, e o prazo de conclusão reforça essa interpretação.",
+            "Incorreta como resposta ao EXCETO. A referência ao próximo mês acrescenta a previsão de encerramento da atividade em andamento. Assim, a retomada do trabalho convive com a introdução de um dado temporal novo.",
+            "Correta como resposta ao EXCETO. A expressão 'o trabalho' não designa necessariamente o recebimento da coleção. O antecedente contextual mais pertinente é a catalogação em andamento, cuja conclusão futura é mencionada; a alternativa impõe uma referência exclusiva injustificada."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-02-004-01",
+          "optionComments": [
+            "Incorreta. A conjunção 'embora' introduz uma oração subordinada adverbial concessiva. A instabilidade é um obstáculo que poderia interromper o serviço, não a causa que produz sua continuidade.",
+            "Correta. O enunciado está errado porque a oração introduz concessão: apesar da instabilidade, os atendimentos continuaram. A relação contrasta uma circunstância desfavorável com a realização da ação principal."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-02-004-03",
+          "optionComments": [
+            "Correta. 'Porque' introduz a causa do reforço, o crescimento da demanda. 'Entretanto' marca contraste entre a expectativa de redução do prazo e o resultado efetivo. III é falsa, pois 'não caiu' nega a queda.",
+            "Incorreta. II é verdadeira: entretanto estabelece oposição entre os segmentos. III é falsa porque o advérbio 'não' incide sobre 'caiu', negando explicitamente a redução do prazo. I também é verdadeira.",
+            "Incorreta. III é falsa pela negação expressa de queda. Além disso, o crescimento da demanda é apresentado como causa do reforço e o segundo segmento estabelece contraste, tornando I e II verdadeiras.",
+            "Incorreta. I e II descrevem corretamente as relações causal e adversativa, mas III contradiz o texto: afirmar uma queda quando o enunciado diz 'não caiu' altera a polaridade da proposição."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-02-004-04",
+          "optionComments": [
+            "Incorreta como resposta ao EXCETO. A locução prepositiva 'por causa de' introduz o motivo do adiamento: a chuva é apresentada como circunstância causadora da decisão. A classificação está adequada.",
+            "Incorreta como resposta ao EXCETO. 'Apesar de' introduz uma circunstância que poderia impedir a visita, mas não a impediu. Essa quebra de expectativa caracteriza concessão, diferentemente de causa ou condição.",
+            "Incorreta como resposta ao EXCETO. A conjunção 'se' estabelece uma hipótese da qual depende o adiamento anunciado. A relação é condicional, pois não afirma que a chuva já ocorreu.",
+            "Correta como resposta ao EXCETO. 'Para que' introduz finalidade, isto é, um objetivo pretendido. A frase faria do ato de adiar uma medida destinada a provocar chuva, não uma consequência causada pela chuva; a relação semântica foi alterada."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-02-005-01",
+          "optionComments": [
+            "Incorreta. 'Alguns' indica que há setores abrangidos, sem afirmar que todos estejam incluídos. Trocar esse quantificador por 'todos' transforma a afirmação em universal e acrescenta informação não autorizada.",
+            "Correta. A afirmação está errada: 'todos' abrange a totalidade do conjunto, enquanto 'alguns' não estabelece essa abrangência universal. O resumo modifica o escopo da informação original."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-02-005-02",
+          "optionComments": [
+            "Incorreta. A expressão 'somente às terças-feiras' restringe o dia da ampliação. Estendê-la a todos os dias úteis inclui dias que expressamente permaneceriam com o horário atual.",
+            "Correta. 'Apenas às terças' preserva a exclusividade temporal; 'nos outros dias, o horário não mudará' conserva a segunda informação. A paráfrase mantém as duas condições do original.",
+            "Incorreta. A alternativa inverte a distribuição das mudanças: o original prevê ampliação na terça e manutenção nos demais dias, não manutenção na terça e ampliação nos outros.",
+            "Incorreta. O texto original estabelece uma regra temporal fixa. Condicionar a ampliação à existência de solicitação introduz requisito não mencionado e elimina a determinação das terças-feiras."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-02-005-03",
+          "optionComments": [
+            "Incorreta. I preserva a entrega ocorrida ontem e a revisão ainda pendente, por meio de estrutura concessiva. III também conserva ambos os fatos, com uma nominalização da entrega e explicitação da pendência.",
+            "Incorreta. II afirma revisão já concluída e a transforma em causa da entrega. Isso contradiz a necessidade de revisão ainda existente; III, por outro lado, mantém a informação original.",
+            "Correta. I conserva o contraste em estrutura concessiva, e III mantém a entrega passada e a pendência da revisão. II introduz fato e nexo causal não afirmados, invertendo a situação dos anexos.",
+            "Incorreta. II invalida o conjunto: a oração causal 'como os anexos foram revisados' apresenta a revisão como concluída, ao contrário de 'ainda precisam ser revisados'. I e III preservam os fatos."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-02-005-04",
+          "optionComments": [
+            "Incorreta como resposta ao EXCETO. 'No máximo cinco' reproduz o limite quantitativo de 'até cinco'; 'recebidas antes de sexta-feira' conserva a condição temporal. Nenhuma ampliação da obrigação é introduzida.",
+            "Incorreta como resposta ao EXCETO. A expressão 'somente propostas entregues antes de sexta-feira' preserva a condição necessária para integrar a análise. 'Limitada a cinco' mantém o teto quantitativo.",
+            "Incorreta como resposta ao EXCETO. A frase expressa uma consequência correta do teto: não há compromisso de analisar mais de cinco propostas. Contudo, isoladamente, ela não reitera o prazo; não contradiz a condição temporal, ao contrário da última alternativa.",
+            "Correta como resposta ao EXCETO. Analisar obrigatoriamente todas as propostas elimina o teto de cinco; admitir entregas após sexta-feira elimina a condição temporal. A reformulação contradiz expressamente ambas as restrições, constituindo a exceção inequívoca."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-085",
+      "disciplina": "pt",
+      "registros": [
+        {
+          "id": "Q-POR-15-001-03",
+          "optionComments": [
+            "Incorreta. 'O parecer' é o conteúdo enviado, complemento sem preposição exigida, portanto objeto direto (C). 'Ao órgão' indica o destinatário preposicionado, objeto indireto (B). A alternativa inverte as duas funções.",
+            "Incorreta. O destinatário 'ao órgão' não informa quando o envio ocorreu, mas a quem se enviou o parecer. O segmento temporal é 'durante a reunião'; por isso B e A não podem ser trocados.",
+            "Incorreta. 'O parecer' completa diretamente o sentido de enviar e não expressa tempo. 'Durante a reunião' acrescenta circunstância temporal, não é objeto direto. Apenas a classificação de 'ao órgão' está correta.",
+            "Correta. Enviar, nesse contexto, admite dois complementos: enviar algo (o parecer, C) a alguém (ao órgão, B). 'Durante a reunião' localiza temporalmente o envio e constitui adjunto adverbial (A)."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-15-001-04",
+          "optionComments": [
+            "Correta como resposta ao EXCETO. 'Durante a tarde' localiza temporalmente o trabalho; o verbo trabalhar pode ocorrer sem esse segmento, que não é complemento exigido por sua regência. Trata-se de adjunto adverbial de tempo.",
+            "Incorreta como resposta ao EXCETO. Na construção 'confiou no resultado', confiar rege a preposição em: em + o = no. O termo completa a relação verbal indicando aquilo em que se depositou confiança, portanto é objeto indireto na análise tradicional.",
+            "Incorreta como resposta ao EXCETO. Entregar algo a alguém apresenta objeto direto 'os documentos', sem preposição exigida, e objeto indireto 'à servidora', que identifica a destinatária. A crase resulta da preposição a com o artigo a.",
+            "Incorreta como resposta ao EXCETO. 'De manhã' situa a chegada no tempo, sem designar o objeto sobre o qual recai a ação. É locução adverbial temporal e exerce função de adjunto adverbial."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-15-002-01",
+          "optionComments": [
+            "Correta. O substantivo abstrato 'necessidade' seleciona um conteúdo semântico: necessidade de quê? 'De esclarecimentos' especifica aquilo de que se necessita, completando o sentido do nome e funcionando como complemento nominal.",
+            "Incorreta. O segmento preposicionado não caracteriza material, autoria ou posse de um objeto, mas aquilo que é necessário. A análise como complemento nominal é adequada, portanto marcar ERRADO rejeitaria uma classificação válida."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-15-002-02",
+          "optionComments": [
+            "Incorreta. 'Mesa' é substantivo concreto e não seleciona obrigatoriamente um complemento que indique objeto de uma necessidade ou ação nominal. 'De madeira' caracteriza sua matéria, exercendo função adnominal.",
+            "Incorreta. O segmento integra o sintagma nominal 'uma mesa de madeira', que é sujeito paciente da passiva. Não indica destinatário nem completa diretamente a regência do verbo colocar.",
+            "Incorreta. Agente da passiva identifica quem pratica a ação na construção passiva, como 'pelos funcionários'. Madeira é o material da mesa, e não quem a colocou na sala.",
+            "Correta. 'De madeira' é uma locução adjetiva que caracteriza a composição material do substantivo concreto 'mesa'. A função sintática é adjunto adnominal, dentro do sintagma nominal sujeito."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-15-002-04",
+          "optionComments": [
+            "Incorreta. I é verdadeira porque, na leitura em que a ponte é o objeto construído, o termo preposicionado completa o nome de ação. III é falsa: preposição de também introduz adjuntos adnominais, como 'de madeira'.",
+            "Correta. I exemplifica o valor paciente de um nome de ação, compatível com complemento nominal. II exemplifica autoria ou vínculo, compatível com adjunto adnominal. III é falsa porque a classificação depende da relação semântica e sintática.",
+            "Incorreta. II é verdadeira, mas III generaliza indevidamente a preposição de. I também é verdadeira na leitura explicitada, em que a ponte sofre a ação nominalizada de construir.",
+            "Incorreta. III invalida o conjunto: termos iniciados por de podem indicar matéria, posse, autoria, vínculo ou objeto de um nome de ação. A preposição isolada não define a função sintática."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-15-003-02",
+          "optionComments": [
+            "Correta. O objeto direto 'os documentos' passa a sujeito paciente, o sujeito agente 'a equipe' torna-se 'pela equipe' e o pretérito perfeito é mantido pela locução 'foram revisados'. Preservam-se os papéis semânticos e o tempo.",
+            "Incorreta. 'Para a equipe' introduz destinatário ou beneficiário, não identifica necessariamente quem realizou a revisão. A construção não preserva o agente expresso na frase ativa.",
+            "Incorreta. A equipe era agente e os documentos, pacientes. Tornar a equipe sujeito paciente e os documentos agentes inverte os papéis semânticos, alterando o acontecimento descrito.",
+            "Incorreta. 'Seriam revisados' emprega o futuro do pretérito, que pode expressar posterioridade em relação ao passado ou hipótese. Não preserva o valor de fato concluído de 'revisou', no pretérito perfeito."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-15-003-03",
+          "optionComments": [
+            "Incorreta. 'O parecer' recebe a ação de assinar e é sujeito paciente, não agente da passiva. 'Pela coordenadora' identifica quem assinou, portanto agente, não sujeito paciente.",
+            "Correta. 'O parecer' é sujeito paciente (C); 'foi assinado', formada por auxiliar ser e particípio, é locução verbal passiva (A); 'pela coordenadora' identifica o agente da ação (B).",
+            "Incorreta. 'Foi assinado' expressa a ação na voz passiva, não o seu agente. O agente é a expressão preposicionada 'pela coordenadora'. A segunda e a terceira classificações foram invertidas.",
+            "Incorreta. 'O parecer' é sintagma nominal sujeito, não locução verbal. 'Foi assinado' contém a estrutura verbal passiva, não o sujeito paciente; somente a terceira associação está correta."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-15-003-04",
+          "optionComments": [
+            "Incorreta. A segunda afirmação é falsa: 'pelo corredor' indica percurso espacial numa oração ativa, não agente da passiva. A terceira é verdadeira, porque o agente pode ficar indeterminado ou não expresso na passiva analítica.",
+            "Incorreta. A primeira afirmação é verdadeira: o edital recebe a ação, e 'pelo órgão' nomeia quem a executou. A presença de auxiliar ser e particípio permite reconhecer a passiva.",
+            "Correta. I é verdadeira pelo agente 'pelo órgão'; II é falsa porque 'pelo corredor' expressa trajeto em oração ativa; III é verdadeira, pois o agente é facultativamente expresso; IV preserva os papéis na transformação. V,F,V,V.",
+            "Incorreta. III é verdadeira: 'o aviso foi enviado' contém sujeito paciente e locução passiva, mesmo sem identificar o agente. A ausência do agente expresso não converte a oração em voz ativa."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-15-004-01",
+          "optionComments": [
+            "Correta. O advérbio 'ontem' modifica o evento expresso por 'chegaram', indicando quando ele ocorreu. A função é adjunto adverbial de tempo, diferentemente dos determinantes do substantivo.",
+            "Incorreta. A análise do enunciado é correta: 'ontem' situa a chegada, não caracteriza os relatórios. Os elementos 'os', 'três' e 'antigos' é que integram e determinam o grupo nominal."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-15-004-03",
+          "optionComments": [
+            "Incorreta. 'Da manhã' modifica o substantivo 'visita', delimitando qual visita foi cancelada, portanto adjunto adnominal temporal. 'De manhã' modifica o evento de visitar, funcionando como adjunto adverbial; as duas primeiras categorias estão trocadas.",
+            "Incorreta. A primeira associação está correta. 'De manhã' situa temporalmente o verbo 'visitamos', não quantifica substantivo algum. 'Três' determina a quantidade de arquivos; a segunda e a terceira associações estão erradas.",
+            "Correta. 'Da manhã' caracteriza temporalmente o nome visita (B); 'de manhã' indica quando ocorreu a ação de visitar (A); 'três' quantifica o nome arquivos (C). A função depende do elemento modificado.",
+            "Incorreta. 'Da manhã' não indica quantidade de visitas, mas especifica a visita por seu horário. 'Três' quantifica arquivos, não determina momento temporal. A alternativa confunde os dois valores adnominais."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-15-004-04",
+          "optionComments": [
+            "Incorreta como resposta ao EXCETO. 'Novos' é adjetivo que modifica diretamente o substantivo 'relatórios' dentro do sintagma nominal. Exerce função de adjunto adnominal, atribuindo característica aos referentes.",
+            "Incorreta como resposta ao EXCETO. 'À noite' é uma locução adverbial que situa no tempo a atividade expressa por 'trabalharam'. Exerce função de adjunto adverbial temporal, não modifica um nome.",
+            "Incorreta como resposta ao EXCETO. 'Cinco' é numeral cardinal que determina a quantidade de servidores no grupo nominal. Sua função sintática é adnominal, não de circunstância verbal.",
+            "Correta como resposta ao EXCETO. 'Ontem' modifica o evento de chegar, informando quando os relatórios chegaram. É adjunto adverbial de tempo, não adjunto adnominal do substantivo 'relatórios'."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-15-005-02",
+          "optionComments": [
+            "Incorreta. O vocativo interpela um interlocutor e não integra a estrutura sintática do sujeito. A expressão 'capital do Rio Grande do Norte' explica Natal, em vez de chamar alguém.",
+            "Incorreta. Sediar é empregado como verbo transitivo direto, cujo objeto é 'a conferência'. A expressão entre vírgulas está relacionada ao nome Natal, não à regência do verbo.",
+            "Correta. 'Capital do Rio Grande do Norte' esclarece a identidade do nome próprio Natal e constitui aposto explicativo. As vírgulas isolam esse segmento de valor explicativo dentro do período.",
+            "Incorreta. A expressão identifica uma característica político-geográfica da cidade, não indica quando ocorrerá a conferência. Não exerce função de adjunto adverbial temporal."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-15-005-03",
+          "optionComments": [
+            "Incorreta. 'Senhores' interpela os destinatários da fala e é vocativo (B), não aposto. 'Município potiguar' explica o nome Mossoró e é aposto explicativo (A); a enumeração final está corretamente identificada.",
+            "Incorreta. O vocativo inicial está corretamente classificado. Entretanto 'município potiguar' esclarece Mossoró sem enumerar elementos; a lista após dois-pontos enumera os três setores, não é aposto explicativo.",
+            "Incorreta. 'Senhores' não enumera elementos anteriormente anunciados; constitui chamamento. A lista de recepção, triagem e protocolo explicita os setores e não interpela interlocutores; a primeira e a terceira classificações estão incorretas.",
+            "Correta. 'Senhores' é vocativo de chamamento (B); 'município potiguar' esclarece o nome Mossoró, aposto explicativo (A); a lista após dois-pontos explicita os três setores, aposto enumerativo (C)."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-15-005-04",
+          "optionComments": [
+            "Correta. I é verdadeira: o segmento entre vírgulas explica Maria e funciona como aposto. II é verdadeira: diante do imperativo, Maria é interlocutora chamada pelo vocativo. III é falsa: 'as mensagens' é sujeito posposto de 'chegaram'.",
+            "Incorreta. III é falsa: 'Amigos' interpela os ouvintes, enquanto 'as mensagens' designa aquilo que chegou. II também é verdadeira porque Maria é chamada a responder ao e-mail.",
+            "Incorreta. I é verdadeira: 'coordenadora da equipe' esclarece o referente Maria. III é falsa porque a expressão isolada 'Amigos' exerce função de vocativo, não de sujeito da oração.",
+            "Incorreta. III invalida o conjunto: o verbo chegaram tem como sujeito posposto 'as mensagens'. 'Amigos' é termo de chamamento, independente da relação sujeito-predicado. I e II permanecem verdadeiras."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-13-001-03",
+          "optionComments": [
+            "Incorreta. II também é verdadeira: 'bem' modifica 'organizado', intensificando ou qualificando o grau de organização nesse contexto. I é verdadeira, mas a alternativa omite uma análise válida.",
+            "Correta. I: 'muito' modifica o advérbio 'cedo'. II: 'bem' modifica o adjetivo 'organizado'. III é falsa: 'muito' funciona como advérbio de intensidade diante de 'extensos' e permanece invariável.",
+            "Incorreta. III é falsa: o plural está em 'relatórios' e 'extensos', que concordam entre si. O intensificador 'muito' modifica o adjetivo, não o substantivo, e não recebe flexão. I também é verdadeira.",
+            "Incorreta. III invalida a combinação: advérbio não concorda em gênero ou número com o substantivo. Compare 'relatório muito extenso' e 'relatórios muito extensos'; 'muito' mantém a mesma forma."
+          ],
+          "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
+        }
+      ]
     }
   ]
 }
