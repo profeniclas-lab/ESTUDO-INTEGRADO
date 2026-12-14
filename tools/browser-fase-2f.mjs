@@ -24,7 +24,9 @@ try{
   await page.locator('#study-discipline').selectOption(id);await page.waitForURL(u=>id==='adm'?u.searchParams.get('context')==='adm':u.pathname.includes('/disciplinas/'+id+'/'));
   await page.locator('.sidebar [data-nav="modulos"]').click();
   await page.locator('[data-module-id="'+mid+'"]').waitFor();
-  assert.equal(await page.locator('.sidebar .nav-item').count(),11);
+  assert.equal(await page.locator('.sidebar .nav-item').count(),12);
+  assert.equal(await page.locator('.sidebar [data-nav]').count(),11);
+  assert.equal(await page.locator('.sidebar a.nav-item').filter({hasText:'Backup Geral'}).count(),1);
   const dark=await page.locator('body').evaluate(el=>el.classList.contains('dark'));
   await page.locator('[data-theme-toggle]').click();assert.equal(await page.locator('body').evaluate(el=>el.classList.contains('dark')),!dark);
   await page.locator('[data-theme-toggle]').click();assert.equal(await page.locator('body').evaluate(el=>el.classList.contains('dark')),dark);
@@ -40,5 +42,5 @@ try{
  await page.setViewportSize({width:390,height:844});await page.locator('[data-action="toggle-sidebar"]').click();
  await page.locator('#study-discipline').selectOption('const');await page.waitForURL(u=>u.pathname.includes('/disciplinas/const/'));await page.locator('[data-module-id="CONST-01"]').waitFor();
  assert.deepEqual(errors,[]);
- console.log('Chrome 2F: tema claro/escuro, cinco disciplinas, 11 menus, módulos, banco, flashcards, simulados, troca de contexto, mobile e isolamento de chaves originais OK.');
+ console.log('Chrome 2F: tema claro/escuro, cinco disciplinas, 11 menus originais e atalho Backup Geral, módulos, banco, flashcards, simulados, troca de contexto, mobile e isolamento de chaves originais OK.');
 }finally{await browser?.close();await new Promise(r=>server.close(r))}

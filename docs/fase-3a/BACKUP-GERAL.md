@@ -16,3 +16,6 @@ O teste solicitou um simulado misto com apenas uma questão, combinação corret
 
 ## Atalho lateral
 Por autorização do usuário, acrescentado link Backup Geral na seção Sistema entre Configurações e Sobre em cada uma das cinco disciplinas. Mantido o acesso em Minha Jornada Geral. O link navega para a mesma página, sem novo motor ou acesso a dados. Contrato anterior preservado em job histórico e navegação testada em cinco páginas e viewport móvel. Publicação condicionada ao CI.
+
+### Correção da execução 198
+A regressão de navegação 2F exigia 11 elementos `.nav-item`, mas o novo link autorizado é o 12º. O teste passa a exigir exatamente 12 elementos, 11 rotas originais e um link Backup Geral; não foi removida nenhuma verificação de navegação, persistência ou isolamento. Teste móvel aguarda abertura do menu. Nenhum HTML ou motor modificado nesta correção.

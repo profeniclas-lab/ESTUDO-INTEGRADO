@@ -7,7 +7,7 @@ import {chromium} from 'playwright';
 import {verifyShell3A} from './guard-fase-3a.mjs';
 const BASE='4378be7e68d9f3a646962c5ab32971b0cf91cf08',git=(...a)=>execFileSync('git',a,{encoding:'utf8'}).trim();
 const pages=["index.html","disciplinas/pt/index.html","disciplinas/inf/index.html","disciplinas/const/index.html","disciplinas/mat/index.html"];
-const allowed=[...pages,'tools/guard-fase-3a.mjs','tools/browser-backup-menu.mjs','.github/workflows/validar-fase-2e4-1-branch.yml','docs/fase-3a/BACKUP-GERAL.md'];
+const allowed=[...pages,'tools/guard-fase-3a.mjs','tools/browser-backup-menu.mjs','tools/browser-fase-2f.mjs','.github/workflows/validar-fase-2e4-1-branch.yml','docs/fase-3a/BACKUP-GERAL.md'];
 verifyShell3A();git('merge-base','--is-ancestor',BASE,'HEAD');
 assert.deepEqual(git('diff','--name-only',BASE,'HEAD').split('\n').sort(),allowed.sort());
 for(const [i,p] of pages.entries()){
@@ -35,7 +35,7 @@ let browser;try{
  }
  await context.close();
  const mobile=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true});await mobile.route('https://accounts.google.com/**',r=>r.abort());
- const m=await mobile.newPage();await m.goto(url+'index.html?context=adm');await m.locator('.menu-toggle').click();
+ const m=await mobile.newPage();await m.goto(url+'index.html?context=adm');await m.locator('[data-action="toggle-sidebar"]').click();await m.waitForFunction(()=>document.body.classList.contains('sidebar-open'));await m.waitForFunction(()=>Math.abs(document.querySelector('#sidebar').getBoundingClientRect().left)<2);
  const link=m.locator('#sidebar a.nav-item').filter({hasText:'Backup Geral'});await link.scrollIntoViewIfNeeded();await Promise.all([m.waitForURL(url+'backup-geral.html'),link.click()]);assert.equal(await m.locator('#export').count(),1);await mobile.close();
  console.log(JSON.stringify({status:'ok',disciplinas:5,atalhoMobile:true,menusOriginais:11,motoresIntactos:true,oauthReal:false}));
 }finally{await browser?.close();await new Promise(r=>server.close(r));}
