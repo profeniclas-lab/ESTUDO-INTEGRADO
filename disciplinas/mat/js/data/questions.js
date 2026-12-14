@@ -1,3 +1,4 @@
+import {applyAut029,AUT029_HISTORY} from './editorial/autorais-2e4/aut-029.js';
 import {applyAut008,AUT008_HISTORY} from './editorial/autorais-2e4/aut-008.js';
 import {DIF_073_QUESTIONS} from './expansao-2f/dif-073.js';
 import {DIF_071_QUESTIONS} from './expansao-2f/dif-071.js';
@@ -84,8 +85,8 @@ for(const q of EXPANSION_2F_QUESTIONS){
  if(known.has(q.id)||q.tipo!=='AUTORAL'||q.origem!=='AUTORAL_INEDITA'||q.difficulty!=='dificil'||!/^Q-(?:MAT|RAC)-\d{2}-\d{3}-2F-0[1-7]$/.test(q.id)||!q.desafioResposta?.trim()||!isQuestionContextAvailable(q))throw new Error('Expansão 2F inválida: '+q.id);
  known.add(q.id);
 }
-export const AUTHORIAL_EDITORIAL_HISTORY=AUT008_HISTORY;
-const REVIEWED_PRE_2F_AUTHORIAL=Object.freeze(applyAut008(PRE_2F_ACTIVE_AUTHORIAL_QUESTIONS));
+export const AUTHORIAL_EDITORIAL_HISTORY=Object.freeze([...AUT008_HISTORY,...AUT029_HISTORY]);
+const REVIEWED_PRE_2F_AUTHORIAL=Object.freeze(applyAut029(applyAut008(PRE_2F_ACTIVE_AUTHORIAL_QUESTIONS)));
 export const ACTIVE_AUTHORIAL_QUESTIONS=Object.freeze([...REVIEWED_PRE_2F_AUTHORIAL,...EXPANSION_2F_QUESTIONS]);
 export const ALL_AUTHORIAL_VERSIONS=Object.freeze([...ACTIVE_AUTHORIAL_QUESTIONS,...archived]);
 export const baseAuthorialQuestionsForModule=id=>BASE_AUTHORIAL_QUESTIONS.filter(q=>q.moduleId===id);

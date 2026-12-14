@@ -4116,6 +4116,224 @@
           "notaEditorial": "Revisão individual; gabarito e fundamento preservados. CF 59, 60, 69. Referências e escopo em AUT-026/027."
         }
       ]
+    },
+    {
+      "lote": "AUT-028",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-15-003-01",
+          "optionComments": [
+            "Correta. Lei complementar depende de maioria absoluta dos membros da Casa, isto é, mais da metade do total, independentemente de quantos compareçam à votação.",
+            "Incorreta. Maioria dos votos dos presentes é a regra geral do art. 47, respeitado o quórum de presença; a lei complementar possui requisito de aprovação específico do art. 69."
+          ],
+          "notaEditorial": "Revisão individual; gabarito e fundamento preservados. CF arts. 47 e 69."
+        },
+        {
+          "id": "Q-CONST-15-007-04",
+          "optionComments": [
+            "Incorreta. Lei delegada decorre de delegação legislativa ao Presidente, nos termos do art. 68; não é instrumento específico de disciplina das relações de MP que perde eficácia.",
+            "Correta. O art. 62 §3º prevê decreto legislativo do Congresso para disciplinar as relações jurídicas decorrentes. Se não editado em 60 dias da rejeição ou perda de eficácia, aplica-se a regra do §11.",
+            "Incorreta. Resolução exclusiva da Câmara não substitui decreto legislativo do Congresso, pois a disciplina das relações jurídicas pertence ao Congresso Nacional.",
+            "Incorreta. Portaria presidencial é ato administrativo e não substitui a competência legislativa expressamente atribuída ao Congresso pelo art. 62 §3º."
+          ],
+          "notaEditorial": "Revisão individual; gabarito e fundamento preservados. CF art. 62 §§3º e 11."
+        },
+        {
+          "id": "Q-CONST-01-002-04",
+          "optionComments": [
+            "Incorreta. I é verdadeira, pois classificação material considera conteúdo essencial à organização estatal e direitos; II é falsa, pois dogmática é elaborada de modo sistematizado; III é verdadeira.",
+            "Correta. V, F, V: material refere-se ao conteúdo, dogmática à elaboração sistematizada em contexto definido, e analítica à extensão; rigidez decorre de procedimento de alteração mais exigente, podendo coexistir com caráter analítico.",
+            "Incorreta. I é verdadeira, mas II é falsa porque formação costumeira prolongada caracteriza Constituição histórica; III também é verdadeira pela independência dos critérios de extensão e rigidez.",
+            "Incorreta. III é verdadeira, porém I também é verdadeira e II é falsa. Conteúdo material e modo de elaboração são critérios classificatórios distintos."
+          ],
+          "notaEditorial": "Revisão individual; gabarito e fundamento preservados. Doutrina classificatória; CF art. 60."
+        },
+        {
+          "id": "Q-CONST-01-004-02",
+          "optionComments": [
+            "Incorreta. O preâmbulo foi associado corretamente, mas a parte permanente contém a organização geral dos títulos e direitos; o ADCT disciplina a transição, não o inverso.",
+            "Correta. O preâmbulo enuncia valores introdutórios; a parte permanente organiza direitos e instituições; o ADCT contém disposições transitórias de hierarquia constitucional. Na ADI 2076, o STF afastou a obrigatoriedade de reprodução do preâmbulo pelos estados.",
+            "Incorreta. Normas de transição pertencem tipicamente ao ADCT; valores introdutórios ao preâmbulo; organização geral à parte permanente. As três relações foram deslocadas.",
+            "Incorreta. Preâmbulo não constitui a parte organizada em títulos; parte permanente não é o ADCT, e este contém normas de transição, não apenas enunciação de valores."
+          ],
+          "notaEditorial": "Revisão individual; gabarito e fundamento preservados. CF preâmbulo, parte permanente e ADCT; STF ADI 2076."
+        },
+        {
+          "id": "Q-CONST-11-004-01",
+          "optionComments": [
+            "Correta. O art. 32 proíbe expressamente dividir o Distrito Federal em municípios; o DF acumula competências legislativas reservadas a estados e municípios.",
+            "Incorreta. A possibilidade de organização administrativa em regiões não equivale a autonomia municipal. A divisão em municípios é expressamente vedada pelo caput do art. 32."
+          ],
+          "notaEditorial": "Revisão individual; gabarito e fundamento preservados. CF art. 32 caput e §1º."
+        },
+        {
+          "id": "Q-CONST-14-001-02",
+          "optionComments": [
+            "Incorreta. Câmara dos Deputados integra o Congresso, mas STF é órgão do Poder Judiciário e não constitui uma Casa legislativa.",
+            "Correta. O Congresso Nacional exerce o Poder Legislativo federal e é composto pela Câmara dos Deputados e pelo Senado Federal, conforme o art. 44.",
+            "Incorreta. Assembleias estaduais e câmaras municipais são órgãos legislativos de outros entes federativos; não compõem diretamente o Congresso Nacional.",
+            "Incorreta. Senado integra o Congresso, mas TCU atua no auxílio ao controle externo e não constitui a segunda Casa legislativa."
+          ],
+          "notaEditorial": "Revisão individual; gabarito e fundamento preservados. CF art. 44."
+        },
+        {
+          "id": "Q-CONST-19-003-04",
+          "optionComments": [
+            "Incorreta. O Presidente não possui competência geral para destituir todos os membros do CNMP por decreto; composição e responsabilização seguem regras constitucionais próprias.",
+            "Incorreta. O CNJ exerce controle administrativo e financeiro do Judiciário, enquanto o CNMP controla a atuação administrativa e financeira do Ministério Público; não há absorção geral de competências.",
+            "Correta. A EC 142 acrescentou o art. 49 V-A, atribuindo ao Congresso sustar atos normativos do CNJ ou CNMP que exorbitem do poder regulamentar nas matérias expressamente listadas, entre elas direito penal.",
+            "Incorreta. A sustação parlamentar específica não elimina controle jurisdicional de constitucionalidade e legalidade; o STF mantém suas atribuições constitucionais."
+          ],
+          "notaEditorial": "Revisão individual; gabarito e fundamento preservados. CF arts. 49 V-A e 130-A; EC 142/2026."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-029",
+      "disciplina": "mat",
+      "registros": [
+        {
+          "id": "Q-MAT-01-001-03",
+          "optionComments": [
+            "Incorreta. Contar apenas um valor racional ignora que −2 é inteiro, 0,125 equivale a 1/8 e √49 é exatamente 7.",
+            "Incorreta. Mesmo contando −2 e 0,125, é necessário incluir √49, pois o resultado da raiz é o inteiro 7.",
+            "Correta. Os três números −2=−2/1, 0,125=1/8 e √49=7/1 são racionais; √7 é irracional porque 7 não é quadrado perfeito.",
+            "Incorreta. Quatro incluiria √7, cuja expansão decimal não é finita nem periódica e que não pode ser expressa como razão de inteiros."
+          ],
+          "notaEditorial": "Revisão individual com verificação independente dos cálculos e conceitos; versão ativa e gabarito preservados."
+        },
+        {
+          "id": "Q-MAT-01-001-05",
+          "optionComments": [
+            "Correta. A divisão resulta em −3, inteiro negativo e racional por admitir representação −3/1; não é número natural.",
+            "Incorreta. O formato fracionário não impede que o valor seja inteiro. −15/5=−3 é negativo, logo não pertence ao conjunto dos naturais."
+          ],
+          "explanation": "Dividindo −15 por 5, obtém-se −3. Como −3 pertence a Z e pode ser escrito −3/1, também pertence a Q; por ser negativo, não pertence a N.",
+          "notaEditorial": "Revisão individual com verificação independente dos cálculos e conceitos; versão ativa e gabarito preservados."
+        },
+        {
+          "id": "Q-MAT-01-002-05",
+          "optionComments": [
+            "Correta. Na soma de sinais opostos, o módulo maior determina o sinal: |a|>|b| implica a+b=|b|−|a|<0.",
+            "Incorreta. Para a soma ser nula ou positiva seria necessário |b|≥|a|; essa condição contraria a desigualdade estrita do enunciado."
+          ],
+          "explanation": "Como a é negativo, a=−|a|; como b é positivo, b=|b|. Assim a+b=|b|−|a|. Pela hipótese |a|>|b|, essa diferença é estritamente negativa.",
+          "notaEditorial": "Revisão individual com verificação independente dos cálculos e conceitos; versão ativa e gabarito preservados."
+        },
+        {
+          "id": "Q-MAT-01-003-05",
+          "optionComments": [
+            "Correta. As variações −18 e +18 se anulam, produzindo alteração líquida zero e preservando qualquer saldo inicial.",
+            "Incorreta. Não há dependência do saldo inicial: mesmo que seja negativo, zero ou positivo, a soma das duas variações continua igual a zero."
+          ],
+          "explanation": "Representando o saldo inicial por s, as variações sucessivas produzem s−18+18=s+0=s. Os números −18 e +18 são inversos aditivos, independentemente do valor de s.",
+          "notaEditorial": "Revisão individual com verificação independente dos cálculos e conceitos; versão ativa e gabarito preservados."
+        },
+        {
+          "id": "Q-MAT-19-001-01",
+          "optionComments": [
+            "Correta. A congruência decorre do paralelismo: se um alterno interno mede x graus, seu par também mede x graus.",
+            "Incorreta. A negação seria possível sem paralelismo, mas o enunciado garante retas paralelas; nessas condições a igualdade é teorema geométrico."
+          ],
+          "explanation": "Quando duas retas paralelas são cortadas por uma transversal, os ângulos alternos internos situam-se entre as retas e em lados opostos da transversal. O teorema dos alternos internos garante igualdade de suas medidas.",
+          "notaEditorial": "Revisão individual com verificação independente dos cálculos e conceitos; versão ativa e gabarito preservados."
+        },
+        {
+          "id": "Q-MAT-19-001-05",
+          "optionComments": [
+            "Correta. A congruência de alternos internos, com retas distintas e coplanares cortadas por transversal, constitui critério suficiente para demonstrar paralelismo.",
+            "Incorreta. Não é necessário supor previamente o paralelismo: a recíproca do teorema permite deduzi-lo precisamente da congruência indicada."
+          ],
+          "explanation": "Pela recíproca do teorema dos alternos internos, duas retas distintas coplanares cortadas por uma transversal são paralelas quando um par de ângulos alternos internos é congruente. As hipóteses dadas asseguram a aplicação da recíproca.",
+          "notaEditorial": "Revisão individual com verificação independente dos cálculos e conceitos; versão ativa e gabarito preservados."
+        },
+        {
+          "id": "Q-MAT-19-002-05",
+          "optionComments": [
+            "Correta. O terceiro ângulo mede 180°−35°−55°=90°, portanto o triângulo possui um ângulo reto.",
+            "Incorreta. Negar a classificação exigiria terceiro ângulo diferente de 90°, incompatível com a soma interna de 180° e os dois valores dados."
+          ],
+          "explanation": "Em geometria euclidiana, os ângulos internos de um triângulo somam 180°. Subtraindo 35° e 55°, resulta 90°. A presença de um ângulo reto caracteriza necessariamente o triângulo retângulo.",
+          "notaEditorial": "Revisão individual com verificação independente dos cálculos e conceitos; versão ativa e gabarito preservados."
+        },
+        {
+          "id": "Q-MAT-18-003-06",
+          "optionComments": [
+            "Incorreta. 17h22min48s equivale a 40min48s após o início: inclui digitalização de 28min48s e revisão de 12 minutos, mas omite a pausa de 7 minutos.",
+            "Incorreta. 17h19min48s representa apenas 37min48s: desconta 10 minutos da duração correta, como ocorre ao interpretar 0,2 hora como dois minutos em vez de doze.",
+            "Correta. 96×18=1.728 segundos, ou 28min48s. Somando 7 minutos de pausa e 12 minutos de revisão, obtêm-se 47min48s; 16h42 mais esse tempo resulta 17h29min48s.",
+            "Incorreta. 17h29min28s apresenta erro de 20 segundos: 1.728−28×60=48 segundos, não 28. A pausa e a revisão não alteram esse resto."
+          ],
+          "notaEditorial": "Revisão individual com verificação independente dos cálculos e conceitos; versão ativa e gabarito preservados."
+        },
+        {
+          "id": "Q-MAT-18-005-05",
+          "optionComments": [
+            "Incorreta. Dividir por 3,6 é o procedimento inverso, de km/h para m/s. A conversão pedida multiplica por 3,6.",
+            "Correta. A afirmação é falsa: 12×3.600/1.000=43,2 km/h. A análise das unidades confirma o sentido da conversão."
+          ],
+          "explanation": "Uma hora possui 3.600 segundos e um quilômetro possui 1.000 metros. Logo, 1 m/s = 3.600/1.000 km/h = 3,6 km/h. Portanto, 12 m/s correspondem a 43,2 km/h, não à divisão por 3,6.",
+          "notaEditorial": "Revisão individual com verificação independente dos cálculos e conceitos; versão ativa e gabarito preservados."
+        },
+        {
+          "id": "Q-MAT-04-001-08",
+          "optionComments": [
+            "Incorreta. I e III são verdadeiras, mas II é falsa: n=12 é divisível por 4 e 6, porém não por 24.",
+            "Correta. I é verdadeira pois MMC(12,18)=36; II é falsa pelo contraexemplo n=12; III é verdadeira porque 10=2×5. A sequência é V, F, V.",
+            "Incorreta. II é falsa e III verdadeira, mas I é verdadeira: múltiplos comuns de 12 e 18 são múltiplos de seu MMC, 36.",
+            "Incorreta. I é verdadeira e II falsa, mas III também é verdadeira: se n=10k, então n=2(5k), logo é par."
+          ],
+          "notaEditorial": "Revisão individual com verificação independente dos cálculos e conceitos; versão ativa e gabarito preservados."
+        },
+        {
+          "id": "Q-MAT-12-002-05",
+          "optionComments": [
+            "Correta. A diferença inverte os sinais do segundo polinômio e combina os termos semelhantes, dando 5a²b+2ab².",
+            "Incorreta. Negar a igualdade contraria a distribuição correta do sinal negativo: subtrair −5ab² equivale a adicionar 5ab²."
+          ],
+          "explanation": "Ao subtrair polinômios, distribui-se o sinal negativo a cada termo do segundo: 7a²b−3ab²−2a²b+5ab². Reduzindo termos semelhantes, os coeficientes ficam 7−2=5 e −3+5=2, resultando 5a²b+2ab².",
+          "notaEditorial": "Revisão individual com verificação independente dos cálculos e conceitos; versão ativa e gabarito preservados."
+        },
+        {
+          "id": "Q-MAT-23-001-01-V2",
+          "optionComments": [
+            "Correta. Os 80 entrevistados constituem um subconjunto da população de 500 servidores, caracterizando amostragem, sem exigir censo de todos.",
+            "Incorreta. Negar a existência de amostra confundiria o universo de interesse com o grupo efetivamente entrevistado: 80 é menor que 500."
+          ],
+          "explanation": "População é o conjunto completo dos 500 servidores de interesse; amostra é o subconjunto de 80 entrevistados. A fração amostral é 80/500=16%, mas o tamanho da amostra não altera a definição de população.",
+          "notaEditorial": "Revisão individual com verificação independente dos cálculos e conceitos; versão ativa e gabarito preservados."
+        },
+        {
+          "id": "Q-RAC-03-002-02",
+          "optionComments": [
+            "Incorreta. Oito é 2³, quantidade de linhas para três variáveis, deixando de combinar a quarta variável com ambas as possibilidades.",
+            "Incorreta. Doze não é a potência de dois correspondente a quatro variáveis; cada nova variável duplica o número de linhas.",
+            "Correta. Quatro variáveis distintas admitem 2⁴=16 combinações completas de valores lógicos, uma por linha da tabela-verdade.",
+            "Incorreta. Trinta e duas é 2⁵, quantidade referente a cinco variáveis, e não às quatro especificadas."
+          ],
+          "explanation": "Para n variáveis proposicionais distintas, cada uma pode receber V ou F. O princípio multiplicativo produz 2^n valorações possíveis; para quatro variáveis, 2×2×2×2=16, correspondendo a 16 linhas.",
+          "notaEditorial": "Revisão individual com verificação independente dos cálculos e conceitos; versão ativa e gabarito preservados."
+        },
+        {
+          "id": "Q-RAC-07-002-01-V2",
+          "optionComments": [
+            "Correta. Apenas 3 e 5 aparecem nos dois conjuntos; 1 pertence somente a A e 7 somente a B, portanto a interseção indicada está correta.",
+            "Incorreta. A negação desconsideraria a dupla pertinência de 3 e 5; nem 1 nem 7 devem ser acrescentados, pois pertencem apenas a um conjunto."
+          ],
+          "explanation": "A interseção A∩B contém os elementos que pertencem simultaneamente aos dois conjuntos. Testando os elementos de A={1,3,5} em B={3,5,7}, somente 3 e 5 aparecem em ambos; logo A∩B={3,5}.",
+          "notaEditorial": "Revisão individual com verificação independente dos cálculos e conceitos; versão ativa e gabarito preservados."
+        },
+        {
+          "id": "Q-RAC-10-001-01-V2",
+          "optionComments": [
+            "Incorreta. A afirmação permite que duas pessoas recebam X, contrariando a restrição de associação um a um e duplicando a tarefa.",
+            "Correta. Atribuir X a Ana exclui X para Bruno, pois a mesma tarefa não pode ser atribuída simultaneamente a duas pessoas."
+          ],
+          "explanation": "Numa associação um a um, cada tarefa pode ser atribuída a no máximo uma pessoa. Se Ana recebe X, X já está ocupada e deve ser eliminada das possibilidades de Bruno e de qualquer outra pessoa; permitir repetição violaria a exclusividade.",
+          "notaEditorial": "Revisão individual com verificação independente dos cálculos e conceitos; versão ativa e gabarito preservados."
+        }
+      ]
     }
   ]
 }

@@ -21,8 +21,8 @@ jobs:
         run: |
           mkdir baseline-2e4
           git archive 2ad3561cc005870d47c843e8e84baa0df1d08630 | tar -x -C baseline-2e4
-          mkdir baseline-aut026-027
-          git archive 39f7f5541203adf85bff846778a7a77226755668 | tar -x -C baseline-aut026-027
+          mkdir baseline-aut028-029
+          git archive 9253dcd4f3da6eda0716796e332ff82dbe9688d5 | tar -x -C baseline-aut028-029
           mkdir baseline-2f
           git archive 59afb22f33638c57657252a61f447d8a7617a975 | tar -x -C baseline-2f
       - name: Proteger dados e entregas
@@ -50,11 +50,11 @@ jobs:
           node tools/test-fase-2e4.mjs | tee docs/TESTES-FASE-2E4.txt
           node tools/test-fase-2f-selftest.mjs | tee docs/TESTES-FASE-2F-SELF.txt
           node tools/test-fase-2f.mjs | tee docs/TESTES-FASE-2F.txt
-      - name: Verificar escopo AUT-026/027 e regressão integral 3A.10
+      - name: Verificar escopo AUT-028/029 e regressão integral 3A.10
         shell: bash
         run: |
           set -o pipefail
-          node tools/test-aut-026-027.mjs | tee docs/auditoria-pedagogica-2e4/TESTES-AUT-026-027.txt
+          node tools/test-aut-028-029.mjs | tee docs/auditoria-pedagogica-2e4/TESTES-AUT-028-029.txt
       - name: Navegador no banco ativo atual
         shell: bash
         run: |
@@ -571,8 +571,25 @@ jobs:
           mkdir baseline-aut024-025
           git archive 01c28cd52f49bacd552610567f9026f5c34d3bab | tar -x -C baseline-aut024-025
           node tools/test-aut-024-025.mjs
+  historico-aut026-027:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 9253dcd4f3da6eda0716796e332ff82dbe9688d5
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Executar contrato original AUT-026/027
+        run: |
+          mkdir baseline-aut026-027
+          git archive 39f7f5541203adf85bff846778a7a77226755668 | tar -x -C baseline-aut026-027
+          node tools/test-aut-026-027.mjs
   pacote:
-    needs: [cumulativo, historico-2e, historico-2e1, historico-2e2-const, historico-2e2-info, historico-2e2-mat, historico-2e2-pt, historico-2e3, historico-3a2, historico-3a3, historico-3a4, historico-3a5, historico-3a6, historico-3a7, historico-3a8, historico-3a9, historico-3a10, historico-aut005, historico-aut006-007, historico-aut008-009, historico-aut010-011, historico-aut012-013, historico-aut014-015, historico-aut016-017, historico-aut018-019, historico-aut020-021, historico-aut022-023, historico-aut024-025]
+    needs: [cumulativo, historico-2e, historico-2e1, historico-2e2-const, historico-2e2-info, historico-2e2-mat, historico-2e2-pt, historico-2e3, historico-3a2, historico-3a3, historico-3a4, historico-3a5, historico-3a6, historico-3a7, historico-3a8, historico-3a9, historico-3a10, historico-aut005, historico-aut006-007, historico-aut008-009, historico-aut010-011, historico-aut012-013, historico-aut014-015, historico-aut016-017, historico-aut018-019, historico-aut020-021, historico-aut022-023, historico-aut024-025, historico-aut026-027]
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
