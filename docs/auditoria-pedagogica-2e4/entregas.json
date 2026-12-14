@@ -5003,6 +5003,304 @@
           "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-036",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-02-003-02",
+          "optionComments": [
+            "Incorreta. O Estado possui Constituição estadual, mas as leis orgânicas municipal e distrital foram trocadas nas duas últimas posições.",
+            "Correta. O Estado rege-se por Constituição estadual, o Município por lei orgânica municipal e o DF por lei orgânica distrital.",
+            "Incorreta. A lei orgânica municipal não organiza o Estado, nem a Constituição estadual é instrumento de auto-organização do Município.",
+            "Incorreta. O DF possui lei orgânica própria, não Constituição estadual; a lei orgânica distrital não organiza o Estado."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-02-003-03",
+          "optionComments": [
+            "Correta. A união federativa é indissolúvel nos termos do art. 1º; autonomia estadual não equivale a soberania nem permite secessão.",
+            "Incorreta. A aprovação pela Assembleia não supera os limites federais impostos à competência de auto-organização estadual pelo art. 25.",
+            "Incorreta. Plebiscito estadual não autoriza romper a união indissolúvel; participação popular deve respeitar a Constituição Federal.",
+            "Incorreta. O poder constituinte estadual é derivado decorrente, limitado pela Constituição Federal; não inaugura ordem soberana independente."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-02-003-04",
+          "optionComments": [
+            "Incorreta. I está correta pelo art. 25, mas III é falsa: a auto-organização estadual não permite afastar direitos fundamentais federais.",
+            "Incorreta. II corresponde ao art. 29, mas III ignora que a autonomia dos entes está juridicamente limitada pela Constituição Federal.",
+            "Incorreta. III é incompatível com a supremacia constitucional; I e II descrevem instrumentos próprios de organização dos entes.",
+            "Correta. I corresponde ao art. 25 e II ao art. 29; III erra ao transformar autonomia constitucionalmente limitada em competência ilimitada."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-02-004-01",
+          "optionComments": [
+            "Correta. O art. 60, § 2º, exige dois turnos em cada Casa e três quintos dos respectivos membros em cada votação.",
+            "Incorreta. Não basta maioria dos presentes nem votação única; o quórum qualificado incide sobre a composição de cada Casa."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-02-004-02",
+          "optionComments": [
+            "Correta. Após a aprovação, as Mesas de ambas as Casas promulgam a emenda, conforme o § 3º; não há sanção presidencial.",
+            "Incorreta. As Mesas promulgam a emenda, mas não se pode excluir iniciativa presidencial, expressamente prevista no inciso II.",
+            "Incorreta. O Presidente pode apresentar PEC, porém não exerce a promulgação da emenda nem o veto próprio do processo legislativo ordinário.",
+            "Incorreta. A promulgação compete às Mesas das duas Casas, e a publicação não é dispensada pelo procedimento especial de reforma."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-02-004-03",
+          "optionComments": [
+            "Incorreta. III está correta, mas II exige mais da metade das Assembleias, manifestando-se cada uma pela maioria relativa de seus membros.",
+            "Incorreta. I está correta, mas metade exata das Assembleias é insuficiente para satisfazer o inciso III do art. 60.",
+            "Incorreta. II reduz indevidamente o requisito constitucional; Presidente e um terço dos senadores são legitimados expressos.",
+            "Correta. I corresponde ao inciso II e III ao inciso I; II é falsa porque o texto exige mais da metade das Assembleias."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-02-004-04",
+          "optionComments": [
+            "Incorreta. A assinatura presidencial não afasta a vedação constitucional de reapresentar matéria rejeitada na mesma sessão legislativa.",
+            "Incorreta. A proibição vale para a mesma sessão legislativa, não necessariamente para toda a legislatura de quatro anos.",
+            "Correta. O § 5º proíbe nova proposta sobre matéria rejeitada ou prejudicada na mesma sessão legislativa, independentemente dos autores.",
+            "Incorreta. Trocar os proponentes não altera a identidade da matéria rejeitada, sobre a qual incide a restrição temporal."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-02-005-01",
+          "optionComments": [
+            "Correta. O § 1º do art. 60 impede emendar a Constituição durante estado de sítio, estado de defesa ou intervenção federal.",
+            "Incorreta. O impedimento não depende do conteúdo da proposta; decorre da vigência da situação excepcional expressamente indicada."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-02-005-02",
+          "optionComments": [
+            "Incorreta. Estado de defesa é limite circunstancial, e votação em dois turnos constitui requisito formal; somente a última associação procede.",
+            "Incorreta. Cláusulas pétreas constituem limite material, não formal; dois turnos são exigência procedimental, não limite de conteúdo.",
+            "Incorreta. Dois turnos correspondem ao rito formal, mas cláusulas pétreas são materiais e estado de defesa é circunstancial.",
+            "Correta. Dois turnos definem requisito formal (c), estado de defesa caracteriza impedimento circunstancial (a) e cláusulas pétreas limitam conteúdo (b)."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-02-005-03",
+          "optionComments": [
+            "Incorreta. O impedimento do § 1º decorre da intervenção vigente e não se restringe à matéria relacionada com a própria intervenção.",
+            "Incorreta. A intervenção não reduz o quórum de reforma constitucional; além disso, impede emendar a Constituição enquanto durar.",
+            "Correta. O quórum e a licitude do conteúdo não afastam o impedimento circunstancial do art. 60, § 1º.",
+            "Incorreta. Requisitos formais e limites circunstanciais são cumulativos; cumprir a votação qualificada não autoriza promulgação durante a intervenção."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-02-006-01",
+          "optionComments": [
+            "Correta. Mutação constitucional consiste na evolução do sentido interpretativo sem alteração formal do texto, respeitados seus limites normativos.",
+            "Incorreta. A ausência de mudança na redação não impede evolução interpretativa; distingue-se, assim, mutação de emenda formal."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-02-006-02",
+          "optionComments": [
+            "Incorreta. O presidencialismo não consta expressamente do rol do § 4º; a questão pede a proteção textual enumerada nesse dispositivo.",
+            "Incorreta. A quantidade de ministérios é matéria de organização administrativa, não cláusula pétrea expressamente enumerada no § 4º.",
+            "Correta. A forma federativa de Estado integra expressamente o inciso I do § 4º, que impede propostas tendentes a aboli-la.",
+            "Incorreta. O inciso II protege voto direto, secreto, universal e periódico; não enumera a obrigatoriedade do voto como cláusula pétrea."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-02-006-03",
+          "optionComments": [
+            "Incorreta. III é falsa porque ampliar garantia individual não equivale a abolir seu núcleo; I e II correspondem às regras examinadas.",
+            "Correta. I distingue mutação de reforma formal; II aplica o inciso III do § 4º; III confunde proteção com proibição de ampliar garantias.",
+            "Incorreta. II está correta, mas III erra ao proibir toda ampliação de garantia; I também é verdadeira sobre evolução interpretativa.",
+            "Incorreta. I procede, porém III é falsa: a cláusula pétrea impede propostas tendentes a abolir direitos e garantias individuais."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-02-006-04",
+          "optionComments": [
+            "Correta. A divulgação obrigatória da escolha individual elimina o sigilo, atingindo o voto secreto protegido pelo art. 60, § 4º, II.",
+            "Incorreta. A periodicidade é apenas uma das características protegidas; preservá-la não permite suprimir o sigilo da escolha eleitoral.",
+            "Incorreta. Universalidade garante abrangência do sufrágio, mas não substitui a proteção autônoma do caráter secreto do voto.",
+            "Incorreta. PEC altera formalmente a Constituição; não constitui mutação interpretativa e permanece sujeita aos limites materiais de reforma."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-01-001-01",
+          "optionComments": [
+            "Correta. Organizar competências e limitar o poder mediante direitos e garantias são funções complementares do constitucionalismo, exemplificadas na Constituição brasileira.",
+            "Incorreta. A organização estatal não exclui a proteção contra abusos; a mesma Constituição estabelece instituições e limites ao seu funcionamento."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-037",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-01-001-02",
+          "optionComments": [
+            "Correta. Lassalle enfatiza fatores reais de poder, Schmitt a decisão política fundamental e Kelsen a dimensão normativa da Constituição.",
+            "Incorreta. A perspectiva normativa corresponde a Kelsen, e os fatores reais de poder a Lassalle; a associação troca esses autores.",
+            "Incorreta. A decisão política fundamental é associada a Schmitt, e os fatores reais de poder a Lassalle; as duas primeiras posições estão invertidas.",
+            "Incorreta. Lassalle está corretamente associado, mas a perspectiva jurídica normativa é de Kelsen, enquanto a decisão política fundamental caracteriza Schmitt."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-01-001-03",
+          "optionComments": [
+            "Incorreta. III é verdadeira, mas I confunde eficácia social com validade jurídica, que não desaparece automaticamente pelo descumprimento da norma.",
+            "Incorreta. II está correta, porém I atribui à dimensão sociológica uma consequência jurídica automática que não decorre dessa perspectiva.",
+            "Incorreta. I invalida a combinação: o exame dos fatores reais de poder não implica perda automática de validade de toda norma descumprida.",
+            "Correta. II expressa o sentido político e III o jurídico; I é falsa por equiparar descumprimento social à invalidade normativa."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-01-001-04",
+          "optionComments": [
+            "Incorreta. A primeira pesquisa trata da distribuição efetiva do poder, não da validade normativa; a segunda é jurídica, não política.",
+            "Incorreta. A primeira perspectiva é sociológica, mas examinar validade e estrutura das normas corresponde ao sentido jurídico, não ao político.",
+            "Correta. A análise dos fatores reais de poder é sociológica, enquanto o exame da validade e estrutura normativa corresponde ao sentido jurídico.",
+            "Incorreta. A primeira não investiga primariamente a decisão política fundamental, e a segunda não analisa os fatores sociais de poder."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-01-002-03",
+          "optionComments": [
+            "Incorreta. A origem unilateral caracteriza outorga, mas a coexistência de ritos distintos exclui a classificação como inteiramente flexível.",
+            "Incorreta. A estabilidade é semirrígida; porém não se menciona ratificação popular de texto imposto, característica associada à classificação cesarista.",
+            "Correta. A parte alterável por lei comum e a parte sujeita a rito especial caracterizam semirrigidez; imposição unilateral caracteriza outorga.",
+            "Incorreta. Rigidez pressupõe reforma mais exigente que lei comum, e promulgação pressupõe origem participativa, ausentes na situação descrita."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-01-003-01",
+          "optionComments": [
+            "Incorreta. A posterioridade da lei não lhe confere superioridade hierárquica sobre a Constituição, parâmetro de sua validade jurídica.",
+            "Correta. Norma ordinária incompatível com a Constituição está sujeita a controle de constitucionalidade; o critério temporal não supera a supremacia constitucional."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-01-003-02",
+          "optionComments": [
+            "Incorreta. Rigidez distingue o procedimento de reforma constitucional do legislativo comum, não exige que todas as leis sigam o rito de emenda.",
+            "Incorreta. Extensão do texto pertence a outro critério de classificação; constituições rígidas podem ser sintéticas ou analíticas.",
+            "Correta. Uma Constituição rígida exige procedimento de reforma mais dificultoso que o das leis ordinárias, como ocorre no art. 60.",
+            "Incorreta. Rigidez admite alterações mediante procedimento especial; não se confunde com imutabilidade absoluta do texto constitucional."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-01-003-03",
+          "optionComments": [
+            "Incorreta. III é falsa porque emendas são manifestações do poder derivado e permanecem sujeitas aos limites constitucionais de reforma.",
+            "Correta. I identifica vício material e II vício formal de competência; III ignora a possibilidade de controle de emendas constitucionais.",
+            "Incorreta. II procede, mas III está errada: incorporar-se ao texto não torna a emenda imune a controle de seus limites.",
+            "Incorreta. I está correta, mas III é falsa; a competência legislativa também constitui parâmetro constitucional, tornando II verdadeira."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-01-003-04",
+          "optionComments": [
+            "Correta. Regularidade de competência e procedimento não impede vício material quando o conteúdo legal é incompatível com garantia constitucional.",
+            "Incorreta. Validade formal e compatibilidade material são requisitos distintos; observar o procedimento não torna automaticamente legítimo o conteúdo aprovado.",
+            "Incorreta. Lei ordinária não revoga garantia constitucional por simples incompatibilidade, pois se subordina hierarquicamente à Constituição.",
+            "Incorreta. Violar garantia constitucional constitui questão jurídica passível de controle, e não somente avaliação de conveniência política."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-01-004-01",
+          "optionComments": [
+            "Incorreta. A transitoriedade diz respeito à função ou duração dos efeitos, não implica hierarquia normativa inferior à parte permanente.",
+            "Correta. O ADCT integra a Constituição e possui estatura constitucional, ainda que determinadas disposições tenham aplicação temporal delimitada."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-01-004-03",
+          "optionComments": [
+            "Correta. I é verdadeira porque algumas disposições transitórias ainda produzem efeitos; II procede porque o ADCT admite reforma constitucional.",
+            "Incorreta. I está correta, mas III confunde transitoriedade com natureza infraconstitucional; a disposição permanece constitucional enquanto aplicável.",
+            "Incorreta. II procede, mas III erra ao reduzir o ADCT a legislação ordinária; I também está correta sobre disposições vigentes.",
+            "Incorreta. III é falsa: o ADCT possui natureza constitucional, inclusive quando disciplina situações temporárias ou regras de transição."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-01-004-04",
+          "optionComments": [
+            "Incorreta. Na ADI 2076, o STF afastou a obrigatoriedade de reprodução da invocação religiosa; sua ausência não invalida a Constituição estadual.",
+            "Incorreta. Não existe dever de suprir a ausência mediante lei federal, pois o preâmbulo não é norma de reprodução compulsória.",
+            "Incorreta. A autonomia estadual não estabelece supremacia do preâmbulo local sobre a Constituição Federal nem inverte a hierarquia normativa.",
+            "Correta. O STF reconheceu que a invocação religiosa do preâmbulo federal não constitui norma de reprodução obrigatória pelos Estados."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-01-005-01",
+          "optionComments": [
+            "Incorreta. Dependência de integração normativa não significa irrelevância jurídica; normas limitadas já vinculam o legislador e orientam a interpretação.",
+            "Correta. Normas limitadas produzem efeitos jurídicos desde a vigência, embora dependam de complementação para realizar plenamente seus objetivos."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-01-005-02",
+          "optionComments": [
+            "Correta. A norma contida possui aplicabilidade imediata, mas admite restrição legítima de alcance, nas condições previstas pelo ordenamento constitucional.",
+            "Incorreta. A norma limitada depende de integração para produzir plenamente seus efeitos essenciais, diferentemente da exercitabilidade inicial descrita.",
+            "Incorreta. A eficácia plena caracteriza aplicabilidade integral imediata; a possibilidade específica de contenção distingue a hipótese do enunciado.",
+            "Incorreta. Não se trata de norma inexistente: a possibilidade de restrição futura pressupõe norma válida que já produz efeitos."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-01-005-03",
+          "optionComments": [
+            "Incorreta. A norma plena é integral desde a vigência, enquanto a contida admite restrição; somente a relação da limitada está adequada.",
+            "Incorreta. A dependência de integração caracteriza eficácia limitada, não plena; a eficácia integral inicial distingue a norma plena.",
+            "Incorreta. A primeira associação procede, mas a norma contida é imediatamente aplicável e a limitada depende de integração para realização plena.",
+            "Correta. Plena produz efeitos essenciais integralmente (b), contida admite restrição (a) e limitada depende de complementação para plena realização (c)."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-01-005-04",
+          "optionComments": [
+            "Incorreta. I está correta, porém II erra: norma contida é aplicável imediatamente, sem depender necessariamente de lei restritiva.",
+            "Incorreta. II é falsa porque a contenção é eventual e não condição geral para o início dos efeitos da norma.",
+            "Correta. I reconhece efeitos jurídicos das normas limitadas e III distingue aplicação imediata de realização integral; II é falsa.",
+            "Incorreta. III está correta, mas II confunde norma contida com limitada; I também procede sobre vinculação do legislador."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        }
+      ]
     }
   ]
 }

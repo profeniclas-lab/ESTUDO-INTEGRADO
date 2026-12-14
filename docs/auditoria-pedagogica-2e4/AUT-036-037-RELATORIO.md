@@ -1,0 +1,8 @@
+# AUT-036/037 — revisão P3
+Base e3504e93c8531f8f5f40b40fd8d6e8fa0c3be9b2. AUT-034/035 aprovados na execução 203 e publicados na main.
+## Escopo congelado
+AUT-036: 15 questões, 52 comentários, CONST-02 (14) e CONST-01 (1). AUT-037: 15 questões, 54 comentários, CONST-01. Total: 30 questões, 106 comentários, zero fundamentos alterados. Poder constituinte decorrente, autonomia e secessão, iniciativa e quórum de PEC, promulgação, irrepetibilidade, limites formais, materiais e circunstanciais, mutação constitucional, sentidos e classificação da Constituição, supremacia e controle, ADCT, preâmbulo e eficácia normativa.
+## Conferência
+Consultados em 14/12/2026: Constituição compilada (arts. 1º, 5º, 25, 29, 32, 60, 97, 102 e ADCT): https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; STF, Constituição e Supremo, preâmbulo/ADI 2076: https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=PRE&abrirBase=CF ; https://portal.stf.jus.br/processos/detalhe.asp?incidente=1780165 . Classificação doutrinária de eficácia normativa: referência secundária em registro da Câmara, https://escriba.camara.leg.br/escriba-servicosweb/html/65247 . Não se afirma consulta aos livros originais de Lassalle, Schmitt, Kelsen ou José Afonso da Silva. Os fundamentos históricos permanecem intactos conforme P3.
+## Aceitação esperada
+495/1569 questões, 1074 pendentes; 37/111 lotes, 74 pendentes; 1920 comentários e 189 fundamentos cumulativos; 435 snapshots históricos. Banco 5547 questões, 141 módulos e 761 subtópicos. Nenhuma questão nova. Testes de escopo, gabaritos, histórico AUT-034/035, sessões e backups anteriores; interfaces e motores preservados. Publicação e ZIP condicionados ao CI.
