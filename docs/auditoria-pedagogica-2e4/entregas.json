@@ -6763,6 +6763,304 @@
           "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-048",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-09-003-04",
+          "optionComments": [
+            "Incorreta. A vedação de financiamento estrangeiro do art. 17, II, independe da existência de organização paramilitar, proibida separadamente pelo § 4º.",
+            "Incorreta. O inciso II abrange entidades estrangeiras, inclusive privadas, além de governos estrangeiros; a ausência de participação governamental não autoriza o recebimento.",
+            "Correta. O art. 17, II, proíbe recursos financeiros provenientes de entidade ou governo estrangeiros, sem estabelecer exceção em razão de finalidade educativa.",
+            "Incorreta. A vedação alcança o financiamento partidário, não apenas despesas de campanha eleitoral; a natureza do programa não excepciona a norma constitucional."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-09-004-02",
+          "optionComments": [
+            "Correta. O art. 17, § 7º, determina aplicação mínima de cinco por cento dos recursos do fundo partidário em programas de promoção e difusão da participação política das mulheres.",
+            "Incorreta. Dois por cento ficam abaixo do piso constitucional destinado aos programas de promoção e difusão da participação política das mulheres.",
+            "Incorreta. Trinta por cento correspondem ao piso de outra obrigação, prevista no § 8º, relativa à distribuição de recursos eleitorais e tempo de propaganda para candidaturas femininas.",
+            "Incorreta. Dez por cento superam o piso, mas não constituem o percentual mínimo fixado pelo § 7º, que determina cinco por cento."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-09-004-04",
+          "optionComments": [
+            "Correta. Os §§ 7º e 8º estabelecem obrigações distintas: programas de participação política e financiamento e propaganda de candidaturas femininas, respectivamente.",
+            "Incorreta. O piso de cinco por cento refere-se aos programas permanentes do § 7º, enquanto o § 8º determina reserva eleitoral mínima de trinta por cento, proporcional ao número de candidatas.",
+            "Incorreta. O § 8º abrange recursos do fundo eleitoral e do fundo partidário destinados a campanhas, além do tempo de propaganda gratuita.",
+            "Incorreta. A autonomia partidária não afasta os mínimos constitucionais de distribuição de recursos eleitorais e tempo de propaganda para candidaturas femininas."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-09-005-01",
+          "optionComments": [
+            "Incorreta. A cláusula de desempenho condiciona acesso aos recursos do fundo partidário e à propaganda gratuita, não determina perda automática de mandatos eletivos.",
+            "Correta. O art. 17, § 5º, protege o mandato do eleito por partido que não atingiu a cláusula e permite filiação a partido que cumpriu os requisitos, nas condições constitucionais."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-09-005-03",
+          "optionComments": [
+            "Incorreta. II é falsa porque as vias de votação e representação parlamentar são alternativas; III também é verdadeira pela exigência de distribuição territorial mínima.",
+            "Incorreta. I e III estão corretas, mas II contraria o caráter alternativo das duas vias estabelecidas na regra de transição da EC 97/2017.",
+            "Correta. Na legislatura seguinte às eleições de 2026, a via dos votos exige 2,5% nacionais e pelo menos 1,5% em um terço das unidades federativas; não é cumulativa com a via parlamentar.",
+            "Incorreta. III está correta, mas I também descreve os percentuais específicos da etapa de transição correspondente às eleições de 2026."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-09-005-04",
+          "optionComments": [
+            "Correta. O partido supera o piso nacional de 2,5% e alcança 1,5% em nove unidades federativas, cumprindo a distribuição territorial mínima de um terço, independentemente da via parlamentar.",
+            "Incorreta. Três por cento são o patamar definitivo previsto para etapa posterior; nas eleições de 2026, a EC 97 estabelece transitoriamente 2,5% nacionais.",
+            "Incorreta. A via parlamentar exige pelo menos treze deputados distribuídos em um terço das unidades federativas; nove deputados não satisfazem essa via.",
+            "Incorreta. Embora nove deputados sejam quatro a menos que o piso parlamentar, o preenchimento da via alternativa dos votos basta para superar a cláusula."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-16-001-03",
+          "optionComments": [
+            "Correta. I e III são verdadeiras porque o art. 70 inclui fiscalização patrimonial e Administração indireta; II é falsa pela abrangência dos critérios de controle.",
+            "Incorreta. I e III estão corretas, mas II restringe indevidamente a fiscalização, que também é financeira, orçamentária, operacional e patrimonial, abrangendo legitimidade.",
+            "Incorreta. II é falsa porque o controle não se limita à contabilidade e examina legalidade, legitimidade e economicidade; I e III são verdadeiras.",
+            "Incorreta. III está correta, mas I também: o patrimônio público integra expressamente o objeto constitucional da fiscalização do art. 70."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-16-001-04",
+          "optionComments": [
+            "Incorreta. A renúncia de receitas é apenas um dos objetos expressos de fiscalização, não condição para o exame de resultados e economicidade de programa público.",
+            "Incorreta. A regularidade documental não esgota o controle, pois a fiscalização operacional e a economicidade permitem examinar a utilização dos equipamentos e os custos.",
+            "Correta. O art. 70 inclui fiscalização operacional e economicidade, permitindo avaliar resultados, utilização efetiva dos bens e adequação dos custos aos objetivos públicos.",
+            "Incorreta. O controle externo e o sistema de controle interno possuem atribuições constitucionais de fiscalização que incluem economicidade, não reservada exclusivamente ao Judiciário."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-16-002-01",
+          "optionComments": [
+            "Incorreta. O TCU aprecia contas anuais presidenciais por parecer prévio, enquanto o julgamento compete ao Congresso Nacional, conforme arts. 71, I, e 49, IX.",
+            "Correta. A apreciação técnica pelo Tribunal de Contas não substitui o julgamento das contas anuais do Presidente pelo Congresso, constitucionalmente competente."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-16-002-02",
+          "optionComments": [
+            "Correta. Contas anuais presidenciais recebem parecer prévio (b); contas dos administradores são julgadas pelo TCU (c); nomeações exclusivamente em comissão excepcionam o registro de admissão (a).",
+            "Incorreta. Contas presidenciais estão corretamente associadas, mas julgamento das contas dos administradores é atribuição do TCU e exceção de registro refere-se à nomeação exclusivamente em comissão.",
+            "Incorreta. O julgamento das contas dos administradores está corretamente associado, porém parecer prévio refere-se às contas presidenciais e exceção de registro às nomeações exclusivamente em comissão.",
+            "Incorreta. A alternativa inverte parecer prévio das contas presidenciais e julgamento das contas de administradores, embora associe corretamente a exceção ao registro."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-16-002-03",
+          "optionComments": [
+            "Incorreta. I é verdadeira pela eficácia executiva prevista no § 3º; II é falsa porque a sustação inicial de contrato cabe ao Congresso; III é verdadeira pela competência sancionatória.",
+            "Correta. A sequência V, F, V distingue título executivo, procedimento de sustação contratual com participação do Congresso e sanções legais aplicáveis pelo TCU.",
+            "Incorreta. I é verdadeira pelo art. 71, § 3º; II é falsa porque contratos possuem disciplina específica de sustação distinta dos atos administrativos em geral.",
+            "Incorreta. III está correta, mas I também: imputações de débito ou multa decorrentes de decisões do TCU possuem eficácia de título executivo."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-16-003-03",
+          "optionComments": [
+            "Correta. I é verdadeira pela composição constitucional dos TCEs; III corresponde à faixa etária alterada pela EC 122/2022; II é falsa pela natureza do TCU.",
+            "Incorreta. III está correta, mas I também: os Tribunais de Contas estaduais são integrados constitucionalmente por sete conselheiros.",
+            "Incorreta. I é verdadeira, mas II confunde denominação dos ministros do TCU com integração ao Judiciário; III também é verdadeira pela regra etária.",
+            "Incorreta. III está correta, mas II é falsa porque o TCU auxilia o controle externo legislativo, sem integrar o Poder Judiciário; I também está correta."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-16-003-04",
+          "optionComments": [
+            "Incorreta. A EC 139/2026 reconheceu a permanência dos Tribunais de Contas em geral, estendendo a disciplina constitucional aos tribunais estaduais, distritais e municipais existentes.",
+            "Correta. O art. 75, com redação da EC 139/2026, caracteriza os Tribunais de Contas como instituições permanentes e estabelece vedação expressa de extinção.",
+            "Incorreta. A autonomia estadual não afasta a proibição constitucional de extinguir Tribunal de Contas existente, pois os Estados se submetem aos limites federais.",
+            "Incorreta. Decreto do Governador não pode afastar garantia de permanência institucional nem a vedação expressa de extinção estabelecida na Constituição Federal."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-16-004-03",
+          "optionComments": [
+            "Incorreta. III é verdadeira, mas I também: avaliar cumprimento das metas previstas no PPA constitui finalidade expressa dos sistemas de controle interno.",
+            "Incorreta. I é verdadeira, mas II contraria o art. 74, II, que contempla a aplicação de recursos públicos por entidades de direito privado; III também é verdadeira.",
+            "Correta. I decorre do art. 74, I; III do inciso IV; II é falsa porque recursos públicos aplicados por entidades privadas também se submetem à avaliação.",
+            "Incorreta. I está correta, mas III também: apoiar o controle externo no exercício de sua missão institucional é finalidade constitucional do controle interno."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-16-005-01",
+          "optionComments": [
+            "Correta. O art. 70, parágrafo único, alcança pessoas jurídicas privadas que utilizem, arrecadem, guardem, gerenciem ou administrem recursos públicos, impondo prestação de contas.",
+            "Incorreta. A natureza privada não exclui o dever de prestar contas quando a entidade administra recursos públicos federais nas hipóteses constitucionalmente previstas."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-049",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-16-005-03",
+          "optionComments": [
+            "Incorreta. III é falsa porque o Tema 899 do STF reconhece a prescritibilidade do ressarcimento fundado em decisão de Tribunal de Contas; I e II são verdadeiras.",
+            "Incorreta. I e II estão corretas, mas III contraria o Tema 899: a pretensão fundada em decisão de Tribunal de Contas não é sempre imprescritível.",
+            "Correta. I decorre do art. 74, § 2º; II do art. 70, parágrafo único; III é falsa pela tese de prescritibilidade firmada no Tema 899.",
+            "Incorreta. I está correta, mas II também: a obrigação de prestar contas pode alcançar pessoa física que administre recursos públicos, mesmo sem vínculo funcional."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-16-005-04",
+          "optionComments": [
+            "Incorreta. A prestação de contas é obrigatória nas hipóteses do art. 70, parágrafo único, inclusive para entidades privadas que administram recursos públicos.",
+            "Incorreta. O TCU possui competência para julgar contas de administradores e demais responsáveis por recursos públicos, não se restringindo à apreciação das contas presidenciais.",
+            "Incorreta. Receber recursos por convênio não transforma automaticamente organização privada em autarquia; o dever de prestar contas decorre da gestão dos recursos públicos.",
+            "Correta. A Constituição adota critério material de responsabilidade pela gestão de recursos públicos, de modo que a ausência de cargo público não elimina a obrigação."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-16-006-03",
+          "optionComments": [
+            "Incorreta. III é verdadeira porque a LOA inclui orçamento da seguridade social, mas I também: as leis orçamentárias do art. 165 são de iniciativa do Executivo.",
+            "Incorreta. I está correta, porém III também: o orçamento da seguridade social integra a lei orçamentária anual conforme art. 165, § 5º.",
+            "Incorreta. II contraria o princípio da exclusividade orçamentária, que limita o conteúdo da LOA; I e III estão corretas segundo o art. 165.",
+            "Correta. I decorre do caput e III do § 5º do art. 165; II é falsa porque o § 8º limita matérias estranhas à receita e despesa."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-16-006-04",
+          "optionComments": [
+            "Incorreta. O quórum de aprovação de emenda constitucional não se aplica à LOA e não legitima inclusão de matéria estranha às previsões orçamentárias.",
+            "Correta. O art. 165, § 8º, proíbe matéria estranha à previsão de receita e fixação de despesa, ressalvando autorizações para créditos suplementares e operações de crédito, hipóteses diversas da descrita.",
+            "Incorreta. A anterioridade eleitoral disciplina vigência de alterações no processo eleitoral e não autoriza inserir infração disciplinar autônoma em lei orçamentária.",
+            "Incorreta. A anualidade da LOA não elimina a exclusividade de seu conteúdo; a Constituição restringe a inclusão de disposições sem relação com receita e despesa."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-16-007-03",
+          "optionComments": [
+            "Incorreta. I e II são verdadeiras, mas III contraria a vedação constitucional de despesas ou obrigações que excedam os créditos orçamentários e adicionais.",
+            "Incorreta. I é verdadeira porque o art. 169 remete limites a lei complementar; III é falsa pela vedação de despesa acima dos créditos autorizados.",
+            "Correta. A sequência V, V, F corresponde à disciplina dos limites de pessoal por lei complementar e às vedações de créditos ilimitados e despesas acima dos créditos.",
+            "Incorreta. II está correta e III é falsa, mas I também é verdadeira porque o art. 169 determina estabelecimento de limites de despesa com pessoal em lei complementar."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-16-007-04",
+          "optionComments": [
+            "Incorreta. O art. 169, § 1º, I, exige dotação orçamentária prévia suficiente para atender às projeções de despesa de pessoal e acréscimos decorrentes.",
+            "Correta. Para criação de cargos na Administração direta, o art. 169, § 1º, exige cumulativamente dotação suficiente e autorização específica na LDO.",
+            "Incorreta. A dotação suficiente satisfaz apenas um dos requisitos; a autorização específica na LDO permanece exigível na situação apresentada.",
+            "Incorreta. A autorização na LOA não substitui a exigência de autorização específica na LDO, pois o art. 169 distingue expressamente os dois requisitos."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-06-001-01",
+          "optionComments": [
+            "Correta. O transporte foi incorporado ao catálogo de direitos sociais do art. 6º pela EC 90/2015 e permanece expressamente previsto no texto constitucional.",
+            "Incorreta. A natureza de serviço público do transporte não impede seu reconhecimento como direito social expressamente enumerado no art. 6º da Constituição."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-06-001-02",
+          "optionComments": [
+            "Incorreta. O asilo político é princípio das relações internacionais brasileiras previsto no art. 4º, X, não direito social listado no art. 6º.",
+            "Incorreta. A filiação partidária integra a disciplina dos direitos políticos e da organização partidária, não a enumeração de direitos sociais do art. 6º.",
+            "Incorreta. O mandado de injunção é remédio constitucional previsto no art. 5º, LXXI, e não integra o catálogo de direitos sociais do art. 6º.",
+            "Correta. A moradia é direito social expressamente enumerado no art. 6º, ao lado de educação, saúde, alimentação, trabalho e outros direitos."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-06-002-01",
+          "optionComments": [
+            "Correta. A EC 141/2026 fixou a jornada normal máxima de quarenta horas semanais e estabeleceu implantação gradual, com etapa intermediária de quarenta e duas horas.",
+            "Incorreta. A redução constitucional não ocorre integralmente na publicação: a emenda prevê marcos temporais distintos para implementação dos novos limites semanais."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-06-002-03",
+          "optionComments": [
+            "Incorreta. A previsão de dois dias de repouso semanal remunerado possui disciplina temporal própria na EC 141, não sendo integralmente aplicável desde a promulgação.",
+            "Correta. Em 5/12/2026 ainda não haviam transcorrido dois meses desde a publicação da EC 141 em outubro; a etapa de 42 horas e a posterior de 40 ainda não haviam começado.",
+            "Incorreta. A regra final de quarenta horas está sujeita à transição constitucional, de modo que não era obrigatória imediatamente em 5/12/2026.",
+            "Incorreta. A etapa intermediária de quarenta e duas horas inicia após o prazo de dois meses previsto na emenda, não no próprio dia de sua promulgação."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-06-003-01",
+          "optionComments": [
+            "Incorreta. O art. 7º, § 1º, inclui o inciso XVII entre os direitos dos domésticos, abrangendo férias anuais remuneradas com adicional de um terço.",
+            "Correta. O direito às férias remuneradas acrescidas de pelo menos um terço é expressamente assegurado aos empregados domésticos pela remissão constitucional ao inciso XVII."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-06-003-02",
+          "optionComments": [
+            "Incorreta. A estabilidade decenal automática não integra o rol constitucional específico dos empregados domésticos previsto no art. 7º, § 1º.",
+            "Correta. O décimo terceiro salário, previsto no inciso VIII do art. 7º, é expressamente estendido aos domésticos pelo § 1º do mesmo artigo.",
+            "Incorreta. A participação excepcional na gestão da empresa, prevista no inciso XI, não consta entre os direitos expressamente estendidos aos domésticos.",
+            "Incorreta. Voto parlamentar constitui matéria de organização política e não direito trabalhista constitucional enumerado para os empregados domésticos."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-06-003-04",
+          "optionComments": [
+            "Incorreta. Os incisos XIII e XV estão entre os direitos assegurados aos domésticos; a atualização constitucional não autoriza excluí-los da proteção relativa a jornada e repouso.",
+            "Incorreta. A aplicação do limite de quarenta horas deve respeitar os marcos temporais da EC 141/2026, que estabeleceu implementação progressiva da redução.",
+            "Incorreta. O art. 8º disciplina liberdade sindical e não substitui o art. 7º como fundamento dos direitos de jornada e repouso dos domésticos.",
+            "Correta. A EC 141 renumerou o antigo parágrafo único como § 1º e alterou os incisos XIII e XV, cuja aplicação deve considerar a transição prevista na emenda."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-06-004-01",
+          "optionComments": [
+            "Incorreta. O art. 8º, V, garante liberdade de filiação sindical, vedando obrigar trabalhador a ingressar em sindicato ou nele permanecer.",
+            "Correta. A liberdade sindical possui dimensão negativa: ninguém pode ser obrigado a filiar-se ou manter-se filiado a sindicato, conforme previsão constitucional expressa."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-06-004-02",
+          "optionComments": [
+            "Correta. O art. 8º, II, estabelece que a base territorial definida pelos interessados não pode ser inferior à área de um município.",
+            "Incorreta. A área de um bairro pode ser menor que um município, o que não atende ao limite territorial mínimo imposto pela Constituição.",
+            "Incorreta. Um Estado pode constituir base territorial, mas não representa o mínimo constitucional, que corresponde à área de um município.",
+            "Incorreta. A base territorial pode abranger área maior, porém a Constituição não exige dimensão nacional ou regional como patamar mínimo."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        }
+      ]
     }
   ]
 }
