@@ -13478,6 +13478,315 @@
           "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-092",
+      "disciplina": "pt",
+      "registros": [
+        {
+          "id": "Q-POR-05-005-03",
+          "optionComments": [
+            "Incorreta. I é verdadeira: o elogio contrasta com três falhas frustrantes. III é falsa porque a avaliação positiva pode ser irônica; IV é verdadeira porque não se informa diagnóstico técnico.",
+            "Correta. A oposição entre ótimo e as quedas sustenta ironia; outra vez indica repetição; o elogio não precisa ser literal e a causa técnica não é identificada. V, V, F, V.",
+            "Incorreta. II é verdadeira: outra vez indica que a queda se repetiu, independentemente de se conhecer o mecanismo técnico responsável pelo problema.",
+            "Incorreta. III é falsa porque o sentido pragmático de ótimo depende da situação; IV é verdadeira, pois a insatisfação inferida não identifica a causa da falha."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-05-005-04",
+          "optionComments": [
+            "Incorreta. A afirmação é sustentada: Pedro é sujeito de entregou, e a oração afirma que ele realizou a entrega do formulário.",
+            "Incorreta. O advérbio também acrescenta Pedro ou sua ação a um conjunto contextual de participantes ou eventos, produzindo efeito de inclusão.",
+            "Incorreta. O valor aditivo de também normalmente pressupõe outra entrega ou ação relevante semelhante, ainda que o texto não explicite quem a realizou.",
+            "Correta. É a exceção: também indica adição, não ordenação cronológica. A frase não informa quem entregou primeiro nem estabelece a sequência dos participantes."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-22-001-02",
+          "optionComments": [
+            "Incorreta. Apesar de introduz concessão, isto é, circunstância que poderia contrariar a expectativa; não expressa o motivo que ocasionou o adiamento.",
+            "Correta. Em razão de introduz a causa nominalizada, a indisponibilidade do sistema, preservando a relação causal antes expressa pela oração iniciada por porque.",
+            "Incorreta. A fim de indica finalidade ou objetivo pretendido, não causa já ocorrida; a indisponibilidade não foi apresentada como propósito do adiamento.",
+            "Incorreta. Desde que normalmente introduz condição ou delimitação temporal em construções oracionais; não preserva aqui a causa expressa no período original."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-22-001-03",
+          "optionComments": [
+            "Incorreta. I preserva a exclusão dos cursos não presenciais, mas III também mantém tanto a restrição quanto a relação concessiva, de modo que a seleção está incompleta.",
+            "Incorreta. II é falsa: todos amplia o universo de cursos contemplados e elimina a limitação aos presenciais, alterando o conteúdo da afirmação.",
+            "Correta. Somente equivale a apenas nesse contexto; apesar de o portal estar disponível mantém a concessão. Todos elimina a restrição, tornando II falsa.",
+            "Incorreta. II impede a aceitação do conjunto: incluir todos os cursos não equivale a limitar a prorrogação aos presenciais, ainda que se mantenha o restante do período.",
+            "Incorreta. III é verdadeira pela preservação da concessão, porém II é falsa por ampliar o grupo; I também deve ser considerada verdadeira."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-22-002-03",
+          "optionComments": [
+            "Incorreta. São conferidos está no presente do indicativo, embora amanhã possa conferir leitura prospectiva; a instrução exige conservar a flexão explícita de futuro do original.",
+            "Correta. Serão conferidos combina futuro do presente do auxiliar ser e particípio concordante com documentos; pelos fiscais mantém o agente e amanhã conserva a referência temporal.",
+            "Incorreta. Foram conferidos emprega pretérito perfeito do auxiliar ser, deslocando a ação para o passado e contrariando o futuro explícito de conferirão.",
+            "Incorreta. Conferiram-se está no pretérito perfeito, não no futuro; além disso, a construção sintética com agente expresso não é a transformação escolar esperada."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-22-003-02",
+          "optionComments": [
+            "Incorreta. A ampliação é sintagma nominal, enquanto reduzir as filas é oração infinitiva; a troca apenas inverte a assimetria entre os dois complementos de busca.",
+            "Incorreta. A construção mantém o desequilíbrio original: ampliar o horário é expressão verbal infinitiva e a redução das filas é expressão nominal coordenada.",
+            "Incorreta. Ampliando emprega gerúndio e não ocupa paralelamente a mesma função do infinitivo reduzir; a construção compromete a apresentação simétrica das metas.",
+            "Correta. Ampliar e reduzir são infinitivos coordenados que desempenham função equivalente como complementos de busca, preservando as duas metas com paralelismo sintático."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-22-003-03",
+          "optionComments": [
+            "Incorreta. I é verdadeira, pois coordena dois substantivos de ação; II é falsa porque mistura complemento nominal com oração infinitiva, ao contrário da simetria original.",
+            "Incorreta. II é falsa: a capacitação de servidores e modernizar sistemas possuem estruturas sintáticas distintas; I e III apresentam formas paralelas adequadas.",
+            "Correta. I apresenta dois sintagmas nominais, capacitação e modernização; III coordena dois infinitivos, capacitar e modernizar. II mistura categorias e rompe a simetria.",
+            "Incorreta. III é verdadeira porque os infinitivos têm função equivalente, mas I também é verdadeira por manter ambas as metas mediante coordenação nominal."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-22-004-02",
+          "optionComments": [
+            "Incorreta. Pontuação e modo verbal podem auxiliar a clareza, mas não identificam por si mesmos a pessoa a que se refere um possessivo ambíguo.",
+            "Incorreta. Localizar o sujeito gramatical não basta para determinar o possuidor pretendido; introduzir uma sigla pode inclusive criar nova dificuldade de identificação.",
+            "Correta. Primeiro recupera-se o referente pretendido pelo contexto ou pela fonte; depois explicita-se a relação possessiva, evitando atribuir arbitrariamente a posse a alguém.",
+            "Incorreta. Extensão e destinatário orientam decisões de estilo, mas não determinam a ligação referencial do possessivo nem resolvem a ambiguidade específica da posse."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-22-004-04",
+          "optionComments": [
+            "Incorreta. No contexto usual, repetir já implica nova ocorrência do aviso; retirar novamente pode eliminar redundância sem alterar o evento, ressalvada eventual ênfase contextual.",
+            "Correta. Por escrito especifica a modalidade de confirmação e distingue registro escrito de confirmação oral. Suprimir essa informação verificável altera o conteúdo, não apenas o estilo.",
+            "Incorreta. Planejar normalmente envolve preparação prévia; antecipadamente pode ser redundante no contexto apresentado, desde que não indique prazo adicional relevante para a informação.",
+            "Incorreta. Síntese já designa apresentação condensada de informações; resumida pode ser retirada sem perder conteúdo específico, se não houver contraste contextual de extensão."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-22-005-02",
+          "optionComments": [
+            "Incorreta. Divulgar é transitivo direto e se funciona como partícula apassivadora; resultados é sujeito paciente plural, exigindo divulgaram-se os resultados.",
+            "Correta. Precisar de é transitivo indireto; se indetermina o sujeito e técnicos integra complemento preposicionado. O verbo deve permanecer na terceira pessoa singular.",
+            "Incorreta. Haver com sentido existencial é impessoal, não concorda com mudanças e deve ficar no singular: houve mudanças no calendário.",
+            "Incorreta. Fazer indicando tempo decorrido é impessoal e permanece no singular: faz duas semanas. A expressão temporal plural não constitui sujeito do verbo."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-22-005-03",
+          "optionComments": [
+            "Incorreta. I identifica corretamente a oração completiva e a relativa restritiva, mas II é falsa: vírgulas podem converter a restrição em explicação, alterando o conjunto.",
+            "Incorreta. II é falsa porque as vírgulas modificam o alcance da oração relativa; III é verdadeira, pois serão e seriam possuem referências temporais ou modais diferentes.",
+            "Correta. O primeiro que introduz o conteúdo afirmado; o segundo delimita os candidatos. Serão substitui futuro do pretérito por futuro do presente, podendo mudar a perspectiva temporal.",
+            "Incorreta. II invalida o conjunto: a oração entre vírgulas tende a caracterizar explicativamente os candidatos já identificados, em vez de selecionar apenas os concluintes."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-22-005-04",
+          "optionComments": [
+            "Correta. Publicaram-se concorda com avisos; precisar de exige singular com sujeito indeterminado; vírgulas marcam relativa explicativa; embora expressa concessão, não causa. V, F, V, F.",
+            "Incorreta. II é falsa porque servidores integra complemento indireto, não sujeito; III é verdadeira, pois as vírgulas delimitam uma informação explicativa sobre o relatório.",
+            "Incorreta. I é verdadeira pela equivalência os avisos foram publicados; IV é falsa porque trocar causa por concessão altera a relação semântica do período.",
+            "Incorreta. III é verdadeira porque a relativa entre vírgulas é explicativa; IV é falsa porque embora introduz circunstância concessiva, distinta da justificativa causal."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-09-001-02",
+          "optionComments": [
+            "Incorreta. Cant- é o radical que conserva o núcleo lexical do verbo cantar; não identifica sozinho a pessoa gramatical nem o número do sujeito.",
+            "Incorreta. A vogal temática a associa a forma verbal à primeira conjugação e integra o tema verbal; não constitui a desinência de primeira pessoa plural.",
+            "Incorreta. A desinência modo-temporal -va- marca o pretérito imperfeito do indicativo nessa forma; a pessoa e o número são indicados por outro segmento.",
+            "Correta. A desinência número-pessoal -mos indica primeira pessoa do plural, como em nós cantávamos, enquanto -va- marca o tempo e modo verbal."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-09-001-04",
+          "optionComments": [
+            "Incorreta. I e II são verdadeiras, mas III também: cantávamos contém desinências modo-temporal e número-pessoal que exprimem propriedades gramaticais da forma verbal.",
+            "Incorreta. II e III estão corretas, porém I também: o plural livros resulta de flexão de número, não da criação de um novo lexema.",
+            "Correta. Livros apresenta flexão plural; jornalista contém o sufixo lexical -ista; cantávamos reúne morfemas que indicam tempo, modo, pessoa e número. Todas são verdadeiras.",
+            "Incorreta. I e III estão corretas, mas II também descreve formação lexical: -ista participa da derivação de jornalista e não é mera marca de flexão."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-09-002-04",
+          "optionComments": [
+            "Incorreta. Desfazer resulta da anexação de des- à base fazer, com valor de reversão em determinados contextos, constituindo derivação prefixal na análise escolar.",
+            "Incorreta. Bondade é substantivo derivado de bom por sufixação com alteração formal da base; a mudança não elimina o vínculo morfológico entre as palavras.",
+            "Incorreta. Entardecer é tradicionalmente analisado como formação parassintética, pela combinação de elementos prefixal e sufixal na formação verbal a partir de tarde.",
+            "Correta. É a exceção: infelizmente admite infeliz e felizmente como formas intermediárias. A existência dessas bases mostra que a afixação simultânea não é obrigatória."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-093",
+      "disciplina": "pt",
+      "registros": [
+        {
+          "id": "Q-POR-09-003-02",
+          "optionComments": [
+            "Incorreta. Beija-flor conserva as bases, logo é justaposição; planalto e aguardente apresentam fusão com alteração formal, de modo que a sequência inverte suas classificações.",
+            "Correta. Beija-flor e guarda-chuva preservam os constituintes por justaposição; planalto e aguardente apresentam alterações na fusão das bases plano e alto, água e ardente. 1, 2, 2, 1.",
+            "Incorreta. Aguardente resulta de água e ardente com alteração na fronteira das bases; guarda-chuva conserva guarda e chuva, não constituindo aglutinação.",
+            "Incorreta. Beija-flor preserva os constituintes lexicais; aguardente apresenta fusão modificada das bases. Classificá-los, respectivamente, como aglutinação e justaposição inverte o critério."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-09-003-03",
+          "optionComments": [
+            "Incorreta. II é verdadeira pela fusão de plano e alto, mas III é falsa: a aglutinação não depende da presença de hífen; I também está correta.",
+            "Incorreta. III impede aceitar todas: o critério de aglutinação é a alteração formal das bases, e não a grafia com hífen, como demonstra planalto.",
+            "Correta. Passatempo conserva passa e tempo sem hífen; planalto funde plano e alto com alteração formal. A classificação morfológica não exige hífen, tornando III falsa.",
+            "Incorreta. I é verdadeira, mas III é falsa por confundir formação lexical com convenção ortográfica; II também descreve corretamente a aglutinação em planalto."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-09-004-03",
+          "optionComments": [
+            "Incorreta. III é falsa: foto reduz a palavra fotografia por truncamento, não combina as iniciais de uma denominação composta; I e II são verdadeiras.",
+            "Correta. Pág. é abreviatura gráfica de página; Unesco é sigla pronunciada como palavra, um acrônimo. Foto é redução vocabular de fotografia, não sigla.",
+            "Incorreta. I está correta, mas III confunde redução de uma palavra com formação por iniciais de várias palavras; II também é verdadeira pelo caráter de acrônimo de Unesco.",
+            "Incorreta. II é verdadeira, mas III é falsa porque foto resulta de truncamento lexical. I também está correta: pág. é forma abreviada convencional."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-09-005-02",
+          "optionComments": [
+            "Correta. Lealdade é substantivo abstrato derivado do adjetivo leal mediante o sufixo -dade, exemplificando formação lexical sufixal com mudança de classe.",
+            "Incorreta. Reler acrescenta o prefixo re- ao verbo ler e mantém a classe verbal; não exemplifica sufixação nem a mudança de classe exigida.",
+            "Incorreta. Desfazer acrescenta des- à base verbal fazer, mantendo a classe gramatical; trata-se de prefixação, e não de derivação mediante sufixo.",
+            "Incorreta. Livros é plural de livro e mantém o mesmo lexema e classe substantiva; o segmento -s marca flexão nominal, não derivação lexical."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-09-005-03",
+          "optionComments": [
+            "Incorreta. II é verdadeira: -dade forma o substantivo lealdade a partir de leal; III é falsa porque o plural livros constitui flexão de número.",
+            "Correta. Des- pode expressar reversão em desfazer; -dade forma substantivo em lealdade; -s em livros marca plural sem criar novo lexema. Sequência V, V, F.",
+            "Incorreta. I é verdadeira pela função reversiva possível de des-; III é falsa porque a oposição livro e livros é flexional, não derivacional.",
+            "Incorreta. III é falsa: acrescentar a marca plural a livro apenas modifica o número gramatical, diferentemente de acrescentar sufixo lexical para criar lealdade."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-09-005-04",
+          "optionComments": [
+            "Incorreta. I está correta pela negação de legal; III é falsa porque semelhança gráfica inicial não comprova radical ou origem lexical comum. II também é verdadeira.",
+            "Incorreta. II é verdadeira porque re- pode marcar repetição; III é falsa pois palavras de início semelhante podem possuir bases e histórias lexicais distintas.",
+            "Incorreta. III invalida o conjunto: família lexical exige relação morfológica ou histórica pertinente, não mera coincidência de caracteres no começo de palavras.",
+            "Correta. Ilegal contém o prefixo negativo i-, variante de in-; reescrever admite sentido de repetição. A coincidência de letras iniciais não garante parentesco lexical."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-01-001-02",
+          "optionComments": [
+            "Incorreta. I é verdadeira porque o texto apresenta uma sala silenciosa, mas III também é verdadeira: a ressalva explicita a persistência da falta de mesas.",
+            "Incorreta. II é falsa: a sala silenciosa atende a uma demanda específica, e o texto afirma expressamente que a falta de mesas não foi resolvida.",
+            "Correta. O texto apresenta uma medida da biblioteca e limita seu alcance com mas, indicando problema de espaço ainda existente. I e III são verdadeiras; II generaliza indevidamente.",
+            "Incorreta. II torna o conjunto incorreto: a falta de mesas em horários de maior movimento permanece, impedindo afirmar que todos os problemas de espaço foram solucionados."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-01-002-01",
+          "optionComments": [
+            "Correta. Até sexta-feira estabelece o limite temporal explicitamente informado para apresentar recursos; o trecho não autoriza inferir aceitação posterior nem detalha eventual exceção.",
+            "Incorreta. A afirmação distingue corretamente o prazo expresso da informação ausente sobre aceitação tardia; classificá-la como falsa confundiria o conteúdo textual com hipótese externa."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-01-002-04",
+          "optionComments": [
+            "Incorreta. O texto afirma expressamente que a equipe concluiu a primeira etapa em junho; a reescrita mantém esse fato sem ampliar seu conteúdo.",
+            "Correta. É a resposta ao NÃO: prevista para outubro indica planejamento condicionado à liberação de recursos, e não confirmação de que a etapa já terminou.",
+            "Incorreta. Dependendo da liberação de recursos explicita condição para a segunda etapa, de modo que essa informação corresponde diretamente ao trecho apresentado.",
+            "Incorreta. Outubro é a previsão temporal expressa para a segunda etapa; isso não constitui garantia de execução, mas reproduz adequadamente o planejamento informado."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-01-003-01",
+          "optionComments": [
+            "Correta. Voltar a abrir possui valor aspectual de retomada e pressupõe abertura anterior aos sábados, seguida de interrupção, sem informar a razão ou a duração dela.",
+            "Incorreta. Negar a pressuposição desconsidera o sentido de retomada de voltar a; a frase pressupõe ocorrência anterior, ainda que não detalhe quando ela aconteceu."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-01-003-03",
+          "optionComments": [
+            "Correta. A sucessão temporal permite levantar hipótese de contribuição do agendamento, sem comprovar causalidade; a falta de comparação de pessoal impede atribuição exclusiva ao aumento. I e III.",
+            "Incorreta. II é falsa porque o relatório não comparou o número de servidores; não há evidência textual de que tenha ocorrido aumento de pessoal.",
+            "Incorreta. I é plausível como hipótese, mas II não é demonstrada: a ausência de comparação impede concluir que aumentou o número de servidores.",
+            "Incorreta. II invalida o conjunto: o texto apresenta redução da fila após agendamento, mas não comprova mudança no quadro de pessoal nem uma causa exclusiva."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-01-003-04",
+          "optionComments": [
+            "Incorreta. A proximidade temporal permite levantar hipótese de que o horário ampliado favoreceu o acesso de parte dos estudantes, sem transformar possibilidade em causalidade comprovada.",
+            "Incorreta. Depois da ampliação estabelece explicitamente que a mudança de horário precedeu o início de uso do laboratório pelos estudantes mencionados.",
+            "Correta. É a exceção: alguns não autoriza concluir todos, e o texto não informa frequência diária. A alternativa amplia indevidamente quantificação e regularidade.",
+            "Incorreta. A expressão alguns indica parcela indeterminada de estudantes, sem número exato; reconhecer essa lacuna respeita os limites informacionais da frase."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-01-004-03",
+          "optionComments": [
+            "Incorreta. Muitos trabalhadores identifica o grupo cuja dificuldade sustenta a argumentação, mas não formula a posição defendida sobre o horário de atendimento.",
+            "Incorreta. Antes das 8h especifica a restrição temporal apresentada como razão para a proposta; isoladamente, não expressa a reivindicação central do enunciador.",
+            "Incorreta. Só conseguem comparecer integra a justificativa sobre a disponibilidade dos trabalhadores, introduzida por pois, não a proposição que se pretende defender.",
+            "Correta. O atendimento deveria começar mais cedo formula a posição normativa defendida, marcada por deveria; a oração introduzida por pois apresenta a razão que a sustenta."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-01-005-04",
+          "optionComments": [
+            "Incorreta. As aspas e a indicação de atraso de três semanas entram em conflito com o significado literal de pontual, tornando inadequada a leitura de elogio sincero.",
+            "Correta. As aspas marcam distanciamento da avaliação pontual, e a chegada três semanas depois do prazo sustenta a inversão crítica de sentido característica da ironia.",
+            "Incorreta. O trecho informa a relação temporal entre entrega e prazo, embora não forneça a data de calendário; a figura destaca o atraso, não desconhecimento temporal.",
+            "Incorreta. A frase relata uma entrega atrasada e critica sua suposta pontualidade; não contém comando imperativo nem pedido para antecipar entregas futuras."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-06-001-03",
+          "optionComments": [
+            "Incorreta. III é falsa: utilizar variedade regional não implica incapacidade cognitiva ou interpretativa. A adequação linguística depende da situação, e não de hierarquia entre falantes.",
+            "Correta. I reconhece a adequação de variantes à interação local; II admite necessidade de esclarecimento para público nacional. III confunde diferença linguística com incapacidade de compreensão.",
+            "Incorreta. I é verdadeira, mas III é falsa porque domínio de uma variedade regional não determina capacidade de compreender textos complexos; II também é verdadeira.",
+            "Incorreta. II é verdadeira pela necessidade possível de explicitar regionalismo a público amplo, mas III reproduz inferência discriminatória sem base linguística; I também está correta."
+          ],
+          "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
+        }
+      ]
     }
   ]
 }
