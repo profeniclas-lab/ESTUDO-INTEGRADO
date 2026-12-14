@@ -8847,6 +8847,316 @@
           "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-062",
+      "disciplina": "mat",
+      "registros": [
+        {
+          "id": "Q-MAT-12-002-08",
+          "optionComments": [
+            "Incorreta. I é verdadeira pois P+2Q=7x, mas II também: 2P−Q=5x²−11x+10. III é falsa porque as constantes são 6 e −6.",
+            "Incorreta. II é verdadeira e III falsa, mas I também é verdadeira: os termos quadráticos e constantes de P+2Q se anulam, restando 7x.",
+            "Correta. P+2Q=7x, de grau 1; 2P−Q=5x²−11x+10; P−Q tem constante 6, enquanto Q−P tem constante −6. Logo V, V, F.",
+            "Incorreta. I e II são verdadeiras, porém III é falsa porque a troca da ordem da subtração inverte o sinal de todos os coeficientes, inclusive a constante."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-12-003-02",
+          "optionComments": [
+            "Incorreta. −6x+12 é apenas o resultado da distributiva inicial, faltando somar o termo +x externo.",
+            "Correta. Distribuindo −3, obtém-se −6x+12; somando x, o coeficiente linear fica −6+1=−5, resultando em −5x+12.",
+            "Incorreta. O produto de −3 por −4 é positivo, e somar x a −6x resulta em −5x, não −7x.",
+            "Incorreta. O termo linear está correto, mas −3×(−4)=+12; a constante não pode ser negativa."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-12-003-04",
+          "optionComments": [
+            "Incorreta. O fator 6 sem x não recupera os termos originais: a expansão produz 12x−18, de grau inferior ao solicitado.",
+            "Incorreta. A expansão é correta, mas 3x não é o maior fator comum; o máximo divisor comum de 12 e 18 é 6, e ambos os termos contêm x.",
+            "Incorreta. O fator comum 6x é adequado, mas a troca de −3 por +3 altera o sinal do termo −18x.",
+            "Correta. O maior fator comum é 6x; a distributiva dá 6x×2x−6x×3=12x²−18x, recuperando a expressão original."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-12-003-07",
+          "optionComments": [
+            "Correta. A fatoração é 6a(b−2)(3a−2); para a=2 e b=5, resulta 12×3×4=144.",
+            "Incorreta. A fatoração está correta, mas a substituição produz 12×3×4=144, não 120.",
+            "Incorreta. A identidade fatorada está correta; o fator 6a vale 12, e não 6, quando a=2; o resultado é 144.",
+            "Incorreta. O termo interno deve ser 3a−2 porque o segundo termo original é subtraído; o sinal positivo muda a expressão."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-12-003-08",
+          "optionComments": [
+            "Incorreta. I e II são verdadeiras, mas III também: 3−2y=−(2y−3) e 11−4x=−(4x−11), de modo que os dois sinais se cancelam.",
+            "Incorreta. II e III são verdadeiras, porém I também resulta de reunir os coeficientes 4x−6−5 junto ao fator 2y−3.",
+            "Incorreta. I e III são identidades equivalentes, mas II também é verdadeira porque y=3/2 anula o fator 2y−3 para qualquer x.",
+            "Correta. E=(2y−3)(4x−11)=(3−2y)(11−4x); para y=3/2, E=0 independentemente de x. Todas as proposições são verdadeiras."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-12-004-02",
+          "optionComments": [
+            "Incorreta. O termo misto do quadrado da diferença é negativo: −2×2x×3=−12x, não +12x.",
+            "Incorreta. O quadrado de 2x é 4x², pois tanto o coeficiente quanto a variável são elevados ao quadrado.",
+            "Correta. Aplicando (a−b)²=a²−2ab+b², resulta 4x²−12x+9.",
+            "Incorreta. 4x²−9 é produto de conjugados (2x−3)(2x+3), não quadrado da diferença."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-12-004-06",
+          "optionComments": [
+            "Incorreta. A diferença de lados é 7, mas a soma é 2x+3, não x+3; a área livre é 7(2x+3).",
+            "Correta. A diferença de quadrados é 7(2x+3)=14x+21; para x=12, 168+21=189 m².",
+            "Incorreta. A soma dos lados é 2x+3, não 2x+7. A constante resultante é 21, não 49.",
+            "Incorreta. A área depende de 7 vezes a soma dos lados, 2x+3; nem o coeficiente linear nem a constante apresentados correspondem à identidade."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-12-004-07",
+          "optionComments": [
+            "Incorreta. 36 é apenas (a−b)²=(a+b)²−4ab=196−160; falta somar a²+b²=116.",
+            "Incorreta. 116 é a²+b²=(a+b)²−2ab=196−80; falta incluir o quadrado da diferença, 36.",
+            "Correta. a²+b²=196−80=116 e (a−b)²=196−160=36. Somando, 152.",
+            "Incorreta. 312 não resulta da soma solicitada: os dois termos valem 36 e 116, sem duplicação de 196."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-12-004-08",
+          "optionComments": [
+            "Incorreta. I é verdadeira pela anulação dos termos mistos; II também, pois x²−y²+2y²=x²+y². III é falsa porque a diferença vale −4xy.",
+            "Incorreta. I e II são identidades, mas III não: (x−y)²−(x+y)²=−4xy, como mostra x=y=1.",
+            "Incorreta. II é verdadeira e III falsa, mas I também é verdadeira: os termos +2xy e −2xy se anulam na soma.",
+            "Correta. I e II são verdadeiras pelas expansões; III é falsa porque subtrair o segundo quadrado gera −4xy, não +4xy."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-12-005-02",
+          "optionComments": [
+            "Incorreta. O fator que sobra após cancelar x−4 é x+4; x−4 é justamente o fator cancelado.",
+            "Incorreta. x²−16 é uma diferença de quadrados, não uma soma; sua divisão por x−4 reduz o grau para um.",
+            "Incorreta. Os fatores do numerador são distintos; cancelar x−4 não elimina o fator x+4 restante.",
+            "Correta. x²−16=(x−4)(x+4); para x≠4, o fator não nulo x−4 pode ser cancelado e sobra x+4."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-12-005-06",
+          "optionComments": [
+            "Incorreta. A expressão reduzida está correta, mas o domínio foi ampliado indevidamente: x=2 continua excluído pelo denominador original.",
+            "Correta. Numerador=(x−2)(x−3), denominador=(x−2)(x+2); cancelando o fator comum, resta (x−3)/(x+2), com x≠2 e x≠−2.",
+            "Incorreta. O domínio está correto, mas o fator cancelado é x−2; o fator restante no numerador é x−3.",
+            "Incorreta. As exclusões estão corretas, mas o fator restante do denominador é x+2, pois x−2 foi cancelado."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-12-005-07",
+          "optionComments": [
+            "Incorreta. A diferença de quadrados fornece C=2x+5, não 4x+5; por isso o aumento de três unidades produz 6, não 12.",
+            "Incorreta. O aumento de três unidades realmente produz 6, mas a expressão equivalente é 2x+5, o fator conjugado do denominador.",
+            "Correta. 4x²−25=(2x−5)(2x+5); como x≥3, o denominador não zera. C(x+3)−C(x)=2(x+3)+5−(2x+5)=6.",
+            "Incorreta. 2x+5 é a expressão equivalente, mas 11 é a constante de C(x+3)=2x+11; subtrair C(x) deixa apenas 6."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-12-005-08",
+          "optionComments": [
+            "Incorreta. II é verdadeira, mas III é falsa em geral, pois trocar a e b muda o sinal do denominador. I também é verdadeira.",
+            "Incorreta. I é verdadeira, mas III não: para a=2 e b=1, E=8/3 e, após a troca, E=−8/3. II também é verdadeira.",
+            "Correta. O numerador expande para 4ab; com b=0 e a≠0, E=0. A troca de a e b inverte o sinal do denominador, refutando III em geral.",
+            "Incorreta. I e II são verdadeiras, porém III não vale para todo par admissível: o numerador é simétrico e o denominador troca de sinal."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-01-001-06",
+          "optionComments": [
+            "Incorreta. Duas é uma contagem insuficiente: além das sentenças A e B, a igualdade falsa E também possui valor lógico definido.",
+            "Correta. A é declarativa fechada, B tem quantificador universal e E é declarativa falsa. C tem variável livre e D é comando, portanto há três proposições.",
+            "Incorreta. Quatro exigiria incluir C ou D, mas uma sentença aberta sem atribuição à variável e um comando não são proposições fechadas.",
+            "Incorreta. Cinco incluiria indevidamente a variável livre de C e o imperativo D; verdade ou falsidade é atribuível às três sentenças fechadas."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-01-002-02",
+          "optionComments": [
+            "Incorreta. p é uma proposição atômica isolada, sem o conectivo de conjunção solicitado.",
+            "Incorreta. q também é atômica e não combina as duas afirmações mediante o conectivo e.",
+            "Correta. p∧q é a conjunção composta: afirma conjuntamente que o ofício chegou e o despacho foi assinado.",
+            "Incorreta. ¬(p∧q) é uma fórmula composta com negação como operador principal, não uma proposição simples nem a conjunção pedida."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-063",
+      "disciplina": "mat",
+      "registros": [
+        {
+          "id": "Q-RAC-01-002-03",
+          "optionComments": [
+            "Incorreta. I é verdadeira, mas II também porque ¬ é operador; III é falsa pois a disjunção contém conectivo binário.",
+            "Incorreta. II é verdadeira e III falsa, porém I também é verdadeira: p foi definida como átomo.",
+            "Correta. p é atômica; ¬p contém negação; p∨q é composta por disjunção. A sequência é V, V, F.",
+            "Incorreta. I e II são verdadeiras, mas III é falsa porque p∨q possui operador lógico que liga duas fórmulas."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-01-002-04",
+          "optionComments": [
+            "Incorreta. A conjunção é interna ao primeiro bloco; a negação externa é o operador principal de ¬(p∧q).",
+            "Correta. A negação abrange toda a conjunção no primeiro bloco; sem ela, p∧q é uma conjunção.",
+            "Incorreta. Nenhuma das fórmulas tem disjunção ou condicional como operador principal; os símbolos presentes são ¬ e ∧.",
+            "Incorreta. Não há bicondicional, nem variável livre em p∧q; as letras representam proposições atômicas."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-01-002-06",
+          "optionComments": [
+            "Incorreta. A conjunção está no antecedente entre p e (q∨r); o operador que une os dois blocos maiores é a condicional.",
+            "Incorreta. A condicional está correta, mas r aparece duas vezes e continua sendo uma única letra distinta: há apenas p, q, r.",
+            "Correta. A seta → une o antecedente p∧(q∨r) ao consequente ¬r, sendo o operador principal. As três letras distintas são p, q e r.",
+            "Incorreta. A negação atua somente sobre r no consequente; o conectivo externo é a condicional."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-01-002-07",
+          "optionComments": [
+            "Incorreta. A negação pertence ao bloco esquerdo, não ao nível externo; há cinco ocorrências de operadores, não quatro.",
+            "Incorreta. A disjunção é principal, mas a contagem omite um operador: duas negações, uma conjunção, uma condicional e uma disjunção somam cinco.",
+            "Incorreta. A contagem de cinco é correta, porém a condicional pertence apenas ao bloco direito; a disjunção é externa.",
+            "Correta. O ∨ conecta os dois blocos maiores; no esquerdo há ¬ e ∧, no direito → e ¬. Com o ∨ externo, são cinco ocorrências."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-01-002-08",
+          "optionComments": [
+            "Correta. I é verdadeira: p∧¬q; II é falsa pois ¬ é externo em ¬(p∧q); III é verdadeira, pois p∧p tem conectivo, embora equivalente a p.",
+            "Incorreta. I é verdadeira, mas II é falsa pela abrangência da negação externa, e III é verdadeira pela distinção entre sintaxe e equivalência.",
+            "Incorreta. II é falsa e III verdadeira, mas I também é verdadeira porque porém representa conjunção e não enviado representa negação.",
+            "Incorreta. I e III são verdadeiras, mas II é falsa: negar a verdade de toda a conjunção torna a negação seu operador principal."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-01-003-02",
+          "optionComments": [
+            "Incorreta. Se p é F, ¬p é V, e a disjunção F∨V é V; ambos os valores propostos estão errados.",
+            "Incorreta. A negação de p é verdadeira, mas a disjunção inclusiva com uma parcela verdadeira também é verdadeira.",
+            "Incorreta. A disjunção está corretamente avaliada, porém a negação de uma proposição falsa é verdadeira.",
+            "Correta. Para p=F, ¬p=V e p∨¬p=F∨V=V, pela tabela da disjunção inclusiva."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-01-003-03",
+          "optionComments": [
+            "Incorreta. I é verdadeira, mas II também: uma proposição nunca pode ser simultaneamente verdadeira com sua própria negação.",
+            "Correta. I e II são verdadeiras pela tabela da negação e pelo princípio de não contradição; III é falsa, pois p∨¬p é tautologia.",
+            "Incorreta. II é verdadeira, mas III é falsa: se p for V ou F, uma das duas parcelas de p∨¬p será verdadeira. I também é verdadeira.",
+            "Incorreta. I e II são verdadeiras, porém III contraria o terceiro excluído: p∨¬p é sempre V."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-01-003-06",
+          "optionComments": [
+            "Incorreta. Com p=q=V, p∧q seria V, contrariando a condição de que a conjunção é falsa.",
+            "Correta. Como ¬q=F, q=V. Para p∧q=F, p precisa ser F. Assim p∨q=V, satisfazendo todas as condições.",
+            "Incorreta. Se q=F, ¬q seria V, em desacordo com a premissa de que ¬q é falsa.",
+            "Incorreta. Com ambos falsos, p∨q seria F e ¬q seria V; duas condições seriam violadas."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-01-003-07",
+          "optionComments": [
+            "Correta. I é verdadeira por não contradição; II é verdadeira porque p=V exigiria q e ¬q verdadeiras simultaneamente; III é falsa porque F∨V=V.",
+            "Incorreta. I é verdadeira, mas III é falsa: com p=q=F, ¬q=V. II também é verdadeira pela incompatibilidade das condicionais quando p=V.",
+            "Incorreta. II é verdadeira, mas III não; a disjunção com ¬q verdadeira é verdadeira. I também é verdadeira.",
+            "Incorreta. I e II são verdadeiras, mas III é falsa: p∨¬q vale V quando ambas as proposições originais são falsas."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-01-003-08",
+          "optionComments": [
+            "Incorreta. Para p=F e q=V, (p∨q)∧¬p=V∧V=V, portanto a fórmula não é contradição.",
+            "Incorreta. Para p=q=V, (p→q)∧p=V∧V=V, logo existe valoração verdadeira.",
+            "Correta. A fórmula exige p∨q verdadeira e simultaneamente p=q=F. Essas condições são incompatíveis em todas as quatro valorações.",
+            "Incorreta. Para p=q=V, o primeiro bloco p∧q é verdadeiro; para p=q=F, o segundo bloco é verdadeiro. Portanto não é sempre falsa."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-01-004-03",
+          "optionComments": [
+            "Incorreta. A terceira associação está correta, mas ¬(p∨q) significa nem p nem q (C) e ¬p∧q corresponde a A.",
+            "Correta. Pela lei de De Morgan, ¬(p∨q)=¬p∧¬q (C); ¬p∧q corresponde a A; p→q corresponde a B.",
+            "Incorreta. A primeira associação é correta, mas ¬p∧q não é uma condicional; p→q corresponde a B, e a segunda fórmula a A.",
+            "Incorreta. A segunda associação está correta, mas a primeira fórmula é uma negação da disjunção, e a terceira é uma condicional."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-01-004-05",
+          "optionComments": [
+            "Correta. A expressão q somente se p torna p condição necessária de q. A fórmula q→p proíbe exatamente q=V e p=F.",
+            "Incorreta. Inverter a implicação para p→q não preservaria o sentido de somente se: entrega não é afirmada como condição suficiente de validação."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-01-004-06",
+          "optionComments": [
+            "Incorreta. A primeira sentença tem antecedente p∧q, portanto B, e a terceira tem consequente q∧r, portanto A; a segunda é C.",
+            "Correta. 1 é (p∧q)→r (B); 2 é p∧(q→r) (C); 3 é p→(q∧r) (A), respeitando o alcance dos conectivos.",
+            "Incorreta. A terceira associação está correta, mas a primeira tem condicional externa e a segunda tem conjunção externa; correspondem a B e C.",
+            "Incorreta. A primeira é B, porém a segunda mantém p fora da condicional (C) e a terceira mantém q∧r no consequente (A)."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-01-004-07",
+          "optionComments": [
+            "Correta. Encaminhado sem aprovação é r∧¬p; sua negação externa é ¬(r∧¬p), e a assinatura q é acrescentada por conjunção independente.",
+            "Incorreta. ¬r∧¬p exige que nem encaminhamento nem aprovação ocorram, condição mais restritiva e diferente de negar o encaminhamento sem aprovação.",
+            "Incorreta. ¬(r∧p) nega encaminhamento com aprovação, mas o texto nega precisamente encaminhamento sem aprovação.",
+            "Incorreta. A negação não deve alcançar q, pois além disso afirma positivamente a assinatura; q permanece fora do primeiro bloco negado."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-01-004-08",
+          "optionComments": [
+            "Incorreta. I é verdadeira, mas II é falsa: q somente se p significa q→p. III é verdadeira pela negação externa de q∨r.",
+            "Incorreta. III é verdadeira, mas I também: recebido e não deferido é p∧¬q. II inverte condição necessária e suficiente.",
+            "Correta. I corresponde a p∧¬q; II inverte a implicação q→p; III é p∧¬(q∨r). Logo V, F, V.",
+            "Incorreta. I e III são verdadeiras, mas II é falsa porque p→q afirma que recebimento implica deferimento, diferente de deferimento somente se recebido."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        }
+      ]
     }
   ]
 }
