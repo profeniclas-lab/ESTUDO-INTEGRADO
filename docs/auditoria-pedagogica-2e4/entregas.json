@@ -10701,6 +10701,318 @@
           "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-074",
+      "disciplina": "mat",
+      "registros": [
+        {
+          "id": "Q-RAC-11-003-02",
+          "optionComments": [
+            "Incorreta. 30 representa um dos seis pesos da divisão: 180/(1+2+3)=30. É a primeira parcela, enquanto a segunda exige dois pesos.",
+            "Incorreta. 45 equivale a um quarto do total, mas os pesos somam 6, não 4. A segunda parcela deve representar 2/6 do total.",
+            "Correta. A soma dos pesos é 1+2+3=6. Cada peso vale 180/6=30 unidades; a segunda parcela é 2×30=60. As três parcelas 30, 60 e 90 somam 180.",
+            "Incorreta. 90 corresponde a 3/6 do total, portanto à terceira parcela. A segunda corresponde a 2/6, ou 60."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-11-003-03",
+          "optionComments": [
+            "Incorreta. A equipe de seis horas tem peso inverso 1/6, equivalente a um dos seis pesos inteiros. Recebe 40 unidades, a menor parcela.",
+            "Incorreta. 80 corresponde ao peso 2 da equipe de três horas. A equipe de duas horas tem peso 3 e recebe a maior parcela.",
+            "Incorreta. 100 não preserva a proporcionalidade inversa: se a equipe de duas horas recebesse 100, o produto parcela×tempo seria 200, o que exigiria parcelas 200/3 e 200/6, cuja soma com 100 seria 200, não 240.",
+            "Correta. Multiplicando os pesos inversos 1/2, 1/3, 1/6 por 6, obtém-se 3:2:1. A equipe mais rápida recebe 240×3/6=120; as demais recebem 80 e 40. Os produtos parcela×tempo são todos 240."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-11-004-02",
+          "optionComments": [
+            "Incorreta. Substituir 7 em 3x+7 produz 21+7=28. A diferença para 34 é 6, portanto esse candidato não satisfaz a equação.",
+            "Incorreta. Substituindo 8, resulta 24+7=31, três unidades abaixo de 34. O termo somado deve ser desfeito antes da divisão.",
+            "Correta. A sentença se traduz por 3x+7=34. Subtrair 7 de ambos os membros dá 3x=27; dividir por 3 dá x=9. A conferência 27+7=34 valida a solução.",
+            "Incorreta. Com 11, o triplo é 33 e a soma com 7 é 40, seis unidades acima do resultado exigido."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-11-004-03",
+          "optionComments": [
+            "Correta. I: 4(x+5)−8=60 implica x+5=17 e x=12. II: desfazer as operações em ordem inversa dá (60+8)/4−5=12. III: 4(x+5)=4x+20 não é 4x+5; logo V,V,F.",
+            "Incorreta. II é verdadeira: a última subtração é desfeita primeiro por uma adição; depois vêm a divisão por 4 e a subtração de 5. III é falsa porque mudar a ordem altera o termo constante.",
+            "Incorreta. I é verdadeira: 4(12+5)−8=68−8=60. Logo não se pode iniciar a sequência com F; II é verdadeira e III falsa.",
+            "Incorreta. III é falsa: para x=12, multiplicar antes de somar 5 e depois retirar 8 gera 48+5−8=45, e não 60. As operações não são intercambiáveis."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-11-004-04",
+          "optionComments": [
+            "Incorreta. Com x=19, subtrair 3 dá 16, dividir por 2 dá 8 e somar 7 dá 15, não 16.",
+            "Correta. O modelo é (x−3)/2+7=16. Desfazendo as operações, 16−7=9, 9×2=18 e 18+3=21. Substituição: (21−3)/2+7=16.",
+            "Incorreta. Com x=23, resulta (23−3)/2+7=10+7=17, uma unidade acima do valor informado.",
+            "Incorreta. Com x=25, o resultado seria (25−3)/2+7=11+7=18. Essa sequência não recupera 16."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-11-005-02",
+          "optionComments": [
+            "Incorreta. II também é verdadeira: 4 pertence ao intervalo fechado de 2 a 5 e é divisível por 2, assim como 2.",
+            "Correta. O intervalo fechado admite os inteiros 2, 3, 4 e 5; a condição de paridade seleciona apenas 2 e 4. I e II são verdadeiras e III é falsa.",
+            "Incorreta. I é verdadeira porque o extremo inferior 2 está incluído e é par. III é falsa porque 5, embora esteja no intervalo, é ímpar.",
+            "Incorreta. A inclusão do extremo 5 não elimina a exigência de paridade: 5 deixa resto 1 na divisão por 2. Logo III invalida o conjunto."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-11-005-04",
+          "optionComments": [
+            "Incorreta. 9+11=20 e 9 é múltiplo de 3, mas 9 não é maior que 11 e y=11 não é par. Duas restrições são violadas.",
+            "Correta. Como y=20−x e x>y, tem-se 2x>20, isto é, x>10. Entre 11 e 14, apenas 12 é múltiplo de 3. Então y=8, par, e todas as condições se verificam.",
+            "Incorreta. 6+14=20, 6 é múltiplo de 3 e 14 é par, mas x=6 é menor que y=14. A condição de ordem elimina a dupla.",
+            "Incorreta. 15 é múltiplo de 3 e maior que 5, porém viola x<15, pois a desigualdade é estrita. Além disso, y=5 é ímpar."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-13-001-02",
+          "optionComments": [
+            "Incorreta. Para x=3, o membro esquerdo é 15−7=8, não 18. O isolamento de x exige primeiro somar 7 aos dois membros.",
+            "Correta. Somar 7 em ambos os membros conserva a igualdade: 5x=25. Dividir ambos por 5, não nulo, dá x=5. A substituição 5×5−7=18 confirma.",
+            "Incorreta. 11/5 vem de usar 18−7 no lugar de 18+7. Na equação original, 5×(11/5)−7=4, não 18.",
+            "Incorreta. 25 é o valor de 5x após somar 7, não o de x. Se x fosse 25, o membro esquerdo seria 125−7=118."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-13-001-04",
+          "optionComments": [
+            "Incorreta. Multiplicar por zero transforma a equação em 0=0, satisfeita por qualquer x. Perde-se a informação original de que x=13.",
+            "Correta. Se a≠0, pode-se dividir ambos os membros de ax−4a=9a pelo mesmo a e recuperar x−4=9. Se a=0, a transformação não é reversível.",
+            "Incorreta. a>1 é suficiente, mas não necessário: a=1, a=1/2 e a=−1 também permitem divisão e recuperação da equação original.",
+            "Incorreta. Um multiplicador negativo não nulo permite reversão, mas multiplicadores positivos também. A condição necessária é somente a≠0."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-13-002-02",
+          "optionComments": [
+            "Incorreta. x=5 produz 3(5−2)+4=13, enquanto 2×5+7=17. A diferença mostra que o candidato não satisfaz a igualdade.",
+            "Incorreta. x=7 dá 3(7−2)+4=19 e 2×7+7=21. Ignorar o −2 resultante da distribuição deixa a equação desequilibrada.",
+            "Correta. Distribuindo 3, obtém-se 3x−6+4=3x−2. Subtrair 2x dos dois membros e somar 2 dá x=9. A conferência fornece 25 em ambos.",
+            "Incorreta. x=11 dá 3(11−2)+4=31 e 2×11+7=29. Somar a constante de maneira duplicada altera a solução."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-13-003-03",
+          "optionComments": [
+            "Incorreta. 1-A representa 3x+2, não o triplo da soma, que é 3x+6. 2-C triplica também o 2, embora a descrição 2 triplique somente x. 3-B está correto.",
+            "Correta. 1-C: primeiro soma-se x+2 e depois multiplica-se tudo por 3. 2-A: multiplica-se apenas x por 3 e soma-se 2. 3-B: divide-se por 2 a diferença inteira x−2.",
+            "Incorreta. 1-C está correto. Porém 2 exige 3x+2, não (x−2)/2; 3 exige (x−2)/2, não 3x+2. As duas últimas associações estão trocadas.",
+            "Incorreta. 1-B descreve metade de uma diferença, não triplo de soma. 2-A está correto, mas 3-C descreve o triplo da soma e não a metade da diferença."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-13-003-04",
+          "optionComments": [
+            "Incorreta. 19 é a média aritmética das idades atuais, 38/2. Como há diferença de oito anos, o mais velho tem 23 agora, e a pergunta ainda exige somar quatro.",
+            "Incorreta. 23 é a idade atual do mais velho: (38+8)/2. A idade futura solicitada é 23+4=27.",
+            "Correta. Se o mais novo tem x, o mais velho tem x+8. Da soma 2x+8=38, resulta x=15. O mais velho tem 23 e, em quatro anos, terá 27; a diferença permanece oito.",
+            "Incorreta. 29 corresponderia a acrescentar seis anos à idade atual de 23, mas o intervalo indicado é de quatro anos."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-13-004-02",
+          "optionComments": [
+            "Correta. Subtrair 5 preserva a desigualdade: 2x≤12. Dividir por 2 positivo mantém o sentido e dá x≤6, incluindo a igualdade em x=6.",
+            "Incorreta. O sentido só se inverte na multiplicação ou divisão por número negativo. Como 2 é positivo, x≥6 é incorreto: por exemplo x=7 gera 19>17.",
+            "Incorreta. O símbolo ≤ admite igualdade. Com x=6, 2×6+5=17, portanto excluir o extremo 6 é incorreto.",
+            "Incorreta. x=11 produziria 27>17, embora pertença à alternativa proposta. Depois de subtrair 5, ainda é necessário dividir 12 por 2."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-13-004-03",
+          "optionComments": [
+            "Correta. I: dividir −2x≤8 por −2 inverte o sinal, dando x≥−4. II: 3x>6 implica x>2. III: subtrair 5 dos dois lados dá x≥0, não x≥5. V,V,F.",
+            "Incorreta. I é verdadeira: dividir por −2 inverte a ordem. III é falsa, pois x=0 satisfaz x+5≥5, mas não x≥5.",
+            "Incorreta. II é verdadeira porque 3 é positivo e 3x−6>0 equivale a 3x>6, isto é, x>2. III é falsa por resultar em x≥0.",
+            "Incorreta. III invalida a sequência: x+5≥5 equivale a x≥0. Por exemplo x=1 satisfaz a desigualdade original, embora não satisfaça x≥5."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-13-005-02",
+          "optionComments": [
+            "Incorreta. II também é verdadeira: substituir x=3 produz 4×3−2=10. Satisfazer a igualdade é exatamente a condição para ser solução.",
+            "Incorreta. III é falsa: x=−3 dá −12−2=−14, não 10. I também é verdadeira, pois o candidato 3 produz uma igualdade numérica válida.",
+            "Correta. Com x=3, 4×3−2=10, confirmando I e II. Com x=−3, obtém-se −14. Como o coeficiente 4 é não nulo, a equação tem uma única solução.",
+            "Incorreta. III é falsa: resolver 4x=12 dá unicamente x=3. Uma equação linear de coeficiente não nulo não admite uma segunda solução distinta."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-075",
+      "disciplina": "mat",
+      "registros": [
+        {
+          "id": "Q-MAT-13-005-04",
+          "optionComments": [
+            "Incorreta. Seis caixas fornecem 6×6=36 pacotes, faltando cinco. Não satisfazem a exigência de exatamente 41.",
+            "Incorreta. Sete caixas fornecem 7×6=42 pacotes, um a mais. A exigência é de igualdade exata, não de quantidade mínima suficiente.",
+            "Correta. O número inteiro de caixas n deveria satisfazer 6n=41. Como 41=6×6+5, a divisão deixa resto 5; não há n inteiro que atenda à igualdade.",
+            "Incorreta. 41 é o número de pacotes solicitado, não o de caixas. Comprar 41 caixas forneceria 41×6=246 pacotes."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-13-001-03",
+          "optionComments": [
+            "Incorreta. II também decorre do encadeamento: p→q e q→r implicam p→r. Dizer que r é necessária para p é outra forma de expressar essa mesma implicação.",
+            "Incorreta. I também é verdadeira: sempre que p ocorre, q ocorre e, consequentemente, r ocorre. Isso torna p suficiente para r.",
+            "Correta. Pela transitividade da implicação, p→r. Logo p é suficiente para r e r necessária para p. A recíproca r→p não decorre: p=F, q=F, r=V satisfaz as premissas e refuta III.",
+            "Incorreta. III é falsa: a ocorrência de r não obriga p. A valoração p=F, q=F, r=V é compatível com ambas as premissas."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-13-002-03",
+          "optionComments": [
+            "Correta. Formalize (V∧¬B)→P. Em I, V e ¬B são verdadeiras, então modus ponens garante P. Em II, o antecedente é falso; em III, inferir V a partir de P seria afirmar o consequente. V,F,F.",
+            "Incorreta. II não decorre da regra: com senha válida e bloqueio, V∧¬B é falso. A implicação pode ser verdadeira tanto com acesso permitido quanto negado nesse cenário.",
+            "Incorreta. I é verdadeira por modus ponens, pois as duas condições do antecedente são satisfeitas. III é falsa: P pode ocorrer mesmo quando V é falsa, sem contradizer a regra.",
+            "Incorreta. III é falsa porque a implicação não é bicondicional. Por exemplo V=F, B=F, P=V satisfaz a regra e mostra que acesso permitido não garante senha válida."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-13-002-04",
+          "optionComments": [
+            "Correta. Como D é falso, C→D força C falso por modus tollens; B→C força B falso e A→B força A falso. A combinação F,F,F satisfaz as três implicações.",
+            "Incorreta. B verdadeiro e C falso tornariam B→C falsa. Além disso, D falso impede C verdadeiro; essa combinação não pode satisfazer as regras.",
+            "Incorreta. A verdadeiro e B falso tornariam A→B falsa. A condição D=F propaga a falsidade pelas contrapositivas até A.",
+            "Incorreta. C verdadeiro com D falso falsificaria C→D imediatamente, independentemente dos valores de A e B."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-13-003-02",
+          "optionComments": [
+            "Correta. A disjunção inclusiva A∨B admite V,F; F,V; V,V (X). A exclusiva exige exatamente um verdadeiro (Y). Nem A nem B significa ¬A∧¬B, verdadeira apenas em F,F (Z).",
+            "Incorreta. A primeira descrição admite ambas as hipóteses verdadeiras, logo é inclusiva, não exclusiva. A segunda exclui V,V e corresponde à exclusiva, não à inclusiva.",
+            "Incorreta. A segunda descrição exige um verdadeiro e outro falso; a terceira exige os dois falsos. Associar exatamente um a nenhuma hipótese e vice-versa troca condições incompatíveis.",
+            "Incorreta. A primeira descrição admite ao menos uma verdadeira, inclusive ambas; não corresponde a nenhuma hipótese. A terceira só admite F,F, não disjunção inclusiva."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-13-003-03",
+          "optionComments": [
+            "Incorreta. II também é verdadeira: A=V e B=F tornam H1 falsa; A=V torna ¬A falsa e, assim, H2 falsa, qualquer que seja C.",
+            "Correta. H1 exige A=V e H2 exige A=F, então não coexistem. A=V,B=F torna ambas falsas. São mutuamente exclusivas, mas não exaustivas; somente I e II.",
+            "Incorreta. I é verdadeira porque A e ¬A jamais são simultaneamente verdadeiras. III é falsa: o caso A=V,B=F permite que ambas as hipóteses falhem.",
+            "Incorreta. III confunde incompatibilidade com exaustividade. A=V,B=F,C=V dá H1=F e H2=F, refutando a obrigatoriedade de exatamente uma."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-13-004-02",
+          "optionComments": [
+            "Correta. Se T representa técnicos de A, Z pessoas de crachá azul e C ingressantes na sala, T⊆Z e Z∩C=∅ implicam T∩C=∅. Nenhum técnico de A pode ter entrado.",
+            "Incorreta. A existência de um técnico de A na sala exigiria que essa pessoa usasse crachá azul e tivesse entrado, contrariando a segunda premissa.",
+            "Incorreta. A primeira premissa restringe-se aos técnicos do setor A. Nada impede um técnico de outro setor de usar crachá de outra cor, sem violar as premissas.",
+            "Incorreta. Os ingressantes na sala não podem usar crachá azul. Como os técnicos de A obrigatoriamente o usam, nenhum ingressante pertence a esse grupo; tampouco se presume que existam visitantes."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-13-004-03",
+          "optionComments": [
+            "Correta. A⊆B e B∩C=∅ implicam A∩C=∅. Assim I é falsa e II verdadeira. As universais não afirmam existência; A pode ser vazio, tornando III verdadeira.",
+            "Incorreta. I é falsa: qualquer elemento simultaneamente em A e C estaria também em B e C, contrariando a exclusão. III é verdadeira, pois A vazio é admissível.",
+            "Incorreta. II é verdadeira: pertencer a A implica pertencer a B, e pertencer a B exclui C. A possibilidade de A vazio não invalida a implicação universal.",
+            "Incorreta. III é verdadeira: por exemplo A=∅, B={1} e C={2} satisfazem as duas premissas. Não há exigência existencial para A."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-13-005-02",
+          "optionComments": [
+            "Incorreta. II também é consequência de exatamente uma verdade: se Beto é falso, a única configuração restante é Ana verdadeira e Beto falso.",
+            "Correta. A restrição exclusiva admite somente (V,F) e (F,V). I e II são verdadeiras nas configurações admissíveis; III é falsa porque (F,F) não contém uma verdade.",
+            "Incorreta. I é verdadeira: Ana verdadeira força Beto falso. III é falsa porque os dois falsos violariam a exigência de exatamente uma verdade.",
+            "Incorreta. III invalida o conjunto: ambos falsos significam zero pessoas verdadeiras, não exatamente uma."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-13-005-04",
+          "optionComments": [
+            "Incorreta. O cenário Clara falsa e Davi verdadeiro é coerente: a afirmação de Clara de que Davi mente é falsa, enquanto a de Davi de que Clara mente é verdadeira. Portanto não se pode determinar somente Clara.",
+            "Incorreta. O cenário Clara verdadeira e Davi falso também é coerente: Clara descreve corretamente Davi, e Davi afirma falsamente que Clara mente. Portanto não se pode determinar somente Davi.",
+            "Correta. Se C e D representam a veracidade de Clara e Davi, as falas exigem C=¬D e D=¬C. Existem duas soluções: (V,F) e (F,V). Exatamente um diz a verdade, sem identificação única.",
+            "Incorreta. Se ambos fossem verdadeiros, cada um afirmaria falsamente que o outro mente, contrariando a hipótese. Se ambos fossem falsos, suas falas seriam verdadeiras; os valores iguais são impossíveis."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-14-001-02",
+          "optionComments": [
+            "Correta. A trajetória repete um ciclo de quatro posições no sentido horário: superior esquerdo, superior direito, inferior direito, inferior esquerdo. O quinto termo retorna ao primeiro.",
+            "Incorreta. Superior direito é o segundo termo, alcançado novamente no sexto passo. Após o inferior esquerdo, o movimento seguinte ainda deve passar pelo superior esquerdo.",
+            "Incorreta. Inferior direito ocupa a terceira posição do ciclo e seria o sétimo termo. O quinto é a primeira posição repetida.",
+            "Incorreta. Inferior esquerdo é a quarta posição, já alcançada. Repetir o movimento significa avançar ao canto seguinte, não permanecer parado."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-14-001-03",
+          "optionComments": [
+            "Correta. A sequência é cima→direita após 90° horário; direita→esquerda após 180°; esquerda→baixo após 90° anti-horário. O giro líquido é 90+180−90=180°. I, II e III são verdadeiras.",
+            "Incorreta. II é verdadeira: adotando o sentido horário positivo, a soma dos giros é 90+180−90=180°. A composição equivale a meia-volta.",
+            "Incorreta. I é verdadeira: o resultado líquido de 180° inverte a seta inicialmente voltada para cima, deixando-a para baixo.",
+            "Incorreta. III é verdadeira: após os dois primeiros giros, o ângulo acumulado é 270° horário, equivalente a 90° anti-horário desde cima; a seta aponta para a esquerda."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-14-001-04",
+          "optionComments": [
+            "Incorreta. Cada regra gira 90° anti-horário e mais 180°, total 270° anti-horário, equivalente a 90° horário. Duas regras produzem 180°, não uma volta completa; não retorna à direita.",
+            "Incorreta. Cima seria a orientação após apenas o primeiro giro de 90° anti-horário. A regra contém ainda 180°, e deve ser executada duas vezes.",
+            "Correta. Duas regras equivalem a 2×270°=540° anti-horários, que módulo 360° são 180°. A direção inicial direita torna-se esquerda.",
+            "Incorreta. Baixo corresponde ao efeito de uma regra (90° horário desde direita). A segunda regra gira novamente 90° horário e termina à esquerda."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-14-002-02",
+          "optionComments": [
+            "Correta. Refletir no eixo horizontal, isto é, o eixo x, mantém a abscissa e inverte a ordenada: (x,y)→(x,−y). Portanto (−4,5)→(−4,−5).",
+            "Incorreta. (4,5) altera apenas a abscissa e conserva a ordenada, caracterizando a reflexão no eixo vertical y, não no horizontal x.",
+            "Incorreta. (4,−5) inverte as duas coordenadas, correspondendo à simetria central em relação à origem (rotação de 180°). A reflexão horizontal mantém x=−4.",
+            "Incorreta. (−5,−4) troca as coordenadas e modifica uma delas. A reflexão no eixo horizontal não troca eixos: x deve permanecer −4 e y tornar-se −5."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-14-003-02",
+          "optionComments": [
+            "Correta. No eixo x, leste é positivo e oeste negativo: 5−3=2. No eixo y, sul é negativo e norte positivo: −2+6=4. A posição final é (2,4).",
+            "Incorreta. 8 resulta de somar os módulos 5+3, ignorando que leste e oeste têm sentidos opostos. O deslocamento horizontal líquido é 2.",
+            "Incorreta. A coordenada x=2 está correta, mas a vertical é −2+6=4. O norte foi definido como positivo; −4 indicaria deslocamento para sul.",
+            "Incorreta. −2 troca o sinal do saldo horizontal. Como houve cinco unidades a leste e três a oeste, o saldo é +2; a ordenada +4 está correta."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        }
+      ]
     }
   ]
 }
