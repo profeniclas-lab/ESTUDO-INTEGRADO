@@ -6465,6 +6465,304 @@
           "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-046",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-14-005-03",
+          "optionComments": [
+            "Incorreta. I está correta, mas II também: a sustação da ação penal suspende a prescrição enquanto durar o mandato, conforme art. 53, § 5º.",
+            "Incorreta. I e II são verdadeiras, mas III contraria o art. 54, II, d, que veda titularidade simultânea de mais de um cargo ou mandato público eletivo desde a posse.",
+            "Correta. I reproduz o entendimento do STF sobre crimes funcionais; II decorre do art. 53, § 5º; III é falsa pela incompatibilidade prevista no art. 54, II, d.",
+            "Incorreta. I está correta, porém III contraria a vedação de acumulação de mandatos eletivos desde a posse e II também deve integrar a resposta."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-14-005-04",
+          "optionComments": [
+            "Correta. O HC 232.627 e o Inq 4.787-QO firmaram que o foro subsiste para crime praticado no cargo e em razão das funções, mesmo se a investigação começar após o afastamento.",
+            "Incorreta. O término do mandato deixou de ser motivo suficiente para afastar o foro quando presentes conjuntamente os requisitos temporal e funcional fixados pelo STF.",
+            "Incorreta. A prerrogativa de foro estabelece competência jurisdicional, não imunidade penal nem impedimento à investigação, ao processo ou à eventual condenação do ex-parlamentar.",
+            "Incorreta. A tese exige prática do crime durante o cargo e em razão das funções; crime anterior ao exercício não recebe automaticamente foro por prerrogativa."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-14-006-03",
+          "optionComments": [
+            "Incorreta. I é falsa pela reserva jurisdicional da interceptação, mas II é verdadeira porque a CPI pode investigar e remeter conclusões ao Ministério Público.",
+            "Incorreta. I é falsa porque interceptação telefônica exige ordem judicial; II e III são verdadeiras pelos poderes investigatórios constitucionalmente conferidos às CPIs.",
+            "Correta. A sequência F, V, V distingue interceptação de comunicação, reservada ao Judiciário, de quebra motivada de sigilo bancário pertinente e encaminhamento de conclusões ao Ministério Público.",
+            "Incorreta. II e III estão corretas, mas I é falsa: os poderes investigatórios da CPI não incluem determinar interceptação de comunicações telefônicas por autoridade própria."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-14-007-03",
+          "optionComments": [
+            "Incorreta. II é falsa, porque o art. 47 exige presença da maioria absoluta dos membros; I também é verdadeira pela proibição de parcela indenizatória na convocação extraordinária.",
+            "Incorreta. III está correta, mas I também: o art. 57, § 7º, proíbe parcela indenizatória em razão da convocação extraordinária.",
+            "Correta. I corresponde ao art. 57, § 7º; III ao § 8º, que inclui MPs vigentes na pauta; II contraria o quórum geral do art. 47.",
+            "Incorreta. I está correta, mas II é falsa pela exigência de presença da maioria absoluta e III é verdadeira pela inclusão automática de medidas provisórias vigentes."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-14-007-04",
+          "optionComments": [
+            "Incorreta. O art. 47 exige presença da maioria absoluta, correspondente a onze dos vinte integrantes; dois terços não constituem o quórum ordinário de presença.",
+            "Incorreta. Onze é o mínimo de presença, não o mínimo de votos favoráveis; com onze votantes, seis votos constituem maioria dos votos.",
+            "Incorreta. Cinco presentes não satisfariam a maioria absoluta exigida; o resultado favorável pressupõe observância simultânea dos quóruns de instalação e deliberação.",
+            "Correta. Onze presentes satisfazem a maioria absoluta dos vinte integrantes e seis votos favoráveis superam cinco contrários, atendendo aos dois requisitos do art. 47."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-20-001-01",
+          "optionComments": [
+            "Correta. Regularidade do procedimento de elaboração não garante compatibilidade material: o conteúdo da lei ainda deve respeitar direitos, princípios e demais normas constitucionais.",
+            "Incorreta. Os vícios formal e material são autônomos; uma lei pode seguir corretamente as etapas legislativas e, mesmo assim, estabelecer conteúdo incompatível com a Constituição."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-20-001-02",
+          "optionComments": [
+            "Correta. Vício formal corresponde à iniciativa desrespeitada (c), material ao conteúdo incompatível (b) e omissão à falta da medida constitucionalmente exigida (a).",
+            "Incorreta. A alternativa inverte os vícios formal e material: a iniciativa integra a formação normativa, enquanto incompatibilidade de conteúdo caracteriza vício material.",
+            "Incorreta. A iniciativa desrespeitada é formal, porém omissão caracteriza falta de providência devida e vício material caracteriza conteúdo incompatível com a Constituição.",
+            "Incorreta. Omissão não corresponde à iniciativa desrespeitada: esta caracteriza vício formal, enquanto ausência de medida constitucionalmente exigida caracteriza omissão."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-20-001-03",
+          "optionComments": [
+            "Incorreta. II é falsa porque norma anterior incompatível é questão de não recepção, não necessariamente ADI; I também é verdadeira pela possibilidade de omissão parcial.",
+            "Incorreta. I está correta, mas III também: o poder constituinte derivado está submetido aos limites constitucionais do art. 60, sujeitos a controle judicial.",
+            "Incorreta. I é verdadeira, mas II confunde não recepção de direito pré-constitucional com inconstitucionalidade; III também é verdadeira pelos limites às emendas.",
+            "Correta. I e III são verdadeiras: omissão pode ser parcial e emenda pode violar limites do art. 60; II confunde não recepção com ADI."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-20-001-04",
+          "optionComments": [
+            "Incorreta. A existência da lei estadual evidencia atuação legislativa, não ausência de medida constitucionalmente exigida; o problema é competência do ente que legislou.",
+            "Correta. O vício formal orgânico decorre da usurpação da competência legislativa privativa da União, independentemente de o conteúdo parecer conveniente ou razoável.",
+            "Incorreta. A razoabilidade do conteúdo não implica invalidade material; o enunciado evidencia violação das regras constitucionais de repartição da competência legislativa.",
+            "Incorreta. Não recepção diz respeito à incompatibilidade de norma anterior com a nova ordem constitucional; leis estaduais não são necessariamente anteriores à Constituição."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-20-003-03",
+          "optionComments": [
+            "Incorreta. II é falsa porque decisão de juiz singular não possui automaticamente eficácia geral equivalente à ADI; I e III correspondem à reserva de plenário e suas exceções.",
+            "Incorreta. III está correta, mas I também: a Súmula Vinculante 10 impede afastar lei por fundamento constitucional contornando a reserva de plenário.",
+            "Correta. I decorre da SV 10; III do art. 949, parágrafo único, do CPC; II confunde controle incidental com efeitos próprios do processo objetivo.",
+            "Incorreta. I e III estão corretas, mas II extrapola os efeitos da decisão incidental do juiz singular, que não equivalem automaticamente aos de ADI."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-20-003-04",
+          "optionComments": [
+            "Correta. A SV 10 alcança afastamento de incidência por fundamento de inconstitucionalidade, mesmo sem declaração expressa, quando não há precedente aplicável que dispense remessa ao plenário.",
+            "Incorreta. A condição de órgão fracionário de tribunal não dispensa a observância do art. 97 da Constituição quando se pretende afastar norma por inconstitucionalidade.",
+            "Incorreta. A remessa ao plenário ou órgão especial segue o procedimento jurisdicional pertinente e não depende de autorização prévia do Senado Federal.",
+            "Incorreta. A SV 10 impede contornar a reserva de plenário mediante simples omissão da palavra inconstitucionalidade quando o fundamento real é a incompatibilidade constitucional."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-20-004-01",
+          "optionComments": [
+            "Incorreta. A ADC perante o STF tem objeto limitado a lei ou ato normativo federal; controvérsia judicial relevante não amplia essa competência para normas estaduais.",
+            "Correta. O art. 102, I, a, limita a ADC a normas federais, embora permita ADI de lei federal ou estadual perante o STF."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-20-004-02",
+          "optionComments": [
+            "Correta. A ADI impugna abstratamente norma federal ou estadual (b); ADC busca confirmar constitucionalidade de norma federal diante de controvérsia judicial relevante (a).",
+            "Incorreta. A alternativa inverte os objetos: confirmação de validade federal corresponde à ADC, enquanto impugnação abstrata de norma federal ou estadual corresponde à ADI.",
+            "Incorreta. A ADI está corretamente associada à impugnação, mas ADC tem objeto federal e finalidade declaratória de constitucionalidade, não idêntica à ADI.",
+            "Incorreta. A ADC está corretamente associada à confirmação, mas a ADI impugna lei ou ato normativo federal ou estadual em face da Constituição Federal."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-20-004-03",
+          "optionComments": [
+            "Incorreta. I e III são verdadeiras, porém II é falsa: interesse particular não confere à pessoa física legitimidade para ADI, reservada ao rol do art. 103.",
+            "Correta. Os arts. 22 e 23 da Lei 9.868 exigem presença mínima de oito ministros e seis votos para proclamação; II é falsa e III decorre do art. 14, III.",
+            "Incorreta. I é verdadeira pelos quóruns legais, II é falsa pelo rol constitucional de legitimados e III é verdadeira pela exigência de controvérsia judicial relevante.",
+            "Incorreta. II é falsa e III verdadeira, mas I também é verdadeira: a Lei 9.868 estabelece quóruns distintos para presença e proclamação do resultado."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-20-004-04",
+          "optionComments": [
+            "Correta. A ADI é adequada para impugnação abstrata de lei estadual posterior à Constituição em confronto direto com a CF, observados legitimidade e pertinência temática.",
+            "Incorreta. A ADC perante o STF não admite norma estadual como objeto; além disso, a pretensão descrita é de declaração de invalidade, não confirmação.",
+            "Incorreta. A ADPF possui requisito de subsidiariedade; existindo ADI eficaz para impugnar diretamente lei estadual pós-constitucional, não é necessariamente o instrumento cabível.",
+            "Incorreta. A ADO enfrenta omissão constitucionalmente relevante, enquanto o enunciado descreve lei existente cujo conteúdo se pretende invalidar por controle abstrato."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-047",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-20-005-04",
+          "optionComments": [
+            "Incorreta. A ADI perante o STF não abrange lei municipal como objeto e incompatibilidade de norma anterior à CF configura, em princípio, questão de recepção.",
+            "Correta. A Lei 9.882 admite ADPF relativa a norma municipal anterior à Constituição, observados lesão a preceito fundamental, legitimidade e inexistência de meio eficaz alternativo.",
+            "Incorreta. A ADC tem por objeto lei ou ato normativo federal, não qualquer norma anterior à Constituição, especialmente norma municipal questionada por incompatibilidade.",
+            "Incorreta. A ADO combate omissão inconstitucional; a situação descreve ato normativo existente e alegada lesão, não falta de providência constitucionalmente exigida."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-20-006-01",
+          "optionComments": [
+            "Correta. O art. 103, VII, legitima expressamente o Conselho Federal da OAB para controle abstrato perante o STF, sem estender essa previsão às seccionais isoladas.",
+            "Incorreta. A legitimidade constitucional do Conselho Federal não se transfere automaticamente a seccional da OAB, pois o rol do art. 103 identifica especificamente aquele órgão."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-20-006-03",
+          "optionComments": [
+            "Incorreta. I é verdadeira porque Governador é legitimado especial sujeito à pertinência temática; II é falsa pela exigência de representação no Congresso Nacional.",
+            "Incorreta. I e III são verdadeiras, mas II contraria o inciso VIII do art. 103, que exige representação do partido político no Congresso Nacional.",
+            "Correta. A sequência V, F, V distingue pertinência temática, representação parlamentar exigida e efeito vinculante, que não determina por si a eficácia temporal.",
+            "Incorreta. I é verdadeira, porém II é falsa porque simples registro não basta, e III é verdadeira porque vinculação e retroatividade são dimensões distintas."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-20-007-01",
+          "optionComments": [
+            "Incorreta. O art. 125, § 2º, veda expressamente atribuir a legitimação para representação de inconstitucionalidade estadual a um único órgão.",
+            "Correta. A Constituição Federal exige pluralidade de legitimados no controle abstrato estadual, vedando exclusividade a um único órgão para a propositura dessa representação."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-20-007-02",
+          "optionComments": [
+            "Correta. O TJ controla normas estaduais ou municipais perante a CE (c); a ADI no STF alcança normas federais ou estaduais (a); a ADPF pode alcançar lei municipal (b).",
+            "Incorreta. O TJ está corretamente associado, mas a ADI no STF não tem lei municipal como objeto; essa hipótese pode caber na ADPF subsidiária.",
+            "Incorreta. A ADI federal está corretamente associada, porém controle estadual perante a CE pertence ao TJ e ADPF municipal subsidiária ao STF.",
+            "Incorreta. A alternativa inverte os âmbitos da ADI perante o STF e do controle estadual perante o TJ, embora associe corretamente ADPF à hipótese municipal."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-20-007-03",
+          "optionComments": [
+            "Incorreta. I e III são verdadeiras, mas II extrapola o Tema 484, que limita o parâmetro federal às normas de reprodução obrigatória pelos Estados.",
+            "Incorreta. I é verdadeira, mas II generaliza indevidamente a tese e III também é verdadeira pela possibilidade de utilizar norma federal de reprodução obrigatória.",
+            "Correta. I corresponde ao art. 125, § 2º; III à tese do Tema 484; II é falsa porque não se admite indistintamente qualquer parâmetro federal.",
+            "Incorreta. III está correta, mas I também: a representação estadual de inconstitucionalidade pode ter como objeto norma municipal nos termos do art. 125, § 2º."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-09-001-01",
+          "optionComments": [
+            "Correta. O art. 17 assegura liberdade partidária subordinada à soberania nacional, ao regime democrático, ao pluripartidarismo e aos direitos fundamentais da pessoa humana.",
+            "Incorreta. Liberdade de criação partidária não é absoluta; o caput do art. 17 exige respeito ao regime democrático e aos direitos fundamentais."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-09-001-02",
+          "optionComments": [
+            "Incorreta. O TRE possui competências eleitorais regionais, mas o registro do estatuto partidário após aquisição da personalidade civil cabe ao Tribunal Superior Eleitoral.",
+            "Incorreta. O STF exerce jurisdição constitucional e não é o órgão de registro estatutário de partidos indicado no art. 17, § 2º.",
+            "Incorreta. O Congresso exerce função legislativa, não registro eleitoral dos estatutos dos partidos, competência expressamente atribuída ao Tribunal Superior Eleitoral.",
+            "Correta. O art. 17, § 2º, estabelece que os partidos, após aquisição de personalidade jurídica conforme a lei civil, registram estatutos no TSE."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-09-001-03",
+          "optionComments": [
+            "Incorreta. I e II estão corretas, mas III também: a Constituição determina aquisição da personalidade jurídica civil antes do registro do estatuto no TSE.",
+            "Incorreta. I e III são verdadeiras, porém II também corresponde ao caput do art. 17, que exige respeito ao pluripartidarismo na organização partidária.",
+            "Correta. As três proposições reproduzem liberdade de fusão dentro dos limites constitucionais, proteção do pluripartidarismo e sequência entre personalidade civil e registro eleitoral.",
+            "Incorreta. II e III estão corretas, mas I também: a liberdade de fusão partidária é expressamente assegurada pelo caput do art. 17."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-09-002-01",
+          "optionComments": [
+            "Incorreta. A autonomia partidária não supera a vedação expressa de coligações proporcionais introduzida pela EC 97/2017, embora coligações majoritárias sejam permitidas.",
+            "Correta. O art. 17, § 1º, restringe coligações às eleições majoritárias e veda sua celebração nas eleições proporcionais, independentemente da autonomia partidária."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-09-002-02",
+          "optionComments": [
+            "Correta. O art. 17 exige caráter nacional e assegura autonomia quanto às coligações majoritárias sem vinculação obrigatória entre candidaturas nos diversos níveis federativos.",
+            "Incorreta. O caráter nacional está correto, mas a Constituição afasta a obrigatoriedade de vinculação entre coligações dos âmbitos nacional, estadual, distrital e municipal.",
+            "Incorreta. A inexistência de vinculação obrigatória está correta, porém o caráter partidário exigido constitucionalmente é nacional, não apenas estadual.",
+            "Incorreta. O texto constitucional exige caráter nacional e não estabelece vinculação obrigatória entre coligações dos diferentes níveis, afastando ambas as afirmações."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-09-002-04",
+          "optionComments": [
+            "Incorreta. O art. 17, § 6º, ressalva a anuência do partido ou justa causa legal, de modo que nem todo desligamento implica perda do mandato.",
+            "Correta. A anuência partidária excepciona a perda do mandato; a migração não é computada para redistribuição de recursos do fundo partidário ou eleitoral nem de acesso gratuito ao rádio e à televisão.",
+            "Incorreta. A regra constitucional abrange expressamente deputadas e deputados estaduais, federais e distritais, além de vereadoras e vereadores, não excluindo a mandatária narrada.",
+            "Incorreta. A anuência pode preservar o mandato, mas a migração não é computada para redistribuir os recursos dos fundos nem o acesso gratuito aos meios previstos."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-09-003-01",
+          "optionComments": [
+            "Incorreta. O art. 17, II, veda recebimento de recursos de entidade ou governo estrangeiros; a proibição não se limita a governos estrangeiros.",
+            "Correta. A natureza privada da entidade estrangeira não afasta a vedação constitucional de financiamento partidário por fontes estrangeiras expressamente identificadas no inciso II."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-09-003-02",
+          "optionComments": [
+            "Incorreta. A elaboração do estatuto próprio está compreendida na autonomia partidária e não corresponde à organização paramilitar vedada pelo § 4º do art. 17.",
+            "Incorreta. A organização de diretórios estaduais é manifestação da autonomia interna, compatível com o caráter nacional do partido e distinta de organização paramilitar.",
+            "Correta. O art. 17, § 4º, veda expressamente utilização de organização paramilitar pelos partidos políticos, independentemente de sua autonomia estatutária.",
+            "Incorreta. A coligação majoritária lícita é admitida pelo § 1º do art. 17 e não configura a conduta paramilitar vedada no § 4º."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-09-003-03",
+          "optionComments": [
+            "Correta. I é verdadeira pela vedação paramilitar; II é falsa porque a subordinação estrangeira é vedada independentemente do financiamento; III é verdadeira pelo inciso II.",
+            "Incorreta. I e III são verdadeiras, mas II confunde duas vedações autônomas: receber recursos estrangeiros e subordinar-se a entidade ou governo estrangeiro.",
+            "Incorreta. I é verdadeira pela proibição paramilitar e III é verdadeira pela referência expressa a governos estrangeiros; somente II é falsa.",
+            "Incorreta. I é verdadeira e II falsa, porém III também é verdadeira: governos estrangeiros integram expressamente as fontes vedadas de recursos financeiros."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        }
+      ]
     }
   ]
 }
