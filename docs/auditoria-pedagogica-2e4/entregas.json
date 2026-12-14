@@ -12855,6 +12855,318 @@
           "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-088",
+      "disciplina": "pt",
+      "registros": [
+        {
+          "id": "Q-POR-14-003-03",
+          "optionComments": [
+            "Correta. Trabalham é núcleo verbal significativo; estão disponíveis tem cópula e predicativo; chegaram exaustos reúne ação e estado do sujeito, na ordem C, A, B.",
+            "Incorreta. Trabalham exprime atividade, não ligação a um atributo; chegaram exaustos possui dois núcleos informativos, não apenas o verbo.",
+            "Incorreta. Estão disponíveis contém verbo de ligação e predicativo, sem evento autônomo; chegaram exaustos combina chegada e estado, e não constitui predicado nominal.",
+            "Incorreta. Trabalham não atribui qualidade por predicativo; chegaram exaustos apresenta o verbo chegar e o estado concomitante dos técnicos."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-14-003-04",
+          "optionComments": [
+            "Incorreta. Alegre em saiu alegre caracteriza o sujeito durante a saída; o verbo significativo e o atributo coexistem, tornando III igualmente verdadeira.",
+            "Correta. Em I, ficar liga o sujeito a um estado; em II, exprime permanência espacial na análise adotada; em III, sair expressa evento acompanhado de predicativo.",
+            "Incorreta. Ficou alegre apresenta mudança de estado, e alegre exerce função de predicativo do sujeito; portanto, I também deve integrar a resposta.",
+            "Incorreta. Na análise escolar indicada, ficou na sala expressa permanência espacial e saiu alegre reúne ação e estado; II e III não podem ser descartadas."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-14-004-03",
+          "optionComments": [
+            "Incorreta. Em o projeto é viável, viável atribui qualidade ao sujeito o projeto mediante verbo de ligação; não há objeto direto nessa oração.",
+            "Correta. Viável predica o sujeito com é, depois o objeto o projeto com considero; animados caracteriza o sujeito os técnicos com verbo significativo chegaram.",
+            "Incorreta. Considero seleciona o projeto como objeto direto, e viável atribui a ele uma avaliação; animados, por sua vez, refere-se ao sujeito os técnicos.",
+            "Incorreta. É viável tem predicativo associado a cópula, enquanto considero o projeto viável atribui qualidade ao objeto; chegaram animados não possui verbo de ligação."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-14-005-02",
+          "optionComments": [
+            "Incorreta. A preposição de introduz complemento exigido por precisar nessa acepção; atendentes não é sujeito paciente e não desencadeia concordância verbal.",
+            "Correta. Precisar de é transitivo indireto; se indetermina quem precisa, enquanto de atendentes funciona como objeto indireto e o verbo permanece no singular.",
+            "Incorreta. Não há agente expresso que pratique ação sobre si próprio; de atendentes designa aquilo de que alguém necessita, não o próprio agente.",
+            "Incorreta. A passiva sintética exige verbo transitivo direto ou direto e indireto; precisar de, nessa acepção, não permite transformar atendentes em sujeito paciente."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-14-005-03",
+          "optionComments": [
+            "Incorreta. A segunda afirmação é verdadeira: haver existencial não possui sujeito, diferentemente de chegar com convites como sujeito posposto.",
+            "Incorreta. Chegaram concorda com convites, sujeito expresso depois do verbo; necessita-se de convites, ao contrário, fica no singular por indeterminação do sujeito.",
+            "Correta. Convites é sujeito posposto de chegaram; há é impessoal; entregam-se equivale a convites são entregues; necessita-se de tem complemento indireto e verbo singular.",
+            "Incorreta. Entregam-se convites admite passiva analítica e concordância plural; necessita-se de convites não admite essa transformação, logo a terceira é verdadeira e a quarta falsa."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-14-005-04",
+          "optionComments": [
+            "Incorreta. Haver existencial é impessoal e exige há; existir concorda com candidatos, e entregar na passiva sintética concorda com comprovantes, ambos no plural.",
+            "Incorreta. Hão não cabe com sentido existencial; existem concorda adequadamente com candidatos, mas entrega-se deveria flexionar no plural diante do sujeito paciente comprovantes.",
+            "Incorreta. Há está adequado por impessoalidade; candidatos é sujeito plural de existir e comprovantes é sujeito paciente plural de entregar, exigindo existem e entregam-se.",
+            "Correta. Há permanece singular sem sujeito; existem concorda com candidatos interessados; entregam-se concorda com comprovantes, equivalendo a comprovantes são entregues."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-23-001-02",
+          "optionComments": [
+            "Correta. Arquivo e labirinto são aproximados implicitamente; palco designa os artistas por vínculo lugar-ocupantes; parece explicita a analogia, respectivamente metáfora, metonímia e comparação.",
+            "Incorreta. Arquivo não designa algo ligado materialmente a um labirinto; a semelhança funcional sugere dificuldade de orientação, enquanto palco substitui os artistas por contiguidade.",
+            "Incorreta. A primeira construção identifica figuradamente arquivo e labirinto sem marcador comparativo; a terceira usa parece para tornar explícita a semelhança, invertendo as classificações propostas.",
+            "Incorreta. A primeira metáfora está bem classificada, mas palco representa artistas por associação contextual, e parece um labirinto explicita uma comparação, não uma metonímia."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-23-001-03",
+          "optionComments": [
+            "Incorreta. Livro e janela compartilham simbolicamente a possibilidade de acesso a outras experiências; não há substituição entre biblioteca e objeto por relação de contiguidade.",
+            "Correta. Janela funciona como imagem de abertura de perspectivas: a construção identifica figuradamente o livro com algo que permite acesso a novos mundos, sem conectivo comparativo.",
+            "Incorreta. A frase emprega o verbo ser, não como ou parece; a analogia é construída por identificação figurada, não por comparação marcada explicitamente.",
+            "Incorreta. O contexto de incentivo à leitura atribui sentido figurado a janela; a abertura para experiências imaginadas não implica que o livro contenha uma abertura física."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-23-001-04",
+          "optionComments": [
+            "Incorreta. A classificação é adequada: ler uma autora significa ler obras produzidas por ela, uma substituição baseada na relação autora e obra, não em semelhança.",
+            "Incorreta. A classificação é adequada: memória e cofre são associados figuradamente pela função de guardar, mediante identificação sem conectivo comparativo.",
+            "Incorreta. A classificação é adequada: parecia estabelece expressamente a aproximação entre a agitação da sala e a de um formigueiro.",
+            "Correta. É a exceção: copo designa a quantidade ou o líquido contido no recipiente; a associação recipiente-conteúdo é metonímica, e não uma analogia de semelhança."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-23-002-03",
+          "optionComments": [
+            "Incorreta. Reduzir o quadro suaviza a referência a demissões; silenciar e protestar contrastam comportamentos, não suavizam um referente, portanto a primeira e a última classificações falham.",
+            "Incorreta. Ausência e presença não aparecem apenas como termos contrastantes: atribuir máxima presença à ausência produz incompatibilidade aparente que ganha sentido pelo impacto da pessoa ausente.",
+            "Incorreta. Reduzir o quadro atenua a expressão demissões sem gerar incompatibilidade lógica; ausência como presença forte constrói paradoxo, não eufemismo.",
+            "Correta. Reduzir o quadro suaviza demissões; ausência que se torna presença expressa tensão interpretável; silenciar e protestar põem comportamentos opostos em contraste: 3, 2, 1."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-23-002-04",
+          "optionComments": [
+            "Incorreta. A afirmação é válida: aproximar termos ou comportamentos opostos permite salientar diferenças, como silêncio e protesto, sem necessariamente produzir contradição interna.",
+            "Incorreta. A afirmação é válida: o paradoxo une ideias aparentemente incompatíveis e pode revelar sentido contextual, como a influência simbólica de alguém ausente.",
+            "Correta. É a afirmação incorreta solicitada: suavizar demissões como redução do quadro pode obscurecer o referente; a atenuação de tom não garante precisão informativa.",
+            "Incorreta. A afirmação é válida: substituir uma expressão dura por outra menos direta pode diminuir o impacto emocional de uma notícia, mesmo preservando parte do conteúdo."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-23-003-02",
+          "optionComments": [
+            "Incorreta. Mil vidas não substitui guichês nem outro referente associado por contiguidade; a quantidade impossível intensifica a percepção subjetiva da longa demora.",
+            "Correta. Mil vidas amplia intencionalmente a duração da espera além de qualquer medida plausível, intensificando a reclamação; esse exagero expressivo caracteriza hipérbole.",
+            "Incorreta. Não existe par de sentidos opostos estruturando a frase; a figura se concentra na amplificação desmedida do tempo percebido.",
+            "Incorreta. A expressão não ameniza a experiência negativa: exagera a demora para destacar a insatisfação do falante, efeito contrário à suavização eufemística."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-23-003-04",
+          "optionComments": [
+            "Correta. Protestar atribui ação humana ao vento; dez séculos exagera a espera; elogiar velocidade após atraso comunica crítica pelo contraste contextual: personificação, hipérbole e ironia.",
+            "Incorreta. O vento recebe comportamento humano, não exagero de quantidade; dez séculos amplia a duração de modo impossível, sem atribuir traço humano a entidade inanimada.",
+            "Incorreta. O segundo enunciado exagera a espera, sem inverter elogio e crítica; a terceira frase é irônica porque veloz contrasta com o atraso explicitado.",
+            "Incorreta. Protestar humaniza o vento sem intenção de dizer o oposto; que serviço veloz, diante de atraso, inverte o valor do elogio e constitui ironia."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-23-004-02",
+          "optionComments": [
+            "Incorreta. A omissão de leu é recuperável no primeiro período, mas próprios olhos reforça informação já implicada por ver; não desloca termos, ao contrário da última frase.",
+            "Incorreta. Ana leu três atas; Bruno, duas omite verbo anteriormente expresso, não repete semanticamente uma informação; próprios olhos enfatiza o ato de ver, sem omissão.",
+            "Correta. Na primeira frase leu fica subentendido por zeugma; próprios olhos reforça o testemunho por pleonasmo; da praça vinham os cantos antepõe o locativo e pospõe o sujeito.",
+            "Incorreta. A primeira construção omite leu na segunda oração; a última altera a ordem habitual os cantos vinham da praça, sem suprimir termo recuperável."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-23-004-03",
+          "optionComments": [
+            "Correta. Ver já envolve a visão, mas a repetição semântica com meus próprios olhos pode enfatizar a experiência direta da narradora; no gênero crônica, o pleonasmo pode ser expressivo.",
+            "Incorreta. Redundância semântica não equivale automaticamente a erro gramatical; a expressão pode produzir ênfase deliberada sem infringir a estrutura sintática da oração.",
+            "Incorreta. O verbo vi aparece expressamente na frase; não há supressão de verbo anteriormente mencionado que caracterize zeugma nesse trecho.",
+            "Incorreta. Olhos permanece ligado ao instrumento da percepção da narradora; não representa o público da praça por contiguidade, e a expressão reforça a ideia de testemunho."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-089",
+      "disciplina": "pt",
+      "registros": [
+        {
+          "id": "Q-POR-23-004-04",
+          "optionComments": [
+            "Incorreta. A segunda afirmação é verdadeira: as decisões foi antecipado como tópico e retomado pelo pronome átono as, deslocamento que salienta o objeto.",
+            "Incorreta. A primeira afirmação é verdadeira: assinou é recuperável da primeira oração, ficando omitido na segunda sem prejudicar a interpretação.",
+            "Correta. Assinou é omitido por zeugma; as decisões é objeto topicalizado e retomado; subir para cima tende à redundância em texto informativo; elipse não implica erro: V, V, V, F.",
+            "Incorreta. Em texto informativo, subir normalmente já indica movimento para cima, tornando III verdadeira; omitir termo recuperável não implica necessariamente falha de concordância, tornando IV falsa."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-23-005-02",
+          "optionComments": [
+            "Incorreta. Abrir caminhos sugere ampliar possibilidades, mas não exclui experiências externas à leitura; a interpretação acrescenta uma exclusividade sem apoio no cartaz.",
+            "Incorreta. A metáfora não restringe livros ao gênero de viagem: caminhos refere-se a possibilidades de compreensão e experiência, não a trajetos físicos específicos.",
+            "Correta. O deslocamento figurado de abrir caminhos para a leitura comunica ampliação de horizontes, acesso a conhecimentos e experiências, coerente com a finalidade de incentivo.",
+            "Incorreta. O cartaz não delimita a leitura ao espaço da biblioteca; caminhos tem sentido metafórico de oportunidades e aprendizagens, sem imposição de local exclusivo."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-23-005-03",
+          "optionComments": [
+            "Incorreta. A personificação do rio pode intensificar o perigo, mas eliminar a altura medida reduz a informação verificável; portanto, III também está correta.",
+            "Incorreta. Rugir de fúria atribui comportamento expressivo ao rio, sem conservar o valor numérico 2,5 metros; II é falsa e I reconhece efeito expressivo plausível.",
+            "Correta. A imagem pode intensificar a sensação de perigo; contudo, não reproduz necessariamente a altura medida, cuja ausência pode prejudicar decisões baseadas em informação precisa. I e III são verdadeiras.",
+            "Incorreta. A linguagem figurada não preserva automaticamente dados quantitativos: sem mencionar a régua ou o valor de 2,5 metros, perde-se a medida objetiva; II é falsa."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-24-001-02",
+          "optionComments": [
+            "Incorreta. O comando exige vantagem e limitação de cada modalidade; descrever genericamente a presencial deixa duas informações comparativas sem identificação explícita.",
+            "Incorreta. Custo e velocidade podem ser critérios comuns, mas não garantem a apresentação de uma limitação de cada canal; a proposta impõe quatro elementos específicos.",
+            "Incorreta. Indicar apenas vantagens omite limitações de ambas as modalidades; uma recomendação final não substitui elementos exigidos pelo comando comparativo.",
+            "Correta. O plano emprega critérios comuns para comparar as modalidades, reserva espaço para uma vantagem e uma limitação de cada e respeita o limite de quinze linhas."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-24-001-03",
+          "optionComments": [
+            "Incorreta. II é falsa porque boa escrita não substitui duas causas e uma medida; III é verdadeira, pois a medida deve enfrentar o problema explicado no desenvolvimento.",
+            "Correta. Duas causas atendem parte da tarefa; uma causa sem medida é insuficiente; a solução precisa responder ao diagnóstico; vinte linhas constituem restrição explícita: V, F, V, F.",
+            "Incorreta. I é verdadeira por cumprir a exigência de duas causas, e IV é falsa porque a extensão integra as condições formais de resposta estabelecidas pela proposta.",
+            "Incorreta. III é verdadeira: medida desvinculada das causas compromete a pertinência argumentativa; IV é falsa, pois o limite de linhas condiciona o planejamento e a execução."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-24-001-04",
+          "optionComments": [
+            "Incorreta. A prática é recomendável: explicar requer esclarecimento de causas ou mecanismos, comparar exige relações entre elementos e justificar pede razões que sustentem determinada posição.",
+            "Incorreta. A prática é recomendável: extensão e forma são condições explícitas da tarefa e devem orientar a distribuição de argumentos dentro do espaço disponível.",
+            "Incorreta. A prática é recomendável: textos motivadores fornecem informações e pontos de partida, mas não autorizam reproduzir indiscriminadamente trechos em lugar da resposta própria.",
+            "Correta. É a exceção: a estrutura e eventual intervenção dependem do gênero, do edital e do comando; impor cinco parágrafos e intervenção universal pode contrariar a tarefa."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-24-002-02",
+          "optionComments": [
+            "Incorreta. A delimitação do aspecto tratado também é correta: o recorte impede dispersão temática e permite adequar a defesa da tese ao espaço disponível.",
+            "Incorreta. Além do recorte, a tese estabelece a posição central e o plano ordena razões de acordo com o comando; I e III também descrevem funções válidas.",
+            "Correta. A tese indica a posição defendida, o recorte delimita o foco e o plano organiza argumentos conforme as restrições; são três operações distintas e complementares.",
+            "Incorreta. O plano ordena razões e exemplos dentro do espaço e do comando da prova; III é verdadeira e sua exclusão torna a resposta incompleta."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-24-002-04",
+          "optionComments": [
+            "Correta. Acesso a serviços públicos é o tema geral; a dificuldade de conexão delimita o público; a defesa do atendimento assistido formula posição argumentável, na ordem 1, 2, 3.",
+            "Incorreta. A primeira expressão não delimita público ou aspecto específico; a segunda restringe o tema aos moradores com conexão difícil, invertendo as classificações propostas.",
+            "Incorreta. A segunda expressão delimita o grupo sem defender ainda uma medida; a terceira afirma a necessidade do atendimento assistido e constitui a tese, não o recorte.",
+            "Incorreta. A primeira expressão nomeia assunto sem formular uma posição; a última defende uma medida de inclusão, ultrapassando a mera indicação temática."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-24-003-03",
+          "optionComments": [
+            "Incorreta. A redução de dúvidas é razão pertinente, mas II também é verdadeira: uma experiência individual não permite inferir uniformidade no atendimento de todos os cidadãos.",
+            "Correta. I relaciona clareza das orientações à redução de dúvidas; II identifica extrapolação de um caso isolado; III confunde novidade com eficácia comprovada, sendo falsa.",
+            "Incorreta. II está correta, porém III é falsa: a novidade do formulário não fornece evidência sobre resultados; I também sustenta a tese mediante relação pertinente.",
+            "Incorreta. A eficácia precisa ser demonstrada por razões ou evidências, e não decorre necessariamente de o formulário ser novo; assim, III não pode integrar o conjunto verdadeiro."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-24-003-04",
+          "optionComments": [
+            "Incorreta. A estratégia é adequada: explicitar a relação entre caso ilustrativo e tese transforma o exemplo em suporte argumentativo, evitando sua presença meramente decorativa.",
+            "Incorreta. A estratégia é adequada: preservar população, período e alcance dos dados evita que uma informação limitada seja apresentada indevidamente como conclusão universal.",
+            "Correta. É a exceção: fabricar percentuais cria uma aparência de comprovação sem evidência; a plausibilidade numérica não autoriza apresentá-los como resultados observados.",
+            "Incorreta. A estratégia é adequada: razões verificáveis podem sustentar uma tese perante o leitor, enquanto preferências pessoais devem ser identificadas como avaliações, não como dados comprovados."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-24-004-02",
+          "optionComments": [
+            "Incorreta. Embora e mesmo que introduzem concessão, geralmente com oração subordinada e subjuntivo; as frases dadas exigem consequência e síntese, não ressalvas à relação causal.",
+            "Correta. Por isso vincula ausência de orientação ao possível preenchimento incompleto; assim encaminha a inferência de que instruções claras podem melhorar o atendimento.",
+            "Incorreta. Apesar disso e contudo indicam contraste com expectativa anterior; devolver formulários incompletos é consequência plausível da dificuldade, não oposição à afirmação inicial.",
+            "Incorreta. Se bem que e conquanto são locuções concessivas que pressupõem contraste; não expressam a consequência da falta de instruções nem a conclusão inferida do problema."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-24-004-03",
+          "optionComments": [
+            "Correta. A progressão exige informação nova pertinente; portanto não legitima contradição; repetição não desenvolve argumento; intervenção depende do comando da banca. A sequência é V, F, V, V.",
+            "Incorreta. II é falsa: o conectivo portanto sinaliza inferência, mas não elimina incoerência; III é verdadeira, pois repetir a mesma frase não acrescenta razões ou evidências.",
+            "Incorreta. I é verdadeira por exigir avanço temático articulado à tese; IV também é verdadeira, pois a intervenção não é requisito universal de toda proposta discursiva.",
+            "Incorreta. III é verdadeira: repetição literal de uma afirmação não introduz novas razões, exemplos ou relações explicativas; a sequência que a classifica como falsa é inadequada."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-24-004-04",
+          "optionComments": [
+            "Incorreta. Migrar imediatamente e adiar orientação elimina a condição de inclusão durante a transição, contrariando a tese que exige apoio aos usuários sem internet.",
+            "Incorreta. A conclusão transforma o apoio em obstáculo a ser superado, mas a tese condiciona a ampliação de acesso justamente à existência de assistência aos usuários.",
+            "Correta. A coexistência de canais digitais e assistência presencial sintetiza a condição de inclusão defendida e a solução dos balcões assistidos, mantendo coerência com o desenvolvimento.",
+            "Incorreta. Uma defesa genérica de eficiência abandona o recorte das barreiras de conexão e a condição de apoio presencial, essenciais à posição sustentada no texto."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-24-005-03",
+          "optionComments": [
+            "Incorreta. A revisão é adequada: substituir uma locução extensa por porque mantém a relação causal quando o contexto permite, liberando espaço dentro das doze linhas.",
+            "Incorreta. A revisão é adequada: a identificação inequívoca das duas soluções permite verificar o atendimento à quantidade exigida e evita que uma delas permaneça apenas implícita.",
+            "Incorreta. A revisão é adequada: observar norma-padrão e extensão ajuda a cumprir os critérios formais da resposta, além de conservar o espaço reservado às duas soluções.",
+            "Correta. É a revisão inadequada solicitada: inserir discussão extensa de problema alheio dispersa o foco e consome o limite de doze linhas sem responder às duas soluções exigidas."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-24-005-04",
+          "optionComments": [
+            "Incorreta. II é falsa porque os critérios de desconto dependem da rubrica aplicável; a consulta ao edital e o respeito ao alcance dos dados também são recomendações válidas.",
+            "Incorreta. I está correta, porém II pressupõe uma tabela de descontos universal inexistente no contexto; os critérios precisam ser verificados no edital de cada prova.",
+            "Correta. I orienta consultar os critérios específicos; III exige preservar o alcance das evidências fornecidas; II generaliza indevidamente regras de desconto entre concursos.",
+            "Incorreta. A inclusão de II invalida a alternativa: bancas e editais podem atribuir pesos distintos a conteúdo, extensão e desvios linguísticos, não havendo uniformidade obrigatória."
+          ],
+          "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
+        }
+      ]
     }
   ]
 }
