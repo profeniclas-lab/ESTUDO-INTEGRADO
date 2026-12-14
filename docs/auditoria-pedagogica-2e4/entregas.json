@@ -7061,6 +7061,308 @@
           "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-050",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-06-004-03",
+          "optionComments": [
+            "Incorreta. III é verdadeira pela participação sindical obrigatória nas negociações coletivas, mas II é falsa porque a fundação de sindicato não depende de autorização estatal.",
+            "Incorreta. I é verdadeira pelo art. 8º, VII, mas II contraria a liberdade sindical assegurada pelo inciso I; III também é verdadeira.",
+            "Incorreta. II é falsa porque a Constituição dispensa autorização estatal para fundação de sindicato, ressalvado o registro no órgão competente; I e III são verdadeiras.",
+            "Correta. I decorre do art. 8º, VII, e III do inciso VI; II é falsa pela proibição de interferência estatal e pela dispensa de autorização."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-06-004-04",
+          "optionComments": [
+            "Incorreta. A garantia do art. 8º, VIII, alcança expressamente o eleito para representação sindical, inclusive suplente, não apenas o titular do cargo.",
+            "Incorreta. A aposentadoria de outro dirigente não constitui causa constitucional de extinção da garantia individual do empregado eleito para representação sindical.",
+            "Correta. O art. 8º, VIII, veda a dispensa desde o registro da candidatura e, se eleito, mesmo suplente, até um ano após o mandato, salvo falta grave nos termos legais.",
+            "Incorreta. A eleição não encerra a proteção; ao contrário, consolida a garantia que se prolonga até um ano depois do final do mandato."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-06-005-01",
+          "optionComments": [
+            "Correta. O art. 9º assegura o direito de greve, competindo aos trabalhadores decidir sua oportunidade e os interesses que por meio dele defenderão.",
+            "Incorreta. A definição da oportunidade e dos interesses da greve pertence aos trabalhadores, sem prejuízo das regras legais sobre serviços essenciais e abusos."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-06-005-02",
+          "optionComments": [
+            "Incorreta. O exercício do direito de greve não está subordinado à aprovação presidencial; a decisão sobre sua oportunidade compete constitucionalmente aos trabalhadores.",
+            "Incorreta. A Constituição não proíbe genericamente greve em todos os serviços essenciais, mas remete à lei a disciplina dessas atividades e necessidades inadiáveis.",
+            "Incorreta. O art. 9º, § 2º, prevê responsabilização pelos abusos cometidos, de modo que o direito de greve não confere imunidade geral.",
+            "Correta. O art. 9º, § 1º, determina que a lei defina serviços ou atividades essenciais e disponha sobre atendimento das necessidades inadiáveis da comunidade."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-06-006-04",
+          "optionComments": [
+            "Correta. O art. 10 assegura participação de trabalhadores e empregadores nos colegiados dos órgãos públicos em que seus interesses profissionais ou previdenciários sejam discutidos e deliberados.",
+            "Incorreta. O art. 11 trata da eleição de representante dos empregados em empresas com mais de duzentos empregados, não da participação em colegiados públicos.",
+            "Incorreta. O art. 13 disciplina o idioma oficial e os símbolos nacionais, sem estabelecer a garantia de participação em colegiados previdenciários.",
+            "Incorreta. O art. 16 estabelece anterioridade eleitoral para lei que altere o processo eleitoral, matéria diversa da participação em colegiados prevista no art. 10."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-11-001-02",
+          "optionComments": [
+            "Incorreta. O rio interestadual pertence à União e a terra devoluta não federal ao Estado; somente a associação do mar territorial com bem federal marítimo está correta.",
+            "Incorreta. O rio interestadual está corretamente associado ao bem hídrico federal, mas a terra devoluta não federal é estadual e o mar territorial pertence à União.",
+            "Incorreta. A terra devoluta não federal está corretamente associada ao Estado, mas rio interestadual é bem hídrico continental e mar territorial é bem federal marítimo.",
+            "Correta. O art. 20, III e VI, atribui à União rios que banhem mais de um Estado e mar territorial; o art. 26, IV, atribui aos Estados terras devolutas não federais."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-11-001-03",
+          "optionComments": [
+            "Incorreta. III está correta, mas II também: os potenciais de energia hidráulica são bens da União expressamente previstos no art. 20, VIII.",
+            "Incorreta. III é verdadeira, porém I confunde participação ou compensação financeira pela exploração com titularidade constitucional dos recursos minerais; II também é verdadeira.",
+            "Correta. II decorre do art. 20, VIII, e III do inciso IV; I é falsa porque compensação financeira não transfere a propriedade dos recursos minerais federais.",
+            "Incorreta. II e III são verdadeiras, mas I é falsa: a compensação financeira prevista no art. 20, § 1º, não transforma o Município em proprietário dos minerais."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-11-001-04",
+          "optionComments": [
+            "Correta. O art. 20, III, atribui à União os rios que banhem mais de um Estado, independentemente da localização da nascente ou da foz.",
+            "Incorreta. A passagem por Municípios não determina domínio municipal conjunto; a abrangência interestadual do rio atrai a titularidade federal prevista na Constituição.",
+            "Incorreta. Cruzar fronteira internacional é apenas uma das hipóteses do art. 20, III; banhar mais de um Estado já basta para caracterizar domínio federal.",
+            "Incorreta. A localização da nascente não prevalece sobre o critério constitucional da abrangência interestadual, que atribui o domínio desse rio à União."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-11-002-03",
+          "optionComments": [
+            "Incorreta. I é falsa porque o art. 25, § 2º, veda medida provisória para regulamentação do serviço local de gás canalizado; II e III são verdadeiras.",
+            "Incorreta. III é verdadeira pela possibilidade de exploração direta ou por concessão, mas II também está correta pela finalidade das regiões metropolitanas e agrupamentos regionais.",
+            "Correta. II corresponde ao art. 25, § 3º, e III ao § 2º; I é falsa porque a Constituição veda regulamentação do serviço por medida provisória.",
+            "Incorreta. II é verdadeira, mas I contraria a vedação expressa de medida provisória e III também é verdadeira pela possibilidade de concessão."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-11-003-04",
+          "optionComments": [
+            "Incorreta. O art. 25, § 2º, refere-se ao serviço local de gás canalizado de competência estadual, não ao transporte coletivo urbano municipal.",
+            "Incorreta. O art. 21, XII, e, trata de serviços de transporte rodoviário interestadual e internacional de passageiros, não da organização dos ônibus urbanos locais.",
+            "Correta. O art. 30, V, atribui aos Municípios organizar e prestar serviços públicos de interesse local, diretamente ou por concessão ou permissão, incluído o transporte coletivo essencial.",
+            "Incorreta. A competência concorrente do art. 24 não exige delegação federal específica para cada linha municipal de ônibus; o fundamento direto é o art. 30, V."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-11-004-02",
+          "optionComments": [
+            "Incorreta. O DF está corretamente associado à lei orgânica e à ausência de Municípios, mas os territórios integram a União, que mantém o Judiciário distrital.",
+            "Correta. O DF é regido por lei orgânica sem divisão municipal; território integra a União e pode dividir-se em Municípios; a União organiza e mantém o Judiciário distrital.",
+            "Incorreta. O território está corretamente associado à possibilidade de Municípios, mas o DF é regido por lei orgânica e a União mantém o Judiciário distrital.",
+            "Incorreta. A União está corretamente associada ao Judiciário distrital, mas o DF não pode dividir-se em Municípios e o território integra a União."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-11-004-03",
+          "optionComments": [
+            "Incorreta. I e II são verdadeiras, mas III é falsa porque territórios federais integram a União, não constituindo entes federativos autônomos equivalentes aos Estados.",
+            "Incorreta. II decorre do art. 33, § 2º, mas I também é verdadeira: a lei orgânica distrital exige aprovação por dois terços da Câmara Legislativa.",
+            "Incorreta. II é verdadeira, mas III confunde território federal com Estado-membro; I também corresponde ao quórum constitucional da lei orgânica do DF.",
+            "Correta. I decorre do art. 32 e II do art. 33, § 2º; III é falsa porque territórios federais integram a União, conforme art. 18, § 2º."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-11-004-04",
+          "optionComments": [
+            "Incorreta. Plebiscito não pode afastar a vedação constitucional expressa de divisão do DF em Municípios prevista no caput do art. 32.",
+            "Incorreta. O quórum de dois terços para aprovação da lei orgânica distrital não confere poder para contrariar a proibição constitucional de divisão municipal.",
+            "Correta. O art. 32, § 1º, atribui ao DF competências legislativas reservadas aos Estados e Municípios, mas o caput veda sua divisão em Municípios.",
+            "Incorreta. Lei distrital ordinária não pode criar Municípios no DF porque a própria Constituição Federal proíbe essa divisão territorial."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-11-005-02",
+          "optionComments": [
+            "Incorreta. Decreto presidencial não substitui a aprovação congressual mediante lei complementar exigida para reorganização estadual pelo art. 18, § 3º.",
+            "Incorreta. A lei ordinária estadual não é suficiente, pois a reorganização de Estados exige aprovação do Congresso Nacional mediante lei complementar, além do plebiscito pertinente.",
+            "Correta. O art. 18, § 3º, exige aprovação da população diretamente interessada por plebiscito e aprovação do Congresso Nacional por lei complementar.",
+            "Incorreta. Resolução isolada do Senado não satisfaz a exigência de lei complementar aprovada pelo Congresso Nacional no procedimento de reorganização estadual."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-11-005-03",
+          "optionComments": [
+            "Incorreta. I é falsa porque a consulta deve alcançar populações dos Municípios envolvidos; II é verdadeira pela exigência de LC e III pela divulgação prévia dos estudos.",
+            "Incorreta. I é falsa e II verdadeira, mas III também é verdadeira porque o art. 18, § 4º, exige divulgação dos estudos de viabilidade antes do plebiscito.",
+            "Incorreta. I é falsa porque a população remanescente também deve ser consultada; II é verdadeira pela disciplina constitucional da transformação territorial por lei complementar.",
+            "Correta. A sequência F, V, V distingue consulta a todas as populações envolvidas, disciplina territorial por lei complementar e divulgação prévia dos estudos de viabilidade municipal."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-051",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-11-006-01",
+          "optionComments": [
+            "Incorreta. A intervenção federal constitui medida excepcional autorizada apenas nas hipóteses constitucionais do art. 34, não por simples divergência política entre autoridades.",
+            "Correta. Divergência política isolada não integra as hipóteses do art. 34; a autonomia estadual somente pode ser restringida nos casos e procedimentos constitucionais."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-11-007-02",
+          "optionComments": [
+            "Incorreta. O art. 35, I, exige dois anos consecutivos de inadimplemento de dívida fundada, ressalvado motivo de força maior, não conveniência política.",
+            "Correta. O inciso I permite intervenção por falta de pagamento de dívida fundada durante dois anos consecutivos, salvo motivo de força maior.",
+            "Incorreta. Um ano de inadimplemento não preenche o requisito temporal e autorização da Câmara não substitui a ressalva constitucional de força maior.",
+            "Incorreta. Dois anos estão corretos, mas mera declaração do Prefeito não caracteriza automaticamente a exceção constitucional, que exige motivo de força maior."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-11-007-03",
+          "optionComments": [
+            "Incorreta. I é falsa porque motivo de força maior excepciona a hipótese de intervenção por dívida fundada; II e III correspondem ao art. 35.",
+            "Incorreta. III está correta, porém II também: deixar de prestar as contas devidas constitui hipótese expressa de intervenção estadual em Município.",
+            "Correta. II decorre do art. 35, II, e III do inciso IV; I é falsa porque força maior afasta a hipótese do inciso I.",
+            "Incorreta. II é verdadeira, mas I ignora a ressalva expressa de força maior e III também é verdadeira pela competência do Tribunal de Justiça."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-11-007-04",
+          "optionComments": [
+            "Incorreta. O provimento da representação pelo TJ não lhe atribui competência para elaborar nova lei orgânica municipal; o art. 36 disciplina o decreto interventivo.",
+            "Incorreta. A intervenção deve limitar-se ao necessário para normalizar a situação, não sendo obrigatoriamente ampla ou permanente quando basta suspender o ato.",
+            "Correta. O art. 36, § 3º, dispensa apreciação parlamentar nas hipóteses indicadas e limita o decreto à suspensão do ato impugnado se suficiente à normalização.",
+            "Incorreta. A apreciação parlamentar admite exceções expressas no art. 36, § 3º, incluindo a hipótese do art. 35, IV, descrita no enunciado."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-15-001-02",
+          "optionComments": [
+            "Incorreta. Leis delegadas integram expressamente o rol do art. 59, IV, e sua elaboração pelo Presidente depende de delegação do Congresso Nacional.",
+            "Correta. Decreto regulamentar expedido pelo Executivo não se confunde com decreto legislativo; o primeiro não integra a enumeração das espécies normativas do art. 59.",
+            "Incorreta. Resoluções estão expressamente enumeradas no art. 59, VII, como espécies compreendidas no processo legislativo constitucional.",
+            "Incorreta. Medidas provisórias integram expressamente o art. 59, V, e possuem disciplina constitucional própria no art. 62."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-15-001-03",
+          "optionComments": [
+            "Incorreta. II está correta, mas I também: leis complementares e ordinárias são espécies distintas expressamente enumeradas no art. 59.",
+            "Correta. I e II correspondem ao art. 59; III é falsa porque decretos regulamentares do Executivo não se confundem com decretos legislativos.",
+            "Incorreta. I e II são verdadeiras, mas III confunde espécies normativas do Legislativo com atos expedidos pelo Executivo no exercício do poder regulamentar.",
+            "Incorreta. I é verdadeira, mas III é falsa pela distinção entre decreto executivo e decreto legislativo, e II também integra a enumeração constitucional."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-15-002-01",
+          "optionComments": [
+            "Incorreta. O art. 61, § 2º, exige um por cento do eleitorado nacional distribuído em pelo menos cinco Estados, com mínimo de três décimos por cento dos eleitores de cada um.",
+            "Correta. Atingir o percentual nacional não dispensa a distribuição territorial de assinaturas, pois os requisitos do art. 61, § 2º, são cumulativos."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-15-002-03",
+          "optionComments": [
+            "Incorreta. I e II são verdadeiras, mas III desconsidera as matérias de iniciativa privativa presidencial, que não podem ser livremente iniciadas por projeto popular.",
+            "Incorreta. II está correta, mas I também: o art. 61 admite iniciativa de membros e comissões da Câmara, Senado ou Congresso, observados os limites constitucionais.",
+            "Incorreta. II é verdadeira, mas III ignora as reservas de iniciativa; I também corresponde aos legitimados previstos no caput do art. 61.",
+            "Correta. I corresponde ao caput do art. 61 e II ao § 1º, II, a; III é falsa porque iniciativa popular não elimina reserva presidencial."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-15-003-02",
+          "optionComments": [
+            "Incorreta. Lei complementar está corretamente associada à maioria absoluta, mas lei ordinária segue a regra geral do art. 47 e PEC exige três quintos em dois turnos.",
+            "Incorreta. PEC está corretamente associada ao quórum qualificado, mas lei ordinária segue maioria dos votos com maioria absoluta presente e LC exige maioria absoluta.",
+            "Correta. Lei ordinária segue art. 47 (c), LC exige maioria absoluta pelo art. 69 (b), e PEC exige três quintos em dois turnos por Casa (a).",
+            "Incorreta. Lei ordinária está corretamente associada à regra geral, mas LC exige maioria absoluta e PEC três quintos em dois turnos, não o contrário."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-15-003-04",
+          "optionComments": [
+            "Incorreta. Cinquenta presentes satisfazem o quórum de instalação, mas não substituem o mínimo de quarenta e um votos favoráveis exigido para lei complementar.",
+            "Correta. O art. 69 exige maioria absoluta: em uma Casa com 81 membros, são necessários 41 votos favoráveis, de modo que 40 não bastam.",
+            "Incorreta. Quarenta e nove votos não constituem o mínimo para lei complementar em uma Casa de 81 membros; a maioria absoluta é de 41.",
+            "Incorreta. A maioria dos votos presentes satisfaria a regra ordinária do art. 47, mas a lei complementar está sujeita ao quórum especial do art. 69."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-15-005-01",
+          "optionComments": [
+            "Incorreta. O art. 68, § 1º, exclui expressamente da delegação as matérias reservadas a lei complementar, mesmo que haja autorização do Congresso Nacional.",
+            "Correta. A resolução de delegação não pode ampliar os limites constitucionais do art. 68, que proíbe delegar legislação sobre matéria reservada a LC."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-15-005-03",
+          "optionComments": [
+            "Incorreta. III é verdadeira pela regra de votação sem emendas, mas I é falsa porque planos plurianuais, diretrizes orçamentárias e orçamentos são indelegáveis.",
+            "Incorreta. II decorre do art. 69, mas III também é verdadeira: quando exigida apreciação do projeto delegado, ocorre votação única vedada qualquer emenda.",
+            "Correta. II é verdadeira pelo art. 69 e III pelo art. 68, § 3º; I é falsa pela proibição de delegar matérias orçamentárias enumeradas.",
+            "Incorreta. I contraria a vedação expressa do art. 68, § 1º, III; II e III correspondem às regras constitucionais de aprovação e apreciação."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-15-005-04",
+          "optionComments": [
+            "Incorreta. O Presidente deve respeitar o conteúdo e os termos fixados na resolução de delegação, conforme art. 68, § 2º, não podendo ampliá-los unilateralmente.",
+            "Incorreta. O procedimento especial de apreciação de projeto de lei delegada proíbe emendas, afastando a aplicação indiscriminada do procedimento legislativo ordinário.",
+            "Correta. Quando a resolução determinar apreciação do projeto pelo Congresso, o art. 68, § 3º, estabelece votação única e proibição de qualquer emenda.",
+            "Incorreta. Dois turnos e três quintos constituem quórum de aprovação de PEC, não o procedimento de apreciação de projeto de lei delegada."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-15-006-01",
+          "optionComments": [
+            "Correta. O art. 62, §§ 3º, 4º e 7º, prevê sessenta dias de vigência, prorrogação única por igual período e suspensão da contagem durante recessos.",
+            "Incorreta. A medida provisória está sujeita ao prazo constitucional de sessenta dias, prorrogável uma vez, com suspensão da contagem durante o recesso parlamentar."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-15-006-03",
+          "optionComments": [
+            "Correta. I corresponde ao art. 62, § 8º, II ao § 11 e III é falsa pela vedação de reedição na mesma sessão legislativa prevista no § 10.",
+            "Incorreta. I é verdadeira e III falsa, mas II também é verdadeira: sem decreto legislativo em sessenta dias, preserva-se a regência das relações constituídas durante a vigência.",
+            "Incorreta. II é verdadeira e III falsa, porém I também é verdadeira porque a votação da medida provisória tem início na Câmara dos Deputados.",
+            "Incorreta. I e II são verdadeiras pelas regras constitucionais de tramitação e efeitos; III é falsa porque o § 10 proíbe reedição na mesma sessão legislativa."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        }
+      ]
     }
   ]
 }
