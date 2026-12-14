@@ -10,3 +10,6 @@ Arquivos datados em pasta exclusiva ESTUDO-INTEGRADO - Backups Gerais, identific
 Restauração: validação completa antes de escrever, comparação do estado atual, duas confirmações e download da cópia anterior. Web Locks na ordem progresso→sessão, detecção de alteração concorrente e tentativa de reversão se a gravação falhar. localStorage não oferece transação multichave resistente a queda do navegador; mantenha a cópia anterior externa e feche outras abas. Não há sincronização automática ou mesclagem. Sessões em andamento mantêm o prazo original. Limite 20 MB no arquivo e quota local do navegador; armazenamento pode impedir restauração.
 
 Testes: cinco estados originais, seleção/sessão, adulteração, chaves externas, mudança concorrente, reversão por erro simulado e transporte Drive simulado. Não há autorização real ou uso de progresso pessoal nos testes. Publicação condicionada ao CI.
+
+## Correção da execução 195
+O teste solicitou um simulado misto com apenas uma questão, combinação corretamente rejeitada pelo motor (a origem mista exige ao menos uma questão de cada origem). A fixture de uma questão passa a usar origem autoral. Nenhuma regra do motor ou do backup foi flexibilizada. Nova execução necessária.

@@ -27,7 +27,7 @@ await assert.rejects(()=>makeBackup([...capture(original),['outro-aplicativo.sta
 await assert.rejects(()=>makeBackup(capture(original).slice(1)),/incompleto/);
 const bank=await loadExamBank(),assetExists=async()=>true;
 let fixture=null;
-for(const p of getGeneralProfiles()){if(fixture)break;for(const slot of p.questoes){if(slot.aderencia==='lacuna')continue;const b=buildGenerationPlan({...proposeAdaptation(p.id),numbers:[slot.numero],origin:'mista',durationMinutes:20});if(!b.ok)continue;const g=await generateGeneralSelection(b.plan,{accepted:true,approvalKey:b.approvalKey},{bank,assetExists,seed:42,now:new Date('2026-12-12T15:00:00Z')});if(g.ok){fixture=g.selection;break;}}}
+for(const p of getGeneralProfiles()){if(fixture)break;for(const slot of p.questoes){if(slot.aderencia==='lacuna')continue;const b=buildGenerationPlan({...proposeAdaptation(p.id),numbers:[slot.numero],origin:'autoral',durationMinutes:20});if(!b.ok)continue;const g=await generateGeneralSelection(b.plan,{accepted:true,approvalKey:b.approvalKey},{bank,assetExists,seed:42,now:new Date('2026-12-12T15:00:00Z')});if(g.ok){fixture=g.selection;break;}}}
 assert.ok(fixture,'Seleção de simulado para teste');
 let session=createSession(fixture,Date.parse(fixture.createdAt)).session;session=advanceSession(session,fixture,{type:'answer',id:fixture.items[0].questionId,choice:fixture.items[0].optionOrder[0]},Date.parse(fixture.createdAt)+1000).session;
 original.setItem(SELECTION_PREFIX+fixture.id,JSON.stringify(fixture));original.setItem(SESSION_PREFIX+fixture.id,JSON.stringify(session));
