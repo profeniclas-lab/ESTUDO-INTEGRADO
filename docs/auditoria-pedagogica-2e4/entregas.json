@@ -8231,6 +8231,314 @@
           "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-058",
+      "disciplina": "mat",
+      "registros": [
+        {
+          "id": "Q-MAT-01-001-02",
+          "optionComments": [
+            "Correta. I e II são verdadeiras: √25=5 é natural e 0,4=2/5 é racional. III é falsa porque √3 é irracional.",
+            "Incorreta. II é verdadeira pela representação 2/5, mas III é falsa: √3 é irracional. I também é verdadeira, pois √25=5.",
+            "Incorreta. I é verdadeira, mas III não: √3 não admite representação como razão de inteiros. II também é verdadeira, pois 0,4=2/5.",
+            "Incorreta. I e II são verdadeiras, porém III é falsa: a raiz quadrada de três é irracional, diferentemente da raiz exata de 25."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-01-001-04",
+          "optionComments": [
+            "Incorreta. I é verdadeira, mas II é falsa: 1/2 é racional e não natural. III é verdadeira, pois dízimas periódicas admitem representação fracionária.",
+            "Correta. I é verdadeira porque irracionais integram R; II é falsa pelo contraexemplo 1/2; III é verdadeira porque toda dízima periódica admite escrita fracionária.",
+            "Incorreta. II é falsa e III verdadeira, mas I também é verdadeira: os irracionais são os reais que não pertencem aos racionais.",
+            "Incorreta. I é verdadeira, enquanto II é falsa, por exemplo −2 é racional e não natural. III é verdadeira pela conversão da dízima em fração."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-01-001-06",
+          "optionComments": [
+            "Incorreta. a+b=−6+13/99=−581/99 é racional não inteiro; II é falsa porque √11−√11=0, e III também é verdadeira.",
+            "Incorreta. II é falsa porque a diferença de um número por ele mesmo é zero, racional; III é verdadeira, assim como I.",
+            "Correta. I é verdadeira pois −581/99 é racional não inteiro; III é verdadeira pois −6√11 é irracional; II é falsa porque c−c=0.",
+            "Incorreta. I e III são verdadeiras, mas II é falsa: a subtração de duas ocorrências de √11 resulta no inteiro zero."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-01-001-08",
+          "optionComments": [
+            "Incorreta. √(3/2)=√6/2 é irracional, pois seis não é quadrado perfeito; não atende à exigência de racionalidade.",
+            "Correta. O quadrado de √3 é 3; dividindo por 2, obtém-se 3/2, racional e não inteiro, exatamente como solicitado.",
+            "Incorreta. √12/√3=√4=2, que pertence aos racionais, mas também aos inteiros, contrariando a segunda condição.",
+            "Incorreta. O produto de conjugados é (√5)²−2²=5−4=1, número inteiro, portanto não satisfaz a restrição."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-01-002-02",
+          "optionComments": [
+            "Correta. −3/4=−0,75 e −0,7=−0,70, logo −0,70>−0,75; 1/3=0,333…>0,30. Ambos os sinais são de maior.",
+            "Incorreta. A segunda comparação está correta, mas −0,70 fica à direita de −0,75 na reta numérica, portanto a primeira exige maior.",
+            "Incorreta. A primeira comparação está correta, mas 1/3 supera 0,30, como se verifica por 1/3−3/10=1/30.",
+            "Incorreta. As duas comparações estão invertidas: −0,7 supera −0,75 e 1/3 supera 0,30, apesar das diferentes representações."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-01-002-03",
+          "optionComments": [
+            "Incorreta. −6/5=−1,20; −1,30 é o menor, não o maior. A ordem crescente é −1,30, −1,25, −1,20.",
+            "Correta. Como −6/5=−1,20, esse é o maior valor; −1,30 é o menor, e −1,25 fica entre ambos.",
+            "Incorreta. −1,25 ocupa posição intermediária; −6/5=−1,20 é maior, não menor, enquanto −1,30 é o extremo inferior.",
+            "Incorreta. O maior valor está correto, mas o menor é −1,30, que fica abaixo de −1,25 na reta real."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-01-002-04",
+          "optionComments": [
+            "Correta. I é verdadeira porque −3/5=−0,60<−0,55; II é falsa porque 7>4; III é verdadeira, por exemplo −1/2.",
+            "Incorreta. I é verdadeira pela comparação −0,60<−0,55, mas II é falsa porque os módulos são 7 e 4; III é verdadeira.",
+            "Incorreta. I é verdadeira, mas II é falsa porque 7 não é menor que 4, e III é verdadeira pelo exemplo −1/2.",
+            "Incorreta. II é falsa e III verdadeira, mas I também é verdadeira: −0,60 fica à esquerda de −0,55 na reta real."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-01-002-07",
+          "optionComments": [
+            "Incorreta. Em denominador 12, a=−22/12 e b=−15/12. A soma −37/12 ainda precisa ser dividida por dois para obter o ponto médio.",
+            "Correta. O ponto médio é (−22/12−15/12)/2=−37/24, e a distância é o módulo de −22/12+15/12, igual a 7/12.",
+            "Incorreta. −7/24 é metade da diferença com sinal, não a média; 37/12 é o módulo da soma, não a distância.",
+            "Incorreta. A distância 7/12 está correta, mas ambos os pontos são negativos, de modo que o ponto médio deve ser −37/24."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-01-002-08",
+          "optionComments": [
+            "Incorreta. I é verdadeira, porém II é falsa porque 2/3<7/10; III é verdadeira, pois −20/30+21/30=1/30.",
+            "Incorreta. II é falsa e III verdadeira, mas I também é verdadeira: −20/30 está à direita de −21/30 na reta real.",
+            "Correta. p=−20/30 e q=−21/30, então p>q; módulo de p menor que o de q; p−q=1/30. A sequência é V, F, V.",
+            "Incorreta. I e III são verdadeiras, mas II é falsa: o módulo de p vale 20/30, menor que o módulo 21/30 de q."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-01-003-01",
+          "optionComments": [
+            "Correta. Subtrair −4 equivale a adicionar 4: −9−(−4)=−9+4=−5, confirmando a igualdade apresentada no enunciado.",
+            "Incorreta. A operação não resulta em −13, pois o sinal de subtração aplicado ao número negativo transforma-se em adição de 4."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-01-003-02",
+          "optionComments": [
+            "Incorreta. −9 resultaria de 12−18−3, mas a subtração de −3 exige adicionar 3, produzindo −3.",
+            "Correta. Substituindo a subtração de −3 pela soma de 3, obtém-se 12−18+3=−6+3=−3.",
+            "Incorreta. O módulo final é três, mas o saldo intermediário −6 recebe apenas três unidades positivas, permanecendo negativo.",
+            "Incorreta. O valor 9 não decorre da expressão: a primeira soma produz −6 e a última operação acrescenta 3, não 15."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-01-003-03",
+          "optionComments": [
+            "Correta. O saldo evolui de −35 para 13, depois −14 e finalmente 5 reais, pois recebimentos somam e pagamentos subtraem.",
+            "Incorreta. −5 inverteria o sinal do saldo final: após o pagamento há −14 reais, e receber 19 supera esse débito em cinco.",
+            "Incorreta. Para obter 15 seria necessário um recebimento final de 29 a partir de −14, e não os 19 reais informados.",
+            "Incorreta. −15 não corresponde ao saldo intermediário −14 nem ao saldo final; o último recebimento eleva −14 para 5."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-01-003-04",
+          "optionComments": [
+            "Incorreta. I é verdadeira, pois −12−8=−20, mas II também é verdadeira: −12−(−8)=−4. III é falsa.",
+            "Correta. I vale −20 e II vale −4; III é falsa porque 8−(−12)=8+12=20. Portanto, apenas I e II.",
+            "Incorreta. II é verdadeira, mas III é falsa porque subtrair −12 significa adicionar 12. I também é verdadeira, com resultado −20.",
+            "Incorreta. I e II estão corretas, porém III não: 8+12=20, e não −4."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-01-003-08",
+          "optionComments": [
+            "Correta. I dá −12−5=−17 e II dá −12−9−4=−25. III é falsa porque y−z=13 e x−13=−25.",
+            "Incorreta. I é verdadeira, mas III não: 9−(−4)=13 e −12−13=−25. II também é verdadeira.",
+            "Incorreta. II é verdadeira, mas III resulta em −25 e não −17; I também é verdadeira, pois y+z=5.",
+            "Incorreta. I e II são verdadeiras, porém III falha: trocar y+z por y−z muda o resultado de −17 para −25."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-01-004-02",
+          "optionComments": [
+            "Correta. Na primeira divisão os sinais diferem, produzindo −6; na segunda coincidem, produzindo 6; na multiplicação −3×4=−12.",
+            "Incorreta. O primeiro quociente deve ser negativo e o segundo positivo; apenas o produto −12 está corretamente indicado.",
+            "Incorreta. O primeiro resultado −6 está correto, mas dividir dois negativos produz 6 e multiplicar negativo por positivo produz −12.",
+            "Incorreta. A segunda divisão produz 6, mas −18÷3=−6 e −3×4=−12, não os valores positivos apresentados."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-059",
+      "disciplina": "mat",
+      "registros": [
+        {
+          "id": "Q-MAT-01-004-03",
+          "optionComments": [
+            "Correta. I é verdadeira porque o produto é −24; II é verdadeira porque −45÷(−9)=5; III é falsa porque 0÷(−7)=0.",
+            "Incorreta. I é verdadeira, mas II também: a divisão de dois negativos é positiva. III é falsa porque o divisor não é zero.",
+            "Incorreta. II é verdadeira e III falsa, mas I também é verdadeira: três fatores negativos produzem −24, que é menor que zero.",
+            "Incorreta. II é verdadeira, mas I também, e III é falsa: apenas divisão com denominador zero é indefinida neste contexto."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-01-004-04",
+          "optionComments": [
+            "Incorreta. O módulo 30 está correto, mas três multiplicadores negativos invertem o sinal três vezes e produzem resultado negativo.",
+            "Correta. Calculando sucessivamente, 5×(−2)=−10, depois −10×(−3)=30 e 30×(−1)=−30.",
+            "Incorreta. −15 ignora o fator de módulo dois: o módulo final é 5×2×3×1=30, com sinal negativo.",
+            "Incorreta. O módulo 15 não incorpora todos os fatores e o sinal positivo ignora a quantidade ímpar de multiplicadores negativos."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-01-004-06",
+          "optionComments": [
+            "Incorreta. A expressão −11 não procede: −2x/(3y)=−2/3×(−3)=2, e não −2; o quadrado vale 9.",
+            "Incorreta. O valor 11 resulta de somar 2 e 9, mas a expressão exige subtrair o quadrado de x/y.",
+            "Correta. Substituindo x/y=−3, a primeira parcela vale 2 e a segunda 9, logo 2−9=−7.",
+            "Incorreta. −1 não corresponde à diferença entre 2 e 9; o quadrado de −3 é 9, não 3."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-01-004-07",
+          "optionComments": [
+            "Incorreta. A segunda associação está correta, porém a primeira expressão resulta em −4 (B) e a terceira em 4 (C).",
+            "Correta. 1 vale −24/6=−4 (B), 2 vale 12×(−3)=−36 (A), e 3 vale 12/3=4 (C).",
+            "Incorreta. A terceira associação está correta, mas a primeira é −4 (B) e a segunda é −36 (A).",
+            "Incorreta. A primeira associação está correta, porém a segunda vale −36 (A) e a terceira vale 4 (C)."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-01-004-08",
+          "optionComments": [
+            "Incorreta. Após as duas primeiras operações, o índice vale 24. Dividir por 4 gera 6 positivo, não o resultado −6 solicitado.",
+            "Incorreta. Substituir k por −12 produz 24/(−12)=−2, portanto não reproduz o resultado final informado.",
+            "Incorreta. Se k fosse −6, a divisão 24/(−6) produziria −4; o divisor não deve ser confundido com o quociente desejado.",
+            "Correta. −18×(−4)÷3=24. Como 24/k=−6, multiplicando por k e dividindo por −6 resulta k=−4."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-01-005-01",
+          "optionComments": [
+            "Correta. Os parênteses têm prioridade: 2+2=4, depois 3×4=12 e, por fim, 16−12=4.",
+            "Incorreta. Não se inicia pela subtração ou multiplicação externa, pois o agrupamento entre parênteses deve ser resolvido antes dessas operações."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-01-005-02",
+          "optionComments": [
+            "Correta. A divisão e a multiplicação têm igual prioridade: 18÷3=6, depois 6×2=12 e 30−12=18.",
+            "Incorreta. 24 resulta de subtrair apenas 18÷3=6, desconsiderando a multiplicação por dois que integra a parcela subtraída.",
+            "Incorreta. O resultado 8 não respeita a hierarquia: a parcela 18÷3×2 vale 12 e deve ser integralmente subtraída de 30.",
+            "Incorreta. −6 não corresponde à avaliação da parcela, pois 18÷3×2=12, não 36; a subtração final vale 18."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-01-005-03",
+          "optionComments": [
+            "Incorreta. R$ 24 é o custo das doze canetas, sem considerar os quatro cadernos nem calcular a diferença em relação ao pagamento.",
+            "Correta. Cada kit custa 3×2+9=15 reais. Quatro kits custam 60 reais; o troco de 100 é 40 reais.",
+            "Incorreta. R$ 60 é o custo total da compra, não o troco; deve-se subtraí-lo dos 100 reais pagos.",
+            "Incorreta. R$ 64 não é o troco: o custo dos cadernos é 36 e o das canetas é 24, totalizando 60."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-01-005-04",
+          "optionComments": [
+            "Incorreta. I é verdadeira porque 36÷6×3=18, mas II também: o denominador entre parênteses vale 18, resultando em 2.",
+            "Correta. I e II são verdadeiras, com resultados 18 e 2; III é falsa porque 4+2×5=4+10=14.",
+            "Incorreta. II é verdadeira, mas III é falsa pela precedência da multiplicação sobre a soma; I também é verdadeira.",
+            "Incorreta. I e II estão corretas, porém III não: o produto 2×5 deve ser calculado antes da adição de 4."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-01-005-07",
+          "optionComments": [
+            "Correta. Cada viagem ocupa 4×6+3=27 lugares e deixa 32−27=5 vazios. Em cinco viagens: 135 ocupados e 25 vazios.",
+            "Incorreta. 120 ocupados e 40 vazios correspondem a contar apenas 24 integrantes das equipes por viagem, omitindo os três responsáveis.",
+            "Incorreta. 123 e 37 não resultam da composição fixa de 27 ocupados por viagem; os totais devem ser cinco vezes 27 e 5.",
+            "Incorreta. 135 ocupados está correto, mas 5 vazios é o número por viagem, que deve ser multiplicado por cinco."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-01-005-08",
+          "optionComments": [
+            "Incorreta. I é verdadeira, mas II é falsa: 18÷3×2=12 pela ordem da esquerda para a direita. III é verdadeira.",
+            "Correta. I vale 14; a última parcela vale 12, não 3; S=14−12+12=14. Portanto V, F, V.",
+            "Incorreta. II é falsa e III verdadeira, mas I também é verdadeira: 15−8=7 e 2×7=14.",
+            "Incorreta. I é verdadeira e II falsa, porém III também é verdadeira porque as parcelas −12 e +12 se cancelam."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-11-001-03",
+          "optionComments": [
+            "Incorreta. Dividir por 1,10 desconta apenas um período, produzindo 2.200 reais, mas o fluxo está situado dois períodos no futuro.",
+            "Correta. O fator composto de dois períodos é 1,10²=1,21; o valor presente é 2.420/1,21=2.000 reais.",
+            "Incorreta. Multiplicar por 1,21 deslocaria o valor para dois períodos ainda mais à frente, em vez de calcular sua equivalência presente.",
+            "Incorreta. Subtrair 20% do valor futuro utiliza desconto proporcional sobre outra base; o desconto composto correto é a divisão por 1,21."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-11-001-04",
+          "optionComments": [
+            "Incorreta. R$ 4.200 correspondem a apenas um ano de capitalização a 5%, sem incorporar os juros do segundo período.",
+            "Incorreta. R$ 4.630,50 correspondem à capitalização por três anos, pois 4.000×1,05³=4.630,50; foram solicitados dois anos.",
+            "Correta. O fator composto é 1,05²=1,1025; multiplicando o capital de 4.000 por esse fator, obtêm-se R$ 4.410.",
+            "Incorreta. R$ 4.400 resultam de juros simples de 10% sobre o capital inicial, mas a capitalização composta inclui juros sobre juros."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-11-001-06",
+          "optionComments": [
+            "Incorreta. R$ 3.465 é a soma nominal dos pagamentos futuros, ignorando que ambos devem ser descontados até a data presente.",
+            "Incorreta. R$ 3.300 não corresponde ao desconto separado de cada fluxo; os fatores pertinentes são 1,05 e 1,1025, respectivamente.",
+            "Correta. O primeiro fluxo tem VP=1.260/1,05=1.200; o segundo tem VP=2.205/1,1025=2.000. A reserva total é 3.200 reais.",
+            "Incorreta. R$ 3.142,86 não é a soma dos valores presentes; cada pagamento requer o fator correspondente ao seu próprio prazo."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-11-001-07",
+          "optionComments": [
+            "Correta. Os fatores se multiplicam: 1,10×1,05=1,155. Logo 2.000×1,155=2.310 reais e a taxa acumulada é 15,5%.",
+            "Incorreta. Somar diretamente 10% e 5% ignora a capitalização sobre os juros do primeiro período; o fator correto é 1,155.",
+            "Incorreta. R$ 2.200 correspondem apenas ao primeiro período, desconsiderando a segunda aplicação de 5% sobre esse montante.",
+            "Incorreta. O fator 1,1575 não corresponde ao produto 1,10×1,05; o rendimento acumulado é 15,5%, resultando em R$ 2.310."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        }
+      ]
     }
   ]
 }
