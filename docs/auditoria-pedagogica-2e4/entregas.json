@@ -9157,6 +9157,314 @@
           "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-064",
+      "disciplina": "mat",
+      "registros": [
+        {
+          "id": "Q-RAC-01-005-02-V2",
+          "optionComments": [
+            "Incorreta. A disjunção das negações admite, por exemplo, ausência de recurso com impugnação presente; não exige que ambos faltem.",
+            "Correta. A conjunção ¬p∧¬q exige simultaneamente ausência de recurso e ausência de impugnação, equivalendo a ¬(p∨q) pela lei de De Morgan.",
+            "Incorreta. ¬p∧q exige ausência de recurso, mas presença de impugnação, incompatível com a segunda ausência exigida.",
+            "Incorreta. p∨q afirma pelo menos uma ocorrência, enquanto a sentença exige que nenhuma das duas ocorra."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-01-005-03",
+          "optionComments": [
+            "Incorreta. I é verdadeira, pois a disjunção inclusiva admite ambas verdadeiras, mas III também: negar p∨q exige ambas falsas.",
+            "Correta. I é verdadeira pela tabela do ou inclusivo; II é falsa porque o ou exclusivo exige valores distintos; III é verdadeira por De Morgan.",
+            "Incorreta. II é falsa: quando ambas são verdadeiras, a disjunção exclusiva é falsa. I e III são verdadeiras.",
+            "Incorreta. I e III são verdadeiras, mas II confunde disjunção exclusiva com inclusiva na linha V,V."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-01-005-06",
+          "optionComments": [
+            "Incorreta. (p∧q)∨r autoriza acesso apenas com registro, mesmo sem credencial, e também com duas credenciais sem registro, contrariando a regra.",
+            "Incorreta. p∨(q∧r) admite crachá sem registro, pois p verdadeiro torna toda a disjunção verdadeira.",
+            "Correta. A credencial é p∨q, admitindo ambas; o registro r é exigência simultânea. A condição é (p∨q)∧r.",
+            "Incorreta. A negação ¬r exige ausência de registro, precisamente o oposto do requisito obrigatório."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-01-005-07",
+          "optionComments": [
+            "Incorreta. I é verdadeira, mas II é falsa: encaminhar as duas pastas viola a exigência de exatamente uma. III é verdadeira.",
+            "Incorreta. II é falsa porque p=q=V não atende à exclusividade. I é verdadeira, assim como III pela conjunção com r.",
+            "Incorreta. I e III são verdadeiras, mas II é falsa: a instrução exclui o caso em que ambas as pastas são encaminhadas.",
+            "Correta. I satisfaz exclusividade e arquivamento; II viola exclusividade; III combina pelo menos uma pasta, não ambas, e registro de r."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-01-005-08",
+          "optionComments": [
+            "Incorreta. A fórmula permite r verdadeiro mesmo sem formulário, contrariando a obrigatoriedade de p, embora seja verdadeira na valoração dada.",
+            "Correta. p∧(q∨r) torna p obrigatório e admite um ou ambos os outros documentos. Para p=F, resulta F∧V=F.",
+            "Incorreta. A fórmula está correta, mas com p falso a conjunção inteira é falsa, ainda que q e r sejam verdadeiras.",
+            "Incorreta. A fórmula torna r obrigatório e permite q substituir p; na reescrita, p é obrigatório e r pode faltar quando q é verdadeiro."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-03-001-01",
+          "optionComments": [
+            "Incorreta. A base é −3, entre parênteses; elevar ao quadrado significa multiplicar −3 por −3, cujo produto é +9.",
+            "Correta. A afirmação é falsa: (−3)²=9. Não se confunde essa potência com −3², cujo sinal externo produz −9."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-03-001-04",
+          "optionComments": [
+            "Incorreta. O número 8 é a quantidade de pastas, não de registros em cada pasta: é necessário dividir o total de 96 por oito.",
+            "Correta. Cinco duplicações multiplicam 3 por 2⁵=32, gerando 96 registros; 2³=8 pastas recebem 96/8=12 cada.",
+            "Incorreta. 24 corresponderia a distribuir os 96 registros entre quatro pastas, mas o enunciado determina oito.",
+            "Incorreta. 32 é o fator de crescimento 2⁵, não o quociente entre a quantidade total de registros e as oito pastas."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-03-001-06",
+          "optionComments": [
+            "Incorreta. O numerador é −8 e o denominador −4; dividir dois negativos produz +2, não −2.",
+            "Incorreta. 8 é o módulo do numerador após somar os expoentes, mas ainda é necessário dividir por −4 e considerar os sinais.",
+            "Correta. O produto de potências de mesma base é (−2)³=−8; o denominador é −4; o quociente resulta 2.",
+            "Incorreta. 1/2 seria o inverso do quociente correto. A operação é −8 dividido por −4, não o contrário."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-03-001-07",
+          "optionComments": [
+            "Correta. I é verdadeira pelo inverso da fração; II pela propriedade da potência do produto; III é falsa, por exemplo para a=b=1, pois 2≠1/4.",
+            "Incorreta. I é verdadeira, mas III é falsa: a potência negativa não se distribui sobre soma. II também é verdadeira.",
+            "Incorreta. II é verdadeira, mas III não: para a=b=1, a soma das potências é 2, contra 1/4. I também é verdadeira.",
+            "Incorreta. I e II são verdadeiras, mas III generaliza incorretamente uma propriedade de produtos para somas."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-03-001-08",
+          "optionComments": [
+            "Incorreta. 16 é a quantidade de pastas, não de cópias por pasta. O total de cópias é 8×32×4=1024.",
+            "Correta. O total de cópias é 2³×2⁵×2²=2¹⁰. Dividir entre 2⁴ pastas deixa 2⁶=64 por pasta.",
+            "Incorreta. 256 é a quantidade de arquivos antes da geração das quatro cópias; depois de copiá-los e distribuí-los, ficam 64 por pasta.",
+            "Incorreta. 80 não decorre dos fatores multiplicativos: 1024 cópias divididas igualmente em 16 pastas resultam em 64."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-03-002-01",
+          "optionComments": [
+            "Incorreta. A raiz quadrada principal é não negativa; embora (−7)²=49, a raiz de 49 é +7.",
+            "Correta. A igualdade é falsa: √(x²) corresponde ao módulo de x; para x=−7, o resultado é 7."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-03-002-02",
+          "optionComments": [
+            "Incorreta. −14 resultaria de somar dois termos negativos, mas √81 é a raiz principal positiva 9.",
+            "Correta. A raiz cúbica de −125 é −5, e √81=9; a soma resulta em 4.",
+            "Incorreta. 14 ignora o sinal negativo da raiz cúbica, que vale −5 e não +5.",
+            "Incorreta. −4 inverte o sinal da soma: 9 tem módulo maior que 5, portanto −5+9 é positivo."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-03-002-03",
+          "optionComments": [
+            "Incorreta. I é verdadeira, mas II é falsa: √49+√16=11, enquanto √65 não é 11. III é verdadeira.",
+            "Incorreta. II é falsa e III verdadeira, mas I também é verdadeira: 36×25=900 e √900=30.",
+            "Correta. I: 30; II: 11≠√65; III: −4, cujo cubo é −64. A sequência é V,F,V.",
+            "Incorreta. III é verdadeira, porém I também é verdadeira e II é falsa; raiz de soma não é soma das raízes em geral."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-03-002-08",
+          "optionComments": [
+            "Incorreta. I é verdadeira, mas II também: a raiz cúbica é inversa do cubo nos reais. III é falsa para x inferior a 2.",
+            "Incorreta. II é verdadeira e III falsa, mas I também é verdadeira porque a raiz quadrada principal é o módulo.",
+            "Correta. I e II valem para todo real; III é falsa porque √((x−2)²) é o módulo de x−2, que não coincide sempre com x−2.",
+            "Incorreta. I e II são verdadeiras, mas III falha, por exemplo em x=0, quando a raiz vale 2 e x−2 vale −2."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-03-003-02",
+          "optionComments": [
+            "Incorreta. 720000 corresponde a 7,2×10⁵, não 10⁶; 0,051 equivale a 5,1×10⁻², não 10⁻³.",
+            "Correta. Multiplicar 7,2 por um milhão gera 7200000; dividir 5,1 por mil gera 0,0051.",
+            "Incorreta. 72000000 exigiria expoente 7; 0,00051 exigiria expoente −4. Ambos deslocam a vírgula uma casa além do correto.",
+            "Incorreta. O primeiro valor está correto, mas 0,051 resulta de dividir por 100, enquanto 10⁻³ exige divisão por 1000."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-065",
+      "disciplina": "mat",
+      "registros": [
+        {
+          "id": "Q-MAT-03-003-04",
+          "optionComments": [
+            "Correta. Multiplicam-se os coeficientes 1,5×4=6 e somam-se expoentes 5+2=7; o total é 6×10⁷ bytes.",
+            "Incorreta. O expoente 3 resultaria de subtrair 2 de 5, regra da divisão de potências, não da multiplicação.",
+            "Incorreta. Os coeficientes devem ser multiplicados, não somados: 1,5×4=6, não 5,5.",
+            "Incorreta. O expoente correto é 7, pois 10⁵×10²=10⁷; usar 10⁶ reduz o resultado dez vezes."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-03-003-06",
+          "optionComments": [
+            "Correta. Os relatórios comprimidos ocupam 9×10⁶ bytes; somando 8,5×10⁶, obtêm-se 17,5×10⁶=1,75×10⁷ bytes.",
+            "Incorreta. 4,45×10⁷ é o total original sem compressão, pois soma 36 milhões a 8,5 milhões.",
+            "Incorreta. 1,1125×10⁷ corresponde a dividir todo o total original por quatro, mas os anexos mantêm o tamanho.",
+            "Incorreta. 9,85×10⁶ não é a soma de 9 milhões e 8,5 milhões; os coeficientes, com expoente comum, devem somar 17,5."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-03-003-07",
+          "optionComments": [
+            "Incorreta. A terceira associação está correta, mas o produto é 1,8×10⁻¹ (B) e o quociente 4×10⁻⁷ (C).",
+            "Incorreta. O produto corresponde a B, porém o quociente é C, e a soma, após ajustar os expoentes, é A.",
+            "Incorreta. O quociente está correto, mas o produto é B e a soma é A, não o contrário.",
+            "Correta. 1: 18×10⁻²=1,8×10⁻¹ (B); 2: 4×10⁻⁷ (C); 3: 9,4×10⁶ (A)."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-03-004-02",
+          "optionComments": [
+            "Correta. O numerador é 9+8=17 e o denominador 4+1=5; o quociente exato é 17/5.",
+            "Incorreta. 5 é apenas o denominador calculado; falta dividir o numerador 17 por esse valor.",
+            "Incorreta. 17/4 omite o +1 do denominador, que eleva seu valor de 4 para 5.",
+            "Incorreta. 4 é apenas 2², não o resultado da expressão, cujo numerador é 17 e denominador é 5."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-03-004-03",
+          "optionComments": [
+            "Incorreta. II é falsa porque √25=5, enquanto √9+√16=7; I e III são verdadeiras.",
+            "Correta. I: 2^(3−1)=4; III: (−3)²−3²=9−9=0. II é falsa, pois 5≠7.",
+            "Incorreta. I é verdadeira, mas II é falsa porque raiz não se distribui sobre soma; III também é verdadeira.",
+            "Incorreta. I e III estão corretas, mas II contradiz os valores numéricos de ambos os lados."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-03-004-04",
+          "optionComments": [
+            "Incorreta. 2 não corresponde ao quociente: a raiz é 12 e a potência 16, cuja soma é 28.",
+            "Incorreta. 3 não resulta da divisão de 28 por 7; o quociente é inteiro e vale 4.",
+            "Correta. √144=12 e 2⁴=16. Somando dentro do colchete, 28; dividindo por 7, obtém-se 4.",
+            "Incorreta. 8 duplicaria o quociente correto: o numerador é 28, não 56."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-03-004-06",
+          "optionComments": [
+            "Incorreta. I é verdadeira, mas III é falsa: 49/4−13=−3/4. II também é verdadeira.",
+            "Incorreta. II é verdadeira, mas III é falsa pelo sinal da diferença; I é verdadeira, pois (7/2)²=49/4.",
+            "Correta. E=(3+1/2)²=49/4; F=4+9=13. E−F=−3/4, logo somente I e II.",
+            "Incorreta. I e II são verdadeiras, mas III troca o sinal da diferença, pois E é menor que F."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-03-004-07",
+          "optionComments": [
+            "Incorreta. 64/9 equivale a 7+1/9, porém a expressão exige subtrair 3⁻²=1/9.",
+            "Correta. √50=5√2 e √8=2√2, então o quociente vale 7; subtraindo 1/9, obtém-se 62/9.",
+            "Incorreta. 6 corresponderia a subtrair 1 de 7; a potência de expoente −2 vale 1/9, não 1.",
+            "Incorreta. 16 não corresponde à simplificação dos radicais: o numerador é 7√2, que dividido por √2 resulta 7 antes da subtração."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-03-005-02",
+          "optionComments": [
+            "Incorreta. 9,1×10⁵=910000, inferior a 1200000, apesar do coeficiente 9,1 ser maior.",
+            "Correta. 1,2×10⁶=1200000; os demais valores são 910000, 850000 e 30000, todos menores.",
+            "Incorreta. 8,5×10⁵=850000, menor que 910000 e que 1200000.",
+            "Incorreta. 3,0×10⁴=30000; o expoente menor reduz a ordem de grandeza e torna o valor o menor do conjunto."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-03-005-04",
+          "optionComments": [
+            "Correta. I é verdadeira: 8×0,001=0,008; II é falsa pois 32 milhões superam 9 milhões; III é verdadeira, pois 49<50<64.",
+            "Incorreta. I é verdadeira, mas II é falsa pela comparação das ordens de grandeza, e III é verdadeira pela comparação de quadrados.",
+            "Incorreta. II é falsa e III verdadeira, mas I também é verdadeira: três casas decimais correspondem ao expoente −3.",
+            "Incorreta. III é verdadeira, porém I também é verdadeira e II falsa, porque 3,2×10⁷ é maior que 9×10⁶."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-03-005-06",
+          "optionComments": [
+            "Incorreta. O mínimo 3,648×10⁹ é inferior a 3,8×10⁹ e o máximo 4,368×10⁹ é superior a 4,2×10⁹; o intervalo não cobre todos os casos.",
+            "Incorreta. Os extremos 3,648×10⁹ e 4,368×10⁹ ultrapassam os limites propostos de 3,84×10⁹ e 4,16×10⁹.",
+            "Correta. Como todos os fatores são positivos, os extremos são 1900×48×40000=3,648×10⁹ e 2100×52×40000=4,368×10⁹; ambos ficam no intervalo indicado.",
+            "Incorreta. O intervalo tem ordem de grandeza 10⁸, enquanto até o menor volume é superior a 3,6×10⁹ bytes."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-22-001-02",
+          "optionComments": [
+            "Incorreta. I é verdadeira, mas II também: 12/40=30%; III é falsa, pois a frequência acumulada até B é 8+12=20.",
+            "Incorreta. I e II são verdadeiras, mas III confunde frequência acumulada absoluta com outro valor; a soma até B é 20.",
+            "Correta. Total=40, frequência relativa de B=12/40=30% e acumulada até B=20, não 30. Logo V,V,F.",
+            "Incorreta. II é verdadeira e III falsa, mas I também é verdadeira: 8+12+20=40."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-22-001-04",
+          "optionComments": [
+            "Incorreta. 8 é a diferença absoluta de registros, 18−10; em pontos percentuais, divide-se essa diferença pelo total 40 e multiplica-se por 100.",
+            "Incorreta. 15 pontos percentuais não correspondem às frequências de 45% e 25%; a diferença entre elas é 20.",
+            "Correta. B representa 45% e C 25%, portanto a diferença é 20 pontos percentuais, não uma variação percentual relativa.",
+            "Incorreta. 45% é a frequência relativa de B isoladamente; falta descontar os 25% de C."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-22-001-07",
+          "optionComments": [
+            "Incorreta. 144 é a frequência acumulada até seis minutos e inclui os 40 atendimentos de até dois minutos, que devem ser excluídos.",
+            "Correta. A frequência do intervalo é 144−40=104; dividida pelo total 160, equivale a 65%.",
+            "Incorreta. 64=104−40 corresponde apenas ao intervalo acima de dois e até quatro minutos; falta incluir a classe seguinte.",
+            "Incorreta. 104 é a frequência correta, mas 72,22% resulta de dividir por 144, que não é o total da base. O denominador correto é 160."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-22-001-08",
+          "optionComments": [
+            "Incorreta. 75 é o total após limpeza, pois 30/0,4=75; faltam os dez registros removidos para reconstruir o original.",
+            "Incorreta. 90 resultaria de usar os 36 urgentes anteriores à limpeza como numerador da frequência posterior, ignorando seis duplicatas urgentes.",
+            "Correta. Restam 36−6=30 urgentes. Se N é o total inicial, 30/(N−10)=0,4, então N−10=75 e N=85.",
+            "Incorreta. 100 não é compatível com a proporção: se o total original fosse 100, a base limpa teria 90 e 30/90 seria cerca de 33,33%, não 40%."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo ou valoração conferidos, gabarito, fundamento geral e demais campos preservados."
+        }
+      ]
     }
   ]
 }
