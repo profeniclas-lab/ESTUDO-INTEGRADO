@@ -13,16 +13,17 @@ export const BASE_3A = '668e0f6eb49acc918510a50d324bf1a28b33ff92';
 // 3A.10: autorização exata de concorrência, checkpoint 8ce9812354d70863c01b8f74d3cbb208bdb169f9.
 // AUT-005: autorização exata apenas para compatibilidade de snapshots editoriais; base ea05e8137660f2ba13e6359593e1bc9e32bf2217.
 // Backup geral: autorização específica, sem alterar o banco e os motores.
+// Atalho lateral: autorização exata para os cinco HTMLs, base 4378be7e68d9f3a646962c5ab32971b0cf91cf08.
 export const SHELL_3A = Object.freeze({
   "js/integrado/general-backup.js": "605031ac2bc447c0bf74ffdd55c2112ae33a3866",
   "js/integrado/general-drive.js": "cf4a650b4fb953bff5de3ad0ea98317b2d58f4e0",
   "js/integrado/general-backup-page.js": "8f3575dd2c0480b46df5bab76344778afe32e2c0",
   "backup-geral.html": "558d5c8591eeebef6834eee623fccb054da7cbe4",
-  "index.html": "81a1cc4d5391e0ffc5b9684161ef31a4cadd8623",
-  "disciplinas/pt/index.html": "d3c1fc196fd4ec7560d12b91167201a5286b1d0c",
-  "disciplinas/inf/index.html": "4495e15b412dc5e6a021786e853d5ce1d968da97",
-  "disciplinas/const/index.html": "b8e4123d5b0f42be599bd75b343e2516424f171f",
-  "disciplinas/mat/index.html": "6244c5d6398a494ec63e8e2c8fd70e3dfd2a6396",
+  "index.html": "0ec624489ed2529258852f3f6970e8527169618d",
+  "disciplinas/pt/index.html": "708a46936ae1cfbefde4b92363eed86dea9f3c18",
+  "disciplinas/inf/index.html": "53c9f00f87b3b47dbded07b1707e1404fbbbcf86",
+  "disciplinas/const/index.html": "f45fa9bed79c506e9469eb13be05c413d4af7c71",
+  "disciplinas/mat/index.html": "fb761a51c374fe0b07601b387eb7bbdfe0e72bd2",
   "css/shell-fase-3a.css": "dcb71a9cbb0b742db68d9fcc0aff087bbefda681",
   "js/integrado/global-progress.js": "afcd8931d5d151ecdf43dd315ebd52f448f90f5c",
   "js/integrado/global-xp-header.js": "80f4d877410904237ff4d463da47f45f9dfa3de0",

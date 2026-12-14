@@ -13,3 +13,6 @@ Testes: cinco estados originais, seleção/sessão, adulteração, chaves extern
 
 ## Correção da execução 195
 O teste solicitou um simulado misto com apenas uma questão, combinação corretamente rejeitada pelo motor (a origem mista exige ao menos uma questão de cada origem). A fixture de uma questão passa a usar origem autoral. Nenhuma regra do motor ou do backup foi flexibilizada. Nova execução necessária.
+
+## Atalho lateral
+Por autorização do usuário, acrescentado link Backup Geral na seção Sistema entre Configurações e Sobre em cada uma das cinco disciplinas. Mantido o acesso em Minha Jornada Geral. O link navega para a mesma página, sem novo motor ou acesso a dados. Contrato anterior preservado em job histórico e navegação testada em cinco páginas e viewport móvel. Publicação condicionada ao CI.
