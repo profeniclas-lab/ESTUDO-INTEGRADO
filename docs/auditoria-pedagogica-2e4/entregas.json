@@ -14410,6 +14410,174 @@
           "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-098",
+      "disciplina": "pt",
+      "registros": [
+        {
+          "id": "Q-POR-04-002-03",
+          "optionComments": [
+            "Incorreta. II é verdadeira: isso encapsula o conteúdo já comunicado; III é falsa porque o demonstrativo retoma informação anterior, não exige anúncio de conteúdo posterior.",
+            "Incorreta. I é verdadeira porque ela pode representar Fernanda ou Patrícia. A existência de dois antecedentes femininos compatíveis impede identificação inequívoca sem contexto adicional.",
+            "Correta. Ela admite duas referentes; isso retoma o acontecimento relatado por anáfora; nomear a pessoa pretendida resolve a ambiguidade. A sequência é V, V, F, V.",
+            "Incorreta. III é falsa porque isso retoma o período anterior; IV é verdadeira, pois substituir o pronome pelo nome confirmado distingue as duas possíveis referentes."
+          ],
+          "notaEditorial": "Revisão individualizada de coesão, ortografia, colocação pronominal e pontuação; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-04-002-04",
+          "optionComments": [
+            "Incorreta. Depois estabelece posterioridade da catalogação em relação à organização, contribuindo para a coesão temporal entre os dois períodos apresentados.",
+            "Incorreta. O clítico o funciona como objeto direto de catalogaram e retoma o material, sintagma masculino singular já introduzido no período anterior.",
+            "Correta. É a afirmação incorreta: o material antecede o pronome o, que realiza retomada anafórica. Catáfora anunciaria referente ainda não apresentado no texto.",
+            "Incorreta. Os profissionais pode funcionar como retomada lexical de os técnicos quando ambos designam o mesmo grupo; essa identidade depende do contexto, não é automática."
+          ],
+          "notaEditorial": "Revisão individualizada de coesão, ortografia, colocação pronominal e pontuação; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-04-003-03",
+          "optionComments": [
+            "Correta. Para que introduz o objetivo da revisão; como apresenta o motivo da retirada de repetições; contudo indica contraste entre eliminar excessos e preservar prazos. I e II são verdadeiras.",
+            "Incorreta. II é verdadeira porque como introduz a causa da retirada de repetições; III é falsa, pois contudo marca ressalva adversativa, não simples acréscimo.",
+            "Incorreta. III impede aceitar o conjunto: contudo contrapõe a redução do texto à manutenção de informações essenciais, estabelecendo relação de contraste.",
+            "Incorreta. I está correta pela finalidade expressa por para que; III é falsa porque contudo tem valor adversativo, enquanto II reconhece corretamente a causa."
+          ],
+          "notaEditorial": "Revisão individualizada de coesão, ortografia, colocação pronominal e pontuação; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-04-003-04",
+          "optionComments": [
+            "Incorreta. Caso haja mantém a hipótese estabelecida por se houver; ambas as construções subordinam o atendimento à existência de vaga, preservando a condição.",
+            "Incorreta. Apesar da chuva conserva a concessão introduzida por embora: a chuva constitui circunstância que poderia impedir a reunião, mas não a impediu.",
+            "Correta. É a substituição inadequada: para que não haja filas apresenta objetivo a alcançar; porque não há filas apresenta ausência de filas como causa já afirmada.",
+            "Incorreta. Portanto apresenta a diligência como conclusão decorrente da falta do documento; como introduz essa falta como causa. A reescrita conserva a relação causal-resultativa principal."
+          ],
+          "notaEditorial": "Revisão individualizada de coesão, ortografia, colocação pronominal e pontuação; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-04-005-03",
+          "optionComments": [
+            "Incorreta. III é falsa porque até quarta estabelece limite temporal explícito; suprimi-lo elimina informação que condiciona o cumprimento da obrigação de reenviar o arquivo.",
+            "Incorreta. I é verdadeira pela existência de duas possíveis referentes femininas, mas III é falsa porque a retirada de até quarta modifica a informação de prazo.",
+            "Incorreta. II é verdadeira se o nome inserido corresponder à pessoa pretendida; III é falsa porque a data-limite não pode ser inferida da versão reduzida.",
+            "Correta. Ela pode representar Luísa ou a estagiária; explicitar o nome confirmado resolve a referência. O prazo até quarta é informação indispensável, tornando III falsa."
+          ],
+          "notaEditorial": "Revisão individualizada de coesão, ortografia, colocação pronominal e pontuação; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-08-003-01",
+          "optionComments": [
+            "Correta. O acento circunflexo distingue o verbo pôr da preposição por e o pretérito perfeito pôde do presente pode; ambos os acentos diferenciais foram mantidos.",
+            "Incorreta. A supressão de outros acentos diferenciais pelo Acordo Ortográfico não alcançou esses dois pares; negar a manutenção de pôr e pôde contraria a regra vigente."
+          ],
+          "notaEditorial": "Revisão individualizada de coesão, ortografia, colocação pronominal e pontuação; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-08-003-03",
+          "optionComments": [
+            "Correta. Sa-í-da e sa-ú-de apresentam vogais tônicas em hiato; juiz termina em z sem acento no i; ju-í-zes tem i tônico isolado na sílaba. V, F, V.",
+            "Incorreta. II é falsa porque o i tônico de juiz integra sílaba terminada em z; III é verdadeira porque em juízes o i constitui sílaba própria.",
+            "Incorreta. I é verdadeira: saída e saúde apresentam i e u tônicos em hiato, isolados na respectiva sílaba, satisfazendo as condições de acentuação.",
+            "Incorreta. I é verdadeira pela regra do hiato; II é falsa porque juiz não recebe acento gráfico. A flexão plural juízes modifica a divisão silábica e exige acento."
+          ],
+          "notaEditorial": "Revisão individualizada de coesão, ortografia, colocação pronominal e pontuação; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-08-005-01",
+          "optionComments": [
+            "Correta. Micro- termina em o e ondas começa em o; anti- termina em i e inflamatório começa em i. A identidade das vogais na fronteira exige hífen nesses casos.",
+            "Incorreta. A afirmação aplica corretamente a regra geral de prefixação com vogais iguais, exemplificada por micro-ondas e anti-inflamatório; não se trata da duplicação de r ou s."
+          ],
+          "notaEditorial": "Revisão individualizada de coesão, ortografia, colocação pronominal e pontuação; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-08-005-02",
+          "optionComments": [
+            "Incorreta. Anti diante de s exige duplicação da consoante sem hífen; micro seguido de o exige hífen; ex com sentido de condição anterior exige hífen.",
+            "Correta. Antissocial duplica s após prefixo terminado em vogal; micro-ondas separa vogais iguais; ex-aluno emprega hífen com prefixo ex indicativo de condição anterior.",
+            "Incorreta. Micro-ondas está correta, mas antissocial requer s dobrado para conservar a pronúncia surda, e ex-aluno deve manter hífen após ex.",
+            "Incorreta. Micro-ondas e ex-aluno estão adequadas; anti-social está incorreta porque, nesse encontro de vogal com s, elimina-se o hífen e duplica-se a consoante."
+          ],
+          "notaEditorial": "Revisão individualizada de coesão, ortografia, colocação pronominal e pontuação; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-08-005-04",
+          "optionComments": [
+            "Incorreta. I está correta porque pré- e pós- tônicos recebem hífen diante de bases autônomas; III é falsa porque fim de semana é locução grafada sem hífen.",
+            "Incorreta. II está correta: super- recebe hífen antes de elemento iniciado por r; III é falsa pela grafia usual sem hífen da locução fim de semana.",
+            "Incorreta. III invalida o conjunto: fim de semana escreve-se com espaços, sem hífens. As duas regras prefixais indicadas em I e II permanecem válidas.",
+            "Correta. Pré-escolar e pós-graduação usam prefixos tônicos com hífen; super-resistente exige hífen diante de r. Fim de semana é locução sem hífen, tornando III falsa."
+          ],
+          "notaEditorial": "Revisão individualizada de coesão, ortografia, colocação pronominal e pontuação; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-21-002-04",
+          "optionComments": [
+            "Incorreta. Não é advérbio de negação que favorece próclise obrigatória no padrão tradicional indicado; me aparece corretamente antes do verbo comunicaram.",
+            "Incorreta. Que é pronome relativo e elemento atrativo; se antecede perderam, respeitando a colocação pronominal na oração relativa que caracteriza os dados.",
+            "Incorreta. A conjunção subordinativa que favorece próclise na norma escolar formal; lhe antecede enviem e representa o destinatário da resposta.",
+            "Correta. É a exceção: jamais é elemento negativo atrativo e exige próclise no padrão solicitado. A construção esperada é jamais me informaram o resultado."
+          ],
+          "notaEditorial": "Revisão individualizada de coesão, ortografia, colocação pronominal e pontuação; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-21-003-04",
+          "optionComments": [
+            "Correta. Comunique-me apresenta ênclise com hífen; não me comunique apresenta próclise; a vírgula não liga clítico ao verbo; o imperativo negativo admite próclise. V, V, F, V.",
+            "Incorreta. II é verdadeira porque não atrai o clítico para antes do verbo; III é falsa porque a vírgula não substitui o hífen da ênclise.",
+            "Incorreta. I é verdadeira: me está posposto e ligado por hífen a comunique no imperativo afirmativo, caracterizando precisamente a ênclise.",
+            "Incorreta. III é falsa porque comunique, me separa inadequadamente o clítico; IV é verdadeira porque a negação favorece a próclise no imperativo negativo."
+          ],
+          "notaEditorial": "Revisão individualizada de coesão, ortografia, colocação pronominal e pontuação; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-21-004-04",
+          "optionComments": [
+            "Incorreta. Enviar-lhe-ei apresenta mesóclise no futuro do presente sem palavra atrativa, com o pronome entre a base infinitiva e a terminação verbal.",
+            "Incorreta. Não atrai o clítico lhe para antes de enviarei, impedindo mesóclise nessa construção negativa segundo a norma formal tradicional solicitada.",
+            "Incorreta. Dir-se-ia emprega mesóclise no futuro do pretérito sem elemento atrativo; a posição do clítico segue a construção tradicional do tempo verbal.",
+            "Correta. É a exceção: nunca atrai próclise e impede a mesóclise no contexto. A forma tradicional esperada é nunca lhe enviarei uma cópia."
+          ],
+          "notaEditorial": "Revisão individualizada de coesão, ortografia, colocação pronominal e pontuação; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-21-005-02",
+          "optionComments": [
+            "Incorreta. Encaminhado é particípio e não admite ênclise no padrão tradicional solicitado; o clítico deve vincular-se adequadamente ao auxiliar, não ao particípio.",
+            "Correta. Havia-me encaminhado liga o clítico por ênclise ao auxiliar havia; a locução com particípio expressa pretérito mais-que-perfeito composto e respeita o padrão indicado.",
+            "Incorreta. A vírgula não integra a colocação pronominal e separa indevidamente o clítico de sua estrutura verbal; não resolve a posição do pronome na locução.",
+            "Incorreta. O pronome aparece isolado após o particípio, sem vínculo adequado ao auxiliar; a norma tradicional pedida não admite essa colocação pós-participial."
+          ],
+          "notaEditorial": "Revisão individualizada de coesão, ortografia, colocação pronominal e pontuação; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-20-003-04",
+          "optionComments": [
+            "Incorreta. Durante a visita é adjunto adverbial temporal anteposto; a vírgula delimita esse elemento e preserva a ligação sintática entre comissão e ouviu.",
+            "Incorreta. Após a visita é adjunto adverbial intercalado; as duas vírgulas delimitam a intercalação sem separar indevidamente sujeito e verbo na estrutura principal.",
+            "Correta. É a exceção: a comissão é sujeito de reuniu, e nenhuma expressão intercalada justifica a vírgula. O sinal rompe indevidamente essa ligação sintática.",
+            "Incorreta. Reuniu e elaborou são verbos coordenados com o mesmo sujeito, ligados por e; a ausência de vírgula é adequada à estrutura simples apresentada."
+          ],
+          "notaEditorial": "Revisão individualizada de coesão, ortografia, colocação pronominal e pontuação; gabarito, fundamento e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-099",
+      "disciplina": "pt",
+      "registros": [
+        {
+          "id": "Q-POR-20-004-02",
+          "optionComments": [
+            "Incorreta. Os itens documento de identidade, declaração e comprovante são sintagmas nominais, não orações independentes; ponto e vírgula não é o sinal introdutório esperado.",
+            "Correta. Os dois-pontos anunciam a enumeração explicativa que especifica quais são os três anexos mencionados anteriormente, estabelecendo relação clara entre o conjunto e seus itens.",
+            "Incorreta. Não há diálogo nem mudança de locutor; o travessão de encerramento de fala não corresponde à função de introduzir a lista de anexos.",
+            "Incorreta. Não existe fronteira entre sujeito e verbo nessa lacuna: três anexos integra o objeto de exige, e a sequência seguinte especifica seus componentes."
+          ],
+          "notaEditorial": "Revisão individualizada de coesão, ortografia, colocação pronominal e pontuação; gabarito, fundamento e demais campos preservados."
+        }
+      ]
     }
   ]
 }
