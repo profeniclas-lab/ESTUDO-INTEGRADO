@@ -6175,6 +6175,296 @@
           "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-044",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-05-006-04",
+          "optionComments": [
+            "Incorreta. Ausência de perda financeira não presume má-fé: a moralidade administrativa constitui bem jurídico autônomo protegido pela ação popular.",
+            "Correta. O art. 5º, LXXIII, protege a moralidade independentemente de dano material ao erário, conforme Tema 836 do STF, observados os demais requisitos.",
+            "Incorreta. A lesividade não se restringe a prejuízo contábil; a Constituição protege também moralidade, meio ambiente e patrimônio histórico e cultural.",
+            "Incorreta. A legitimidade ativa é atribuída ao cidadão, não reservada ao ente estatal, para impugnar ato lesivo à moralidade administrativa."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-05-007-01",
+          "optionComments": [
+            "Incorreta. A presença de autoridade pública não torna os instrumentos intercambiáveis, pois cada remédio constitucional possui objeto e requisitos específicos.",
+            "Correta. A escolha depende da natureza da lesão, como locomoção, dados pessoais, direito líquido e certo, omissão normativa ou ato lesivo."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-05-007-04",
+          "optionComments": [
+            "Correta. A ameaça à locomoção corresponde ao habeas corpus; dados próprios ao habeas data; omissão normativa ao mandado de injunção; lesão ambiental à ação popular.",
+            "Incorreta. O mandado de segurança possui caráter residual e não substitui o habeas corpus quando há ameaça ilegal à liberdade de locomoção.",
+            "Incorreta. Habeas data protege informações próprias e mandado de injunção enfrenta omissão regulamentadora impeditiva de exercício constitucional; a alternativa inverte esses objetos.",
+            "Incorreta. A falta de regulamentação corresponde ao mandado de injunção, enquanto a impugnação cidadã de ato lesivo ambiental corresponde à ação popular."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-07-001-01",
+          "optionComments": [
+            "Correta. O art. 12, I, a, atribui nacionalidade originária pelo nascimento no Brasil, ressalvada a hipótese de pais estrangeiros a serviço de seu país.",
+            "Incorreta. O nascimento em território brasileiro pode conferir nacionalidade nata mesmo a filho de estrangeiros, observada a exceção relativa ao serviço oficial estrangeiro."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-07-001-03",
+          "optionComments": [
+            "Incorreta. A alínea b exige pai brasileiro ou mãe brasileira a serviço da República, sem exigir nacionalidade brasileira de ambos os genitores.",
+            "Correta. O nascimento no exterior de filho de brasileiro a serviço da República enquadra-se na alínea b, independentemente de registro consular para essa hipótese.",
+            "Incorreta. Residência superior a quinze anos constitui requisito de naturalização extraordinária, não de nacionalidade originária por serviço brasileiro no exterior.",
+            "Incorreta. Residência e opção pertencem à hipótese da alínea c, distinta da aquisição originária pela alínea b em razão do serviço oficial."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-07-002-01",
+          "optionComments": [
+            "Incorreta. O art. 12, II, b, exige requerimento além de residência superior a quinze anos ininterruptos e ausência de condenação penal.",
+            "Correta. O cumprimento do tempo de residência não produz nacionalidade automaticamente, pois o interessado deve requerer a naturalização extraordinária prevista na Constituição."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-07-002-02",
+          "optionComments": [
+            "Incorreta. Um ano está correto, mas mandato parlamentar não é requisito de naturalização facilitada; a Constituição exige idoneidade moral.",
+            "Correta. O art. 12, II, a, exige dos originários de países lusófonos residência ininterrupta de um ano e idoneidade moral.",
+            "Incorreta. A regra facilitada não exige dois anos nem condenação penal, mas residência anual ininterrupta e idoneidade moral do requerente.",
+            "Incorreta. Quinze anos e título eleitoral não integram a modalidade facilitada de naturalização dos originários de países de língua portuguesa."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-07-002-03",
+          "optionComments": [
+            "Correta. O art. 12, II, b, exige mais de quinze anos de residência ininterrupta; exatamente quinze anos não satisfazem o requisito temporal.",
+            "Incorreta. A naturalização extraordinária alcança estrangeiros de qualquer nacionalidade, não exigindo origem portuguesa ou outro vínculo com país de língua portuguesa.",
+            "Incorreta. Nascimento em território brasileiro relaciona-se à nacionalidade originária, não sendo requisito da naturalização extraordinária por residência prolongada.",
+            "Incorreta. Serviço oficial brasileiro no exterior corresponde à hipótese originária da alínea b do inciso I, distinta da naturalização extraordinária."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-07-003-01",
+          "optionComments": [
+            "Incorreta. O art. 12, § 2º, impede distinções legais entre brasileiros natos e naturalizados, salvo aquelas previstas na própria Constituição.",
+            "Correta. A legislação infraconstitucional não pode criar livremente tratamentos diferenciados por nacionalidade originária ou derivada sem fundamento em exceção constitucional expressa."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-07-003-02",
+          "optionComments": [
+            "Correta. O art. 12, § 1º, atribui direitos aos portugueses residentes permanentemente sob reciprocidade, respeitadas ressalvas constitucionais, sem naturalização automática.",
+            "Incorreta. A equiparação de direitos não converte português em brasileiro nato, pois nacionalidade originária decorre das hipóteses específicas do inciso I.",
+            "Incorreta. Residência anual integra a naturalização facilitada de originários de países lusófonos, não uma forma de aquisição da nacionalidade brasileira originária.",
+            "Incorreta. A equiparação respeita as exceções constitucionais, inclusive a reserva de determinados cargos exclusivamente a brasileiros natos pelo § 3º."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-07-003-04",
+          "optionComments": [
+            "Incorreta. Naturalizados podem exercer cargos públicos em geral, ressalvadas as reservas constitucionais expressas, inexistentes no cargo administrativo comum narrado.",
+            "Incorreta. O edital é ato infralegal e não pode instituir novas exceções à igualdade constitucional entre brasileiros natos e naturalizados.",
+            "Correta. O art. 12, § 2º, exige ressalva na própria Constituição para distinção entre natos e naturalizados, que o edital não pode criar.",
+            "Incorreta. Nacionalidade nata não constitui requisito geral de acesso ao serviço público, limitando-se sua exigência às hipóteses previstas na Constituição."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-07-004-01",
+          "optionComments": [
+            "Correta. O art. 12, § 3º, VII, inclui expressamente o cargo de Ministro de Estado da Defesa entre os privativos de brasileiro nato.",
+            "Incorreta. A pasta da Defesa é expressamente reservada ao brasileiro nato, diferentemente dos demais cargos de Ministro de Estado em geral."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-07-004-02",
+          "optionComments": [
+            "Incorreta. O rol do § 3º inclui Ministro do STF, não estabelece reserva equivalente de nacionalidade nata para Ministro do STJ.",
+            "Incorreta. O mandato de deputado federal não exige nacionalidade nata em geral; a Constituição reserva especificamente a presidência da Câmara dos Deputados.",
+            "Incorreta. Prefeito municipal não integra os cargos privativos de brasileiros natos, embora deva preencher as condições constitucionais de elegibilidade aplicáveis.",
+            "Correta. O art. 12, § 3º, IV, reserva expressamente aos brasileiros natos o cargo de Ministro do Supremo Tribunal Federal."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-07-004-04",
+          "optionComments": [
+            "Incorreta. A conclusão sobre a nomeação está correta, mas a justificativa ignora que a pasta da Defesa é constitucionalmente reservada a brasileiro nato.",
+            "Correta. A reserva do art. 12, § 3º, VII, é específica da Defesa; naturalização não impede isoladamente nomeação para outra pasta ministerial.",
+            "Incorreta. A Constituição não reserva todas as pastas ministeriais, mas especificamente o cargo de Ministro de Estado da Defesa, conforme o § 3º.",
+            "Incorreta. Brasileiros naturalizados podem exercer funções públicas federais, observados os requisitos aplicáveis e as reservas expressas de nacionalidade nata."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-07-005-01",
+          "optionComments": [
+            "Incorreta. A EC 131/2023 retirou a mera aquisição de nacionalidade estrangeira das hipóteses de perda da nacionalidade brasileira, afastando a interpretação anterior.",
+            "Correta. O § 4º contempla cancelamento judicial da naturalização nas hipóteses constitucionais e pedido expresso de perda, ressalvada a apatridia."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-045",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-07-005-02",
+          "optionComments": [
+            "Incorreta. Domicílio eleitoral corresponde à vinculação eleitoral do cidadão e não constitui ressalva constitucional ao pedido de perda da nacionalidade.",
+            "Incorreta. Voto facultativo diz respeito ao exercício dos direitos políticos, não à proteção contra ficar sem nacionalidade prevista no art. 12.",
+            "Correta. O art. 12, § 4º, II, ressalva situações que acarretariam apatridia, impedindo perda a pedido quando deixaria a pessoa sem nacionalidade.",
+            "Incorreta. Filiação partidária constitui vínculo político com uma agremiação, não condição impeditiva da perda voluntária de nacionalidade prevista no art. 12."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-07-006-01",
+          "optionComments": [
+            "Incorreta. O idioma português está previsto no caput do art. 13, enquanto o § 1º enumera os quatro símbolos nacionais distintamente.",
+            "Correta. Bandeira, hino, armas e selo integram a lista do § 1º; o idioma oficial tem disciplina própria no caput."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-07-006-02",
+          "optionComments": [
+            "Incorreta. Armas e selo integram a lista, mas território e capital não figuram entre os quatro símbolos nacionais enumerados no § 1º.",
+            "Correta. O art. 13, § 1º, enumera bandeira, hino, armas e selo nacionais, distinguindo-os do idioma oficial e de outros elementos estatais.",
+            "Incorreta. Bandeira e selo são símbolos nacionais, mas moeda e idioma não integram a enumeração específica do art. 13, § 1º.",
+            "Incorreta. Hino integra a lista, porém idioma, Constituição e moeda não aparecem entre os quatro símbolos expressamente enumerados pelo § 1º."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-07-006-04",
+          "optionComments": [
+            "Incorreta. O art. 13, § 2º, permite símbolos próprios de Estados, Distrito Federal e Municípios, afastando exclusividade da União nessa matéria.",
+            "Incorreta. O hino municipal constitui símbolo próprio local e não se torna automaticamente um dos símbolos nacionais enumerados pelo art. 13.",
+            "Incorreta. A adoção de símbolo municipal não altera a disciplina constitucional do idioma oficial brasileiro, pois as duas matérias são distintas.",
+            "Correta. O art. 13, § 2º, autoriza símbolos municipais próprios; um hino local pode coexistir com os símbolos nacionais sem substituí-los."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-14-001-01",
+          "optionComments": [
+            "Correta. O art. 44 fixa legislatura de quatro anos, enquanto o art. 46 estabelece mandato de senador de oito anos, abrangendo duas legislaturas.",
+            "Incorreta. O mandato individual de senador não modifica a duração da legislatura do Congresso, fixada constitucionalmente em quatro anos."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-14-001-03",
+          "optionComments": [
+            "Incorreta. II e III são verdadeiras, mas I também: o bicameralismo admite competências próprias e deliberações separadas de Câmara e Senado.",
+            "Incorreta. I e III estão corretas, porém II também corresponde ao art. 44, que identifica as duas Casas do Congresso Nacional.",
+            "Correta. As três proposições descrevem o bicameralismo federal, as duas Casas do Congresso e a duração quadrienal da legislatura prevista constitucionalmente.",
+            "Incorreta. I está correta, mas II e III também: a Constituição organiza o Congresso em duas Casas e fixa legislatura de quatro anos."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-14-001-04",
+          "optionComments": [
+            "Correta. A legislatura dura quatro anos pelo art. 44, independentemente de o mandato senatorial abranger oito anos ou duas legislaturas.",
+            "Incorreta. O Congresso possui legislatura de duração constitucional própria, sem prazo diferente para cada Casa em razão dos mandatos individuais.",
+            "Incorreta. A sessão legislativa corresponde ao período anual de trabalhos parlamentares, ao passo que a legislatura compreende quatro anos, conforme art. 44.",
+            "Incorreta. O período de oito anos corresponde ao mandato senatorial, não à legislatura federal, que dura quatro anos por expressa determinação constitucional."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-14-002-01",
+          "optionComments": [
+            "Incorreta. A representação senatorial é paritária entre Estados e Distrito Federal, com três senadores por unidade, independentemente de sua população.",
+            "Correta. O art. 46, § 1º, estabelece três senadores por Estado e pelo DF; proporcionalidade populacional caracteriza a representação da Câmara."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-14-003-01",
+          "optionComments": [
+            "Correta. A EC 142/2026 acrescentou ao art. 49, X-A, competência expressa de fiscalização e controle da atividade de inteligência pelo Congresso Nacional.",
+            "Incorreta. A redação vigente do art. 49 inclui competência específica de controle parlamentar da atividade de inteligência, acrescentada pela EC 142/2026."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-14-003-02",
+          "optionComments": [
+            "Incorreta. O art. 48 está associado corretamente ao orçamento, mas contas presidenciais correspondem ao inciso IX e consultas populares ao inciso XV.",
+            "Correta. O art. 48 disciplina orçamento com sanção; o art. 49, IX, julgamento de contas presidenciais; e o XV, autorização de referendo e convocação de plebiscito.",
+            "Incorreta. O julgamento de contas está associado corretamente ao inciso IX, mas consultas populares pertencem ao inciso XV e orçamento ao art. 48.",
+            "Incorreta. Consultas populares estão corretamente associadas ao inciso XV, mas legislação orçamentária cabe ao art. 48 e julgamento de contas ao inciso IX."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-14-003-03",
+          "optionComments": [
+            "Incorreta. I também é verdadeira pela previsão de sustação de atos exorbitantes do Executivo; II é falsa porque a nova competência possui limites.",
+            "Incorreta. III descreve a inovação da EC 142, mas I também permanece verdadeira pela atribuição de sustação de atos exorbitantes do Executivo.",
+            "Incorreta. I está correta, mas III também: a EC 142 acrescentou competência de sustação de atos normativos exorbitantes dos conselhos nas matérias especificadas.",
+            "Correta. I decorre do inciso V e III do inciso V-A; II é falsa porque a competência nova não autoriza sustação indiscriminada."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-14-003-04",
+          "optionComments": [
+            "Incorreta. Autorizar referendo não constitui atribuição privativa isolada do Senado, mas competência exclusiva do Congresso Nacional prevista no art. 49, XV.",
+            "Incorreta. A Câmara dos Deputados não autoriza referendo isoladamente, pois o art. 49, XV, atribui essa competência ao Congresso Nacional.",
+            "Correta. A autorização de referendo é competência exclusiva do Congresso pelo art. 49, XV, dispensando sanção presidencial conforme ressalva do art. 48.",
+            "Incorreta. O art. 48 ressalva competências exclusivas do Congresso, incluindo autorização de referendo, que não está sujeita à sanção presidencial."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-14-004-03",
+          "optionComments": [
+            "Correta. I corresponde à aprovação prévia de autoridades pelo Senado; III à tomada de contas pela Câmara; II é falsa pela autonomia regimental.",
+            "Incorreta. I é verdadeira, mas III também: a Câmara toma contas presidenciais quando não apresentadas no prazo constitucional do art. 51, II.",
+            "Incorreta. I e III estão corretas, mas II contraria a autonomia regimental das Casas, pois o Senado elabora seu próprio regimento.",
+            "Incorreta. II é falsa porque o Senado elabora seu regimento interno; I e III reproduzem atribuições privativas expressas das respectivas Casas."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-14-005-01",
+          "optionComments": [
+            "Incorreta. A inviolabilidade material protege opiniões, palavras e votos no âmbito funcional do mandato, não constitui licença geral para qualquer conduta privada.",
+            "Correta. A imunidade é garantia institucional do mandato, não impunidade irrestrita; manifestações extraparlamentares exigem pertinência funcional segundo jurisprudência do STF."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-14-005-02",
+          "optionComments": [
+            "Incorreta. O prazo de vinte e quatro horas está correto, mas a decisão da Casa respectiva exige maioria de seus membros, não dois terços.",
+            "Incorreta. O art. 53, § 2º, exige envio dos autos em vinte e quatro horas e decisão pela maioria dos membros, não apenas dos presentes.",
+            "Incorreta. O prazo não é quarenta e oito horas, e o quórum constitucional exige maioria dos membros da Casa, não maioria dos presentes.",
+            "Correta. Após flagrante de crime inafiançável, os autos são remetidos em vinte e quatro horas à Casa respectiva, que decide pela maioria de seus membros."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        }
+      ]
     }
   ]
 }
