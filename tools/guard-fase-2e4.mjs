@@ -13,7 +13,7 @@ const prior=process.env.PREVIOUS_SHA;
 assert.ok(prior&&/^[a-f0-9]{40}$/.test(prior)&&!/^0+$/.test(prior),'Informe PREVIOUS_SHA com o checkpoint validado');
 if(prior&&/^[a-f0-9]{40}$/.test(prior)&&!/^0+$/.test(prior)){
  try{
-  const old=JSON.parse(execFileSync('git',['show',prior+':docs/auditoria-pedagogica-2e4/entregas.json'],{encoding:'utf8',stdio:['ignore','pipe','ignore']}));
+  const old=JSON.parse(execFileSync('git',['show',prior+':docs/auditoria-pedagogica-2e4/entregas.json'],{encoding:'utf8',maxBuffer:32*1024*1024,stdio:['ignore','pipe','ignore']}));
   const now=JSON.parse(await fs.readFile('docs/auditoria-pedagogica-2e4/entregas.json','utf8'));
   assert.deepEqual(now.lotes.slice(0,old.lotes.length),old.lotes,'Entregas anteriores não podem ser reescritas');
  }catch(e){throw new Error('Não foi possível confirmar o ledger anterior: '+e.message,{cause:e});}
