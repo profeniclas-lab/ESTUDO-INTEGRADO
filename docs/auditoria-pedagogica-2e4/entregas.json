@@ -4334,6 +4334,167 @@
           "notaEditorial": "Revisão individual com verificação independente dos cálculos e conceitos; versão ativa e gabarito preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-030",
+      "disciplina": "mat",
+      "registros": [
+        {
+          "id": "Q-RAC-13-001-01-V2",
+          "optionComments": [
+            "Correta. Se A representa arquivamento e D representa despacho, a regra A → D torna D necessário para A: quando A ocorre, D deve ocorrer. A contrapositiva ¬D → ¬A confirma essa necessidade.",
+            "Incorreta. Negar a necessidade permitiria um processo arquivado sem despacho, combinação A verdadeira e D falsa, que viola A → D. A regra não afirma que receber despacho seja suficiente para arquivar."
+          ],
+          "explanation": "Formalizando arquivamento por A e despacho por D, a regra é A → D. A tabela-verdade exclui somente A verdadeira e D falsa. Logo D é condição necessária para A, e A é suficiente para D. A contrapositiva ¬D → ¬A é equivalente à regra. Já D → A não decorre dela: A falsa e D verdadeira satisfazem a premissa, mas refutam a recíproca.",
+          "notaEditorial": "Verificação independente das quatro valorações; versão V2 e gabarito preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-031",
+      "disciplina": "pt",
+      "registros": [
+        {
+          "id": "Q-POR-07-001-04",
+          "optionComments": [
+            "Incorreta como resposta ao EXCETO. Cessão designa o ato de ceder, como na cessão de direitos autorais; a associação é adequada e não satisfaz o comando EXCETO.",
+            "Incorreta como resposta ao EXCETO. Seção significa parte ou divisão, como uma seção de atendimento; essa associação está semanticamente adequada.",
+            "Incorreta como resposta ao EXCETO. Sessão designa reunião ou período de atividade, como sessão de cinema ou sessão legislativa; não há erro nessa associação.",
+            "Correta como resposta ao EXCETO. Transferir gratuitamente o uso de espaço é ceder esse uso, portanto o substantivo adequado é cessão, e não seção."
+          ],
+          "explanation": "Cessão, seção e sessão são palavras homófonas na pronúncia brasileira usual, mas distintas na escrita e no significado. Cessão vem de ceder; seção designa uma divisão; sessão é reunião ou intervalo de atividade. O comando pede a associação inadequada, que atribui a seção o sentido de cessão.",
+          "notaEditorial": "Análise gramatical e semântica individual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-POR-07-002-01",
+          "optionComments": [
+            "Incorreta. A grafia porque, própria da conjunção causal ou explicativa, não expressa adequadamente a pergunta indireta introduzida por “não sei”.",
+            "Correta. A afirmação é falsa: a substituição por “por qual motivo” mostra que a interrogativa indireta exige por que, em duas palavras."
+          ],
+          "explanation": "Em uma interrogativa indireta, por que equivale a por qual motivo, ainda que não haja ponto de interrogação. A frase correta é “Não sei por que o atendimento foi adiado”. Porque, em uma palavra, normalmente introduz uma causa ou explicação.",
+          "notaEditorial": "Análise gramatical e semântica individual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-POR-07-003-01",
+          "optionComments": [
+            "Correta. A preposição a integra o marcador temporal futuro “daqui a dois dias”; haverá é verbo no futuro do presente, indicando ocorrência de reunião.",
+            "Incorreta. Não cabe escrever daqui há para indicar prazo futuro: há dois dias aponta para o passado, ao passo que daqui a projeta o acontecimento."
+          ],
+          "explanation": "A expressão daqui a indica o intervalo até um acontecimento futuro, enquanto há, do verbo haver, pode indicar tempo decorrido. Na frase, haverá é futuro do presente de haver, empregado impessoalmente no sentido de ocorrer ou existir.",
+          "notaEditorial": "Análise gramatical e semântica individual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-POR-07-004-03",
+          "optionComments": [
+            "Incorreta como resposta ao EXCETO. Brasileiros é gentílico empregado como adjetivo comum; a inicial minúscula está adequada à frase, portanto não deve ser marcada.",
+            "Incorreta como resposta ao EXCETO. Terça-feira é nome de dia da semana e recebe minúscula no texto corrente, salvo situação que exija maiúscula, como início de frase.",
+            "Incorreta como resposta ao EXCETO. Natal e Rio Grande do Norte são topônimos, nomes próprios geográficos, cuja grafia com maiúsculas está adequada ao contexto.",
+            "Correta como resposta ao EXCETO. Outubro é nome comum de mês nesse contexto e deve ser escrito com inicial minúscula; a maiúscula não se justifica nessa frase."
+          ],
+          "explanation": "Na escrita institucional corrente, o Acordo Ortográfico, Base XIX, prevê minúscula para nomes de meses e dias da semana; gentílicos comuns também não exigem maiúscula. Nomes próprios geográficos conservam maiúsculas. Assim, outubro deve ter inicial minúscula nesse contexto.",
+          "notaEditorial": "Análise gramatical e semântica individual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-POR-08-001-04",
+          "optionComments": [
+            "Incorreta como resposta ao EXCETO. Ca-fé tem a última sílaba tônica, fé; a classificação oxítona está correta, por isso não atende ao comando EXCETO.",
+            "Incorreta como resposta ao EXCETO. Lâm-pa-da tem tonicidade na antepenúltima sílaba, lâm; portanto a classificação proparoxítona é adequada.",
+            "Incorreta como resposta ao EXCETO. Mé-di-co tem a primeira de três sílabas como tônica, portanto é proparoxítona e não constitui a classificação incorreta solicitada.",
+            "Correta como resposta ao EXCETO. Lá-pis tem tonicidade na penúltima sílaba, lá; é paroxítona, não oxítona, e essa é a classificação inadequada pedida."
+          ],
+          "notaEditorial": "Análise gramatical e semântica individual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-POR-08-002-01",
+          "optionComments": [
+            "Correta. Caju e café têm tonicidade final, mas apenas café termina em e tônico abrangido pela regra geral de acentuação das oxítonas.",
+            "Incorreta. Ser oxítona não torna toda palavra graficamente acentuada; o critério considera também a terminação, que em caju é u."
+          ],
+          "explanation": "As duas palavras são oxítonas porque a última sílaba é tônica: ca-ju e ca-fé. Pela regra geral de acentuação das oxítonas, terminações em a, e, o, seguidas ou não de s, e em em/ens, recebem acento conforme o caso. Caju termina em u e não se enquadra nessa regra.",
+          "notaEditorial": "Análise gramatical e semântica individual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-POR-08-004-01",
+          "optionComments": [
+            "Correta. As quatro grafias estão corretas: ideia e joia seguem a regra dos ditongos em paroxítonas; voo e leem seguem a supressão dos circunflexos.",
+            "Incorreta. Restaurar os acentos de idéia, jóia, vôo ou lêem não corresponde à ortografia brasileira vigente nesses vocábulos."
+          ],
+          "explanation": "Pela Base IX do Acordo Ortográfico, os ditongos abertos ei e oi em palavras paroxítonas como ideia e joia perderam o acento. Também foram suprimidos os circunflexos nas formas voo e leem, relativos às sequências oo e ee previstas na regra.",
+          "notaEditorial": "Análise gramatical e semântica individual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-POR-11-001-01",
+          "optionComments": [
+            "Correta. O pronome o equivale ao participante convidado, complementando diretamente o verbo convidou; a comissão é o sujeito que realiza a ação.",
+            "Incorreta. O elemento o não determina um substantivo, como faria um artigo, nem exerce função de sujeito; representa o complemento direto do verbo."
+          ],
+          "explanation": "Na construção convidar alguém para uma reunião, o verbo convidar seleciona objeto direto que representa a pessoa convidada. O pronome pessoal oblíquo átono o substitui esse complemento, sem preposição obrigatória, e retoma um referente masculino singular recuperável pelo contexto.",
+          "notaEditorial": "Análise gramatical e semântica individual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-POR-11-002-01",
+          "optionComments": [
+            "Correta. Cujas está no feminino plural porque acompanha análises, o termo possuído; a pesquisadora é o antecedente que identifica a possuidora.",
+            "Incorreta. Concordar com pesquisadora produziria cuja, inadequado diante do plural análises; o relativo cujo flexiona-se segundo o nome seguinte."
+          ],
+          "explanation": "O pronome relativo cujo estabelece uma relação de posse entre o antecedente, pesquisadora, e o substantivo seguinte, análises. Sua flexão de gênero e número acompanha o termo possuído, não o antecedente. Assim, cujas é feminino plural, concordando com análises.",
+          "notaEditorial": "Análise gramatical e semântica individual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-POR-11-004-01",
+          "optionComments": [
+            "Correta. Isso recupera o fato completo de o prazo ter terminado ontem, funcionando como elemento anafórico e sujeito de exigiu.",
+            "Incorreta. A retomada não precisa limitar-se a um substantivo: um demonstrativo neutro pode recuperar um acontecimento ou uma proposição inteira."
+          ],
+          "explanation": "A anáfora consiste na retomada de uma informação anteriormente apresentada. No exemplo, isso é pronome demonstrativo neutro que recupera a proposição inteira de que o prazo terminou ontem. Essa retomada evita repetição e estabelece coesão entre as frases.",
+          "notaEditorial": "Análise gramatical e semântica individual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-POR-12-001-01",
+          "optionComments": [
+            "Correta. A forma começa está no presente do indicativo, enquanto amanhã estabelece referência futura para o evento programado da inscrição.",
+            "Incorreta. Não há obrigação de usar começará para indicar futuro; o presente associado a um marcador temporal pode expressar programação futura."
+          ],
+          "explanation": "O presente do indicativo não se limita ao instante da enunciação. Com marcador temporal futuro e contexto de programação, pode ter valor prospectivo. Em “A inscrição começa amanhã”, a flexão começa permanece no presente, mas o evento é situado no futuro por amanhã.",
+          "notaEditorial": "Análise gramatical e semântica individual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-POR-12-003-01",
+          "optionComments": [
+            "Correta. Os editais recebe a ação de publicar e funciona como sujeito paciente; por isso publicaram concorda no plural, como na passiva analítica.",
+            "Incorreta. Não se trata de índice de indeterminação do sujeito: publicar é transitivo direto nesse emprego, permitindo a passiva sintética e a concordância plural."
+          ],
+          "explanation": "Na construção com verbo transitivo direto publicar e se apassivador, os editais é sujeito paciente plural. A paráfrase os editais foram publicados conserva o sentido. Por concordância com o núcleo plural editais, o verbo da passiva sintética fica no plural: publicaram-se.",
+          "notaEditorial": "Análise gramatical e semântica individual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-POR-12-004-01",
+          "optionComments": [
+            "Correta. Foram é auxiliar ser no pretérito perfeito, e conferidos é particípio masculino plural, concordando com o sujeito paciente documentos.",
+            "Incorreta. A sequência não está na voz ativa: documentos recebe a ação e a construção ser mais particípio constitui a passiva analítica nesse contexto."
+          ],
+          "explanation": "A voz passiva analítica é formada pelo auxiliar ser, flexionado em tempo, modo e número, seguido do particípio do verbo principal. Em foram conferidos, foram é forma de ser e conferidos concorda com documentos, sujeito paciente que recebe a ação.",
+          "notaEditorial": "Análise gramatical e semântica individual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-POR-09-003-01",
+          "optionComments": [
+            "Correta. Guarda e chuva conservam sua estrutura reconhecível no composto guarda-chuva, característica da composição por justaposição.",
+            "Incorreta. A presença de hífen não indica aglutinação; esta envolve fusão com alteração formal das bases, o que não ocorre no exemplo apresentado."
+          ],
+          "explanation": "Composição por justaposição reúne duas ou mais bases sem perda relevante de sua identidade formal ou alteração fonética que caracterize aglutinação. Em guarda-chuva, as bases guarda e chuva permanecem reconhecíveis; o hífen é sinal ortográfico do composto, não critério isolado de classificação.",
+          "notaEditorial": "Análise gramatical e semântica individual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-POR-09-005-01",
+          "optionComments": [
+            "Correta. Em reler, o prefixo re- indica repetição da ação de ler, produzindo o sentido de ler novamente.",
+            "Incorreta. Negar o valor reiterativo nesse exemplo contraria a relação semântica entre ler e reler; não se trata de composição de duas bases independentes."
+          ],
+          "explanation": "A prefixação é processo de derivação que acrescenta um prefixo à base lexical, modificando seu significado. Em reler, re- antecede o verbo ler e assume valor reiterativo: ler novamente. Essa interpretação depende do vocábulo, não de atribuir ao prefixo um único sentido universal.",
+          "notaEditorial": "Análise gramatical e semântica individual; gabarito e campos não sinalizados preservados."
+        }
+      ]
     }
   ]
 }
