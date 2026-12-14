@@ -7949,6 +7949,288 @@
           "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-056",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-22-004-03",
+          "optionComments": [
+            "Incorreta. I é verdadeira pelo art. 197, que reconhece relevância pública das ações e serviços de saúde; II é verdadeira e III contraria a integralidade.",
+            "Incorreta. I e II são verdadeiras: ações de saúde têm relevância pública e entidades filantrópicas e sem fins lucrativos têm preferência na participação complementar.",
+            "Correta. I decorre do art. 197 e II do art. 199, § 1º; III é falsa porque a prioridade preventiva não elimina os serviços assistenciais.",
+            "Incorreta. I é verdadeira e III falsa, porém II também é verdadeira: a Constituição estabelece preferência às entidades filantrópicas e sem fins lucrativos na participação complementar."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-22-004-04",
+          "optionComments": [
+            "Correta. O art. 198, II, estabelece atendimento integral, com prioridade para atividades preventivas, sem prejuízo dos serviços assistenciais, preservando a dimensão curativa.",
+            "Incorreta. O acesso à saúde é universal e igualitário nos termos do art. 196, independentemente de contribuição prévia ao regime previdenciário.",
+            "Incorreta. A participação privada no SUS é complementar nas condições constitucionais; não existe exclusividade privada para a prestação dos serviços curativos.",
+            "Incorreta. A prioridade preventiva orienta a organização dos serviços, mas o próprio art. 198, II, proíbe interpretá-la como exclusão da assistência."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-22-005-01",
+          "optionComments": [
+            "Incorreta. O art. 203 assegura assistência social a quem dela necessitar, independentemente de contribuição à seguridade social, distinguindo-a da previdência contributiva.",
+            "Correta. A assistência social possui caráter não contributivo; o acesso depende dos requisitos próprios da prestação, não de recolhimentos previdenciários anteriores."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-22-005-03",
+          "optionComments": [
+            "Incorreta. II é falsa porque assistência social não se confunde com aposentadoria previdenciária; I e III correspondem aos arts. 201 e 203.",
+            "Incorreta. I é verdadeira pelo equilíbrio financeiro e atuarial exigido do RGPS, mas III também: a proteção à família é objetivo da assistência social.",
+            "Incorreta. I e III são verdadeiras, mas II confunde prestações assistenciais não contributivas com benefícios previdenciários, que possuem disciplina constitucional distinta.",
+            "Correta. I decorre do art. 201 e III do art. 203, I; II é falsa porque nem toda prestação assistencial possui natureza de aposentadoria."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-22-006-03",
+          "optionComments": [
+            "Correta. I corresponde ao art. 217, II ao art. 216 e III é falsa porque o mínimo municipal de aplicação em educação é vinte e cinco por cento.",
+            "Incorreta. I e II são verdadeiras, mas III confunde o mínimo de dezoito por cento da União com o mínimo de vinte e cinco por cento dos Municípios.",
+            "Incorreta. I é verdadeira porque o Estado fomenta práticas desportivas formais e não formais; III é falsa pelo percentual municipal do art. 212.",
+            "Incorreta. II também é verdadeira, pois o patrimônio cultural abrange bens materiais e imateriais; III contraria o mínimo municipal de vinte e cinco por cento."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-22-007-03",
+          "optionComments": [
+            "Incorreta. II é verdadeira pelo art. 225, § 2º, mas I também: a obrigação de reparar o dano independe das sanções penais e administrativas.",
+            "Incorreta. I está correta, porém II também: a exploração mineral implica obrigação de recuperar o meio ambiente degradado, conforme solução técnica exigida pelo órgão competente.",
+            "Correta. I corresponde ao art. 225, § 3º, e II ao § 2º; III é falsa porque pessoas físicas e jurídicas podem sofrer sanções.",
+            "Incorreta. I e II são verdadeiras, mas III restringe indevidamente a responsabilização, pois o § 3º inclui expressamente pessoas físicas e jurídicas."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-22-008-01",
+          "optionComments": [
+            "Incorreta. O art. 227 atribui o dever de assegurar direitos com absoluta prioridade à família, à sociedade e ao Estado, não exclusivamente aos pais.",
+            "Correta. A responsabilidade pela proteção integral de crianças e adolescentes é compartilhada constitucionalmente entre família, sociedade e Estado, conforme o art. 227."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-22-008-03",
+          "optionComments": [
+            "Incorreta. I e II são verdadeiras, mas III contraria o art. 229, que atribui aos filhos maiores o dever de ajudar e amparar os pais nas situações previstas.",
+            "Incorreta. I é verdadeira porque o art. 231 atribui à União a demarcação das terras tradicionalmente ocupadas pelos indígenas, além de protegê-las.",
+            "Incorreta. II é verdadeira: o art. 230, § 2º, assegura gratuidade dos transportes coletivos urbanos aos maiores de sessenta e cinco anos.",
+            "Correta. I corresponde ao art. 231 e II ao art. 230, § 2º; III é falsa porque o art. 229 prevê o dever dos filhos maiores de amparar os pais."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-03-001-01",
+          "optionComments": [
+            "Correta. O pluralismo político integra expressamente os fundamentos da República Federativa do Brasil, nos termos do inciso V do art. 1º da Constituição.",
+            "Incorreta. O pluralismo político não é apenas objetivo programático ou princípio internacional; constitui fundamento constitucional expresso da República no art. 1º, V."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-03-001-03",
+          "optionComments": [
+            "Incorreta. A prevalência dos direitos humanos está corretamente associada às relações internacionais, mas redução das desigualdades é objetivo e dignidade é fundamento.",
+            "Correta. A dignidade da pessoa humana integra o art. 1º, III; redução das desigualdades, o art. 3º, III; prevalência dos direitos humanos, o art. 4º, II.",
+            "Incorreta. A prevalência dos direitos humanos é princípio internacional, não fundamento do art. 1º; dignidade é fundamento e redução das desigualdades é objetivo.",
+            "Incorreta. A dignidade está corretamente associada ao fundamento, mas prevalência dos direitos humanos é princípio internacional e redução das desigualdades é objetivo constitucional."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-03-002-01",
+          "optionComments": [
+            "Correta. O art. 1º, parágrafo único, estabelece que todo poder emana do povo, exercido mediante representantes eleitos ou diretamente, nos termos constitucionais.",
+            "Incorreta. A soberania popular não se restringe à representação eletiva; a Constituição admite exercício direto, como plebiscito, referendo e iniciativa popular."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-03-003-01",
+          "optionComments": [
+            "Incorreta. A separação dos Poderes não impõe exclusividade funcional absoluta; a Constituição admite funções atípicas e mecanismos recíprocos de controle entre Poderes independentes.",
+            "Correta. Além de suas funções típicas, os Poderes exercem atribuições atípicas constitucionalmente previstas, sem que isso elimine sua independência e harmonia."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-03-003-02",
+          "optionComments": [
+            "Correta. Legislativo exerce tipicamente legislação e fiscalização; Executivo, administração governamental; Judiciário, jurisdição, sem excluir atribuições atípicas previstas na Constituição.",
+            "Incorreta. A jurisdição foi associada corretamente ao Judiciário, mas a administração governamental é típica do Executivo e legislar e fiscalizar do Legislativo.",
+            "Incorreta. A administração governamental corresponde ao Executivo, porém legislar e fiscalizar são funções típicas do Legislativo e jurisdição é função típica do Judiciário.",
+            "Incorreta. O Legislativo foi corretamente associado à legislação e fiscalização, mas a alternativa inverte as funções típicas de administração governamental e jurisdição."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-03-003-03",
+          "optionComments": [
+            "Incorreta. Aquisição de equipamentos e seleção de servidores são atividades administrativas instrumentais, distintas do julgamento de conflitos característico da função jurisdicional típica.",
+            "Incorreta. O tribunal exerce autonomia administrativa e financeira, conforme art. 99, e não se subordina hierarquicamente ao Executivo na gestão de seu quadro.",
+            "Incorreta. A realização de concurso não caracteriza função legislativa típica, mas exercício administrativo de seleção de pessoal para o funcionamento do tribunal.",
+            "Correta. A gestão de equipamentos e pessoal configura função administrativa atípica do Judiciário, amparada por sua autonomia e competências previstas nos arts. 96 e 99."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-03-003-04",
+          "optionComments": [
+            "Incorreta. III é verdadeira pela competência presidencial de editar medidas provisórias, mas I é falsa porque harmonia entre Poderes não significa subordinação hierárquica.",
+            "Incorreta. I contraria o art. 2º, que estabelece Poderes independentes e harmônicos; II e III são verdadeiras pela existência de controles recíprocos e funções atípicas.",
+            "Correta. II expressa o sistema de freios e contrapesos e III a atuação normativa excepcional do Executivo; I é falsa porque não há hierarquia geral entre Poderes.",
+            "Incorreta. II é verdadeira, mas I contraria a independência constitucional dos Poderes e III também é verdadeira pela previsão de medidas provisórias no art. 62."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-057",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-03-004-01",
+          "optionComments": [
+            "Correta. O art. 3º, III, estabelece como objetivo fundamental erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais.",
+            "Incorreta. A redução das desigualdades sociais e regionais pertence ao catálogo dos objetivos fundamentais, não sendo mera diretriz administrativa sem previsão constitucional."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-03-005-01",
+          "optionComments": [
+            "Incorreta. A concessão de asilo político consta do art. 4º, X, como princípio das relações internacionais, e não do rol dos fundamentos do art. 1º.",
+            "Correta. A classificação constitucional distingue os fundamentos internos da República do princípio internacional de concessão de asilo político, expressamente previsto no art. 4º."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-03-005-02",
+          "optionComments": [
+            "Incorreta. O parágrafo único do art. 4º orienta especificamente a integração dos povos da América Latina, sem mencionar a Europa como região destinatária.",
+            "Incorreta. A orientação constitucional não se dirige indistintamente a todos os povos do planeta; identifica expressamente os povos latino-americanos para a integração prevista.",
+            "Correta. O art. 4º, parágrafo único, prevê integração econômica, política, social e cultural dos povos da América Latina, visando a formação de uma comunidade latino-americana.",
+            "Incorreta. A América do Sul não esgota o universo latino-americano, que também inclui países de outras regiões; a Constituição utiliza expressamente América Latina."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-03-005-04",
+          "optionComments": [
+            "Correta. A mediação busca resolver divergências sem recurso à força, correspondendo diretamente à solução pacífica dos conflitos prevista no art. 4º, VII.",
+            "Incorreta. A intervenção obrigatória não constitui princípio constitucional das relações internacionais; o art. 4º estabelece a não intervenção e a solução pacífica dos conflitos.",
+            "Incorreta. A cidadania é fundamento da República previsto no art. 1º, II, mas não identifica diretamente o método diplomático de mediação entre países.",
+            "Incorreta. A erradicação da pobreza é objetivo fundamental do art. 3º, III, distinto do princípio internacional que orienta a resolução pacífica de conflitos."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-03-006-02",
+          "optionComments": [
+            "Incorreta. Federação foi corretamente identificada como forma de Estado, mas República é forma de governo e presidencialismo é sistema de governo.",
+            "Correta. Federação descreve a organização territorial do poder estatal; República identifica a forma de governo; presidencialismo caracteriza a relação institucional entre Executivo e Legislativo.",
+            "Incorreta. Presidencialismo foi corretamente associado ao sistema de governo, mas federação é forma de Estado e República é forma de governo, não o inverso.",
+            "Incorreta. República foi corretamente classificada como forma de governo, mas federação é forma de Estado e presidencialismo é sistema de governo."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-21-001-03",
+          "optionComments": [
+            "Incorreta. II e III são verdadeiras, mas I é falsa porque o decreto de estado de defesa é submetido posteriormente ao Congresso, não precedido de autorização.",
+            "Correta. O art. 136 exige locais restritos e determinados e oitiva dos dois Conselhos; a apreciação congressual do decreto ocorre posteriormente, nos termos do § 4º.",
+            "Incorreta. II é verdadeira, mas I confunde estado de defesa com estado de sítio, que exige autorização prévia do Congresso; III também é verdadeira.",
+            "Incorreta. III está correta, porém II também: a decretação do estado de defesa deve delimitar os locais abrangidos pela medida excepcional."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-21-002-03",
+          "optionComments": [
+            "Correta. I decorre do art. 137, I, e II do art. 138, § 1º; III é falsa porque o Congresso permanece em funcionamento durante o estado de sítio.",
+            "Incorreta. I é verdadeira: a comprovação da ineficácia da medida tomada durante o estado de defesa constitui hipótese constitucional de pedido de estado de sítio.",
+            "Incorreta. I e II são verdadeiras, pois ineficácia da defesa pode fundamentar o sítio e, em caso de guerra, sua duração acompanha a persistência da situação.",
+            "Incorreta. I é verdadeira e III falsa: a Constituição prevê funcionamento do Congresso durante as medidas coercitivas, preservando o controle parlamentar."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-21-003-01",
+          "optionComments": [
+            "Incorreta. O art. 141 determina que a cessação das medidas excepcionais não afasta a responsabilidade pelos ilícitos cometidos por seus executores ou agentes.",
+            "Correta. Encerrar o estado de defesa restabelece a normalidade das restrições excepcionais, mas não extingue a responsabilidade por condutas ilícitas praticadas durante sua execução."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-21-003-03",
+          "optionComments": [
+            "Incorreta. III é verdadeira, mas II também: o art. 136, § 3º, IV, veda expressamente a incomunicabilidade do preso durante o estado de defesa.",
+            "Incorreta. II e III são verdadeiras, mas I contraria o art. 141, parágrafo único, que exige relato presidencial das medidas ao Congresso após a cessação.",
+            "Correta. II decorre da vedação de incomunicabilidade e III da rejeição congressual do decreto; I é falsa pelo dever presidencial de prestar informações.",
+            "Incorreta. II é verdadeira, mas I é falsa porque o Presidente deve prestar informações sobre as medidas; III também é verdadeira pela competência de controle parlamentar."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-21-004-04",
+          "optionComments": [
+            "Incorreta. Solicitação de particular não legitima substituição de decisões dos Poderes pelas Forças Armadas, cuja atuação está submetida às competências constitucionais.",
+            "Correta. O STF, na ADI 6457, afastou a interpretação do art. 142 como poder moderador; militares não podem substituir decisões dos Poderes por discordância.",
+            "Incorreta. Conflitos políticos não impõem atuação militar obrigatória; as atribuições das Forças Armadas são delimitadas constitucionalmente e não incluem arbitragem entre Poderes.",
+            "Incorreta. A hierarquia militar regula a organização das Forças Armadas, não cria superioridade sobre Legislativo, Executivo ou Judiciário em suas funções constitucionais."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-21-005-01",
+          "optionComments": [
+            "Incorreta. A EC 142/2026 revogou expressamente o inciso III do caput e o § 3º do art. 144, relativos à polícia ferroviária federal.",
+            "Correta. O texto anterior sobre polícia ferroviária federal não foi mantido: o art. 5º da EC 142 revogou expressamente esses dispositivos."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-21-005-03",
+          "optionComments": [
+            "Incorreta. I é falsa porque a polícia rodoviária federal conserva atribuições sobre rodovias federais; II e III correspondem aos novos sistemas previstos na Constituição.",
+            "Correta. II corresponde ao Sistema de Políticas Penais do art. 144-B e III ao Sistema Único de Segurança Pública do art. 144-A; I é falsa.",
+            "Incorreta. II e III são verdadeiras, mas I contraria a redação vigente, que preserva atribuições da polícia rodoviária federal e amplia sua disciplina.",
+            "Incorreta. III é verdadeira, porém II também: o art. 144-B institui disciplina constitucional do Sistema de Políticas Penais e de suas finalidades."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-21-006-01",
+          "optionComments": [
+            "Incorreta. O art. 144, § 8º-A, permite aos Municípios constituir polícias municipais de natureza civil, desde que atendidos os requisitos constitucionais, sem imposição universal imediata.",
+            "Correta. A constituição de polícia municipal é faculdade condicionada aos critérios de elegibilidade, integração e formação previstos pela EC 142/2026, não obrigação de todos os Municípios."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-21-006-03",
+          "optionComments": [
+            "Incorreta. I é verdadeira e II falsa, mas III também é verdadeira: o § 8º-A determina natureza civil e organização em carreira das polícias municipais.",
+            "Correta. I decorre da vedação de órgãos municipais com atribuições sobrepostas; II é falsa pelo controle externo do MP; III corresponde à natureza civil e organização em carreira.",
+            "Incorreta. I e III são verdadeiras, mas II contraria o § 8º-B, que submete expressamente guardas e polícias municipais ao controle externo ministerial.",
+            "Incorreta. I é verdadeira pela vedação de sobreposição dentro do mesmo Município; II é falsa pelo § 8º-B e III é verdadeira pelo § 8º-A."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        }
+      ]
     }
   ]
 }
