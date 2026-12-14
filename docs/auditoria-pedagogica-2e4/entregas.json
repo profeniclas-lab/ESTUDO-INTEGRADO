@@ -12546,6 +12546,315 @@
           "notaEditorial": "Revisão individualizada, análise sintática, semântica e textual; gabarito, fundamento e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-086",
+      "disciplina": "pt",
+      "registros": [
+        {
+          "id": "Q-POR-13-001-04",
+          "optionComments": [
+            "Incorreta. 'Com cuidado' é expressão de duas palavras com valor adverbial de modo, não um advérbio simples. 'Rapidamente' é advérbio de modo; as duas primeiras associações estão invertidas.",
+            "Incorreta. 'Com cuidado' indica como se trabalhou, não a intensidade de uma característica. 'Extremamente' modifica o grau de satisfação e não constitui locução adverbial.",
+            "Correta. 'Com cuidado' é locução adverbial de modo (A); 'rapidamente' é advérbio de modo (B); 'extremamente' intensifica o adjetivo 'satisfeito' (C). Distinguem-se forma e valor semântico.",
+            "Incorreta. A primeira associação está correta. Entretanto 'rapidamente' indica modo de responder, e 'extremamente' indica grau de satisfação; B e C foram trocados."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-13-002-02",
+          "optionComments": [
+            "Incorreta. A preposição de introduz o ponto de partida, Mossoró; para introduz o ponto de chegada, Natal. A alternativa inverte as duas relações espaciais.",
+            "Correta. Com o verbo de movimento 'veio', 'de Mossoró' informa a origem do deslocamento e 'para Natal' indica seu destino. As preposições articulam partida e chegada.",
+            "Incorreta. Nenhuma expressão informa o veículo utilizado ou quem acompanhou a servidora. Ambas situam espacialmente o percurso, uma como origem e outra como destino.",
+            "Incorreta. Embora para possa indicar finalidade em outros contextos, aqui introduz uma cidade de destino. De não expressa posse, pois indica a origem do movimento."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-13-002-03",
+          "optionComments": [
+            "Incorreta. 'De ônibus' indica o meio de transporte, não o tema de uma discussão. 'Sobre o edital' designa o assunto; a finalidade do estudo é corretamente identificada.",
+            "Incorreta. O primeiro segmento está correto, mas 'sobre o edital' informa o assunto discutido, não o objetivo pretendido. 'Para a prova' indica finalidade, não tema.",
+            "Correta. 'De ônibus' identifica o meio (C); 'sobre o edital' delimita o assunto (A); 'para a prova' exprime a finalidade do estudo (B). A relação depende da construção.",
+            "Incorreta. A primeira expressão informa como se realizou a viagem, não para quê. A última expressa o objetivo do estudo e não o instrumento empregado."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-13-002-04",
+          "optionComments": [
+            "Incorreta como resposta ao EXCETO. 'De Ana' pode indicar que Ana produziu o relatório ou que o documento lhe pertence, conforme o contexto. A relação de autoria ou posse é possível.",
+            "Incorreta como resposta ao EXCETO. 'Até a entrada' delimita o ponto final do percurso. A preposição estabelece limite espacial associado ao verbo de movimento, análise adequada ao contexto.",
+            "Incorreta como resposta ao EXCETO. 'Com lápis' identifica o objeto utilizado para escrever. A relação instrumental é diferente de companhia, ainda que ambas possam ser introduzidas por com.",
+            "Correta como resposta ao EXCETO. 'De madrugada' é locução adverbial temporal: informa quando a pessoa saiu. Não apresenta motivo da saída; atribuir obrigatoriamente valor causal é incorreto."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-13-003-02",
+          "optionComments": [
+            "Incorreta. 'Contudo' estabelece oposição ou quebra de expectativa. A interrupção das inscrições decorre do fim do prazo, e não representa oposição à informação precedente.",
+            "Incorreta. 'Ou' apresenta alternância entre possibilidades. Os segmentos descrevem acontecimentos encadeados como premissa e conclusão, não uma escolha entre situações.",
+            "Correta. 'Portanto' explicita uma conclusão: tendo terminado o prazo, o sistema deixou de aceitar inscrições. Preserva a relação inferencial de consequência entre os segmentos.",
+            "Incorreta. 'Mas' introduz contraste adversativo. Não há oposição entre prazo encerrado e bloqueio de novas inscrições; o segundo fato é apresentado como resultado do primeiro."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-13-003-03",
+          "optionComments": [
+            "Incorreta. III é falsa: 'mas' contrapõe o esforço de estudar ao resultado desfavorável, contrariando uma expectativa de aprovação. II também é verdadeira pelo valor conclusivo de pois.",
+            "Incorreta. III é falsa porque 'mas' estabelece contraste, não simples adição. I também é verdadeira: a existência da prova justifica a orientação imperativa de estudar.",
+            "Incorreta. III invalida o conjunto: o conector adversativo marca oposição entre estudo e não aprovação. Os dois empregos de pois devem ser distinguidos conforme posição e contexto.",
+            "Correta. I apresenta uma justificativa para a ordem 'estude'. II emprega pois intercalado, após o verbo, com sentido de portanto. III é falsa porque mas marca contraste."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-13-003-04",
+          "optionComments": [
+            "Correta. E pode coordenar termos por adição; portanto introduz conclusão; mas é adversativa, não alternativa; ou pode indicar alternância. A sequência é V,V,F,V.",
+            "Incorreta. II é verdadeira porque portanto indica conclusão derivada de informação anterior. III é falsa: mas estabelece contraste, e não escolha entre possibilidades.",
+            "Incorreta. I é verdadeira: em 'livros e cadernos', e coordena dois termos por adição. Seu possível uso contextual com outros valores não elimina essa função prototípica.",
+            "Incorreta. III é falsa porque mas é adversativa. IV é verdadeira porque ou pode coordenar possibilidades alternativas, como 'hoje ou amanhã'."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-13-004-01",
+          "optionComments": [
+            "Incorreta. Embora introduz oração subordinada adverbial concessiva. A lentidão poderia dificultar o atendimento, mas não explica causalmente sua continuidade; estabelece quebra de expectativa.",
+            "Correta. A afirmação está errada: a lentidão é obstáculo insuficiente para impedir o atendimento. A relação concessiva pode ser parafraseada por 'apesar de o sistema estar lento'."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-13-004-02",
+          "optionComments": [
+            "Incorreta. A apresentação dos documentos é hipótese, não fato já comprovado. O futuro do subjuntivo 'forem apresentados' integra a construção condicional introduzida por se.",
+            "Incorreta. A concessão apresenta obstáculo que não impede a ação principal. Aqui a apresentação dos documentos é requisito hipotético para iniciar a análise, não obstáculo superado.",
+            "Incorreta. A oração introduzida por se estabelece a condição, enquanto a oração principal anuncia o resultado correspondente. O texto não declara consequência inevitável independentemente do requisito.",
+            "Correta. A conjunção se introduz condição: o início da análise amanhã está vinculado à apresentação dos documentos hoje. A oração subordinada adverbial tem valor condicional."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-13-004-03",
+          "optionComments": [
+            "Correta. Embora indica concessão (B), porque apresenta causa do adiamento (A), e para que expressa a finalidade de avisar previamente (C). A sequência mantém os três nexos semânticos.",
+            "Incorreta. A chuva no primeiro período é obstáculo que não impede a visita; não é causa de sua realização. No segundo, a chuva motiva o adiamento, portanto A e B estão invertidos.",
+            "Incorreta. A primeira associação está correta. O segundo período indica motivo efetivo do adiamento, não finalidade; o terceiro apresenta um objetivo pretendido, não causa já ocorrida.",
+            "Incorreta. O primeiro período não expressa finalidade: a visita acontecerá apesar da chuva. O terceiro indica objetivo de possibilitar participação, não concessão."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-13-005-03",
+          "optionComments": [
+            "Incorreta. III é falsa: 'até a praça' delimita espaço, enquanto 'até a diretora veio' inclui um participante, possivelmente inesperado. II também é verdadeira, pois só pode significar desacompanhada.",
+            "Correta. I é verdadeira: só focaliza Clara e exclui outros participantes. II é verdadeira: como predicativo, só pode significar desacompanhada. III é falsa porque até assume valores distintos conforme o contexto.",
+            "Incorreta. III é falsa porque a segunda ocorrência de até não delimita percurso, mas acrescenta a diretora ao conjunto de pessoas que vieram. I também é verdadeira pelo valor restritivo de só.",
+            "Incorreta. III invalida o conjunto: até pode funcionar como preposição de limite espacial ou palavra de inclusão. O mesmo vocábulo não mantém obrigatoriamente o mesmo valor semântico em todas as construções."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-13-005-04",
+          "optionComments": [
+            "Incorreta. II é verdadeira: 'até a sala' identifica o limite espacial do percurso. III é falsa porque só restringe o conjunto de respondentes aos técnicos, não caracteriza sua companhia.",
+            "Incorreta. I é verdadeira: psiu pode ser interjeição empregada para chamar a atenção do interlocutor. Seu valor depende da situação comunicativa, podendo também pedir silêncio.",
+            "Correta. Psiu pode chamar atenção (I); até indica limite espacial em II; só restringe o grupo, não significa desacompanhados (III falsa); até pode incluir a gerente (IV). V,V,F,V.",
+            "Incorreta. III é falsa: 'só os técnicos' equivale a 'apenas os técnicos'. IV é verdadeira, pois até focaliza a inclusão da gerente, eventualmente com efeito de surpresa."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-10-001-02",
+          "optionComments": [
+            "Correta. Equipe é substantivo comum coletivo: designa um grupo de pessoas considerado como unidade. O núcleo singular pode nomear uma pluralidade de integrantes sem assumir forma plural.",
+            "Incorreta. Examinou é forma verbal do pretérito perfeito do indicativo, terceira pessoa do singular. Expressa a ação realizada pelo sujeito equipe, e não nomeia um grupo de pessoas.",
+            "Incorreta. O vocábulo a antes de correspondência é artigo definido feminino singular, determinante do substantivo. Não possui conteúdo lexical de conjunto de pessoas.",
+            "Incorreta. Correspondência nomeia mensagens ou a atividade de corresponder-se, podendo designar conjunto de documentos. Entretanto não é o coletivo de pessoas solicitado, função desempenhada por equipe."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-10-001-03",
+          "optionComments": [
+            "Incorreta. I é verdadeira, mas II também: coragem nomeia uma qualidade ou disposição, sendo substantivo abstrato. A classificação não depende de o referente ser materialmente perceptível.",
+            "Incorreta. II é verdadeira, porém III é falsa: guarda-chuva reúne duas bases lexicais, guarda e chuva. Além disso, Natal é substantivo próprio quando individualiza a cidade.",
+            "Correta. Natal individualiza um lugar específico (I); coragem nomeia qualidade abstrata (II); guarda-chuva é composto por duas bases lexicais, independentemente de sua apresentação gráfica (III falsa).",
+            "Incorreta. III é falsa: a composição morfológica de guarda-chuva resulta da combinação de bases, não da contagem de espaços na escrita. I e II são classificações adequadas.",
+            "Incorreta. III é falsa porque guarda-chuva é substantivo composto. I e II, omitidas pela alternativa, são verdadeiras pelos critérios de individualização e natureza do significado."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-10-002-02",
+          "optionComments": [
+            "Incorreta. O artigo definido e a expressão 'mencionado ontem' pressupõem um referente recuperável no contexto anterior. Não apresentam um documento ainda não identificado.",
+            "Correta. O artigo indefinido um introduz um documento que satisfaça a característica temática, sem pressupor que o interlocutor já saiba qual documento específico está sendo referido.",
+            "Incorreta. Aquele é pronome demonstrativo que identifica um referente em relação ao contexto, reforçado por 'já arquivado'. A escolha pressupõe um documento particular, não indeterminado.",
+            "Incorreta. Este é demonstrativo que aponta para um referente próximo ou apresentado no momento da fala. 'Que estou mostrando' torna a identificação ainda mais explícita."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-087",
+      "disciplina": "pt",
+      "registros": [
+        {
+          "id": "Q-POR-10-002-04",
+          "optionComments": [
+            "Incorreta como resposta ao EXCETO. O artigo indefinido um introduz um participante novo no discurso. Nesse contexto, o leitor ainda não dispõe de referência anterior que identifique o fiscal.",
+            "Incorreta como resposta ao EXCETO. O artigo definido o recupera o fiscal introduzido no primeiro período. Essa retomada anafórica contribui para a continuidade referencial entre as duas frases.",
+            "Incorreta como resposta ao EXCETO. Os crachás são apresentados por artigo definido plural como conjunto identificável na situação comunicativa, ainda que não tenham sido enumerados previamente.",
+            "Correta como resposta ao EXCETO. O artigo definido sinaliza identificação contextual do referente, não unicidade absoluta na instituição. Outros fiscais podem existir sem interferir na retomada do participante mencionado."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-10-003-03",
+          "optionComments": [
+            "Incorreta. II também é verdadeira: ontem é advérbio temporal que modifica o evento de chegar. I é verdadeira porque de madeira caracteriza o substantivo porta.",
+            "Correta. I identifica uma locução de valor adjetivo ligada a porta; II identifica advérbio temporal ligado ao verbo chegar. III é falsa: rapidamente é advérbio de modo, não adjetivo.",
+            "Incorreta. III é falsa: rapidamente modifica a ação de responder, não um substantivo. I também é verdadeira, pois de madeira especifica a matéria da porta.",
+            "Incorreta. III invalida o conjunto. O sufixo mente forma aqui um advérbio de modo a partir de uma base adjetiva; rapidamente modifica respondeu e não exerce função adjetiva."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-10-003-04",
+          "optionComments": [
+            "Incorreta. Rápida é adjetivo feminino singular que caracteriza o substantivo resposta, com o qual concorda. A qualidade é atribuída ao nome, não diretamente ao verbo satisfez.",
+            "Incorreta. De urgência especifica o tipo de atendimento e integra o sintagma nominal sujeito. Não modifica a ação de concluir expressa na locução verbal passiva.",
+            "Incorreta. Digitais é adjetivo plural que especifica a natureza dos documentos. Integra o grupo nominal sujeito e não informa o modo como ocorreu a chegada.",
+            "Correta. Rapidamente é advérbio de modo invariável, ligado ao verbo respondeu. Informa como a candidata realizou a ação, sem qualificar diretamente um substantivo."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-10-004-02",
+          "optionComments": [
+            "Incorreta. 'A mais longa da série' é superlativo relativo de superioridade, pois destaca um elemento em comparação com os demais de um conjunto delimitado.",
+            "Incorreta. 'Mais longa que a anterior' é comparativo de superioridade: estabelece uma relação explícita de grau entre duas entidades, em vez de intensificar isoladamente uma qualidade.",
+            "Correta. 'Muito longa' é superlativo absoluto analítico: um advérbio de intensidade reforça o adjetivo sem estabelecer comparação explícita com outros elementos.",
+            "Incorreta. Longuíssima é superlativo absoluto sintético, formado mediante sufixo intensificador. Diferentemente da forma analítica, concentra o grau em uma única palavra."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-10-004-03",
+          "optionComments": [
+            "Correta. I é verdadeira: muito intensifica cuidadosa sem comparação. II é verdadeira: a mais cuidadosa do grupo destaca um elemento do conjunto. III é falsa porque diminutivos também podem expressar afeto ou ironia.",
+            "Incorreta. II é verdadeira: a presença do conjunto 'do grupo' delimita a comparação própria do superlativo relativo. III é falsa porque o diminutivo admite efeitos expressivos dependentes do contexto.",
+            "Incorreta. I é verdadeira: a construção com o advérbio muito constitui grau absoluto analítico. III é falsa: formas como livrinho podem expressar avaliação afetiva, depreciação ou ironia, além de tamanho.",
+            "Incorreta. III invalida a sequência: o diminutivo não codifica necessariamente apenas dimensão física. Seu valor pragmático pode ser afetivo ou avaliativo, conforme contexto e intenção comunicativa."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-10-004-04",
+          "optionComments": [
+            "Correta. Mais útil que o anterior compara (1); utilíssimo intensifica por sufixo (3); muito útil intensifica por advérbio (2); o mais útil do conjunto indica grau relativo (4).",
+            "Incorreta. A primeira expressão compara diretamente dois elementos, portanto é comparativo, não superlativo relativo. A última seleciona o grau máximo dentro do conjunto, não uma comparação binária explícita.",
+            "Incorreta. Utilíssimo é forma sintética pela presença do sufixo íssimo. Muito útil é forma analítica pela combinação de advérbio e adjetivo. As categorias 2 e 3 foram invertidas.",
+            "Incorreta. A primeira expressão contém comparação explícita com o anterior; não é grau absoluto. Muito útil, por sua vez, não compara elementos, mas intensifica a qualidade de modo analítico."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-10-005-02",
+          "optionComments": [
+            "Incorreta. Bastante modifica o adjetivo claros com valor de intensidade, devendo permanecer invariável. O plural bastantes não é admitido nessa função adverbial na norma-padrão.",
+            "Correta. Bastante intensifica o adjetivo objetivas e permanece invariável. O feminino plural manifesta-se em instruções e objetivas, que concordam entre si, não no advérbio.",
+            "Incorreta. Bastantes está corretamente flexionado nessa frase, mas funciona como quantificador de solicitações, e não advérbio de intensidade. A questão exige especificamente o emprego adverbial.",
+            "Incorreta. Bastante modifica o grau de atenção expresso por atentas. Como advérbio, não concorda em número com estudantes ou atentas; a forma adequada seria bastante atentas."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-10-005-03",
+          "optionComments": [
+            "Incorreta. II também é verdadeira: muito intensifica o adjetivo urgentes e não sofre flexão. I é verdadeira pelo emprego de muitas como quantificador do substantivo feminino plural.",
+            "Correta. Muitas concorda em gênero e número com solicitações (I); muito intensifica urgentes e é invariável (II); úteis flexiona número, mas é uniforme quanto ao gênero (III falsa).",
+            "Incorreta. III é falsa: útil e úteis são formas comuns aos gêneros masculino e feminino, diferenciadas apenas em número. I também é verdadeira, pois muitas concorda com solicitações.",
+            "Incorreta. III invalida o conjunto: compare documentos úteis e ferramentas úteis. O adjetivo conserva a mesma forma para ambos os gêneros, embora apresente flexão de número."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-10-005-04",
+          "optionComments": [
+            "Incorreta como resposta ao EXCETO. Suficientemente é advérbio invariável que modifica claras. O adjetivo predicativo claras concorda em gênero e número com propostas; a construção respeita a concordância nominal.",
+            "Incorreta como resposta ao EXCETO. Bastante atua como advérbio de intensidade e permanece invariável. Objetivos é adjetivo masculino plural concordante com textos, de modo que a construção está adequada.",
+            "Incorreta como resposta ao EXCETO. Muitas quantifica declarações e concorda no feminino plural. Recebidas é particípio da voz passiva e concorda com o sujeito paciente declarações, portanto a construção está adequada.",
+            "Correta como resposta ao EXCETO. Pareceres é substantivo masculino plural. O artigo, o adjetivo e o particípio devem concordar com esse núcleo: 'Os pareceres atualizados foram anexados'. A frase original viola a concordância."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-14-001-01",
+          "optionComments": [
+            "Correta. Atenção! constitui enunciado comunicativamente autônomo, ainda que não apresente verbo. É frase nominal, mas não oração, pois não possui núcleo verbal expresso.",
+            "Incorreta. A definição proposta é adequada: frase não exige necessariamente verbo, enquanto oração se estrutura em torno de verbo ou locução verbal. Atenção! é exemplo de frase nominal."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-14-001-03",
+          "optionComments": [
+            "Incorreta. I e II são verdadeiras, mas III também: choveu e parou são núcleos verbais de duas orações, uma subordinada temporal e outra principal.",
+            "Incorreta. II e III são verdadeiras, porém I também: Silêncio! é enunciado nominal autônomo, sem verbo, podendo funcionar como pedido ou ordem conforme o contexto.",
+            "Correta. Silêncio! é frase nominal (I); Chegou o documento contém uma oração e constitui período simples (II); Quando choveu introduz oração temporal ligada à principal a equipe parou (III).",
+            "Incorreta. I é verdadeira, mas a alternativa omite II e III. Chegou é único núcleo verbal do segundo exemplo, enquanto choveu e parou constituem duas orações no terceiro."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-14-001-04",
+          "optionComments": [
+            "Incorreta. II é verdadeira porque foi publicado é uma locução verbal passiva, formando uma única oração. III é falsa: acabar e enviaremos constituem núcleos de orações distintas.",
+            "Incorreta. I é verdadeira: Boa sorte! possui autonomia comunicativa sem verbo expresso. Trata-se de frase nominal, não de oração estruturada por núcleo verbal.",
+            "Incorreta. III é falsa: a condição se a inscrição acabar constitui oração subordinada, e enviaremos aviso é a principal. IV é verdadeira porque vai avaliar funciona como locução verbal.",
+            "Correta. Boa sorte! é frase nominal; foi publicado integra uma oração passiva; acabar e enviaremos constituem duas orações; vai avaliar é locução verbal que funciona como unidade. V,V,F,V."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-14-002-02",
+          "optionComments": [
+            "Incorreta. A pluralidade e a presença do quantificador não tornam um sujeito composto; seriam necessários dois ou mais núcleos. Além disso, haver existencial é impessoal, sem sujeito.",
+            "Incorreta. Existir concorda com o sujeito, como em 'Existiam muitos documentos'. Haver com sentido existencial, porém, permanece na terceira pessoa do singular e não possui sujeito.",
+            "Correta. Haver, com sentido de existir, é impessoal e permanece no singular. Na análise tradicional, muitos documentos funciona como objeto direto; sobre a mesa expressa circunstância de lugar.",
+            "Incorreta. Sobre a mesa indica localização espacial dos documentos, não entidade que desempenha função de sujeito. A oração com haver existencial é classificada como oração sem sujeito."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-14-002-03",
+          "optionComments": [
+            "Incorreta. Chegaram concorda com relatórios, sujeito simples posposto, não oculto. Fizemos indica primeira pessoa do plural e permite recuperar nós; as duas primeiras associações estão invertidas.",
+            "Incorreta. A primeira associação está correta, mas fizemos possui sujeito desinencial nós. Havia, no sentido existencial, não admite sujeito; a segunda e a terceira classificações foram trocadas.",
+            "Incorreta. Relatórios é sujeito expresso e posposto de chegaram. Havia solicitações é oração sem sujeito por impessoalidade de haver existencial; apenas a segunda classificação está correta.",
+            "Correta. Relatórios é sujeito simples posposto (C), identificado pela concordância; fizemos tem sujeito oculto nós (A); haver existencial é impessoal, formando oração sem sujeito (B)."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-14-003-02",
+          "optionComments": [
+            "Incorreta. No contexto, permaneceu atua como verbo de ligação, indicando manutenção de estado. O núcleo significativo do predicado é silencioso, não uma ação verbal autônoma.",
+            "Incorreta. O predicado verbo-nominal combina núcleo verbal significativo e predicativo. Aqui permanecer liga o sujeito à característica silencioso, sem constituir núcleo de ação independente.",
+            "Incorreta. A oração possui predicado expresso: permaneceu silencioso, que atribui uma característica ao sujeito o ambiente. A ausência de ação dinâmica não implica ausência de predicado.",
+            "Correta. Permaneceu funciona como verbo de ligação e silencioso como predicativo do sujeito. O núcleo nominal expressa o estado mantido pelo ambiente, caracterizando predicado nominal."
+          ],
+          "notaEditorial": "Revisão individualizada, análise morfológica, sintática e semântica; gabarito, fundamento e demais campos preservados."
+        }
+      ]
     }
   ]
 }
