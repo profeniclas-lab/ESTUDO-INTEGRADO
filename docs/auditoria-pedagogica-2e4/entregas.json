@@ -11325,6 +11325,318 @@
           "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-078",
+      "disciplina": "mat",
+      "registros": [
+        {
+          "id": "Q-MAT-15-003-03",
+          "optionComments": [
+            "Correta. I: Δ=(−3)²−4·2·(−2)=25. II: x=(3±5)/4, produzindo 2 e −1/2. III é falsa: dividir por 2 e multiplicar por a difere de dividir por 2a; para o ramo positivo resulta 8 em vez de 2.",
+            "Incorreta. II é verdadeira: o ramo negativo dá (3−5)/4=−1/2 e o positivo dá 2. III é falsa, pois a multiplicação por a fora do denominador altera o cálculo.",
+            "Incorreta. I é verdadeira: b²=9 e 4ac=−16, portanto Δ=9−(−16)=25. II também é verdadeira; a fórmula exige o denominador inteiro 2a.",
+            "Incorreta. III não é identidade: tomando a=2, o ramo positivo escrito como (3+5)/2×2 vale 8, ao passo que (3+5)/(2×2) vale 2. I e II permanecem verdadeiras."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-15-003-04",
+          "optionComments": [
+            "Incorreta. 3 é raiz, mas 1/2 não: 2(1/2)²−5(1/2)−3=−5. O ramo com sinal negativo fornece −1/2.",
+            "Incorreta. −1/2 é raiz; −3 não, pois 2·9+15−3=30. O ramo positivo de (5±7)/4 fornece 3.",
+            "Correta. Δ=25−4·2·(−3)=49. Aplicando x=(5±7)/4, obtêm-se 3 e −1/2. A fatoração (2x+1)(x−3) confirma ambas.",
+            "Incorreta. Os sinais estão invertidos: −3 produz 30 e 1/2 produz −5 no polinômio. O numerador usa −b=5, não −5."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-17-001-03",
+          "optionComments": [
+            "Incorreta. 54=4+10·5 corresponde à 11ª posição. A 12ª exige mais um incremento de 5.",
+            "Incorreta. 64=4+12·5 corresponde à 13ª posição, pois o primeiro termo já ocupa uma posição antes de qualquer incremento.",
+            "Correta. A sequência é PA de razão 5. Entre o primeiro e o 12º termo há 11 intervalos: a₁₂=4+(12−1)·5=59.",
+            "Incorreta. 49=4+9·5 é o décimo termo. Faltam dois passos de 5 para chegar à posição 12."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-17-002-02",
+          "optionComments": [
+            "Correta. A fórmula aₙ=a₁+(n−1)r dá a₈=6+7·4=34. A contagem começa no termo 6, antes de somar a razão pela primeira vez.",
+            "Incorreta. 38=6+8·4 é o nono termo; para a oitava posição são necessários sete incrementos.",
+            "Incorreta. 30=6+6·4 corresponde ao sétimo termo, um intervalo de razão abaixo do solicitado.",
+            "Incorreta. 26=6+5·4 é o sexto termo. Para obter o oitavo, somam-se ainda dois incrementos de 4."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-17-003-02",
+          "optionComments": [
+            "Incorreta. 90 resulta de multiplicar a média dos extremos, 10, por nove; há dez termos, embora existam nove intervalos.",
+            "Incorreta. 95 não corresponde à soma por pares: cinco pares de extremos somam 20 cada, totalizando 100.",
+            "Correta. A soma de PA é Sₙ=n(a₁+aₙ)/2. Assim S₁₀=10(1+19)/2=100. Os cinco pares simétricos valem 20 cada.",
+            "Incorreta. 190 não corresponde à fórmula de soma: o último termo 19 não é a média dos dez termos. A média correta é (1+19)/2=10."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-17-004-02",
+          "optionComments": [
+            "Incorreta. 54=2·3³ é o quarto termo, porque a potência conta o número de multiplicações após a primeira posição.",
+            "Incorreta. 81=3⁴ é apenas o fator de crescimento. O termo inicial 2 também multiplica esse fator.",
+            "Correta. Em PG, aₙ=a₁qⁿ⁻¹. Logo a₅=2·3⁴=162, após quatro multiplicações por 3.",
+            "Incorreta. 486=2·3⁵ é o sexto termo, pois utiliza cinco multiplicações em vez de quatro."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-17-004-03",
+          "optionComments": [
+            "Incorreta. I é verdadeira: (−2)(−3)=6. II é falsa, porque 6(−3)=−18; III é verdadeira.",
+            "Incorreta. II é falsa: multiplicar 6 por razão negativa produz −18. III é verdadeira, pois (−18)(−3)=54.",
+            "Correta. Os termos sucessivos são −2, 6, −18, 54. A razão negativa alterna os sinais; I e III verdadeiras, II falsa.",
+            "Incorreta. I é verdadeira, pois o produto de dois números negativos é positivo. O terceiro termo é −18 e o quarto é 54."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-17-004-04",
+          "optionComments": [
+            "Incorreta. 16=64(1/2)² corresponde à terceira rodada; a quarta exige mais uma divisão por 2.",
+            "Correta. Cada rodada multiplica a anterior por 1/2, formando PG: 64, 32, 16, 8. Assim a₄=64(1/2)³=8.",
+            "Incorreta. 4=64(1/2)⁴ é o valor da quinta rodada, não da quarta.",
+            "Incorreta. 32=64/2 corresponde à segunda rodada, antes de outras duas reduções pela metade."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-17-005-03",
+          "optionComments": [
+            "Incorreta. 150 é a soma dos dias 2 a 5 (10+20+40+80); omite os cinco materiais do primeiro dia.",
+            "Incorreta. 160 é o próximo termo da PG, ou o dobro de 80, não o total dos cinco dias.",
+            "Correta. A PG tem a₁=5, q=2 e n=5. S₅=5(2⁵−1)/(2−1)=155, conferindo com 5+10+20+40+80.",
+            "Incorreta. 80 é somente a quantidade do quinto dia; o total precisa incorporar as quatro distribuições anteriores."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-02-002-02",
+          "optionComments": [
+            "Incorreta. Duas proposições verdadeiras satisfazem a disjunção inclusiva, mas não a exclusiva, que exige exatamente uma verdade.",
+            "Incorreta. A expressão 'basta uma' corresponde à disjunção inclusiva quando admite ambas verdadeiras. A exclusiva rejeita V,V.",
+            "Correta. Por definição, p⊕q é verdadeira exatamente quando p e q diferem. Na linha V,V há duas verdades, portanto o resultado é falso.",
+            "Incorreta. A tabela-verdade é determinada em todas as quatro linhas: V,V resulta F; não há indeterminação."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-02-002-03",
+          "optionComments": [
+            "Incorreta. III também é verdadeira: p∨q=F para F,F e sua negação ¬F=V. Não se pode marcar a terceira igualdade como falsa.",
+            "Correta. Na linha F,F, a disjunção inclusiva e a exclusiva são ambas falsas; negando a primeira, obtém-se V. As três igualdades são verdadeiras.",
+            "Incorreta. I é verdadeira porque nenhuma das proposições é verdadeira, então F∨F=F. II e III também são verdadeiras.",
+            "Incorreta. II é verdadeira: F⊕F=F porque não existe exatamente uma proposição verdadeira. Logo a segunda afirmação não é falsa."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-02-003-02",
+          "optionComments": [
+            "Incorreta. Com antecedente falso, ¬p∨q é V∨F=V. Assim F,F não torna a condicional material falsa.",
+            "Incorreta. Com p=F e q=V, ¬p∨q=V∨V=V. A condição de falsidade exige antecedente verdadeiro.",
+            "Incorreta. Com p=V e q=V, a promessa expressa pela condicional é satisfeita: ¬p∨q=F∨V=V.",
+            "Correta. A única linha falsa da condicional material é V,F, pois ¬p∨q=F∨F=F: o antecedente ocorre e o consequente não."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-02-003-04",
+          "optionComments": [
+            "Incorreta. Com cadastro reprovado, p=F. A regra p→q não impõe documentação completa quando o antecedente é falso; a linha F,F satisfaz a implicação.",
+            "Incorreta. Cadastro reprovado e documentação completa correspondem a F,V, linha verdadeira da condicional. A regra não garante aprovação quando q ocorre.",
+            "Incorreta. Cadastro aprovado com documentação completa corresponde a V,V; o consequente exigido pelo antecedente está satisfeito.",
+            "Correta. Cadastro aprovado e documentação incompleta dão p=V,q=F, única linha falsa de p→q. A documentação necessária não está presente."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-02-004-02",
+          "optionComments": [
+            "Incorreta. A conjunção das duas implicações está correta, mas a bicondicional é falsa quando os valores diferem; exige igualdade de valores.",
+            "Correta. p↔q vale V nas linhas V,V e F,F. Equivale a (p→q)∧(q→p), pois ambas as direções devem ser verdadeiras.",
+            "Incorreta. Valores iguais estão corretos, mas a disjunção das implicações é sempre verdadeira: em V,F, uma direção é falsa e a outra verdadeira. É necessária a conjunção.",
+            "Incorreta. p∨q é verdadeira em V,F e F,V e falsa em F,F, contrariando a tabela da bicondicional, que exige valores iguais."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-02-004-04",
+          "optionComments": [
+            "Incorreta. Com p para senha válida e q para token ativo, p→q exige token quando há senha válida, mas não garante senha válida quando o token está ativo.",
+            "Incorreta. q→p garante senha válida a partir do token, porém admite p=V,q=F. Essa situação viola a outra direção exigida pelo 'se e somente se'.",
+            "Correta. A expressão 'se e somente se' é bicondicional: (p→q)∧(q→p), exigindo que senha e token tenham o mesmo valor lógico.",
+            "Incorreta. A disjunção p∨q permite uma verdade isolada e exclui F,F; a bicondicional rejeita as linhas diferentes e admite ambas falsas."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-079",
+      "disciplina": "mat",
+      "registros": [
+        {
+          "id": "Q-RAC-02-005-04",
+          "optionComments": [
+            "Incorreta. q→p tornaria o pagamento suficiente para confirmação. O enunciado afirma apenas que pagamento é necessário, não que sozinho confirma a inscrição.",
+            "Incorreta. p↔q acrescentaria q→p, a recíproca não informada. 'Só se' indica necessidade, não equivalência.",
+            "Correta. Em 'p somente se q', q é condição necessária para p: p→q. Se a inscrição está confirmada, o pagamento deve estar registrado.",
+            "Incorreta. ¬p→q exigiria pagamento até quando a inscrição não está confirmada. Isso não é afirmado pela regra, que trata de p verdadeiro."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-21-001-04",
+          "optionComments": [
+            "Incorreta. II também é verdadeira: o volume do prisma é diretamente proporcional à altura com área da base fixa; 30·12=360 cm³.",
+            "Correta. V=Aᵦh=30·6=180 cm³. Dobrar a altura dá 360 cm³. Triplicar apenas a área da base dá 90·6=540 cm³, não 600. Somente I e II.",
+            "Incorreta. III é falsa: a área triplicada vale 90 cm², e 90·6=540 cm³. I é verdadeira porque o volume original é 180 cm³.",
+            "Incorreta. III invalida o conjunto: o fator de escala do volume ao triplicar apenas a área da base é 3, logo 3·180=540 cm³."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-21-002-03",
+          "optionComments": [
+            "Incorreta. 800π resulta de usar o diâmetro 10 como raio: π·10²·8. O raio é metade do diâmetro, e usar o dobro quadruplica o volume.",
+            "Incorreta. 400π duplica indevidamente a base ou a altura; a área da única base circular é π·5²=25π e a altura é 8.",
+            "Correta. O raio é 10/2=5 cm. V=πr²h=π·25·8=200π cm³. O produto da área da base pela altura fornece unidade cúbica.",
+            "Incorreta. 80π não corresponde a πr²h: com raio 5, o quadrado é 25, não 10. A área correta da base é 25π."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-21-003-04",
+          "optionComments": [
+            "Incorreta. 1-A está errado: o cilindro vale π·2²·6=24π, C. 3-C também está errado: a esfera vale (4/3)π·3³=36π, A.",
+            "Correta. Cilindro: π·2²·6=24π (C). Cone de mesma base e altura: 24π/3=8π (B). Esfera: (4/3)π·3³=36π (A).",
+            "Incorreta. 1-C é correto, mas o cone tem um terço do volume do cilindro, 8π, e a esfera vale 36π. Os dois últimos resultados foram trocados.",
+            "Incorreta. A esfera está corretamente associada a A. Porém o cilindro vale 24π e o cone 8π, e não o contrário; a divisão por três pertence ao cone."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-21-004-03",
+          "optionComments": [
+            "Incorreta. II é verdadeira: retirar apenas a face de 5×4 subtrai 20 cm² de 94, deixando 74. III é falsa, pois o volume é 60 cm³.",
+            "Correta. A superfície fechada vale 2(5·4+5·3+4·3)=94 cm². Sem a tampa de 20 cm², restam 74. O volume é 5·4·3=60 cm³; V,V,F.",
+            "Incorreta. III é falsa: a multiplicação das três dimensões produz 60 cm³. O fator 2 da área superficial não se aplica ao volume.",
+            "Incorreta. I é verdadeira: existem duas faces de cada área 20,15,12, somando 94 cm². Retirar uma tampa dá 74; o volume é 60."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-21-004-04",
+          "optionComments": [
+            "Incorreta. 24π=2πrh é somente a área lateral do cilindro. Falta revestir o fundo circular, de área 9π.",
+            "Correta. A área lateral é 2π·3·4=24π cm². O fundo vale π·3²=9π cm². Sem tampa, a soma é 33π cm².",
+            "Incorreta. 42π=24π+2·9π corresponde à superfície fechada, incluindo também a tampa, que não será revestida.",
+            "Incorreta. 48π é o dobro da área lateral, mas há uma única superfície lateral e uma base circular. O cálculo correto é 24π+9π."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-21-005-04",
+          "optionComments": [
+            "Incorreta. II também é verdadeira: a vazão constante durante 12 minutos acrescenta 50·12=600 L ao tanque inicialmente vazio.",
+            "Correta. A capacidade é 2·1·0,5=1 m³=1000 L. Em 12 minutos entram 600 L. Restam 1000−600=400 L, portanto I e II verdadeiras.",
+            "Incorreta. III é falsa porque faltam 400 L, não 300. I também é verdadeira: as dimensões internas fornecem 1 m³ de capacidade.",
+            "Incorreta. III invalida a alternativa: com capacidade de 1000 L e volume atual de 600 L, a diferença é 400 L."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-05-001-04",
+          "optionComments": [
+            "Incorreta. 66 resulta de 120−36−18, tratando o recebimento como saída. Os 18 recebidos aumentam o estoque.",
+            "Correta. Cada lote enviado tem 8+4=12 caixas, total de 3·12=36. As entradas são 2·9=18. Saldo=120−36+18=102 caixas.",
+            "Incorreta. 138=120+18 considera apenas os recebimentos e omite as 36 caixas enviadas. O saldo precisa incluir ambas as movimentações.",
+            "Incorreta. 84=120−36 é o saldo após os envios, mas antes de incorporar os dois lotes recebidos, que totalizam 18 caixas."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-05-002-03",
+          "optionComments": [
+            "Incorreta. II é falsa: |2−8|=6, porém o sinal externo permanece e −|2−8|=−6. III também é verdadeira.",
+            "Incorreta. II é falsa porque o módulo não elimina o sinal que está fora das barras. I é verdadeira: |−4−3|=|−7|=7.",
+            "Correta. I: |−7|=7. II: −|−6|=−6, não 6. III: 5−(−3+1)=5−(−2)=7. Somente I e III.",
+            "Incorreta. II invalida o conjunto: o valor absoluto é não negativo, mas o operador de negação externo torna o resultado −6."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-05-002-04",
+          "optionComments": [
+            "Correta. O saldo inicial é −8, o ganho é |−5|=5, a perda é |3−9|=6, e o último ganho é 4. Logo −8+5−6+4=−5 pontos.",
+            "Incorreta. −1 não representa o saldo de todas as etapas: após os dois primeiros movimentos, −8+5−6=−9; somar 4 resulta −5.",
+            "Incorreta. 7 é incompatível com o saldo inicial negativo e com a perda de seis pontos. Ganhos e perdas líquidos são 5−6+4=3, não 15.",
+            "Incorreta. −17 não incorpora corretamente os ganhos de 5 e 4. O módulo informa a magnitude; ganhar soma essa magnitude e perder a subtrai."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-05-004-03",
+          "optionComments": [
+            "Incorreta. III também é verdadeira: 3+2=5 e 12−5=7. I é verdadeira, mas a alternativa omite outra proposição válida.",
+            "Incorreta. II é falsa: o triplo da diferença é 3(n−2)=3n−6=30 para n=12. I também é verdadeira.",
+            "Correta. I: (12−4)/2=4. II: 3(12−2)=30, não 34. III: 12−(3+2)=7. A distributividade exige multiplicar ambos os termos da diferença.",
+            "Incorreta. II invalida o conjunto: 3n−2=34 não é igual a 3(n−2)=30. Os parênteses delimitam toda a diferença que deve ser triplicada."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-05-005-03",
+          "optionComments": [
+            "Incorreta. 1-a não representa receber três grupos iguais: isso exige 3·12. 2-c também erra, pois retirar 40 de 95 exige subtração.",
+            "Correta. 1-c: receber 3 pacotes de 12 equivale a 36 itens. 2-a: 95−40=55 restantes. 3-b: 84÷7=12 por setor. A operação decorre de cada movimento.",
+            "Incorreta. 1-b divide um total entre setores, não calcula a entrada de pacotes. 3-c multiplica quantidades, mas a distribuição equitativa exige divisão.",
+            "Incorreta. 1-c está correto; porém retirar exige 95−40, e distribuir igualmente exige 84÷7. As duas últimas operações foram trocadas."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-06-002-03",
+          "optionComments": [
+            "Incorreta. II é verdadeira: o denominador 7 foi multiplicado por 4 para chegar a 28, então x=3·4=12. III é falsa: os produtos cruzados são distintos.",
+            "Incorreta. I é verdadeira: dividir 9 e 12 por 3 fornece 3/4. II também é verdadeira; III é falsa, pois 90≠80.",
+            "Correta. I: 9/12=3/4. II: 3·28=7x, logo x=12. III: 6·15=90 e 10·8=80, portanto as razões não são iguais. V,V,F.",
+            "Incorreta. III invalida a sequência: 6/10=0,6 e 8/15≈0,5333. Os produtos cruzados não coincidem."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-06-003-02",
+          "optionComments": [
+            "Incorreta. 42 reais correspondem a seis cadernos de 7 reais. A quantidade solicitada é sete, acrescentando mais 7 reais.",
+            "Correta. O preço unitário constante é 28÷4=7 reais. Sete cadernos custam 7·7=49 reais; a relação custo/quantidade permanece 7.",
+            "Incorreta. 56 reais correspondem a oito cadernos a 7 reais cada, uma unidade a mais que o pedido.",
+            "Incorreta. 196 resulta de multiplicar 28 por 7 como se 28 fosse o preço unitário. É o preço de quatro cadernos, devendo primeiro ser dividido por 4."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-06-003-04",
+          "optionComments": [
+            "Incorreta. A taxa é 24 documentos por hora. Em 8h15min, ou 8,25h, seriam arquivados 198 documentos, faltando 12.",
+            "Incorreta. 8h30min equivalem a 8,5h; a produção seria 24·8,5=204 documentos, seis abaixo da meta.",
+            "Correta. A produtividade é 96/4=24 documentos/h. O tempo é 210/24=8,75h; a fração 0,75h equivale a 45 min. Resultado: 8h45min.",
+            "Incorreta. Nove horas a 24 documentos/h produziriam 216 documentos. O tempo exato para 210 é menor, 8h45min."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        }
+      ]
     }
   ]
 }
