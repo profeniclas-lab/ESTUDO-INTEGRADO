@@ -9773,6 +9773,312 @@
           "notaEditorial": "Revisão individualizada dos comentários; dados, cálculos, gabarito, fundamento e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-068",
+      "disciplina": "mat",
+      "registros": [
+        {
+          "id": "Q-MAT-04-005-07",
+          "optionComments": [
+            "Incorreta. 21 soma as 12 datas da primeira sala e as 9 da segunda, mas conta duas vezes os dias 60, 120 e 180, comuns aos dois calendários.",
+            "Correta. A primeira sala tem 180/15=12 datas; a segunda, 180/20=9. O MMC é 60, portanto há 3 coincidências. Pela inclusão-exclusão, 12+9−3=18 datas.",
+            "Incorreta. 15 resulta de retirar duas vezes cada uma das três coincidências, quando a união deve retirar apenas uma das duas contagens de cada data comum.",
+            "Incorreta. 3 é apenas o número de coincidências (60, 120 e 180); as revisões que ocorrem em apenas uma sala também entram no total."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-04-005-08",
+          "optionComments": [
+            "Incorreta. II é verdadeira: MDC(126,168)=42. III é falsa, pois cada kit tem 126/42+168/42=3+4=7 fichas, e não 3.",
+            "Incorreta. I é verdadeira: 18=2×3² e 24=2³×3, de modo que MMC=72 dias. II é verdadeira e III falsa.",
+            "Correta. MMC(18,24)=72; MDC(126,168)=42. Os 42 kits máximos têm 3 fichas do primeiro lote e 4 do segundo, total 7. Sequência V,V,F.",
+            "Incorreta. III é falsa: 3 é somente a parcela de 126 fichas dividida por 42; devem ser somadas as 4 fichas por kit provenientes do segundo lote."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-19-001-02",
+          "optionComments": [
+            "Incorreta. III é verdadeira: ângulos opostos pelo vértice são congruentes, pois cada um é suplementar ao mesmo ângulo adjacente.",
+            "Incorreta. II é verdadeira por definição: ângulos suplementares têm soma 180°, mesmo que não sejam adjacentes.",
+            "Correta. Complementares somam 90°; suplementares somam 180°; opostos pelo vértice têm medidas iguais. As três proposições são verdadeiras.",
+            "Incorreta. I é verdadeira por definição: dois ângulos são complementares quando suas medidas somam 90°."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-19-001-03",
+          "optionComments": [
+            "Incorreta. Com x=26, os ângulos medem 88° e 72°, soma 160°. Colaterais internos de paralelas devem somar 180°.",
+            "Correta. Colaterais internos em paralelas são suplementares: (3x+10)+(2x+20)=180, logo 5x=150 e x=30. As medidas são 100° e 80°.",
+            "Incorreta. Com x=28, as medidas são 94° e 76°, soma 170°; faltam 10° para satisfazer o paralelismo.",
+            "Incorreta. Com x=32, os ângulos medem 106° e 84°, soma 190°, excedendo o total suplementar."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-19-001-04-V2",
+          "optionComments": [
+            "Incorreta. III também é verdadeira: o complemento é 90°−58°=32°. Excluir III elimina uma propriedade válida.",
+            "Incorreta. II também é verdadeira: ângulos de um par linear somam 180°, logo o adjacente mede 122°.",
+            "Correta. O alterno interno tem a mesma medida, 58°, pelo paralelismo; o adjacente linear mede 180−58=122° e o complemento 90−58=32°. I, II e III são verdadeiras.",
+            "Incorreta. I também é verdadeira: ângulos alternos internos determinados por uma transversal em duas paralelas têm medidas iguais."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-19-001-08",
+          "optionComments": [
+            "Incorreta. x=25 resolve 7x+5=180, mas 2×25+20=70° é o menor ângulo; 5×25−15=110° é o maior.",
+            "Correta. A soma dos colaterais internos é 180°: 7x+5=180, x=25. Os ângulos são 110° e 70°, portanto o maior mede 110°.",
+            "Incorreta. Com x=15, os ângulos são 60° e 50°, soma 110°, não 180°. Não satisfaz a condição geométrica.",
+            "Incorreta. Com x=26, as medidas são 115° e 72°, total 187°. A maior medida é coerente com esse x, mas o x não satisfaz a suplementaridade."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-19-002-02",
+          "optionComments": [
+            "Incorreta. 45+65+60=170°; um triângulo plano deve ter soma interna de 180°, então faltam 10°.",
+            "Incorreta. 45+65+65=175°, abaixo de 180°. Não há condição que force os dois últimos ângulos a serem iguais.",
+            "Correta. O terceiro ângulo mede 180°−45°−65°=70°, completando exatamente a soma dos três ângulos internos.",
+            "Incorreta. 45+65+80=190°, ultrapassando em 10° a soma interna de um triângulo plano."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-19-002-04",
+          "optionComments": [
+            "Correta. A soma interna dá x+(2x+10)+(3x−10)=180, ou 6x=180 e x=30. As medidas são 30°, 70° e 80°, sendo 80° a maior.",
+            "Incorreta. 90° não aparece entre as medidas obtidas com x=30. Tornar 3x−10 igual a 90 exigiria x=100/3, que viola a soma interna.",
+            "Incorreta. 70° é a medida de 2x+10 com x=30, mas 3x−10=80° é maior.",
+            "Incorreta. 100° não é nenhuma das três medidas quando x=30; impor esse valor ao maior ângulo faria a soma ultrapassar 180°."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-19-002-06",
+          "optionComments": [
+            "Incorreta. 11+15+14=40 cm. Embora os dois primeiros lados difiram por 4 cm, o perímetro excede os 36 cm.",
+            "Incorreta. 11+11+14=36, mas os lados indicados por x e x+4 precisam diferir por 4 cm, não ser iguais.",
+            "Incorreta. 8+12+14=34 cm; a diferença de 4 cm é respeitada, mas faltam 2 cm no perímetro.",
+            "Correta. x+(x+4)+14=36, logo x=9. Os lados 9,13,14 satisfazem 9+13>14 e são todos distintos: triângulo escaleno."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-19-002-07",
+          "optionComments": [
+            "Incorreta. II é verdadeira, pois A+B=124 e A−B=30 dão A=77°, B=47°; III é falsa porque nenhum ângulo supera 90°.",
+            "Correta. C=180−124=56°. A+B=124 e A−B=30 implicam A=77°, B=47°. Todos são menores que 90°, então o triângulo é acutângulo: V,V,F.",
+            "Incorreta. I é verdadeira: o externo e C formam par linear, portanto 124+C=180 e C=56°.",
+            "Incorreta. III é falsa: os ângulos 77°, 47° e 56° são todos agudos, o que impede a classificação como obtusângulo."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-19-002-08",
+          "optionComments": [
+            "Correta. A desigualdade triangular exige 12−7<x<12+7, isto é, 5<x<19. O perímetro exige 19+x<33, ou x<14. Os inteiros 6 a 13 totalizam 8.",
+            "Incorreta. 9 inclui indevidamente x=14, pois 7+12+14=33 e a condição é estritamente menor que 33.",
+            "Incorreta. 13 conta os inteiros 6 a 18 permitidos apenas pela desigualdade triangular; x de 14 a 18 viola o limite de perímetro.",
+            "Incorreta. 7 deixa de contar um dos extremos válidos: x=6 e x=13 satisfazem tanto a desigualdade triangular quanto o perímetro estrito."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-19-003-05",
+          "optionComments": [
+            "Correta. O critério LAL (lado-ângulo-lado) garante congruência: duas medidas de lados e o ângulo compreendido fixam o terceiro lado pela lei dos cossenos e determinam forma e tamanho.",
+            "Incorreta. A afirmação não é falsa: o ângulo é o compreendido entre os lados, precisamente a hipótese do critério LAL, suficiente para congruência."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-19-003-07",
+          "optionComments": [
+            "Incorreta. 1 deve ser B, porque três lados correspondentes iguais garantem congruência (LLL). 2 deve ser A, pois dois ângulos iguais garantem semelhança, mas admitem escalas distintas.",
+            "Incorreta. 2 deve ser A: dois ângulos fixam também o terceiro e garantem semelhança. 3 deve ser C, pois um lado isolado não determina forma nem tamanho completo.",
+            "Incorreta. 1 garante congruência pelo critério LLL, portanto não pode ser C. 3 não garante congruência: outros lados e ângulos podem variar.",
+            "Correta. 1–B: LLL fixa forma e tamanho; 2–A: AA fixa ângulos e proporções, não necessariamente a escala; 3–C: um único lado não fixa os demais elementos."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-19-004-02",
+          "optionComments": [
+            "Incorreta. 8 é a diferença 13−5, mas Pitágoras envolve quadrados. Com catetos 5 e 8, a hipotenusa seria √89, não 13.",
+            "Incorreta. 5²+10²=125, diferente de 13²=169; o cateto de 10 cm não satisfaz Pitágoras.",
+            "Correta. O outro cateto é √(13²−5²)=√(169−25)=√144=12 cm. A raiz positiva corresponde ao comprimento.",
+            "Incorreta. 18 é a soma 13+5; um cateto não pode superar a hipotenusa e 5²+18² não equivale a 169."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-19-004-06",
+          "optionComments": [
+            "Incorreta. 15 m é apenas o trecho esticado: √(9²+12²)=15. Faltam as duas margens de fixação de 0,75 m.",
+            "Correta. A diferença vertical é 13−4=9 m e a distância horizontal é 12 m. Pitágoras dá √225=15 m; somam-se 1,5 m de fixação, totalizando 16,5 m.",
+            "Incorreta. 15,75 m acrescenta apenas uma margem de 0,75 m ao trecho de 15 m; há duas extremidades.",
+            "Incorreta. 22,5 m soma os catetos 9+12 em vez de calcular a distância reta de 15 m, além de acrescentar as duas margens."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-069",
+      "disciplina": "mat",
+      "registros": [
+        {
+          "id": "Q-MAT-19-004-07",
+          "optionComments": [
+            "Incorreta. 15 é o menor cateto, mas 40 soma apenas 15+25, omitindo o segundo cateto de 20 cm.",
+            "Incorreta. 60 é o perímetro correto, porém 20 é o maior cateto; o menor é 15 cm.",
+            "Correta. Se x é o menor cateto, x²+(x+5)²=625, ou (x−15)(x+20)=0. A raiz positiva é 15, o outro cateto é 20 e o perímetro 15+20+25=60.",
+            "Incorreta. Catetos 10 e 15 dariam hipotenusa √325, não 25; o perímetro 50 não corresponde ao triângulo exigido."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-19-004-08",
+          "optionComments": [
+            "Incorreta. II é verdadeira: os deslocamentos acumulados são 14 m a leste e 12 m ao norte, dando √340. III é falsa: o caminho soma 26 m.",
+            "Incorreta. I é verdadeira: os deslocamentos ortogonais de 9 e 12 m dão √(81+144)=15 m de distância reta.",
+            "Incorreta. III é falsa: a distância percorrida soma os segmentos 9+12+5=26 m; não se confunde com a distância reta.",
+            "Correta. PQ=√(9²+12²)=15; PR=√(14²+12²)=√340; o percurso efetivo é 9+12+5=26. Sequência V,V,F."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-19-005-07",
+          "optionComments": [
+            "Incorreta. 17 m é a soma comprimento+largura, portanto semiperímetro; o perímetro completo é 2×17=34 m.",
+            "Correta. Comprimento=√(13²−5²)=12 m; perímetro=2(12+5)=34 m; área=12×5=60 m²; semiperímetro=17 m. Associação 1–B,2–D,3–A,4–C.",
+            "Incorreta. O comprimento é 12 m, não 17 m; 17 m é o semiperímetro, não 12 m. A alternativa troca as associações 1 e 4.",
+            "Incorreta. Área é produto das dimensões, 60 m², não 17 m. O semiperímetro é 17 m, uma medida linear, não 60 m²."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-19-005-08",
+          "optionComments": [
+            "Incorreta. 72+9√2 adiciona a borda nova, mas mantém os dois segmentos de 9 cm que foram descartados.",
+            "Incorreta. 54 cm corresponde apenas ao contorno antigo remanescente, 72−18; falta a nova borda de comprimento 9√2.",
+            "Correta. O contorno original tem 72 cm. Retiram-se dois segmentos de 9 cm e acrescenta-se a hipotenusa de catetos 9 e 9, isto é, 9√2. Resultado: 54+9√2 cm.",
+            "Incorreta. 63+9√2 desconta somente um segmento de 9 cm; o corte no canto elimina dois segmentos, totalizando 18 cm."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-02-001-01",
+          "optionComments": [
+            "Correta. Dividindo numerador e denominador de 12/18 por 6, obtém-se 2/3. A divisão por um mesmo fator não nulo preserva o valor racional.",
+            "Incorreta. As frações representam o mesmo racional: 12×3=18×2=36, confirmando a equivalência pelo produto cruzado."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-02-001-02-V2",
+          "optionComments": [
+            "Correta. MDC(24,36)=12; dividindo os dois termos por 12, resulta 2/3, cujos termos são coprimos.",
+            "Incorreta. 3/4 não é equivalente: 3×36=108 e 4×24=96. Os produtos cruzados precisam coincidir.",
+            "Incorreta. 4/6 é equivalente a 24/36, mas não é irredutível: ambos os termos ainda são divisíveis por 2, reduzindo-se a 2/3.",
+            "Incorreta. 3/5 não é equivalente, pois 3×36=108 e 5×24=120. Ser irredutível não basta: a fração precisa manter o valor original."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-02-001-03",
+          "optionComments": [
+            "Correta. 14/21 divide-se por 7 e vale 2/3 (b); 27/45 divide-se por 9 e vale 3/5 (c); 16/40 divide-se por 8 e vale 2/5 (a).",
+            "Incorreta. 14/21 vale 2/3, não 3/5; 27/45 vale 3/5, não 2/3. A terceira associação está certa, mas as duas primeiras foram trocadas.",
+            "Incorreta. 27/45=3/5, não 2/5, e 16/40=2/5, não 3/5. A primeira associação está correta, porém as outras duas não.",
+            "Incorreta. 14/21=2/3, não 2/5, e 16/40=2/5, não 2/3. A associação da segunda fração é a única correta."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-02-001-04",
+          "optionComments": [
+            "Incorreta. 18/30=3/5 e 42/70=3/5; a primeira taxa não é maior, pois ambas têm valor 0,6.",
+            "Incorreta. 42/70=3/5, exatamente o mesmo valor obtido ao simplificar 18/30 por 6. Não existe superioridade da segunda.",
+            "Correta. 18/30 reduz-se por 6 a 3/5; 42/70 reduz-se por 14 a 3/5. Ambas expressam 60%.",
+            "Incorreta. A igualdade das taxas é verdadeira, mas o valor comum é 3/5=0,6, e não 2/3≈0,667."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-02-002-02",
+          "optionComments": [
+            "Correta. Multiplicam-se os numeradores e denominadores: (3×10)/(5×9)=30/45=2/3, simplificando por 15.",
+            "Incorreta. 3/2 é o inverso de 2/3. A multiplicação dada não exige inverter o resultado.",
+            "Incorreta. 13/14 soma 3+10 e 5+9; a operação solicitada é multiplicação, não soma de termos.",
+            "Incorreta. 30/14 multiplica os numeradores mas soma os denominadores; o denominador deve ser 5×9=45."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-02-002-04",
+          "optionComments": [
+            "Incorreta. Cinco lotes gastam 15/4=3,75 kg, sobrando 0,75 kg, suficiente para um sexto lote completo.",
+            "Correta. 4½=9/2 kg. Dividir por 3/4 kg por lote equivale a multiplicar 9/2 por 4/3, obtendo exatamente 6 lotes.",
+            "Incorreta. Sete lotes exigem 21/4=5,25 kg, acima dos 4,5 kg disponíveis.",
+            "Incorreta. Oito lotes exigem 8×3/4=6 kg, excedendo o estoque em 1,5 kg."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-02-003-02",
+          "optionComments": [
+            "Correta. Em 8,274, a primeira casa decimal é 2 décimos, a segunda 7 centésimos=0,07 e a terceira 4 milésimos=0,004.",
+            "Incorreta. 0,7 seria sete décimos, mas 7 está na segunda casa; 0,04 seria quatro centésimos, mas 4 está na terceira.",
+            "Incorreta. 0,07 identifica corretamente o 7, mas 0,04 atribui ao 4 a casa dos centésimos em vez da dos milésimos.",
+            "Incorreta. 0,007 corresponderia a sete milésimos; o 7 é centesimal. O valor 0,004 do 4 está correto."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-02-003-03",
+          "optionComments": [
+            "Correta. Alinhando as vírgulas: 12,750+8,900+3,085=24,735 m; os zeros à direita não alteram o valor.",
+            "Incorreta. 24,725 é 0,010 m inferior à soma correta de 24,735; a posição dos centésimos deve ser mantida na adição.",
+            "Incorreta. 24,645 é 0,090 m abaixo do resultado. A soma das duas primeiras parcelas é 21,650, à qual se acrescentam 3,085.",
+            "Incorreta. 23,735 perde uma unidade inteira: 12,750+8,900=21,650 e, somando 3,085, chega-se a 24,735."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-02-003-04",
+          "optionComments": [
+            "Correta. I: 0,09=9/100 e 0,1=10/100, logo verdadeira; II: 2,04≠2,40, falsa; III: 3,125=3125/1000, verdadeira. V,F,V.",
+            "Incorreta. II é falsa porque 2,04 representa 204 centésimos, enquanto 2,4 representa 240 centésimos; III é verdadeira pela casa dos milésimos.",
+            "Incorreta. I é verdadeira: nove centésimos são menores que dez centésimos. II é falsa e III verdadeira.",
+            "Incorreta. I é verdadeira e II falsa: 0,09<0,10 e 2,04 não equivale a 2,40. A terceira posição está correta."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-02-004-01",
+          "optionComments": [
+            "Correta. Se x=0,777…, então 10x=7,777… e 9x=7. Logo x=7/9, quociente de inteiros com denominador não nulo, portanto racional.",
+            "Incorreta. A afirmação não é falsa: toda dízima periódica admite fração geratriz; 0,777…=7/9 não é irracional."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-02-004-02",
+          "optionComments": [
+            "Correta. 0,125=125/1000; dividindo os termos pelo MDC 125, chega-se a 1/8, já irredutível.",
+            "Incorreta. 1/4=0,25, o dobro de 0,125. Não mantém o valor do decimal original.",
+            "Incorreta. 5/8=0,625, cinco vezes o valor de 0,125; a simplificação de 125/1000 exige dividir ambos os termos por 125.",
+            "Incorreta. 1/125=0,008, diferente de 0,125. Inverter o número 125 não é o procedimento para converter três casas decimais."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        }
+      ]
     }
   ]
 }
