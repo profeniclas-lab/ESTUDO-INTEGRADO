@@ -5597,6 +5597,296 @@
           "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-040",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-04-005-01",
+          "optionComments": [
+            "Incorreta. O inciso XXII garante a propriedade, mas o inciso XXIII determina que ela atenda à função social; as duas normas coexistem.",
+            "Correta. A função social integra o regime constitucional da propriedade e impede interpretar a garantia do domínio como autorização de uso ilimitado."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-04-005-03",
+          "optionComments": [
+            "Correta. O art. 5º, XXVI, protege contra penhora a pequena propriedade definida em lei, trabalhada pela família, por dívida decorrente de sua atividade produtiva.",
+            "Incorreta. A garantia é delimitada pelo tamanho legal, trabalho familiar e natureza produtiva da dívida; não abrange todo imóvel rural ou toda dívida.",
+            "Incorreta. A requisição do inciso XXV pressupõe perigo público iminente e uso de propriedade pela autoridade, não execução judicial de dívida.",
+            "Incorreta. A desapropriação tem pressupostos e regras indenizatórias próprias; a situação narrada trata de impenhorabilidade, e não de transferência compulsória de domínio."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-04-006-01",
+          "optionComments": [
+            "Incorreta. O inciso XXXV abrange lesão consumada e ameaça a direito; por isso a jurisdição pode atuar preventivamente antes de ocorrer o dano.",
+            "Correta. A garantia da inafastabilidade jurisdicional permite tutela judicial preventiva em caso de ameaça a direito, sem exigir lesão já consumada."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-04-007-01",
+          "optionComments": [
+            "Correta. O inciso XL admite aplicação retroativa da lei penal mais favorável ao réu, inclusive quando já existe condenação, observadas as regras pertinentes.",
+            "Incorreta. A irretroatividade protege contra agravamento penal por lei posterior, não impede a retroação de norma penal que beneficie acusado ou condenado."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-04-007-02",
+          "optionComments": [
+            "Incorreta. A multa integra as espécies de pena do inciso XLVI e deve respeitar a individualização e os demais limites constitucionais e legais.",
+            "Incorreta. A privação de liberdade por prazo determinado é admitida; o inciso XLVII veda especificamente penas que tenham caráter perpétuo.",
+            "Incorreta. A perda de bens é prevista no inciso XLVI e sujeita aos limites legais, não se confundindo com pena de caráter perpétuo.",
+            "Correta. O inciso XLVII, b, veda a pena perpétua sem ressalva; a exceção em guerra declarada refere-se apenas à pena de morte."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-04-007-04",
+          "optionComments": [
+            "Incorreta. A tutela das vítimas não substitui o contraditório, a ampla defesa nem as demais garantias processuais do acusado, que continuam constitucionalmente protegidas.",
+            "Correta. A EC 142/2026 acrescentou o inciso LXXX, assegurando tutela efetiva das vítimas com proteção, informação, assistência, acesso à justiça e participação processual na forma da lei.",
+            "Incorreta. A EC 142/2026 alterou dispositivos de segurança pública e também o art. 5º, ampliando expressamente o catálogo de direitos fundamentais.",
+            "Incorreta. A tutela efetiva das vítimas foi incorporada ao art. 5º, LXXX, da parte permanente da Constituição, e não exclusivamente ao ADCT."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-04-008-01",
+          "optionComments": [
+            "Correta. O art. 5º, XXXIV, a, assegura petição aos Poderes Públicos em defesa de direitos ou contra ilegalidade ou abuso de poder sem taxa.",
+            "Incorreta. A gratuidade é expressa e impede condicionar a apresentação de petição constitucionalmente protegida ao pagamento de taxa pela formulação do pedido."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-04-008-02",
+          "optionComments": [
+            "Incorreta. A alínea b não abrange indistintamente certidões comerciais: a garantia é vinculada às finalidades constitucionais de defesa de direitos ou esclarecimento pessoal.",
+            "Incorreta. O direito a certidões não elimina automaticamente sigilos legalmente protegidos; deve respeitar as finalidades constitucionais e os direitos envolvidos.",
+            "Correta. O inciso XXXIV, b, assegura certidões gratuitas em repartições públicas para defesa de direitos ou esclarecimento de situação de interesse pessoal.",
+            "Incorreta. A garantia não permite acesso indiscriminado a dados privados de terceiros, pois permanece aplicável a proteção constitucional da intimidade e dos dados pessoais."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-04-008-04",
+          "optionComments": [
+            "Correta. O inciso XXXIV assegura a gratuidade da petição pela alínea a e da obtenção de certidões pela alínea b, nas finalidades indicadas.",
+            "Incorreta. A distinção entre petição e certidão não justifica cobrança pela certidão necessária à defesa de direito, expressamente protegida pela alínea b.",
+            "Incorreta. A certidão constitucionalmente protegida pode ser obtida diretamente em repartição pública, sem que o interessado precise previamente ajuizar processo judicial.",
+            "Incorreta. A alínea b exige finalidade de defesa de direitos ou esclarecimento de situação pessoal, não demonstração de inexistência de outro meio de acesso."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-04-009-01",
+          "optionComments": [
+            "Incorreta. O § 2º do art. 5º admite direitos decorrentes do regime constitucional, de seus princípios e de tratados internacionais de que o Brasil seja parte.",
+            "Correta. O catálogo é aberto: a ausência de previsão expressa no art. 5º não basta para afastar a proteção de outros direitos fundamentais."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-04-009-04",
+          "optionComments": [
+            "Incorreta. A publicidade administrativa não prevalece abstratamente sobre a intimidade; a divulgação deve respeitar finalidade, necessidade e os limites constitucionais pertinentes.",
+            "Incorreta. A intimidade não impede toda transparência: deve-se distinguir informação necessária ao controle da Administração de exposição indevida de informações pessoais.",
+            "Incorreta. A aplicação imediata não dispensa examinar colisões entre direitos, circunstâncias concretas e proporcionalidade da divulgação de dados íntimos.",
+            "Correta. Publicidade, intimidade e proteção dos dados são exigências constitucionais simultâneas; devem ser conciliadas sem exposição indiscriminada das informações pessoais."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-13-001-03",
+          "optionComments": [
+            "Incorreta. I e II são verdadeiras, mas III é falsa: a ADI 2135 não dispensou fundamento legal para contratação em qualquer carreira.",
+            "Incorreta. I está correta, mas II também, pelos efeitos prospectivos da decisão; III é falsa porque a definição do regime exige base normativa.",
+            "Correta. O § 2º prevê escolas de governo para União, Estados e DF; a ADI 2135 preservou vínculos existentes e não afastou a legalidade.",
+            "Incorreta. II descreve corretamente os efeitos da decisão, porém I também é verdadeira, pois o art. 39, § 2º, contempla os três entes indicados."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-13-001-04",
+          "optionComments": [
+            "Incorreta. A ADI 2135 afastou a obrigatoriedade constitucional genérica do regime único, sem extinguir regimes estatutários existentes ou permitir conversão automática.",
+            "Incorreta. Portaria não substitui a lei instituidora do regime jurídico nem elimina a exigência de concurso quando constitucionalmente aplicável.",
+            "Correta. O STF atribuiu eficácia prospectiva à decisão e vedou a transmudação de regime dos servidores atuais, impedindo a conversão automática narrada.",
+            "Incorreta. O julgamento não determinou conversão generalizada dos vínculos autárquicos em empregos celetistas; os regimes existentes permanecem protegidos pela modulação."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-13-002-01",
+          "optionComments": [
+            "Incorreta. O art. 39, § 3º, remete somente aos incisos expressamente enumerados do art. 7º, não à integralidade dos direitos sociais dos trabalhadores.",
+            "Correta. A extensão constitucional aos ocupantes de cargo público é delimitada pelo rol do § 3º; outros direitos podem depender de fundamento normativo próprio."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-13-002-02",
+          "optionComments": [
+            "Correta. O art. 37, X, trata da lei específica remuneratória (b); o art. 39, § 3º, dos direitos enumerados (a); o § 4º do subsídio (c).",
+            "Incorreta. A associação 2-a está correta, mas lei específica pertence ao art. 37, X, e subsídio em parcela única ao § 4º do art. 39.",
+            "Incorreta. O art. 37, X, trata de lei remuneratória, não de direitos sociais; a remissão aos direitos sociais enumerados pertence ao art. 39, § 3º.",
+            "Incorreta. A associação inicial é correta, mas o § 3º trata de direitos sociais enumerados e o § 4º disciplina subsídio, não o inverso."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-041",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-13-002-03",
+          "optionComments": [
+            "Incorreta. I está correta, mas II também: o art. 39, § 3º, estende o direito a férias acrescidas do terço constitucional aos ocupantes de cargo público.",
+            "Incorreta. II está correta, porém I também, pois o § 1º inclui natureza, complexidade e responsabilidade dos cargos nos critérios remuneratórios.",
+            "Incorreta. I e II correspondem aos §§ 1º e 3º; III é falsa porque o subsídio do § 4º é fixado em parcela única.",
+            "Correta. I e II refletem os critérios remuneratórios e a extensão do adicional de férias; III contraria a regra constitucional de parcela única."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-13-002-04",
+          "optionComments": [
+            "Incorreta. A EC 141/2026 modificou os incisos XIII e XV do art. 7º, abrangidos pela remissão do art. 39, § 3º; importa observar a transição.",
+            "Correta. A remissão do § 3º deve ser lida com as regras transitórias da EC 141/2026 e do vínculo; não impõe jornada uniforme imediata de 40 horas.",
+            "Incorreta. A Constituição não exige jornada universal de 44 horas para cargos públicos; a duração depende do regime aplicável e dos respectivos limites constitucionais.",
+            "Incorreta. O vínculo estatutário não exclui por si o repouso constitucional, já que o art. 39, § 3º, remete expressamente ao art. 7º, XV."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-13-003-01",
+          "optionComments": [
+            "Correta. O art. 41, § 1º, II, admite perda de cargo estável mediante processo administrativo que assegure ampla defesa ao servidor.",
+            "Incorreta. A estabilidade não impede perda do cargo pela via administrativa quando observados procedimento regular e ampla defesa, sem exigência universal de sentença judicial."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-13-003-04",
+          "optionComments": [
+            "Incorreta. A avaliação periódica para perda de cargo não é atividade interna livre de garantias: depende de procedimento na forma de lei complementar e ampla defesa.",
+            "Incorreta. O tempo de exercício não supre a ausência de disciplina por lei complementar nem a falta de ampla defesa no procedimento de avaliação.",
+            "Correta. O art. 41, § 1º, III, exige avaliação periódica de desempenho na forma de lei complementar, assegurando ampla defesa ao servidor estável.",
+            "Incorreta. Autorização verbal da chefia não substitui o procedimento previsto em lei complementar nem satisfaz a garantia constitucional de ampla defesa."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-13-004-01",
+          "optionComments": [
+            "Incorreta. O mero decurso de três anos não dispensa avaliação especial de desempenho, exigida obrigatoriamente pelo art. 41, § 4º, para aquisição da estabilidade.",
+            "Correta. A avaliação especial por comissão constituída para essa finalidade é requisito constitucional adicional ao efetivo exercício, não uma faculdade da Administração."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-13-004-02",
+          "optionComments": [
+            "Correta. O art. 41 conta três anos de efetivo exercício do servidor nomeado para cargo efetivo mediante concurso, além da avaliação especial obrigatória.",
+            "Incorreta. A homologação apenas confirma o resultado do concurso e não demonstra que o servidor iniciou o desempenho das atribuições do cargo.",
+            "Incorreta. O edital disciplina o certame antes da seleção, de modo que sua publicação não constitui o início do efetivo exercício do servidor.",
+            "Incorreta. A aprovação na prova objetiva é etapa seletiva anterior à investidura e não inaugura o período de efetivo exercício do art. 41."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-13-004-03",
+          "optionComments": [
+            "Incorreta. I é falsa porque a avaliação deve aferir desempenho; II é verdadeira pela disciplina distinta da avaliação periódica; III também é verdadeira conforme o § 4º.",
+            "Incorreta. I é falsa e III verdadeira, mas II também é verdadeira: a avaliação periódica do estável possui previsão própria no art. 41, § 1º, III.",
+            "Incorreta. Somente I é falsa; II descreve a disciplina própria da avaliação periódica e III reproduz a exigência de comissão para avaliação especial.",
+            "Correta. A sequência F, V, V distingue avaliação especial para aquisição da estabilidade de avaliação periódica que pode resultar em perda do cargo estável."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-13-005-01",
+          "optionComments": [
+            "Correta. O art. 38, II, determina afastamento do servidor investido no mandato de prefeito e assegura a faculdade de optar pela remuneração.",
+            "Incorreta. No mandato de prefeito não se aplica a possibilidade de exercício simultâneo prevista para vereador com horários compatíveis; exige-se afastamento e opção remuneratória."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-13-005-03",
+          "optionComments": [
+            "Incorreta. I é verdadeira, mas II também, pois se mantém filiação ao RPPS de origem; III é falsa pela exceção quanto à promoção por merecimento.",
+            "Incorreta. A proposição III torna a combinação incorreta: o inciso IV exclui expressamente promoção por merecimento da contagem do tempo de afastamento.",
+            "Correta. I decorre dos incisos II e III; II corresponde ao inciso V; III contraria a exceção expressa à contagem para promoção por merecimento.",
+            "Incorreta. II é verdadeira pela manutenção do RPPS de origem, mas I também, pois vereador sem compatibilidade de horários segue a regra do prefeito."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-13-005-04",
+          "optionComments": [
+            "Correta. O art. 38, III, remete à regra do prefeito quando os horários são incompatíveis: afastamento do cargo de origem e faculdade de opção remuneratória.",
+            "Incorreta. O afastamento para mandato eletivo não equivale à perda automática do cargo efetivo; o vínculo de origem permanece conforme o regime constitucional.",
+            "Incorreta. Se segurada de RPPS, a servidora permanece filiada ao regime do ente de origem conforme o inciso V, sem desfiliação compulsória.",
+            "Incorreta. O exercício simultâneo do cargo e do mandato de vereador pressupõe horários compatíveis; ausente essa condição, aplica-se afastamento com opção remuneratória."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-13-006-03",
+          "optionComments": [
+            "Incorreta. I corresponde à redação do § 7º do art. 40, mas III também é verdadeira, pois o regime próprio deve observar equilíbrio financeiro e atuarial.",
+            "Incorreta. II contraria a vedação de novos RPPS pelo § 22; I também deveria integrar a combinação pela redação atual do § 7º.",
+            "Incorreta. A proposição II invalida a combinação porque o § 22 do art. 40 veda a instituição de novos regimes próprios de previdência.",
+            "Correta. I decorre da EC 142/2026, que alterou o § 7º; III decorre do caput do art. 40; II é falsa pela vedação do § 22."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-13-007-01",
+          "optionComments": [
+            "Incorreta. A extinção do cargo não exige demissão imediata do estável: o art. 41, § 3º, prevê disponibilidade até seu adequado aproveitamento.",
+            "Correta. O estável cujo cargo seja extinto ou declarado desnecessário fica em disponibilidade, com remuneração proporcional ao tempo de serviço, até adequado aproveitamento."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-13-007-02",
+          "optionComments": [
+            "Correta. Reintegração é retorno após invalidação da demissão (b); disponibilidade antecede aproveitamento (c); readaptação permite exercício compatível com limitação (a).",
+            "Incorreta. Reintegração está corretamente associada, mas disponibilidade não significa adaptação funcional por limitação, característica da readaptação prevista no art. 37, § 13.",
+            "Incorreta. A extinção do cargo pode gerar disponibilidade, não reintegração; retorno após demissão invalidada constitui reintegração prevista no art. 41, § 2º.",
+            "Incorreta. A limitação de capacidade enseja readaptação, não reintegração; esta decorre da invalidação da demissão, enquanto disponibilidade antecede adequado aproveitamento."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-13-007-03",
+          "optionComments": [
+            "Incorreta. II é verdadeira, mas I também: o art. 41, § 3º, prevê remuneração proporcional ao tempo de serviço durante a disponibilidade.",
+            "Incorreta. I é verdadeira e II também deveria ser incluída; III é falsa porque o § 2º prevê recondução do eventual ocupante estável sem indenização.",
+            "Incorreta. I e II são verdadeiras, mas III contraria o § 2º, que prevê recondução sem indenização, aproveitamento em outro cargo ou disponibilidade.",
+            "Correta. I corresponde ao § 3º, II ao § 2º; III é falsa porque a recondução do eventual ocupante estável não gera direito necessário à indenização."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-23-001-01",
+          "optionComments": [
+            "Correta. O art. 11 da Constituição potiguar designa Natal como capital estadual; o art. 12, § 1º, permite que os Municípios tenham símbolos próprios.",
+            "Incorreta. A Constituição estadual não reserva símbolos exclusivamente ao Estado: reconhece símbolos municipais e define Natal como capital nos arts. 11 e 12."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        }
+      ]
     }
   ]
 }
