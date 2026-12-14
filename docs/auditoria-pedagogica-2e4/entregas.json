@@ -14100,6 +14100,316 @@
           "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-096",
+      "disciplina": "pt",
+      "registros": [
+        {
+          "id": "Q-RED-02-007-04",
+          "optionComments": [
+            "Incorreta. Pedido, prazo e assinatura identificam a providência, seu limite temporal e a responsabilidade pelo expediente; a conferência evita omissões que dificultariam seu cumprimento.",
+            "Incorreta. Destinatário e competência devem corresponder à providência requerida; encaminhar a unidade sem atribuição pode comprometer a tramitação e a efetividade do ofício.",
+            "Incorreta. Número e assunto permitem identificar o expediente; conferir anexos citados garante correspondência entre a comunicação e os documentos efetivamente encaminhados.",
+            "Correta. É a exceção: afirmar que o parecer está anexado quando o arquivo não integra o expediente cria informação falsa e impede a conferência do objeto anunciado."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-07-001-02",
+          "optionComments": [
+            "Incorreta. Sessão designa reunião ou período de atividade, não a unidade administrativa permanente; nesse contexto de cadastro, a grafia adequada é seção.",
+            "Incorreta. A reunião solene do conselho constitui sessão, com início e encerramento definidos; seção designaria uma divisão administrativa ou parte de um todo.",
+            "Correta. Seção designa divisão ou setor responsável por protocolos; a grafia corresponde ao sentido institucional da unidade que atende até as 17h.",
+            "Incorreta. O ato de transferir ou conceder o uso da sala é cessão, palavra relacionada a ceder; seção designa divisão, não esse ato."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-07-002-03",
+          "optionComments": [
+            "Incorreta. I está correta porque por que equivale a pela qual após razão; II também é verdadeira, pois o artigo o substantiva porquê.",
+            "Incorreta. III é falsa: em quero saber por que o edital mudou, há interrogação indireta acerca do motivo, exigindo grafia separada e sem acento.",
+            "Correta. Por que tem valor relativo em a razão por que recorri; porquê é substantivo determinado por artigo. A interrogativa indireta exige por que, não porque.",
+            "Incorreta. II é verdadeira, mas III confunde a conjunção causal porque com a expressão interrogativa por que; I também respeita a grafia do relativo preposicionado."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-07-002-04",
+          "optionComments": [
+            "Incorreta. Porque introduz a oração causal houve manutenção, explicando o motivo da mudança do expediente; a conjunção é escrita junta e sem acento.",
+            "Incorreta. O artigo o determina o substantivo porquê, com sentido de motivo ou razão; a forma junta e acentuada está correta nessa posição.",
+            "Incorreta. Por que introduz pergunta direta sobre o motivo do atraso dos resultados; como não está em posição final, emprega-se separado e sem acento.",
+            "Correta. É a grafia inadequada: por que introduz interrogativa indireta e é seguido por o prazo mudou; por quê se reserva à posição tônica final, como em mudou por quê?"
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-07-003-03",
+          "optionComments": [
+            "Incorreta. I está correta pela regência de ir a; III é falsa porque atendimento é substantivo e recebe adjetivo mau, oposto de bom.",
+            "Incorreta. II está correta porque morar indica localização, mas III é falsa: mal, oposto de bem, não substitui o adjetivo mau em mau atendimento.",
+            "Incorreta. III invalida o conjunto: em mau atendimento, o adjetivo qualifica um substantivo; em atendimento mal realizado, mal modificaria o particípio realizado.",
+            "Correta. Aonde combina a preposição exigida por ir com onde, indicando destino; onde indica localização com morar. Mau qualifica atendimento, tornando III falsa."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-07-004-04",
+          "optionComments": [
+            "Incorreta. I é verdadeira porque a caixa alta não dispensa acentos; II é falsa, pois gentílicos, como brasileiro e potiguar, normalmente têm inicial minúscula.",
+            "Correta. Acentos permanecem em nomes próprios maiúsculos, como JOÃO; gentílicos são nomes comuns e não exigem maiúscula; UFRN exemplifica sigla grafada em caixa alta.",
+            "Incorreta. III é verdadeira, mas II é falsa porque gentílicos não recebem obrigatoriamente inicial maiúscula; I também reconhece corretamente a manutenção da acentuação.",
+            "Incorreta. II impede aceitar todas as proposições: gentílicos seguem o emprego usual da minúscula, ressalvadas posições ou contextos que imponham maiúscula por outra razão."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-07-005-01",
+          "optionComments": [
+            "Correta. Retificar significa corrigir ou emendar uma informação; ratificar significa confirmar ou validar uma decisão. A distinção lexical sustenta ambos os empregos indicados.",
+            "Incorreta. A afirmação distingue corretamente dois parônimos: retificar altera informação inexata, enquanto ratificar confirma ato ou decisão. Inverter os sentidos comprometeria a precisão."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-07-005-03",
+          "optionComments": [
+            "Incorreta. Circulação de veículos corresponde a tráfego, não tráfico; comércio ilícito corresponde a tráfico. A sequência troca justamente esses dois parônimos.",
+            "Incorreta. Reserva no comportamento corresponde a discrição, não descrição; relato detalhado corresponde a descrição. As posições segunda e quarta estão invertidas.",
+            "Correta. Tráfego designa circulação; discrição indica reserva; tráfico designa comércio ilícito no contexto; descrição apresenta características ou relato. A ordem é 3, 2, 4, 1.",
+            "Incorreta. Discrição não designa circulação de veículos, e descrição não equivale a comércio ilícito; os quatro sentidos exigem distinção entre pares de palavras semelhantes."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-17-001-04",
+          "optionComments": [
+            "Incorreta. Necessitar exige de nessa construção; consistir seleciona em; referir-se exige a. As preposições com, de e em não preservam essas relações.",
+            "Correta. Necessitar de ajuda, consistir em três especialistas e referir-se à norma respeitam as regências; na última, ocorre fusão de a preposicional com artigo feminino.",
+            "Incorreta. Consistiu em está adequado, mas necessitou a ajuda não reproduz a regência exigida e referiu-se de norma troca indevidamente a preposição a.",
+            "Incorreta. Necessitou de está adequado; consistir exige em, e referir-se exige a. As duas últimas preposições propostas contrariam a regência formal."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-17-002-04",
+          "optionComments": [
+            "Incorreta. Obedecer rege a na norma-padrão; a preposição se funde ao artigo plural as de orientações, justificando a forma às orientações.",
+            "Incorreta. Assistir no sentido de presenciar ou ver rege a na tradição normativa; ao resulta da contração da preposição com o artigo de pronunciamento.",
+            "Incorreta. Aspirar no sentido de desejar ou almejar rege a, diferentemente de aspirar no sentido de respirar; ao cargo preserva essa regência.",
+            "Correta. É a exceção: a construção tradicional é preferia o turno da manhã ao da noite. O intensificador mais e a comparação do que não seguem esse padrão formal."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-17-004-02",
+          "optionComments": [
+            "Incorreta. Favorável seleciona a para introduzir o objeto do posicionamento; a forma esperada é favorável à proposta, com fusão da preposição e do artigo.",
+            "Incorreta. Consciente rege de ao indicar aquilo de que se tem consciência; a formulação esperada é consciente dos riscos, não consciente com os riscos.",
+            "Correta. Compatível seleciona com para introduzir o termo com que se verifica compatibilidade; com as normas respeita a regência nominal da construção.",
+            "Incorreta. Necessidade rege de ao introduzir o objeto necessário; necessidade de revisão é a construção esperada, sem substituir a preposição por em."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-17-004-03",
+          "optionComments": [
+            "Correta. Favorável rege a, confiança rege em, necessidade rege de e compatível rege com. Havendo artigos, as formas podem ser à alteração, na equipe e com a norma.",
+            "Incorreta. Favorável não seleciona com nesse emprego; confiança na equipe exige em, necessidade de prazo exige de e compatível com norma exige com.",
+            "Incorreta. A primeira preposição está adequada, mas confiança pede em, necessidade pede de e compatível pede com; as demais escolhas invertem relações nominais.",
+            "Incorreta. Favorável exige a, e confiança em equipe exige em; embora necessidade de e compatível com estejam corretos, as duas primeiras posições estão trocadas."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-17-004-04",
+          "optionComments": [
+            "Incorreta. Compatível rege com na indicação do elemento com que se estabelece compatibilidade; com os protocolos realiza corretamente o complemento do adjetivo.",
+            "Incorreta. Necessidade seleciona de para introduzir o objeto necessário; de revisão completa adequadamente o sentido do substantivo, sem exigir outra preposição.",
+            "Correta. É a construção inadequada: aversão rege tradicionalmente a nesse contexto; com o artigo feminino de proposta, a forma esperada é aversão à proposta.",
+            "Incorreta. Confiança pode reger em ao indicar aquilo em que se confia; nos resulta de em mais os, preservando a regência nominal diante de resultados."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-17-005-02",
+          "optionComments": [
+            "Incorreta. A oração relativa deve conservar a preposição de exigida por discordar; a decisão que discordamos omite essa marca e não atende ao padrão formal.",
+            "Incorreta. A preposição com não corresponde à regência de discordar da decisão indicada no original; a transformação em relativa não autoriza trocar a relação regencial.",
+            "Incorreta. A expressão por que não preserva a preposição de exigida por discordar no enunciado; o antecedente decisão deve ser retomado por de que.",
+            "Correta. Discordar de introduz seu complemento com de; ao relativizar da decisão, a preposição antecede que, preservando a relação sintática: a decisão de que discordamos."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-17-005-04",
+          "optionComments": [
+            "Incorreta. Discordar de exige preposição antes do relativo que; de que discordamos conserva a regência da construção discordamos do parecer.",
+            "Incorreta. Referir-se a exige a antes do relativo; a que me referi preserva a regência e não recebe crase porque que não é antecedido de artigo feminino nesse caso.",
+            "Incorreta. Depender de seleciona complemento preposicionado; de que dependemos retoma norma e mantém a relação presente em dependemos da norma.",
+            "Correta. É a exceção: precisar, no sentido de necessitar, rege de; deve-se escrever o assunto de que precisamos, conservando a preposição na oração relativa."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-097",
+      "disciplina": "pt",
+      "registros": [
+        {
+          "id": "Q-POR-18-002-03",
+          "optionComments": [
+            "Incorreta. A sequência omite os acentos graves nas três locuções consagradas; à noite, às pressas e à espera de são as grafias formais esperadas.",
+            "Incorreta. À noite e à espera estão corretas, mas às pressas exige acento grave na locução adverbial feminina plural, ausente na segunda posição.",
+            "Incorreta. As duas primeiras locuções estão corretas; à espera de também recebe acento grave na expressão prepositiva feminina, não devendo ser escrita a espera nesse contexto.",
+            "Correta. À noite indica tempo, às pressas indica modo e à espera de indica situação de espera; as três locuções femininas têm acento grave no padrão formal."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-18-002-04",
+          "optionComments": [
+            "Incorreta. À noite é locução adverbial feminina temporal consagrada com acento grave; a grafia está adequada para informar quando a documentação chegou.",
+            "Incorreta. À medida que é locução conjuntiva proporcional grafada com acento grave; relaciona o crescimento do atendimento à reorganização do setor.",
+            "Correta. É a exceção: a partir de contém a preposição a seguida do infinitivo partir, sem artigo feminino para fusão. A grafia correta não tem acento grave.",
+            "Incorreta. Às pressas é locução adverbial feminina plural de modo; o acento grave integra sua grafia e indica a forma precipitada de prorrogação."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-18-003-02",
+          "optionComments": [
+            "Incorreta. Às nove horas indica instante determinado com preposição a e artigo as; a palavra seguinte é numeral, não verbo no infinitivo.",
+            "Incorreta. À secretaria resulta da preposição a exigida pelo encaminhamento e do artigo feminino de secretaria; não exemplifica ausência de crase antes de verbo.",
+            "Incorreta. Àquela combina a preposição a exigida por referir-se com o demonstrativo aquela; o acento grave marca essa fusão, não uma construção infinitiva.",
+            "Correta. Organizar é verbo no infinitivo e integra a locução começou a organizar; não há artigo feminino para se fundir com a preposição a."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-18-003-03",
+          "optionComments": [
+            "Correta. A uma contém preposição e artigo indefinido; a ela não recebe artigo; à revisar é incorreto antes de infinitivo; frente a frente não tem crase. V, V, F, V.",
+            "Incorreta. II é verdadeira porque ela é pronome pessoal sem artigo nesse emprego; III é falsa porque revisar é infinitivo e não admite a fusão indicada.",
+            "Incorreta. I é verdadeira: a preposição a antecede o artigo indefinido uma, sem fusão com artigo definido feminino; a sequência erra ao negar essa grafia.",
+            "Incorreta. III é falsa pela ausência de artigo antes de revisar; IV é verdadeira porque frente a frente é expressão repetida sem acento grave."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-18-003-04",
+          "optionComments": [
+            "Incorreta. I é verdadeira porque estudar é infinitivo, mas III também é verdadeira: a preposição a pode fundir-se com a inicial do demonstrativo aquela.",
+            "Correta. Passou a estudar não admite crase; a ela contém somente preposição antes do pronome pessoal; referiu-se àquela combina preposição e demonstrativo. I e III são verdadeiras.",
+            "Incorreta. II é falsa: o gênero feminino do pronome ela não produz artigo nesse contexto; I é verdadeira pela ausência de artigo diante do infinitivo.",
+            "Incorreta. II impede aceitar o conjunto: escreveu a ela não contém artigo feminino, portanto a preposição exigida pelo verbo permanece sem acento grave."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-18-005-02",
+          "optionComments": [
+            "Incorreta. Na indicação de instante determinado, a preposição a combina-se com o artigo plural as de horas; escrever as 14 horas omite o acento grave.",
+            "Correta. Às 14 horas indica horário determinado e contém a fusão da preposição a com o artigo as, exigindo a grafia com acento grave.",
+            "Incorreta. Durar indica extensão temporal e recebe duas horas sem a preposição a; às duas horas indicaria horário, não a duração pedida nessa oração.",
+            "Incorreta. O artigo referente a 14 horas é plural as; sua fusão com a preposição a exige às, e não a forma singular à."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-18-005-03",
+          "optionComments": [
+            "Incorreta. Bahia admite artigo feminino, portanto à Bahia; Natal não o admite no contexto neutro, portanto a Natal; Paraíba admite artigo, exigindo à Paraíba.",
+            "Incorreta. Natal, no emprego neutro apresentado, não recebe artigo feminino: volta-se de Natal, não da. A crase na segunda lacuna está inadequada.",
+            "Correta. Voltar da Bahia e da Paraíba revela artigo feminino; voltar de Natal revela ausência de artigo. Com ir a, as formas são à, a, à.",
+            "Incorreta. A primeira lacuna exige à porque Bahia admite artigo feminino no contexto indicado; as formas a Natal e à Paraíba estão adequadas."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-19-001-02",
+          "optionComments": [
+            "Incorreta. Embora haja duas informações, portanto não apenas acrescenta um fato: estabelece relação inferencial entre a conferência e o início da aplicação.",
+            "Correta. Portanto introduz uma conclusão decorrente da conferência das salas; o segundo fato é apresentado como desfecho argumentativo apoiado pelo primeiro.",
+            "Incorreta. Alternância pressupõe opções, normalmente introduzidas por ou; portanto não oferece escolhas, mas conecta uma premissa ao resultado inferido.",
+            "Incorreta. A oração introduzida por portanto apresenta resultado ou conclusão, não justificativa de uma ordem anterior; não há ordem no enunciado."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-19-001-03",
+          "optionComments": [
+            "Correta. I apresenta coordenação sem conjunção; porém exprime contraste; pois justifica a ordem; ou indica alternativa, não conclusão. A sequência é V, V, V, F.",
+            "Incorreta. II é verdadeira: porém estabelece contraste entre o aumento da fila e a continuidade do atendimento, caracterizando coordenação adversativa.",
+            "Incorreta. I é verdadeira porque as duas orações são coordenadas sem conectivo expresso; a vírgula marca a sequência assindética, não uma conjunção.",
+            "Incorreta. III é verdadeira porque pois justifica o imperativo estude; IV é falsa porque ou introduz alternativa entre enviar e aguardar, não conclusão."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-19-001-04",
+          "optionComments": [
+            "Incorreta. Mas introduz contraste entre o vencimento do prazo e a manutenção do plantão, caracterizando oração coordenada sindética adversativa.",
+            "Incorreta. Logo introduz conclusão inferida da condição de o relatório estar pronto; a classificação como coordenada sindética conclusiva está adequada.",
+            "Incorreta. A repetição de ou introduz opções alternativas entre revisão e adiamento; a classificação expressa corretamente o vínculo entre as orações.",
+            "Correta. É a classificação incorreta: porém contrapõe a conclusão da análise à falta de assinaturas; a oração é adversativa, e não explicativa."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-19-003-02",
+          "optionComments": [
+            "Incorreta. Que estavam incompletos seleciona somente os relatórios com essa característica e não está isolada por vírgulas; trata-se de relativa restritiva.",
+            "Incorreta. Que a seleção terminou completa o sentido de confirmou, funcionando como subordinada substantiva objetiva direta, sem caracterizar antecedente nominal.",
+            "Incorreta. Que participaram delimita o grupo de técnicos que recebeu o aviso; a ausência de vírgulas corresponde à leitura restritiva, não explicativa.",
+            "Correta. Que coordena o projeto acrescenta informação sobre a diretora já identificada e está delimitada por vírgulas; é oração subordinada adjetiva explicativa."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-19-004-02",
+          "optionComments": [
+            "Incorreta. Concessão indica circunstância contrária à expectativa que não impede o efeito; se houver inscrições suficientes não apresenta obstáculo superado, mas requisito hipotético.",
+            "Correta. Se introduz uma condição: a abertura da turma é apresentada como dependente de inscrições suficientes, sem afirmar que esse requisito já foi satisfeito.",
+            "Incorreta. A oração inicial não exprime resultado de intensidade; ela estabelece a hipótese necessária para o acontecimento futuro apresentado na oração principal.",
+            "Incorreta. Finalidade indica objetivo pretendido, geralmente com para que; a existência de inscrições suficientes não é finalidade da abertura, mas condição para realizá-la."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-19-005-02",
+          "optionComments": [
+            "Incorreta. Embora introduz concessão, transformando a conferência em circunstância contrastante; o original apresenta conferência como objetivo da reunião, e não ressalva.",
+            "Incorreta. Porque introduz causa e apresenta a conferência como motivo ocorrido; para conferir exprime objetivo pretendido, relação que a reescrita não conserva.",
+            "Correta. Para que introduz oração final desenvolvida, com verbo finito no subjuntivo; fossem conferidos mantém a conferência como objetivo da reunião.",
+            "Incorreta. Quando marca localização temporal da reunião em relação à conferência; não conserva a finalidade expressa por para conferir no período original."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-19-005-04",
+          "optionComments": [
+            "Incorreta. Ao receber é oração reduzida temporal; quando recebeu desenvolve a mesma relação de tempo, preservando a sequência entre recebimento e resposta.",
+            "Incorreta. Embora cansada expressa concessão; apesar de estar cansada conserva a circunstância que poderia impedir a participação, mas não a impediu.",
+            "Correta. É a exceção: para obter aprovação exprime finalidade futura do estudo; como obteve aprovação transforma o objetivo em causa já realizada, alterando a relação lógica.",
+            "Incorreta. Concluída a conferência estabelece anterioridade temporal; depois que a conferência foi concluída desenvolve a mesma sequência antes do início da distribuição."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-04-002-02",
+          "optionComments": [
+            "Incorreta. Ele retoma o parecer anteriormente mencionado, caracterizando anáfora, não elipse; revisou está omitido após Bia e é recuperável, caracterizando elipse por zeugma.",
+            "Incorreta. Ele remete a antecedente já expresso, não a conteúdo posterior; isto antecipa cumprir o prazo, portanto exerce função catafórica, não anafórica.",
+            "Incorreta. A primeira classificação está correta, mas isto aparece antes do conteúdo anunciado; na terceira frase, revisou é omitido e recuperado do trecho anterior.",
+            "Correta. Ele retoma parecer por anáfora; isto anuncia cumprir o prazo por catáfora; após Bia omite-se revisou, recuperável por elipse do termo já expresso."
+          ],
+          "notaEditorial": "Revisão individualizada de ortografia, regência, crase, relações oracionais, coesão e redação oficial; gabarito, fundamento e demais campos preservados."
+        }
+      ]
     }
   ]
 }
