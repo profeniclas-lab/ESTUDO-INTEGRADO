@@ -4495,6 +4495,222 @@
           "notaEditorial": "Análise gramatical e semântica individual; gabarito e campos não sinalizados preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-032",
+      "disciplina": "pt",
+      "registros": [
+        {
+          "id": "Q-POR-05-002-02",
+          "optionComments": [
+            "Incorreta. Minúcia descreve quantidade de detalhes, não a facilidade de compreensão. Uma explicação breve pode ser clara.",
+            "Incorreta. A direção do discurso diz respeito à forma de exposição; exemplos podem ser indispensáveis à clareza.",
+            "Incorreta. Imparcialidade diz respeito à postura diante dos fatos; um texto opinativo também pode ser perfeitamente inteligível.",
+            "Correta. Compreensível recupera a acepção contextual de clara: aquilo que o destinatário consegue entender sem dificuldade indevida."
+          ],
+          "explanation": "A sinonímia depende do contexto e da acepção selecionada. Em uma explicação, clara exprime inteligibilidade; minúcia, concisão e imparcialidade designam propriedades distintas. A substituição por compreensível conserva o sentido relevante sem acrescentar exigências ausentes.",
+          "notaEditorial": "Revisão individualizada e conferência conceitual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-POR-06-004-03",
+          "optionComments": [
+            "Incorreta. Inclui III, que generaliza indevidamente a formalidade: conversas técnicas e mensagens escritas informais são possíveis.",
+            "Correta. I reconhece marcas da oralidade na transcrição; II reconhece a necessidade de explicitar referências situacionais na escrita.",
+            "Incorreta. Exclui I, embora pausas e hesitações possam ser registradas, e inclui III, contrariada pela diversidade de registros.",
+            "Incorreta. Exclui II, embora referências gestuais possam exigir identificação escrita, e aceita a generalização falsa de III."
+          ],
+          "notaEditorial": "Revisão individualizada e conferência conceitual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-POR-13-005-01",
+          "optionComments": [
+            "Correta. Até focaliza os recém-contratados como integrantes de um conjunto de participantes, sugerindo inclusão menos esperada.",
+            "Incorreta. A leitura de limite espacial não explica essa ocorrência: até destaca um grupo incluído na participação."
+          ],
+          "explanation": "O valor de até é determinado pela construção. Anteposto ao grupo nominal os servidores recém-contratados, funciona como operador de inclusão escalar, sugerindo que mesmo os menos esperados participaram. Diferentemente de caminhar até a entrada, não introduz aqui um limite de percurso.",
+          "notaEditorial": "Revisão individualizada e conferência conceitual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-POR-23-003-01",
+          "optionComments": [
+            "Correta. Reclamar pressupõe uma atitude humana; atribuí-la ao relógio produz a humanização figurada característica da personificação.",
+            "Incorreta. A ausência de capacidade literal de reclamar não invalida a figura; precisamente essa transferência expressiva caracteriza personificação."
+          ],
+          "explanation": "Personificação, ou prosopopeia, atribui propriedades, ações ou sentimentos humanos a seres não humanos. O relógio marca o tempo, mas o verbo reclamar o apresenta figurativamente como alguém insatisfeito com o atraso. A figura não exige que a ação seja fisicamente possível.",
+          "notaEditorial": "Revisão individualizada e conferência conceitual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-RED-01-005-01",
+          "optionComments": [
+            "Correta. Conectivos articulam as partes do texto, mas não corrigem incompatibilidades lógicas entre informações sobre um mesmo acontecimento.",
+            "Incorreta. A presença de mecanismos coesivos não garante coerência: duas datas mutuamente incompatíveis podem ser ligadas por uma conjunção adequada."
+          ],
+          "explanation": "Coesão envolve recursos linguísticos de ligação e retomada; coerência depende da compatibilidade e da unidade de sentido. Um aviso que afirma simultaneamente manutenção e alteração da mesma data continua contraditório mesmo com conectores adequados. O Manual de Redação da Presidência da República trata dessas qualidades na seção 3.4.",
+          "notaEditorial": "Revisão individualizada e conferência conceitual; gabarito e campos não sinalizados preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-033",
+      "disciplina": "adm",
+      "registros": [
+        {
+          "id": "Q-ADM-01-002-03",
+          "optionComments": [
+            "Correta. Dados são recursos informacionais; equipamentos são materiais; servidores são humanos; dotação corresponde aos recursos financeiros.",
+            "Incorreta. Troca as duas primeiras categorias: dados representam informação, enquanto equipamentos são bens materiais usados nas atividades.",
+            "Incorreta. Classifica equipamentos como pessoas e servidores como bens materiais, confundindo os meios físicos com os agentes humanos.",
+            "Incorreta. Dados de demanda são informação, não disponibilidade financeira; a dotação orçamentária é recurso financeiro, não informacional.",
+            "Incorreta. Servidores constituem o recurso humano; dotação é a disponibilidade orçamentária, de natureza financeira. As duas últimas posições estão trocadas."
+          ],
+          "explanation": "Recursos organizacionais são os meios mobilizados para alcançar objetivos. Dados subsidiam decisões (3), equipamentos oferecem suporte físico (4), servidores executam o trabalho (1) e a dotação financia ações (2). O critério de classificação é a natureza do recurso, não o setor que o utiliza.",
+          "notaEditorial": "Revisão individualizada e conferência conceitual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-ADM-01-003-02",
+          "optionComments": [
+            "Incorreta. Efetividade mede a transformação produzida na realidade atendida; atingir uma quantidade de atendimentos não comprova esse impacto.",
+            "Incorreta. Produtividade relaciona a produção aos insumos utilizados; gastar mais não demonstra por si só melhoria dessa relação.",
+            "Correta. O alcance da meta caracteriza eficácia; o uso de insumos acima do necessário compromete a eficiência operacional.",
+            "Incorreta. A utilização excessiva de recursos contraria a eficiência, e o enunciado informa expressamente que a meta foi atingida."
+          ],
+          "explanation": "Eficácia diz respeito ao alcance dos objetivos previstos; eficiência considera a relação entre resultados e recursos consumidos. O setor cumpriu a meta de atendimentos, mas desperdiçou recursos. Não há dados sobre impacto social para concluir efetividade, nem comparação suficiente para medir produtividade.",
+          "notaEditorial": "Revisão individualizada e conferência conceitual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-ADM-01-004-03",
+          "optionComments": [
+            "Incorreta. As duas primeiras posições são adequadas, mas motivar pertence à direção e definir objetivos pertence ao planejamento.",
+            "Correta. Distribuir responsabilidades é organização; comparar resultados é controle; motivar equipes é direção; definir objetivos é planejamento.",
+            "Incorreta. Distribuir responsabilidades não é planejamento, comparar resultados não é organização, e motivar não é controle.",
+            "Incorreta. A comparação de resultados com metas pertence ao controle; motivação e orientação pertencem à direção, não ao controle.",
+            "Incorreta. A primeira posição é organização e a segunda é controle; a sequência inverte essas duas funções distintas."
+          ],
+          "explanation": "O processo administrativo integra planejamento (1), organização (2), direção (3) e controle (4). Planejar estabelece objetivos; organizar estrutura os meios; dirigir mobiliza pessoas; controlar compara desempenho e padrões para orientar ajustes. Na ordem das atividades propostas, obtém-se 2–4–3–1.",
+          "notaEditorial": "Revisão individualizada e conferência conceitual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-ADM-01-006-02",
+          "optionComments": [
+            "Incorreta. Instrumentos de negociação podem auxiliar a mediação, mas sua aplicação instrumental não é o aspecto predominante da situação.",
+            "Correta. A escuta, a comunicação e a gestão de conflitos mobilizam a capacidade de trabalhar com pessoas e promover cooperação.",
+            "Incorreta. A habilidade conceitual envolve compreensão sistêmica da organização; o caso destaca a atuação direta nas relações entre servidores.",
+            "Incorreta. Coordenação orçamentária não é descrita na situação; a chefia está tratando conflitos interpessoais, não distribuindo verbas."
+          ],
+          "explanation": "Na classificação tradicional das habilidades gerenciais, a técnica envolve métodos e conhecimentos especializados; a humana envolve relacionamento e cooperação; a conceitual permite compreender o conjunto organizacional. Mediar conflitos e facilitar a cooperação são manifestações predominantes da habilidade humana, ainda que outras habilidades possam auxiliar.",
+          "notaEditorial": "Revisão individualizada e conferência conceitual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-F25-L09-LISTA2-027",
+          "optionComments": [
+            "Correta. Corrigir dados incompatíveis com os indicadores e explicitar limitações torna a comunicação verificável e reduz o risco de induzir o público ao erro.",
+            "Incorreta. Uma imagem favorável não transforma estimativas divergentes em evidência; manter a campanha pode perpetuar informação enganosa.",
+            "Incorreta. Depoimentos podem complementar uma avaliação, mas não substituem indicadores quando a organização afirma resultados ambientais mensuráveis.",
+            "Incorreta. Selecionar somente resultados positivos pode distorcer a compreensão do desempenho, especialmente quando limitações conhecidas são relevantes."
+          ],
+          "explanation": "A comunicação socioambiental responsável deve manter correspondência entre as alegações e os resultados verificáveis. O greenwashing ocorre quando a apresentação ambiental cria impressão favorável sem sustentação suficiente. Corrigir divergências, explicar métodos e limitações e divulgar evidências permite avaliação informada, ao contrário da omissão seletiva.",
+          "notaEditorial": "Revisão individualizada e conferência conceitual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-F25-L06-IFPI-045",
+          "optionComments": [
+            "Incorreta. Metas concorrentes podem incentivar a otimização individual em prejuízo das tarefas compartilhadas e da coordenação entre especialistas.",
+            "Incorreta. Restringir comunicação dificulta a troca de conhecimento necessária à resolução de tarefas que dependem de diferentes áreas.",
+            "Incorreta. Divergências técnicas podem revelar riscos e gerar soluções melhores quando discutidas construtivamente, sem ataques pessoais.",
+            "Correta. Objetivos comuns, responsabilidades definidas e feedback regular permitem coordenar contribuições, identificar obstáculos e aprender em conjunto."
+          ],
+          "explanation": "Equipes interdependentes precisam alinhar seus objetivos, distribuir papéis complementares e manter comunicação que permita ajustar o trabalho. O feedback oferece informações sobre desempenho e cooperação, favorecendo aprendizagem. Metas individuais podem existir, desde que não prejudiquem o resultado coletivo; centralização excessiva e supressão de divergências comprometem a integração.",
+          "notaEditorial": "Revisão individualizada e conferência conceitual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-F25-L09-LISTA2-051",
+          "optionComments": [
+            "Correta. A coordenação das tarefas interdependentes e o compromisso com o resultado comum distinguem uma equipe integrada de contribuições isoladas.",
+            "Incorreta. Somar entregas independentes não garante que as interfaces entre as tarefas sejam planejadas nem que exista responsabilidade coletiva.",
+            "Incorreta. Compartilhar uma unidade física ou administrativa não basta quando os objetivos e resultados permanecem exclusivamente individuais.",
+            "Incorreta. A definição de hierarquia esclarece autoridade, mas não cria necessariamente cooperação ou dependência recíproca entre atividades."
+          ],
+          "explanation": "Uma equipe integrada articula competências complementares para alcançar objetivo compartilhado. Como as atividades descritas dependem umas das outras, a coordenação evita lacunas e conflitos entre entregas. Responsabilidades individuais permanecem definidas, mas a responsabilidade pelo resultado coletivo estimula cooperação e ajuste mútuo.",
+          "notaEditorial": "Revisão individualizada e conferência conceitual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-F25-L09-LISTA2-044",
+          "optionComments": [
+            "Incorreta. A culpabilização pública pode inibir relatos futuros, dificultando a identificação de causas e a prevenção de novos erros.",
+            "Correta. Escutar com equilíbrio, investigar causas e pactuar ações corretivas promove aprendizagem sem excluir a responsabilização pertinente.",
+            "Incorreta. Adiar indefinidamente impede esclarecer causas e corrigir a falha; evitar desconforto não constitui gestão efetiva do problema.",
+            "Incorreta. Transferir arbitrariamente a responsabilidade aos colegas não corrige causas nem garante apuração justa da conduta envolvida."
+          ],
+          "explanation": "Inteligência emocional aplicada à liderança envolve reconhecer emoções, regular reações e responder com empatia e objetividade. A escuta do relato permite distinguir causas, consequências e responsabilidades; medidas corretivas e acompanhamento preservam a exigência de desempenho sem recorrer à humilhação ou à omissão.",
+          "notaEditorial": "Revisão individualizada e conferência conceitual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-ADM-02-F25-UFRN-028",
+          "optionComments": [
+            "Incorreta. Planejamento define objetivos e cursos de ação; o caso já pressupõe um plano e concentra-se na estruturação dos meios.",
+            "Correta. Distribuir autoridade, responsabilidades e recursos para executar o plano corresponde à função administrativa de organização.",
+            "Incorreta. Direção envolve orientar, liderar e motivar durante a execução, atividades que não constituem o núcleo da situação apresentada.",
+            "Incorreta. Controle verifica resultados em relação a padrões e metas; não se confunde com a definição inicial da estrutura de trabalho."
+          ],
+          "explanation": "As funções administrativas são interligadas, mas podem ser identificadas pelo foco de cada atividade. O planejamento estabelece objetivos; a organização distribui recursos, competências e autoridade; a direção mobiliza pessoas; o controle acompanha resultados. A unidade está organizando os meios necessários à execução de um plano existente.",
+          "notaEditorial": "Revisão individualizada e conferência conceitual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-ADM-02-F25-UEPB-019",
+          "optionComments": [
+            "Incorreta. As alternativas são as soluções possíveis, já mencionadas; custo e acessibilidade são atributos usados para comparar essas soluções.",
+            "Incorreta. Definir parâmetros ainda não implica selecionar ou implementar uma alternativa; a comparação permanece por realizar.",
+            "Incorreta. Avaliação posterior examina os resultados da decisão executada; os critérios aqui são estabelecidos previamente para orientar a escolha.",
+            "Correta. Custo, acessibilidade e tempo de implantação funcionam como critérios que permitem avaliar diferentes propostas de maneira consistente."
+          ],
+          "explanation": "No processo decisório, a identificação de critérios estabelece dimensões relevantes antes da avaliação das alternativas. A gestora pode comparar cada proposta segundo custo, acessibilidade e prazo, eventualmente ponderando sua importância. Gerar opções, escolher, implementar e avaliar resultados são atividades distintas; o caso descreve a definição dos parâmetros.",
+          "notaEditorial": "Revisão individualizada e conferência conceitual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-ADM-04-F25-UFRN-044",
+          "optionComments": [
+            "Incorreta. A existência de departamentos funcionais não elimina a divisão por regiões nem a organização de atividades por projetos.",
+            "Incorreta. A presença de unidades geográficas não torna irrelevantes as funções especializadas e os projetos também descritos no enunciado.",
+            "Correta. A combinação simultânea de funções, regiões e projetos caracteriza departamentalização híbrida, que utiliza diferentes critérios de agrupamento.",
+            "Incorreta. Departamentalização por clientela agrupa atividades por segmentos de usuários; região geográfica não equivale necessariamente a segmento de clientela."
+          ],
+          "explanation": "Departamentalizar significa agrupar atividades segundo critérios organizacionais. Funções reúnem especialidades; regiões agrupam por área geográfica; projetos organizam atividades em torno de entregas específicas. Como a instituição combina os três critérios, a classificação mais abrangente é híbrida, sem presumir necessariamente dupla subordinação matricial.",
+          "notaEditorial": "Revisão individualizada e conferência conceitual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-F25-L09-LISTA2-008",
+          "optionComments": [
+            "Incorreta. O fluxograma descreve etapas e decisões de um processo; o organograma representa unidades e relações hierárquicas, não o contrário.",
+            "Incorreta. Mapa de competências identifica capacidades requeridas ou disponíveis; não substitui organograma para autoridade nem fluxograma para tramitação.",
+            "Incorreta. SWOT analisa forças, fraquezas, oportunidades e ameaças; fluxograma descreve fluxo de trabalho, não linhas formais de autoridade.",
+            "Correta. O organograma mostra relações de subordinação entre unidades; o fluxograma representa a sequência e possíveis decisões na tramitação."
+          ],
+          "explanation": "O organograma representa a estrutura formal da organização, permitindo visualizar unidades e relações de autoridade. O fluxograma mapeia atividades, decisões e encaminhamentos em um processo. Para identificar quem responde a quem utiliza-se o primeiro; para acompanhar a tramitação de requerimentos utiliza-se o segundo.",
+          "notaEditorial": "Revisão individualizada e conferência conceitual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-F25-L09-LISTA2-019",
+          "optionComments": [
+            "Incorreta. A origem orçamentária dos recursos não determina personalidade jurídica; autarquias são entidades da administração indireta, ainda que recebam verbas públicas.",
+            "Incorreta. A classificação está invertida: secretaria é órgão da pessoa política, enquanto autarquia tem personalidade jurídica própria.",
+            "Incorreta. Prestar serviço público não converte órgãos ou autarquias em empresas estatais; são categorias organizacionais distintas.",
+            "Correta. A secretaria integra a estrutura do município, enquanto a autarquia possui personalidade jurídica própria e integra a administração indireta."
+          ],
+          "explanation": "A administração direta municipal compreende órgãos da pessoa política, como a secretaria. A autarquia é entidade descentralizada com personalidade jurídica própria, criada por lei específica conforme o art. 37, XIX, da Constituição. Os arts. 4º e 5º do Decreto-Lei 200/1967 ilustram essa distinção no âmbito federal, sem substituir a legislação municipal.",
+          "notaEditorial": "Revisão individualizada e conferência conceitual; gabarito e campos não sinalizados preservados."
+        },
+        {
+          "id": "Q-F25-L06-UFSC-045",
+          "optionComments": [
+            "Correta. O ato certifica uma situação preexistente constante dos registros administrativos, função típica dos atos enunciativos na classificação tradicional.",
+            "Incorreta. Ato punitivo impõe sanção por infração; certificar uma informação não equivale a aplicar penalidade administrativa.",
+            "Incorreta. Ato negocial refere-se à manifestação administrativa em relação a uma pretensão particular, como uma licença, não à mera certificação.",
+            "Incorreta. Ato normativo estabelece comandos gerais e abstratos; o documento descrito apenas declara uma informação existente nos arquivos."
+          ],
+          "explanation": "Na classificação doutrinária tradicional, atos enunciativos exteriorizam informação, fato ou situação reconhecida pela Administração, como certidões e atestados. Não se confundem com atos sancionatórios, negociais ou normativos. A Lei 9.051/1995 disciplina certidões para defesa de direitos e esclarecimento de situações, exemplificando a finalidade certificadora.",
+          "notaEditorial": "Revisão individualizada e conferência conceitual; gabarito e campos não sinalizados preservados."
+        }
+      ]
     }
   ]
 }
