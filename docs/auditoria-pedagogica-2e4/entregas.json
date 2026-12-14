@@ -8539,6 +8539,314 @@
           "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-060",
+      "disciplina": "mat",
+      "registros": [
+        {
+          "id": "Q-MAT-11-001-08",
+          "optionComments": [
+            "Incorreta. I e II são verdadeiras, pois 1000×1,1²=1210 e 1320 é menor que 1000×1,1³=1331 na mesma data. III também é verdadeira, pois 1210×1,1=1331.",
+            "Correta. I, II e III são verdadeiras: X e Y equivalem no segundo período, Z fica abaixo de 1331 no terceiro, e Y capitalizado mais um período vale 1331.",
+            "Incorreta. I e III são verdadeiras, mas II também: o VP de Z é 1320/1,331, inferior a 1000, porque o numerador é menor que 1331.",
+            "Incorreta. II e III são verdadeiras, mas I também: o fator de dois períodos é 1,21 e transforma 1000 exatamente em 1210."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-11-002-03",
+          "optionComments": [
+            "Incorreta. 1050 corresponderia a acrescentar 50 ao saldo, mas as saídas somam 400 e superam a entrada de 350 em 50.",
+            "Incorreta. 1750 não decorre do fluxo assinado: pagamentos de 120 e 280 devem ser subtraídos, não acrescentados ao saldo.",
+            "Correta. O fluxo líquido é 350−120−280=−50; somado ao saldo inicial de 1000, resulta em 950 reais.",
+            "Incorreta. 50 é o módulo do déficit do período, não o saldo final. É necessário descontar esse déficit dos 1000 iniciais."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-11-002-04",
+          "optionComments": [
+            "Incorreta. 80 é o fluxo líquido da semana, obtido por 1200−650−470; falta acrescentar o saldo inicial de 1800.",
+            "Incorreta. 1280 não corresponde à sequência de lançamentos: após receber há 3000, após pagar 650 há 2350, e após pagar 470 há 1880.",
+            "Incorreta. 2920 não resulta dos pagamentos informados, que totalizam 1120; partindo de 3000 após a entrada, restam 1880.",
+            "Correta. Somando entrada ao saldo inicial e subtraindo as duas saídas, 1800+1200−650−470=1880 reais."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-11-002-06",
+          "optionComments": [
+            "Incorreta. Sem aporte, o terceiro saldo diário chega a −250, violando a condição de manter todos os saldos não negativos.",
+            "Incorreta. 600 é suficiente, mas não mínimo: o maior déficit acumulado é 250 e um aporte desse valor já torna o terceiro saldo igual a zero.",
+            "Incorreta. 1100 é a saída isolada do terceiro dia, não o déficit acumulado; há 850 disponíveis antes dela, faltando apenas 250.",
+            "Correta. Os saldos sem aporte são 500, 850, −250 e 350; elevar todos em 250 elimina o menor saldo negativo com o menor aporte possível."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-11-002-07",
+          "optionComments": [
+            "Incorreta. O segundo saldo é 1160 e o fluxo −220, mas o terceiro saldo é 500 (B) e o encerramento 680 (C), invertidos na alternativa.",
+            "Correta. A sequência de saldos é 1400, 1160, 500 e 680. O fluxo total é −220; as associações são D, B, A, C.",
+            "Incorreta. Os saldos após o segundo e terceiro movimentos foram trocados: 1160 ocorre antes da saída de 660, que reduz o saldo a 500.",
+            "Incorreta. Os dois primeiros vínculos estão corretos, mas fluxo líquido é −220 (A) e saldo de encerramento é 680 (C)."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-11-002-08",
+          "optionComments": [
+            "Correta. I é verdadeira: 500−450=50; II é falsa porque o saldo efetivo é 1050; III é verdadeira, pois 1200−1050=150.",
+            "Incorreta. I é verdadeira, mas II confunde a previsão de 1200 com o saldo efetivo de 1050; a diferença de 150 torna III verdadeira.",
+            "Incorreta. II é falsa e III verdadeira, porém I também é verdadeira: o fluxo efetivo considera exclusivamente 500 recebidos e 450 pagos.",
+            "Incorreta. I é verdadeira e II falsa, mas III também é verdadeira: o desvio entre o saldo previsto e o realizado é de 150 reais."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-11-003-02",
+          "optionComments": [
+            "Incorreta. 210 não corresponde à soma dos valores presentes: cada parcela descontada pelo prazo próprio resulta em exatamente 100.",
+            "Incorreta. 190 subestima o valor equivalente; descontar 110 por 1,10 e 121 por 1,21 produz duas parcelas de 100.",
+            "Correta. VP=110/1,10+121/1,21=100+100=200 reais, igual ao preço à vista na taxa indicada.",
+            "Incorreta. 231 é a soma nominal de 110 e 121, sem descontar os fluxos futuros; não é o valor presente."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-11-003-04",
+          "optionComments": [
+            "Correta. A primeira parcela vale hoje 165/1,10=150 e a segunda 165/1,21≈136,36; somadas, valem aproximadamente 286,36 reais.",
+            "Incorreta. 330 é a soma nominal das duas prestações e ignora a taxa positiva e seus prazos distintos.",
+            "Incorreta. 300 é o preço à vista, mas não o VP das parcelas, que descontadas individualmente somam cerca de 286,36.",
+            "Incorreta. 272,73 corresponde a descontar ambas as parcelas por dois meses; a primeira vence em um mês e vale 150 hoje."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-11-003-05",
+          "optionComments": [
+            "Incorreta. A igualdade de valores nominais não implica equivalência financeira: 110 hoje valem 110, mas 110 em um período descontados a 10% valem 100.",
+            "Correta. A taxa positiva torna o valor presente dependente da data de cada pagamento; o mesmo total nominal em datas diferentes pode ter valores presentes distintos."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-11-003-06",
+          "optionComments": [
+            "Incorreta. A vale 2100 hoje, mas C custa 1155/1,10+1155/1,21≈2004,55 em valor presente, inferior a A.",
+            "Incorreta. B vale 900+1452/1,21=2100, igual a A, mas superior ao valor presente de C.",
+            "Correta. C tem VP=1050+954,545…≈2004,55, menor que os 2100 de A e B.",
+            "Incorreta. C é o plano de menor VP, mas 2310 é seu total nominal, não o valor descontado solicitado."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-11-003-07",
+          "optionComments": [
+            "Incorreta. 990 capitaliza os 900 restantes por apenas um mês a 10%; a parcela vence ao fim de dois meses.",
+            "Incorreta. 1080 aplica juros simples de 20% aos 900, mas o regime composto exige o fator 1,21.",
+            "Incorreta. 1815 capitaliza os 1500 integrais por dois meses, ignorando a entrada de 600 já paga hoje.",
+            "Correta. O VP residual é 1500−600=900; a parcela futura equivalente é 900×1,10²=1089 reais."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-11-004-04",
+          "optionComments": [
+            "Incorreta. I é verdadeira e II falsa, mas III é verdadeira: 440/400−1=0,10, ou 10% em um período.",
+            "Correta. A TIR é taxa que zera o VPL; fluxos não convencionais podem ter mais de uma raiz; neste fluxo de um período, a TIR é 10%.",
+            "Incorreta. I e III são verdadeiras, mas II é falsa: mudanças sucessivas de sinal do fluxo podem permitir múltiplas TIRs.",
+            "Incorreta. II é falsa e III verdadeira, mas I também é verdadeira pela própria definição de taxa interna de retorno."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-11-004-07",
+          "optionComments": [
+            "Incorreta. I é verdadeira, mas II também: 600/1,20−480=20; III é falsa porque 600/1,30−480≈−18,46.",
+            "Incorreta. II é verdadeira e III falsa, porém I também é verdadeira: 600/480−1=25%.",
+            "Correta. I: TIR=25%; II: VPL a 20%=20; III: VPL a 30%≈−18,46. Logo V, V, F.",
+            "Incorreta. I e II são verdadeiras, mas III é falsa: acima da TIR de 25%, neste fluxo convencional, o VPL torna-se negativo."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-11-004-08",
+          "optionComments": [
+            "Incorreta. 21% é a taxa acumulada de X nos dois períodos, não a taxa por período; Y rende 15% em um período.",
+            "Incorreta. 10,5% divide 21% por dois de forma linear; no regime composto, a taxa por período é √1,21−1=10%.",
+            "Incorreta. As taxas foram invertidas: X satisfaz (1+i)²=1,21 e Y satisfaz 1+i=1,15.",
+            "Correta. X tem TIR=√(1210/1000)−1=10%; Y tem TIR=1150/1000−1=15%, ambas por período."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-11-005-02",
+          "optionComments": [
+            "Correta. O custo variável total é 15×20=300; acrescentando o custo fixo de 600 uma única vez, o custo total é 900 reais.",
+            "Incorreta. 300 representa somente o custo variável de 20 atendimentos, omitindo o custo fixo de 600.",
+            "Incorreta. 12300 não corresponde à estrutura de custos: o custo fixo é incorrido uma única vez, não multiplicado pelo número de atendimentos.",
+            "Incorreta. 620 soma a quantidade de atendimentos ao custo fixo, sem multiplicá-la pelo custo variável unitário de 15 reais."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-061",
+      "disciplina": "mat",
+      "registros": [
+        {
+          "id": "Q-MAT-11-005-03",
+          "optionComments": [
+            "Incorreta. O custo variável total está associado corretamente a c, mas custo fixo corresponde a b e saldo orçamentário a a.",
+            "Correta. O custo fixo independe da quantidade dentro do intervalo relevante (b); CV=v×q (c); saldo=teto−gastos (a).",
+            "Incorreta. O saldo corresponde a a, mas custo fixo e variável total foram invertidos: fixo é b, variável total é c.",
+            "Incorreta. O custo fixo está corretamente associado a b, porém o saldo é a e o custo variável total é c."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-11-005-04",
+          "optionComments": [
+            "Incorreta. 900 é a diferença entre orçamento e custo fixo antes de considerar os 600 de custo variável; não é o saldo final.",
+            "Incorreta. 2100 é o custo total de 1500+20×30, não a parcela do orçamento que permanece disponível.",
+            "Correta. O custo total é 1500+600=2100; descontando-o dos 2400 previstos, permanecem 300 reais.",
+            "Incorreta. 600 é o custo variável total dos 30 pacotes, e não o saldo restante após todos os custos."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-11-005-05",
+          "optionComments": [
+            "Incorreta. Para q positivo, o custo médio é F/q+v; quando q cresce, a parcela F/q diminui, portanto o custo médio não aumenta nessas condições.",
+            "Correta. Com F positivo e v constante, ampliar q dilui o custo fixo por unidade; por exemplo, dobrar q reduz F/q à metade."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-11-005-06",
+          "optionComments": [
+            "Correta. O teto utilizável é 4000−350=3650; descontando 1150, restam 2500 para unidades. Como 2500/32=78,125, o máximo inteiro é 78.",
+            "Incorreta. 89 unidades custariam 1150+89×32=3998, consumindo a reserva de 350 exigida pelo problema.",
+            "Incorreta. 79 unidades custam 1150+2528=3678, ultrapassando o limite utilizável de 3650 em 28 reais.",
+            "Incorreta. 114 unidades já custariam 3648 apenas em custos variáveis; acrescentar 1150 excederia tanto o teto utilizável quanto o orçamento integral."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-11-005-07",
+          "optionComments": [
+            "Incorreta. Total e variável estão corretos, mas custo médio é 1800/60=30 (A) e saldo é 2100−1800=300 (B).",
+            "Correta. CV=15×60=900 (D); CT=1800 (C); CM=30 (A); saldo=300 (B). Assim, C, D, A, B.",
+            "Incorreta. As duas primeiras associações estão invertidas: o custo total inclui o fixo e vale 1800, enquanto o variável vale 900.",
+            "Incorreta. O total e o custo médio estão corretos, mas 300 é saldo do teto e 900 é custo variável total."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-11-005-08",
+          "optionComments": [
+            "Incorreta. Em q=40, A=360+720=1080 e B=600+480=1080. A igualdade não satisfaz a condição estritamente mais barato.",
+            "Incorreta. Em q=39, A=1062 e B=1068; B ainda custa seis reais a mais, não é a opção mais barata.",
+            "Correta. B<A implica 600+12q<360+18q, ou 240<6q, portanto q>40. O menor inteiro é 41.",
+            "Incorreta. Em 60 unidades B é mais barato, mas não é o primeiro inteiro a satisfazer a desigualdade; isso ocorre já em 41."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-12-001-02",
+          "optionComments": [
+            "Incorreta. 3(x+7)=3x+21, contando os sete lápis avulsos três vezes, embora sejam acrescentados uma única vez ao total.",
+            "Incorreta. x+21 considera apenas uma caixa com x lápis e triplica os avulsos; as três caixas deveriam contribuir com 3x.",
+            "Incorreta. 7x+3 troca o número de caixas e a quantidade avulsa: há três grupos de x, não sete grupos.",
+            "Correta. Três caixas idênticas contêm x+x+x=3x lápis; acrescentando sete avulsos, obtém-se 3x+7."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-12-001-03",
+          "optionComments": [
+            "Correta. Quatro cadernos custam 4x e duas canetas custam 6; para x=7, 4×7+6=34 reais.",
+            "Incorreta. 4(x+6) multiplica também o custo das duas canetas por quatro, contando oito canetas em vez de duas.",
+            "Incorreta. x+12 não representa quatro cadernos nem o custo de duas canetas; o termo do caderno deve ser 4x e a constante 6.",
+            "Incorreta. 4x+3 contabiliza quatro cadernos e somente uma caneta, omitindo os três reais da segunda."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-12-001-04",
+          "optionComments": [
+            "Incorreta. 5(x−5)=5x−25 subtrai cinco unidades de cada caixa, mas a variação líquida total de envelopes é −5.",
+            "Correta. O estoque inicial é 5x+12; retirando 17, obtém-se 5x+12−17=5x−5.",
+            "Incorreta. 5x+29 soma 12 e 17, mas a distribuição é uma retirada de 17, não uma entrada.",
+            "Incorreta. 5x−17 ignora os doze envelopes soltos que integravam o estoque inicial."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-12-001-06",
+          "optionComments": [
+            "Incorreta. 1,8(f+np) aplica o desconto também às duas taxas fixas, mas apenas o componente das páginas pode ser reduzido.",
+            "Correta. Cada pedido custa f+0,9np; dois pedidos totalizam 2f+1,8np, preservando integralmente as duas taxas fixas.",
+            "Incorreta. f+1,8np desconta corretamente as páginas, mas inclui apenas uma taxa fixa apesar dos dois pedidos independentes.",
+            "Incorreta. 2(f+np)−0,1np desconta 10% das páginas de apenas um pedido; o desconto total é 0,2np."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-12-001-08",
+          "optionComments": [
+            "Incorreta. I é verdadeira, mas III é falsa em geral: para x=100, B=125 e C=105, diferença relativa de 20/105. II também é verdadeira.",
+            "Incorreta. II é verdadeira, pois 1,25x−20>x equivale a x>80, mas III é falsa e I também é verdadeira.",
+            "Incorreta. I e II são verdadeiras, mas III não vale para todo x admissível: a diferença fixa de 20 não representa sempre 25% de C.",
+            "Correta. A=x, B=1,25x, C=1,25x−20; a soma é 3,5x−20 e C>A se x>80. III é falsa pelo contraexemplo x=100."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-12-002-02",
+          "optionComments": [
+            "Correta. Os coeficientes lineares somam 8+2−5=5 e as constantes −3+7=4; a forma reduzida é 5x+4.",
+            "Incorreta. O coeficiente de x é 5, mas −3+7=4, não −10; a constante resulta de adição de números com sinais opostos.",
+            "Incorreta. 15x resulta de somar o módulo de −5 em vez de subtraí-lo; o coeficiente correto é 5.",
+            "Incorreta. O coeficiente de x está correto, mas 10 seria a soma dos módulos de 3 e 7; com sinais, o resultado é 4."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-12-002-03",
+          "optionComments": [
+            "Incorreta. I e II são verdadeiras, mas III é falsa: a soma de 3x e 2x² não produz 5x³ porque os termos não são semelhantes.",
+            "Correta. I soma coeficientes de a; II subtrai coeficientes de x²; III é falsa porque adição de termos de graus diferentes não soma expoentes.",
+            "Incorreta. I é verdadeira, porém II também: 4x²−x²=3x². III é falsa pela diferença entre as partes literais.",
+            "Incorreta. II é verdadeira, mas I também, pois 2a+5a=7a; III não é válida porque x e x² são termos não semelhantes."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-12-002-04",
+          "optionComments": [
+            "Incorreta. Os coeficientes de x² e x estão corretos, mas as constantes são 7+1=8, não 6.",
+            "Incorreta. Somar módulos dos coeficientes negativos produz 5x² e 8x incorretamente; é necessário respeitar as subtrações.",
+            "Correta. Agrupando termos semelhantes: (3−2)x²+(5−3)x+(7+1)=x²+2x+8.",
+            "Incorreta. O termo quadrático e a constante estão corretos, mas 5x−3x=2x, e não 8x."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-12-002-06",
+          "optionComments": [
+            "Correta. O colchete é 2x²−4xy+y²; subtraindo-o e somando o último parêntese, os coeficientes são 0, 3 e 2: 3xy+2y².",
+            "Incorreta. −5xy+4y² decorre de não inverter adequadamente os sinais do colchete: −2xy+4xy+xy=3xy e 3y²−y²=2y².",
+            "Incorreta. O coeficiente de xy está correto, mas o termo +y² dentro do colchete é subtraído, produzindo 3y²−y²=2y².",
+            "Incorreta. Os termos quadráticos se anulam: 5x²−2x²−3x²=0, não 6x²; restam 3xy+2y²."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo conferido, gabarito, fundamento geral e demais campos preservados."
+        }
+      ]
     }
   ]
 }
