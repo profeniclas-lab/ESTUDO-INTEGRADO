@@ -7363,6 +7363,296 @@
           "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-052",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-15-006-04",
+          "optionComments": [
+            "Incorreta. A ausência de decreto legislativo não converte medida provisória em lei complementar; essa espécie exige procedimento legislativo e maioria absoluta próprios.",
+            "Incorreta. A perda de eficácia não implica nulidade universal dos atos, pois o art. 62, § 11, preserva determinadas relações jurídicas constituídas durante a vigência.",
+            "Correta. O § 11 preserva a regência pela medida provisória das relações constituídas e dos atos praticados durante sua vigência se não houver decreto legislativo em sessenta dias.",
+            "Incorreta. A regra protege situações constituídas durante a vigência, sem restaurar a eficácia normativa da medida provisória para disciplinar indefinidamente atos futuros."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-15-007-02",
+          "optionComments": [
+            "Incorreta. O decreto legislativo está associado corretamente à disciplina dos efeitos da MP, mas a resolução formaliza delegação e o decreto regulamentar executa a lei.",
+            "Incorreta. A delegação legislativa é formalizada por resolução do Congresso, enquanto a disciplina das relações da MP não convertida cabe a decreto legislativo.",
+            "Incorreta. A resolução está associada corretamente à delegação, mas execução da lei cabe ao decreto regulamentar e disciplina das relações da MP ao decreto legislativo.",
+            "Correta. O decreto legislativo disciplina relações da MP não convertida; a resolução delimita delegação legislativa; o decreto regulamentar destina-se à execução da lei."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-15-007-03",
+          "optionComments": [
+            "Incorreta. I é verdadeira, mas II generaliza indevidamente os efeitos das resoluções; III também é verdadeira pela distinção entre decreto executivo e legislativo.",
+            "Correta. I decorre do art. 68, § 2º, e III do art. 59, VI; II é falsa porque resoluções podem produzir efeitos externos.",
+            "Incorreta. I e III estão corretas, mas II é falsa: a resolução que formaliza delegação legislativa é exemplo de ato com efeitos além da organização interna.",
+            "Incorreta. III é verdadeira, mas I também: a Constituição exige resolução do Congresso que especifique conteúdo e termos do exercício da delegação legislativa."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-08-001-01",
+          "optionComments": [
+            "Correta. O art. 14, § 1º, II, c, estabelece alistamento e voto facultativos para maiores de dezesseis e menores de dezoito anos.",
+            "Incorreta. A pessoa de dezessete anos pode exercer o direito de voto sem obrigatoriedade, pois integra a faixa etária constitucional de alistamento facultativo."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-08-001-02",
+          "optionComments": [
+            "Incorreta. O eleitor alfabetizado de 25 anos está sujeito à obrigatoriedade como regra, enquanto o analfabeto possui faculdade; o conscrito durante serviço obrigatório é inalistável.",
+            "Correta. O art. 14 distingue obrigatoriedade do eleitor alfabetizado adulto, faculdade do analfabeto e proibição de alistamento do conscrito durante serviço militar obrigatório.",
+            "Incorreta. O analfabeto está corretamente associado à faculdade, mas o adulto alfabetizado vota obrigatoriamente como regra e o conscrito não pode alistar-se durante o serviço.",
+            "Incorreta. O adulto alfabetizado está corretamente associado à obrigatoriedade, porém analfabetismo não impede alistamento e a condição de conscrito durante serviço obrigatório o impede."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-08-001-04",
+          "optionComments": [
+            "Incorreta. A pessoa de 72 anos pode alistar-se e votar facultativamente, assim como a de 17; idade avançada não caracteriza inalistabilidade.",
+            "Incorreta. O sufrágio universal não elimina hipóteses constitucionais de facultatividade; ambas as pessoas se enquadram nas exceções do art. 14, § 1º.",
+            "Incorreta. A Constituição permite o voto facultativo das duas pessoas; não impõe voto à maior de setenta nem proíbe voto à maior de dezesseis e menor de dezoito.",
+            "Correta. O art. 14, § 1º, II, prevê alistamento e voto facultativos tanto para maiores de setenta anos quanto para maiores de dezesseis e menores de dezoito."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-08-002-01",
+          "optionComments": [
+            "Incorreta. A consulta prévia à edição de ato legislativo ou administrativo caracteriza plebiscito, não referendo, conforme distinção do art. 2º da Lei 9.709/1998.",
+            "Correta. Referendo ocorre após o ato submetido à consulta popular para ratificação ou rejeição, distinguindo-se do plebiscito, que é anterior à deliberação."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-08-002-02",
+          "optionComments": [
+            "Correta. O art. 61, § 2º, exige assinatura de pelo menos um por cento do eleitorado nacional, distribuído em cinco Estados ou mais, com mínimo local de três décimos por cento.",
+            "Incorreta. Cinco Estados constituem a distribuição territorial mínima correta, porém o percentual nacional exigido pela Constituição é um por cento, não cinco.",
+            "Incorreta. Um por cento é o piso nacional correto, mas a distribuição deve alcançar pelo menos cinco Estados, com percentual mínimo em cada um.",
+            "Incorreta. Três décimos por cento correspondem ao mínimo de eleitores de cada Estado abrangido, não ao percentual nacional; o número mínimo de Estados é cinco."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-08-003-01",
+          "optionComments": [
+            "Incorreta. A idade mínima constitucional para Senador é trinta e cinco anos; trinta anos correspondem aos cargos de Governador e Vice-Governador estadual ou distrital.",
+            "Correta. O art. 14, § 3º, VI, a, exige trinta e cinco anos para Senador, Presidente e Vice-Presidente da República."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-08-004-01",
+          "optionComments": [
+            "Correta. O art. 14, § 4º, estabelece inelegibilidade dos analfabetos, embora o § 1º lhes assegure alistamento e voto facultativos.",
+            "Incorreta. A capacidade eleitoral ativa facultativa não implica capacidade eleitoral passiva; o analfabeto pode votar, mas a Constituição veda sua elegibilidade."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-08-004-04",
+          "optionComments": [
+            "Correta. O art. 14, § 8º, II, prevê agregação pela autoridade superior e passagem automática à inatividade na diplomação se eleito o militar com mais de dez anos.",
+            "Incorreta. O afastamento da atividade previsto no inciso I refere-se ao militar com menos de dez anos de serviço, não à situação descrita.",
+            "Incorreta. O militar eleito com mais de dez anos não permanece em atividade após diplomação, pois o texto constitucional determina sua passagem automática à inatividade.",
+            "Incorreta. O militar alistável pode concorrer, desde que observadas as condições específicas do art. 14, § 8º, relacionadas ao tempo de serviço."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-08-005-01",
+          "optionComments": [
+            "Incorreta. O art. 15 veda cassação de direitos políticos e limita perda ou suspensão às hipóteses enumeradas constitucionalmente, sem admitir punição administrativa por divergência política.",
+            "Correta. A proteção constitucional impede cassação arbitrária; eventual perda ou suspensão depende de enquadramento nas hipóteses expressamente previstas no art. 15."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-08-005-02",
+          "optionComments": [
+            "Incorreta. Filiação sindical e exercício de mandato não constituem a hipótese acrescentada ao art. 15 pela Emenda Constitucional 142 de 2026.",
+            "Correta. A EC 142/2026 acrescentou o inciso III-A, relativo à prisão provisória durante o período de recolhimento, distinguindo-o da condenação criminal transitada em julgado.",
+            "Incorreta. A mera investigação policial sem prisão não se enquadra no inciso III-A, que exige prisão provisória durante o período de recolhimento.",
+            "Incorreta. A hipótese acrescida não é condenação civil durante recurso, mas prisão provisória durante o recolhimento, conforme art. 15, III-A."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-08-006-01",
+          "optionComments": [
+            "Incorreta. O art. 16 prevê vigência desde a publicação, mas impede aplicação à eleição que ocorra até um ano da vigência da lei modificadora do processo eleitoral.",
+            "Correta. A anterioridade eleitoral limita a aplicação da norma ao pleito abrangido pelo intervalo constitucional, não impede sua entrada imediata em vigor."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-08-006-02",
+          "optionComments": [
+            "Correta. O art. 16 distingue vigência desde a publicação e inaplicabilidade à eleição que ocorra até um ano da data de vigência.",
+            "Incorreta. A Constituição não condiciona a entrada em vigor à realização de eleição e estabelece intervalo de um ano, não de seis meses.",
+            "Incorreta. A publicação, não simplesmente a sanção, determina a vigência prevista no art. 16; o intervalo de proteção eleitoral é de um ano.",
+            "Incorreta. Diplomação não constitui marco de vigência da lei modificadora do processo eleitoral, tampouco três meses correspondem à anterioridade constitucional."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-053",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-08-006-03",
+          "optionComments": [
+            "Incorreta. A anterioridade do art. 16 não posterga a vigência por um ano; a lei entra em vigor na data de sua publicação.",
+            "Incorreta. A publicação antes do pleito não basta para autorizar aplicação, pois dez meses estão compreendidos no período constitucional de anterioridade eleitoral.",
+            "Incorreta. A publicação no intervalo protegido não torna a lei definitivamente inválida; a Constituição impede sua aplicação ao pleito abrangido pelo prazo.",
+            "Correta. A lei vigora desde a publicação, mas não se aplica à eleição realizada dez meses depois, conforme a regra expressa do art. 16."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-17-001-01",
+          "optionComments": [
+            "Correta. O art. 79 distingue sucessão em caso de vacância definitiva e substituição durante impedimento temporário do Presidente da República pelo Vice-Presidente.",
+            "Incorreta. A Constituição atribui ao Vice tanto substituição temporária quanto sucessão definitiva, conforme a natureza do afastamento do titular do Executivo."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-17-001-02",
+          "optionComments": [
+            "Incorreta. A titularidade presidencial está corretamente associada, mas sucessão compete ao Vice, enquanto Ministros auxiliam na direção setorial da administração federal.",
+            "Correta. O Presidente exerce a titularidade do Executivo federal; o Vice sucede em caso de vaga; os Ministros auxiliam na direção administrativa de suas áreas.",
+            "Incorreta. A sucessão está corretamente atribuída ao Vice, mas o Presidente é titular do Executivo e o Ministro exerce auxílio na direção setorial.",
+            "Incorreta. O auxílio setorial está corretamente associado ao Ministro, mas titularidade presidencial e sucessão pelo Vice foram indevidamente invertidas na alternativa."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-17-001-03",
+          "optionComments": [
+            "Incorreta. I e II são verdadeiras, mas III ignora a substituição presidencial em caso de impedimento e outras atribuições constitucionais do Vice.",
+            "Correta. A idade mínima de 35 anos e a nacionalidade nata são exigidas para ambos; III é falsa porque o Vice também substitui o titular em impedimentos.",
+            "Incorreta. I é verdadeira, porém III restringe indevidamente a atuação do Vice à renúncia; II também corresponde à reserva constitucional de nacionalidade nata.",
+            "Incorreta. II está correta, mas I também: o art. 14, § 3º, VI, a, estabelece idade mínima de trinta e cinco anos para ambos."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-17-002-01",
+          "optionComments": [
+            "Incorreta. O art. 77, § 2º, exclui votos brancos e nulos do cálculo da maioria absoluta necessária à eleição presidencial no primeiro turno.",
+            "Correta. A maioria absoluta é calculada sobre votos válidos, desconsiderados brancos e nulos, de modo que essas manifestações não integram a base de cálculo."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-17-002-03",
+          "optionComments": [
+            "Correta. A sequência V, V, F corresponde à posse em 5/1/2027 conforme EC 111/2021, à conclusão do período pelos eleitos e à precedência do presidente da Câmara.",
+            "Incorreta. II é verdadeira e III falsa, mas I também é verdadeira porque a nova data constitucional de posse se aplica às eleições presidenciais de 2026.",
+            "Incorreta. I e II são verdadeiras: a posse ocorre em cinco de janeiro de 2027 e os eleitos em dupla vacância completam o período restante.",
+            "Incorreta. II está correta, mas III contraria a ordem do art. 80, que começa pelo presidente da Câmara; I também é verdadeira."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-17-003-01",
+          "optionComments": [
+            "Correta. O art. 84, XXIX, incluído pela EC 142/2026, atribui expressamente ao Presidente da República a fixação da Política Nacional de Inteligência.",
+            "Incorreta. A competência presidencial foi expressamente acrescentada ao art. 84 e não se confunde com o controle parlamentar da inteligência previsto no art. 49."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-17-003-02",
+          "optionComments": [
+            "Incorreta. O decreto autônomo não autoriza criar cargos públicos; o art. 84, VI, b, permite extinguir funções ou cargos públicos quando vagos.",
+            "Incorreta. A reorganização administrativa por decreto autônomo não pode implicar criação ou extinção de órgãos públicos, nos termos do art. 84, VI, a.",
+            "Correta. O art. 84, VI, b, autoriza extinguir função ou cargo público federal quando vago, independentemente de lei específica para esse ato.",
+            "Incorreta. A competência de organização administrativa por decreto do art. 84, VI, a, exige ausência de aumento de despesa e de criação ou extinção de órgãos."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-17-003-04",
+          "optionComments": [
+            "Incorreta. O decreto de execução pressupõe lei a regulamentar; a invocação do art. 84, VI, a, não autoriza criar órgão nem aumentar despesa.",
+            "Incorreta. Ratificação pelo Vice-Presidente não afasta as condições constitucionais impostas à organização e ao funcionamento da administração por decreto autônomo.",
+            "Incorreta. A integração à administração federal não torna irrestrita a reorganização por decreto: a criação de órgão e o aumento de despesa extrapolam seus limites.",
+            "Correta. O art. 84, VI, a, exige ausência de aumento de despesa e de criação ou extinção de órgãos; o decreto descrito viola ambas as condições."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-17-004-01",
+          "optionComments": [
+            "Incorreta. A autorização de dois terços da Câmara é requisito para instauração do procedimento, não julgamento definitivo nem condenação do Presidente da República.",
+            "Correta. O julgamento compete ao Senado nos crimes de responsabilidade e ao STF nas infrações penais comuns, conforme a disciplina do art. 86."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-17-004-03",
+          "optionComments": [
+            "Incorreta. III é verdadeira, mas I também: nos crimes de responsabilidade, o afastamento decorre da instauração do processo pelo Senado Federal.",
+            "Incorreta. III está correta, porém II confunde cessação do afastamento com extinção do processo; I também é verdadeira conforme art. 86, § 1º.",
+            "Correta. I e III reproduzem os marcos do art. 86, § 1º; II é falsa porque o decurso de 180 dias encerra o afastamento, sem impedir prosseguimento do processo.",
+            "Incorreta. I e III são verdadeiras, mas II contraria o art. 86, § 2º, que determina cessação do afastamento sem prejuízo do regular prosseguimento."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-17-005-01",
+          "optionComments": [
+            "Incorreta. O art. 87 admite brasileiros que preencham seus requisitos, enquanto o art. 12, § 3º, VII, reserva especificamente a pasta da Defesa aos natos.",
+            "Correta. A nacionalidade nata não é requisito geral de todos os cargos ministeriais; a reserva constitucional específica recai sobre o Ministro de Estado da Defesa."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-17-005-03",
+          "optionComments": [
+            "Incorreta. I é falsa porque ministro não possui iniciativa ordinária de PEC; II e III são verdadeiras por corresponderem às atribuições enumeradas no art. 87.",
+            "Incorreta. I é falsa porque ministro não edita emenda constitucional; II é verdadeira pela competência de expedir instruções e III também é verdadeira.",
+            "Incorreta. I é falsa, mas II é verdadeira: expedir instruções para execução de leis, decretos e regulamentos é atribuição expressamente prevista no art. 87.",
+            "Correta. A sequência F, V, V distingue ausência de competência para editar emenda constitucional e atribuições ministeriais de instrução, orientação, coordenação e supervisão administrativa."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-17-006-03",
+          "optionComments": [
+            "Incorreta. I e III são verdadeiras, mas II também: o Conselho de Defesa Nacional opina nas hipóteses de declaração de guerra e celebração da paz.",
+            "Incorreta. III está correta, porém I também porque o Vice integra os dois Conselhos, e II corresponde à atribuição consultiva do Conselho de Defesa Nacional.",
+            "Incorreta. I e II são verdadeiras, mas III também: o art. 89, VII, prevê participação de seis cidadãos brasileiros natos no Conselho da República.",
+            "Correta. As três proposições correspondem aos arts. 89 e 91: Vice integra ambos os Conselhos, Defesa Nacional opina sobre guerra e paz, e República inclui cidadãos natos."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-18-001-02",
+          "optionComments": [
+            "Incorreta. O CNMP exerce controle administrativo e financeiro do Ministério Público nos termos do art. 130-A, não integra o rol de órgãos judiciais do art. 92.",
+            "Incorreta. O TCU auxilia o Congresso no controle externo, conforme art. 71, sem integrar o Poder Judiciário ou exercer o controle administrativo próprio do CNJ.",
+            "Incorreta. A AGU representa a União e exerce consultoria jurídica do Executivo federal, nos termos do art. 131, não compondo o rol do Judiciário.",
+            "Correta. O CNJ integra o rol de órgãos do Judiciário pelo art. 92, I-A, e exerce controle administrativo, financeiro e disciplinar conforme o art. 103-B."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; gabarito, fundamento geral e demais campos preservados."
+        }
+      ]
     }
   ]
 }
