@@ -13787,6 +13787,319 @@
           "notaEditorial": "Revisão individualizada de interpretação, reescrita, morfologia e variação linguística; gabarito, fundamento e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-094",
+      "disciplina": "pt",
+      "registros": [
+        {
+          "id": "Q-POR-06-001-04",
+          "optionComments": [
+            "Incorreta. Vocabulário especializado pode circular em uma profissão e constituir marca de variação social ligada à atividade desempenhada pelos integrantes dessa comunidade.",
+            "Incorreta. A mudança de palavras, sentidos ou construções ao longo de gerações caracteriza variação histórica, independentemente da localização geográfica dos falantes.",
+            "Correta. A afirmação é incorreta: uma região abriga diferenças de idade, grupos sociais e situações comunicativas; pertencer ao mesmo território não exige uniformidade linguística.",
+            "Incorreta. Designações regionais distintas podem nomear objetos equivalentes, como mandioca e macaxeira em muitos contextos; a diferença lexical não impede equivalência referencial."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-06-002-03",
+          "optionComments": [
+            "Correta. Uma reunião formal pode usar fala planejada; aplicativo pode veicular escrita informal; modalidade não determina formalidade absoluta, e o registro depende da situação. V, V, F, V.",
+            "Incorreta. III é falsa porque uma conversa escrita informal pode ser menos monitorada que uma exposição oral solene; IV é verdadeira pela dependência do contexto.",
+            "Incorreta. II é verdadeira: mensagens escritas podem empregar abreviações e registro coloquial. III é falsa porque oralidade e escrita não formam uma escala rígida de formalidade.",
+            "Incorreta. I é verdadeira: uma apresentação oral institucional pode exigir planejamento lexical e sintático cuidadoso, demonstrando que a fala também admite registro formal."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-06-002-04",
+          "optionComments": [
+            "Incorreta. Substituir regionalismos pouco transparentes por equivalentes compreensíveis ao público amplo favorece a adequação comunicativa, desde que os sentidos e dados sejam preservados.",
+            "Correta. É a exceção: até sexta-feira estabelece limite verificável, enquanto o quanto antes exprime urgência imprecisa. A redução retira informação necessária à ação do destinatário.",
+            "Incorreta. Preservar requisitos, datas e procedimentos garante que o destinatário consiga executar a ação solicitada; concisão não significa eliminar conteúdo operacional.",
+            "Incorreta. Frases diretas podem reduzir esforço interpretativo e fórmulas burocráticas dispensáveis, desde que não comprometam cortesia, precisão ou informações essenciais à orientação."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-06-003-02",
+          "optionComments": [
+            "Correta. I distingue o modelo codificado de referência; II reconhece usos efetivos que podem divergir dele. III é falsa porque variedade linguística não mede inteligência.",
+            "Incorreta. III invalida o conjunto: diferenças em relação ao padrão prescrito dizem respeito a práticas linguísticas e contextos, não demonstram inferioridade intelectual do falante.",
+            "Incorreta. II é verdadeira pela distinção entre uso efetivo e prescrição, mas III estabelece uma relação discriminatória sem fundamento; I também está correta.",
+            "Incorreta. I é verdadeira, mas III confunde adequação a convenções formais com capacidade cognitiva; II também descreve corretamente a diferença entre norma e uso."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-06-004-04",
+          "optionComments": [
+            "Incorreta. Explicitar a pessoa representada por ela, após verificar o referente real, evita que dois antecedentes possíveis permaneçam concorrentes no aviso escrito autossuficiente.",
+            "Incorreta. Ordenar instruções segundo dependências e sequência de execução facilita que o leitor compreenda o procedimento sem contar com explicações presenciais adicionais.",
+            "Incorreta. Aqui é expressão dêitica espacial dependente da situação; quando o local é conhecido, sua identificação nominal permite compreender o aviso fora da situação original.",
+            "Correta. É a exceção: amanhã depende da data de enunciação. Converter essa referência em data sem verificar quando a fala ocorreu introduz informação potencialmente falsa."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-06-005-03",
+          "optionComments": [
+            "Incorreta. II é falsa porque eliminar a expressão temporal retira a exigência de recebimento prévio dos documentos; III é verdadeira pela adequação do registro institucional.",
+            "Correta. A expressão após o recebimento condiciona temporalmente a análise à entrega documental; o registro é direto e institucional. Suprimi-la elimina a condição, tornando II falsa.",
+            "Incorreta. II impede aceitar todas: sem a expressão após o recebimento, o leitor pode interpretar a análise como independente da entrega dos documentos obrigatórios.",
+            "Incorreta. I está correta, mas II confunde concisão com preservação do conteúdo; a condição documental desaparece na supressão, enquanto III também está correta."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-06-005-04",
+          "optionComments": [
+            "Correta. É a exceção: preferencial sugere escolha ou prioridade, não obrigatoriedade. Essa mudança pode levar o usuário a protocolar pedido sem documento efetivamente exigido.",
+            "Incorreta. Períodos claros e eliminação de burocratês facilitam entendimento pelo público, contanto que os requisitos e informações necessários ao atendimento sejam preservados.",
+            "Incorreta. Explicar siglas internas na primeira ocorrência, quando não forem familiares ao destinatário, reduz dependência de conhecimento prévio sobre a estrutura institucional.",
+            "Incorreta. Indicar local, canal e prazo com precisão permite ao usuário cumprir o procedimento e evita que informações vagas impeçam a apresentação da solicitação."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-16-002-02",
+          "optionComments": [
+            "Incorreta. Revisou está na terceira pessoa singular e não concorda com os dois núcleos coordenados do sujeito anteposto, diretora e contador.",
+            "Correta. Revisaram é terceira pessoa plural do pretérito perfeito; a flexão corresponde ao sujeito composto anteposto, formado por dois agentes coordenados pela conjunção e.",
+            "Incorreta. Revisa está no singular, inadequado ao sujeito composto anteposto; a concordância exige revisam no presente ou revisaram no pretérito apresentado.",
+            "Incorreta. Revisava está no singular do pretérito imperfeito; mesmo nessa perspectiva temporal, o sujeito composto exigiria revisavam, e não concordância apenas com contador."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-16-002-04",
+          "optionComments": [
+            "Incorreta. Os três sujeitos possuem núcleos coordenados; o primeiro inclui eu e exige primeira pessoa plural, e os dois restantes exigem terceira pessoa plural.",
+            "Incorreta. Conferimos e chegaram estão adequados aos respectivos sujeitos, mas validou permanece singular diante de coordenadora e revisor, sujeito composto anteposto.",
+            "Correta. Eu integra o primeiro sujeito e determina primeira pessoa plural; coordenadora e revisor, assim como pareceres e atas, determinam terceira pessoa plural.",
+            "Incorreta. Conferiram é terceira pessoa plural e exclui a concordância de primeira pessoa exigida pela presença de eu; validaram e chegaram estão adequados."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-16-003-02",
+          "optionComments": [
+            "Incorreta. Fazer com sentido de tempo transcorrido é impessoal; dois anos não é sujeito e não determina plural. A forma normativa é faz dois anos.",
+            "Incorreta. Haver indicando tempo decorrido é impessoal; três meses não constitui sujeito. A construção exige havia três meses, sem flexão no plural.",
+            "Correta. Faz permanece na terceira pessoa singular porque indica tempo decorrido, sem sujeito; dois anos especifica a duração, e não um agente plural.",
+            "Incorreta. A impessoalidade de fazer temporal se estende ao auxiliar da locução; deve fazer dois anos é a forma esperada, sem pluralização de deve."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-16-003-03",
+          "optionComments": [
+            "Incorreta. II é verdadeira: existir é pessoal e concorda com arquivos; III é falsa porque haver existencial mantém também o auxiliar no singular.",
+            "Correta. Houve é impessoal; existiam concorda com arquivos; devem haver infringe a impessoalidade da locução; faz indica tempo decorrido no singular. V, V, F, V.",
+            "Incorreta. I é verdadeira: haver com sentido de existir não tem sujeito e permanece singular, independentemente do plural de muitas dúvidas.",
+            "Incorreta. III é falsa porque deve haver é a forma impessoal adequada; IV é verdadeira porque fazer indicando tempo decorrido não concorda com semanas."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-16-003-04",
+          "optionComments": [
+            "Incorreta. Pode haver está no singular, pois a impessoalidade de haver existencial se estende ao auxiliar modal; mudanças não funciona como sujeito da locução.",
+            "Incorreta. Existir é verbo pessoal e informações constitui sujeito plural posposto; existem respeita a concordância esperada e não reproduz a impessoalidade de haver.",
+            "Incorreta. Há indica tempo decorrido e permanece singular; meses não determina a concordância de haver, enquanto aguardamos flexiona segundo o sujeito de outra oração.",
+            "Correta. É a construção inadequada solicitada: haver existencial é impessoal, e o auxiliar permanece singular. A forma normativa é deve haver novas vagas."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-16-004-02",
+          "optionComments": [
+            "Incorreta. Entregue funciona como particípio da passiva e deve concordar com certidões, feminino plural; a forma adequada é as certidões foram entregues.",
+            "Correta. Anexas é adjetivo relacionado a atas e concorda em gênero e número com o substantivo feminino plural, formando predicação nominalmente adequada.",
+            "Incorreta. Meio, quando modifica o adjetivo apreensivas com sentido de um pouco, é advérbio invariável; a construção normativa é meio apreensivas.",
+            "Incorreta. Reclamações é sujeito paciente plural da passiva, exigindo foram recebidas; bastante, como determinante desse substantivo, deve flexionar: bastantes reclamações."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-16-004-03",
+          "optionComments": [
+            "Incorreta. Meia indica metade de uma hora, não intensidade; meio modifica cansadas como advérbio, e bastantes determina a quantidade de argumentos com flexão plural.",
+            "Incorreta. O primeiro emprego é numeral, mas meio em meio cansadas não qualifica diretamente as servidoras como adjetivo; bastantes argumentos contém determinante variável.",
+            "Correta. Meia é numeral fracionário concordante com hora; meio é advérbio de intensidade invariável; bastantes determina argumentos e flexiona de acordo com o nome.",
+            "Incorreta. Meia exprime quantidade fracionária, não pessoa gramatical; meio intensifica adjetivo e bastantes determina substantivo, sem exercer função de auxiliar verbal."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-16-004-04",
+          "optionComments": [
+            "Incorreta. Próprias funciona como elemento adjetivo de reforço e concorda com gestoras no feminino plural; a concordância nominal está adequada.",
+            "Incorreta. Menos é palavra invariável nessa função quantitativa e não recebe flexão feminina; menos solicitações permanece correto diante do substantivo plural.",
+            "Correta. É a construção inadequada: anexo funciona como adjetivo predicativo e deve concordar com planilhas no feminino plural. A forma esperada é seguiram anexas.",
+            "Incorreta. Devidamente é advérbio invariável que modifica assinados; o particípio concorda com relatórios no masculino plural, respeitando a concordância nominal."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-095",
+      "disciplina": "pt",
+      "registros": [
+        {
+          "id": "Q-RED-01-001-04",
+          "optionComments": [
+            "Incorreta. Identificar os candidatos atingidos delimita o alcance da medida, evita aplicação indevida a outros grupos e fornece informação necessária para orientar o público.",
+            "Incorreta. Especificar a etapa alterada distingue, por exemplo, inscrição de recurso ou convocação; isso torna possível reconhecer qual procedimento sofreu mudança.",
+            "Incorreta. Prazo e canal institucional são elementos operacionais que permitem cumprir a medida ou solicitar esclarecimento sem depender de material externo impreciso.",
+            "Correta. É a exceção: deslocar o prazo para material promocional prejudica a utilidade do aviso, e privilegiar elogio à gestão contraria a finalidade informativa e impessoal."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RED-01-002-02",
+          "optionComments": [
+            "Incorreta. A redação identifica o local, mas remete o período a confirmação posterior, embora o enunciado informe que o prazo já está confirmado.",
+            "Correta. A frase explicita objeto da entrega, data-limite, horário e local em um período direto, permitindo que o destinatário planeje o cumprimento do prazo.",
+            "Incorreta. A data é precisa, mas a hora permanece dependente de divulgação futura; a redação não comunica integralmente o prazo confirmado solicitado pelo enunciado.",
+            "Incorreta. Até 17h esclarece o horário de encerramento, mas último dia do prazo não identifica a data; o leitor não recebe todas as informações necessárias."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RED-01-002-04",
+          "optionComments": [
+            "Incorreta. Distinguir a solicitação de sua resposta esclarece qual documento será enviado e evita confusão entre objeto inicial do pedido e manifestação administrativa subsequente.",
+            "Correta. É a exceção: aprovada e aceita podem indicar etapas ou efeitos diferentes em um procedimento. Substituição estilística exige conferir equivalência no contexto institucional.",
+            "Incorreta. Verificar destinatário e objeto do envio assegura correspondência entre conteúdo, unidade responsável e ação comunicada, reduzindo risco de encaminhamento equivocado.",
+            "Incorreta. Nomear o interessado quando existirem referentes concorrentes elimina ambiguidade possessiva e permite identificar a solicitação a que a comunicação se refere."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RED-01-003-02",
+          "optionComments": [
+            "Correta. A decisão é acompanhada de razão concreta e verificável, vinculada ao item do edital, sem avaliações pessoais do requerente; isso combina impessoalidade e utilidade.",
+            "Incorreta. A redação identifica a comissão e apresenta razão geral, mas não especifica o documento ou critério faltante, tornando menos verificável o motivo do indeferimento.",
+            "Incorreta. A expressão análise criteriosa da competente equipe avalia a atuação do setor sem explicar o requisito descumprido; o texto é menos informativo para o interessado.",
+            "Incorreta. Remeter genericamente aos motivos do processo não explicita a causa do indeferimento na comunicação. O destinatário recebe a decisão, mas precisa procurar sua fundamentação."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RED-01-005-03",
+          "optionComments": [
+            "Correta. Portanto pode marcar conclusão; referência pronominal ambígua compromete precisão; datas no assunto e corpo devem ser consistentes. A sequência correta é V, F, V.",
+            "Incorreta. II é falsa porque evitar repetição não justifica criar dúvida sobre o referente; III é verdadeira pela necessidade de consistência documental entre campos.",
+            "Incorreta. I é verdadeira: portanto introduz conclusão ou inferência relacionada ao conteúdo anterior. II é falsa porque a ambiguidade prejudica a identificação da informação.",
+            "Incorreta. I é verdadeira pela função conclusiva de portanto; II é falsa porque a retomada ambígua dificulta compreensão, ainda que reduza a repetição lexical.",
+            "Incorreta. III é verdadeira: confrontar datas do assunto e do corpo permite detectar divergência que pode induzir o destinatário a cumprir prazo incorreto."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RED-01-005-04",
+          "optionComments": [
+            "Incorreta. Ordenar motivo, medida e prazo estabelece progressão lógica e facilita a identificação das informações que justificam a mudança e orientam seu cumprimento.",
+            "Incorreta. Confrontar datas do assunto e corpo evita inconsistências internas capazes de criar dúvida sobre o prazo efetivamente informado ao destinatário.",
+            "Incorreta. Explicitar essa alteração identifica a medida retomada pelo demonstrativo, reduzindo ambiguidade quando o texto menciona mais de uma mudança.",
+            "Correta. É a exceção: porém expressa contraste, enquanto portanto indica conclusão. A troca automática pode transformar uma oposição em inferência indevida e alterar o sentido."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RED-01-006-02",
+          "optionComments": [
+            "Incorreta. A referência ao processo é útil, mas não substitui o canal de apresentação. Obrigar o interessado a consultar por telefone conserva a lacuna operacional.",
+            "Correta. Informar o canal e conferir o prazo corrige diretamente os elementos que permitem apresentar o recurso, sem alterar indevidamente a natureza do instrumento previsto.",
+            "Incorreta. A saudação pode ser adequada ao gênero, mas não resolve a ausência de informação indispensável para que o destinatário apresente seu recurso.",
+            "Incorreta. Recurso e impugnação podem designar instrumentos procedimentais diferentes; a substituição sem consultar o edital não supre o canal e pode introduzir imprecisão jurídica."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RED-01-006-04",
+          "optionComments": [
+            "Incorreta. Confrontar a data com o cronograma aprovado previne divergências e assegura que o comunicado transmita informação operacional baseada na referência documental correta.",
+            "Correta. É a exceção: retirar o dispositivo que fundamenta a decisão apenas para encurtar o texto elimina referência verificável relevante ao interessado e à compreensão do indeferimento.",
+            "Incorreta. Verificar a presença dos anexos mencionados assegura que o destinatário receba os elementos anunciados e possa executar o procedimento sem solicitar complementação.",
+            "Incorreta. Confirmar a unidade destinatária reduz o risco de encaminhar informação a setor incompetente ou pessoa não identificada, contribuindo para a precisão institucional."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RED-02-001-04",
+          "optionComments": [
+            "Incorreta. O assunto resume o objeto do encaminhamento, facilitando identificação, triagem e recuperação do expediente sem substituir o conteúdo necessário de seu corpo.",
+            "Incorreta. Identificar documento e destinatário estabelece a correspondência entre o objeto encaminhado e quem deve recebê-lo, contribuindo para rastreabilidade e execução da providência.",
+            "Incorreta. Conferir competência da unidade evita encaminhamento a setor sem atribuição para a providência solicitada, favorecendo a efetividade da comunicação administrativa.",
+            "Correta. É a exceção: padronizar o formato não elimina número, espécie e identificação do expediente; esses campos permitem distinguir e rastrear documentos específicos."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RED-02-002-04",
+          "optionComments": [
+            "Incorreta. O campo assunto deve sintetizar a matéria ou providência tratada, permitindo identificar rapidamente o conteúdo sem depender de leitura integral do documento.",
+            "Correta. É a exceção: na oportunidade não identifica local nem data de emissão; os campos documentais devem registrar informações concretas segundo o padrão aplicável.",
+            "Incorreta. O vocativo dirige-se ao destinatário e deve observar o tratamento normativo aplicável, inclusive as regras específicas do Decreto nº 9.758/2019 quando incidentes.",
+            "Incorreta. Conferir número e sigla emissora assegura identificação do expediente e de sua origem institucional, permitindo recuperação e controle documental."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RED-02-003-04",
+          "optionComments": [
+            "Incorreta. Identificar o signatário de acordo com o modelo permite reconhecer a autoridade responsável pelo expediente e distingue assinatura, nome e cargo quando exigidos.",
+            "Incorreta. A conclusão deve tornar identificável a ação esperada do destinatário, evitando que o corpo do ofício termine sem indicar a providência do encaminhamento.",
+            "Incorreta. O Manual de Redação, terceira edição, diferencia os fechos conforme a hierarquia entre remetente e destinatário; conferir essa relação evita fórmula incompatível.",
+            "Correta. É a exceção: o fecho é fórmula de encerramento e não substitui informações operacionais. Retirar prazo do corpo pode impedir o cumprimento tempestivo da solicitação."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RED-02-004-04",
+          "optionComments": [
+            "Incorreta. O artigo 2º do Decreto nº 9.758/2019 estabelece senhor para agentes abrangidos, com flexão feminina e plural conforme o destinatário e a situação.",
+            "Correta. É a exceção: o artigo 3º, inciso III, do Decreto nº 9.758/2019 veda Vossa Magnificência em seu âmbito; o cargo de reitor não cria obrigação automática.",
+            "Incorreta. O artigo 4º, parágrafo único, permite nome e tratamento quando cargo e setor forem insuficientes ou quando a comunicação se dirigir a agente específico.",
+            "Incorreta. O artigo 4º prevê endereçamento sem nome nem pronome como regra; cargo e unidade identificam o destinatário, ressalvadas as hipóteses expressas no parágrafo único."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RED-02-006-02",
+          "optionComments": [
+            "Incorreta. Segundo a terceira edição do Manual, Respeitosamente é reservado a destinatário de hierarquia superior; o simples caráter oficial do documento não torna universal esse fecho.",
+            "Correta. Atenciosamente é o fecho previsto pelo Manual de Redação da Presidência da República, terceira edição, para autoridades de mesma hierarquia, inferiores e demais casos.",
+            "Incorreta. A igualdade hierárquica não fundamenta Respeitosamente: essa fórmula corresponde à autoridade superior ao remetente, segundo o critério de fechos do Manual indicado.",
+            "Incorreta. Cordialmente não integra os dois fechos padronizados pelo Manual para o caso proposto; a existência de vocativo não altera o critério hierárquico de encerramento."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RED-02-006-04",
+          "optionComments": [
+            "Incorreta. O artigo 2º do Decreto nº 9.758/2019 disciplina o uso de senhor, flexionado para gênero e número, nas comunicações com agentes públicos abrangidos.",
+            "Correta. É a exceção: o artigo 3º, parágrafo 2º, impede negar o ato administrativo por erro na forma de tratamento empregada; a falha não autoriza essa recusa.",
+            "Incorreta. Vocativo constitui chamamento no texto; endereçamento identifica destinatário no expediente. Distinguir funções permite aplicar corretamente regras de tratamento e identificação documental.",
+            "Incorreta. A terceira edição do Manual utiliza a hierarquia para distinguir Respeitosamente e Atenciosamente; verificar a relação entre autoridades permite escolher o fecho adequado."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RED-02-007-02",
+          "optionComments": [
+            "Correta. Identificar o arquivo e verificar sua correspondência com o assunto permite confirmar que o objeto efetivamente encaminhado é aquele anunciado no expediente, preservando rastreabilidade.",
+            "Incorreta. Conferir somente o nome não garante que o conteúdo seja a versão mencionada; arquivos homônimos ou desatualizados podem produzir encaminhamento documental incorreto.",
+            "Incorreta. Verificar assinatura não substitui a referência ao processo quando necessária à vinculação do expediente; são elementos de controle documental com funções distintas.",
+            "Incorreta. Ajustar uma data a informação não confirmada cria risco de erro documental. Deve-se confrontar o texto com cronograma aprovado antes de modificar a referência temporal."
+          ],
+          "notaEditorial": "Revisão individualizada de adequação linguística, concordância e redação oficial; gabarito, fundamento e demais campos preservados."
+        }
+      ]
     }
   ]
 }
