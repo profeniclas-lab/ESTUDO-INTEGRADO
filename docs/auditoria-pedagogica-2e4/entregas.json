@@ -10389,6 +10389,318 @@
           "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-072",
+      "disciplina": "mat",
+      "registros": [
+        {
+          "id": "Q-MAT-18-003-08",
+          "optionComments": [
+            "Correta. A duração decimal de A é 2×60+0,45×60=147 min. B registra 2×60+45=165 min. A diferença é 165−147=18 minutos.",
+            "Incorreta. Igualar 2,45 h a 2h45min ignora que 0,45 hora é uma fração de 60 minutos, ou 27 minutos; os registros diferem em 18.",
+            "Incorreta. 27 min é a parte fracionária de 2,45 h convertida em minutos, não a diferença. Subtraia 27 de 45 para obter 18.",
+            "Incorreta. 45 min é a parte em minutos do registro B; A também possui uma parte de 27 minutos além das duas horas."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-18-004-02",
+          "optionComments": [
+            "Incorreta. 500 cm² usa fator 1000 em vez de 100²=10000. Além disso 2 ha equivalem a 20000 m², não 2000.",
+            "Correta. Como 1 m=100 cm, 1 m²=10000 cm²; metade equivale a 5000 cm². Um hectare contém 10000 m², logo dois contêm 20000 m².",
+            "Incorreta. 50000 cm² correspondem a 5 m², dez vezes a medida proposta. 2000 m² equivalem a 0,2 ha, não 2 ha.",
+            "Incorreta. A primeira conversão está certa, mas a segunda não: 2×10000=20000 m². As duas lacunas precisam estar corretas."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-18-004-08",
+          "optionComments": [
+            "Incorreta. I é verdadeira: os lados reais são 30 e 16 m. III é falsa, porque dobrar os dois lados multiplica a área por 2²=4. II também é verdadeira.",
+            "Incorreta. II é verdadeira: a razão de áreas é 200²=40000. I também é verdadeira, pois 30×16=480 m²; III é falsa.",
+            "Incorreta. III invalida o conjunto: área é produto de duas dimensões, então dobrar ambas quadruplica o resultado, mantendo a mesma escala.",
+            "Correta. 15 cm×200=30 m e 8 cm×200=16 m, área real 480 m². A razão de áreas é 200²=40000. Dobrar ambos os lados quadruplica, não duplica, a área. Apenas I e II."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-18-005-07",
+          "optionComments": [
+            "Incorreta. 360 resultaria de 48×7,5, como se ambas produzissem 24 páginas por minuto. A segunda produz 0,5×60=30 páginas por minuto.",
+            "Correta. Converta as taxas para páginas/minuto: 24+0,5×60=54. O tempo 7min30s é 7,5 min; 54×7,5=405 páginas.",
+            "Incorreta. 180 é a produção da primeira impressora, 24×7,5. A segunda também produz 30×7,5=225 páginas.",
+            "Incorreta. 378 corresponde a 54×7, omitindo os 30 segundos finais, nos quais são produzidas mais 27 páginas."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-18-005-08",
+          "optionComments": [
+            "Incorreta. II é verdadeira, pois (90+72)×2,5=405. III é falsa, já que a primeira transfere 225 L e a segunda 180 L.",
+            "Incorreta. I é verdadeira: 1,2 L/s×60 s/min=72 L/min. II também é verdadeira, enquanto III é falsa.",
+            "Correta. A segunda fornece 72 L/min. Em 2,5 min, a primeira transfere 225 L e a segunda 180 L, total 405 L. A primeira fornece mais volume. V,V,F.",
+            "Incorreta. III é falsa: com o mesmo tempo de funcionamento, 90 L/min produz volume maior que 72 L/min, não menor."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-08-001-02",
+          "optionComments": [
+            "Incorreta. 240 é 75% de 320; 7,5% é dez vezes menor que 75%, portanto o produto deve ser 24.",
+            "Correta. 7,5% significa 7,5/100=0,075. Multiplicando 320 por 0,075, obtém-se 24.",
+            "Incorreta. 32 corresponde a 10% de 320. A taxa pedida é 7,5%, que produz 24.",
+            "Incorreta. 2,4 corresponde a 0,75% de 320, dez vezes menor que a taxa informada."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-08-001-03",
+          "optionComments": [
+            "Incorreta. II é verdadeira: 120% de 50 é 1,2×50=60. III é falsa, pois 0,30×80=24.",
+            "Incorreta. I é verdadeira: 0,4=40/100=40%. III é falsa, já que 30% de 80 são 24.",
+            "Incorreta. III não é verdadeira: a taxa de 30% atua sobre a base 80 e resulta em 24, não 30.",
+            "Correta. I: 0,4×100=40%. II: 1,2×50=60. III: 0,3×80=24, não 30. Sequência V,V,F."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-08-001-04",
+          "optionComments": [
+            "Incorreta. 50% é a taxa final, não o crescimento relativo. A diferença de 10 pontos percentuais deve ser comparada à taxa inicial de 40%.",
+            "Correta. A taxa cresce de 40 para 50%, isto é, 10 pontos percentuais. Dividindo a diferença pela base inicial, 10/40=0,25=25%.",
+            "Incorreta. 10 expressa a diferença em pontos percentuais. O crescimento relativo é 10/40, ou 25%, e não 10%.",
+            "Incorreta. 20% resulta de 10/50, tomando a taxa final como base. A base solicitada é a inicial, 40%."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-08-002-04",
+          "optionComments": [
+            "Incorreta. II é verdadeira, mas III é falsa: 90/0,45=200. I também é verdadeira, pois 0,25×240=60.",
+            "Incorreta. III invalida o conjunto: 45% de 150 seriam 67,5, não 90. O total correto seria 200.",
+            "Correta. I: 60/240=0,25. II: 75/250=0,30. III: 90/0,45=200, não 150. Apenas I e II.",
+            "Incorreta. I é verdadeira, mas III é falsa, pois o total que satisfaz 0,45T=90 é 200; II também é verdadeira."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-08-003-02",
+          "optionComments": [
+            "Incorreta. 295 acrescenta R$ 15 como valor fixo; o reajuste é de 15% de R$ 280, ou R$ 42.",
+            "Incorreta. 238 resulta de 280×0,85, isto é, desconto de 15%, mas o enunciado exige aumento.",
+            "Incorreta. 325 adiciona R$ 45, equivalentes a aproximadamente 16,07% de 280, não aos 15% solicitados.",
+            "Correta. O aumento vale 280×0,15=42 reais. O preço final é 280+42=322 reais, ou 280×1,15."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-08-003-03",
+          "optionComments": [
+            "Incorreta. 288 é 360×0,8, um segundo desconto sobre o valor já reduzido. Para recuperar o original, deve-se dividir por 0,8.",
+            "Correta. Após desconto de 20%, paga-se 80% do original. Assim 0,8P=360 e P=450 reais; 450−90=360 confirma.",
+            "Incorreta. 432 resulta de 360×1,2; esse aumento toma o preço final como base e não desfaz um desconto calculado sobre o original.",
+            "Incorreta. 400 teria preço descontado de 400×0,8=320, não 360. O original deve satisfazer a equação 0,8P=360."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-08-003-04",
+          "optionComments": [
+            "Incorreta. 1 deveria ser 1,25 (c), não 1,40; 2 exige fator menor que 1, e 3 é 1,40. A associação não respeita os sinais.",
+            "Incorreta. Aumento de 25% requer 1,25, não 0,85. Desconto de 15% requer 0,85, não 1,40; aumento de 40% requer 1,40.",
+            "Incorreta. 1 está certo, mas desconto de 15% corresponde a 0,85 e aumento de 40% a 1,40, não o inverso.",
+            "Correta. O fator de aumento é 1+p e o de desconto 1−p: 25%→1,25 (c); 15% de desconto→0,85 (b); 40%→1,40 (a)."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-08-004-02",
+          "optionComments": [
+            "Correta. Após o aumento, 200×1,20=240. O desconto incide sobre 240: 240×0,90=216 reais. O fator acumulado é 1,08.",
+            "Incorreta. 220 corresponde a somar algebricamente +20% e −10%, como se ambas incidissem sobre 200. A segunda taxa incide sobre 240.",
+            "Incorreta. As taxas não se cancelam: 1,20×0,90=1,08, portanto o valor final é 8% superior ao original.",
+            "Incorreta. 180 corresponde a aplicar apenas o desconto de 10% a 200, omitindo o reajuste anterior para 240."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-08-004-03",
+          "optionComments": [
+            "Incorreta. I é verdadeira: dois descontos deixam 0,8×0,8=0,64 do preço, o que equivale a redução de 36%.",
+            "Incorreta. III é verdadeira: 1,20×1,10=1,32, portanto o aumento acumulado é 32%, não 30%.",
+            "Correta. I: 0,8²=0,64, desconto de 36%. II: 1,15×0,85=0,9775, redução de 2,25%, não cancelamento. III: 1,2×1,1=1,32. V,F,V.",
+            "Incorreta. II é falsa, pois o produto dos fatores é 0,9775, diferente de 1; III é verdadeira porque o produto é 1,32."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-08-004-04",
+          "optionComments": [
+            "Correta. Os dois aumentos geram 500×1,1²=605 reais. Aplicando 20% de desconto, 605×0,8=484; a variação total é −3,2%.",
+            "Incorreta. 480 decorre de somar os aumentos como 20% sobre 500 e depois reduzir 600 em 20%. O segundo aumento deve incidir sobre 550.",
+            "Incorreta. 500 pressupõe cancelamento das taxas. O fator real é 1,1²×0,8=0,968, inferior a 1.",
+            "Incorreta. 520 corresponderia a aumento líquido de 4%; o fator acumulado 0,968 representa redução de 3,2%, não aumento."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-073",
+      "disciplina": "mat",
+      "registros": [
+        {
+          "id": "Q-MAT-08-005-02",
+          "optionComments": [
+            "Incorreta. 25% de 150 são 37,50 reais, mas a diferença entre venda e custo é de 30 reais; a taxa correta sobre custo é 20%.",
+            "Correta. A diferença é 180−150=30 reais. Como a base solicitada é o custo, 30/150×100=20%.",
+            "Incorreta. 16,67% aproximadamente resulta de 30/180, isto é, margem sobre a venda; não é o acréscimo sobre o custo.",
+            "Incorreta. 30 é o lucro em reais, não a taxa percentual. Divida o lucro pelo custo de 150 e multiplique por 100."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-08-005-04",
+          "optionComments": [
+            "Incorreta. O acréscimo sobre custo é 30/120=25%, não 15%. A perda sobre custo é 30/200=15%, não 25%.",
+            "Correta. 1: 30/120=25% (c). 2: 30/150=20% (a). 3: (200−170)/200=15% (b). Cada situação usa a base solicitada.",
+            "Incorreta. 1 não vale 20%, pois sua base é 120. 2 não vale 15%, pois a base é 150. 3 vale 15%, não 25%.",
+            "Incorreta. 1 está correto, mas a margem sobre venda é 20% e a perda sobre custo é 15%; as associações 2 e 3 foram trocadas."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-20-001-02",
+          "optionComments": [
+            "Incorreta. II também é verdadeira: um quadrilátero pode ser decomposto em dois triângulos, dando 2×180=360 graus.",
+            "Correta. A soma interna de um polígono convexo de n lados é (n−2)×180°. Pentágono: 540°; quadrilátero: 360°; hexágono: 720°. Apenas I e II.",
+            "Incorreta. III é falsa, pois um hexágono tem quatro triângulos na decomposição, totalizando 720°. I também é verdadeira.",
+            "Incorreta. 900° é a soma interna de um heptágono, (7−2)×180°. O hexágono soma 720°, então III invalida o conjunto."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-20-001-03",
+          "optionComments": [
+            "Incorreta. Pentágono: (5−2)×180=540° (B), não C. Hexágono: (6−2)×180=720° (C), não B.",
+            "Correta. Aplicando (n−2)×180°: pentágono 540° (B), hexágono 720° (C) e octógono 1080° (A).",
+            "Incorreta. 1080° é a soma do octógono, não do pentágono. O pentágono soma 540°, logo as associações 1 e 3 estão invertidas.",
+            "Incorreta. O hexágono soma 720°, não 1080°; o octógono soma 1080°, não 720°. Somente a primeira associação está correta."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-20-001-04",
+          "optionComments": [
+            "Incorreta. 1080° corresponde a n=8, pois (8−2)×180=1080. A praça possui nove lados.",
+            "Correta. Para n=9, a soma interna é (9−2)×180=7×180=1260 graus.",
+            "Incorreta. 1440° corresponde a dez lados: (10−2)×180=1440. Não corresponde a nove lados.",
+            "Incorreta. 1620° corresponde a onze lados: (11−2)×180=1620. O polígono do enunciado tem nove lados."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-20-002-02",
+          "optionComments": [
+            "Incorreta. 13 é 9+4, a soma de duas dimensões lineares em metros, e não a área, que é medida em metros quadrados.",
+            "Incorreta. 26 é o perímetro 2(9+4), medido em metros. A área exige multiplicar comprimento e largura.",
+            "Correta. Os lados perpendiculares do retângulo medem 9 e 4 m. Sua área é 9×4=36 m².",
+            "Incorreta. 72 é duas vezes 9×4, duplicando sem necessidade a superfície do retângulo."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-20-002-03",
+          "optionComments": [
+            "Incorreta. III também é verdadeira: os catetos 9 e 12 determinam hipotenusa 15, logo o perímetro é 9+12+15=36 cm.",
+            "Incorreta. II é verdadeira, pois 9²+12²=225=15². A hipotenusa mede 15 cm.",
+            "Incorreta. I é verdadeira: a área é metade do produto dos catetos perpendiculares, 9×12/2=54 cm².",
+            "Correta. I: 9×12/2=54 cm². II: √(81+144)=15 cm. III: 9+12+15=36 cm. As três são verdadeiras."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-20-002-04",
+          "optionComments": [
+            "Incorreta. 80 m² exigiriam largura 80/12=20/3 m, o que daria perímetro diferente de 40 m. A largura obtida do perímetro é 8 m.",
+            "Correta. 2(12+l)=40 implica 12+l=20 e l=8 m. A área é 12×8=96 m².",
+            "Incorreta. 120 m² implicariam largura 10 m, com perímetro 2(12+10)=44 m, em conflito com o enunciado.",
+            "Incorreta. 144 m² implicariam largura igual a 12 m, formando quadrado de perímetro 48 m, não 40 m."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-20-003-03",
+          "optionComments": [
+            "Incorreta. A área do paralelogramo é 9×4=36 (B), não 48. O trapézio vale 40 e o losango vale 48.",
+            "Correta. Paralelogramo: 9×4=36 (B). Trapézio: (10+6)×5/2=40 (C). Losango: 12×8/2=48 (A).",
+            "Incorreta. 40 corresponde ao trapézio, não ao paralelogramo; 48 é do losango e 36 do paralelogramo. Todas as associações estão trocadas.",
+            "Incorreta. 1 está correto, mas a área do trapézio é 40 (C), e a do losango é 48 (A), não o inverso."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-20-003-04",
+          "optionComments": [
+            "Incorreta. 56 resulta de multiplicar a média das bases, 14, por altura 4. A altura fornecida é 6 m.",
+            "Incorreta. 72 corresponderia a base média 12 vezes altura 6, mas a média de 18 e 10 é 14.",
+            "Correta. A área é a média das bases vezes a altura perpendicular: (18+10)/2×6=14×6=84 m².",
+            "Incorreta. 168 resulta de (18+10)×6, sem dividir por 2. A fórmula do trapézio usa a média das duas bases."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-20-004-03",
+          "optionComments": [
+            "Incorreta. 6π cm² equivale a 1/6 da área total 36π, correspondente a setor de 60°, não 120°.",
+            "Incorreta. 9π cm² equivale a 1/4 do círculo, ou 90°. O setor pedido corresponde a um terço.",
+            "Correta. A área do círculo é π×6²=36π cm². O setor ocupa 120/360=1/3 da área, portanto 12π cm².",
+            "Incorreta. 18π cm² é metade do círculo, correspondente a 180°. O ângulo informado é 120°."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-20-005-03",
+          "optionComments": [
+            "Incorreta. II também é verdadeira: como os canteiros não se sobrepõem, ocupam 12+18=30 m². I é verdadeira, pois sobram 80−30=50 m².",
+            "Incorreta. III é falsa: uma interseção de 5 m² deve ser descontada da soma das áreas para não ser contada duas vezes. I também é verdadeira.",
+            "Correta. Área total 10×8=80 m², área ocupada 12+18=30 e livre 50. Se houvesse sobreposição de 5, a união seria 12+18−5=25, não 35. Apenas I e II.",
+            "Incorreta. III invalida o conjunto: a união de duas regiões soma suas áreas e subtrai a interseção, resultando em 25 m²."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-11-001-02",
+          "optionComments": [
+            "Incorreta. Se Duda tivesse 17 anos, Caio teria 25; a diferença seria 8, mas a soma seria 42, não 46.",
+            "Correta. Se Duda tem x anos, Caio tem x+8. A soma 2x+8=46 implica x=19; Caio tem 27. Ambas as condições se confirmam.",
+            "Incorreta. Duda com 21 anos implica Caio com 29. A soma 50 excede a idade total dada em quatro anos.",
+            "Incorreta. Duda com 23 implica Caio com 31, somando 54. Dividir 46 ao meio ignora a diferença de oito anos."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-11-002-02",
+          "optionComments": [
+            "Correta. As desigualdades são estritas: os inteiros permitidos são 3, 4 e 5. I e II são verdadeiras; III é falsa, pois 6 não é menor que 6.",
+            "Incorreta. II é verdadeira, pois 2<5<6; III é falsa porque x=6 viola o limite superior estrito.",
+            "Incorreta. I é verdadeira, pois 2<3<6. III é falsa, pois a igualdade no limite superior não está autorizada.",
+            "Incorreta. III é falsa: x<6 exclui a igualdade x=6; apenas 3, 4 e 5 pertencem ao conjunto de inteiros admitidos."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-11-002-04",
+          "optionComments": [
+            "Incorreta. A+B=30 e B+C=26 conferem, mas A+C=16+12=28, diferente de 32. Não basta satisfazer duas equações.",
+            "Correta. Somando as três equações, 2(A+B+C)=88, logo o total é 44. A=44−26=18; B=44−32=12; C=44−30=14. As três somas são satisfeitas, e as diferenças determinam solução única.",
+            "Incorreta. A+B=30 e B+C=26 conferem, porém A+C=20+16=36, não 32. O sistema exige as três relações simultaneamente.",
+            "Incorreta. A+B=30 e B+C=26 conferem, mas A+C=14+10=24, diferente de 32, logo não é solução do sistema."
+          ],
+          "notaEditorial": "Revisão individualizada dos comentários; cálculo, gabarito, fundamento e demais campos preservados."
+        }
+      ]
     }
   ]
 }
