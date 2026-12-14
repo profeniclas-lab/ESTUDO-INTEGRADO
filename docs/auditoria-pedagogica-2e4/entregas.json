@@ -4711,6 +4711,298 @@
           "notaEditorial": "Revisão individualizada e conferência conceitual; gabarito e campos não sinalizados preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-034",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-12-001-01",
+          "optionComments": [
+            "Incorreta. Reduzir despesas é objetivo de gestão, mas não permite afastar exigências jurídicas aplicáveis ao agente público.",
+            "Correta. A legalidade e a eficiência vinculam simultaneamente a Administração; economizar recursos não constitui dispensa genérica da lei."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-12-001-02",
+          "optionComments": [
+            "Incorreta. Impessoalidade se relaciona à finalidade pública, não à economia de recursos; eficiência corresponde à qualidade e racionalidade.",
+            "Incorreta. A transparência caracteriza publicidade; critérios objetivos e ausência de favoritismo caracterizam impessoalidade, invertendo as duas primeiras relações.",
+            "Correta. Impessoalidade exige critérios objetivos (b), publicidade permite transparência (a), eficiência procura qualidade com racionalidade (c).",
+            "Incorreta. Embora a primeira associação esteja adequada, publicidade não equivale à racionalidade de recursos, nem eficiência à divulgação."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-12-001-04",
+          "optionComments": [
+            "Correta. Antecipar pedidos de conhecidos substitui critérios objetivos por preferência pessoal, afrontando diretamente a impessoalidade administrativa.",
+            "Incorreta. Não se informa que o ato seja secreto; publicidade não é o princípio especificamente atingido pelo favorecimento descrito.",
+            "Incorreta. O custo permanece igual; a preferência pessoal não permite concluir alteração de eficiência a partir de custos.",
+            "Incorreta. O art. 37 enumera vários princípios expressos, não apenas legalidade; o caso destaca tratamento pessoal privilegiado."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-12-002-01",
+          "optionComments": [
+            "Correta. O caput do art. 37 alcança entidades da administração indireta, inclusive as dotadas de personalidade de direito privado.",
+            "Incorreta. A personalidade privada de uma estatal não elimina sua inserção administrativa nem afasta os princípios constitucionais pertinentes."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-12-002-02",
+          "optionComments": [
+            "Incorreta. Secretaria é órgão, não entidade autorizada por lei; empresa pública tem personalidade própria, não integra a estrutura como mero órgão.",
+            "Incorreta. Secretaria não é autarquia criada por lei específica; autarquia é entidade com personalidade jurídica, não órgão da pessoa política.",
+            "Correta. Secretaria é órgão (b); autarquia é criada por lei específica (c); instituição de empresa pública é autorizada por lei específica (a).",
+            "Incorreta. A alternativa inverte criação e autorização: a autarquia é criada diretamente pela lei, enquanto a empresa pública tem instituição autorizada."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-12-002-03",
+          "optionComments": [
+            "Incorreta. III corresponde ao § 9º, mas I também é verdadeira: o inciso XIX exige lei específica para criar autarquia.",
+            "Incorreta. I procede, porém II exclui indevidamente o Judiciário da incidência do caput sobre suas atividades administrativas.",
+            "Incorreta. I está correta, mas III também: estatais que recebem recursos públicos para custeio geral sujeitam-se à extensão do teto.",
+            "Correta. I aplica o inciso XIX e III aplica o § 9º; II erra porque os princípios alcançam a administração de todos os Poderes."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-12-003-01",
+          "optionComments": [
+            "Correta. O inciso III permite validade de até dois anos e uma prorrogação pelo mesmo período; um ano mais um atende a regra.",
+            "Incorreta. Não existe exigência de fixar inicialmente dois anos; a validade anual pode ser prorrogada uma única vez por mais um ano."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-12-003-02",
+          "optionComments": [
+            "Incorreta. Nomeação política não substitui concurso para cargo efetivo; a exceção constitucional refere-se aos cargos em comissão legalmente previstos.",
+            "Correta. O inciso II admite concurso de provas ou de provas e títulos, adequado à natureza e complexidade do cargo.",
+            "Incorreta. Uma entrevista livre como substituto geral não satisfaz a exigência constitucional de concurso de provas ou provas e títulos.",
+            "Incorreta. Títulos isolados não constituem modalidade geral autorizada pelo inciso II, que exige provas em ambas as modalidades."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-12-003-03",
+          "optionComments": [
+            "Incorreta. II reproduz o § 2º, mas I também procede: estrangeiros podem acessar cargos, empregos e funções conforme a lei.",
+            "Correta. I decorre do inciso I e II do § 2º; III confunde prioridade dos aprovados com proibição absoluta de novo concurso.",
+            "Incorreta. III é falsa: o inciso IV garante prioridade de convocação durante a validade, não impede absolutamente novo certame.",
+            "Incorreta. I e II são verdadeiras, mas III acrescenta uma vedação absoluta inexistente no texto constitucional."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-12-003-04",
+          "optionComments": [
+            "Correta. No Tema 784, o STF afastou o direito automático do cadastro reserva pelo mero surgimento de vaga, ressalvada preterição comprovada.",
+            "Incorreta. A aprovação fora das vagas pode gerar direito quando demonstrada preterição arbitrária e imotivada nos termos da tese do STF.",
+            "Incorreta. A abertura de novo concurso não elimina a prioridade constitucional dos aprovados no certame anterior ainda válido.",
+            "Incorreta. O surgimento de vaga, sem demonstração dos requisitos de preterição, não confere nomeação automática a todo o cadastro reserva."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-12-004-02",
+          "optionComments": [
+            "Incorreta. Cargo efetivo é a primeira condição, mas atividades burocráticas ordinárias não integram as atribuições reservadas pelo inciso V.",
+            "Incorreta. Funções de confiança não são destinadas a contratados temporários nem a execução operacional desvinculada de chefia ou assessoramento.",
+            "Correta. O inciso V reserva funções de confiança a servidores efetivos e limita suas atribuições a direção, chefia e assessoramento.",
+            "Incorreta. A mera ocupação de cargo em comissão não satisfaz a exigência de cargo efetivo; fiscalização exclusiva tampouco reproduz a finalidade constitucional."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-12-004-04",
+          "optionComments": [
+            "Incorreta. A livre nomeação não autoriza transformar tarefas burocráticas permanentes em cargos comissionados sem as atribuições constitucionais próprias.",
+            "Correta. Digitação, protocolo e arquivo rotineiros não constituem direção, chefia ou assessoramento, finalidades exigidas pelo inciso V.",
+            "Incorreta. Funções de confiança são exclusivas de servidores efetivos; não são instrumento para contratar pessoas externas para tarefas ordinárias.",
+            "Incorreta. A denominação formal de assessor não corrige a inadequação das atribuições efetivamente desempenhadas, que são meramente operacionais."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-12-006-01",
+          "optionComments": [
+            "Correta. A EC 138/2025 ampliou a alínea b do inciso XVI, permitindo professor com cargo de outra natureza, observadas as condições constitucionais.",
+            "Incorreta. A antiga limitação a outro cargo técnico ou científico não permanece na alínea b após a alteração constitucional de dezembro de 2025."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-12-006-02",
+          "optionComments": [
+            "Correta. Dois cargos administrativos comuns não se enquadram nas exceções enumeradas no inciso XVI; compatibilidade de horários sozinha não basta.",
+            "Incorreta. Dois cargos de professor constituem hipótese expressa da alínea a, desde que preenchidas as condições constitucionais.",
+            "Incorreta. Dois cargos ou empregos privativos de profissionais de saúde regulamentados integram a exceção da alínea c, observadas as condições.",
+            "Incorreta. A alínea b, após a EC 138/2025, admite professor com outro cargo de qualquer natureza, inclusive administrativo."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-12-006-03",
+          "optionComments": [
+            "Correta. I corresponde ao inciso X; II reflete os Temas 377 e 384; III contraria a nova redação da alínea b.",
+            "Incorreta. III não pode integrar a resposta: a EC 138 ampliou a acumulação de professor para outro cargo de qualquer natureza.",
+            "Incorreta. II está correta, mas I também, pois remuneração exige lei específica e respeito à iniciativa constitucionalmente prevista.",
+            "Incorreta. I está correta, porém III conserva restrição revogada e exclui II, que expressa o entendimento do STF sobre teto por vínculo."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-035",
+      "disciplina": "const",
+      "registros": [
+        {
+          "id": "Q-CONST-12-007-01",
+          "optionComments": [
+            "Correta. O inciso XXI estabelece a licitação como regra, ressalvadas hipóteses previstas na legislação; a contratação direta exige fundamento legal.",
+            "Incorreta. A Constituição não impõe licitação em absolutamente todas as contratações, mas a exceção precisa enquadrar-se em hipótese legal."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-12-007-03",
+          "optionComments": [
+            "Incorreta. I aplica a vedação de promoção pessoal, mas II admite indevidamente qualificações irrelevantes destinadas a restringir concorrência.",
+            "Correta. I corresponde ao § 1º e III à igualdade no inciso XXI; II viola a exigência de qualificações indispensáveis.",
+            "Incorreta. III está correta, porém I também: publicidade educativa não autoriza enaltecimento pessoal de autoridades ou servidores.",
+            "Incorreta. III procede, mas II é falsa por admitir restrições técnicas sem relação necessária com o objeto; I foi indevidamente omitida."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-12-007-04",
+          "optionComments": [
+            "Incorreta. O § 1º permite publicidade educativa, informativa ou de orientação social; veda sua utilização para promover pessoalmente agentes.",
+            "Incorreta. A vedação constitucional à promoção pessoal não depende de estar em período eleitoral, embora possam existir regras eleitorais adicionais.",
+            "Incorreta. A realização efetiva da obra não legitima mensagem de autopromoção; importa a finalidade e o conteúdo da publicidade institucional.",
+            "Correta. A utilização da imagem e mensagem enaltecedora caracteriza a promoção pessoal vedada pelo art. 37, § 1º."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-12-008-01",
+          "optionComments": [
+            "Correta. O § 6º assegura regresso contra o responsável nos casos de dolo ou culpa, distinguindo-o da responsabilidade perante terceiros.",
+            "Incorreta. A obrigação regressiva do agente não decorre automaticamente do dano; requer demonstração do elemento subjetivo previsto na Constituição."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-12-008-02",
+          "optionComments": [
+            "Incorreta. O § 4º não estabelece prisão automática; eventual responsabilidade penal depende de fundamento próprio e do processo correspondente.",
+            "Correta. A suspensão dos direitos políticos integra as consequências constitucionais da improbidade, observadas a forma e gradação legais.",
+            "Incorreta. A perda de nacionalidade não figura no rol de consequências do § 4º, que disciplina atos de improbidade administrativa.",
+            "Incorreta. O dispositivo prevê suspensão, não cassação definitiva automática de direitos políticos por decisão administrativa indiscriminada."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-12-009-01",
+          "optionComments": [
+            "Incorreta. O § 3º prevê também reclamações sobre serviços e representação contra atuação negligente ou abusiva, além do acesso a informações.",
+            "Correta. A participação do usuário abrange mecanismos de avaliação, reclamação, acesso a registros e representação, não apenas pedido de informação."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-12-009-02",
+          "optionComments": [
+            "Incorreta. Reclamação relaciona-se à qualidade, mas acesso a registros diz respeito às informações, e representação à atuação negligente ou abusiva.",
+            "Correta. Reclamação corresponde à prestação (c), acesso a registros aos atos de governo (a), representação à conduta negligente ou abusiva (b).",
+            "Incorreta. Reclamação não equivale ao acesso a informações governamentais; acesso a registros não é o mecanismo específico de reclamação da qualidade.",
+            "Incorreta. A representação é o mecanismo ligado à atuação negligente ou abusiva, enquanto reclamações se referem à qualidade do serviço."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-12-009-04",
+          "optionComments": [
+            "Incorreta. O § 16 estabelece dever de avaliação das políticas públicas, não mera escolha discricionária de realizar ou omitir a avaliação.",
+            "Incorreta. A norma inclui divulgação do objeto e resultados na forma da lei; não institui proibição geral de publicá-los.",
+            "Incorreta. O dever constitucional alcança órgãos e entidades da administração pública, individual ou conjuntamente, não apenas o Executivo federal.",
+            "Correta. A avaliação inclui divulgação do objeto e dos resultados alcançados na forma da lei, respeitadas hipóteses legais de sigilo."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-02-001-01",
+          "optionComments": [
+            "Incorreta. O poder originário é inicial em relação à nova ordem e não retira sua competência jurídica da Constituição substituída.",
+            "Correta. A nova ordem constitucional tem fundamento próprio; autorização da Constituição anterior caracteriza poder juridicamente derivado, não originário."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-02-001-02",
+          "optionComments": [
+            "Incorreta. O reformador modifica a Constituição vigente nos limites por ela estabelecidos, sem instituir fundamento jurídico inteiramente novo.",
+            "Incorreta. O decorrente organiza constitucionalmente os Estados dentro dos limites federais, não inaugura uma nova ordem constitucional soberana.",
+            "Incorreta. O regulamentar atua na execução e detalhamento de normas existentes; não possui natureza constituinte originária.",
+            "Correta. O originário instaura nova ordem constitucional e constitui o fundamento de validade das normas que passam a integrá-la."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-02-001-04",
+          "optionComments": [
+            "Incorreta. Lei ordinária não pode modificar diretamente o texto constitucional, cuja reforma exige o procedimento específico do art. 60.",
+            "Correta. A finalidade de alterar a Constituição existente caracteriza reforma derivada, sujeita ao procedimento e limites constitucionais próprios.",
+            "Incorreta. O nome atribuído à comissão não altera a natureza jurídica do ato; importa se instaura nova ordem ou reforma a existente.",
+            "Incorreta. Uma comissão legislativa atua dentro das competências constituídas; não adquire poder originário ilimitado por simples declaração."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-02-002-01",
+          "optionComments": [
+            "Incorreta. O consenso parlamentar não elimina requisitos formais, circunstanciais ou materiais impostos pelo art. 60 ao poder de reforma.",
+            "Correta. O reformador é juridicamente condicionado pela Constituição vigente; mesmo unanimidade não autoriza afastar o procedimento e seus limites."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-02-002-02",
+          "optionComments": [
+            "Incorreta. Originário instaura nova ordem, não revisão excepcional; o revisor do ADCT não constitui fundamento de uma ordem nova.",
+            "Incorreta. Originário corresponde à nova ordem, mas emendas ordinárias pertencem ao reformador, e procedimento excepcional ao revisor.",
+            "Correta. Originário institui nova ordem (b); reformador exerce emendas (a); revisor corresponde ao procedimento excepcional do ADCT (c).",
+            "Incorreta. O originário não se identifica com emendas ordinárias e o reformador não inaugura nova ordem, embora a revisão excepcional esteja bem associada."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-02-002-04",
+          "optionComments": [
+            "Correta. A revisão do art. 3º do ADCT teve caráter transitório e exauriu-se; novas reformas seguem o procedimento do art. 60.",
+            "Incorreta. O ADCT não instituiu revisão periódica em cada legislatura; seu procedimento excepcional não se renova automaticamente.",
+            "Incorreta. Resolução interna não substitui a exigência constitucional de proposta de emenda e os quóruns previstos no art. 60.",
+            "Incorreta. A maioria absoluta integrava o rito revisor excepcional, mas não constitui autorização permanente para reabrir procedimento já exaurido."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        },
+        {
+          "id": "Q-CONST-02-003-01",
+          "optionComments": [
+            "Correta. O art. 25 permite aos Estados regerem-se por suas Constituições e leis, observados os princípios da Constituição Federal.",
+            "Incorreta. A autonomia estadual compreende auto-organização, mas não soberania nem competência para desrespeitar os limites constitucionais federais."
+          ],
+          "notaEditorial": "Revisão individualizada da alternativa, com fundamento constitucional ou doutrinário pertinente; fundamento geral, gabarito e demais campos preservados."
+        }
+      ]
     }
   ]
 }
