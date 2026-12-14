@@ -1,0 +1,8 @@
+# AUT-038/039 — revisão P3
+Base 4152de70181829e7499fefa985aa313005dc5a1d. AUT-036/037: execução 205, promoção condicionada ao sucesso integral.
+## Escopo congelado
+AUT-038: 15 questões e 52 comentários, CONST-01 (4) e CONST-10 (11). AUT-039: 15 questões e 52 comentários, CONST-10 (8) e CONST-04 (7). Total: 30 questões, 104 comentários, zero fundamentos alterados. Interpretação constitucional, Federação e repartição de competências, direitos fundamentais, igualdade, liberdade de manifestação, domicílio, reunião e associação.
+## Conferência
+Consultados em 14/12/2026: Constituição compilada (arts. 1º, 5º, 18 a 25, 30, 32 e 60): https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm ; EC 142/2026 (arts. 22, XXXI e 23, XIII a XV): https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc142.htm ; STF, Constituição e Supremo, art. 102 (limites da interpretação conforme): https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=102&abrirBase=CF ; art. 30 (SV 38): https://portal.stf.jus.br/constituicao-supremo/artigo.asp?abrirArtigo=30&abrirBase=CF . Verificada também EC 143/2026, https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm , sem ampliar o escopo para revisão geral do banco. Fundamentos originais preservados conforme P3.
+## Aceitação esperada
+525/1569 questões, 1044 pendentes; 39/111 lotes, 72 pendentes; 2024 comentários e 189 fundamentos cumulativos; 465 snapshots históricos. Banco 5547 questões, 141 módulos, 761 subtópicos. Nenhuma questão nova. Testes de escopo, gabaritos, sessões e backups anteriores; histórico AUT-036/037 mantido. Publicação e ZIP condicionados ao CI.
