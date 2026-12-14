@@ -11929,6 +11929,319 @@
           "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-082",
+      "disciplina": "pt",
+      "registros": [
+        {
+          "id": "Q-RED-03-001-02",
+          "optionComments": [
+            "Incorreta. A expressão indica atualização cadastral, mas não esclarece que a mensagem encaminha um formulário. A recuperação posterior do expediente fica menos precisa.",
+            "Incorreta. A menção a formulário é pertinente, porém 'outros assuntos' amplia indefinidamente o conteúdo e não informa qual procedimento motivou o envio.",
+            "Correta. Identifica o objeto encaminhado, sua finalidade cadastral e o público interessado. O assunto específico permite reconhecer e localizar a mensagem, conforme a seção 6.4 do Manual de Redação.",
+            "Incorreta. O assunto identifica os servidores, mas 'procedimentos e prazos' poderia designar diversos expedientes. Não explicita o formulário nem a atualização cadastral."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RED-03-001-03",
+          "optionComments": [
+            "Incorreta. I é verdadeira: o assunto deve resumir a matéria efetivamente tratada, facilitando triagem e busca. II é falsa porque a identificação do remetente é relevante.",
+            "Incorreta. III é verdadeira: se a mensagem anuncia anexo, é necessário conferir sua inclusão, pertinência e abertura antes do envio. A ausência pode impedir o cumprimento da orientação.",
+            "Correta. I é verdadeira pela função identificadora do assunto; II é falsa, pois a assinatura identifica o emissor institucional; III é verdadeira porque a conferência evita envio incompleto. V,F,V.",
+            "Incorreta. II é falsa: a assinatura deve identificar adequadamente quem emite a comunicação, conforme o padrão institucional. III é verdadeira porque o anexo anunciado integra a informação encaminhada.",
+            "Incorreta. I é verdadeira porque o assunto deve representar o conteúdo e favorecer a recuperação. II é falsa porque a identificação do emissor permite atribuir responsabilidade e facilitar contato."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RED-03-002-02",
+          "optionComments": [
+            "Incorreta. O comprovante de expedição indica que houve envio, mas não demonstra por si só ciência ou cumprimento das formalidades específicas. O procedimento pode exigir registro adicional.",
+            "Correta. A confirmação por mecanismo autorizado, associada ao número do processo, permite verificar a comunicação e sua ciência conforme a regra aplicável. Distingue expedição de recebimento formal.",
+            "Incorreta. Uma cópia na pasta de enviados documenta a expedição, não necessariamente a leitura. Se houver sistema de ciência, é preciso verificar o evento registrado nele.",
+            "Incorreta. Registrar apenas um contato sem individualizar o expediente não permite estabelecer qual documento foi recebido, em que contexto e a qual pedido se refere a confirmação."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RED-03-002-04",
+          "optionComments": [
+            "Incorreta como resposta ao EXCETO. Registrar o encaminhamento no sistema autorizado conserva o histórico de tramitação, permitindo localizar o documento, seu destino e a expedição. É medida adequada, não a exceção.",
+            "Correta como resposta ao EXCETO. Eliminar comprovantes sem observar avaliação, guarda e autorização arquivística compromete a prova do encaminhamento. A Lei 8.159/1991, art. 9º, disciplina a eliminação de documentos públicos.",
+            "Incorreta como resposta ao EXCETO. Conferir o nível de assinatura eletrônica exigido para o ato favorece sua validade formal. A Lei 14.063/2020, art. 5º, prevê níveis mínimos conforme a interação.",
+            "Incorreta como resposta ao EXCETO. O número do processo relaciona a decisão enviada ao expediente de origem. Essa referência favorece a rastreabilidade e reduz o risco de associar a comunicação ao caso errado."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RED-03-003-02",
+          "optionComments": [
+            "Correta. Especifica quais comprovantes enviar, fixa uma data e indica o sistema de protocolo. O destinatário consegue executar a ação sem depender de esclarecimentos posteriores.",
+            "Incorreta. 'Documentos pendentes' pode exigir identificação adicional; 'durante o mês' não fixa uma data inequívoca e o contato habitual pode não ser o canal autorizado.",
+            "Incorreta. 'Assim que possível' não delimita prazo verificável; o e-mail de qualquer servidor pode não integrar o procedimento autorizado. A solicitação fica insuficientemente operacional.",
+            "Incorreta. A expressão 'do que falta' não individualiza os documentos e o canal ainda será indicado. Mesmo que haja prazo regulamentar, a instrução não informa de modo autossuficiente como cumpri-lo."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RED-03-003-04",
+          "optionComments": [
+            "Incorreta como resposta ao EXCETO. Quando o evento exige confirmação, informar o canal ou procedimento permite que os convidados registrem presença corretamente. É um dado operacional útil, não a exceção.",
+            "Incorreta como resposta ao EXCETO. Data e horário confirmados permitem organizar agendas e comparecer no momento correto. São elementos centrais de um convite institucional.",
+            "Incorreta como resposta ao EXCETO. O local ou link especifica onde o encontro ocorrerá, possibilitando deslocamento ou acesso remoto. Sem esse dado, o destinatário pode ficar impossibilitado de participar.",
+            "Correta como resposta ao EXCETO. Informar apenas o tema transfere ao convidado a tarefa de obter dados essenciais. Data, horário e local ou acesso devem integrar a orientação, quando definidos, para permitir participação."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RED-03-004-02",
+          "optionComments": [
+            "Incorreta. Uma lista nominal não é necessária para divulgar um horário geral. A exposição adicional contraria a minimização prevista no princípio da necessidade da LGPD, art. 6º, III.",
+            "Incorreta. Mostrar endereços particulares a todos os destinatários expõe contatos além da finalidade do aviso. É necessário avaliar os destinatários e usar mecanismo institucional apropriado.",
+            "Incorreta. A alternativa restringe a informação de interesse público e divulga dados pessoais que não ajudam a comunicar o horário. Inverte a finalidade do aviso e a proteção das informações.",
+            "Correta. Divulga os dados necessários ao atendimento, horário e canal, sem exposição de listas pessoais. A medida respeita adequação e necessidade, conforme art. 6º, II e III, da LGPD."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RED-03-004-04",
+          "optionComments": [
+            "Incorreta como resposta ao EXCETO. A retirada de informações pessoais irrelevantes reduz a exposição sem prejudicar o conteúdo útil. É aplicação do princípio da necessidade da LGPD, não a exceção.",
+            "Correta como resposta ao EXCETO. Publicar CPFs completos sem demonstrar necessidade amplia a exposição de identificadores pessoais além da finalidade do aviso. Contraria a adequação e a necessidade previstas no art. 6º da LGPD.",
+            "Incorreta como resposta ao EXCETO. Conferir quem receberá material individual e se há autorização ou base aplicável reduz compartilhamentos indevidos. A medida é compatível com a proteção de dados.",
+            "Incorreta como resposta ao EXCETO. Informar o horário do serviço atende à finalidade pública do comunicado e, por si só, não exige expor dados pessoais. É uma medida pertinente."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RED-03-005-02",
+          "optionComments": [
+            "Incorreta. O prazo 'final do expediente' sem data pode gerar interpretações diferentes, e 'qualquer meio' não assegura o uso do canal aceito pelo procedimento.",
+            "Incorreta. A frase não apresenta prazo definido no momento da comunicação. Além disso, transforma uma solicitação concreta em possibilidade dependente de indicação futura.",
+            "Correta. Mantém o pedido em linguagem institucional respeitosa, especificando o sistema e a data e hora-limite. A clareza operacional não exige tom agressivo.",
+            "Incorreta. Indicar e-mail ou sistema conforme disponibilidade dos servidores cria incerteza sobre o canal válido. A escolha deve refletir as regras do procedimento, não mera conveniência interna."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RED-03-005-03",
+          "optionComments": [
+            "Correta. I é verdadeira porque assunto específico facilita identificação e busca. II é falsa: caixa alta não elimina ambiguidades. III é verdadeira porque parágrafos curtos organizam providências. V,F,V.",
+            "Incorreta. II é falsa: maiúsculas são recurso gráfico, incapaz de tornar preciso um conteúdo vago. III é verdadeira, pois separar instruções facilita localizar cada ação.",
+            "Incorreta. I é verdadeira: palavras específicas no assunto favorecem a recuperação da mensagem. II é falsa porque a precisão depende da formulação do conteúdo, não da caixa alta.",
+            "Incorreta. I é verdadeira: assunto informativo permite distinguir expedientes em uma caixa institucional. III também é verdadeira, e II é falsa.",
+            "Incorreta. III é verdadeira: separar orientações em unidades curtas e coerentes melhora a leitura e permite identificar providências, sem alterar seu conteúdo."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RED-03-005-04",
+          "optionComments": [
+            "Incorreta como resposta ao EXCETO. Manter a solicitação e o canal de resposta explícitos torna a mensagem executável. A revisão do tom deve preservar essas informações, portanto não é a exceção.",
+            "Incorreta como resposta ao EXCETO. Substituir insultos por instruções objetivas elimina agressividade sem retirar a finalidade administrativa. Respeito e impessoalidade são compatíveis com firmeza.",
+            "Incorreta como resposta ao EXCETO. Excluir exclamações meramente enfáticas reduz ruído e tom excessivamente emocional. A medida preserva o conteúdo informativo e favorece a sobriedade.",
+            "Correta como resposta ao EXCETO. O prazo confirmado é informação operacional essencial. Retirá-lo para suavizar o tom muda a orientação e pode impedir o cumprimento tempestivo; deve-se ajustar a linguagem, não suprimir a condição."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RED-03-006-02",
+          "optionComments": [
+            "Incorreta. A expressão 'somente os aprovados' limita a convocação a quem superou a etapa 1. Admitir qualquer inscrito amplia indevidamente o universo de convocáveis.",
+            "Correta. A locução 'será restrita aos' preserva a exclusão dos não aprovados e a referência específica à etapa 1. Mantém a convocação como ação prevista, sem converter a condição em mera possibilidade.",
+            "Incorreta. A inscrição na etapa não equivale à aprovação nela. A formulação 'independentemente do resultado' elimina justamente a condição restritiva do enunciado original.",
+            "Incorreta. Participar do certame e ser convocado são ações distintas. A reescrita troca a convocação por uma permissão geral de participação e deixa de identificar a etapa específica."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RED-03-006-04",
+          "optionComments": [
+            "Incorreta como resposta ao EXCETO. Esclarecer a etapa referida, quando o contexto é ambíguo, reduz dúvida sobre o alcance da convocação sem criar requisito novo. É revisão segura se a referência estiver confirmada.",
+            "Correta como resposta ao EXCETO. 'Poderão' expressa possibilidade ou faculdade; 'serão obrigados' introduz dever. Sem fundamento no ato original, a troca altera a modalidade deôntica e cria obrigação indevida.",
+            "Incorreta como resposta ao EXCETO. Dividir uma frase extensa em duas pode melhorar legibilidade, desde que prazo, canal e condições permaneçam os mesmos. A alteração é formal, não substantiva.",
+            "Incorreta como resposta ao EXCETO. A elipse de 'candidatos' é segura quando 'os classificados' retoma inequivocamente o mesmo grupo. A condição de classificação e o referente são preservados."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RED-03-007-02",
+          "optionComments": [
+            "Correta. A referência ao protocolo identifica o pedido, o encaminhamento à unidade competente respeita a distribuição de atribuições e a comunicação do resultado encerra o fluxo de forma rastreável.",
+            "Incorreta. Identificar o interessado não basta para individualizar um pedido, pois a mesma pessoa pode possuir vários expedientes. A falta de referência dificulta relacionar resposta e solicitação.",
+            "Incorreta. Distribuir cópia integral a setores que não precisam dos dados amplia indevidamente o acesso. Encaminhar apenas o necessário à unidade competente respeita o art. 6º da LGPD.",
+            "Incorreta. O silêncio não produz deferimento universal. Na esfera federal, a Lei 9.784/1999, art. 48, estabelece dever de decidir; efeitos específicos da demora dependem da norma aplicável."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RED-03-007-03",
+          "optionComments": [
+            "Incorreta. II é falsa: os efeitos do silêncio dependem do regime jurídico do procedimento, e não há aprovação universal. III é verdadeira porque competência deve ser verificada antes do encaminhamento.",
+            "Incorreta. I é verdadeira: o número de protocolo conecta atos do mesmo expediente. II é falsa, pois atraso ou silêncio não equivalem necessariamente a decisão favorável.",
+            "Incorreta. I é verdadeira: referenciar o protocolo permite recuperar o histórico e relacionar a resposta à solicitação correspondente. II é falsa e III verdadeira.",
+            "Incorreta. III é verdadeira: remeter à unidade que possui atribuição para tratar o assunto evita encaminhamento inadequado e favorece decisão regular.",
+            "Correta. I é verdadeira pela rastreabilidade do protocolo; II é falsa porque não existe efeito favorável universal do silêncio; III é verdadeira pela necessidade de encaminhar à unidade competente. V,F,V."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-083",
+      "disciplina": "pt",
+      "registros": [
+        {
+          "id": "Q-RED-03-007-04",
+          "optionComments": [
+            "Incorreta como resposta ao EXCETO. Registrar anexos pertinentes e a comunicação enviada permite reconstituir o atendimento e verificar a providência adotada. É medida de gestão documental adequada.",
+            "Incorreta como resposta ao EXCETO. Referenciar o protocolo estabelece correspondência entre o requerimento e a resposta, especialmente quando existem diversos pedidos do mesmo interessado. Não é a exceção.",
+            "Incorreta como resposta ao EXCETO. Verificar o canal admitido e a competência do destinatário favorece a regularidade da tramitação. A forma de encaminhamento deve observar o procedimento aplicável.",
+            "Correta como resposta ao EXCETO. A demora não autoriza presumir deferimento sem norma específica. O dever de decidir previsto no art. 48 da Lei 9.784/1999 não transforma automaticamente omissão em aprovação."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-03-001-02",
+          "optionComments": [
+            "Correta. A chegada e abertura da sala são acontecimentos sucessivos (1); paredes e janelas caracterizam o espaço (2); a necessidade de ampliação é defendida com uma razão (3); os imperativos orientam ação (4).",
+            "Incorreta. A primeira frase relata ações temporalmente situadas, portanto narração. A segunda enumera características estáticas do espaço, portanto descrição; as duas primeiras associações estão invertidas.",
+            "Incorreta. A segunda frase descreve propriedades da sala, sem defender tese. A terceira sustenta a necessidade de ampliação por meio da razão introduzida por 'porque', caracterizando argumentação.",
+            "Incorreta. A primeira frase relata acontecimentos, não instruções. A última contém os imperativos 'insira' e 'confirme', que orientam o destinatário, caracterizando injunção."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-03-001-03",
+          "optionComments": [
+            "Incorreta. II é verdadeira porque organização das mesas e iluminação caracterizam o ambiente. III é falsa: 'faça login' instrui o leitor, não desenvolve uma tese argumentativa.",
+            "Correta. I relata ação situada às oito; II caracteriza o ambiente; III é falsa porque a ordem de fazer login é injuntiva. IV é verdadeira: diferentes sequências podem integrar um texto. V,V,F,V.",
+            "Incorreta. I é verdadeira: 'abriu' registra acontecimento localizado no tempo pela expressão 'às oito'. O trecho inicial é predominantemente narrativo.",
+            "Incorreta. III é falsa: a orientação final organiza uma ação do destinatário. IV é verdadeira, pois narração, descrição e injunção coexistem no mesmo texto."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-03-001-04",
+          "optionComments": [
+            "Incorreta como resposta ao EXCETO. Os verbos 'partiu' e 'chegou' representam acontecimentos sucessivos, situados entre amanhecer e tarde. A organização temporal caracteriza narração, portanto não é a exceção.",
+            "Incorreta como resposta ao EXCETO. Fachada branca e portas largas apresentam propriedades físicas do prédio. A caracterização de um objeto ou ambiente é típica da sequência descritiva.",
+            "Incorreta como resposta ao EXCETO. A afirmação de que é preciso ampliar a coleta constitui tese, sustentada pela razão de reduzir resíduos. A relação entre posição e justificativa caracteriza argumentação.",
+            "Correta como resposta ao EXCETO. Os imperativos 'clique' e 'anexe' indicam ações que o leitor deve realizar. Predomina a injunção; classificá-los como exposição sem injunção é inadequado."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-03-002-02",
+          "optionComments": [
+            "Incorreta. III é falsa: notícia tem finalidade predominantemente informativa, embora possa incorporar declarações e avaliações atribuídas. A defesa explícita da posição do jornal é típica do editorial.",
+            "Correta. I é verdadeira porque um comunicado pode instruir o público sobre procedimentos. II é verdadeira porque artigo acadêmico pode apresentar método e resultados. III confunde notícia com editorial.",
+            "Incorreta. I é verdadeira, mas II também: expor método e resultados é uma finalidade possível e frequente do artigo acadêmico. A alternativa omite essa segunda afirmação válida.",
+            "Incorreta. III invalida o conjunto: notícia não precisa assumir explicitamente a opinião institucional do veículo; esse é um traço do editorial, não requisito geral da notícia."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-03-002-03",
+          "optionComments": [
+            "Correta. Aviso institucional (4) divulga prazo; notícia (1) relata evento recente; artigo científico (3) apresenta investigação metodológica; editorial (2) defende posição institucional do veículo.",
+            "Incorreta. Divulgar prazo de inscrição é função típica de aviso institucional, não da notícia enquanto relato de evento. A investigação metodológica corresponde ao artigo científico, não ao editorial.",
+            "Incorreta. A primeira e terceira associações estão corretas. Relatar evento recente corresponde à notícia, enquanto defender posição do veículo corresponde ao editorial; a segunda e quarta estão trocadas.",
+            "Incorreta. Artigo científico apresenta investigação e resultados, não é o gênero típico de divulgação de prazo. Aviso institucional pode orientar inscrição, mas não se define por apresentar investigação metodológica."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-03-002-04",
+          "optionComments": [
+            "Incorreta como resposta ao EXCETO. O gênero é reconhecido por finalidade, interlocutores, situação e esfera de circulação, além de traços formais. O contexto fornece elementos relevantes para essa classificação.",
+            "Incorreta como resposta ao EXCETO. Gênero textual é uma forma social de comunicação; sequências tipológicas são modos de organização interna. Um mesmo gênero pode mobilizar narração, descrição e exposição.",
+            "Incorreta como resposta ao EXCETO. Comunicados institucionais podem orientar procedimentos, como prazos e canais de envio. Isso permite a presença de sequências injuntivas, sem descaracterizar o gênero.",
+            "Correta como resposta ao EXCETO. Expressar opinião não é exclusividade do editorial: artigos de opinião, resenhas e cartas argumentativas também podem defender avaliações. A finalidade e a esfera de circulação distinguem esses gêneros."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-03-003-01",
+          "optionComments": [
+            "Correta. A pergunta procura verificar se o canal telefônico funciona e se o contato permanece estabelecido. Essa atenção ao canal, e não à informação temática, caracteriza a função fática.",
+            "Incorreta. A classificação é adequada: 'alô' inicia contato e a pergunta verifica a transmissão da voz. Não se trata predominantemente de explicar o código ou defender uma posição."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-03-003-03",
+          "optionComments": [
+            "Incorreta. A exclamação manifesta sentimento do emissor, logo emotiva (1), não conativa. O imperativo 'preencha' dirige-se ao receptor, portanto conativa (2).",
+            "Correta. A alegria expressa o emissor (1); a ordem visa o destinatário (2); a classificação de 'prazo' explica o código (3); a metáfora do tempo que tece destaca a elaboração da mensagem (4).",
+            "Incorreta. O comando 'preencha' dirige a ação do receptor, não explica o código. A frase sobre a classe gramatical de 'prazo' é metalinguística, não conativa.",
+            "Incorreta. A exclamação inicial expressa emoção, não privilegia elaboração estética. O último enunciado constrói imagem figurada, destacando a forma da mensagem; é predominantemente poético."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-03-003-04",
+          "optionComments": [
+            "Incorreta como resposta ao EXCETO. O imperativo 'leia' busca provocar ação do destinatário. A orientação ao receptor caracteriza a função conativa ou apelativa, portanto a relação é adequada.",
+            "Incorreta como resposta ao EXCETO. A frase comunica uma informação sobre o prazo, com foco no referente. Predomina a função referencial, sem exigência de recurso estético ou comando explícito.",
+            "Incorreta como resposta ao EXCETO. A linguagem é empregada para explicar uma palavra do próprio código. Esse foco na definição lexical caracteriza a função metalinguística.",
+            "Correta como resposta ao EXCETO. A pergunta verifica a continuidade e o funcionamento do contato. Predomina a função fática, centrada no canal, e não a poética, centrada na elaboração expressiva da mensagem."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-03-004-02",
+          "optionComments": [
+            "Incorreta. Omitir indiscriminadamente termos pode retirar precisão ou informações indispensáveis. Emissor é quem produz a mensagem, não o meio físico ou digital de circulação.",
+            "Correta. Explicitar termos especializados reduz dificuldades para iniciantes sem sacrificar precisão. Suporte é o meio material ou digital em que o texto se apresenta, influenciando sua organização.",
+            "Incorreta. Obscuridade dificulta a compreensão, contrariando a adequação ao público iniciante. Destinatário designa quem recebe a mensagem, não a tela ou o relatório.",
+            "Incorreta. Ambiguidade desnecessária prejudica a clareza. Assunto é a matéria tratada, enquanto suporte é o meio de apresentação; os conceitos não são intercambiáveis."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-03-004-03",
+          "optionComments": [
+            "Incorreta. II também é verdadeira: mural e aplicativo possuem condições diferentes de espaço, leitura e navegação, que podem justificar adaptações visuais sem alterar os dados essenciais.",
+            "Incorreta. III é falsa: limitação de tela não obriga retirar prazo indispensável. Pode-se reorganizar, destacar ou dividir informações, preservando seu conteúdo.",
+            "Correta. I preserva a consistência factual entre os meios; II admite adaptar disposição e legibilidade ao suporte. III é falsa, pois prazos essenciais não devem ser eliminados por limitação visual.",
+            "Incorreta. III invalida a combinação: adaptar a apresentação a uma tela pequena não autoriza suprimir informações necessárias para que o leitor cumpra a orientação."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-03-004-04",
+          "optionComments": [
+            "Incorreta como resposta ao EXCETO. O conhecimento presumido do destinatário determina quanto esclarecimento é necessário. Definir ou contextualizar termos especializados pode tornar a mensagem acessível sem perda conceitual.",
+            "Incorreta como resposta ao EXCETO. Suportes distintos oferecem diferentes condições de leitura. Frases curtas e organização visual apropriada podem melhorar legibilidade, desde que preservem as relações de sentido.",
+            "Incorreta como resposta ao EXCETO. O registro linguístico deve considerar finalidade, relação entre interlocutores, gênero e situação. Formalidade é uma escolha contextual, não uma regra uniforme para todos os textos.",
+            "Correta como resposta ao EXCETO. Datas e condições pertencem ao conteúdo factual e operacional. Alterá-las para adaptar o texto a um aplicativo modifica a informação, ultrapassando uma revisão legítima de forma."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-03-005-02",
+          "optionComments": [
+            "Incorreta. Um verbo no passado pode introduzir sequência narrativa em diversos gêneros. O aviso continua sendo comunicação institucional orientada ao público, não se converte em conto.",
+            "Correta. O primeiro período relata a indisponibilidade; o segundo informa sua consequência; o terceiro orienta o reenvio por meio do imperativo. Essas sequências integram um aviso de finalidade prática.",
+            "Incorreta. O texto não descreve características de um ambiente físico; relata falha e consequências, seguidas de instrução. Não há fundamento para predominância descritiva obrigatória.",
+            "Incorreta. A frase final 'envie novamente o documento' indica uma ação concreta do destinatário. Um relato inicial pode contextualizar uma orientação prática no mesmo gênero."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-03-005-03",
+          "optionComments": [
+            "Correta. I é verdadeira pela exposição de dados; II pela apresentação de razões para mudar hábitos; III pela orientação de instalação. IV é falsa porque sequências diferentes podem coexistir no folheto. V,V,V,F.",
+            "Incorreta. II é verdadeira: oferecer razões para economizar água pode sustentar uma posição e buscar adesão. IV é falsa, pois a injunção não exclui outras sequências.",
+            "Incorreta. I é verdadeira: apresentar dados de economia de água constitui atividade informativa compatível com a exposição. II e III também são possíveis no mesmo folheto.",
+            "Incorreta. III é verdadeira porque ensinar instalação envolve instruções e ações ordenadas. IV é falsa: a presença dessa parte injuntiva não impede exposição ou argumentação em outras partes."
+          ],
+          "notaEditorial": "Revisão individualizada; julgamento conceitual e normativo conferido, gabarito, fundamento e demais campos preservados."
+        }
+      ]
     }
   ]
 }
