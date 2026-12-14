@@ -13167,6 +13167,317 @@
           "notaEditorial": "Revisão individualizada de análise sintática, figuras de linguagem e argumentação conforme o comando; gabarito, fundamento e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-090",
+      "disciplina": "pt",
+      "registros": [
+        {
+          "id": "Q-POR-11-001-03",
+          "optionComments": [
+            "Correta. Ela é pronome pessoal reto que exerce a função de sujeito; lhe representa o destinatário de entregar, como objeto indireto. O em o atendente determina um substantivo e é artigo, logo III é falsa.",
+            "Incorreta. II descreve corretamente o complemento indireto de entregar, mas III confunde o artigo definido que antecede atendente com pronome oblíquo que substituiria um objeto.",
+            "Incorreta. I identifica corretamente o sujeito ela; III erra porque o acompanha o substantivo atendente e não substitui um complemento verbal. II também é verdadeira.",
+            "Incorreta. As três não podem ser aceitas: o em o atendente integra o sintagma nominal sujeito como artigo definido; não exerce função de objeto direto.",
+            "Incorreta. III é falsa por classificar o determinante de atendente como pronome oblíquo. I e II descrevem funções sintáticas efetivamente exercidas pelos pronomes."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-11-001-04",
+          "optionComments": [
+            "Incorreta. Meu determina parecer e indica vínculo possessivo com a primeira pessoa. O possessivo acompanha o substantivo, sem ocupar a função de sujeito isoladamente.",
+            "Incorreta. Eles é pronome pessoal do caso reto e funciona como sujeito de conferiram, cuja flexão plural corresponde à pessoa gramatical expressa.",
+            "Incorreta. Enviar admite objeto direto o aviso e destinatário como objeto indireto; lhe pode representar à pessoa a quem o aviso foi enviado.",
+            "Correta. É a exceção solicitada: a antecede o verbo recebeu e substitui o objeto direto feminino, sem determinar substantivo. Nesse emprego é pronome oblíquo átono."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-11-002-03",
+          "optionComments": [
+            "Correta. Onde retoma o antecedente espacial local; discordar exige de, justificando de que, não onde; cujo relaciona a servidora ao relatório que lhe pertence. A sequência é V, F, V.",
+            "Incorreta. II é falsa porque processo não indica lugar nesse contexto e discordar exige a preposição de; III é verdadeira pela relação de posse entre servidora e relatório.",
+            "Incorreta. I é verdadeira: o antecedente local designa espaço e onde equivale a em que nessa construção, respeitando o sentido locativo.",
+            "Incorreta. III é verdadeira: cujo determina relatório e vincula o substantivo ao antecedente servidora, estabelecendo relação de posse, autoria ou pertencimento."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-11-002-04",
+          "optionComments": [
+            "Incorreta. Precisar, com sentido de necessitar, rege de; o relativo que retoma livro com a preposição exigida, preservando a relação sintática entre as orações.",
+            "Incorreta. Cujas concorda em gênero e número com obras, o termo possuído, e retoma editora como antecedente; não recebe artigo interposto.",
+            "Incorreta. No qual equivale a em que, com contração da preposição em e do artigo integrado ao relativo o qual, retomando o setor em que se trabalha.",
+            "Correta. É a exceção: cujo já determina o substantivo texto e não admite artigo definido imediatamente depois. A forma adequada é a autora cujo texto foi citado."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-11-003-01",
+          "optionComments": [
+            "Correta. Na concordância tradicional, a forma de tratamento Vossa Senhoria refere-se ao interlocutor, mas exige verbo na terceira pessoa; receberá satisfaz essa exigência gramatical.",
+            "Incorreta. A segunda pessoa do interlocutor no plano comunicativo não determina a flexão verbal de Vossa Senhoria; na gramática tradicional, emprega-se receberá, não recebereis."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-11-003-02",
+          "optionComments": [
+            "Correta. Quem introduz uma interrogação indireta subordinada a não sei e exerce função de sujeito de revisou; a identidade do responsável constitui a informação desconhecida.",
+            "Incorreta. Não há forma imperativa nem pedido dirigido ao interlocutor. Não sei indica desconhecimento, e quem revisou formula a questão de identidade indiretamente.",
+            "Incorreta. Quem não estabelece relação possessiva entre revisor e arquivo; representa a pessoa cuja identidade se deseja conhecer, atuando como sujeito de revisou.",
+            "Incorreta. Quem é pronome interrogativo nesse contexto, e revisou é verbo. Artigos determinam nomes, não introduzem uma oração interrogativa indireta dessa natureza."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-11-003-03",
+          "optionComments": [
+            "Correta. Nenhum determina servidor com quantificação indefinida negativa; qual substitui um referente nominal na pergunta. Na convenção tradicional, Vossa dirige-se ao interlocutor e Sua a terceiros.",
+            "Incorreta. II é verdadeira porque qual ocupa posição substantiva de sujeito, mas III inverte a distinção tradicional entre dirigir-se à pessoa e mencioná-la.",
+            "Incorreta. I caracteriza corretamente nenhum como indefinido determinante; III troca Vossa por Sua na referência a terceiros, e II também está correta.",
+            "Incorreta. III é falsa: na distinção gramatical tradicional, Vossa Senhoria é vocativo de tratamento direto, enquanto Sua Senhoria designa a pessoa mencionada; isso não prescreve fórmula oficial."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-11-004-03",
+          "optionComments": [
+            "Correta. Pela convenção explicitamente adotada, esta recupera o último nome, Lúcia, e aquela recupera o primeiro, Joana. III contraria a ordem de retomada estabelecida.",
+            "Incorreta. II identifica corretamente Joana como referente distante, porém III atribui indevidamente a esta o primeiro nome; I também é verdadeira nessa convenção.",
+            "Incorreta. I é verdadeira pela proximidade de Lúcia na enumeração; III a contradiz ao atribuir esta obrigatoriamente a Joana, e II deve ser incluída.",
+            "Incorreta. A convenção escolar enunciada não permite aceitar III: esta remete a Lúcia, enquanto aquela remete a Joana; a simples posição posterior não altera essa associação."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-11-004-04",
+          "optionComments": [
+            "Incorreta. Isso pode desempenhar função anafórica ao recuperar uma proposição ou acontecimento já mencionado, contribuindo para a continuidade temática do texto.",
+            "Incorreta. Isto pode exercer função catafórica ao anunciar informação que será apresentada em seguida, por exemplo após dois-pontos, conforme a organização textual.",
+            "Incorreta. Na retomada contrastiva tradicional de dois antecedentes, aquele pode remeter ao mais distante e este ao mais próximo, facilitando a identificação referencial.",
+            "Correta. É a exceção: os demonstrativos variam conforme situação, modalidade e contexto; a convenção escolar não descreve como absolutamente rígido todo uso contemporâneo do português brasileiro."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-11-005-03",
+          "optionComments": [
+            "Correta. Seu pode remeter à secretária ou à gerente; isso recupera o acontecimento da expiração; ele pode designar Carlos ou Daniel, sem identificação obrigatória. Sequência V, V, F.",
+            "Incorreta. II é verdadeira porque isso encapsula a oração anterior e transforma seu conteúdo em referente. III é falsa, pois ele pode recuperar qualquer dos dois nomes masculinos.",
+            "Incorreta. I é verdadeira pela possível dupla referência de seu relatório; III é falsa porque o pronome ele, sem contexto adicional, não identifica necessariamente Carlos.",
+            "Incorreta. I e II são verdadeiras: o possessivo admite dois antecedentes e o demonstrativo retoma a expiração do prazo. III não determina univocamente o referente de ele."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-11-005-04",
+          "optionComments": [
+            "Incorreta. A expressão a própria Joana identifica nominalmente a pessoa que receberia a mensagem, excluindo Rita como referente da oração subordinada.",
+            "Incorreta. O discurso direto, introduzido por Rita avisou a Joana, estabelece Joana como interlocutora de você, esclarecendo quem receberá a mensagem no contexto apresentado.",
+            "Incorreta. Repetir o nome Joana no lugar de ela elimina a competição entre dois antecedentes femininos; a referência fica explícita, embora haja repetição lexical.",
+            "Correta. É a resposta ao NÃO: depois do aviso indica circunstância temporal, mas não identifica a pessoa representada por ela; tanto Rita quanto Joana continuam possíveis."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-12-001-03",
+          "optionComments": [
+            "Correta. Talvez cheguem exprime possibilidade com presente do subjuntivo; revisava admite habitualidade passada; pedidos também podem ser formulados por interrogativas ou declarativas. A sequência é V, V, F.",
+            "Incorreta. II é verdadeira porque o imperfeito pode apresentar ação habitual passada; III é falsa, como mostra o pedido indireto você pode fechar a porta?",
+            "Incorreta. I é verdadeira: talvez pode introduzir hipótese expressa por cheguem no subjuntivo. A sequência erra ao negar esse valor modal.",
+            "Incorreta. III é falsa: o ato comunicativo de orientar ou pedir não se limita ao modo imperativo, podendo recorrer a construções interrogativas ou modais."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-12-001-04",
+          "optionComments": [
+            "Correta. Houvesse expressa condição hipotética, revisaríamos sua consequência; amanhã confere leitura futura ao presente encerra; revisava não afirma necessariamente conclusão. I e II são verdadeiras.",
+            "Incorreta. II reconhece adequadamente o presente prospectivo, mas III confunde o pretérito imperfeito, que pode apresentar processo em curso, com aspecto necessariamente concluído.",
+            "Incorreta. I está correta pela correlação entre hipótese e consequência. III é falsa porque revisava descreve ação passada sem assegurar que terminou.",
+            "Incorreta. III impede aceitar todas as proposições: a forma revisava, mesmo acompanhada de ontem, não implica necessariamente que a revisão foi concluída."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-12-002-02",
+          "optionComments": [
+            "Incorreta. Fazer é infinitivo; nessa oração temporal com quando e referência a evento futuro, a norma-padrão exige a forma finita fizer do futuro do subjuntivo.",
+            "Incorreta. Faz é presente do indicativo, empregado em outros contextos, como hábito. Aqui a conferência é apresentada como acontecimento futuro condicionante do encaminhamento.",
+            "Correta. Fizer é a terceira pessoa do singular do futuro do subjuntivo de fazer; expressa a conferência futura que antecede o encaminhamento do documento.",
+            "Incorreta. Fazia é pretérito imperfeito do indicativo, adequado a descrições passadas, mas não à correlação temporal futura estabelecida por quando e encaminhará."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-12-002-03",
+          "optionComments": [
+            "Correta. Propuserem é futuro do subjuntivo de propor; mantiver segue o paradigma de ter; trazer é infinitivo, devendo ser substituído por trouxer na hipótese futura. Sequência V, V, F.",
+            "Incorreta. I é verdadeira porque propor segue o paradigma de pôr, produzindo propuserem; III é falsa, pois a forma requerida de trazer é trouxer.",
+            "Incorreta. II é verdadeira: manter deriva de ter e apresenta mantiver no futuro do subjuntivo. III é falsa porque trazer não corresponde à flexão requerida.",
+            "Incorreta. III invalida a sequência: quando ele trouxer os papéis é a construção normativa para o evento futuro, e trazer é a forma infinitiva."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-091",
+      "disciplina": "pt",
+      "registros": [
+        {
+          "id": "Q-POR-12-003-02",
+          "optionComments": [
+            "Incorreta. Vendem-se salas comerciais admite a transformação salas comerciais são vendidas; salas é sujeito paciente plural, responsável pela flexão verbal, e se é apassivador.",
+            "Incorreta. Publicaram-se as listas corresponde a as listas foram publicadas; listas é sujeito paciente e determina a concordância do verbo no plural.",
+            "Correta. Precisar de é transitivo indireto; de assistentes é complemento preposicionado, não sujeito paciente. Se indetermina o sujeito e precisa fica na terceira pessoa singular.",
+            "Incorreta. Arquivaram-se os pedidos admite os pedidos foram arquivados; o verbo transitivo direto permite voz passiva sintética e concorda com o sujeito paciente."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-12-003-03",
+          "optionComments": [
+            "Correta. A equipe pratica a ação na ativa; foram avaliados forma passiva analítica; avaliaram-se forma passiva sintética; a pesquisadora se avalia a si própria na reflexiva.",
+            "Incorreta. A primeira oração tem sujeito agente e objeto direto, não sujeito paciente; a segunda apresenta ser e particípio, não voz ativa; a última tem reflexividade.",
+            "Incorreta. Foram avaliados emprega auxiliar ser e particípio, logo é passiva analítica; avaliaram-se emprega partícula apassivadora e concordância, logo é passiva sintética.",
+            "Incorreta. Na primeira, a equipe e os dados são referentes distintos, sem reflexividade; na última, a pesquisadora pratica e recebe a ação, não se tratando da ativa não reflexiva indicada."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-12-003-04",
+          "optionComments": [
+            "Incorreta. Foram emitidos é formado pelo auxiliar ser no pretérito perfeito e pelo particípio emitidos; os certificados constituem sujeito paciente, caracterizando passiva analítica.",
+            "Incorreta. Emitiram-se os certificados equivale a os certificados foram emitidos; se é partícula apassivadora, e o verbo concorda com o sujeito paciente plural.",
+            "Incorreta. Foi assinada contém ser e particípio; a ata é sujeito paciente, e pelos membros expressa o agente da passiva, confirmando sua estrutura.",
+            "Correta. É a exceção: arrepender-se é verbo pronominal, com se integrante da construção. A coordenadora não é sujeito paciente de uma passiva correspondente a essa oração."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-12-004-02",
+          "optionComments": [
+            "Incorreta. Foram analisados combina o auxiliar ser e o particípio; os autos recebem a ação de analisar, configurando passiva analítica, não tempo composto ativo.",
+            "Incorreta. São enviadas emprega ser e particípio com cartas como sujeito paciente. O particípio concorda em gênero e número com esse sujeito feminino plural.",
+            "Correta. Havia analisado usa haver como auxiliar e particípio invariável para formar tempo composto ativo; a equipe é sujeito agente, e os autos são objeto direto.",
+            "Incorreta. Foi divulgado é passiva analítica com ser e particípio. O edital é sujeito paciente da divulgação, diferentemente da construção ativa com haver auxiliar."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-12-004-03",
+          "optionComments": [
+            "Correta. Estão analisando usa estar e gerúndio; foram analisados usa ser e particípio na passiva; haver existencial transmite a impessoalidade ao auxiliar deve. Sequência V, V, F.",
+            "Incorreta. II é verdadeira porque foram analisados apresenta a estrutura de passiva analítica; III é falsa, pois vagas não é sujeito de haver existencial.",
+            "Incorreta. I é verdadeira: estão atua como auxiliar e analisando é gerúndio. III é falsa porque deve permanece singular na locução com haver existencial.",
+            "Incorreta. III é falsa: em deve haver vagas, haver é impessoal, e a locução permanece na terceira pessoa do singular, independentemente do plural de vagas."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-12-004-04",
+          "optionComments": [
+            "Incorreta. Deve haver é adequado: o verbo haver com sentido de existir não tem sujeito, de modo que o auxiliar modal deve permanece no singular.",
+            "Incorreta. Pode haver novas datas é construção impessoal; novas datas não é sujeito de haver, e a flexão singular de pode respeita essa propriedade.",
+            "Incorreta. Existir é verbo pessoal e orientações funciona como sujeito plural posposto; o auxiliar devem concorda com esse sujeito, diferentemente da locução com haver.",
+            "Correta. É a exceção: haver existencial é impessoal e exige auxiliar singular. A forma normativa é deve haver orientações no mural, sem pluralizar o auxiliar."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-12-005-03",
+          "optionComments": [
+            "Incorreta. III também é verdadeira: em discurso indireto com referência passada, entregarei pode passar a entregaria e amanhã a no dia seguinte, conforme o contexto temporal.",
+            "Incorreta. I também é verdadeira: concluir, depois de quando, tem função de futuro do subjuntivo, ainda que a forma coincida com o infinitivo.",
+            "Correta. Quando concluir estabelece condição temporal futura; se concluísse combina imperfeito do subjuntivo e futuro do pretérito; entregaria pode transpor fala prospectiva para referência passada.",
+            "Incorreta. II também é verdadeira: se concluísse apresenta hipótese, e avisaria indica a consequência condicionada, com correlação entre os tempos e modos verbais."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-05-001-04",
+          "optionComments": [
+            "Incorreta. A paráfrase aproximou as instituições explicita o efeito relacional atribuído figuradamente à ponte, sem introduzir uma construção física inexistente no enunciado.",
+            "Correta. É a exceção: o contexto de acordo institucional permite interpretar ponte como vínculo de aproximação. A existência de duas instituições não exige obra física.",
+            "Incorreta. A leitura figurada é adequada porque acordo não é literalmente uma estrutura de engenharia; ponte representa a função de conectar as instituições.",
+            "Incorreta. A palavra ponte pode evocar ligação, mediação ou aproximação entre entidades; esse sentido decorre da analogia funcional com a ligação entre dois pontos."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-05-002-03",
+          "optionComments": [
+            "Correta. Clara opõe-se a escura no domínio da luminosidade; em orientação, pode opor-se a confusa no domínio da inteligibilidade. Modesta e extraordinária exprimem graus distintos.",
+            "Incorreta. II é verdadeira, mas III é falsa: extraordinária intensifica a avaliação de melhoria, não preservando o grau relativamente limitado indicado por modesta.",
+            "Incorreta. I é verdadeira por se referir à iluminação da sala; III é falsa porque a troca de modesta por extraordinária amplia a intensidade da avaliação.",
+            "Incorreta. III impede aceitar todas: melhoria modesta indica avanço limitado, enquanto melhoria extraordinária sugere avanço excepcional, alterando a escala semântica."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-05-002-04",
+          "optionComments": [
+            "Correta. É a resposta ao NÃO: demonstrou a ocorrência converte indícios em comprovação categórica e amplia a certeza sobre as irregularidades investigadas, eliminando a cautela original.",
+            "Incorreta. Sinais de possível irregularidade conserva o caráter não conclusivo dos indícios; possível explicita que a hipótese ainda não está demonstrada definitivamente.",
+            "Incorreta. Elementos indicativos preserva a natureza evidencial preliminar do parecer; registrar tais elementos não equivale a afirmar a ocorrência comprovada da irregularidade.",
+            "Incorreta. Indícios de que poderia haver irregularidade mantém a modalidade de possibilidade e a ausência de conclusão definitiva, preservando a cautela exigida pelo enunciado."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-05-003-03",
+          "optionComments": [
+            "Incorreta. Ratificar significa confirmar, não descrever; descrição apresenta características, sem equivaler à confirmação de decisão. As posições primeira e terceira foram trocadas.",
+            "Incorreta. Retificar significa corrigir, enquanto ratificar significa confirmar ou validar. A sequência inverte os dois primeiros sentidos, embora preserve os últimos.",
+            "Correta. Ratificar é confirmar; retificar é corrigir; descrição apresenta características; discrição designa reserva no comportamento ou na fala. Os quatro sentidos correspondem à ordem 1, 2, 3, 4.",
+            "Incorreta. Descrição refere-se à apresentação de características; discrição indica reserva e cautela. A sequência inverte essas duas palavras de grafia e sonoridade semelhantes."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-05-003-04",
+          "optionComments": [
+            "Correta. É a exceção: transferir direitos de uso corresponde a cessão, derivada de ceder. Sessão designa reunião, período ou evento, não o ato de transferir direitos.",
+            "Incorreta. Cessão de uso designa a concessão ou transferência de uso de um bem a outra pessoa, conforme o instrumento aplicável; a grafia decorre de ceder.",
+            "Incorreta. Sessão plenária é reunião ou período de trabalhos de um colegiado; sessão possui esse sentido temporal ou institucional, não o de divisão administrativa.",
+            "Incorreta. Seção de protocolo identifica uma divisão ou unidade administrativa. Seção indica parte ou subdivisão de um todo, distinguindo-se de sessão e cessão."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-05-004-03",
+          "optionComments": [
+            "Incorreta. III é falsa: a ambiguidade permite duas interpretações alternativas, mas não demonstra que diretor e servidor portavam binóculos simultaneamente.",
+            "Incorreta. I é verdadeira pela leitura instrumental do ato de observar; III é falsa por transformar a possibilidade de leituras distintas em certeza sobre ambas as pessoas.",
+            "Correta. Com binóculos pode modificar observou, indicando instrumento do diretor, ou caracterizar o servidor observado. As duas leituras são possíveis, mas nenhuma implica posse simultânea.",
+            "Incorreta. II é verdadeira porque o adjunto pode caracterizar o servidor; III é falsa porque a frase não determina que os dois estivessem com binóculos. I também é possível."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-05-004-04",
+          "optionComments": [
+            "Correta. É a análise incorreta solicitada: a posição final do adjunto não obriga sua ligação a Ana; a construção pode indicar que Paula ou Ana usava o casaco.",
+            "Incorreta. A análise é válida: com um casaco vermelho admite ligação a diferentes participantes do evento, produzindo ambiguidade sintática que a posição isolada não resolve.",
+            "Incorreta. A análise é válida: explicitar Paula usava um casaco vermelho ou Ana estava de casaco vermelho identifica o referente e elimina a competição entre leituras.",
+            "Incorreta. A análise é válida: informação adicional sobre quem vestia o casaco pode resolver a ambiguidade interpretativa sem depender apenas da ordem dos termos."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-POR-05-005-02",
+          "optionComments": [
+            "Incorreta. III é falsa porque deixou de informa a interrupção de uma prática, mas não fornece data, marco cronológico preciso ou indicação do sábado em que ocorreu.",
+            "Correta. Deixou de ocorrer pressupõe que havia atendimento aos sábados e afirma sua interrupção; nenhuma expressão da frase especifica exatamente quando aconteceu a mudança.",
+            "Incorreta. II é verdadeira pela indicação de cessação, mas III é falsa porque aos sábados identifica a periodicidade anterior, não a data exata da interrupção.",
+            "Incorreta. I é verdadeira pelo pressuposto de prática anterior; III é falsa por falta de data, enquanto II também é verdadeira pela afirmação explícita de cessação."
+          ],
+          "notaEditorial": "Revisão individualizada de pronomes, verbos, referência e semântica contextual; gabarito, fundamento e demais campos preservados."
+        }
+      ]
     }
   ]
 }
