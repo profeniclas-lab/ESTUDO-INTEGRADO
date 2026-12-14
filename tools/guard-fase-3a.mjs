@@ -12,7 +12,12 @@ export const BASE_3A = '668e0f6eb49acc918510a50d324bf1a28b33ff92';
 // 3A.9: autorização exata, checkpoint 7c76aef9ff71d78ded95e1799d11e663b8781963.
 // 3A.10: autorização exata de concorrência, checkpoint 8ce9812354d70863c01b8f74d3cbb208bdb169f9.
 // AUT-005: autorização exata apenas para compatibilidade de snapshots editoriais; base ea05e8137660f2ba13e6359593e1bc9e32bf2217.
+// Backup geral: autorização específica, sem alterar o banco e os motores.
 export const SHELL_3A = Object.freeze({
+  "js/integrado/general-backup.js": "605031ac2bc447c0bf74ffdd55c2112ae33a3866",
+  "js/integrado/general-drive.js": "cf4a650b4fb953bff5de3ad0ea98317b2d58f4e0",
+  "js/integrado/general-backup-page.js": "8f3575dd2c0480b46df5bab76344778afe32e2c0",
+  "backup-geral.html": "558d5c8591eeebef6834eee623fccb054da7cbe4",
   "index.html": "81a1cc4d5391e0ffc5b9684161ef31a4cadd8623",
   "disciplinas/pt/index.html": "d3c1fc196fd4ec7560d12b91167201a5286b1d0c",
   "disciplinas/inf/index.html": "4495e15b412dc5e6a021786e853d5ce1d968da97",
@@ -22,7 +27,7 @@ export const SHELL_3A = Object.freeze({
   "js/integrado/global-progress.js": "afcd8931d5d151ecdf43dd315ebd52f448f90f5c",
   "js/integrado/global-xp-header.js": "80f4d877410904237ff4d463da47f45f9dfa3de0",
   "js/features/study-context-ui.js": "519286f2278a308be5fa10993a21f3bf08acb6ce",
-  "jornada-geral.html": "1127d887af5421f4d7a4e613d8b469efafad02d1",
+  "jornada-geral.html": "32ed4b60fcdec3c3d92f2eb365d5380ae309f2a4",
   "css/jornada-geral.css": "58b6b67a8dabb1c3930bd6dcb69223099aea337e",
   "js/integrado/global-journey.js": "68d669f37400af694ce13e954850c0d478a90935",
   "js/integrado/global-journey-page.js": "e7286ab75cee79f37092f44a9747481000b6e5fe",

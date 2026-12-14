@@ -21,8 +21,6 @@ jobs:
         run: |
           mkdir baseline-2e4
           git archive 2ad3561cc005870d47c843e8e84baa0df1d08630 | tar -x -C baseline-2e4
-          mkdir baseline-aut030-031
-          git archive 84bdd3e536dd72d103e9c52a282afff71c7a0325 | tar -x -C baseline-aut030-031
           mkdir baseline-2f
           git archive 59afb22f33638c57657252a61f447d8a7617a975 | tar -x -C baseline-2f
       - name: Proteger dados e entregas
@@ -50,11 +48,11 @@ jobs:
           node tools/test-fase-2e4.mjs | tee docs/TESTES-FASE-2E4.txt
           node tools/test-fase-2f-selftest.mjs | tee docs/TESTES-FASE-2F-SELF.txt
           node tools/test-fase-2f.mjs | tee docs/TESTES-FASE-2F.txt
-      - name: Verificar escopo AUT-030/031 e regressão integral 3A.10
+      - name: Validar backup geral, restauração e transporte simulado
         shell: bash
         run: |
           set -o pipefail
-          node tools/test-aut-030-031.mjs | tee docs/auditoria-pedagogica-2e4/TESTES-AUT-030-031.txt
+          node tools/test-backup-geral.mjs | tee docs/fase-3a/TESTES-BACKUP-GERAL.txt
       - name: Navegador no banco ativo atual
         shell: bash
         run: |
@@ -605,8 +603,25 @@ jobs:
           mkdir baseline-aut028-029
           git archive 9253dcd4f3da6eda0716796e332ff82dbe9688d5 | tar -x -C baseline-aut028-029
           node tools/test-aut-028-029.mjs
+  historico-aut030-031:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 19f7844edb2f560a611e96cbabced348869dbca5
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Executar contrato original AUT-030/031
+        run: |
+          mkdir baseline-aut030-031
+          git archive 84bdd3e536dd72d103e9c52a282afff71c7a0325 | tar -x -C baseline-aut030-031
+          node tools/test-aut-030-031.mjs
   pacote:
-    needs: [cumulativo, historico-2e, historico-2e1, historico-2e2-const, historico-2e2-info, historico-2e2-mat, historico-2e2-pt, historico-2e3, historico-3a2, historico-3a3, historico-3a4, historico-3a5, historico-3a6, historico-3a7, historico-3a8, historico-3a9, historico-3a10, historico-aut005, historico-aut006-007, historico-aut008-009, historico-aut010-011, historico-aut012-013, historico-aut014-015, historico-aut016-017, historico-aut018-019, historico-aut020-021, historico-aut022-023, historico-aut024-025, historico-aut026-027, historico-aut028-029]
+    needs: [cumulativo, historico-2e, historico-2e1, historico-2e2-const, historico-2e2-info, historico-2e2-mat, historico-2e2-pt, historico-2e3, historico-3a2, historico-3a3, historico-3a4, historico-3a5, historico-3a6, historico-3a7, historico-3a8, historico-3a9, historico-3a10, historico-aut005, historico-aut006-007, historico-aut008-009, historico-aut010-011, historico-aut012-013, historico-aut014-015, historico-aut016-017, historico-aut018-019, historico-aut020-021, historico-aut022-023, historico-aut024-025, historico-aut026-027, historico-aut028-029, historico-aut030-031]
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
