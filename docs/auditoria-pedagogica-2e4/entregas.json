@@ -11013,6 +11013,318 @@
           "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-076",
+      "disciplina": "mat",
+      "registros": [
+        {
+          "id": "Q-RAC-14-004-02",
+          "optionComments": [
+            "Incorreta. 5 resulta da soma dos índices 2+3, mas a regra atribui peso 2 à linha. É preciso calcular 2×2+3.",
+            "Incorreta. 6 é o produto dos índices 2×3; a regra não multiplica linha por coluna, e sim soma a coluna ao dobro da linha.",
+            "Correta. O primeiro índice indica a linha i=2 e o segundo a coluna j=3. Logo a(2,3)=2×2+3=7, posição válida na matriz 3×4.",
+            "Incorreta. 8 corresponderia, por exemplo, a(2,4)=2×2+4. A coluna indicada é 3, de modo que o valor é 7."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-14-004-03",
+          "optionComments": [
+            "Correta. Descer aumenta a linha: (1,2)→(2,2), B. Ir à esquerda diminui a coluna: (3,3)→(3,2), C. Subir diminui a linha: (2,1)→(1,1), A.",
+            "Incorreta. O primeiro movimento conserva a coluna 2 e aumenta a linha para 2, portanto é B, não A. O terceiro conserva a coluna 1 e reduz a linha para 1, portanto A.",
+            "Incorreta. 1-C mudaria a linha em dois passos, não um. 2-B mudaria tanto linha quanto coluna; andar à esquerda conserva a linha 3, dando C. 3-A está correto.",
+            "Incorreta. 1-B está correto. O segundo movimento conserva a linha 3 e reduz a coluna para 2, dando C; o terceiro reduz a linha 2 para 1, conservando a coluna 1, dando A."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-14-004-04",
+          "optionComments": [
+            "Incorreta. 10 é somente a contribuição de (4,1). A posição (3,2) acrescenta 5 e (2,3) acrescenta zero; a soma não pode omitir o 5.",
+            "Incorreta. 12 não é a soma dos valores calculados: 3×2−2×3=0, 3×3−2×2=5 e 3×4−2×1=10.",
+            "Correta. Aplicando a regra a cada par na ordem linha, coluna: a(2,3)=0, a(3,2)=5 e a(4,1)=10. A soma solicitada é 0+5+10=15.",
+            "Incorreta. 16 excede a soma em uma unidade. O termo 3i−2j deve ser avaliado em cada posição antes da adição, produzindo 0, 5 e 10."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-RAC-14-005-03",
+          "optionComments": [
+            "Correta. O símbolo ≥ inclui a igualdade: com entrada 8, escolhe-se x−3, obtendo 5. O segundo teste usa o valor atualizado, ímpar, e soma 4, obtendo 9. I e II verdadeiras; III falsa.",
+            "Incorreta. II é verdadeira: o resultado 5 do primeiro teste é ímpar, logo segue-se o ramo x+4, que produz 9. A saída não é 4.",
+            "Incorreta. I é verdadeira porque 8 satisfaz x≥8, inclusive na fronteira; aplica-se 8−3=5, não o ramo 2x.",
+            "Incorreta. III é falsa: após obter 5, o teste de paridade encaminha ao ramo de adição, não ao de divisão. O valor final é 9."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-09-002-02",
+          "optionComments": [
+            "Incorreta. III é verdadeira: em J=C·i·n, dobrar C com i e n fixos duplica J. A taxa constante incide sempre sobre o capital inicial.",
+            "Correta. I e III são verdadeiras porque J=C·i·n é linear no prazo n e no capital C, mantendo os demais fatores fixos. II é falsa: incorporar juros ao capital caracteriza capitalização composta.",
+            "Incorreta. II é falsa: o juro por período é C·i, constante nos juros simples. III é verdadeira porque o capital inicial é fator multiplicativo de J.",
+            "Incorreta. I é verdadeira: J(2n)=C·i·2n=2J(n). Sem capitalização dos juros, o crescimento em relação ao prazo é linear."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-09-002-04",
+          "optionComments": [
+            "Incorreta. Com capital de 3.600, os juros seriam 3.600×0,02×9=648 reais. A taxa acumulada simples é 18%, não 20%.",
+            "Incorreta. Aplicar 18% a 4.320 resultaria em 777,60 reais de juros, acima dos 720 informados; capital e juros são grandezas diferentes.",
+            "Incorreta. 8.000 a 2% ao mês por nove meses geraria 1.440 reais de juros simples, o dobro do rendimento informado.",
+            "Correta. Em J=C·i·n, prazo e taxa estão em meses. Assim C=720/(0,02×9)=720/0,18=4.000 reais. O montante é 4.720 reais."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-09-003-03",
+          "optionComments": [
+            "Incorreta. 1.800 reais resultariam de contar doze bimestres, equivalentes a 24 meses. O prazo de um ano contém apenas seis bimestres.",
+            "Correta. A taxa de 3% é bimestral; doze meses correspondem a 12/2=6 períodos. J=5.000×0,03×6=900 reais, sem juros sobre juros.",
+            "Incorreta. 150 reais são os juros de um único bimestre: 5.000×0,03. O capital permanece aplicado durante seis bimestres.",
+            "Incorreta. 600 reais equivalem a quatro períodos de 3%, mas um ano contém seis bimestres, e não quatro."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-09-004-02",
+          "optionComments": [
+            "Incorreta. 1.886,79 reais aproximam 2.000/(1+0,03×2), fórmula do valor atual racional simples. O enunciado exige desconto comercial, calculado sobre o nominal.",
+            "Incorreta. 1.940 reais descontam somente 60 reais, relativos a um mês. Dois meses à mesma taxa comercial geram 120 reais de desconto.",
+            "Incorreta. 2.120 reais somam 120 ao nominal. Na antecipação por desconto comercial, o valor recebido é o nominal menos o desconto, não mais.",
+            "Correta. No desconto comercial simples, D=N·d·n=2.000×0,03×2=120. O valor líquido sem tarifas é N−D=1.880 reais."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-09-004-03",
+          "optionComments": [
+            "Incorreta. 4.900 reais descontam apenas 100, equivalentes a 2% do nominal por um mês. Faltam dois meses de desconto e a tarifa de 40.",
+            "Incorreta. 4.600 reais implicariam dedução total de 400. O desconto é 300 e a tarifa 40, totalizando apenas 340 reais.",
+            "Correta. D=5.000×0,02×3=300 reais, calculado sobre o nominal. Após o desconto, restam 4.700; deduzindo a tarifa fixa de 40, recebe-se 4.660 reais.",
+            "Incorreta. 4.700 reais correspondem ao nominal menos o desconto de 300. A tarifa de 40 também é deduzida no ato, reduzindo o crédito líquido."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-09-005-02",
+          "optionComments": [
+            "Correta. O desembolso nominal parcelado é 300+4×250=1.300 reais. Subtraindo o preço à vista de 1.200, o acréscimo nominal é 100 reais; não se descontam fluxos a valor presente.",
+            "Incorreta. 1.300 reais é a soma dos pagamentos, não o acréscimo em relação ao preço à vista. A pergunta exige a diferença 1.300−1.200.",
+            "Incorreta. 300 reais é a entrada, já incluída nos 1.300 pagos. Não representa, isoladamente, o custo adicional sobre o preço à vista.",
+            "Incorreta. 50 reais implicariam total parcelado de 1.250, incompatível com entrada de 300 mais quatro parcelas de 250."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-09-005-03",
+          "optionComments": [
+            "Incorreta. O valor aproximado de 2.027,09 não corresponde à fórmula simples. Capitalizar mensalmente seria usar 1.800×1,02⁶, regime distinto do solicitado.",
+            "Incorreta. 2.160 reais representam aumento de 360, ou 20% do principal. Em seis meses a 2% simples, a taxa acumulada é 12%.",
+            "Incorreta. 1.908 reais incluem 108 de juros, equivalentes a três meses de 36 reais por mês. O prazo é seis meses.",
+            "Correta. Em juros simples, J=1.800×0,02×6=216 reais. O pagamento único no vencimento é o montante M=C+J=2.016 reais."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-10-002-03",
+          "optionComments": [
+            "Incorreta. 2.200 reais são o valor presente de 2.420 a apenas um ano, pois 2.200×1,10=2.420. Para dois anos é preciso dividir pelo fator ao quadrado.",
+            "Correta. O valor futuro é VP×(1+i)². Logo VP=2.420/1,10²=2.420/1,21=2.000 reais. A capitalização de dois anos recompõe exatamente 2.420.",
+            "Incorreta. 1.936 reais resultam de 2.420×0,80, desconto linear de 20% sobre o futuro. A operação inversa da capitalização é a divisão por 1,21.",
+            "Incorreta. 2.178 reais equivalem a 90% de 2.420. Descontar 10% do futuro não equivale sequer a dividir por 1,10, muito menos por 1,10²."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-10-002-04",
+          "optionComments": [
+            "Correta. Em três meses, M=1.200×(1,05)³=1.200×1,157625=1.389,15 reais. Os juros de cada mês incidem sobre o saldo atualizado.",
+            "Incorreta. 1.380 reais resultam de 1.200×(1+0,05×3), isto é, juros simples. O regime composto incorpora os juros a cada período.",
+            "Incorreta. 1.386 reais implicariam fator 1,155, inferior ao fator exato 1,157625. Não se deve arredondar o fator acumulado antes de calcular o montante.",
+            "Incorreta. 1.400 reais implicariam ganho de 200/1.200≈16,67%. A taxa efetiva acumulada exata é 15,7625%, sem justificativa para esse arredondamento."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-10-003-04",
+          "optionComments": [
+            "Incorreta. 612,08 reais são o dobro dos juros corretos. Nove meses contêm três trimestres; o fator acumulado é 1,02³ e não uma duplicação da remuneração.",
+            "Correta. Nove meses equivalem a três trimestres. J=M−C=5.000×(1,02³−1)=5.000×0,061208=306,04 reais.",
+            "Incorreta. 300 reais resultam de 5.000×0,02×3, fórmula simples. Os 6,04 adicionais decorrem da capitalização dos juros intermediários.",
+            "Incorreta. 200 reais correspondem a 4% do principal, como dois períodos simples de 2%. O prazo correto são três trimestres compostos."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-10-004-02",
+          "optionComments": [
+            "Correta. Taxas efetivas equivalentes produzem o mesmo fator acumulado. Dois meses a 5% dão (1,05)²=1,1025; a taxa bimestral é 1,1025−1=10,25%.",
+            "Incorreta. 10% é a soma aritmética das taxas mensais, aplicável ao modelo simples. Em capitalização composta há mais 0,25 ponto percentual pelo produto 0,05².",
+            "Incorreta. 5,25% não incorpora os dois juros mensais de 5%. O fator acumulado inclui 0,05+0,05+0,0025, totalizando 10,25%.",
+            "Incorreta. 11% exigiria fator 1,11. A composição exata de dois fatores 1,05 gera 1,1025, não 1,11."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-077",
+      "disciplina": "mat",
+      "registros": [
+        {
+          "id": "Q-MAT-10-004-03",
+          "optionComments": [
+            "Incorreta. Dois meses a 1% geram 2,01% (c), não 4,04%; dois meses a 2% geram 4,04% (a), não 2,01%. A terceira associação está certa.",
+            "Incorreta. 1-c está correto. Contudo dois meses a 2% geram 4,04% (a), não 21%; dois semestres a 10% geram 21% (b), não 4,04%.",
+            "Incorreta. 21% não decorre de dois meses a 1%: o fator é 1,0201. O terceiro período acumulado é de 21%, não 2,01%.",
+            "Correta. Em cada caso aplica-se (1+i)²−1: 1,01²−1=0,0201 (c); 1,02²−1=0,0404 (a); 1,10²−1=0,21 (b)."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-10-005-02",
+          "optionComments": [
+            "Incorreta. 2.315,25 reais são 2.000×1,05³, correspondentes a três meses compostos. O pagamento único ocorre após apenas dois meses.",
+            "Correta. M=2.000×1,05²=2.205 reais. O fator 1,1025 representa acréscimo efetivo de 10,25%, ou 205 reais, sem tarifas.",
+            "Incorreta. 2.200 reais resultam de somar dois juros de 100 sobre o principal, como no regime simples. O segundo mês composto rende 105, não 100.",
+            "Incorreta. 2.100 reais equivalem ao saldo após o primeiro mês. O segundo mês acrescenta 5% desse saldo, ou 105 reais."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-10-005-04",
+          "optionComments": [
+            "Incorreta. Se o principal fosse 2.100, três meses a 10% produziriam 2.100×1,331=2.795,10, não os 2.662 informados.",
+            "Incorreta. 2.178 reais capitalizados por três meses produziriam 2.178×1,331=2.898,918. O valor presente deve ser obtido dividindo o futuro pelo fator, não por desconto linear.",
+            "Incorreta. 2.420 reais são 2.662/1,10, equivalentes à antecipação de somente um mês. A data de vencimento está a três meses.",
+            "Correta. VP=2.662/(1,10)³=2.662/1,331=2.000 reais. A verificação 2.000×1,331=2.662 confirma a equivalência."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-14-001-02",
+          "optionComments": [
+            "Incorreta. 1-A confunde a soma simples x+y=10 com a soma ponderada de preços 3x+2y=26. A descrição C corresponde à primeira igualdade.",
+            "Correta. 1-C: x+y=10 expressa a soma de duas quantidades. 2-A: os coeficientes 3 e 2 ponderam os preços. 3-B: (6,4) é um par candidato, que neste caso satisfaz ambas: 6+4=10 e 18+8=26.",
+            "Incorreta. 1-B é inadequada porque x+y=10 é uma equação que admite vários pares, e não um par específico. 3-C também troca um par ordenado por uma relação geral.",
+            "Incorreta. 2-B confunde a equação ponderada com um par candidato. 3-A é incorreta porque (6,4) fornece valores, não a expressão de custo de três e duas unidades."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-14-001-03",
+          "optionComments": [
+            "Incorreta. Com um caderno e quatro canetas, o custo é 8+4×2=16 reais. Embora sejam cinco itens, não atingem 22 reais.",
+            "Correta. Se c é o número de cadernos e p o de canetas, c+p=5 e 8c+2p=22. Substituindo p=5−c, resulta 6c=12, c=2 e p=3; 16+6=22.",
+            "Incorreta. Três cadernos e duas canetas custariam 3×8+2×2=28 reais. O total de itens confere, mas o custo excede o informado.",
+            "Incorreta. Quatro cadernos e uma caneta custariam 4×8+2=34 reais. A condição monetária não é satisfeita."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-14-002-03",
+          "optionComments": [
+            "Incorreta. III é falsa: duas equações lineares coincidentes representam a mesma reta e não restringem a solução a um único ponto. I e II são verdadeiras.",
+            "Incorreta. II é verdadeira: substituindo x=3 em y=2x+1, resulta y=7. III é falsa porque uma relação repetida não determina um par único.",
+            "Correta. I é válida porque y=10−x é equivalente a x+y=10; II resulta de 2×3+1=7. III é falsa: duas equações lineares coincidentes admitem infinitos pares reais. V,V,F.",
+            "Incorreta. I é verdadeira: isolar y conserva a igualdade e permite substituir a expressão na outra equação, sem perder soluções."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-14-003-02",
+          "optionComments": [
+            "Incorreta. A soma dos segundos membros é 15+3=18, não 12. A eliminação de y produz 3x=18, de onde x=6.",
+            "Incorreta. Os coeficientes de x são 2 e 1, cuja soma é 3. Eliminar y por adição não elimina a contribuição x da segunda equação.",
+            "Correta. Somando membro a membro, 2x+x=3x, y−y=0 e 15+3=18. Assim 3x=18 e x=6. Substituir em x−y=3 fornece y=3.",
+            "Incorreta. O coeficiente de x não é 1 após a soma: é 2+1=3. Dividir 18 por 3 é necessário para obter x."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-14-003-03",
+          "optionComments": [
+            "Incorreta. (3,4) satisfaz x+y=7, mas 3×3+2×4=17, não 18. Um sistema exige satisfazer simultaneamente as duas equações.",
+            "Correta. Subtraia duas vezes x+y=7 de 3x+2y=18: x=4. Então y=7−4=3. As duas equações são confirmadas: 12+6=18 e 4+3=7.",
+            "Incorreta. (5,2) satisfaz a soma 7, porém 3×5+2×2=19. A primeira equação não é satisfeita.",
+            "Incorreta. (2,5) produz soma 7, mas 3×2+2×5=16, inferior a 18. Por isso não é solução do sistema."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-14-004-02",
+          "optionComments": [
+            "Incorreta. II também é verdadeira: um sistema impossível possui conjunto-solução vazio. A classificação SPD, por sua vez, indica solução única.",
+            "Correta. I e II correspondem às definições de SPD e SI. III é falsa: no contexto de sistemas lineares em duas incógnitas reais, um SPI admite infinitos pares, não exatamente dois.",
+            "Incorreta. III é falsa: por exemplo, x+y=4 repetida admite (t,4−t) para qualquer real t. I também é verdadeira, pois SPD significa solução única.",
+            "Incorreta. A terceira proposição invalida o conjunto: um sistema linear possível indeterminado admite infinitas soluções reais, e não apenas duas."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-14-004-03",
+          "optionComments": [
+            "Correta. I: a segunda equação é o dobro da primeira, logo SPI. II: dividir a segunda por 2 exige x+y=5, incompatível com 4, logo SI. III: somar as equações dá 2x=6, x=3 e y=1, solução única (SPD).",
+            "Incorreta. II é verdadeira: x+y=4 implica 2x+2y=8 e não 10. As duas condições são contraditórias, caracterizando sistema impossível.",
+            "Incorreta. I é verdadeira: 2x+2y=8 simplifica para x+y=4. Os pares (t,4−t) são soluções para qualquer real t, logo SPI.",
+            "Incorreta. III é verdadeira: somando x+y=4 e x−y=2, obtém-se x=3, seguido de y=1. As duas retas se interceptam em um único ponto."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-15-001-03",
+          "optionComments": [
+            "Incorreta. III é falsa: pelo princípio do produto nulo, x(x+4)=0 admite x=0 ou x=−4. Não é permitido dividir por x sem tratar x=0.",
+            "Correta. I: x²=16 dá x=±4. II: x²=−16 é impossível nos reais. III: x(x+4)=0 tem raízes 0 e −4; logo a alegação de raiz única é falsa. V,V,F.",
+            "Incorreta. I é verdadeira: tanto 4²−16 quanto (−4)²−16 são zero. Há duas raízes reais distintas.",
+            "Incorreta. II é verdadeira: para todo x real, x²≥0; portanto x²+16≥16 e não pode ser zero."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-15-001-04",
+          "optionComments": [
+            "Incorreta. −7 resolve a equação algébrica x²=49, mas não é uma medida de comprimento admissível. O lado da placa é positivo.",
+            "Correta. A área do quadrado é lado². A equação x²=49 tem raízes ±7, porém o domínio geométrico exige x>0; o lado mede 7 cm.",
+            "Incorreta. ±7 reúne as raízes da equação algébrica, mas a pergunta pede uma medida física, que exclui a raiz negativa.",
+            "Incorreta. 49 é a medida de área em cm². Um lado de 49 cm produziria 49²=2.401 cm², não a área informada."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-15-002-02",
+          "optionComments": [
+            "Correta. Com a=1, b=−6, c=9, Δ=b²−4ac=36−36=0. Isso indica raiz real dupla x=−b/(2a)=3, coerente com (x−3)²=0.",
+            "Incorreta. 9 é o coeficiente c. O discriminante combina os três coeficientes pela expressão b²−4ac, que neste caso é zero.",
+            "Incorreta. 36 é apenas b². Falta subtrair 4×1×9=36, o que resulta em Δ=0.",
+            "Incorreta. 72 decorre de somar 36+36. O discriminante exige a subtração de 4ac; como c é positivo, o resultado é 36−36."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-15-002-03",
+          "optionComments": [
+            "Correta. I é verdadeira pela expansão (x−2)(x−3)=x²−5x+6. II: Δ=25−24=1. III é falsa porque x²+4x+4=(x+2)², de discriminante zero e raiz dupla −2.",
+            "Incorreta. III é falsa: (x+2)²=0 admite apenas x=−2 como valor distinto. I também é verdadeira, pois a expansão dos fatores reproduz o polinômio.",
+            "Incorreta. II é verdadeira: para a=1, b=−5 e c=6, Δ=25−4×1×6=1. III é falsa, já que o outro trinômio é um quadrado perfeito.",
+            "Incorreta. III invalida o conjunto: Δ=4²−4×1×4=0 para o último trinômio. Discriminante nulo produz duas raízes coincidentes, não distintas."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-MAT-15-003-02",
+          "optionComments": [
+            "Correta. Δ=(−4)²−4×1×(−5)=36. Pela fórmula quadrática, x=(4±6)/2, dando 5 e −1. Ambos anulam o polinômio, cuja fatoração é (x−5)(x+1).",
+            "Incorreta. 5 é raiz, mas 1 não é: 1−4−5=−8. A segunda raiz é (4−6)/2=−1.",
+            "Incorreta. −5 não anula a equação: 25+20−5=40; 1 também não, pois 1−4−5=−8. Os sinais corretos das raízes são 5 e −1.",
+            "Incorreta. 4 e −5 são valores relacionados aos coeficientes, não raízes: x=4 fornece −5, e x=−5 fornece 40. As soluções exigem que o polinômio seja zero."
+          ],
+          "notaEditorial": "Revisão individualizada; cálculo ou inferência conferidos, gabarito, fundamento e demais campos preservados."
+        }
+      ]
     }
   ]
 }
