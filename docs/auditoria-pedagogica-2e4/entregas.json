@@ -14883,6 +14883,198 @@
           "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-102",
+      "disciplina": "adm",
+      "registros": [
+        {
+          "id": "Q-F25-L09-LISTA2-017",
+          "optionComments": [
+            "Incorreta. Contar tarefas informa volume, mas não demonstra qualidade, complexidade ou competências mobilizadas; excluir essas dimensões pode incentivar entregas numerosas e inadequadas.",
+            "Incorreta. A satisfação da chefia é evidência subjetiva e não substitui critérios verificáveis; metas coletivas também permitem avaliar contribuições individuais conforme responsabilidades.",
+            "Correta. Combinar entregas, qualidade, competências e contexto permite avaliar resultados e orientar desenvolvimento com critérios transparentes, evitando reduzir desempenho a uma contagem isolada.",
+            "Incorreta. Notas uniformes podem ocultar diferenças de responsabilidades, condições e contribuições; resultados coletivos devem ser interpretados juntamente com evidências individuais pertinentes."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-F25-L09-LISTA2-047",
+          "optionComments": [
+            "Incorreta. Selecionar apenas opiniões favoráveis produz viés de confirmação e impede compreender necessidades ou riscos percebidos pelos colegas que discordam da solução.",
+            "Incorreta. Encerrar a discussão impede esclarecer as razões da divergência; escuta ativa exige abertura para compreender perspectivas diferentes antes de avaliar alternativas.",
+            "Correta. Perguntas abertas favorecem elaboração dos argumentos; resumir objeções e confirmar a compreensão verifica se a mensagem foi interpretada corretamente, sem exigir concordância.",
+            "Incorreta. Repetir a proposta para pressionar adesão privilegia persuasão unilateral; escuta ativa pressupõe atenção aos argumentos alheios e verificação do entendimento."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-F25-L06-UFSC-043",
+          "optionComments": [
+            "Incorreta. Intensificar competição indiscriminadamente pode prejudicar confiança e cooperação; os benefícios do conflito dependem de sua natureza e da forma de gestão.",
+            "Incorreta. Uma decisão tecnicamente fundamentada pode exigir informações dos envolvidos; ignorá-los elimina oportunidades de identificar causas, impactos e alternativas relevantes.",
+            "Correta. Divergências podem revelar falhas de processo, estimular análise de alternativas e gerar aprendizagem, desde que o debate seja conduzido construtivamente e sem ataques pessoais.",
+            "Incorreta. Conflitos não são necessariamente sinais de deficiência; divergências sobre tarefas podem ser úteis, enquanto conflitos destrutivos exigem tratamento para preservar a cooperação."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-DA-22-001-04",
+          "optionComments": [
+            "Incorreta. A responsabilização depende do regime jurídico incidente e de seus pressupostos; responsabilidade objetiva não significa indenização automática por qualquer prejuízo sofrido.",
+            "Correta. É a exceção: mesmo na responsabilidade objetiva do art. 37, § 6º, da Constituição, exige-se vínculo causal entre atuação imputável ao Estado e dano indenizável.",
+            "Incorreta. A responsabilidade civil busca recompor dano juridicamente imputável à atuação estatal; é distinta da aplicação de penalidade disciplinar ou de sanção criminal ao agente.",
+            "Incorreta. Dano e nexo causal são pressupostos centrais da responsabilidade; dispensar prova de culpa em regime objetivo não equivale a dispensar prova do nexo."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-DA-22-004-04",
+          "optionComments": [
+            "Incorreta. A contribuição causal da vítima pode justificar redução proporcional da reparação, conforme as circunstâncias, em vez de afastar necessariamente toda a responsabilidade estatal.",
+            "Incorreta. A análise exige examinar regime aplicável, dano e nexo causal, inclusive se a conduta estatal concorreu para o resultado ou se houve ruptura do nexo.",
+            "Correta. É a exceção: fortuito e força maior não excluem automaticamente a responsabilidade; importa verificar se romperam o nexo causal ou integram o risco da atividade.",
+            "Incorreta. Quando a atuação exclusiva da vítima é causa do dano, pode ocorrer ruptura do nexo com a atuação estatal, afastando a obrigação de indenizar."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-DA-23-002-04",
+          "optionComments": [
+            "Incorreta. A autotutela compreende anulação por ilegalidade e revogação por conveniência ou oportunidade de atos válidos, respeitados os limites legais, conforme art. 53 da Lei 9.784/1999.",
+            "Correta. É a exceção: a revogação fundamenta-se em juízo de mérito administrativo sobre ato válido; ilegalidade fundamenta anulação, não revogação por conveniência.",
+            "Incorreta. O exercício da autotutela observa competência, motivação, segurança jurídica e garantias processuais; na esfera federal, o art. 54 estabelece limite decadencial nas hipóteses previstas.",
+            "Incorreta. Anulação e revogação possuem fundamentos diferentes; atos vinculados ou situações juridicamente consolidadas podem impedir revogação, conforme o regime aplicável."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-DA-23-005-04",
+          "optionComments": [
+            "Incorreta. O art. 56 da Lei 9.784/1999 prevê recurso administrativo por razões de legalidade e mérito, sujeito às regras de competência e procedimento do regime federal.",
+            "Incorreta. Direito de petição, representações e acesso a informações podem permitir fiscalização social da Administração, observados os requisitos legais e as restrições legítimas de acesso.",
+            "Incorreta. A impugnação administrativa exige verificar legitimidade, prazo, competência e efeitos do recurso, sem presumir que todos os processos seguem regime idêntico.",
+            "Correta. É a exceção: recurso administrativo não elimina genericamente acesso ao Judiciário; o art. 5º, XXXV, da Constituição protege a apreciação judicial de lesão ou ameaça a direito."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-DA-26-003-02",
+          "optionComments": [
+            "Incorreta. O art. 100 do Código Civil protege bens de uso especial contra alienação enquanto conservarem essa qualificação; não há liberdade irrestrita de venda.",
+            "Correta. O art. 102 do Código Civil veda usucapião de bens públicos, inclusive dominicais; os arts. 183, § 3º, e 191, parágrafo único, da Constituição também vedam usucapião de imóveis públicos.",
+            "Incorreta. Posse prolongada e boa-fé não afastam a imprescritibilidade aquisitiva dos bens públicos; a categoria dominical tampouco autoriza usucapião.",
+            "Incorreta. Praça pública é exemplo de bem de uso comum do povo; a ocupação prolongada por particular não gera aquisição por usucapião enquanto o bem for público."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-DA-26-003-04",
+          "optionComments": [
+            "Incorreta. Bens dominicais podem ser alienados mediante atendimento das exigências legais, conforme art. 101 do Código Civil; sua alienabilidade não equivale a usucapibilidade.",
+            "Correta. É a afirmação incorreta: a praça pública integra o patrimônio público de uso comum; o art. 102 do Código Civil impede aquisição por usucapião.",
+            "Incorreta. A classificação e o regime do bem condicionam sua utilização e eventual alienação; deve-se verificar afetação, competência e requisitos legais pertinentes.",
+            "Incorreta. A vedação do art. 102 do Código Civil alcança todas as categorias de bens públicos, não apenas os afetados diretamente ao uso coletivo ou ao serviço público."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-DA-27-003-02",
+          "optionComments": [
+            "Correta. O art. 5º, XXV, da Constituição autoriza a autoridade competente a utilizar propriedade particular diante de iminente perigo público, com reparação posterior se houver dano.",
+            "Incorreta. A requisição é medida unilateral de direito público para enfrentar perigo iminente; não depende de consentimento prévio do proprietário, respeitados seus pressupostos constitucionais.",
+            "Incorreta. A requisição autoriza uso necessário à situação de perigo, não transferência definitiva de imóvel por conveniência; desapropriação possui pressupostos e procedimento próprios.",
+            "Incorreta. A Constituição prevê indenização ulterior condicionada à ocorrência de dano; não exige pagamento antecipado e incondicional em toda requisição administrativa."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-DA-27-003-04",
+          "optionComments": [
+            "Incorreta. A requisição exige perigo público iminente, autoridade competente e uso necessário à situação, respeitando os limites constitucionais e a responsabilidade por dano.",
+            "Correta. É a afirmação incorreta: o art. 5º, XXV, da Constituição estabelece indenização posterior se houver dano, não indenização antecipada independentemente de prejuízo.",
+            "Incorreta. O perigo público iminente constitui requisito constitucional da requisição de propriedade particular, distinguindo-a de medidas ordinárias de gestão patrimonial.",
+            "Incorreta. A indenização é ulterior e depende da existência de dano ao proprietário, conforme o art. 5º, XXV, da Constituição, sem pressupor pagamento prévio."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-F25-L06-IFRN-022",
+          "optionComments": [
+            "Incorreta. Unidades estanques e especialização isolada reforçam fronteiras funcionais, contrariando o trabalho interdepartamental temporário descrito no enunciado.",
+            "Incorreta. Equipes de projeto não eliminam responsabilidade individual nem necessidade de coordenação; flexibilidade requer atribuições claras e articulação entre participantes.",
+            "Incorreta. Centralizar todas as decisões técnicas restringe a autonomia de articulação entre áreas, enquanto a estrutura descrita procura facilitar cooperação transversal.",
+            "Correta. Equipes temporárias interfuncionais reduzem barreiras rígidas entre departamentos, favorecendo integração de competências, adaptação e resposta a demandas de projetos."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-F25-L06-IFRN-027",
+          "optionComments": [
+            "Incorreta. Organograma representa unidades, posições e relações de autoridade da estrutura organizacional; não descreve prioritariamente a sequência temporal de atividades e decisões.",
+            "Incorreta. SWOT analisa forças, fraquezas, oportunidades e ameaças; não utiliza símbolos de decisão e conexões para representar o percurso de um processo.",
+            "Incorreta. Pareto ordena categorias por frequência ou impacto, facilitando priorização de causas; não representa o encadeamento de etapas, decisões e retornos processuais.",
+            "Correta. Fluxograma representa atividades por símbolos conectados, incluindo pontos de decisão, caminhos alternativos e retornos, tornando visível a sequência do processo administrativo."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-F25-L09-LISTA2-023",
+          "optionComments": [
+            "Incorreta. Órgãos da administração direta também executam atividades administrativas; a descentralização para entidades indiretas não torna exclusiva destas a execução estatal.",
+            "Incorreta. Ministérios integram a pessoa jurídica União e não adquirem personalidade própria pela formulação de políticas; competências orgânicas não equivalem a personalidade jurídica.",
+            "Incorreta. A formulação central de diretrizes não extingue competências atribuídas aos demais órgãos; a execução deve respeitar a distribuição legal de atribuições.",
+            "Correta. Órgãos da administração direta podem formular e executar políticas conforme suas competências, articulando-se com entidades vinculadas sem substituir a autonomia jurídica destas."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-AP-14-002-02",
+          "optionComments": [
+            "Incorreta. Documentação formal, registros e procedimentos escritos são instrumentos característicos da burocracia racional-legal, utilizados para assegurar previsibilidade e rastreabilidade das decisões.",
+            "Incorreta. A análise do modelo exige distinguir seus fundamentos teóricos de aplicação concreta e de possíveis disfunções; o contexto institucional não pode ser dispensado.",
+            "Correta. A burocracia racional-legal enfatiza regras formais, impessoalidade, competência profissional e hierarquia, buscando decisões previsíveis e diferenciadas de relações pessoais de favorecimento.",
+            "Incorreta. Distribuir cargos por parentesco caracteriza práticas patrimonialistas; o modelo burocrático busca substituir favorecimento pessoal por critérios profissionais e impessoais de seleção."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-103",
+      "disciplina": "adm",
+      "registros": [
+        {
+          "id": "Q-F25-L06-IFPI-042",
+          "optionComments": [
+            "Correta. A Lei 14.133/2021, art. 11, I e IV, associa vantajosidade ao ciclo de vida do objeto e ao desenvolvimento sustentável; critérios ambientais precisam ser pertinentes e justificados.",
+            "Incorreta. A avaliação deve integrar o planejamento e a seleção da proposta, não ser adiada integralmente para depois da contratação; custos e impactos relevantes precisam fundamentar a escolha.",
+            "Incorreta. Critérios ambientais desvinculados do objeto podem restringir indevidamente a competição; exigências devem ser justificadas, proporcionais e compatíveis com a necessidade administrativa.",
+            "Incorreta. Custos de manutenção podem integrar o ciclo de vida e influenciar a vantajosidade, conforme critérios objetivos aplicáveis; sua ocorrência posterior não os torna irrelevantes."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-DA-24-003-04",
+          "optionComments": [
+            "Incorreta. A responsabilização por improbidade exige verificar tipificação, elemento subjetivo e demais requisitos legais; mera irregularidade administrativa não configura automaticamente ato ímprobo.",
+            "Incorreta. O art. 1º, § 1º, da Lei 8.429/1992, na redação dada pela Lei 14.230/2021, exige conduta dolosa tipificada nos arts. 9º, 10 e 11.",
+            "Incorreta. O art. 1º, § 2º, distingue dolo de simples voluntariedade: deve-se demonstrar intenção consciente de alcançar o resultado ilícito previsto no tipo legal.",
+            "Correta. É a exceção: assinatura isolada não comprova o dolo legalmente exigido; a responsabilização depende de evidências da conduta, finalidade ilícita e demais elementos do tipo."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-DA-25-004-04",
+          "optionComments": [
+            "Incorreta. Impedimento e suspeição protegem a imparcialidade do processo administrativo, identificando situações em que interesses ou relações podem comprometer a isenção do agente.",
+            "Correta. É a afirmação incorreta: o art. 19 da Lei 9.784/1999 determina comunicação do impedimento e abstenção de atuar; boas intenções não afastam impedimento legal.",
+            "Incorreta. A aplicação exige identificar a hipótese normativa e o regime processual pertinente; na esfera federal, os arts. 18 a 21 disciplinam impedimento e suspeição.",
+            "Incorreta. O agente impedido deve informar a autoridade competente e abster-se de atuar; omitir o dever de comunicação constitui falta grave para efeitos disciplinares na esfera federal."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        }
+      ]
     }
   ]
 }
