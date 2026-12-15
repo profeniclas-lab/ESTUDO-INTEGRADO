@@ -15075,6 +15075,318 @@
           "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-104",
+      "disciplina": "inf",
+      "registros": [
+        {
+          "id": "Q-INF-24-001-02",
+          "optionComments": [
+            "Incorreta. Alterar o primeiro slide muda seu conteúdo particular; o logotipo não é propagado automaticamente aos demais slides.",
+            "Correta. O mestre concentra elementos comuns e os layouts controlam a disposição dos espaços reservados, permitindo aplicar um padrão reutilizável.",
+            "Incorreta. Colar manualmente cria objetos independentes, aumentando o retrabalho e a possibilidade de divergências entre slides.",
+            "Incorreta. Exportar em PDF produz uma saída para distribuição, não um modelo de edição compartilhado entre slides."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-24-001-04",
+          "optionComments": [
+            "Incorreta. Como orientação válida, um mestre ou modelo permite reutilizar elementos comuns e diminuir ajustes repetitivos.",
+            "Incorreta. Escolher contraste e identidade visual coerentes favorece legibilidade e consistência; não exige mudar os valores apresentados.",
+            "Incorreta. Layouts adequados organizam títulos, textos e objetos conforme a finalidade de cada slide institucional.",
+            "Correta. É a exceção: o tema altera aspectos visuais como fontes e cores, não os valores numéricos das células."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-24-002-02",
+          "optionComments": [
+            "Correta. O gráfico evidencia tendências ou diferenças de magnitude; a tabela mantém os valores precisos organizados em células.",
+            "Incorreta. Rodapé contém informações auxiliares, enquanto animação controla efeitos em objetos; nenhum par cumpre as duas funções propostas.",
+            "Incorreta. Vídeo apresenta conteúdo audiovisual e tema estabelece aparência; não correspondem respectivamente à comparação e à organização tabular.",
+            "Incorreta. Tabela organiza dados exatos, mas uma transição controla a passagem entre slides e não estrutura valores em células."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-24-002-03",
+          "optionComments": [
+            "Incorreta. I é verdadeira porque agrupar permite mover elementos juntos, mas III também é verdadeira pela função descritiva do texto alternativo.",
+            "Incorreta. III é verdadeira, porém I não pode ser omitida: objetos agrupados podem ser manipulados coletivamente.",
+            "Correta. I e III são verdadeiras. II é falsa: recortar oculta parte da imagem, enquanto redimensionar altera suas dimensões aparentes.",
+            "Incorreta. II é falsa porque recortar modifica a área visível, sem equivaler necessariamente à redução proporcional da imagem inteira."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-24-002-04",
+          "optionComments": [
+            "Incorreta. A tabela organiza células e o agrupamento manipula objetos juntos, mas gráfico compara grandezas e texto alternativo descreve o visual.",
+            "Incorreta. Troca tabela e gráfico: a primeira dispõe campos em células, enquanto o segundo representa comparações visualmente.",
+            "Incorreta. Os dois últimos vínculos estão invertidos: texto alternativo descreve o elemento e agrupamento permite manipulação conjunta.",
+            "Correta. Tabela corresponde a C, gráfico a A, texto alternativo a D e agrupamento a B, atendendo às quatro funções."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-24-003-04",
+          "optionComments": [
+            "Correta. É a exceção: transição ocorre entre slides; movimento aplicado a um objeto dentro do slide é normalmente uma animação.",
+            "Incorreta. A animação pode atuar sobre uma caixa de texto ou seus parágrafos, conforme os efeitos disponíveis no editor.",
+            "Incorreta. A exibição do apresentador pode mostrar notas privadas em uma tela, dependendo da configuração dos dispositivos de exibição.",
+            "Incorreta. A duração de uma transição pode ser ajustada para controlar o tempo do efeito durante a mudança de slide."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-24-004-02",
+          "optionComments": [
+            "Incorreta. Inverte ODP e PPTX: ODP pertence ao padrão OpenDocument, enquanto PPTX é um formato usual do PowerPoint.",
+            "Correta. ODP é apresentação OpenDocument, PPTX é formato de apresentação do PowerPoint, PDF serve à distribuição estática e Impress é editor.",
+            "Incorreta. PDF não é o aplicativo Impress; confunde um formato de saída com o programa que permite editar apresentações.",
+            "Incorreta. PPTX é formato de apresentação editável e PDF é saída de distribuição; os vínculos de ambos foram trocados."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-24-004-03",
+          "optionComments": [
+            "Incorreta. Revisar efeitos e objetos é adequado, pois implementações de formatos podem apresentar diferenças de renderização entre os programas.",
+            "Correta. É a exceção: conseguir abrir um PPTX não garante compatibilidade integral de fontes, objetos incorporados, animações e demais efeitos.",
+            "Incorreta. Conferir fontes e quebras é necessário, pois substituições tipográficas podem mudar a posição e o espaçamento do conteúdo.",
+            "Incorreta. Manter uma versão editável adequada à equipe permite corrigir incompatibilidades e continuar trabalhando sem depender da saída estática."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-24-005-02",
+          "optionComments": [
+            "Correta. Texto alternativo informa o significado visual a tecnologias assistivas; descrever também a conclusão ajuda a transmitir a informação principal.",
+            "Incorreta. Divulgar uma senha no slide expõe credenciais e não fornece uma descrição acessível dos dados do gráfico.",
+            "Incorreta. Classificar um gráfico informativo como decorativo pode fazer leitores de tela ignorarem informação essencial; é necessário preservar seu significado.",
+            "Incorreta. Remover títulos e depender exclusivamente de cores prejudica orientação e leitura por pessoas com dificuldades de percepção cromática."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-24-005-03",
+          "optionComments": [
+            "Incorreta. II é falsa: exportar PDF não assegura marcação, ordem de leitura ou descrições adequadas sem revisão de acessibilidade.",
+            "Incorreta. I é verdadeira, mas III também: contraste legível e sequência lógica de leitura ajudam diferentes usuários a compreender os slides.",
+            "Correta. I e III são verdadeiras; II é falsa porque a acessibilidade do PDF depende de estrutura, conteúdo e verificações específicas.",
+            "Incorreta. III está correta, porém I também: possuir um endereço de compartilhamento não comprova que seu destinatário tem acesso autorizado."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-24-005-04",
+          "optionComments": [
+            "Incorreta. Descrever informação visual importante permite que o conteúdo seja compreendido sem depender exclusivamente da percepção do gráfico.",
+            "Incorreta. Revisar permissões reduz exposição indevida e ajuda a separar pessoas autorizadas a visualizar daquelas que podem editar.",
+            "Incorreta. Conferir o PDF exportado permite detectar cortes, substituições de fonte ou elementos ausentes antes de distribuí-lo.",
+            "Correta. É a exceção: PDF não impede por si só cópias, captura ou acesso indevido; autorização e controles de distribuição continuam necessários."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-03-001-02",
+          "optionComments": [
+            "Incorreta. Gerenciador de Dispositivos administra componentes e seus drivers, não distribui visualmente as janelas de aplicativos abertos.",
+            "Incorreta. Lixeira reúne determinados itens excluídos para eventual recuperação; não configura a disposição das janelas na área de trabalho.",
+            "Correta. Os Layouts de Ajuste organizam janelas em posições predefinidas da tela, permitindo acompanhar editor e navegador simultaneamente.",
+            "Incorreta. Histórico de Arquivos está relacionado à proteção e recuperação de versões de arquivos, não à organização das janelas abertas."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-03-001-04",
+          "optionComments": [
+            "Incorreta. O menu Iniciar permite pesquisar e iniciar aplicativos instalados, sem exigir que seus ícones estejam na área de trabalho.",
+            "Incorreta. A barra de tarefas reúne ícones fixados e aplicativos em execução, facilitando iniciar programas e alternar entre janelas.",
+            "Incorreta. Minimizar apenas retira a janela da visão imediata; não apaga o documento nem equivale a encerrar sua edição.",
+            "Correta. É a exceção: áreas de trabalho virtuais organizam janelas na mesma sessão, sem criar discos independentes ou isolamento de arquivos."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-03-002-04",
+          "optionComments": [
+            "Incorreta. Win+D mostra a área de trabalho e Alt+Tab alterna janelas; a alternativa inverte a primeira e a terceira funções.",
+            "Correta. Win+D mostra ou restaura a área de trabalho, Win+L bloqueia a sessão e Alt+Tab permite alternar entre janelas abertas.",
+            "Incorreta. Win+D está associado corretamente, porém Win+L bloqueia a sessão; Alt+Tab alterna janelas, sem bloquear o computador.",
+            "Incorreta. Win+L não mostra a área de trabalho, e Win+D não é mecanismo de bloqueio; apenas a associação de Alt+Tab está correta."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-03-003-02",
+          "optionComments": [
+            "Correta. As Configurações de Acessibilidade oferecem ajuste de tamanho do texto e outros recursos para atender necessidades visuais do usuário.",
+            "Incorreta. A desfragmentação ou otimização de unidades cuida da organização do armazenamento, não do tamanho das letras exibidas na interface.",
+            "Incorreta. Políticas de exclusão tratam da remoção de informações e não alteram o tamanho dos textos utilizados no sistema operacional.",
+            "Incorreta. Particionamento divide o espaço lógico de armazenamento em volumes; não é recurso destinado à ampliação do texto na interface."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-105",
+      "disciplina": "inf",
+      "registros": [
+        {
+          "id": "Q-INF-03-003-04",
+          "optionComments": [
+            "Incorreta. Políticas administrativas podem restringir configurações conforme permissões, finalidade do equipamento e diretrizes de segurança da organização.",
+            "Incorreta. Bloquear mantém a sessão aberta sob proteção de acesso; sair encerra a sessão e pode fechar aplicativos em execução.",
+            "Incorreta. Narrador disponibiliza leitura de tela e Lupa amplia regiões da interface, apoiando usuários com diferentes necessidades de acessibilidade.",
+            "Correta. É a exceção: autenticar comprova a identidade, mas permissões de arquivos continuam determinando quais operações essa identidade pode realizar."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-03-004-04",
+          "optionComments": [
+            "Incorreta. O Gerenciador de Tarefas mostra atividade de processos e uso de recursos como CPU, auxiliando diagnóstico de desempenho.",
+            "Incorreta. Um aplicativo pode utilizar processos separados para tarefas distintas, por exemplo componentes de interface e serviços auxiliares.",
+            "Incorreta. Encerrar uma tarefa interrompe sua execução e pode descartar alterações em memória que ainda não foram gravadas.",
+            "Correta. É a exceção: encerrar um processo libera recursos de execução, mas não remove os arquivos instalados nem equivale a desinstalar."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-03-005-02",
+          "optionComments": [
+            "Correta. Windows Update distribui correções, Defender Antivirus atua contra ameaças por análise antimalware e firewall controla conexões conforme regras.",
+            "Incorreta. Windows Update não é o mecanismo antimalware principal; a alternativa troca sua função com a do Defender Antivirus.",
+            "Incorreta. Defender Antivirus identifica ameaças, enquanto o firewall aplica regras de tráfego; a alternativa inverte as duas funções.",
+            "Incorreta. O firewall controla tráfego de rede, não distribui atualizações do sistema; Windows Update não substitui suas regras."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-03-005-03",
+          "optionComments": [
+            "Incorreta. II é falsa: uma notificação de segurança não comprova que cópias recuperáveis existem; I também deveria ser incluída.",
+            "Incorreta. I é verdadeira, porém II não comprova backup e III descreve corretamente o funcionamento do firewall por regras.",
+            "Correta. I e III são verdadeiras; II confunde alerta de segurança com evidência de backup concluído e recuperável.",
+            "Incorreta. A proposição II invalida a seleção de todas, pois a confirmação de backup exige evidências próprias da rotina de cópia."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-03-005-04",
+          "optionComments": [
+            "Incorreta. Salvar documentos antes do reinício reduz a possibilidade de perder alterações ainda não gravadas durante o fechamento de aplicativos.",
+            "Incorreta. Verificar a proteção antimalware conforme a política institucional ajuda a manter as camadas de defesa após a atualização.",
+            "Incorreta. Planejar atualizações conforme orientações da TI reduz interrupções inesperadas e permite administrar riscos de compatibilidade e manutenção.",
+            "Correta. É a exceção: instalar atualizações corrige vulnerabilidades conhecidas, mas não elimina ameaças nem justifica desligar permanentemente as proteções."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-04-001-02",
+          "optionComments": [
+            "Correta. Win+E abre o Explorador de Arquivos, permitindo acessar unidades, pastas e documentos diretamente a partir do sistema.",
+            "Incorreta. Ctrl+P costuma abrir comandos de impressão no aplicativo ativo, e não inicia o Explorador de Arquivos.",
+            "Incorreta. Alt+F4 normalmente encerra a janela ativa ou apresenta uma ação de encerramento, não abre o gerenciador de arquivos.",
+            "Incorreta. Win+L bloqueia o acesso à sessão atual; é um atalho de segurança e não de navegação por arquivos."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-04-001-03",
+          "optionComments": [
+            "Correta. I e III são verdadeiras: uma unidade mapeada pode referenciar compartilhamento remoto e o caminho absoluto parte de uma raiz definida.",
+            "Incorreta. II é falsa: fixar ou mostrar uma pasta no Acesso Rápido cria referência de navegação, sem duplicar seus arquivos.",
+            "Incorreta. II permanece falsa e I é verdadeira, pois uma letra de unidade pode representar um recurso de rede mapeado.",
+            "Incorreta. Nem todas são verdadeiras: a apresentação de uma pasta no Acesso Rápido não implica criação física de outra cópia."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-04-002-03",
+          "optionComments": [
+            "Correta. F2 renomeia o item selecionado e Ctrl permite seleção descontínua; recortar e colar normalmente movimenta o item, portanto III é falsa.",
+            "Incorreta. II é verdadeira porque Ctrl permite escolher itens separados; III é falsa porque recortar não equivale a copiar.",
+            "Incorreta. I é verdadeira pelo atalho F2; III é falsa, já que o recorte seguido de colagem normalmente transfere o item.",
+            "Incorreta. III não é verdadeira: recortar e colar tem finalidade de mover, ao contrário de copiar e manter o original."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-04-003-02",
+          "optionComments": [
+            "Incorreta. O trecho intermediário .pdf pode servir de disfarce; o último sufixo é .exe e não comprova formato PDF.",
+            "Incorreta. O nome possui pontos e extensão final identificável, e não a ausência de indicação alegada pela alternativa.",
+            "Correta. A extensão final .exe é associada a executáveis no Windows; não abra o anexo sem verificar origem e segurança.",
+            "Incorreta. Renomear a extensão não transforma os bytes nem neutraliza possível código executável; a origem precisa ser verificada."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-04-003-03",
+          "optionComments": [
+            "Incorreta. II é falsa: ícones podem ser manipulados ou escolhidos por associação, enquanto I também é verdadeira.",
+            "Correta. I e III são verdadeiras: extensões influenciam associações e formatos podem ter vários programas compatíveis; ícone não garante segurança.",
+            "Incorreta. II não é verdadeira, e III também deve ser incluída porque aplicativos diferentes podem interpretar um mesmo formato.",
+            "Incorreta. A aparência do ícone não comprova a segurança ou inspeção do conteúdo, invalidando a proposição II e a seleção total."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-04-004-03",
+          "optionComments": [
+            "Correta. I é verdadeira: escopo, permissões e indexação podem influenciar resultados. II e III são falsas: filtros não apagam arquivos e nem todo formato é pesquisável.",
+            "Incorreta. II confunde ocultar resultados não correspondentes com excluir os arquivos; o filtro modifica a visualização, não o armazenamento.",
+            "Incorreta. III é falsa porque a pesquisa de conteúdo depende do formato, suporte e configuração; não é garantida universalmente.",
+            "Incorreta. II e III são falsas: filtro não elimina arquivos e a pesquisa de conteúdo pode depender da indexação e do suporte ao formato."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-04-004-04",
+          "optionComments": [
+            "Incorreta. Ordenar por tamanho apenas reorganiza a sequência de apresentação dos itens, sem exigir gravação no conteúdo de cada arquivo.",
+            "Incorreta. Filtrar PDFs limita quais itens aparecem na lista, mas os documentos não correspondentes permanecem armazenados na pasta.",
+            "Incorreta. O modo detalhes muda a apresentação dos metadados, como nome e tamanho, sem precisar reescrever o conteúdo dos documentos.",
+            "Correta. É a exceção: gravar novos valores e sobrescrever a planilha modifica os dados persistidos, diferentemente das operações de visualização."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-04-005-02",
+          "optionComments": [
+            "Incorreta. Apagar apenas um atalho remove a referência, não necessariamente o arquivo que está armazenado no caminho de destino.",
+            "Incorreta. Excluir o atalho de um documento não executa o desinstalador nem remove os arquivos do aplicativo associado.",
+            "Correta. Um atalho aponta para um destino; removê-lo elimina esse acesso rápido, enquanto o relatório original pode permanecer intacto.",
+            "Incorreta. Outros atalhos são referências independentes; remover um deles não obriga o Windows a excluir os demais atalhos existentes."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-04-005-04",
+          "optionComments": [
+            "Incorreta. A Lixeira permite recuperar certos itens excluídos e o atalho é uma referência; os primeiros dois vínculos estão trocados.",
+            "Correta. Lixeira corresponde à recuperação de certos itens, atalho à referência de destino e ZIP ao contêiner de arquivos agrupados ou comprimidos.",
+            "Incorreta. Lixeira não é referência para programa e atalho não é área de recuperação de itens; apenas ZIP está associado corretamente.",
+            "Incorreta. O primeiro vínculo é válido, mas atalho referencia um destino e ZIP agrupa arquivos; as duas últimas funções foram invertidas."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-05-001-03",
+          "optionComments": [
+            "Correta. I e III são verdadeiras: mapeamento apresenta recursos remotos como unidades e mídias removíveis podem exigir controles; compartilhamento não garante backup.",
+            "Incorreta. II é falsa, pois vários usuários acessando o mesmo arquivo não significa que exista outra cópia recuperável e independente.",
+            "Incorreta. II confunde disponibilização coletiva com backup; I também é verdadeira porque o mapeamento integra recursos remotos à interface.",
+            "Incorreta. A proposição II invalida a seleção total: compartilhamento e estratégia de cópias independentes têm finalidades e garantias diferentes."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        }
+      ]
     }
   ]
 }

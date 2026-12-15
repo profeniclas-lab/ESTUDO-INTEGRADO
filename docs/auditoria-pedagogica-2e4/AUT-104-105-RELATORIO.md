@@ -1,0 +1,7 @@
+# AUT-104/105 — revisão P3 de Informática
+Base: 486fbe973df388f4f2a13d71df08ef544ea93f17.
+Plano congelado: 30 questões, 120 comentários, nenhum fundamento ou questão novos. Módulos INF-24, INF-03, INF-04 e INF-05.
+Revisão de Slide Mestre, layouts, temas, tabelas, gráficos, acessibilidade, animações, transições, interoperabilidade ODP/PPTX/PDF, Windows 11, atalhos, sessões, permissões, processos, Windows Update, antimalware, firewall, Explorador, extensões, pesquisa, atalhos, arquivos ZIP e compartilhamento em rede.
+Referências consultadas: https://support.microsoft.com/pt-br/accessibility/windows/keyboard-shortcuts-in-windows ; https://support.microsoft.com/pt-br/windows/experience/snap-your-windows ; https://support.microsoft.com/pt-br/powerpoint/the-difference-between-animations-and-transitions ; https://support.microsoft.com/pt-br/accessibility/powerpoint/make-your-powerpoint-presentations-accessible-to-people-with-disabilities ; https://support.microsoft.com/pt-br/windows/security/windows-security/firewall-and-network-protection-in-the-windows-security-app .
+Gabaritos preservados; comandos EXCETO explicados pelo motivo de a proposição falsa responder ao comando. Observação: em INF-04-004-03, interpretar “exclui” como remoção do arquivo e não mera exclusão dos resultados exibidos; ambiguidade lexical registrada, sem modificar o enunciado congelado.
+Aceitação esperada: 1486/1569 revisadas, 83 pendentes, 105/111 lotes, 5652 comentários, 189 fundamentos, 1426 snapshots, 5547 questões, 141 módulos e 761 subtópicos. Testes CI e homologação pendentes.
