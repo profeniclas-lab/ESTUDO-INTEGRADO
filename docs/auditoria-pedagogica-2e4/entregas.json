@@ -14578,6 +14578,311 @@
           "notaEditorial": "Revisão individualizada de coesão, ortografia, colocação pronominal e pontuação; gabarito, fundamento e demais campos preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-100",
+      "disciplina": "adm",
+      "registros": [
+        {
+          "id": "Q-DA-16-001-04",
+          "optionComments": [
+            "Correta. É a exceção: secretaria municipal integra a estrutura orgânica do município, sem personalidade jurídica própria; não constitui entidade autônoma da administração indireta.",
+            "Incorreta. A natureza jurídica do órgão e suas competências dependem da legislação organizacional; autonomia administrativa interna não implica aquisição de personalidade jurídica própria.",
+            "Incorreta. Órgãos são unidades de competências da pessoa jurídica e podem existir na estrutura administrativa dos Poderes Executivo, Legislativo e Judiciário.",
+            "Incorreta. A regra é que o órgão integra a pessoa jurídica que o instituiu; seus atos são imputados a essa pessoa, sem personalidade jurídica própria."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-F25-L09-LISTA2-010",
+          "optionComments": [
+            "Incorreta. Entidades personificadas da administração indireta não se confundem com órgãos da administração direta, que integram as próprias pessoas políticas e normalmente não têm personalidade própria.",
+            "Correta. A administração direta compreende órgãos da União, estados, Distrito Federal e municípios, inclusive estruturas administrativas dos Poderes Legislativo e Judiciário, não somente ministérios federais.",
+            "Incorreta. Autarquias e empresas estatais são entidades da administração indireta; órgãos fiscalizadores podem integrar a direta, mas a mistura não define essa categoria.",
+            "Incorreta. A administração direta integra pessoas políticas de direito público; entidades privadas prestadoras de serviços não passam a integrá-la apenas pela atividade desempenhada."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-F25-L09-LISTA2-015",
+          "optionComments": [
+            "Incorreta. A autorização legislativa seguida de atos constitutivos é característica de outras entidades; para autarquia, o art. 37, XIX, exige lei específica que a crie diretamente.",
+            "Incorreta. Decreto executivo não substitui a lei específica constitucionalmente exigida para criar autarquia; disponibilidade orçamentária não confere por si só personalidade jurídica.",
+            "Incorreta. Autarquia é pessoa jurídica de direito público criada por lei, não sociedade empresária constituída por contrato social e registro em junta comercial.",
+            "Correta. O art. 37, XIX, da Constituição exige lei específica para criar autarquia, entidade de direito público destinada a exercer atribuições administrativas descentralizadas."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-DA-16-003-04",
+          "optionComments": [
+            "Incorreta. A empresa pública possui personalidade de direito privado e capital integralmente público, conforme art. 3º da Lei 13.303/2016; não está necessariamente limitada à forma de sociedade anônima.",
+            "Incorreta. O art. 4º da Lei 13.303/2016 exige sociedade anônima e maioria das ações votantes pertencente ao poder público ou entidade da administração indireta.",
+            "Correta. É a afirmação incorreta: sociedade de economia mista exige forma de sociedade anônima e controle público das ações com direito a voto, conforme art. 4º.",
+            "Incorreta. A distinção exige verificar composição do capital, controle acionário e forma societária; a mera prestação de serviço público não define qual espécie de estatal está presente."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-DA-16-004-04",
+          "optionComments": [
+            "Correta. É a exceção: criar departamentos dentro da mesma pessoa jurídica configura desconcentração de competências, não descentralização para pessoa jurídica distinta.",
+            "Incorreta. O instrumento de organização importa: distribuição interna de atribuições caracteriza desconcentração, enquanto transferência da execução para outra pessoa configura descentralização.",
+            "Incorreta. Na descentralização, a atividade passa a ser executada por pessoa distinta da titular originária, observados os instrumentos legais de outorga ou delegação aplicáveis.",
+            "Incorreta. Na centralização, a própria pessoa política realiza a atividade mediante seus órgãos; a existência de unidades internas não modifica a identidade da pessoa executora."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-DA-16-006-04",
+          "optionComments": [
+            "Incorreta. Entidades indiretas possuem personalidade própria; essa autonomia jurídica não exclui supervisão finalística, controles internos e externos e demais controles previstos em lei.",
+            "Incorreta. Vinculação permite controle nos limites legais e das finalidades institucionais; não cria automaticamente relação de hierarquia plena entre ministério e entidade vinculada.",
+            "Correta. É a afirmação incorreta: a supervisão ministerial não retira a personalidade da autarquia nem a converte em órgão da administração direta subordinado hierarquicamente.",
+            "Incorreta. Para identificar a extensão da supervisão, devem ser examinadas a lei instituidora, as competências e os mecanismos legalmente previstos, sem presumir poderes hierárquicos ilimitados."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-ADM-02-001-01",
+          "optionComments": [
+            "Correta. Planejamento define objetivos, organização distribui recursos, direção mobiliza pessoas e controle acompanha resultados; a retroalimentação do controle permite revisar continuamente as demais funções.",
+            "Incorreta. As funções não constituem etapas isoladas ou necessariamente lineares: resultados do controle podem provocar reorganização, ajuste de objetivos e mudança na orientação das equipes."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-ADM-02-002-04",
+          "optionComments": [
+            "Correta. É a afirmação incorreta: planos são formulados sob incerteza e dependem de hipóteses; mudanças ambientais ou resultados inesperados podem exigir revisão das escolhas.",
+            "Incorreta. Relacionar objetivos à capacidade operacional e aos recursos disponíveis permite avaliar a viabilidade do plano e priorizar entregas institucionais compatíveis com as restrições.",
+            "Incorreta. Comparar alternativas por custos, benefícios e riscos torna explícitas as consequências esperadas e apoia a escolha, sem eliminar completamente a incerteza.",
+            "Incorreta. Planejamento envolve diagnóstico, objetivos e cursos de ação; novas informações podem modificar as premissas iniciais e justificar ajustes durante a execução.",
+            "Incorreta. Critérios previamente definidos permitem avaliar alternativas de maneira consistente e explicitar a racionalidade da decisão, favorecendo transparência e justificativa administrativa."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-ADM-02-003-01",
+          "optionComments": [
+            "Correta. A função organização transforma o plano em estrutura de execução, distribuindo tarefas, responsabilidades, autoridade e recursos para coordenar o trabalho dos integrantes.",
+            "Incorreta. Negar a afirmação confunde organização com planejamento ou direção; estruturar atividades e atribuir responsabilidades são precisamente elementos centrais da função organizacional."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-ADM-02-004-04",
+          "optionComments": [
+            "Incorreta. Dirigir envolve orientar pessoas, comunicar prioridades e administrar conflitos na execução; essas atividades mobilizam equipes para realizar objetivos previamente estabelecidos.",
+            "Incorreta. Coordenação harmoniza atividades interdependentes, evita duplicação de esforços e procura resolver incompatibilidades entre setores que contribuem para resultados comuns.",
+            "Incorreta. Liderança utiliza influência, comunicação e negociação para alinhar esforços e facilitar a execução; não se reduz à emissão de ordens formais.",
+            "Correta. É a afirmação incorreta: relatórios contábeis são instrumentos de controle; a direção tem como núcleo a orientação, liderança e mobilização das pessoas.",
+            "Incorreta. Intervenção gerencial pode esclarecer responsabilidades, negociar prioridades e restaurar cooperação quando conflitos prejudicam o alcance das metas compartilhadas."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-ADM-02-005-01",
+          "optionComments": [
+            "Correta. O ciclo de controle estabelece referência, mede desempenho, compara resultado com padrão e promove ações corretivas quando necessárias, retroalimentando a gestão.",
+            "Incorreta. A afirmação descreve corretamente o ciclo de controle; medir resultados sem comparação com padrões ou sem tratamento de desvios não completa essa função."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-ADM-03-001-01",
+          "optionComments": [
+            "Correta. O estratégico orienta a instituição como um todo; o tático traduz diretrizes em programas de áreas; o operacional detalha procedimentos, tarefas e recursos.",
+            "Incorreta. Os três níveis distinguem abrangência e grau de detalhamento, não se confundindo: rotinas operacionais concretizam programas táticos vinculados aos objetivos estratégicos."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-ADM-03-003-01",
+          "optionComments": [
+            "Correta. Objetivo expressa resultado pretendido; meta estabelece alvo verificável; estratégia indica abordagem escolhida; plano organiza ações, responsáveis, recursos e prazos de execução.",
+            "Incorreta. A distinção é válida: uma intenção ampla não equivale à meta mensurável, e a estratégia escolhida ainda precisa ser traduzida em ações planejadas."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-ADM-03-003-04",
+          "optionComments": [
+            "Incorreta. Objetivos definem o resultado desejado, metas tornam seu acompanhamento verificável e estratégias orientam os meios de alcançá-lo; são componentes complementares do planejamento.",
+            "Incorreta. Reduzir filas em vinte por cento em doze meses fornece magnitude e horizonte temporal, permitindo comparar desempenho observado com a melhoria pretendida.",
+            "Incorreta. O plano operacionaliza a estratégia por meio de atividades, responsáveis, recursos e prazos; esses elementos permitem acompanhar a implementação e identificar obstáculos.",
+            "Correta. É a afirmação incorreta: acompanhar uma meta exige referência observável, como indicador, valor-alvo e prazo; intenção declarada isoladamente não permite verificar realização.",
+            "Incorreta. Indicadores insatisfatórios podem revelar necessidade de revisar premissas, ações ou estratégia; o planejamento deve incorporar aprendizagem a partir dos resultados observados."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-ADM-03-005-01",
+          "optionComments": [
+            "Correta. O Balanced Scorecard integra objetivos e indicadores em perspectivas relacionadas, como processos, aprendizagem e resultados; organizações públicas podem adaptar essas perspectivas à missão institucional.",
+            "Incorreta. O BSC não se restringe a indicadores financeiros nem impõe perspectivas imutáveis; sua aplicação pode refletir resultados para cidadãos e prioridades específicas da instituição."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-101",
+      "disciplina": "adm",
+      "registros": [
+        {
+          "id": "Q-ADM-03-006-04",
+          "optionComments": [
+            "Correta. É a afirmação incorreta: correlação não demonstra causalidade exclusiva; fatores simultâneos, tendências anteriores e outras intervenções podem explicar a variação observada no indicador.",
+            "Incorreta. Medir tempo de atendimento em períodos comparáveis permite acompanhar evolução e detectar tendências; o indicador sinaliza desempenho, embora não explique sozinho suas causas.",
+            "Incorreta. Mapas estratégicos articulam objetivos e hipóteses de causa e efeito entre capacidades, processos e resultados, que precisam ser avaliadas na prática.",
+            "Incorreta. Capacitação pode desenvolver competências necessárias à melhoria de processos; sua contribuição para qualidade deve ser acompanhada por indicadores e avaliação dos resultados.",
+            "Incorreta. Indicadores permitem comparar desempenho com metas, identificar desvios e orientar ajustes; sua interpretação exige contexto, qualidade dos dados e análise de fatores concorrentes."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-DA-17-001-04",
+          "optionComments": [
+            "Incorreta. Agente público é categoria abrangente, incluindo pessoas que exercem função estatal permanente ou temporariamente, conforme o vínculo e a legislação que disciplinam sua atuação.",
+            "Correta. É a exceção: agentes públicos podem ser políticos, empregados públicos, temporários ou particulares colaboradores; vínculo estatutário e remuneração permanente não são requisitos universais.",
+            "Incorreta. O regime do agente deve ser identificado pelo ente, vínculo e função exercida, pois direitos, deveres e responsabilidades variam conforme a legislação aplicável.",
+            "Incorreta. A classificação doutrinária distingue espécies de agentes segundo suas funções e vínculos; particulares em colaboração podem exercer função pública sem integrar carreira estatutária."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-DA-17-003-04",
+          "optionComments": [
+            "Correta. É a afirmação incorreta: o art. 37, II, da Constituição exige concurso para investidura em cargo efetivo; livre nomeação é exceção relativa aos cargos em comissão legalmente definidos.",
+            "Incorreta. A exigência de concurso decorre do art. 37, II, da Constituição; cargos em comissão declarados em lei de livre nomeação e exoneração constituem exceção expressa.",
+            "Incorreta. As regras de ingresso e provimento dependem do tipo de cargo, do ente e das normas aplicáveis, sempre observadas as exigências constitucionais.",
+            "Incorreta. Provimento designa preenchimento do cargo segundo as modalidades legais; vacância corresponde à sua desocupação, conforme hipóteses como exoneração, demissão e aposentadoria."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-F25-L06-UFSC-048",
+          "optionComments": [
+            "Incorreta. Na investidura inicial em cargo federal, exercício pressupõe nomeação e posse; urgência administrativa não autoriza inverter a sequência definida pela Lei 8.112/1990.",
+            "Incorreta. Aprovação e classificação no concurso não substituem o ato de nomeação, que formaliza o provimento nos termos do art. 8º da Lei 8.112/1990.",
+            "Correta. Nomeação é forma de provimento prevista no art. 8º; na investidura inicial, segue-se a posse, e o exercício corresponde ao desempenho das atribuições do cargo.",
+            "Incorreta. Posse formaliza a investidura no cargo, conforme art. 7º; não constitui hipótese de vacância pelo simples encerramento da condição de candidato."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-DA-17-004-04",
+          "optionComments": [
+            "Correta. É a exceção: o art. 116, IV, da Lei 8.112/1990 excepciona expressamente ordens manifestamente ilegais do dever de obedecer a superiores.",
+            "Incorreta. O dever funcional deve ser interpretado à luz do regime aplicável e da legalidade; subordinação administrativa não legitima determinações contrárias ao ordenamento.",
+            "Incorreta. Zelo, urbanidade e cumprimento de ordens legais integram os deveres do servidor federal previstos no art. 116 da Lei 8.112/1990.",
+            "Incorreta. Direitos e deveres variam conforme vínculo e estatuto pertinente, respeitando a Constituição; não se pode estender automaticamente regras federais a todos os agentes."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-DA-17-006-04",
+          "optionComments": [
+            "Incorreta. A definição do regime exige identificar pessoa jurídica, esfera federativa e espécie de vínculo, pois estatuto, emprego público e contratação temporária possuem regras distintas.",
+            "Incorreta. Para cargo estadual no Rio Grande do Norte, deve-se verificar o estatuto estadual e normas específicas da carreira; a Lei 8.112 disciplina servidores civis federais.",
+            "Incorreta. Determinar o regime jurídico exige examinar a legislação competente e as características do vínculo; a denominação genérica agente público não resolve essa classificação.",
+            "Correta. É a afirmação incorreta: o art. 1º da Lei 8.112/1990 delimita seu regime aos servidores civis da União, autarquias e fundações públicas federais."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-DA-18-001-04",
+          "optionComments": [
+            "Incorreta. Na esfera federal, os arts. 11 a 15 da Lei 9.784/1999 limitam delegação e avocação, excluindo matérias indelegáveis e exigindo justificativa para avocação excepcional.",
+            "Correta. É a exceção: hierarquia não afasta legalidade; o dever de cumprir ordens superiores não abrange ordens manifestamente ilegais, conforme art. 116, IV, do estatuto federal.",
+            "Incorreta. O exercício da hierarquia deve observar competência, finalidade e limites legais; a posição de superior não concede poder irrestrito sobre atribuições e atos.",
+            "Incorreta. O poder hierárquico permite organizar, coordenar, fiscalizar e distribuir funções dentro da estrutura administrativa, respeitando competências legalmente atribuídas a cada unidade."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-DA-18-003-04",
+          "optionComments": [
+            "Incorreta. O art. 84, IV, da Constituição autoriza decretos e regulamentos para fiel execução das leis; atos regulamentares executivos devem respeitar o conteúdo legal.",
+            "Incorreta. A validade do ato normativo depende de competência, fundamento jurídico e limites constitucionais; nem todo decreto possui a mesma função ou extensão normativa.",
+            "Correta. É a afirmação incorreta: regulamento executivo é subordinado à lei e não pode contrariá-la ou substituí-la livremente, sob pena de ilegalidade.",
+            "Incorreta. O art. 84, VI, admite decretos autônomos em hipóteses específicas, como organização federal sem aumento de despesa nem criação ou extinção de órgãos."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-DA-18-004-04",
+          "optionComments": [
+            "Incorreta. A medida de polícia exige competência, fundamento legal e respeito às garantias pertinentes; sua execução depende da natureza da providência e do regime aplicável.",
+            "Correta. É a exceção: certas medidas de polícia podem ser executadas administrativamente quando autorizadas por lei ou justificadas pela urgência, respeitadas as reservas constitucionais de jurisdição.",
+            "Incorreta. O poder de polícia condiciona liberdades, atividades e uso de bens em proteção de interesses coletivos, como saúde e segurança, nos limites do ordenamento.",
+            "Incorreta. Mesmo quando possui executoriedade administrativa, a medida deve observar legalidade, finalidade e proporcionalidade, sujeitando-se ao controle administrativo e judicial."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-F25-L09-LISTA2-052",
+          "optionComments": [
+            "Incorreta. O poder regulamentar produz normas gerais para execução da lei; a apreensão de produtos identificados em inspeção é medida concreta de fiscalização, não edição normativa.",
+            "Incorreta. Poder disciplinar se relaciona a infrações de agentes ou particulares sujeitos a vínculo especial; o comerciante fiscalizado está submetido à regulação geral da atividade.",
+            "Incorreta. A fiscalização de atividade privada não estabelece subordinação hierárquica entre comerciante e Administração; a restrição decorre das competências legais de polícia administrativa.",
+            "Correta. A apreensão sanitária condiciona atividade privada para proteger saúde coletiva, exemplificando poder de polícia, desde que observados competência, previsão legal e garantias aplicáveis."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-F25-L06-UFSC-039",
+          "optionComments": [
+            "Incorreta. Examinar indicadores e comparar atrasos com metas caracteriza controle; redistribuir tarefas caracteriza organização, portanto as funções estão invertidas na alternativa.",
+            "Correta. O diretor utiliza indicadores para diagnosticar desvios, exercendo controle; ao alterar a distribuição de tarefas e responsabilidades, exerce a função organização.",
+            "Incorreta. A sequência não estabelece novos objetivos nem enfatiza liderança; o foco está em avaliar desempenho e reorganizar a estrutura das atividades para atingir meta existente.",
+            "Incorreta. O caso descreve exame dos indicadores, não necessariamente sua produção, e mudança na distribuição das equipes, não sua manutenção; predominam controle e organização."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-ADM-01-005-04",
+          "optionComments": [
+            "Incorreta. Resultados operacionais retroalimentam decisões estratégicas, revelando oportunidades e dificuldades de execução; a relação entre níveis organizacionais não ocorre apenas de cima para baixo.",
+            "Incorreta. Decisões estratégicas abrangem missão, objetivos amplos e orientação institucional, normalmente com maior horizonte temporal e impacto sobre o conjunto da organização.",
+            "Incorreta. O nível tático desdobra objetivos gerais em programas e metas de unidades ou departamentos, articulando a estratégia à execução cotidiana.",
+            "Incorreta. O operacional concentra procedimentos, tarefas e acompanhamento imediato de sua realização, tornando concretas as diretrizes traduzidas pelo nível tático.",
+            "Correta. É a afirmação incorreta: decisões operacionais podem ser delegadas a equipes e gestores competentes; exigir aprovação superior para todas comprometeria autonomia e agilidade."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-F25-L06-IFRN-025",
+          "optionComments": [
+            "Incorreta. A cadeia formal de cargos descreve hierarquia e autoridade institucional; liderança enfatiza a influência sobre pessoas, inclusive quando não depende de posição formal.",
+            "Incorreta. Autoridade disciplinar pode impor cumprimento de deveres, mas não é elemento central do caso, que descreve confiança e diálogo para obter adesão.",
+            "Incorreta. Distribuir tarefas é atividade de organização; o caso destaca mobilização de pessoas em torno de metas comuns, e não apenas divisão do trabalho.",
+            "Correta. A liderança consiste em influenciar pessoas para objetivos compartilhados; confiança e diálogo são mecanismos relacionais que favorecem adesão e cooperação da equipe."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-F25-L06-IFRN-023",
+          "optionComments": [
+            "Incorreta. Na teoria dos dois fatores, remuneração é fator higiênico; seu ajuste pode reduzir insatisfação, sem produzir necessariamente realização ou entusiasmo duradouro com o trabalho.",
+            "Incorreta. Herzberg distingue remuneração e condições de trabalho, fatores higiênicos, de realização, reconhecimento e responsabilidade, associados ao conteúdo motivacional das tarefas.",
+            "Incorreta. Conforto físico e condições ambientais integram fatores higiênicos; motivadores relacionam-se ao conteúdo do trabalho, crescimento, realização e reconhecimento.",
+            "Correta. A teoria de Herzberg distingue redução de insatisfação e geração de satisfação; melhorar remuneração pode aliviar reclamações sem garantir motivação ligada ao conteúdo do trabalho."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        },
+        {
+          "id": "Q-F25-L06-IFPI-050",
+          "optionComments": [
+            "Incorreta. Tempo no cargo indica experiência potencial, mas não demonstra sozinho competência; é necessário avaliar conhecimentos, habilidades e atitudes mobilizados nas entregas profissionais.",
+            "Correta. Comparar competências requeridas e demonstradas identifica lacunas, permitindo orientar capacitação, desenvolvimento e alocação de pessoas conforme as necessidades do setor.",
+            "Incorreta. Uma lacuna de competência não constitui automaticamente infração disciplinar; sua causa pode envolver formação, recursos ou experiência e deve ser diagnosticada antes de intervenções.",
+            "Incorreta. Capacitação uniforme desconsidera diferenças entre funções e lacunas identificadas; o mapeamento permite selecionar ações de desenvolvimento ajustadas às demandas de cada setor."
+          ],
+          "notaEditorial": "Revisão individualizada administrativa e normativa; gabarito, fundamento e demais campos preservados."
+        }
+      ]
     }
   ]
 }
