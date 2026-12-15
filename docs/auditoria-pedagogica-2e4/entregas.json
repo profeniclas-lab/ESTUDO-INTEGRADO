@@ -15699,6 +15699,318 @@
           "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-108",
+      "disciplina": "inf",
+      "registros": [
+        {
+          "id": "Q-INF-02-001-04",
+          "optionComments": [
+            "Incorreta. A cache mantém dados ou instruções próximos ao processador e reduz a latência média quando os acessos apresentam reutilização.",
+            "Incorreta. O escalonador distribui tempo de processamento entre tarefas concorrentes, considerando prioridades e recursos disponíveis para executar os processos.",
+            "Incorreta. A quantidade de instruções efetivamente concluídas por ciclo depende da microarquitetura e da carga, influenciando o trabalho realizado por segundo.",
+            "Correta. É a exceção: frequência não determina sozinha desempenho; IPC, núcleos, cache e gargalos variam conforme a carga de trabalho."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-02-003-03",
+          "optionComments": [
+            "Correta. I e III são verdadeiras: HDD usa gravação magnética e SSD externo conserva dados sem alimentação; SATA e NVMe não são RAM.",
+            "Incorreta. II é falsa: SATA é interface de armazenamento e NVMe é protocolo, não tipos de memória volátil de trabalho.",
+            "Incorreta. II confunde protocolos com memória volátil; I também deveria ser incluída por descrever corretamente o funcionamento mecânico do HDD.",
+            "Incorreta. III é verdadeira, porém I também: discos rígidos tradicionais utilizam pratos magnéticos rotativos e cabeças móveis de leitura e gravação."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-02-003-04",
+          "optionComments": [
+            "Incorreta. SSDs não têm pratos rotativos nem cabeças móveis, o que pode reduzir vulnerabilidade a choques, sem eliminar outros riscos físicos.",
+            "Incorreta. Interface, controlador, latência e padrão de leitura ou gravação influenciam a velocidade efetivamente observada em diferentes cargas de trabalho.",
+            "Incorreta. HDDs e SSDs podem falhar ou sofrer perda de dados; ambos precisam de cópias recuperáveis adequadas aos requisitos do usuário.",
+            "Correta. É a exceção: SSD descreve armazenamento de estado sólido; há modelos SATA e NVMe, entre outras possibilidades de conexão."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-02-004-02",
+          "optionComments": [
+            "Incorreta. Scanner captura imagem e teclado fornece texto; a associação inverte esses dois dispositivos, embora identifique corretamente a saída em papel.",
+            "Correta. Scanner digitaliza documentos (C), impressora produz saída em papel (B) e teclado fornece entrada textual (A), respectivamente.",
+            "Incorreta. Scanner não produz a saída impressa pedida e impressora simples não captura a imagem; somente o vínculo do teclado está correto.",
+            "Incorreta. Scanner corresponde à captura, mas impressora produz saída material e teclado recebe entrada textual; os últimos vínculos estão trocados."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-02-004-03",
+          "optionComments": [
+            "Correta. I e III são verdadeiras: scanner capta imagem, microfone recebe áudio e fones o reproduzem; impressora simples é saída.",
+            "Incorreta. I está correta, porém II é falsa por classificar impressora como entrada e III é verdadeira pela combinação de áudio.",
+            "Incorreta. I não é falsa, pois scanner digitaliza documentos; II não é verdadeira, pois impressora simples materializa a saída em papel.",
+            "Incorreta. I e a falsidade de II estão corretas, mas III também é verdadeira porque o headset reúne microfone e fones."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-02-004-04",
+          "optionComments": [
+            "Incorreta. A digitalização transforma a imagem do documento físico em dados digitais, caracterizando uma função de entrada da multifuncional.",
+            "Incorreta. Imprimir transforma informação digital em representação física sobre papel, caracterizando uma função de saída do equipamento periférico.",
+            "Incorreta. Copiar combina captura do original e reprodução impressa, operação que pode ocorrer com os controladores próprios da multifuncional.",
+            "Correta. É a exceção: o controlador interno da multifuncional não substitui a CPU que executa o sistema operacional do computador hospedeiro."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-02-005-03",
+          "optionComments": [
+            "Incorreta. II é falsa porque o conector USB-C não garante todos os protocolos, velocidades ou potências; I também é verdadeira.",
+            "Incorreta. I é verdadeira pela interligação dos componentes, mas II ignora que os recursos USB dependem da implementação e do cabo.",
+            "Correta. I e III são verdadeiras: a placa integra componentes e a comunicação é limitada pelas capacidades da porta e do cabo.",
+            "Incorreta. II invalida a seleção total, pois a geometria do conector não assegura todos os modos de dados, vídeo ou energia."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-15-001-04",
+          "optionComments": [
+            "Incorreta. Google Forms permite coletar solicitações com perguntas e campos definidos, organizando respostas para tratamento posterior pela equipe administrativa.",
+            "Correta. É a exceção: Drive organiza e compartilha arquivos; o aplicativo especializado em fórmulas, células e cálculos é o Google Planilhas.",
+            "Incorreta. Google Documentos oferece edição de texto e recursos colaborativos como comentários e sugestões, adequados à revisão de relatórios.",
+            "Incorreta. Google Planilhas organiza dados em células e permite utilizar fórmulas para calcular totais, conferir valores e analisar registros."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-15-002-02",
+          "optionComments": [
+            "Incorreta. Abrir acesso público amplia desnecessariamente a audiência; a comissão pode receber permissão individual restrita apenas para consultar o conteúdo.",
+            "Incorreta. Propriedade concede controle amplo conforme as regras do serviço, não se limita ao download e excede a necessidade de consulta.",
+            "Correta. Leitor ou visualizador permite consultar sem editar o conteúdo, aplicando o menor nível de acesso suficiente à finalidade apresentada.",
+            "Incorreta. Permissão de edição autoriza modificações além da consulta; ler uma minuta não exige acesso irrestrito nem capacidade de alterá-la."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-15-002-04",
+          "optionComments": [
+            "Correta. É a exceção: restringir o link não revoga necessariamente acessos individuais, de grupos ou herdados da pasta; revise permissões efetivas.",
+            "Incorreta. Conceder somente leitura quando não há necessidade de alteração reduz o alcance de ações autorizadas ao fornecedor sobre a planilha.",
+            "Incorreta. Verificar a política de compartilhamento externo evita divulgação incompatível com regras institucionais, classificação da informação ou obrigações de confidencialidade.",
+            "Incorreta. Examinar grupos e permissões herdadas identifica usuários que podem acessar o documento mesmo sem receber um novo link individual."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-15-003-04",
+          "optionComments": [
+            "Incorreta. Revisar sugestões pendentes evita considerar definitiva uma versão que ainda contém propostas de alterações não avaliadas pelos responsáveis.",
+            "Incorreta. Comentários permitem sinalizar dúvidas ou fontes que necessitam conferência sem modificar automaticamente a redação oficial do documento compartilhado.",
+            "Correta. É a exceção: comentar registra uma observação; resolver a discussão ou alterar o conteúdo depende das ações apropriadas dos colaboradores.",
+            "Incorreta. O modo de sugestão registra proposta de redação para avaliação, permitindo aceitar ou rejeitar a mudança antes de consolidá-la."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-15-004-04",
+          "optionComments": [
+            "Incorreta. Nomes padronizados facilitam localizar documentos por ano e processo; evitar dados pessoais desnecessários reduz exposição em listas de arquivos.",
+            "Correta. É a exceção: compartilhar toda a pasta pode conceder acesso a documentos além do solicitado; deve-se restringir o escopo.",
+            "Incorreta. Atalhos apontam para objetos existentes, enquanto duplicação cria outro arquivo; distinguir as operações evita supor existência de uma cópia independente.",
+            "Incorreta. Revisar acessos após mudanças na equipe permite revogar autorizações obsoletas e manter apenas as permissões necessárias às funções atuais."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-15-005-02",
+          "optionComments": [
+            "Incorreta. Restaurar a versão inteira sem comparar mudanças pode substituir melhorias posteriores que deveriam permanecer no relatório atualizado da equipe.",
+            "Incorreta. Apagar a versão atual elimina uma referência útil para comparar mudanças e não garante a recuperação fiel do parágrafo antigo.",
+            "Correta. Examinar o histórico e recuperar apenas o trecho necessário preserva as melhorias válidas feitas depois da versão que contém o parágrafo.",
+            "Incorreta. Criar cópias sem comparar o conteúdo não identifica a redação correta e pode ampliar a confusão entre versões do documento."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-15-005-04",
+          "optionComments": [
+            "Incorreta. Avisar os colaboradores permite coordenar a restauração e reduzir conflitos quando uma mudança de versão pode afetar trabalhos realizados conjuntamente.",
+            "Incorreta. Identificar a versão aprovada evita recuperar informação superada ou não homologada e oferece uma referência objetiva para conciliar divergências.",
+            "Correta. É a exceção: Desfazer reverte ações, copiar cria outro arquivo e restaurar histórico recupera um estado anterior do mesmo documento.",
+            "Incorreta. Comparar alterações posteriores antes de restaurar ajuda a preservar contribuições válidas e evita sobrescrever conteúdo importante produzido depois da versão antiga."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-14-001-03",
+          "optionComments": [
+            "Incorreta. III também é verdadeira: assunto descritivo facilita identificação e busca; I é verdadeira e II é falsa porque encaminhamento escolhe destinatários.",
+            "Incorreta. I não é falsa: responder normalmente usa o endereço de resposta indicado ou o remetente, conforme os cabeçalhos da mensagem.",
+            "Incorreta. II é falsa porque encaminhar não obriga manter destinatários anteriores como novos destinatários; eles podem ser escolhidos pelo usuário.",
+            "Correta. I e III são verdadeiras; II é falsa porque encaminhamento permite selecionar destinatários diferentes dos que participaram da mensagem original."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-109",
+      "disciplina": "inf",
+      "registros": [
+        {
+          "id": "Q-INF-14-001-04",
+          "optionComments": [
+            "Incorreta. Identificar o processo no assunto quando autorizado facilita organizar a comunicação e localizar mensagens relacionadas sem expor informações desnecessárias.",
+            "Correta. É a exceção: nome de exibição pode ser falsificado; autenticidade exige avaliar endereço, contexto e confirmação independente quando necessário.",
+            "Incorreta. Revisar destinatários antes de responder a todos evita enviar informações a participantes que não necessitam receber a nova comunicação.",
+            "Incorreta. Verificar autorização dos novos destinatários para o anexo reduz risco de divulgação indevida ao encaminhar documentos institucionais."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-14-003-02",
+          "optionComments": [
+            "Correta. Um link restrito aponta para a planilha corrente e as permissões determinam quem pode consultá-la ou editá-la conforme a necessidade.",
+            "Incorreta. Um PDF anexado representa o conteúdo exportado naquele momento e não acompanha automaticamente futuras edições da planilha original.",
+            "Incorreta. Publicar link irrestrito amplia a audiência sem necessidade; a natureza editável do documento não justifica abandonar o controle de acesso.",
+            "Incorreta. Renomear para ZIP não cria compartilhamento controlado nem assegura atualização dos dados ou autorização dos usuários que receberão o arquivo."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-14-003-04",
+          "optionComments": [
+            "Incorreta. Conferir formato, integridade e versão reduz o risco de distribuir arquivo corrompido, incompatível ou diferente daquele aprovado pela comissão.",
+            "Incorreta. Verificar destinatários autorizados é necessário para evitar que dados institucionais sejam acessados fora do público e da finalidade estabelecidos.",
+            "Incorreta. Anexo transmite uma cópia do arquivo naquele momento; link referencia um recurso cuja disponibilidade e permissões podem variar posteriormente.",
+            "Correta. É a exceção: ZIP é um formato de empacotamento ou compactação e pode conter arquivos perigosos; extensão não comprova segurança."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-14-005-02",
+          "optionComments": [
+            "Incorreta. Distribuir o link suspeito amplia a exposição de outros usuários e não confirma a legitimidade da solicitação de credenciais recebida.",
+            "Incorreta. Códigos de autenticação multifator são informações sensíveis; fornecê-los ao remetente pode permitir que terceiros concluam uma autenticação indevida.",
+            "Correta. Recusar credenciais, confirmar por canal institucional conhecido e registrar a suspeita limita a exposição e permite que o suporte avalie o incidente.",
+            "Incorreta. HTTPS protege a conexão com o domínio acessado, mas não comprova que esse domínio pertença ao sistema institucional legítimo."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-14-005-04",
+          "optionComments": [
+            "Incorreta. Solicitações inesperadas de senha ou MFA podem explorar engenharia social; desconfiar e validar a origem ajuda a proteger credenciais individuais.",
+            "Incorreta. Conferir o domínio efetivo e a coerência do pedido permite identificar divergências entre aparência da mensagem e serviço institucional esperado.",
+            "Incorreta. Acionar o suporte previsto no procedimento institucional permite análise por equipe autorizada sem exigir que o usuário interaja com conteúdo suspeito.",
+            "Correta. É a exceção: fornecer dados de teste em link suspeito cria exposição desnecessária; análise deve seguir os procedimentos técnicos autorizados."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-19-001-04",
+          "optionComments": [
+            "Incorreta. Ransomware pode bloquear acesso a dados ou sistemas, afetando disponibilidade e continuidade mesmo quando outros componentes do ambiente permanecem operacionais.",
+            "Incorreta. Worm pode se propagar automaticamente entre sistemas, distinguindo-se de vírus que tipicamente depende de um hospedeiro para sua replicação.",
+            "Incorreta. Trojan apresenta aparência de software legítimo ou útil para induzir instalação ou execução, sem exigir autorreplicação como característica definidora.",
+            "Correta. É a exceção: malware abrange várias categorias, como worms, trojans e ransomware; nem todo código malicioso é um vírus."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-19-002-04",
+          "optionComments": [
+            "Incorreta. Comunicar a suspeita ao suporte permite registrar e avaliar a mensagem conforme o procedimento institucional sem expor credenciais do usuário.",
+            "Incorreta. Confirmar a origem por um canal conhecido evita depender apenas do nome exibido ou dos endereços fornecidos pela própria mensagem suspeita.",
+            "Correta. É a exceção: urgência e ameaça de bloqueio não autenticam a mensagem; fornecer senha em formulário desconhecido pode comprometer a conta.",
+            "Incorreta. Comparar o pedido com o fluxo administrativo habitual ajuda a detectar solicitações inesperadas que exigem confirmação independente antes de qualquer ação."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-19-003-04",
+          "optionComments": [
+            "Incorreta. Atualizações corrigem falhas conhecidas e menor privilégio limita efeitos de comprometimento, complementando a detecção e bloqueio realizados pelo antivírus.",
+            "Correta. É a exceção: firewall regula comunicações, mas não substitui permissões de usuários nem garante recuperação de dados após incidentes.",
+            "Incorreta. Antimalware pode usar assinaturas, análise heurística ou comportamental para identificar arquivos e atividades suspeitas, conforme as capacidades da solução.",
+            "Incorreta. Firewall avalia conexões conforme regras configuradas e pode bloquear tráfego que não atende às condições de comunicação autorizadas."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-19-004-04",
+          "optionComments": [
+            "Incorreta. Evitar interagir com conteúdo desconhecido reduz o risco de executar código malicioso ou expor informações antes da verificação de origem.",
+            "Incorreta. Consultar a TI permite confirmar se o instalador é necessário e se foi distribuído pelo canal autorizado pela organização.",
+            "Correta. É a exceção: executar software desconhecido pode produzir efeitos antes de qualquer conclusão sobre segurança; encaminhe a suspeita à equipe técnica.",
+            "Incorreta. Revisar permissões solicitadas permite verificar se os privilégios são proporcionais à finalidade declarada antes de aceitar a instalação autorizada."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-19-005-02",
+          "optionComments": [
+            "Correta. Registrar sintomas, horário e serviço afetado e comunicar à equipe responsável permite avaliação e contenção conforme o plano de resposta.",
+            "Incorreta. Apagar alertas ou histórico pode destruir informações úteis à investigação e não resolve necessariamente a causa da indisponibilidade dos arquivos.",
+            "Incorreta. Instalar recuperadores desconhecidos pode agravar a situação ou alterar evidências; intervenções devem seguir orientação da equipe técnica autorizada.",
+            "Incorreta. Divulgar documentos afetados em grupo aberto pode criar novo incidente de confidencialidade e não contribui para recuperar os arquivos originais."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-19-005-04",
+          "optionComments": [
+            "Incorreta. Informar horário aproximado e serviço afetado fornece contexto para correlacionar eventos e orientar a avaliação técnica inicial do incidente.",
+            "Incorreta. Seguir orientação de contenção evita intervenções improvisadas e permite preservar informações relevantes enquanto se limita a propagação do problema.",
+            "Correta. É a exceção: distribuir arquivos suspeitos amplia a exposição; análise de amostras cabe a responsáveis autorizados em ambiente apropriado.",
+            "Incorreta. Comunicar pelo canal institucional permite acionar o procedimento de resposta e coordenar as ações com os profissionais responsáveis pela segurança."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-25-001-02",
+          "optionComments": [
+            "Incorreta. ODS é formato de planilhas OpenDocument e não fornece a estrutura de títulos de um relatório textual no LibreOffice Writer.",
+            "Incorreta. Aumentar a fonte altera aparência, mas não atribui por si só o nível estrutural que o sumário automático normalmente utiliza.",
+            "Correta. Aplicar estilos de títulos aos capítulos fornece níveis estruturais que o Writer pode utilizar para gerar e atualizar o sumário.",
+            "Incorreta. Converter texto em imagem remove sua estrutura textual editável e prejudica o reconhecimento automático dos títulos e a acessibilidade do documento."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-25-001-04",
+          "optionComments": [
+            "Incorreta. Writer oferece exportação em PDF para distribuição e consulta, mantendo separada a possibilidade de conservar uma versão editável do documento.",
+            "Correta. É a exceção: negrito é formatação visual, não atribui automaticamente o estilo de parágrafo Título 1 nem seu nível estrutural.",
+            "Incorreta. Estilos de parágrafo permitem padronizar propriedades e estrutura de títulos, corpo do texto e outros elementos ao longo do documento.",
+            "Incorreta. ODT é o formato OpenDocument de texto utilizado habitualmente para documentos editáveis no Writer, distinto dos formatos de planilha e apresentação."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-25-003-04",
+          "optionComments": [
+            "Correta. É a exceção: renomear modifica o nome e a associação, não converte a estrutura interna; use salvar como ou exportação compatível.",
+            "Incorreta. Abrir DOCX no Writer pode produzir diferenças de estilos ou paginação; conferir o resultado permite identificar incompatibilidades de apresentação.",
+            "Incorreta. Converter planilhas entre ODS e XLSX pode afetar funções ou referências específicas; conferir fórmulas e resultados reduz erros de interoperabilidade.",
+            "Incorreta. Manter a versão editável permite futuras alterações, enquanto PDF atende à distribuição com apresentação mais estável, conforme as necessidades do trabalho."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-25-004-03",
+          "optionComments": [
+            "Correta. É a exceção: em diretórios, x permite atravessar ou pesquisar entradas pelo nome, sujeito às demais permissões; não executa a pasta.",
+            "Incorreta. O caminho absoluto /home/ana pode representar a pasta pessoal da usuária Ana em instalações Linux que adotam essa organização.",
+            "Incorreta. Sistemas de arquivos Linux frequentemente diferenciam maiúsculas e minúsculas, permitindo que os dois nomes designem entradas distintas no mesmo diretório.",
+            "Incorreta. A barra inicial / identifica a raiz da hierarquia de caminhos absolutos; caminhos relativos partem do diretório de referência."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        }
+      ]
     }
   ]
 }
