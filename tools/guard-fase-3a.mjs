@@ -14,6 +14,7 @@ export const BASE_3A = '668e0f6eb49acc918510a50d324bf1a28b33ff92';
 // AUT-005: autorização exata apenas para compatibilidade de snapshots editoriais; base ea05e8137660f2ba13e6359593e1bc9e32bf2217.
 // Backup geral: autorização específica, sem alterar o banco e os motores.
 // Atalho lateral: autorização exata para os cinco HTMLs, base 4378be7e68d9f3a646962c5ab32971b0cf91cf08.
+// Encerramento AUT: compatibilidade exata para correções residuais, base 5bc4a1aac4b92913fe0f7e2a30729beb3b571273.
 export const SHELL_3A = Object.freeze({
   "js/integrado/general-backup.js": "605031ac2bc447c0bf74ffdd55c2112ae33a3866",
   "js/integrado/general-drive.js": "cf4a650b4fb953bff5de3ad0ea98317b2d58f4e0",
@@ -39,7 +40,7 @@ export const SHELL_3A = Object.freeze({
   "js/integrado/global-statistics-page.js": "4512ede011331e0c56e400bd347cc241fd6bf5c7",
   "js/integrado/exam-profiles.js": "bc82a29dbd5d4db01b9c2bd55816837d0f8df123",
   "js/integrado/exam-profile-coverage.js": "a59dfc5e05b7ba6d91d066862223af728c60adf3",
-  "js/integrado/general-simulation-generator.js": "95800ed8cee26f4b4c62350bab1def97abf8dc04",
+  "js/integrado/general-simulation-generator.js": "96e3c8c60baf8550b8f13608f2abc43072e874d3",
   "js/integrado/general-simulation-session.js": "3ab0770d3b7af18f62e112187aecc715c2060913",
   "simulados-gerais.html": "ad8861eca3bc8d68eeff262f78e534d4b7fda58e",
   "css/simulados-gerais.css": "85e38524057e84870e208c9ec2540252555bd66a",

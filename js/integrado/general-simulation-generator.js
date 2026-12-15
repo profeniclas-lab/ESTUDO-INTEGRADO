@@ -1,6 +1,7 @@
 /** 3A.7: gerador somente leitura; nenhuma integração de resultados nesta etapa. */
 import {EXAM_PROFILE_CATALOG as catalog} from './exam-profiles.js';
 import {loadExamBank} from './exam-profile-coverage.js';
+import {isResidualCompatible} from '../../disciplinas/inf/js/data/editorial/autorais-2e4/encerramento.js';
 import {isRealQuestion,isScorableQuestion} from '../core/pedagogical-contract.js';
 import * as admContext from '../core/question-context.js';
 import * as ptContext from '../../disciplinas/pt/js/core/question-context.js';
@@ -172,11 +173,11 @@ export async function validateGeneralSelection(selection,{bank,assetExists=brows
    if(seen.has(key)||selection.plan.origin!=='mista'&&o!==selection.plan.origin)return fail('invalid-items');
    if(!same(item,await itemRecord(s,{q,d,origin:o}))){
     // Only versioned, exact historical AUT snapshots can preserve a saved
-    // selection. All non-editorial fields must still match the active item.
+    // selection. All non-editorial fields must still match, except the exact authorized residual repairs.
     const withoutFeedback=({optionComments,explanation,...rest})=>rest;
     let historicalMatch=false;
     if(o==='autoral')for(const prior of bank.editorialHistory?.get(q.id)??[]){
-     if(prior.id!==q.id||isRealQuestion(prior)||!same(withoutFeedback(prior),withoutFeedback(q)))continue;
+     if(prior.id!==q.id||isRealQuestion(prior)||(!same(withoutFeedback(prior),withoutFeedback(q))&&!isResidualCompatible(prior,q)))continue;
      if(same(item,await itemRecord(s,{q:prior,d,origin:o}))){historicalMatch=true;break;}
     }
     if(!historicalMatch)return fail('bank-changed');

@@ -1,0 +1,114 @@
+{
+  "base": "5bc4a1aac4b92913fe0f7e2a30729beb3b571273",
+  "correcoes": [
+    {
+      "id": "Q-POR-05-002-04",
+      "disciplina": "pt",
+      "lote": "AUT-091",
+      "answer": 0,
+      "reason": "Referência à última alternativa incorreta; a resposta é a primeira.",
+      "changes": {
+        "explanation": {
+          "before": "“Indícios” não equivalem a prova definitiva de todas as condutas; a última opção altera certeza e extensão.",
+          "after": "“Indícios” expressa evidência preliminar, sem comprovação definitiva. A primeira alternativa, “demonstrou a ocorrência”, aumenta indevidamente o grau de certeza e deixa de preservar a cautela do parecer. As demais mantêm o sentido de possibilidade."
+        }
+      }
+    },
+    {
+      "id": "Q-RED-02-002-04",
+      "disciplina": "pt",
+      "lote": "AUT-095",
+      "answer": 1,
+      "reason": "A expressão na oportunidade não é adjetivo de cortesia.",
+      "changes": {
+        "explanation": {
+          "before": "Adjetivos de cortesia não indicam quando e onde o documento foi emitido; local e data cumprem função documental.",
+          "after": "A expressão vaga “na oportunidade” não identifica o local nem a data de emissão do ofício. Esses elementos documentais devem indicar concretamente o local e a data, conforme o padrão aplicável; assunto, vocativo e identificação do expediente têm outras funções."
+        }
+      }
+    },
+    {
+      "id": "Q-POR-16-004-02",
+      "disciplina": "pt",
+      "lote": "AUT-094",
+      "answer": 1,
+      "reason": "Fundamento omite a concordância da locução verbal passiva.",
+      "changes": {
+        "explanation": {
+          "before": "“Anexas” é adjetivo e concorda com “atas”. “Entregue” precisaria ser “entregues”; “meio”, quando advérbio, é invariável; “bastantes reclamações” requer concordância do determinante.",
+          "after": "“Anexas” concorda em gênero e número com “atas”. Na passiva, o particípio de entregar deve ser “entregues”, concordando com “certidões”; “meio”, como advérbio com sentido de um pouco, permanece invariável. A última frase exige “Foram recebidas bastantes reclamações”: o auxiliar e o particípio concordam com o sujeito paciente plural, e o determinante “bastantes” flexiona com o substantivo."
+        }
+      }
+    },
+    {
+      "id": "Q-POR-07-002-03",
+      "disciplina": "pt",
+      "lote": "AUT-096",
+      "answer": 2,
+      "reason": "Fundamento não explica a falsidade da assertiva III.",
+      "changes": {
+        "explanation": {
+          "before": "O relativo “por que” e o substantivo “porquê” podem aparecer sem interrogação direta.",
+          "after": "I é verdadeira: “por que” tem valor relativo, equivalente a “pela qual”, após “razão”. II é verdadeira: “o porquê” é substantivo determinado pelo artigo. III é falsa: “Quero saber por que o edital mudou” é interrogativa indireta sobre o motivo, com grafia separada e sem acento; “porque” é conjunção causal ou explicativa."
+        }
+      }
+    },
+    {
+      "id": "Q-INF-04-004-03",
+      "disciplina": "inf",
+      "lote": "AUT-105",
+      "answer": 0,
+      "reason": "Ambiguidade entre excluir da exibição e apagar o arquivo.",
+      "changes": {
+        "stem": {
+          "before": "Julgue: I. Resultados de pesquisa podem depender da pasta de origem e das permissões. II. Filtrar por extensão exclui automaticamente os itens não correspondentes. III. Busca por conteúdo em todo tipo de arquivo é garantida mesmo sem indexação ou suporte ao formato. Estão corretas:",
+          "after": "Julgue: I. Resultados de pesquisa podem depender da pasta de origem e das permissões. II. Filtrar por extensão apaga automaticamente do armazenamento os arquivos não correspondentes. III. Busca por conteúdo em todo tipo de arquivo é garantida mesmo sem indexação ou suporte ao formato. Estão corretas:"
+        }
+      }
+    },
+    {
+      "id": "Q-INF-19-002-04",
+      "disciplina": "inf",
+      "lote": "AUT-109",
+      "answer": 2,
+      "reason": "Erro ortográfico e armadilha original que trata uma conduta segura como erro.",
+      "changes": {
+        "options": {
+          "before": [
+            "Communicar ao suporte ao suspeitar de tentativa de fraude.",
+            "Conferir o endereço real por canal conhecido.",
+            "Fornecer senha para evitar bloqueio anunciado na própria mensagem.",
+            "Verificar se o pedido corresponde à rotina administrativa."
+          ],
+          "after": [
+            "Comunicar ao suporte ao suspeitar de tentativa de fraude.",
+            "Conferir o endereço real por canal conhecido.",
+            "Fornecer senha para evitar bloqueio anunciado na própria mensagem.",
+            "Verificar se o pedido corresponde à rotina administrativa."
+          ]
+        },
+        "trap": {
+          "before": "Evite o erro conceitual: O canal oficial pode orientar tratamento seguro da mensagem.",
+          "after": "Não confunda urgência anunciada em mensagem suspeita com autorização para fornecer senha: confirme a solicitação por canal institucional."
+        }
+      }
+    },
+    {
+      "id": "Q-INF-17-001-04",
+      "disciplina": "inf",
+      "lote": "AUT-111",
+      "answer": 3,
+      "reason": "Fundamento menciona modem em vez de switch; armadilha aponta associação correta.",
+      "changes": {
+        "explanation": {
+          "before": "É incorreto atribuir funções de aplicação e gestão documental a um modem. Modem adapta sinais ao acesso contratado; roteador interliga redes; switch conecta dispositivos de uma LAN; ponto de acesso oferece associação Wi-Fi.",
+          "after": "A exceção é atribuir obrigatoriamente roteamento IP a um switch comum. Um switch típico de camada 2 encaminha quadros na LAN com base em endereços MAC; o roteamento entre sub-redes exige uma função de camada 3, disponível em roteadores ou switches multicamadas adequados. O ponto de acesso permite associação Wi-Fi, e o modem ou terminal adapta o acesso contratado."
+        },
+        "trap": {
+          "before": "Atenção à armadilha: O switch oferece comutação local de quadros.",
+          "after": "Não atribua automaticamente ao switch comum de camada 2 o roteamento entre sub-redes IP; verifique se existe função de camada 3."
+        }
+      }
+    }
+  ]
+}
