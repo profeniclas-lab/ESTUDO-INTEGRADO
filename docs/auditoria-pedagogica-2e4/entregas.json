@@ -16011,6 +16011,248 @@
           "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-110",
+      "disciplina": "inf",
+      "registros": [
+        {
+          "id": "Q-INF-25-005-02",
+          "optionComments": [
+            "Correta. A abertura deve ser seguida de conferência das fórmulas e resultados, edição controlada, salvamento em formato adequado e revisão da saída PDF.",
+            "Incorreta. Conseguir abrir o arquivo comprova apenas compatibilidade inicial; publicar dados internos exige verificar finalidade, autorização e necessidade de cada informação.",
+            "Incorreta. Aplicativos que utilizam células podem implementar funções e formatos diferentemente; comparar resultados é necessário para detectar alterações introduzidas pela conversão.",
+            "Incorreta. Renomear XLSX para ODS não modifica a estrutura interna do arquivo; é necessário utilizar uma operação de salvamento ou conversão apropriada."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-25-005-04",
+          "optionComments": [
+            "Incorreta. Restringir dados pessoais à finalidade definida evita expor informações dispensáveis ao destinatário durante a transferência de documentos entre departamentos.",
+            "Incorreta. Verificar valores, fórmulas e layout depois da conversão ajuda a detectar diferenças de interpretação entre aplicativos e formatos de arquivo.",
+            "Incorreta. Conhecer os aplicativos e formatos disponíveis ao destinatário permite escolher uma versão compatível e reduzir problemas de abertura ou edição.",
+            "Correta. É a exceção: um anexo normalmente representa uma cópia, enquanto um link pode apontar para conteúdo atualizado, conforme permissões e serviço."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-21-001-04",
+          "optionComments": [
+            "Incorreta. Salvar como permite escolher outro nome, destino ou formato suportado, preservando uma versão separada quando o procedimento e as opções permitirem.",
+            "Incorreta. Exportar em PDF produz uma representação adequada à distribuição e à consulta, sem dispensar revisão do conteúdo e da paginação resultante.",
+            "Incorreta. DOCX é um formato moderno de documentos editáveis do Word, permitindo inserir e alterar texto, estilos, tabelas e outros elementos.",
+            "Correta. É a exceção: mudar a extensão altera o nome, não a codificação interna; a criação de PDF exige exportação ou conversão real."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-21-003-04",
+          "optionComments": [
+            "Incorreta. Inserir numeração no rodapé permite exibir números de página em uma área recorrente, respeitando as configurações das seções do documento.",
+            "Correta. É a exceção: aplicar negrito modifica a aparência, mas não atribui necessariamente o estilo Título 1 nem seu nível estrutural.",
+            "Incorreta. Quebras de seção permitem configurar partes do documento diferentemente, inclusive cabeçalhos, rodapés, margens ou orientação, quando necessário ao relatório.",
+            "Incorreta. Estilos de título hierarquizados identificam capítulos e subseções, oferecendo estrutura reutilizável pelo sumário automático e facilitando navegação no documento."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-21-004-02",
+          "optionComments": [
+            "Incorreta. Espaços consecutivos dependem da fonte e do tamanho do texto, não formam células estruturadas e dificultam inserir ou reorganizar registros.",
+            "Incorreta. Rodapés são áreas recorrentes da página, não um mecanismo de organização de campos variáveis para cada bem da relação patrimonial.",
+            "Incorreta. Uma imagem estática dificulta editar campos, adicionar linhas e tornar os dados acessíveis como texto, contrariando a finalidade da relação.",
+            "Correta. Uma tabela organiza código, local e responsável em colunas e cada bem em uma linha editável, permitindo acrescentar registros estruturados."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-21-004-04",
+          "optionComments": [
+            "Incorreta. Texto alternativo descreve a informação significativa de uma imagem para usuários de tecnologias assistivas que não percebem diretamente seu conteúdo visual.",
+            "Incorreta. O ajuste de texto controla a relação espacial entre objetos e parágrafos; conferir o resultado ajuda a evitar sobreposição ou deslocamento.",
+            "Correta. É a exceção: espaços alteram alinhamento visual, mas não criam células com estrutura, navegação e possibilidades de edição próprias de tabelas.",
+            "Incorreta. Uma tabela organiza campos relacionados em células, facilitando leitura por linhas e colunas e permitindo modificar a estrutura conforme a necessidade."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-21-005-04",
+          "optionComments": [
+            "Incorreta. Preservar DOCX mantém uma fonte editável para futuras revisões, enquanto o PDF serve como versão preparada para distribuição e consulta.",
+            "Correta. É a exceção: exportação PDF não assegura inviolabilidade; alteração e acesso dependem de controles adicionais, permissões e mecanismos de verificação.",
+            "Incorreta. Conferir a visualização permite detectar quebras inadequadas, páginas em branco ou conteúdo cortado antes de entregar o arquivo final.",
+            "Incorreta. Margens e orientação influenciam a largura disponível; revisar essas configurações ajuda a acomodar tabelas largas de forma legível no PDF."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-22-003-02",
+          "optionComments": [
+            "Incorreta. Converter o identificador em número pode descartar zeros iniciais; sem formato específico ou armazenamento textual, sua representação original não fica garantida.",
+            "Correta. O código deve conservar seus cinco caracteres, por exemplo como texto, enquanto quantidade numérica permite somas e outros cálculos legítimos.",
+            "Incorreta. Formato percentual representa uma razão por cem, não um identificador patrimonial; o comprimento do código não justifica interpretação como taxa.",
+            "Incorreta. Armazenar quantidades como texto pode dificultar cálculos e ordenação numérica, embora seja apropriado preservar identificadores textuais sem finalidade aritmética."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-22-003-04",
+          "optionComments": [
+            "Correta. É a exceção: aplicar percentual a um valor numérico existente de 10 normalmente exibe 1000%; 10% representa o valor decimal 0,10.",
+            "Incorreta. Identificadores podem depender de zeros iniciais para distinguir ou manter códigos padronizados, mesmo quando não representam uma quantidade calculável.",
+            "Incorreta. Formato monetário apresenta símbolos e convenções de exibição sem necessariamente alterar o valor numérico armazenado e utilizado em operações aritméticas.",
+            "Incorreta. A exibição pode arredondar visualmente casas decimais sem alterar a precisão armazenada, salvo configurações ou operações que modifiquem efetivamente o valor."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-22-004-03",
+          "optionComments": [
+            "Incorreta. Conferir cabeçalhos e intervalo garante que a classificação abranja os registros pretendidos sem tratar inadvertidamente o cabeçalho como dado comum.",
+            "Incorreta. Datas armazenadas como texto podem ser ordenadas lexicalmente em vez de cronologicamente; verificar seu reconhecimento evita resultados de classificação incorretos.",
+            "Incorreta. Incluir todos os campos de cada registro mantém o vínculo entre protocolo, nome e demais atributos enquanto as linhas mudam de posição.",
+            "Correta. É a exceção: ordenar apenas nomes separadamente pode associá-los a protocolos de outras pessoas, comprometendo a integridade relacional da tabela."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-22-004-04",
+          "optionComments": [
+            "Incorreta. Formatação altera a apresentação e copiar reproduz dados; nenhum desses comandos corresponde ao par de operações sobre ordem e visibilidade solicitado.",
+            "Correta. Classificar reorganiza a sequência dos registros segundo critérios; filtrar restringe as linhas exibidas sem apagar os registros não correspondentes por si só.",
+            "Incorreta. A ordem dos conceitos foi invertida: filtro controla visibilidade dos registros e classificação determina sua ordem de apresentação na tabela.",
+            "Incorreta. Excluir remove elementos e recortar prepara sua movimentação; essas operações não equivalem a reorganizar registros ou ocultá-los temporariamente por critérios."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-22-005-02",
+          "optionComments": [
+            "Incorreta. Alterar preços para ajustar a impressão modifica dados de negócio sem resolver diretamente a configuração de escala e disposição das páginas.",
+            "Incorreta. Excluir colunas essenciais compromete a informação apresentada; o layout deve ser adaptado sem eliminar campos necessários para compreender os registros.",
+            "Correta. Revisar orientação, escala e distribuição em múltiplas páginas permite preservar os dados e encontrar uma saída legível na visualização de impressão.",
+            "Incorreta. Renomear a extensão não gera um PDF válido nem controla paginação; é necessário usar impressão ou exportação com configuração de layout."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-23-004-02",
+          "optionComments": [
+            "Correta. Validação corresponde a C, destaque condicional a A, gráfico de linhas a D e gráfico de colunas a B, respectivamente.",
+            "Incorreta. Validação orienta ou restringe entradas, não aplica apenas destaque visual; formatação condicional altera a apresentação das células conforme regras.",
+            "Incorreta. Formatação condicional destaca valores que satisfazem critérios; evolução temporal é objetivo típico do gráfico de linhas, portanto os vínculos estão trocados.",
+            "Incorreta. Os dois primeiros vínculos estão corretos, mas linhas mostram evolução em períodos e colunas favorecem comparação entre categorias, respectivamente."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-23-004-03",
+          "optionComments": [
+            "Incorreta. Conferir a origem do gráfico permite identificar intervalos incompletos, cabeçalhos inadequados ou séries que não correspondem aos dados da análise.",
+            "Incorreta. Formatação condicional pode destacar valores abaixo de limites definidos, facilitando localizar ocorrências que exigem atenção sem alterar os dados originais.",
+            "Incorreta. Uma lista de validação pode orientar o preenchimento de status e reduzir variações de grafia, conforme as configurações de entrada.",
+            "Correta. É a exceção: validação controla valores inseridos, mas não autentica usuários nem substitui permissões de visualização ou edição do arquivo."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-23-004-04",
+          "optionComments": [
+            "Incorreta. Exportar PDF produz saída para distribuição e congelar painéis mantém regiões visíveis durante rolagem; não padronizam entradas nem aplicam destaque por regras.",
+            "Incorreta. Gráfico de colunas compara grandezas e classificação reorganiza registros, mas não constituem mecanismos de validação e destaque condicional das células.",
+            "Incorreta. Classificação modifica a ordem e validação controla entradas, não representa a sequência de padronização do status seguida de destaque visual.",
+            "Correta. Validação pode oferecer lista de status permitidos, enquanto formatação condicional aplica destaque visual quando a célula atende a um critério definido."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-111",
+      "disciplina": "inf",
+      "registros": [
+        {
+          "id": "Q-INF-23-005-02",
+          "optionComments": [
+            "Correta. O erro #REF! indica referência inválida; após excluir uma coluna, deve-se conferir se a fórmula aponta para uma célula removida.",
+            "Incorreta. Senha de conta diz respeito à autenticação e não explica diretamente uma referência de célula que se tornou inválida após exclusão.",
+            "Incorreta. Tema visual modifica aspectos de apresentação da planilha; não é a causa típica de uma referência removida que impede o cálculo.",
+            "Incorreta. Layout do teclado influencia digitação de caracteres, mas não explica por si só uma referência inválida produzida pela exclusão da coluna."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-16-001-04",
+          "optionComments": [
+            "Correta. É a exceção: estar associado ao Wi-Fi comprova conexão local, não disponibilidade de todos os serviços externos, DNS ou acesso à internet.",
+            "Incorreta. LAN conecta dispositivos em área geográfica limitada, podendo abranger estações de trabalho, impressoras e servidores dentro de um mesmo prédio.",
+            "Incorreta. WLAN é uma rede local que utiliza comunicação sem fio, permitindo associação de dispositivos compatíveis sem conexão física por cabo.",
+            "Incorreta. WAN interliga redes ou localidades geograficamente distantes, podendo conectar unidades administrativas situadas em diferentes cidades por enlaces apropriados."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-16-002-04",
+          "optionComments": [
+            "Incorreta. Cliente é o componente que solicita um serviço, como um navegador que requisita uma página ao servidor que a disponibiliza.",
+            "Incorreta. Um servidor de arquivos disponibiliza recursos a clientes, aplicando as regras de autenticação e autorização estabelecidas para os usuários pertinentes.",
+            "Correta. É a exceção: cliente e servidor são papéis em uma interação; uma máquina pode solicitar serviços e também fornecer outros recursos.",
+            "Incorreta. Em uma arquitetura ponto a ponto, participantes podem compartilhar recursos diretamente e desempenhar papéis de cliente e servidor em interações distintas."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-16-004-04",
+          "optionComments": [
+            "Incorreta. Latência elevada acrescenta atraso à comunicação interativa, podendo prejudicar conversação em tempo real mesmo quando há largura de banda suficiente.",
+            "Incorreta. Pacotes perdidos podem exigir retransmissão ou resultar em lacunas na mídia, causando interrupções ou redução de qualidade conforme o protocolo.",
+            "Incorreta. Mb/s mede megabits por segundo e MB/s megabytes por segundo; um byte corresponde a oito bits, desconsiderando sobrecargas na conversão.",
+            "Correta. É a exceção: latência mede atraso de comunicação, normalmente em unidades de tempo, e não a capacidade de armazenamento do servidor."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-17-001-04",
+          "optionComments": [
+            "Incorreta. Um switch típico de camada dois encaminha quadros entre dispositivos da LAN conforme endereços MAC e configuração de portas ou VLANs.",
+            "Incorreta. Um ponto de acesso permite associação de clientes sem fio e conexão à rede local, segundo as configurações e controles aplicáveis.",
+            "Incorreta. Um roteador encaminha pacotes entre redes IP segundo sua tabela de roteamento e políticas, permitindo comunicação entre sub-redes distintas.",
+            "Correta. É a exceção: switch comum de camada dois encaminha quadros na LAN; roteamento entre sub-redes exige função de camada três apropriada."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-17-004-04",
+          "optionComments": [
+            "Correta. É a exceção: SFTP é o protocolo de transferência de arquivos sobre SSH, distinto do FTP tradicional e de HTTP ou HTTPS.",
+            "Incorreta. SMTP é utilizado no envio e retransmissão de mensagens eletrônicas entre componentes de correio, diferentemente dos protocolos de consulta à caixa postal.",
+            "Incorreta. HTTPS emprega HTTP com proteção criptográfica da conexão por TLS, oferecendo confidencialidade e integridade em trânsito conforme a implementação.",
+            "Incorreta. IMAP permite consultar e gerenciar mensagens mantidas no servidor, sincronizando estados de pastas e mensagens entre clientes compatíveis."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-17-005-04",
+          "optionComments": [
+            "Incorreta. Registrar horário, erro e alcance fornece evidências para localizar a falha e permite comparar sintomas sem modificar imediatamente a infraestrutura.",
+            "Correta. É a exceção: mudanças simultâneas e não autorizadas dificultam isolar causas, podem ampliar a indisponibilidade e violar procedimentos de controle.",
+            "Incorreta. Comparar acesso a recursos locais e serviços externos ajuda a distinguir problemas da LAN, resolução de nomes ou conectividade externa.",
+            "Incorreta. Consultar avisos da TI permite identificar manutenção ou falha conhecida e confirmar quais intervenções são autorizadas antes de modificar configurações."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-12-005-03",
+          "optionComments": [
+            "Correta. Serviços baseados em tecnologias web compatíveis podem funcionar em navegadores de diferentes fabricantes, dependendo dos requisitos da aplicação e permissões.",
+            "Incorreta. Microsoft Edge é navegador de uso geral e pode acessar serviços de outros fornecedores, sujeito à disponibilidade, compatibilidade e políticas aplicáveis.",
+            "Incorreta. Serviços web do Google não dependem necessariamente do Chrome; outros navegadores compatíveis podem oferecer acesso conforme os requisitos de cada serviço.",
+            "Incorreta. Firefox oferece recursos como abas, histórico e controles de privacidade; sua existência não depende de utilizar o mesmo fabricante do portal."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        }
+      ]
     }
   ]
 }
