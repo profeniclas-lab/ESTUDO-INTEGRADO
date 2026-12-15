@@ -1,0 +1,7 @@
+# AUT-106/107 — revisão P3 de Informática
+Base: 932745f1db3f0029a81bcd27045f0e3ce3435a03.
+Plano congelado: 30 questões, 120 comentários, nenhum fundamento ou questão novos. Módulos INF-05, INF-18, INF-20 e INF-01.
+Revisão de armazenamento, backup completo/incremental/diferencial, restauração, OneDrive, sincronização, permissões, confidencialidade/integridade/disponibilidade, autenticação, autorização, menor privilégio, credenciais, segurança de sessões, atualizações, HTTPS, continuidade, proteção de dados pessoais, entrada/processamento/saída, drivers, sistemas operacionais e desempenho.
+Referências consultadas: Microsoft Support, Arquivos Sob Demanda (https://support.microsoft.com/pt-br/onedrive/save-disk-space-with-onedrive-files-on-demand-for-windows); Polícia Federal, cartilhas de segurança (https://www.gov.br/pf/pt-br/assuntos/combate-a-crimes-ciberneticos/cartilhas-de-seguranca-da-informacao/cartilhas-de-seguranca); LGPD, arts. 6, 23 e 46 (https://planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709compilado.htm).
+Gabaritos e fundamentos preservados; distinção entre correção da resposta ao comando EXCETO e veracidade da proposição explicitada. Pendências editoriais previamente registradas permanecem sem alteração.
+Aceitação esperada: 1516/1569 revisadas, 53 pendentes, 107/111 lotes, 5772 comentários, 189 fundamentos, 1456 snapshots, 5547 questões, 141 módulos, 761 subtópicos. CI e homologação pendentes.

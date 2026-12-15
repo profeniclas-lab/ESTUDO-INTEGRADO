@@ -15387,6 +15387,318 @@
           "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
         }
       ]
+    },
+    {
+      "lote": "AUT-106",
+      "disciplina": "inf",
+      "registros": [
+        {
+          "id": "Q-INF-05-001-04",
+          "optionComments": [
+            "Incorreta. Mídias removíveis podem ser extraviadas ou furtadas; proteção física e criptografia apropriada reduzem a exposição dos dados transportados.",
+            "Incorreta. O acesso à unidade de rede pode exigir credenciais válidas e depender da conectividade e do funcionamento do servidor.",
+            "Incorreta. O mapeamento atribui uma referência local ao compartilhamento remoto, tornando sua navegação semelhante à de um volume local.",
+            "Correta. É a exceção: a letra mapeada identifica um caminho lógico, não comprova que os dados estejam fisicamente no SSD interno."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-05-002-04",
+          "optionComments": [
+            "Incorreta. O backup completo copia o conjunto escolhido, mas incremental e diferencial foram invertidos quanto ao momento de referência.",
+            "Incorreta. Incremental copia mudanças desde o último backup pertinente; completo não se limita às mudanças ocorridas desde uma cópia anterior.",
+            "Correta. Completo copia o conjunto escolhido, incremental registra mudanças desde o último backup da cadeia e diferencial desde o último completo.",
+            "Incorreta. Incremental está associado corretamente, mas completo copia todo o conjunto escolhido e diferencial toma o último completo como referência."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-05-003-04",
+          "optionComments": [
+            "Incorreta. Abrir arquivos recuperados permite verificar sua legibilidade e integridade prática, em vez de presumir sucesso pela existência da cópia.",
+            "Incorreta. Conferir a abrangência assegura que documentos essenciais à retomada estejam incluídos no conjunto de dados passível de recuperação.",
+            "Incorreta. O prazo de retorno corresponde ao objetivo de tempo de recuperação, e a perda temporal tolerável orienta a frequência das cópias.",
+            "Correta. É a exceção: sobrescrever o único exemplar íntegro antes da validação pode eliminar a última possibilidade de recuperação dos registros."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-05-004-02",
+          "optionComments": [
+            "Incorreta. Um item somente online pode apresentar nome e metadados sem manter os bytes necessários à edição; disponibilidade offline não é garantida.",
+            "Correta. Arquivos Sob Demanda podem listar itens remotos no Explorador, mas o conteúdo precisa ser baixado antes de ser usado sem conexão.",
+            "Incorreta. O estado somente online é um atributo de disponibilidade gerenciado pelo serviço, não a conversão automática em atalho físico permanente.",
+            "Incorreta. Sem baixar o conteúdo, o item não constitui uma cópia offline completa nem demonstra que exista um backup independente recuperável."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-05-004-03",
+          "optionComments": [
+            "Incorreta. I é verdadeira, mas II é falsa porque um item exclusivamente online depende de rede; III é verdadeira pela independência da cópia.",
+            "Correta. I e III são verdadeiras: alterações podem ser replicadas e um backup separado pode conservar versões; II ignora a necessidade de download.",
+            "Incorreta. I não é falsa, pois a sincronização pode replicar exclusões; II tampouco é verdadeira quando o conteúdo está somente online.",
+            "Incorreta. I e a falsidade de II estão corretas, porém III também é verdadeira: uma cópia independente pode escapar das alterações sincronizadas."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-05-004-04",
+          "optionComments": [
+            "Incorreta. A representação do arquivo na pasta sincronizada pode existir antes do download de seu conteúdo, conforme o estado de disponibilidade.",
+            "Incorreta. Para uso offline é necessário que os dados estejam disponíveis localmente, não apenas que o nome apareça no gerenciador de arquivos.",
+            "Incorreta. Edições concorrentes podem gerar versões divergentes cuja resolução depende dos recursos e das regras do serviço de sincronização utilizado.",
+            "Correta. É a exceção: sincronização replica estados e pode propagar exclusões, enquanto backup independente busca preservar versões recuperáveis separadamente."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-05-005-03",
+          "optionComments": [
+            "Correta. I e III são verdadeiras: links amplos podem aumentar o público e revisões revogam acessos obsoletos; edição e visualização diferem.",
+            "Incorreta. II é falsa porque permissão de edição normalmente autoriza modificações que a permissão de simples visualização não concede.",
+            "Incorreta. III é válida, mas I também; II confunde dois níveis de autorização com capacidades distintas sobre o conteúdo compartilhado.",
+            "Incorreta. A proposição II impede considerar todas verdadeiras, pois visualizar um documento não concede automaticamente a capacidade de modificá-lo."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-18-001-04",
+          "optionComments": [
+            "Correta. É a exceção: acesso indevido compromete confidencialidade; se o cadastro continua acessível aos autorizados, não caracteriza necessariamente indisponibilidade.",
+            "Incorreta. A interrupção do serviço impede o acesso quando necessário, atingindo diretamente a propriedade de disponibilidade dos recursos informacionais.",
+            "Incorreta. Expor informações pessoais a quem não tem autorização viola confidencialidade, ainda que o cadastro permaneça íntegro e acessível.",
+            "Incorreta. A alteração acidental de um valor compromete a exatidão do registro e, portanto, sua integridade, mesmo sem intenção maliciosa."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-18-002-02",
+          "optionComments": [
+            "Correta. Autenticação verifica a identidade apresentada; autorização avalia se essa identidade possui permissão para aprovar o processo específico.",
+            "Incorreta. A ordem está invertida: saber quem entrou é autenticar, enquanto decidir o que essa pessoa pode executar é autorizar.",
+            "Incorreta. Auditoria registra eventos para análise posterior, enquanto backup mantém cópias recuperáveis; nenhum substitui os controles de identidade e permissão.",
+            "Incorreta. Cópias preservam dados e criptografia protege informação conforme as chaves usadas, mas não são os conceitos de identidade e direito solicitado."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-18-002-03",
+          "optionComments": [
+            "Correta. I e II são verdadeiras: identidade não garante permissão e registros dependem da configuração; III contraria o menor privilégio.",
+            "Incorreta. III é falsa porque o menor privilégio limita permissões às necessárias para a função, em vez de conceder todas por conveniência.",
+            "Incorreta. I é verdadeira, porém II também: trilhas podem registrar operações, identidades e horários segundo os eventos habilitados para auditoria.",
+            "Incorreta. II é verdadeira, mas I também: uma identidade autenticada pode receber acesso negado se não possuir a autorização exigida."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-18-002-04",
+          "optionComments": [
+            "Incorreta. Revogar direitos do setor anterior reduz privilégios que deixaram de ser necessários após a mudança das atribuições funcionais.",
+            "Incorreta. Restringir leitura às informações necessárias permite realizar o trabalho atual sem ampliar indevidamente o acesso a dados de outros setores.",
+            "Correta. É a exceção: privilégios administrativos indiscriminados aumentam a superfície de risco e excedem os direitos necessários às funções comuns.",
+            "Incorreta. Registrar aprovações sensíveis favorece responsabilização e revisão dos acessos, complementando a limitação das permissões conforme as regras institucionais."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-18-003-04",
+          "optionComments": [
+            "Correta. É a exceção: códigos temporários são credenciais de autenticação e não devem ser entregues a terceiros que aleguem representar a TI.",
+            "Incorreta. Verificar pedidos inesperados por canal oficial independente ajuda a distinguir uma solicitação legítima de tentativa de apropriação de credenciais.",
+            "Incorreta. Um gerenciador autorizado permite criar e armazenar credenciais distintas com controles adequados, respeitando a política de segurança da organização.",
+            "Incorreta. Senhas exclusivas reduzem o impacto do vazamento de uma conta sobre outras contas que poderiam usar a mesma credencial."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-18-004-02",
+          "optionComments": [
+            "Incorreta. Um indicador de sincronização não comprova que exista uma cópia independente, íntegra e recuperável da planilha em caso de perda.",
+            "Incorreta. Desativar atualizações não verifica os dados copiados e pode expor os sistemas a vulnerabilidades conhecidas que correções tratariam.",
+            "Incorreta. Renomear a extensão apenas altera o nome do arquivo; não demonstra que seu conteúdo esteja íntegro ou possa ser recuperado.",
+            "Correta. Um teste controlado de restauração permite verificar leitura, completude e adequação dos dados recuperados sem colocar a origem em risco."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-18-004-04",
+          "optionComments": [
+            "Incorreta. Restringir quem acessa e modifica backups reduz a possibilidade de exposição, alteração indevida ou eliminação das cópias destinadas à recuperação.",
+            "Incorreta. A frequência de cópia deve considerar a taxa de mudança dos dados e a quantidade de trabalho que seria tolerável perder.",
+            "Correta. É a exceção: backup apoia recuperação após incidentes, mas não corrige vulnerabilidades; atualizações e demais controles preventivos continuam necessários.",
+            "Incorreta. Testes periódicos permitem identificar cópias corrompidas, dependências ausentes e problemas de recuperação antes que ocorra uma indisponibilidade real."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-18-005-04",
+          "optionComments": [
+            "Incorreta. Datas e canais de atendimento relevantes atendem à finalidade informativa do comunicado sem exigir exposição de cadastros pessoais completos.",
+            "Incorreta. Conferir autorização e orientações institucionais ajuda a garantir publicação dentro das competências, finalidades e regras de divulgação do órgão.",
+            "Incorreta. Retirar telefone pessoal irrelevante atende ao princípio da necessidade, reduzindo o tratamento de dados que não contribuem para o aviso.",
+            "Correta. É a exceção: a natureza pública do órgão não autoriza divulgação indiscriminada de cadastros; a LGPD exige finalidade e necessidade."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        }
+      ]
+    },
+    {
+      "lote": "AUT-107",
+      "disciplina": "inf",
+      "registros": [
+        {
+          "id": "Q-INF-20-001-02",
+          "optionComments": [
+            "Incorreta. Compartilhar a senha transfere indevidamente uma credencial individual e prejudica a atribuição de responsabilidade pelas ações realizadas na estação.",
+            "Incorreta. Reduzir o brilho limita a visualização imediata, mas não impede que outra pessoa opere aplicativos ainda disponíveis na sessão.",
+            "Correta. Bloquear a sessão exige nova autenticação para retomá-la e mantém os programas em execução, atendendo ao afastamento temporário descrito.",
+            "Incorreta. Conceder privilégios administrativos a todos amplia permissões sem necessidade e não é controle destinado a proteger uma sessão momentaneamente ociosa."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-20-001-04",
+          "optionComments": [
+            "Incorreta. Encerrar a sessão dos sistemas no fim do turno evita que o próximo usuário utilize a identidade e permissões do anterior.",
+            "Incorreta. Bloquear a estação durante uma ausência temporária limita o acesso à sessão sem precisar fechar todos os aplicativos em uso.",
+            "Incorreta. Credenciais individuais permitem controlar permissões por função e atribuir ações registradas à identidade que efetivamente utilizou o sistema.",
+            "Correta. É a exceção: desligar a tela não bloqueia a sessão; outra pessoa pode reativar o monitor e acessar os aplicativos."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-20-002-04",
+          "optionComments": [
+            "Incorreta. Extensões podem solicitar acesso a dados ou páginas além do necessário; revisar permissões ajuda a identificar ampliações injustificadas de privilégios.",
+            "Correta. É a exceção: pop-ups podem imitar avisos legítimos; a atualização deve ser obtida por fonte ou procedimento oficial verificado.",
+            "Incorreta. Verificar a autorização institucional evita introduzir programas incompatíveis com a política de segurança, licenciamento ou suporte técnico da organização.",
+            "Incorreta. Utilizar o canal divulgado oficialmente reduz o risco de instalação de arquivos adulterados e permite aplicar atualizações de forma controlada."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-20-003-04",
+          "optionComments": [
+            "Incorreta. HTTPS utiliza TLS para proteger a conexão entre cliente e servidor, reduzindo exposição e alterações do conteúdo durante o trânsito.",
+            "Incorreta. A conexão HTTPS não garante que o site seja legítimo para a finalidade pretendida; conferir domínio e contexto continua necessário.",
+            "Incorreta. Criptografia de armazenamento pode dificultar leitura dos dados sem a chave adequada quando um dispositivo desligado é perdido ou furtado.",
+            "Correta. É a exceção: criptografia do disco protege dados em repouso, mas não controla quais usuários recebem acesso ao documento compartilhado."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-20-004-02",
+          "optionComments": [
+            "Incorreta. Acelerar a replicação pode propagar a exclusão mais rapidamente, sem criar necessariamente uma versão independente que permita recuperar o arquivo.",
+            "Correta. Backup separado com retenção de versões permite recuperar um estado anterior ao incidente, mesmo quando a exclusão foi sincronizada.",
+            "Incorreta. Trocar extensões não recupera os bytes apagados e pode prejudicar a associação dos arquivos remanescentes com aplicativos compatíveis.",
+            "Incorreta. Alterar a aparência de uma pasta modifica a apresentação visual e não cria cópias nem recupera conteúdo previamente excluído."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-20-004-03",
+          "optionComments": [
+            "Incorreta. II é falsa: uma cópia antiga pode exceder a perda de dados tolerada, mesmo quando restauração e prioridades estão corretamente reconhecidas.",
+            "Incorreta. I é verdadeira porque criar uma cópia e recuperar dados dela são operações distintas; III também é verdadeira pela criticidade.",
+            "Incorreta. III é verdadeira porque serviços críticos devem orientar a ordem de retorno, mesmo quando I é verdadeira e II falsa.",
+            "Correta. I e III são verdadeiras: restaurar difere de copiar e criticidade orienta prioridades; II ignora requisitos de atualização dos dados."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-20-004-04",
+          "optionComments": [
+            "Correta. É a exceção: um diretório sincronizado pode refletir exclusões e alterações, sem oferecer necessariamente retenção independente de versões recuperáveis.",
+            "Incorreta. Testar a recuperação regularmente permite verificar integridade, procedimentos e tempo necessário para restabelecer os documentos essenciais às atividades do órgão.",
+            "Incorreta. Identificar atividades prioritárias permite direcionar recursos limitados de recuperação aos serviços mais críticos durante uma interrupção operacional.",
+            "Incorreta. A frequência das cópias deve acompanhar alterações relevantes e perda temporal tolerável, evitando que versões disponíveis sejam excessivamente antigas."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-20-005-04",
+          "optionComments": [
+            "Incorreta. Conferir destinatários e regras do órgão ajuda a evitar divulgação fora da finalidade autorizada e limita acesso às pessoas pertinentes.",
+            "Correta. É a exceção: ocultar abas não remove os dados e pode permitir sua recuperação por quem obtiver o arquivo completo.",
+            "Incorreta. Avaliar campos dispensáveis antes de distribuir permite produzir uma cópia minimizada, coerente com o princípio da necessidade da LGPD.",
+            "Incorreta. Permissão de leitura restringe alterações quando edição não é necessária, aplicando o menor privilégio sem impedir a consulta autorizada."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-01-001-02",
+          "optionComments": [
+            "Incorreta. Receber formulários incorpora dados ao sistema e caracteriza a entrada, ainda que validações posteriores sejam feitas sobre os registros recebidos.",
+            "Correta. Detectar e tratar duplicidades segundo regras explícitas transforma os dados recebidos em registros consistentes e caracteriza a etapa de processamento.",
+            "Incorreta. Exibir a relação final comunica resultados já produzidos ao servidor, constituindo saída em vez da transformação interna dos registros.",
+            "Incorreta. Imprimir um relatório concluído apresenta resultados em suporte físico; é operação de saída, não a verificação de duplicidades pedida."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-01-001-03",
+          "optionComments": [
+            "Incorreta. I é verdadeira, mas II é falsa porque dados incorretos podem gerar relatórios igualmente incorretos, ainda que bem formatados.",
+            "Incorreta. III é verdadeira, porém II é falsa: ordenar ou transformar registros não demonstra por si só sua autenticidade ou exatidão.",
+            "Correta. I e III são verdadeiras: aparência não garante qualidade e classificação por prazos agrega utilidade; II confunde processamento com validação.",
+            "Incorreta. II impede aceitar todas: o processamento executa regras sobre entradas e pode reproduzir informações falsas quando não há validação adequada."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-01-001-04",
+          "optionComments": [
+            "Incorreta. A data de atualização informa a atualidade dos registros e permite avaliar se os indicadores ainda refletem o período de interesse.",
+            "Incorreta. Definir período e unidade de medida permite interpretar os indicadores de maneira consistente e evita comparações entre grandezas incompatíveis.",
+            "Incorreta. Conferir procedência e consistência dos registros auxilia a detectar inconsistências e documentar as fontes usadas na elaboração do relatório.",
+            "Correta. É a exceção: retirar ressalvas conhecidas distorce a interpretação e reduz a transparência, favorecendo uma conclusão previamente desejada sem sustentação."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-01-002-03",
+          "optionComments": [
+            "Correta. O driver oferece a interface de comunicação entre o sistema operacional e o modelo de impressora; incompatibilidade pode impedir o funcionamento.",
+            "Incorreta. Cartucho vazio é problema de suprimento físico da impressora, não do componente de software que traduz as operações do sistema.",
+            "Incorreta. Ausência de papel caracteriza falta de insumo ou problema físico da bandeja, e não incompatibilidade do software de comunicação.",
+            "Incorreta. Cabo danificado é falha do meio físico de transmissão; a hipótese de software solicitada diz respeito ao driver instalado."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-01-003-03",
+          "optionComments": [
+            "Incorreta. O sistema operacional organiza memória virtual e física para processos, administrando o uso desse recurso por aplicações em execução.",
+            "Incorreta. O controle de acesso a arquivos pode ser implementado pelo sistema operacional com permissões associadas às identidades e aos grupos.",
+            "Incorreta. O sistema coordena entrada e saída de dispositivos, oferecendo interfaces e drivers pelos quais os aplicativos solicitam operações de hardware.",
+            "Correta. É a exceção: definir argumentos e conclusões de uma redação é atividade intelectual e editorial, não gerenciamento de recursos computacionais."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-01-005-02",
+          "optionComments": [
+            "Correta. I e III são verdadeiras: pressão de memória pode limitar multitarefa e rede lenta afeta serviços remotos; disco não equivale a RAM.",
+            "Incorreta. II é falsa porque capacidade de RAM e espaço livre em armazenamento persistente representam recursos independentes com funções distintas.",
+            "Incorreta. III é verdadeira, mas II confunde armazenamento e memória; I também é verdadeira quando a demanda excede a RAM disponível.",
+            "Incorreta. II invalida a seleção total, pois arquivos persistentes em disco e dados de trabalho em memória têm capacidades e finalidades distintas."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        },
+        {
+          "id": "Q-INF-01-005-04",
+          "optionComments": [
+            "Incorreta. Monitorar CPU durante o recálculo ajuda a identificar se a execução de fórmulas está saturando recursos de processamento disponíveis.",
+            "Incorreta. Observar memória e processos simultâneos ajuda a verificar pressão de RAM, paginação e competição por recursos durante a operação.",
+            "Incorreta. Analisar fórmulas repetitivas ou complexas permite investigar trabalho computacional redundante e dependências que podem aumentar o tempo de recálculo.",
+            "Correta. É a exceção: aumentar espaço livre pode ajudar em certas condições, mas não há evidência de que seja a solução exclusiva."
+          ],
+          "notaEditorial": "Revisão técnica individualizada; gabarito, fundamento e campos anteriores preservados."
+        }
+      ]
     }
   ]
 }
